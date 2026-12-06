@@ -287,22 +287,17 @@
             {
               "source": "paper",
               "where": "Method, Courier task, Game Play",
-              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
-            },
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
+              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
             }
           ],
-          "reasoning": "Each item appears when the participant reaches the business, so the pace is set by how quickly the participant travels, not by a fixed clock and not by a ready press. self_paced_trials is the nearest value; see not_in_vocabulary."
+          "reasoning": "Each next business is named when the participant reaches the current one, so travel sets the pace; the paper implies this rather than stating it. self_paced_trials is the nearest value; see not_in_vocabulary."
         },
         "feedback": {
           "value": [],
           "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "No feedback on recall is mentioned."
+          "reasoning": "No feedback is mentioned; the arrow after 12 s is guidance, not feedback."
         },
         "experimental_environment": {
           "value": [
@@ -404,7 +399,7 @@
         },
         {
           "text": "On arrival the next business is named, until all 17 have been visited in a pseudorandom order.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -412,7 +407,7 @@
               "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper gives the order and the on-screen instructions; that each comes on arrival follows from the delivery-day procedure."
         }
       ],
       "manipulations": [
@@ -469,7 +464,7 @@
             {
               "source": "paper",
               "where": "Method, Courier task, Game Play",
-              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
             }
           ],
           "reasoning": ""
@@ -479,7 +474,7 @@
     },
     {
       "task_label": "Courier task delivery day with immediate free recall",
-      "experiment": "The main task: 10 delivery days per session (two blocks of five), 30 to 80 per participant over three to eight sessions. Each delivery day is followed by the cued recall task, and each block of five by cumulative free recall, modeled as separate entries.",
+      "experiment": "The main task: 10 delivery days per session (two blocks of five), 8 in the first session (a first block of one practice and two test days); 27 to 77 test delivery days per participant over three to eight sessions. Each delivery day is followed by the cued recall task, and each block of five by cumulative free recall, modeled as separate entries.",
       "summary": "The participant rides a bicycle through a virtual town to a series of named businesses. On reaching each of the first 15, a word naming the item delivered there is shown and spoken. At the 16th business the screen goes black, a beep sounds, and the participant has 90 s to say aloud as many of the day's 15 items as possible, in any order.",
       "game_type": {
         "value": "study_then_test",
@@ -545,7 +540,13 @@
           "value": "minutes",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Spectral Correlates of Successful Memory Encoding and Retrieval",
+              "quote": "subjects must navigate to a business at the beginning of the encoding period prior to the presentation of the first to-be-remembered item, which takes 16 s on average."
+            }
+          ],
           "reasoning": "A day's 15 items are spread over 15 journeys through the town (about 16 s on average for the first), so the early items are held for minutes before recall; the paper does not give the length of a delivery day."
         },
         "studied_material": {
@@ -663,7 +664,7 @@
             "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
           }
         ],
-        "reasoning": "The sessions of this paper had no classifier acting on the recording; the paper says their data were the training data for a separate experiment, and the dataset README calls them read-only sessions that train the models for later closed-loop sessions. The closed-loop sessions are not part of this paper and are not modeled."
+        "reasoning": "The sessions of this paper had no classifier acting on the recording; the paper says their data were the training data for a separate experiment, and the dataset README calls them read-only sessions that train the models for later closed-loop sessions. The paper does not describe the phase that follows, which belongs to the separate experiment. The closed-loop sessions are not part of this paper and are not modeled."
       },
       "task_facets": {
         "stimulus_modality": {
@@ -847,7 +848,7 @@
         },
         {
           "setting": "number_of_trials",
-          "value": "10 per session in two blocks of five (3 in the first block of the first session, one of them practice); 30 to 80 per participant",
+          "value": "10 per session in two blocks of five; 8 in the first session (a first block of 1 practice and 2 test days); 27 to 77 test delivery days per participant (the Introduction gives 30 to 80); 1,840 in all",
           "unit": "delivery days",
           "basis": "stated",
           "evidence": [
@@ -865,6 +866,16 @@
               "source": "paper",
               "where": "Introduction",
               "quote": "A cumulative final free-recall task followed each five delivery days. Across multiple sessions, subjects completed between 30 and 80 delivery days with the same subject-specific virtual town layout"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "As each subject contributed data from 27 to 77 lists (across 3 to 8 sessions)"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The final data comprised 1,840 lists across 30 subjects"
             }
           ],
           "reasoning": ""
@@ -1437,9 +1448,14 @@
             "source": "dataset_readme",
             "where": "README",
             "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Cued and Cumulative Recall",
+            "quote": "We restricted our EEG analyses to the initial free recall task performed by subjects upon completion of each delivery day."
           }
         ],
-        "reasoning": "The sessions of this paper had no classifier acting on the recording; the paper says their data were the training data for a separate experiment, and the dataset README calls them read-only sessions that train the models for later closed-loop sessions. The closed-loop sessions are not part of this paper and are not modeled."
+        "reasoning": "The sessions of this paper had no classifier acting on the recording. The paper says their data were training data for a separate experiment but not which recordings; its own EEG analyses and classifiers use only the immediate free recall, and it analyzes no EEG from this test. Only the dataset README, which calls the whole session read-only and its data training data for the models of later closed-loop sessions, places this test in a calibration phase. The paper does not describe the phase that follows. The closed-loop sessions are not part of this paper and are not modeled."
       },
       "task_facets": {
         "stimulus_modality": {
@@ -1463,7 +1479,7 @@
             "words",
             "scenes"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -1472,7 +1488,7 @@
               "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
             }
           ],
-          "reasoning": "Items studied as words in the town; the cue is a business shown on screen, taken to be a rendered view of it. The paper does not say whether the cue showed the building or only its name."
+          "reasoning": "Items studied as words in the town (inferred); the cue is a business shown on screen, assumed to be a rendered view of it (scenes). The paper does not say whether the cue showed the building or only its name; if only the name, the value would be words alone."
         },
         "emotional_aspect": {
           "value": [],
@@ -1938,9 +1954,14 @@
             "source": "dataset_readme",
             "where": "README",
             "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Cued and Cumulative Recall",
+            "quote": "We restricted our EEG analyses to the initial free recall task performed by subjects upon completion of each delivery day."
           }
         ],
-        "reasoning": "The sessions of this paper had no classifier acting on the recording; the paper says their data were the training data for a separate experiment, and the dataset README calls them read-only sessions that train the models for later closed-loop sessions. The closed-loop sessions are not part of this paper and are not modeled."
+        "reasoning": "The sessions of this paper had no classifier acting on the recording. The paper says their data were training data for a separate experiment but not which recordings; its own EEG analyses and classifiers use only the immediate free recall, and it analyzes no EEG from this test. Only the dataset README, which calls the whole session read-only and its data training data for the models of later closed-loop sessions, places this test in a calibration phase. The paper does not describe the phase that follows. The closed-loop sessions are not part of this paper and are not modeled."
       },
       "task_facets": {
         "stimulus_modality": {

@@ -108,7 +108,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 6 differences (draft model)
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

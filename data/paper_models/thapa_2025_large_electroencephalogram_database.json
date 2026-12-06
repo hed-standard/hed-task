@@ -165,12 +165,17 @@
         "fit": "exact",
         "evidence": [
           {
-            "source": "dataset_readme",
-            "where": "Experimental Protocol",
-            "quote": "Mode: offline"
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "continuous EEG input enables the simulation of online BMI implementation"
+          },
+          {
+            "source": "paper",
+            "where": "Technical Validation, Movement Intention Classification",
+            "quote": "LSVM was trained and evaluated for each time segment, and average accuracies over five-fold stratified cross-validation are displayed in the right panels of Figs. 9, 10 and 11."
           }
         ],
-        "reasoning": "Every run is the same task. The EEG decoding was done afterwards on the recorded data, so there is no calibration phase and no closed-loop use."
+        "reasoning": "Every run is the same task. The EEG decoding was done afterwards on the recorded data, by cross-validation, and the paper offers the continuous data only for simulating online use, so there is no calibration phase and no closed-loop use."
       },
       "task_facets": {
         "stimulus_modality": {
@@ -190,9 +195,19 @@
               "source": "paper",
               "where": "Methods, Experimental Paradigm",
               "quote": "Four different cups were placed on the table in front of the subject"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "A designated red square and two white rectangles were marked on the table to guide participant’s movement."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "To minimize visual disturbances, participants were seated facing a plain white cement wall."
             }
           ],
-          "reasoning": "The cues are auditory (stated). Visual is inferred: the cups, the red square and the white rectangles are seen and guide the reach; the paper does not say the participant looks at them."
+          "reasoning": "The cues are auditory (stated). Visual is inferred: the cups, the red square and the white rectangles are seen, and the marks were put on the table to guide the movement; the visual surroundings were kept plain for that reason."
         },
         "stimulus_type": {
           "value": [
@@ -270,12 +285,12 @@
           "fit": "exact",
           "evidence": [
             {
-              "source": "dataset_readme",
-              "where": "Experimental Protocol",
-              "quote": "Feedback type: none"
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
             }
           ],
-          "reasoning": "The paper describes no feedback, and there is no correct cup to give feedback about; the dataset README says none."
+          "reasoning": "The paper describes no feedback, and with a free choice there is no correct cup to give feedback about."
         },
         "experimental_environment": {
           "value": [],

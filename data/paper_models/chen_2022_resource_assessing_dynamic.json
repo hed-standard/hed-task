@@ -455,7 +455,7 @@
       "game_type": {
         "value": "choose_for_payoff",
         "basis": "inferred",
-        "fit": "exact",
+        "fit": "nearest",
         "evidence": [
           {
             "source": "paper",
@@ -468,7 +468,7 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "No option is correct: the participant picks the food they prefer, and the options differ only in how much the participant values them. The choice is a single selection made by moving the cursor to one of two fixed boxes, so it was weighed against Keep control with challenge reach_target and rejected: what the participant must do is set by the choice, not by how things stand from moment to moment, nothing makes steering hard, and the measures are the choice, the response time and how far the path bends toward the other option, not how well the cursor is controlled. Respond under a rule was rejected because there is no rule that makes one answer correct; Report on yourself was rejected because the response is a choice between two options, which is the form the catalog gives to choices between described options even when nothing is paid (Delay Discounting with hypothetical rewards); Make a movement and Find the way were rejected because the path matters as an expression of the choice, not as a movement or route in itself. Unlike the usual Choose for a payoff game, no outcome is shown or delivered after the choice."
+        "reasoning": "No option is correct: the participant picks the food they prefer, and the options differ only in how much the participant values them. The choice is a single selection made by moving the cursor to one of two fixed boxes, so it was weighed against Keep control with challenge reach_target and rejected: what the participant must do is set by the choice, not by how things stand from moment to moment, nothing makes steering hard, and the measures are the choice, the response time and how far the path bends toward the other option, not how well the cursor is controlled. Respond under a rule was rejected because there is no rule that makes one answer correct; Report on yourself was rejected because the response is a choice between two options, which is the form the catalog gives to choices between described options even when nothing is paid (Delay Discounting with hypothetical rewards); Make a movement and Find the way were rejected because the path matters as an expression of the choice, not as a movement or route in itself. Unlike the usual Choose for a payoff game, no outcome is shown or delivered after the choice, so the game type is the nearest one rather than an exact fit; the gap is named in not_in_vocabulary."
       },
       "rules": {
         "contingency_cue": {
@@ -500,7 +500,7 @@
         "option_set": {
           "value": "two_described",
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -508,12 +508,12 @@
               "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
             }
           ],
-          "reasoning": "There are two options on each trial, and each shows what it is (a picture of the food), so what the option offers is in view before the choice."
+          "reasoning": "There are two options on each trial, and each shows what it is (a picture of the food), so what the option offers is in view before the choice. The options show what they are, not what they pay, so the value is the nearest one."
         },
         "outcome_knowledge": {
           "value": "described",
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -521,7 +521,7 @@
               "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
             }
           ],
-          "reasoning": "The participant sees the two foods before choosing; nothing is learned by choosing."
+          "reasoning": "The participant sees the two foods before choosing; nothing is learned by choosing. Nothing is paid, so the participant is not told what each option pays; the value is the nearest one."
         },
         "tradeoff": {
           "value": "",
@@ -655,8 +655,8 @@
             },
             {
               "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "by continuously moving the mouse to their favorite food box and clicking it."
             }
           ],
           "reasoning": ""
@@ -1009,9 +1009,22 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule tradeoff",
+          "part": "game_type",
+          "proposed": "choose_by_preference",
+          "description": "A choice between options by preference, with no payoff shown or delivered; Choose for a payoff is the nearest game type.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it. Upon click, the selected picture would be highlighted in blue for 1000 ms."
+            }
+          ],
+          "reasoning": "After the click the choice is only highlighted; no outcome is shown and no food is said to be delivered."
+        },
+        {
+          "part": "rule tradeoff, rule option_set, rule outcome_knowledge",
           "proposed": "preference_only",
-          "description": "The options differ only in how much the player likes them (foods, goods, pictures); no amount, risk, delay or effort is set against another by the experimenter, and nothing need be delivered.",
+          "description": "The options differ only in how much the player likes them (foods, goods, pictures); no amount, risk, delay or effort is set against another by the experimenter, and nothing need be delivered. The options show what they are, not what they pay, so two_described and described are the nearest values of option_set and outcome_knowledge.",
           "evidence": [
             {
               "source": "paper",
@@ -1700,6 +1713,11 @@
               "source": "paper",
               "where": "Methods, Session 4: Word choice task",
               "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "A semantic classification task for written words based on mouse-tracking."
             }
           ],
           "reasoning": "As in the image choice task, from which the procedure is carried over: The participant says which of two categories, animate or inanimate, the object belongs to."
@@ -1731,11 +1749,11 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "There were 320 trials in total."
+              "where": "Usage Notes",
+              "quote": "There are three types of EEG event markers in all three binary choice tasks. The first is the trial index marker. Its value ranges from “0000” to “0319”, corresponding to the fixation starting from the first trial to the 320th trial"
             }
           ],
-          "reasoning": "As in the image choice task, from which the procedure is carried over: Each trial starts with a click on the start box and ends with the choice."
+          "reasoning": "The trial index marker is stated for all three choice tasks, so the word task is run as discrete trials. As in the image choice task, from which the procedure is carried over: Each trial starts with a click on the start box and ends with the choice."
         },
         "target_rate": {
           "value": "every_trial",
@@ -1859,13 +1877,18 @@
             "mouse",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Methods, Session 4: Word choice task",
-              "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+              "where": "Technical Validation, Decoding choices with EEG",
+              "quote": "For all three tasks, participants needed to click on the left or right option for a given pair of options."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "Data acquisition scenario with the computer mouse"
             },
             {
               "source": "paper",
@@ -1873,7 +1896,7 @@
               "quote": "Participants were instructed to sit in an adjustable chair, whose eyes were approximately 60 cm away from the monitor"
             }
           ],
-          "reasoning": "Carried over from the image choice task, whose response is a mouse click."
+          "reasoning": "The click on the left or right option is stated for all three tasks, and the data were acquired with the computer mouse."
         },
         "trial_structure": {
           "value": [
@@ -1938,8 +1961,13 @@
           "setting": "number_of_trials",
           "value": "320 (160 words, each shown twice), in three blocks",
           "unit": "trials",
-          "basis": "inferred",
+          "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "There are three types of EEG event markers in all three binary choice tasks. The first is the trial index marker. Its value ranges from “0000” to “0319”, corresponding to the fixation starting from the first trial to the 320th trial, respectively."
+            },
             {
               "source": "paper",
               "where": "Methods, Session 4: Word choice task",
@@ -1947,16 +1975,11 @@
             },
             {
               "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "There were 320 trials in total."
-            },
-            {
-              "source": "paper",
               "where": "Methods, Experimental procedures",
               "quote": "All three tasks were divided into three blocks, interleaved with two breaks when the experimenter could check the impedance of the electrodes and supplement saline if necessary."
             }
           ],
-          "reasoning": "The words replace the 160 pictures of the image task, each of which was shown twice; the paper does not give the word task's trial count directly."
+          "reasoning": "The trial index markers run to the 320th trial in all three choice tasks, and all three tasks were divided into three blocks. The words replace the 160 pictures of the image task, each of which was shown twice."
         },
         {
           "setting": "number_of_alternatives",
@@ -2061,6 +2084,11 @@
           "evidence": [
             {
               "source": "paper",
+              "where": "Technical Validation, Decoding choices with EEG",
+              "quote": "For all three tasks, participants needed to click on the left or right option for a given pair of options."
+            },
+            {
+              "source": "paper",
               "where": "Methods, Session 4: Word choice task",
               "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
             },
@@ -2127,8 +2155,13 @@
         },
         {
           "text": "Side of the animate option: left, right",
-          "basis": "inferred",
+          "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "In the image choice and word choice task, there are four types of stimulus markers, from “0400” to “0403”, which correspond to: (1) showing an animate object, the animate option appears on the left; (2) showing an animate object, the animate option appears on the right;"
+            },
             {
               "source": "paper",
               "where": "Methods, Session 4: Word choice task",

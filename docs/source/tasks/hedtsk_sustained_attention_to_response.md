@@ -22,7 +22,6 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
 - **Game rules:** the answers that differ from the defaults of the game type
   - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - *How often is there a target?* <a href="vocabulary.html#rule-respond-to-rule-target-rate-rare-target">rare target</a>
 - **Game motivators:**
   - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure

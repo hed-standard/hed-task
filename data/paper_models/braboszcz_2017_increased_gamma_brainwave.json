@@ -74,7 +74,7 @@
     },
     {
       "label": "recording session",
-      "description": "One EEG session with eyes closed in a dark, soundproof room. A questionnaire on habitual meditative state comes first; then the meditation and instructed mind wandering blocks, 20 minutes each, in counterbalanced order, each followed by a questionnaire on the block just finished and a break to stand and walk; then auditory and visual tasks that the paper does not report. Meditators were asked not to meditate before coming in that day.",
+      "description": "One EEG session with eyes closed in a dark, soundproof room. A questionnaire on habitual meditative state is given before the experiment (the paper does not say whether on this day or at the practice visit); then the meditation and instructed mind wandering blocks, 20 minutes each, in counterbalanced order, each followed by a questionnaire on the block just finished and a break to stand and walk; then auditory and visual tasks that the paper does not report. Meditators were asked not to meditate before coming in that day.",
       "order": "counterbalanced",
       "evidence": [
         {
@@ -129,7 +129,7 @@
           "what": "questionnaire on habitual meditation depth, thought density, relaxation and hindrance",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "Before the blocks."
+          "note": "Before the blocks; the paper does not say whether on the recording day or at the practice visit. Controls could not rate habitual meditation depth (NA in Table 2)."
         },
         {
           "what": "meditation block",
@@ -168,7 +168,7 @@
     {
       "task_label": "Meditation block (MED)",
       "experiment": "One of the two 20-minute eyes-closed blocks of the recording session; the other is the instructed mind wandering block, and their order was counterbalanced. Four groups of 16: Vipassana, Himalayan Yoga and Isha Shoonya meditators, and controls with no meditation practice.",
-      "summary": "With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators scan sensations through the body, Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.",
+      "summary": "With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators do their usual practice (presumably scanning sensations through the body), Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.",
       "game_type": {
         "value": "hold_state",
         "basis": "inferred",
@@ -447,18 +447,13 @@
           "reasoning": ""
         },
         {
-          "text": "After 10 minutes the experimenter tells the participant over the intercom to do their regular meditation practice for the remaining 10 minutes: Vipassana body scanning of sensations, Himalayan Yoga silent mantra repetition with or without breath awareness, or Isha Shoonya meditation.",
+          "text": "After 10 minutes the experimenter tells the participant over the intercom to do their regular meditation practice for the remaining 10 minutes: Himalayan Yoga meditators silently repeat their mantra with or without breath awareness, and Isha meditators practice Shoonya meditation.",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Meditation practice, Vipassana meditation",
-              "quote": "The main practice of Vipassana consists in mentally scanning one by one each body part and feeling the sensations in each of these body parts."
             },
             {
               "source": "paper",
@@ -472,6 +467,23 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "text": "Vipassana meditators do their regular practice in the same 10 minutes, which is taken to be scanning sensations through the body.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Vipassana meditation",
+              "quote": "The main practice of Vipassana consists in mentally scanning one by one each body part and feeling the sensations in each of these body parts."
+            }
+          ],
+          "reasoning": "The paper says what the Himalayan Yoga and Isha meditators did for this experiment, but for Vipassana it gives only the general instruction to do their regular practice and a description of the tradition's main practice. The body scan is inferred from the two together."
         },
         {
           "text": "Control participants keep attending to the breath for the whole 20 minutes, bringing the mind back to the breath when it wanders.",
@@ -573,7 +585,7 @@
           "reasoning": ""
         },
         {
-          "text": "Ratings after the block: depth of meditation and thought density on 10-point scales, and MEDEQ relaxation and hindrance items on 1 to 4 scales (collected in the questionnaire that follows the block)",
+          "text": "Ratings after the block: depth of meditation and thought density on 10-point scales, and MEDEQ relaxation and hindrance items on 1 to 4 scales (collected in the questionnaire that follows the block; depth of meditation by the meditators only, controls could not answer it)",
           "basis": "stated",
           "evidence": [
             {
@@ -585,6 +597,11 @@
               "source": "paper",
               "where": "Materials and Methods, Psychometric data collection",
               "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Demographic and psychometric data",
+              "quote": "Note that the control group could not answer these questions since they did not have meditation practice to refer to."
             }
           ],
           "reasoning": ""
@@ -694,7 +711,7 @@
             "quote": "we incorporated an instructed mindwandering (IMW) task as a control mental state during which participants were instructed to consistently remember non-emotional autobiographical memories."
           }
         ],
-        "reasoning": "The participant keeps an instructed mental activity, recalling non-emotional autobiographical events, for the whole recording, with nothing presented and nothing reported during it. That is hold_state. imagine_action (thinking) is not chosen because there are no cues for separate imagined acts: one instruction holds for the whole block, which its boundary assigns to hold_state. report_on_self does not fit because the memories are not reported; the ratings come in a separate questionnaire afterwards."
+        "reasoning": "The participant keeps an instructed mental activity, recalling non-emotional autobiographical events, for the whole recording, with nothing presented and nothing reported during it. The Discussion describes the same block as letting the mind wander freely through those memories; on either reading it is one instructed state held for the block. That is hold_state. imagine_action (thinking) is not chosen because there are no cues for separate imagined acts: one instruction holds for the whole block, which its boundary assigns to hold_state. report_on_self does not fit because the memories are not reported; the ratings come in a separate questionnaire afterwards."
       },
       "rules": {},
       "motivators": {
@@ -1102,9 +1119,14 @@
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, Meditation state and trait effects",
+              "quote": "During the instructed mind-wandering they are explicitly told to let their mind freely wander through their memories and autobiographical thoughts of the past."
             }
           ],
-          "reasoning": "The memories are of the participant's own life. hed_mind_wandering is not listed: despite the block's name, the thought is directed by the instruction, not spontaneous."
+          "reasoning": "The memories are of the participant's own life. The paper describes the block both ways: the Methods and Introduction describe instructed, consistent recall of autobiographical events, and the Discussion describes letting the mind wander freely through those memories. hed_mind_wandering is not listed because in either description the content of thought is set by the instruction (one's own past), so the wandering is deliberate rather than spontaneous; a coder who weighs the Discussion more heavily could add it."
         }
       ],
       "participants": {

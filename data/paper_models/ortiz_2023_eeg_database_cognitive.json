@@ -151,7 +151,7 @@
           "what": "Motor imagery while walking up or down the ramp",
           "task_label": "Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery)",
           "catalog_task": "",
-          "note": "One up-and-down pair at each of 1, 2, 3 and 4 degrees (8 trials); duration varies with walking speed."
+          "note": "One up-and-down pair at each of 1, 2, 3 and 4 degrees (8 trials); duration varies with the speed of the exoskeleton, which depends on the participant's height and weight."
         },
         {
           "what": "Regressive count while walking up or down the ramp",
@@ -327,7 +327,7 @@
               "quote": "Consent for video and image recording was also given."
             }
           ],
-          "reasoning": "Staff stand behind the participant for safety and video was taken, but neither is part of the design of the task, so being_observed is not given."
+          "reasoning": "Staff stand behind the participant for safety, and consent for video and images was obtained, but neither is part of the design of the task, so being_observed is not given."
         },
         "task_io_device": {
           "value": [],
@@ -360,7 +360,7 @@
               "quote": "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it."
             }
           ],
-          "reasoning": "In the Experience scenario every period has a fixed length. In the Slopes scenario the period starts and ends when staff see the exoskeleton step onto and near the end of the ramp, so its length depends on the participant's walking speed; no value says that. See not_in_vocabulary."
+          "reasoning": "In the Experience scenario every period has a fixed length. In the Slopes scenario the analysed period is labelled by staff between stepping onto the ramp and nearing its end, so its length depends on the exoskeleton's speed, which varies with the participant's height and weight; no value says that. See not_in_vocabulary."
         },
         "feedback": {
           "value": [],
@@ -408,10 +408,15 @@
       "settings": [
         {
           "setting": "block_duration",
-          "value": "24 (20 analysed) in Experience; variable, the time to walk the ramp, in Slopes",
+          "value": "24 (20 analysed) in Experience; variable in Slopes: the labelled stretch of about 3 m of the 5 m ramp (Fig. 4)",
           "unit": "s",
           "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 4",
+              "quote": ""
+            },
             {
               "source": "paper",
               "where": "Methods, Experience protocol",
@@ -586,7 +591,7 @@
         },
         {
           "text": "Exoskeleton: still (relax), walking (motor imagery and count)",
-          "basis": "inferred",
+          "basis": "stated",
           "evidence": [
             {
               "source": "paper",
@@ -597,6 +602,16 @@
               "source": "paper",
               "where": "Methods, Experience protocol",
               "quote": "24 seconds of MI task, with the exoskeleton moving"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "14 seconds of another relax task, with the exoskeleton stopped."
             }
           ],
           "reasoning": "The exoskeleton state goes with the mental task, so relax versus motor imagery also contrasts standing with walking. Motor imagery versus count is the contrast in which both are walking."
@@ -752,7 +767,7 @@
         {
           "part": "facet trial_structure",
           "proposed": "event_marked_periods",
-          "description": "Each task period starts and ends when the experimenter sees an event in the participant's movement (here stepping onto and nearing the end of a ramp), so its length varies with the participant's speed. Neither fixed_time_trials nor self_paced_trials.",
+          "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant. Neither fixed_time_trials nor self_paced_trials.",
           "evidence": [
             {
               "source": "paper",
@@ -924,7 +939,7 @@
               "quote": "Consent for video and image recording was also given."
             }
           ],
-          "reasoning": "Staff stand behind the participant for safety and video was taken, but neither is part of the design of the task."
+          "reasoning": "Staff stand behind the participant for safety, and consent for video and images was obtained, but neither is part of the design of the task."
         },
         "task_io_device": {
           "value": [],
@@ -957,7 +972,7 @@
               "quote": "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it."
             }
           ],
-          "reasoning": "Fixed periods in the Experience scenario; in the Slopes scenario the period is marked by staff and varies with walking speed. See not_in_vocabulary."
+          "reasoning": "Fixed periods in the Experience scenario; in the Slopes scenario the analysed period is labelled by staff on the ramp, and its length follows the exoskeleton's speed, which varies with the participant's height and weight. See not_in_vocabulary."
         },
         "feedback": {
           "value": [],
@@ -993,10 +1008,15 @@
       "settings": [
         {
           "setting": "block_duration",
-          "value": "22 (20 analysed) in Experience; variable, the time to walk the ramp, in Slopes",
+          "value": "22 (20 analysed) in Experience; variable in Slopes: the labelled stretch of about 3 m of the 5 m ramp (Fig. 4)",
           "unit": "s",
           "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 4",
+              "quote": ""
+            },
             {
               "source": "paper",
               "where": "Methods, Experience protocol",
@@ -1214,7 +1234,7 @@
         },
         {
           "process_id": "hed_divided_attention",
-          "source": "authors",
+          "source": "coder",
           "evidence": [
             {
               "source": "paper",
@@ -1222,7 +1242,7 @@
               "quote": "the protocols were designed to collect the mental activity during gait while the subject was performing a high demanding mental task that assures them to be abstracted from the conscious walking"
             }
           ],
-          "reasoning": "The authors use the count to draw attention away from the gait under way."
+          "reasoning": "The coder's reading: the authors present the count as a distracting task that draws attention away from the gait under way, not as doing two tasks at once, and the participant has no walking job of their own. Divided attention is linked only in the sense that the count competes with the ongoing gait for attention; the authors' own framing (attention focused on the gait versus on a distractor) is closer to selective attention."
         }
       ],
       "participants": {
@@ -1250,7 +1270,7 @@
         {
           "part": "facet trial_structure",
           "proposed": "event_marked_periods",
-          "description": "Each task period starts and ends when the experimenter sees an event in the participant's movement (here stepping onto and nearing the end of a ramp), so its length varies with the participant's speed.",
+          "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant.",
           "evidence": [
             {
               "source": "paper",

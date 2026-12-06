@@ -137,7 +137,7 @@ A 6 by 6 grid of letters and digits is on the screen and the participant spells 
 
 **New variant of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual P300 oddball: the target is in 2 of 12 flashes and the player counts it, and the P300 is the measured response. It differs from the catalog's visual oddball and counting variants together: the rare event is a flash of a chosen symbol in a 6 by 6 grid, the target changes with each character of a sentence, a face is flashed to strengthen the ERP, no response is made, and in the online run the decoded character is shown. Rapid Serial Visual Presentation, whose BCI image-triage variant also has no response, was considered and set aside because its items come at one place.
 
-The model differs from the standard form on 9 answers; they are marked in the table below.
+The model differs from the standard form on 8 answers; they are marked in the table below.
 
 ### Game model
 
@@ -166,7 +166,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>** | headphones, button box (differs) | stated | Participants: "The subjects were seated comfortably in a chair with armrests at 60 (± 5) cm in front of a 21-inch LCD monitor"<br>Experimental procedure, ERP paradigm: "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."<br>The monitor is the display. There is no response device: in the online run the decoded EEG is the player's input. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | inferred | Experimental procedure, ERP paradigm: "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."<br>Experimental procedure, ERP paradigm: "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."<br>Experimental procedure, ERP paradigm: "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."<br>Flash timing, the five sequences per character and the 4.5 s before the next character are all fixed; the pace does not depend on the player. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> (nearest value)** | none (differs) | stated | Experimental procedure, ERP paradigm: "The training session was performed in the offline condition, and no feedback was provided to the subject during the EEG recording."<br>Experimental procedure, ERP paradigm: "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."<br>Online run only. After each character the character the system selected is shown, which is not a right or wrong verdict but lets the player see whether it matches the target. See not_in_vocabulary. |
-| Facet: Population | **<a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>** | young adults (differs) | stated | Participants: "Fifty-four healthy subjects (ages 24-35; 25 females) participated in the experiment." |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Participants: "Fifty-four healthy subjects (ages 24-35; 25 females) participated in the experiment." |
 
 ### Settings and material
 
@@ -352,7 +352,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - MI paradigm (dataset label imagery): 1 answers use the nearest value
 - ERP speller paradigm: 1 answers are still `assumed`
 - ERP speller paradigm: 4 answers use the nearest value
-- ERP speller paradigm: 9 differences from the standard form of hedtsk_oddball
+- ERP speller paradigm: 8 differences from the standard form of hedtsk_oddball
 - ERP speller paradigm:   rule rule_asks: 'count', catalog 'detect'
 - ERP speller paradigm:   rule stream: 'rapid_stream', catalog 'discrete_trials'
 - ERP speller paradigm:   phases: ['calibration', 'closed_loop_use'], catalog []
@@ -361,7 +361,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - ERP speller paradigm:   facet social_aspect: ['social_stimuli'], catalog []
 - ERP speller paradigm:   facet task_io_device: ['brain_computer_interface', 'computer_screen'], catalog ['button_box', 'headphones']
 - ERP speller paradigm:   facet feedback: ['trial_feedback'], catalog []
-- ERP speller paradigm:   facet population: ['adults', 'young_adults'], catalog ['young_adults']
 - SSVEP paradigm: 2 answers are still `assumed`
 - SSVEP paradigm: 2 answers use the nearest value
 - SSVEP paradigm: 1 answers have no value that fits

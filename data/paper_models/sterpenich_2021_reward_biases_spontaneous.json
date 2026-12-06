@@ -210,7 +210,7 @@
     },
     {
       "label": "visit 3: memory tests",
-      "description": "Two days after the scanning visit, after one full recovery night at home, the participant comes back at noon and is tested on memory for both games.",
+      "description": "Two days after the scanning visit, after one full recovery night at home, the participant comes back at 12.00 (the paper writes '12.00 am', most likely noon) and is tested on memory for both games.",
       "order": "not_stated",
       "evidence": [
         {
@@ -250,7 +250,7 @@
     {
       "task_label": "Face game",
       "experiment": "Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the maze game, each game block followed by 90 s of rest.",
-      "summary": "The participant tries to find a target face among 18 hidden faces, like the game Guess Who. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, and only if the maze game has not already been won.",
+      "summary": "The participant tries to identify a target face from clues, like the game Guess Who, exploring 18 hidden faces. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, which is the presenter's own face rather than one of the 18, and only if the maze game has not already been won.",
       "game_type": {
         "value": "solve_problem",
         "basis": "inferred",
@@ -684,7 +684,7 @@
       ],
       "manipulations": [
         {
-          "text": "Outcome of the game: won (the target face found in the last blocks), not won (made unsolvable once the maze game was won); set by the rigging, so that each participant wins one of the two games",
+          "text": "Outcome of the game: won (the target face found in the last blocks), not won (made unsolvable once the maze game was won); set by the rigging, so that a participant can win at most one of the two games (2 of 26 won neither and were excluded)",
           "basis": "stated",
           "evidence": [
             {
@@ -918,7 +918,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2."
+      "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods."
     },
     {
       "task_label": "Maze game",
@@ -1304,6 +1304,11 @@
             },
             {
               "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "Mirroring the structure of the face game, the exit was only accessible at the very end of the maze game."
+            },
+            {
+              "source": "paper",
               "where": "Methods, Maze game",
               "quote": "Whenever participants would first win the face game on the last blocks, the exit of the maze was blocked."
             }
@@ -1313,7 +1318,7 @@
       ],
       "manipulations": [
         {
-          "text": "Outcome of the game: won (exit reached in the last blocks), not won (exit blocked once the face game was won); set by the rigging",
+          "text": "Outcome of the game: won (exit reached in the last blocks), not won (exit blocked once the face game was won); set by the rigging, so that a participant can win at most one of the two games (2 of 26 won neither and were excluded)",
           "basis": "stated",
           "evidence": [
             {
@@ -1963,7 +1968,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_source_memory",
         "hedvar_id": "",
-        "note": "Closest to the variant hedvar_source_memory__spatial_source_monitoring (report where each item was studied), but the study was a game played two days earlier with no instruction to learn the places, the interval holds sleep, and placement is reconstructed on a grid with partial credit."
+        "note": "Closest to the variant hedvar_source_memory__spatial_source_monitoring (report where each item was studied), but the study was a game played two days earlier, with no stated instruction to learn the places, the interval holds sleep, and placement is reconstructed on a grid with partial credit."
       },
       "processes": [
         {
@@ -2088,7 +2093,7 @@
           "value": [
             "instructions_only"
           ],
-          "basis": "stated",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -2097,7 +2102,7 @@
               "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
             }
           ],
-          "reasoning": "Asked to be as fast as possible; no reward mentioned."
+          "reasoning": "Asked to be as fast as possible; the paper mentions no reward or loss for this test, so that nothing is at stake is taken from its silence."
         },
         "sign": {
           "value": "",
@@ -2192,7 +2197,7 @@
           "value": [
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {

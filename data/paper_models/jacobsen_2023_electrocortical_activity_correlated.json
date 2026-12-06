@@ -70,7 +70,7 @@
   "sessions": [
     {
       "label": "split-belt walking session",
-      "description": "One visit: EEG, neck EMG and motion capture markers are put on, then the participant walks 40 minutes on the split-belt treadmill: 15 minutes with the belts tied at three speeds, 15 minutes with the belts split 2:1, and 10 minutes with the belts tied again.",
+      "description": "The walking session: EEG, neck EMG and motion capture markers are put on, then the participant walks 40 minutes on the split-belt treadmill: 15 minutes with the belts tied at three speeds, 15 minutes with the belts split 2:1, and 10 minutes with the belts tied again.",
       "order": "fixed",
       "evidence": [
         {
@@ -89,7 +89,7 @@
           "quote": "All datasets were trimmed to remove any data recorded before and after the experiment and during breaks."
         }
       ],
-      "reasoning": "The paper gives one order for all participants: the three tied speeds in the order slow, fast, medium, then the split, then tied again; the design depends on this order, so it is fixed. Breaks are mentioned only in the EEG analysis; where they fall and how long they last is not stated, so they are not placed as parts. The structural MRI used for the head models is not placed either, because the paper does not say when it was taken.",
+      "reasoning": "The paper gives one order for all participants: the three tied speeds in the order slow, fast, medium, then the split, then tied again; the design depends on this order, so it is fixed. Breaks are mentioned only in the EEG analysis; where they fall and how long they last is not stated, so they are not placed as parts. The structural MRI used for the head models is not placed either, because the paper does not say when it was taken. The paper does not say how many visits there were.",
       "parts": [
         {
           "what": "setup and artefact demonstration",
@@ -156,7 +156,7 @@
             "quote": "The split-belt initially destabilized participants, but over time participants regained stability and restored step-length symmetry"
           }
         ],
-        "reasoning": "The participant walks without a break for 40 minutes and must keep walking upright on the moving belts as their speeds change; what the legs do next comes from how things stand now, and the measure is how the gait reacts to the change of the belts and recovers. That is Keep control with the participant's own gait as the controlled thing, which the definition names. Make a movement was weighed: the gait pattern is measured and it is relearned, but the participant is given no movement pattern to carry out or learn, only to walk naturally, and the change in gait is the reaction to a changed walking surface, which is what the boundary of Keep control assigns to it. Respond under a rule does not apply: there are no discrete stimuli with responses. The three belt conditions are not separate tasks: the instruction, the action and the measure stay the same throughout, and only the belt speeds change, so they are modeled as settings that change in a fixed order within one task."
+        "reasoning": "The participant walks for 40 minutes (with breaks whose place and length the paper does not give) and must keep walking upright on the moving belts as their speeds change; what the legs do next comes from how things stand now, and the measure is how the gait reacts to the change of the belts and recovers. That is Keep control with the participant's own gait as the controlled thing, which the definition names. Make a movement was weighed: the gait pattern is measured and it is relearned, but the participant is given no movement pattern to carry out or learn, only to walk naturally, and the change in gait is the reaction to a changed walking surface, which is what the boundary of Keep control assigns to it. Respond under a rule does not apply: there are no discrete stimuli with responses. The three belt conditions are not separate tasks: the instruction, the action and the measure stay the same throughout, and only the belt speeds change, so they are modeled as settings that change in a fixed order within one task."
       },
       "rules": {
         "controlled_thing": {
@@ -378,9 +378,14 @@
           "value": [
             "young_adults"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "we recorded high-density EEG from healthy, young adults during split-belt treadmill walking."
+            },
             {
               "source": "paper",
               "where": "Results, Participant demographics",
@@ -390,20 +395,15 @@
               "source": "paper",
               "where": "Table 1",
               "quote": ""
-            },
-            {
-              "source": "dataset_participants",
-              "where": "participants.tsv, Age column",
-              "quote": ""
             }
           ],
-          "reasoning": "The participants are healthy young adults: the mean age is 22.8 years, Table 1 groups them in the bands 18-20, 21-25 and 26-30 years, and participants.tsv gives ages from 19 to 29. The task was not adapted for them; the paper's own words for the group are healthy, young participants."
+          "reasoning": "The participants are healthy young adults: the mean age is 22.8 years and Table 1 groups them in the bands 18-20, 21-25 and 26-30 years. The task was not adapted for them; the paper's own words for the group are healthy, young participants."
         }
       },
       "settings": [
         {
           "setting": "session_duration",
-          "value": "40 min of walking: 15 pre-adaptation, 15 adaptation, 10 post-adaptation",
+          "value": "40 min of walking planned: 15 pre-adaptation, 15 adaptation, 10 post-adaptation (session length not stated; EEG retained after removing breaks averaged 50 min per person)",
           "unit": "min",
           "basis": "stated",
           "evidence": [
@@ -411,9 +411,14 @@
               "source": "paper",
               "where": "Methods, Experiment design",
               "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG analysis",
+              "quote": "We applied adaptive mixture independent component analysis to decompose the pre-processed EEG data, which amounted to an average of 50 min/person"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper gives the planned walking time; the whole session also held setup and breaks, and its length is not stated."
         },
         {
           "setting": "block_duration",
@@ -703,7 +708,8 @@
         "Neck EMG (8 electrodes: left and right sternocleidomastoid, splenius capitis, trapezius; 512 Hz)",
         "Motion capture (Rizzoli lower body marker set of 26 markers plus 4 rigid bodies, 100 Hz)",
         "Treadmill force plates under each belt (1000 Hz)",
-        "Structural MRI (T1) for individual head models"
+        "Structural MRI (T1) for individual head models",
+        "3D head scan of electrode locations (Eva scanner or Structure sensor, varying by participant)"
       ],
       "not_in_vocabulary": [
         {

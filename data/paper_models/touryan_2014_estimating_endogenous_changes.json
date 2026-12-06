@@ -366,8 +366,7 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
-            "interleaved_trials"
+            "continuous_recording"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -388,7 +387,7 @@
               "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
             }
           ],
-          "reasoning": "One unbroken 15-minute drive with the vehicle state logged throughout. Left and right perturbations are mixed at random within the drive."
+          "reasoning": "One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
         },
         "feedback": {
           "value": [],
@@ -852,7 +851,7 @@
             "nonvocal_sounds"
           ],
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -870,7 +869,7 @@
               "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
             }
           ],
-          "reasoning": "A rendered highway (scenes); the digital speedometer and the speed-limit numbers (digits); rumble-strip noise (nonvocal_sounds), inferred from the calibration task."
+          "reasoning": "A rendered highway (scenes); the digital speedometer and the speed-limit numbers, multi-digit numerals for which digits (single digits 0 to 9) is only the nearest value (see not_in_vocabulary); rumble-strip noise (nonvocal_sounds), inferred from the calibration task."
         },
         "emotional_aspect": {
           "value": [],
@@ -891,7 +890,7 @@
             "pedal",
             "computer_screen"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "nearest",
           "evidence": [
             {
@@ -910,12 +909,11 @@
               "quote": "that utilized steering wheel and foot pedal controls"
             }
           ],
-          "reasoning": "Accelerator and brake pedals and a screen are stated; the steering wheel is not in the vocabulary (see not_in_vocabulary). The kind of screen is not stated."
+          "reasoning": "Accelerator and brake pedals are stated; the paper says only 'the screen', so computer_screen is inferred. The steering wheel is not in the vocabulary (see not_in_vocabulary). The kind of screen is not stated."
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
-            "interleaved_trials"
+            "continuous_recording"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -936,7 +934,7 @@
               "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
             }
           ],
-          "reasoning": "Each 10-minute block is an unbroken drive with the vehicle state logged throughout; left and right perturbations and the two speed limits are mixed within it. The blocks do not hold different conditions, so blocked_trials is not given."
+          "reasoning": "Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
         },
         "feedback": {
           "value": [],
@@ -990,7 +988,7 @@
         {
           "setting": "block_duration",
           "value": "10",
-          "unit": "min per block, 6 blocks, breaks of about 1 min",
+          "unit": "min per block, 6 blocks, about 60 min of driving in all, breaks of about 1 min",
           "basis": "stated",
           "evidence": [
             {
@@ -1000,20 +998,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "session_duration",
-          "value": "60",
-          "unit": "min of driving in 6 blocks",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
-            }
-          ],
-          "reasoning": "Six blocks of 10 minutes; the paper does not give the total."
         },
         {
           "setting": "vehicle_speed",
@@ -1277,7 +1261,7 @@
       ],
       "participants": {
         "n": 25,
-        "description": "The same 25 participants as the calibration task (general population, aged 21 to 57, ten males). All 25 are included in the analysis."
+        "description": "The same 25 participants as the calibration task (general population, aged 21 to 57, ten males). All 25 are included in the analysis; participant S25 has 5 driving blocks (the last was lost to a data acquisition malfunction, Fig. 8 caption)."
       },
       "recording": [
         "EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz; analysed as a 32-channel montage of neighbourhood averages)",
@@ -1338,6 +1322,19 @@
               "source": "paper",
               "where": "Methods, Calibration",
               "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet stimulus_type",
+          "proposed": "numbers",
+          "description": "Multi-digit numerals, such as a digital speedometer readout or the values on speed-limit signs. `digits` ('Single digits 0 to 9') is the nearest value.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
             }
           ],
           "reasoning": ""
@@ -1881,37 +1878,62 @@
       ],
       "measurements": [
         {
-          "text": "Accuracy (hit rate), normalized for each target image and for target probability",
+          "text": "Accuracy (hit rate), normalized for the perceptual difficulty of each target image (per Methods; Results also says for target probability)",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Behavioral measures",
               "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Specifically, average accuracy, RT, and duration were calculated for each target image across all participants (grand average)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral measures",
+              "quote": "To accomplish this we normalized the behavior (accuracy, RT, and duration) for perceptual difficulty and target probability."
+            }
+          ],
+          "reasoning": "The Methods adjust only RT and duration for target probability; the Results sentence says all three measures were normalized for both. The paper is inconsistent."
+        },
+        {
+          "text": "Response time from target onset, normalized for perceptual difficulty and adjusted for target probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
             }
           ],
           "reasoning": ""
         },
         {
-          "text": "Response time from target onset",
+          "text": "Button press duration, normalized for perceptual difficulty and adjusted for target probability",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Behavioral measures",
               "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "text": "Button press duration",
-          "basis": "stated",
-          "evidence": [
+            },
             {
               "source": "paper",
               "where": "Methods, Behavioral measures",
-              "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
             }
           ],
           "reasoning": ""
@@ -2014,7 +2036,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated: the response device (only 'a button'), any feedback, any emphasis on speed or accuracy (the Discussion mentions a speed-accuracy tradeoff), the number of images per block, whether the 'blink' screen is counted as part of the 10 s, and how many target images each class had. The behaviour was normalized for perceptual difficulty of each target image and for target probability before the analyses. This task is not in datasets on004118 or on004120; the on004120 README names a Guard Duty task as the task counterbalanced with driving (README.md:58-59), which differs from the paper."
+      "notes": "Not stated: the response device (only 'a button'), any feedback, any emphasis on speed or accuracy (the Discussion mentions a speed-accuracy tradeoff), the number of images per block, whether the 'blink' screen is counted as part of the 10 s, and how many target images each class had. Before the analyses, accuracy, RT and duration were normalized for the perceptual difficulty of each target image, and RT and duration were adjusted for target probability (per Methods; the Results say all three were normalized for both). This task is not in datasets on004118 or on004120; the on004120 README names a Guard Duty task as the task counterbalanced with driving (README.md:58-59), which differs from the paper."
     }
   ]
 }

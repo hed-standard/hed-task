@@ -129,7 +129,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new task, compared with the variant "Probabilistic Discounting"; 6 differences (draft model)
+- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new task, compared with the variant "Probabilistic Discounting"; 5 differences (draft model)
 
 ## Cognitive processes
 

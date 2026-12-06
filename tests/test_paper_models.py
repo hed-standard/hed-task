@@ -70,6 +70,16 @@ class TestTemplate(PaperModelTestCase):
         problems, _notes = self.check(model)
         self.assertEqual(problems, [])
 
+    def test_population_is_not_compared_with_the_catalog(self):
+        model = _filled_entry(self.vocab)
+        entry = model["tasks"][0]
+        entry["task_facets"]["population"]["value"] = ["older_adults", "patients"]
+        self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
+        entry["task_facets"]["feedback"]["value"] = ["block_feedback"]
+        differences = paper_models.catalog_differences(self.vocab, entry)
+        self.assertEqual(len(differences), 1)
+        self.assertIn("facet feedback", differences[0])
+
 
 class TestChecker(PaperModelTestCase):
     """What the checker accepts and rejects."""

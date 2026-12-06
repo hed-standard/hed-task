@@ -145,7 +145,7 @@
           "what": "eye-tracker calibration and practice round of 3 to 5 sentences",
           "task_label": "",
           "catalog_task": "",
-          "note": "Before the second half of Task 1."
+          "note": "Before the second half of Task 1. Not stated whether the practice round was repeated for the second half; calibration before it is assumed."
         },
         {
           "what": "second half of Task 1, sentiment reading",
@@ -1008,7 +1008,12 @@
             {
               "source": "paper",
               "where": "Methods, Materials",
-              "quote": "reading tasks and 407 in the task-specific task (see Table 3). Note that 48 sentences are duplicates and appear in both tasks."
+              "quote": "Of these sentences, 300 were used in the normal ... reading tasks and 407 in the task-specific task"
+            },
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": ""
             }
           ],
           "reasoning": ""
@@ -1295,7 +1300,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated: how the 68 questioned sentences were chosen, the number of answer options for every question (both examples have three), feedback, payment. The Materials section says 650 sentences were selected for normal reading, but Table 3 and the task text give 300 for Task 2. 48 sentences appear in both Task 2 and Task 3."
+      "notes": "Not stated: how the 68 questioned sentences were chosen, the number of answer options for every question (both examples have three), feedback, payment. The Materials section says 650 sentences were selected for normal reading and that 300 were used; Table 3 also gives 300 for Task 2, and the Task 2 section gives only the 68 questioned sentences. 48 sentences appear in both Task 2 and Task 3."
     },
     {
       "task_label": "Task 3: Task-specific reading (Wikipedia) (dataset label tsr)",
@@ -1418,7 +1423,7 @@
               "quote": "While reading the following sentences please watch out for the relation between a person or their work and the award they/it received or were nominated for."
             }
           ],
-          "reasoning": "The relation to detect changes from one block to the next, nine relation types in all, and a definition screen at the start of each block says which applies. The value is meant for a rule that changes on a cue within a run; here it changes only between blocks, so it is the nearest value. See not_in_vocabulary."
+          "reasoning": "The relation to detect changes from one block to the next, nine relation types in all, and a definition screen at the start of each block says which applies. The definition of switches_on_cue (the rule changes and a cue says which rule applies) does not limit it to changes within a run, so the value can be read as exact. It is kept as nearest because here the rule changes only between blocks, announced by a block-opening instruction screen rather than a cue among the trials; whether that deserves its own value is proposed under not_in_vocabulary as a refinement, not as a missing value."
         },
         "stream": {
           "value": "discrete_trials",
@@ -1768,7 +1773,7 @@
         },
         {
           "text": "The participant presses 1 for yes or 2 for no, which moves on to the next sentence.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1779,9 +1784,14 @@
               "source": "paper",
               "where": "Methods, Stimuli & Experimental Design",
               "quote": "In all three tasks the subjects used a control pad to switch to the next sentence and to answer the control questions, which allowed for natural reading."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+              "quote": "Please read the following sentences. After you read each sentence, answer the question below. Press 6 when you are ready."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The question is shown with every sentence and the Task 3 instructions give no separate continue key, unlike the press 1 to continue of Tasks 1 and 2, so the answer most likely advances the display; the paper does not say so."
         },
         {
           "text": "The eye tracker is re-calibrated every 40 sentences.",
@@ -1974,8 +1984,14 @@
         {
           "process_id": "hed_sentence_comprehension",
           "source": "coder",
-          "evidence": [],
-          "reasoning": ""
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli & Experimental Design",
+              "quote": "Thus, the task-specific reading lead to shorter passes because the goal was merely to recognize a relation in the text, but not necessarily to process the whole meaning of the sentences."
+            }
+          ],
+          "reasoning": "Judging whether a relation holds between two entities requires parsing at least the clause that holds them, though the authors note the whole meaning of the sentence need not be processed."
         }
       ],
       "participants": {
@@ -1990,7 +2006,7 @@
         {
           "part": "rule rule_stability",
           "proposed": "changes_between_blocks",
-          "description": "The rule, here which relation to detect, is fixed within a block and changes from block to block, announced by an instruction screen at the start of each block. switches_on_cue is meant for a rule that changes on a cue within a run.",
+          "description": "The rule, here which relation to detect, is fixed within a block and changes from block to block, announced by an instruction screen at the start of each block. A proposed refinement of switches_on_cue, whose definition does not say whether the cue comes within a run or between blocks.",
           "evidence": [
             {
               "source": "paper",

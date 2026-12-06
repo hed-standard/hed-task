@@ -103,7 +103,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Meditation block (MED): the variant "Practitioner's Own Practice"; 0 differences (draft model)
-- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 7 differences (draft model)
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 6 differences (draft model)
 
 ## Cognitive processes
 

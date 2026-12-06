@@ -98,7 +98,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 1 difference (draft model)
-- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 3 differences (draft model)
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 2 differences (draft model)
 
 ## Cognitive processes
 

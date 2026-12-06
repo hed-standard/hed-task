@@ -112,7 +112,7 @@
   "tasks": [
     {
       "task_label": "RSVP of object images with target detection (dataset labels train and test)",
-      "experiment": "The only task of the study, run in four sessions per participant; test runs and training runs differ only in which images are shown and how often they repeat.",
+      "experiment": "The only task of the study, run in four sessions per participant; test runs and training runs differ in which images are shown, how often they repeat, and the number of sequences per run (51 or 56); the 4 test runs come first in every session.",
       "summary": "While keeping their eyes on a bull's eye in the middle of the screen, the participant watches streams of 20 photographs of objects on natural backgrounds, five per second. After each stream they blink and then press a key to say whether a picture of the Toy Story character Buzz Lightyear was in it.",
       "game_type": {
         "value": "experience_passively",
@@ -269,7 +269,6 @@
         },
         "task_io_device": {
           "value": [
-            "keyboard",
             "computer_screen"
           ],
           "basis": "inferred",
@@ -286,7 +285,7 @@
               "quote": "A central bull’s eye fixation target (Thaler et al., 2013) was present on the screen throughout the entire experiment"
             }
           ],
-          "reasoning": "The paper says a keypress but does not name the device; keyboard is taken from that word (the dataset README speaks of a button). The screen is named."
+          "reasoning": "The screen is named, and Psychtoolbox ran the presentation. The paper says the answer is given by a keypress but does not name the device, which could be a keyboard, a response box or a keypad (the dataset README speaks of a button), so no response device is coded; see notes."
         },
         "trial_structure": {
           "value": [
@@ -412,7 +411,7 @@
           "reasoning": "One image every 200 ms is five per second; the dataset README states 5 Hz."
         },
         {
-          "setting": "sequence_length",
+          "setting": "list_length",
           "value": "20",
           "unit": "images per sequence",
           "basis": "stated",
@@ -423,7 +422,7 @@
               "quote": "The paradigm consisted of rapid serial sequences of 20 images."
             }
           ],
-          "reasoning": "Not a setting of the vocabulary; see not_in_vocabulary."
+          "reasoning": ""
         },
         {
           "setting": "response_deadline",
@@ -765,21 +764,7 @@
       "recording": [
         "EEG (64 channels, 1000 Hz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting sequence_length",
-          "proposed": "sequence_length",
-          "description": "Number of items in one stream or sequence of a rapid presentation, as against list_length, which is for a studied list.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "The paradigm consisted of rapid serial sequences of 20 images."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: the wording of the instructions, whether the keypress after a stream is made on every stream (two keys, yes or no) or only when a target was seen, the response device, how many target images a target sequence holds and where in the stream, what is on the screen in the 100 ms between images, whether a keypress ends the 2-s window, practice, breaks between runs, and feedback. The supplement (figures only, by its citations) was not read. Dataset files that differ from the paper: README.md lines 14-16 give 5 training runs of about 3,360 trials and 1 test run of about 4,080 trials per session, where the paper has 15 training runs of 1120 image trials and 4 test runs of 1020 (the totals agree, so the dataset probably joins the runs); README.md line 15 says the training runs of a session cover about 16,540 unique images, where the paper shows half of them (8270) per session; README.md line 19 gives about 32,540 training trials per subject, where the paper has 16,540 x 4 = 66,160 kept (67,200 shown); README.md line 28 gives an online band-pass of 0.01-100 Hz, where the paper has 0.1-100 Hz; README.md line 36 describes rest with a fixation cross, where the paper has a bull's eye on a gray background; README.md line 58 describes a target as a random catch trial on which the subject must press a button, where the paper has a keypress report after every stream of whether the target appeared. .nemar/metadata.json line 6 repeats the run counts and the 0.01-100 Hz band-pass of the README. participants.tsv agrees with the paper (mean 28.5, 8 F and 2 M)."
     }
   ]

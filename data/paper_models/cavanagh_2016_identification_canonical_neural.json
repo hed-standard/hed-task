@@ -676,7 +676,7 @@
       "game_type": {
         "value": "choose_for_payoff",
         "basis": "inferred",
-        "fit": "exact",
+        "fit": "nearest",
         "evidence": [
           {
             "source": "paper",
@@ -684,7 +684,7 @@
             "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
           }
         ],
-        "reasoning": "The participant picks one of two options and sees what it pays; no option is correct by instruction."
+        "reasoning": "The participant picks one of two options and sees what it pays; no option is correct by instruction. But both doors draw from one random sequence, so the options do not differ in what they pay, which the boundary of choose_for_payoff requires; it is the nearest game type. See not_in_vocabulary."
       },
       "rules": {
         "contingency_cue": {
@@ -804,7 +804,7 @@
           "value": [
             "points"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -1254,6 +1254,19 @@
         "VEOG and HEOG"
       ],
       "not_in_vocabulary": [
+        {
+          "part": "game_type",
+          "proposed": "choose_among_equal_options",
+          "description": "Choose among options that pay the same, drawn from one random sequence whatever is chosen, used to deliver win and loss feedback rather than to study a decision (doors or card guessing tasks). choose_for_payoff requires options that differ in what they pay. See also the rule option_set row two_equivalent_options.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Exemplar tasks",
+              "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
+            }
+          ],
+          "reasoning": ""
+        },
         {
           "part": "rule option_set",
           "proposed": "two_equivalent_options",
@@ -1724,18 +1737,6 @@
             }
           ],
           "reasoning": "The events are what the player brings about, not conditions set by the experimenter; each is compared with random null epochs from the same play."
-        },
-        {
-          "text": "Enemy type: drone, interceptor, patroller",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Drones were most probable and flew a straight trajectory. Interceptors followed the Starfighter trying to cause a crash. Patrollers navigated a sin wave (with varied frequencies and amplitudes)."
-            }
-          ],
-          "reasoning": "Part of the game design; the paper does not analyze enemy types separately."
         }
       ],
       "measurements": [
@@ -1788,6 +1789,28 @@
               "source": "paper",
               "where": "Results, Performance",
               "quote": "number of rounds (after the health bar hit zero) was 5, with a minimum of 1 and a maximum of 13."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Performance",
+              "quote": "BAS Drive, a measure of intrinsic motivation, correlated with improved missile accuracy (rho = .53, p = .04) as well as a lower number of game rounds (rho = −.58, p = .02)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Missile accuracy, related to BAS Drive",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Performance",
+              "quote": "Missile accuracy was closely related to better overall performance, as defined by a shorter missile to target latency (rho = −.74, p = .001), a lower number of game rounds (fewer deaths: rho = −.46, p = .06), and a larger kills-to-crashes ratio (rho = .52, p = .04)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Performance",
+              "quote": "BAS Drive, a measure of intrinsic motivation, correlated with improved missile accuracy (rho = .53, p = .04) as well as a lower number of game rounds (rho = −.58, p = .02)."
             }
           ],
           "reasoning": ""
@@ -1945,7 +1968,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Continuous play does not fit the vocabulary in several places: no game type covers it (respond_to_rule is nearest), and the rules response_demand, rule_asks and target_rate, the motivators drive and what, and the facets stimulus_type and feedback all assume trials or outside rewards; each is named under not_in_vocabulary. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
+      "notes": "Continuous play does not fit the vocabulary in three places: the motivators drive and what, and the facet stimulus_type; each is named under not_in_vocabulary. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
     }
   ]
 }

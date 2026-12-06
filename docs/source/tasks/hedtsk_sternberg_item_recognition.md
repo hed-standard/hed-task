@@ -107,7 +107,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 7 differences (draft model)
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued item-presence memory task (online): new variant; 4 differences (draft model)
+- [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 6 differences (draft model)
 
 ## Cognitive processes
 

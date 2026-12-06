@@ -109,7 +109,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 6 differences (draft model)
+- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

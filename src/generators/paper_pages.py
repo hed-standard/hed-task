@@ -38,7 +38,7 @@ from generators.utils import (
     vocab_link,
     write_page,
 )
-from paper_models import Vocabulary, catalog_differences, check_file
+from paper_models import NOT_COMPARED_FACETS, Vocabulary, catalog_differences, check_file
 
 _VOCAB = "../tasks/"  # from papers/ to the directory of tasks/vocabulary.md
 _RELATIONS = {
@@ -535,12 +535,13 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
         if not _as_list(answer["value"]) and not theirs and answer["fit"] != "none":
             continue
         ours = _links(answer["value"], lambda v, f=facet: vocab_anchor("facet", f, v))
+        compared = form is not None and facet not in NOT_COMPARED_FACETS
         add(
             f"Facet: {facet_label(facet)}",
             ours,
-            _plain(theirs),
+            _plain(theirs) + (" (not compared)" if form is not None and not compared else ""),
             answer,
-            form is not None and set(theirs) != set(_as_list(answer["value"])),
+            compared and set(theirs) != set(_as_list(answer["value"])),
         )
 
     headers = ["Part", "This study"] + (["Catalog form"] if form is not None else []) + ["Basis", "Evidence"]

@@ -468,6 +468,18 @@
       ],
       "procedure": [
         {
+          "text": "The rules of the game (Rock beats Scissors, Scissors beat Paper, Paper beats Rock) are shown to the participants with pictures of the hand shapes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The rules of the game as shown to the participants. Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. The three options are displayed as a cartoon of the hand shapes associated with the game."
+            }
+          ],
+          "reasoning": "The caption says the rules panel is what the participants were shown; when and for how long it was shown is not stated."
+        },
+        {
           "text": "A fixation cross and the prompt \"Make a decision\" are shown for 2 s; the player decides which move to make.",
           "basis": "stated",
           "evidence": [
@@ -652,7 +664,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is Rock-Paper-Scissors or another zero-sum competitive game. The nearest is hedtsk_prisoners_dilemma (interact_with_agent, simultaneous moves; its variant hedvar_prisoners_dilemma__iterated_pd_repeated_games has the same partner over many rounds with trial feedback), but its inclusion test requires a cooperate-or-defect choice under a payoff matrix in which mutual cooperation beats mutual defection, and it is played for money. Here there are three moves in a cycle, one player's win is the other's loss, nothing can be gained by cooperating, and nothing is paid. The other interact_with_agent tasks (dictator, ultimatum, trust games, false belief) divide or transfer an amount. Proposed new task: Rock-Paper-Scissors (repeated zero-sum competitive game)."
+        "note": "No catalog task is Rock-Paper-Scissors or another zero-sum competitive game. The nearest is hedtsk_prisoners_dilemma (interact_with_agent, simultaneous moves; its variant hedvar_prisoners_dilemma__iterated_pd_repeated_games has the same partner over many rounds with trial feedback), but its inclusion test requires a cooperate-or-defect choice under a payoff matrix in which mutual cooperation beats mutual defection, and its payoffs are money (paid or hypothetical). Here there are three moves in a cycle, one player's win is the other's loss, nothing can be gained by cooperating, and nothing is paid. The other interact_with_agent tasks (dictator, ultimatum, trust games, false belief) divide or transfer an amount. Proposed new task: Rock-Paper-Scissors (repeated zero-sum competitive game)."
       },
       "processes": [
         {
@@ -701,7 +713,7 @@
               "quote": "In this study, we investigated how the brain encodes self-other decision-related information during the competitive Rock–Paper–Scissors game."
             }
           ],
-          "reasoning": "The authors decode self-related and other-related information separately; whether this is the catalog's self-other distinction process is the coder's reading."
+          "reasoning": "The authors frame the study as the encoding of self-other information and decode self-related and other-related information separately."
         },
         {
           "process_id": "hed_perspective_taking",
@@ -757,7 +769,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: the instructions beyond the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read."
+      "notes": "Not stated in the paper: the instructions beyond the rules display and the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read."
     }
   ]
 }

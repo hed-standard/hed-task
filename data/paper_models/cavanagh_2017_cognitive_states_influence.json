@@ -123,7 +123,7 @@
           "what": "cost of conflict task (practice, then four train-test blocks)",
           "task_label": "Cost of conflict task",
           "catalog_task": "",
-          "note": "About 38 min. Position relative to the other task not stated."
+          "note": "About 38 min. Position relative to the other task not stated. Practice is stated, but not in which visit."
         },
         {
           "what": "value of volition task (three to five training blocks, then a test phase)",
@@ -187,7 +187,7 @@
           "what": "cost of conflict task (four train-test blocks)",
           "task_label": "Cost of conflict task",
           "catalog_task": "",
-          "note": "Same response deadline as in the ON visit. Position relative to the other task not stated."
+          "note": "Same response deadline as in the ON visit. Position relative to the other task not stated. Practice is stated, but not in which visit."
         },
         {
           "what": "value of volition task (three to five training blocks, then a test phase)",
@@ -240,7 +240,7 @@
           "what": "cost of conflict task",
           "task_label": "Cost of conflict task",
           "catalog_task": "",
-          "note": "One control used the doubled response deadline."
+          "note": "One control used the doubled response deadline, set after practice."
         },
         {
           "what": "value of volition task",
@@ -529,7 +529,7 @@
           "acquisition",
           "transfer"
         ],
-        "basis": "stated",
+        "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
@@ -616,7 +616,7 @@
             "handheld_controller",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -640,7 +640,7 @@
               "quote": "Each stimulus was presented to the left or right side of the screen."
             }
           ],
-          "reasoning": "The responses are the left and right trigger buttons of a Logitech gamepad; the screen is inferred from the stimuli shown on the left or right of the screen."
+          "reasoning": "The responses are the left and right trigger buttons of a Logitech gamepad; the stimuli are shown on the left or right of the screen."
         },
         "trial_structure": {
           "value": [
@@ -878,23 +878,6 @@
       ],
       "procedure": [
         {
-          "text": "The participant practices the color rule; a participant who is too slow at the 750 ms deadline gets 1500 ms for the rest of the task (and in both visits).",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "We anticipated that the 750 msec response deadline may be too fast for some patients, so following practice we allowed it to double (1500 msec) if needed."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "There were four Parkinson's and one control participant who used the doubled RT deadline; Parkinson's patients all had the same RT deadline for their ON and OFF sessions."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "text": "The participant is told to press left for yellow and right for blue, and that some shapes will be rewarding more often than others and should be learned.",
           "basis": "stated",
           "evidence": [
@@ -907,6 +890,23 @@
               "source": "paper",
               "where": "Materials and methods, 2.2 Cost of conflict task",
               "quote": "Although these points were not relevant for learning the Simon rule contingencies (which again were instructed), participants were informed that some stimuli would be more often rewarding than others and that they should learn which ones were better so they could identify them after the training block (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After practice (its content not stated), a participant too slow for the 750 ms deadline gets 1500 ms for the rest of the task, in both visits.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "We anticipated that the 750 msec response deadline may be too fast for some patients, so following practice we allowed it to double (1500 msec) if needed."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were four Parkinson's and one control participant who used the doubled RT deadline; Parkinson's patients all had the same RT deadline for their ON and OFF sessions."
             }
           ],
           "reasoning": ""
@@ -1396,16 +1396,21 @@
         },
         "outcome_knowledge": {
           "value": "experienced",
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Materials and methods, 2.3 Value of volition task",
               "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed between three and five training blocks depending on accuracy"
             }
           ],
-          "reasoning": "The probabilities are learned from the feedback."
+          "reasoning": "The paper does not say whether the participants were told the probabilities; that they are learned from the feedback follows from the training phase, the accuracy criterion for moving on, and the trial feedback."
         },
         "tradeoff": {
           "value": "probability_learning",
@@ -1496,7 +1501,7 @@
           "acquisition",
           "transfer"
         ],
-        "basis": "stated",
+        "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
@@ -1579,7 +1584,7 @@
             "handheld_controller",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -1598,7 +1603,7 @@
               "quote": "Following a valid button press, the unselected stimulus disappeared from the screen while feedback was presented centrally for 1250 msec."
             }
           ],
-          "reasoning": "The choices are made with the left and right trigger buttons of a Logitech gamepad; the screen is inferred."
+          "reasoning": "The choices are made with the left and right trigger buttons of a Logitech gamepad; the stimuli and the feedback are shown on the screen."
         },
         "trial_structure": {
           "value": [
@@ -1634,7 +1639,7 @@
               "quote": "Participants completed an equal number of free-choice (fc) trials and no-choice (nc) trials."
             }
           ],
-          "reasoning": "Each trial has fixed timing (1000 ms interval, 500 ms instruction, 800-1000 ms crosshair, up to 4000 ms for the choice). An instruction screen before each trial says Choose or Match, so the two kinds of trial are taken to be mixed within a block; the paper does not say so outright."
+          "reasoning": "Each trial starts on a fixed schedule (1000 ms interval, 500 ms instruction, 800-1000 ms jittered crosshair); the pair stays up to 4000 ms but ends at the choice, and feedback then lasts 1250 ms, so trial length depends somewhat on the response time. The trials run on the program's schedule rather than at the participant's pace. An instruction screen before each trial says Choose or Match, so the two kinds of trial are taken to be mixed within a block; the paper does not say so outright."
         },
         "feedback": {
           "value": [

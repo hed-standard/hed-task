@@ -117,7 +117,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 11 differences (draft model)
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 10 differences (draft model)
 
 ## Cognitive processes
 

@@ -262,10 +262,15 @@
             {
               "source": "paper",
               "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The emotion-evoking video clips were selected from various databases"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
               "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
             }
           ],
-          "reasoning": "The clips were chosen for their emotional content (emotional_stimuli) to bring on a target emotion (emotion_induction). The report after each clip is about the emotions the participant felt, so the job is about the emotion (explicit_emotion_task), as in the catalog's picture-viewing task with ratings."
+          "reasoning": "Two of the three values are stated and one is inferred. The paper says outright that the clips were chosen for their emotional content (emotional_stimuli) and used to bring on a target emotion (emotion_induction). The report after each clip is about the emotions the participant felt, so the job is about the emotion (explicit_emotion_task), as in the catalog's picture-viewing task with ratings."
         },
         "social_aspect": {
           "value": [],
@@ -348,7 +353,7 @@
               "quote": "A total of 123 subjects (75 females, mean age = 23.2 years, ranging from 17 to 38 years; all native Chinese) were recruited for the experiment."
             }
           ],
-          "reasoning": "The facet records the version of the task, not the ages tested. The sample (17 to 38, mean 23.2) is mostly young adults and nothing was adapted for older or younger participants, so this is the standard young-adult form."
+          "reasoning": "The facet says who was tested. The sample is 17 to 38 years, mean 23.2, so mostly college-age young adults; the range includes a few participants just below and above the young-adult band of about 18 to 30, but the paper does not say how many, so only young_adults is listed."
         }
       },
       "settings": [
@@ -397,7 +402,7 @@
         },
         {
           "setting": "interstimulus_interval",
-          "value": "at least 30 s of rest after the ratings, then a 5 s fixation cross",
+          "value": "between two clips: the 12 ratings (duration not stated), at least 30 s of rest, and a 5 s fixation cross",
           "unit": "s",
           "basis": "stated",
           "evidence": [
@@ -412,7 +417,7 @@
               "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The vocabulary has no inter-trial-interval setting, so this is the nearest. The time between two clips is not blank: it holds the ratings, whose duration is not given, the rest, and the fixation cross, which is itself shown on the screen."
         }
       ],
       "material": "28 film clips with sound, 34 to 129 s long, taken from published emotional film databases: three each for anger, disgust, fear, sadness, amusement, inspiration, joy and tenderness, and four neutral.",
@@ -821,7 +826,7 @@
             "self_paced_trials"
           ],
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -829,7 +834,7 @@
               "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
             }
           ],
-          "reasoning": "The next problem appears when the current one is completed, or after 4 s at most, so the participant's answers set the pace within a deadline."
+          "reasoning": "The next problem appears when the current one is completed, or after 4 s at most, so the participant's answers set the pace within a deadline. The participant does not choose when to start a problem, so the trials are response-terminated rather than self-started; self_paced_trials is the nearest value, as in the catalog record of mental arithmetic. See not_in_vocabulary."
         },
         "feedback": {
           "value": [],
@@ -864,7 +869,7 @@
               "quote": "A total of 123 subjects (75 females, mean age = 23.2 years, ranging from 17 to 38 years; all native Chinese) were recruited for the experiment."
             }
           ],
-          "reasoning": "The facet records the version of the task, not the ages tested. The sample (17 to 38, mean 23.2) is mostly young adults and nothing was adapted for older or younger participants, so this is the standard young-adult form."
+          "reasoning": "The facet says who was tested. The sample is 17 to 38 years, mean 23.2, so mostly college-age young adults; the range includes a few participants just below and above the young-adult band of about 18 to 30, but the paper does not say how many, so only young_adults is listed."
         }
       },
       "settings": [
@@ -913,7 +918,7 @@
       ],
       "procedure": [
         {
-          "text": "After each block of four film clips except the last, arithmetic problems are given one at a time, 20 in all.",
+          "text": "Between two blocks of four film clips, 20 arithmetic problems are given one at a time.",
           "basis": "stated",
           "evidence": [
             {
@@ -1026,7 +1031,7 @@
         },
         {
           "process_id": "hed_emotion_regulation",
-          "source": "authors",
+          "source": "coder",
           "evidence": [
             {
               "source": "paper",
@@ -1057,6 +1062,19 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "part": "facet trial_structure",
+          "proposed": "response_terminated_trials",
+          "description": "Each trial ends when the participant responds, or at a deadline, and the next trial follows at once; the participant does not choose when to start it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "self_paced_trials is defined as the participant starting each trial when ready, which does not describe a problem that follows the previous answer or a 4-s timeout."
         }
       ],
       "notes": "Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202."

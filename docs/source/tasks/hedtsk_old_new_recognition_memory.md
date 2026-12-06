@@ -108,7 +108,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): new variant; 6 differences (draft model)
+- [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

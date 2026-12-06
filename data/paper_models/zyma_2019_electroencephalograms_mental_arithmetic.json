@@ -100,7 +100,7 @@
     {
       "task_label": "Mental serial subtraction (dataset label mentalArithmetic)",
       "experiment": "The task condition of the study, done once by each participant after a 3-min eyes-closed rest recording.",
-      "summary": "The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they say the number they reached.",
+      "summary": "The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they report the number they reached.",
       "game_type": {
         "value": "solve_problem",
         "basis": "inferred",
@@ -276,7 +276,7 @@
               "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."
             }
           ],
-          "reasoning": "Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries and no events in the recording."
+          "reasoning": "Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries."
         },
         "feedback": {
           "value": [],
@@ -294,6 +294,7 @@
         },
         "population": {
           "value": [
+            "adolescents",
             "young_adults"
           ],
           "basis": "stated",
@@ -301,11 +302,16 @@
           "evidence": [
             {
               "source": "paper",
+              "where": "Table 1",
+              "quote": "Subjects and population data."
+            },
+            {
+              "source": "paper",
               "where": "Section 3.2, Participants",
               "quote": "aged 18 to 26 years (Mage = 18.6 years, standard deviation (SD) = 0.87 years)"
             }
           ],
-          "reasoning": "University students. Table 1 lists ages 16 to 26 for the 36 kept, with many at 16 or 17, which disagrees with the text; see notes."
+          "reasoning": "University students. Table 1 gives the age of each of the 36 kept: 19 are 16 or 17, the rest 18 to 26. The text says 18 to 26, mean 18.6, which the table contradicts; the table is the per-subject record of those kept."
         }
       },
       "settings": [
@@ -541,7 +547,7 @@
       ],
       "participants": {
         "n": 36,
-        "description": "36 of 66 healthy right-handed students (47 women and 19 men at the start) kept after 30 were excluded for EEG artifacts. Text: aged 18 to 26, mean 18.6; Table 1 lists ages 16 to 26 for the 36. The dataset README gives 9 male and 27 female."
+        "description": "36 of 66 healthy right-handed students (47 women and 19 men at the start) kept after 30 were excluded for EEG artifacts. Text: aged 18 to 26, mean 18.6; Table 1 lists ages 16 to 26 for the 36. Table 1: 9 male, 27 female."
       },
       "recording": [
         "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
@@ -691,21 +697,16 @@
           "value": [
             "continuous_recording"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Section 2.2, EEG Selection",
               "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "Description of the event values if any",
-              "quote": "No events.tsv files are provided."
             }
           ],
-          "reasoning": "One continuous 180-s segment with no events."
+          "reasoning": "Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials."
         },
         "feedback": {
           "value": [],
@@ -723,6 +724,7 @@
         },
         "population": {
           "value": [
+            "adolescents",
             "young_adults"
           ],
           "basis": "stated",
@@ -730,11 +732,16 @@
           "evidence": [
             {
               "source": "paper",
+              "where": "Table 1",
+              "quote": "Subjects and population data."
+            },
+            {
+              "source": "paper",
               "where": "Section 3.2, Participants",
               "quote": "aged 18 to 26 years (Mage = 18.6 years, standard deviation (SD) = 0.87 years)"
             }
           ],
-          "reasoning": "Table 1 lists ages 16 to 26 for the 36 kept; see the notes of the arithmetic task."
+          "reasoning": "The same 36 participants as the arithmetic task. Table 1 gives the age of each: 19 are 16 or 17, the rest 18 to 26. The text says 18 to 26, mean 18.6, which the table contradicts."
         }
       },
       "settings": [

@@ -221,15 +221,20 @@
         "target_rate": {
           "value": "rare_target",
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Building fourteen types of highly automated driving scenarios",
               "quote": "When ego vehicle arrives at a trigger position, a target vehicle or pedestrian will take an action, such as cut-in, cut-out or cross road and so on."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
             }
           ],
-          "reasoning": "The possible dangers are 25 events spread over a 13-minute drive (about two a minute), and four of the fourteen scenario types have no cut-in, braking or crossing. Most of the drive calls for no press."
+          "reasoning": "The stream is continuous, so there are no trials and neither value fits exactly. Counted by scenario, the hazards are the majority: by the Number column of Table 2, the four types without a cut-out, braking, cut-in or crossing (vehicle alongside on the right or the left without cutting in, pedestrian standing on the left or the right) make up 19 + 17 + 19 + 25 = 80 of the 288 analysed scenarios, so 208 (72 percent) contain a possible danger, which would be every_trial. Counted by time, the 25 events of a 13-minute drive come about two a minute and most of the drive calls for no press, which is rare_target. rare_target is kept as the nearest value on the time reading; every_trial is equally defensible on the scenario reading. See not_in_vocabulary."
         }
       },
       "motivators": {
@@ -324,7 +329,7 @@
               "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
             }
           ],
-          "reasoning": "What is watched is a computer-rendered drive of about 13 minutes played on a monitor. film_clips (short videos) is the nearest value; scenes are still places. The sounds are called only stimulating sounds, so no auditory stimulus type is given. See not_in_vocabulary."
+          "reasoning": "What is watched is a computer-rendered drive of about 13 minutes played on a monitor. film_clips (short videos) is taken as the nearest value because it fits the moving format, though not the length; scenes (photographs or renderings of a place) fits the content, a rendered road, and is also defensible, but says nothing of the motion. The sounds are called only stimulating sounds, so no auditory stimulus type is given. See not_in_vocabulary."
         },
         "emotional_aspect": {
           "value": [],
@@ -378,10 +383,10 @@
         },
         "feedback": {
           "value": [],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "No feedback on the key presses is described."
+          "reasoning": "The paper says nothing about feedback on the key presses, so none is assumed."
         },
         "experimental_environment": {
           "value": [],
@@ -741,21 +746,35 @@
         "description": "Twenty participants, all Chinese, ages 21-46 (ten aged 20-25, two 26-30, four 31-35, four 36-46), 5 female and 15 male; seven had driving experience (1 to 17 years). All were free from any disease or predisposition for simulator sickness. participants.tsv agrees on ages, sex and driving experience."
       },
       "recording": [
-        "fNIRS, prefrontal cortex: Artinis OctaMon continuous-wave device, 8 channels, 760 and 850 nm, sampled at 50 Hz",
+        "fNIRS, prefrontal cortex: Artinis OctaMon continuous-wave device, 8 channels, 760 and 850 nm, sampled at 50 Hz and shifted to the acquisition system's 100 Hz",
         "Simulator scenario data (positions, velocities and accelerations of the vehicles or pedestrian)",
         "Key press times",
-        "A 4K USB camera (what it filmed is not stated)"
+        "A 4K USB camera, apparently the crew status recording system of Fig. 1 that records the participant's status (inferred; the paper does not tie the camera to it explicitly)",
+        "Participant's status, with timestamps"
       ],
       "not_in_vocabulary": [
         {
           "part": "facet stimulus_type",
           "proposed": "rendered_moving_scene",
-          "description": "A computer-rendered scene that moves continuously for minutes, such as the view from a simulated vehicle or a game, played to the participant. film_clips names short videos and scenes names still places.",
+          "description": "A computer-rendered scene that moves continuously for minutes, such as the view from a simulated vehicle or a game, played to the participant. film_clips names short videos, and scenes names photographs or renderings of a place without saying that they move.",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Experiment",
               "quote": "focus on watching a different virtual test drive (VTD) segment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule target_rate",
+          "proposed": "event_rate",
+          "description": "In a continuous stream there are no trials, so the target rate is a rate of events in time: here about two scenarios a minute, of which about 72 percent (208 of 288 analysed) contain a cut-out, braking, cut-in or crossing. every_trial and rare_target are both defined over trials.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
             }
           ],
           "reasoning": ""

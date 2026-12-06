@@ -130,7 +130,7 @@ variant is `hedvar_<task>__<variant>`.
 
 - [Cavanagh and Castellanos (2016)](../papers/cavanagh_2016_identification_canonical_neural.md), Oddball task (exemplar task): new variant of the variant "Visual Oddball"; 3 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), P3: new variant of the variant "Visual Oddball"; 5 differences (draft model)
-- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 9 differences (draft model)
+- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 8 differences (draft model)
 
 ## Cognitive processes
 

@@ -20,13 +20,14 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 
 ## Session structure
 
-**recording session.** One EEG session of 270 picture-naming trials, with the participant's voice recorded. Nothing else done in the session is described.
+**recording session.** An EEG recording of 270 picture-naming trials, with the participant's voice recorded, and a handedness questionnaire used to screen participants. The paper does not say how many sessions there were; one is modeled.
 
-**Order of the parts:** fixed. Appendix A.2, Data preprocessing and analysis: "The raw signal from the 96 channels for all 270 trials were first epoched with duration 5.5 seconds" Appendix A.1, Data collection: "voice was recorded and synchronized with EEG (96 EEG channels with sampling frequency 1 kHz)." There is one task, so there is no order of parts to set. The paper does not mention practice, rest, blocks or breaks, or the order of the 70 control-word trials among the others.
+**Order of the parts:** not stated. Appendix A.2, Data preprocessing and analysis: "The raw signal from the 96 channels for all 270 trials were first epoched with duration 5.5 seconds" Appendix A.1, Data collection: "voice was recorded and synchronized with EEG (96 EEG channels with sampling frequency 1 kHz)." Appendix A.1, Data collection: "Inclusion criteria were normal (or corrected to normal) vision and hearing, and right-handedness as assessed by a handedness questionnaire [37]." The handedness questionnaire was used for inclusion, but when it was given relative to the recording is not stated, so the order of the parts is not stated. The paper does not mention practice, rest, blocks or breaks, or the order of the 70 control-word trials among the others.
 
 | Step | Part | Model | Note |
 |---|---|---|---|
-| 1 | picture naming | modeled below: **Picture naming task (dataset label picturenaming)** | 270 trials. |
+| 1 | handedness questionnaire (screening) | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | Used for inclusion; when it was given is not stated. |
+| 2 | picture naming | modeled below: **Picture naming task (dataset label picturenaming)** | 270 trials. |
 
 ## Picture naming task (dataset label picturenaming)
 
@@ -38,7 +39,7 @@ A black-and-white line drawing appears on a screen and, 1.5 s after it appears, 
 
 **Standard form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Naming is delayed to a prompt 1.5 s after the picture on every trial; the catalog lists a delayed go signal among the manipulations of the standard form (response release), so this is not taken as a variant. One item recurs as a control word in 70 of 270 trials. The participants span ages 18-70.
 
-The model differs from the standard form on 1 answer; they are marked in the table below.
+The model does not differ from the standard form on any answer.
 
 ### Game model
 
@@ -50,8 +51,8 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | inferred | Appendix A.1, Data collection: "Pictures for the task were taken from the Snodgrass &amp; Vanderwart black-and-white line drawing corpus [38]. Pictures were shown on a screen."<br>Section 4, Patterns during picture naming: "before picture onset (time 0, t0) to the start of the naming prompt at t0 + 1.5 s."<br>Each picture calls for one spoken response, its name, which depends only on the picture in front of the participant; nothing studied earlier is tested. |
-| Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | No distractor word, mask or competing feature is described with the pictures. |
-| Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Fig. 7 caption: "Baseline ([-2 s, 0 s]) – period before onset of picture presentation"<br>Nothing is described as coming before the picture during the 2-s baseline. The naming prompt comes after the picture, so it is not a cue before the target; it is recorded in the procedure and settings. |
+| Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | assumed | The paper says only that the pictures were shown on a screen; it is silent on anything else in the display, so no distractor word, mask or competing feature is assumed. |
+| Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | assumed | Fig. 7 caption: "Baseline ([-2 s, 0 s]) – period before onset of picture presentation"<br>The 2-s baseline is an analysis window; the paper is silent on what, if anything, is shown before the picture, so a fixation cross or alerting signal is neither stated nor excluded and the default none is taken. The naming prompt comes after the picture, so it is not a cue before the target; it is recorded in the procedure and settings. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | The name depends on the present picture alone. |
 | Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) | always respond | inferred | Fig. 7 caption: "Denom ([1.5 s, 3 s]) – naming period."<br>Every trial has a naming period. The participant waits for the prompt before naming on every trial, which is a delay of the response, not a withheld response; no trials without naming are described. |
 | Rule: *What does the rule ask about each stimulus?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> | identify | stated | Section 2.2, Spatiotemporal dynamics in EEG data: "In this section we will consider spatiotemporal dynamics of the EEG data during a picture-naming task for 16 human subjects."<br>Naming a picture is saying which object it is, by name. |
@@ -64,8 +65,8 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Appendix A.1, Data collection: "Pictures were shown on a screen."<br>The form of the naming prompt is not described, so it adds no modality. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a> | pictures | stated | Appendix A.1, Data collection: "Pictures for the task were taken from the Snodgrass &amp; Vanderwart black-and-white line drawing corpus [38]." |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a> | computer screen, microphone | inferred | Appendix A.1, Data collection: "Pictures were shown on a screen."<br>Appendix A.1, Data collection: "voice was recorded and synchronized with EEG (96 EEG channels with sampling frequency 1 kHz)."<br>The paper says only 'a screen'; that it is a computer screen is inferred from the timed, EEG-synchronized presentation. A recorded voice implies a microphone, which is not named. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | inferred | Fig. 7 caption: "Poststim ([0 s, 1.5 s]) – after picture was presented; Denom ([1.5 s, 3 s]) – naming period."<br>Within a trial the picture and the naming prompt come at fixed times. The interval between trials, and whether the participant starts each trial, are not stated. |
-| Facet: Population | **<a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>** | young adults (differs) | stated | Appendix A.1, Data collection: "Sixteen native French-speaking men aged 18–70 years participated in the Picture Naming Task study."<br>The age range 18-70 spans the three adult groups; the task was not adapted for any of them. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | assumed | Fig. 7 caption: "Poststim ([0 s, 1.5 s]) – after picture was presented; Denom ([1.5 s, 3 s]) – naming period."<br>Section 3.3, Optical flow patterns in EEG data: "For each event trial, which lasted 5000 ms"<br>Within a trial the picture and the naming prompt come at fixed times, and one passage gives a fixed trial length. The interval between trials, and whether the participant starts each trial, are not stated, so the set pace across trials is assumed. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Appendix A.1, Data collection: "Sixteen native French-speaking men aged 18–70 years participated in the Picture Naming Task study."<br>The age range 18-70 spans the three adult groups; the task was not adapted for any of them. |
 
 ### Settings and material
 
@@ -87,7 +88,7 @@ and *no value fits* means the answer was left empty.
 
 | Manipulation | Basis | Evidence |
 |---|---|---|
-| Word: the single control word chien (dog, 70 trials), other words (200 trials) | stated | Section 4, Patterns during picture naming: "The 270 trials of picture naming were separated into two groups: a group of 70 trials with the single control word"<br>Section 4, Patterns during picture naming: "The results are similar for the other group of words containing the repetition of the control word."<br>The paper calls chien a control word and its trials a repetition, but does not say why it was repeated or how its trials were ordered among the others. |
+| Word: the single control word chien (dog, 70 trials), other words (200 trials) | inferred | Section 4, Patterns during picture naming: "The 270 trials of picture naming were separated into two groups: a group of 70 trials with the single control word"<br>Section 4, Patterns during picture naming: "The results are similar for the other group of words containing the repetition of the control word."<br>The paper calls chien a control word and its trials a repetition, but does not say why it was repeated or how its trials were ordered among the others. |
 
 | Measurement | Basis | Evidence |
 |---|---|---|
@@ -95,7 +96,7 @@ and *no value fits* means the answer was left empty.
 | Proportion of time points at which the number of saddle patterns increases, in the baseline, after-picture and naming intervals | stated | Section 4, Patterns during picture naming: "gives the proportion of time points where the function Np(ti) is increasing." |
 | Spatial overlap of the clusters of each pattern type | stated | Section 3.3, Optical flow patterns in EEG data: "Overall, as shown in Figure 8, source–sink–spiral cluster regions overlap with each other greatly, with median percentages around 60%, and hence have high spatial correlation." |
 | Trial-averaged EEG (ERP) and global field power after picture onset | stated | Fig. 4 caption: "EEG signal time series averaged across all trials during naming (upper panel) in three healthy human subjects (S17, S05, S07)" |
-| Response time per trial, a column of the dataset's events files; the paper does not report it | stated | task-picturenaming_events.json, response_time, line 17: "Response time measued in seconds." (source: dataset sidecar) |
+| Response time per trial, a column of the dataset's events files; the paper does not report it | inferred | task-picturenaming_events.json, response_time, line 17: "Response time measued in seconds." (source: dataset sidecar)<br>Only a generic column description in the dataset sidecar mentions a response time; it does not show that the column holds values, and the paper has no response-time measure. |
 
 ### Cognitive processes
 
@@ -125,7 +126,5 @@ The paper is about an analysis method and describes the task only in Appendix A.
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Picture naming task (dataset label picturenaming): 1 answers are still `assumed`
-- Picture naming task (dataset label picturenaming): 1 differences from the standard form of hedtsk_picture_naming
-- Picture naming task (dataset label picturenaming):   facet population: ['adults', 'older_adults', 'young_adults'], catalog ['young_adults']
-- Picture naming task (dataset label picturenaming): relation is 'standard_form' but the model differs; see the lines above
+- Picture naming task (dataset label picturenaming): 4 answers are still `assumed`
+- Picture naming task (dataset label picturenaming): 0 differences from the standard form of hedtsk_picture_naming

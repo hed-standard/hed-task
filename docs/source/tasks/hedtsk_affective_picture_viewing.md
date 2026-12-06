@@ -82,7 +82,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: standard form; 4 differences (draft model)
+- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: standard form; 3 differences (draft model)
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new variant; 5 differences (draft model)
 
 ## Cognitive processes

@@ -399,9 +399,14 @@
           "value": [
             "continuous_feedback"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "the BCI decoding tasks are challenging (e.g., up to 4-class continuous 2D control with online feedback)"
+            },
             {
               "source": "paper",
               "where": "Methods, BCI recordings",
@@ -582,7 +587,7 @@
       "procedure": [
         {
           "text": "The participant receives the instructions for the task: imagining the left hand opening and closing moves the ball left; the right hand moves it right.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -595,7 +600,7 @@
               "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper quotes only the initial instruction for all four directions; the part that applies to this task's axis is taken as the content of the instruction given before each task."
         },
         {
           "text": "The screen is blank for 2 s.",
@@ -838,7 +843,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The paper's counts disagree with each other: it says each session had '2 blocks of each task (6 runs total)', but also 3 runs of 25 trials per block and 450 trials per session, which needs 18 runs (Table 2 numbers runs 1-18). The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
     },
     {
       "task_label": "Up/down cursor control (UD)",
@@ -1080,9 +1085,14 @@
           "value": [
             "continuous_feedback"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "the BCI decoding tasks are challenging (e.g., up to 4-class continuous 2D control with online feedback)"
+            },
             {
               "source": "paper",
               "where": "Methods, BCI recordings",
@@ -1263,7 +1273,7 @@
       "procedure": [
         {
           "text": "The participant receives the instructions for the task: imagining both hands opening and closing moves the ball up; resting with a clear mind moves it down.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1276,7 +1286,7 @@
               "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper quotes only the initial instruction for all four directions; the part that applies to this task's axis is taken as the content of the instruction given before each task."
         },
         {
           "text": "The screen is blank for 2 s.",
@@ -1519,7 +1529,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The paper's counts disagree with each other: it says each session had '2 blocks of each task (6 runs total)', but also 3 runs of 25 trials per block and 450 trials per session, which needs 18 runs (Table 2 numbers runs 1-18). The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
     },
     {
       "task_label": "Two-dimensional cursor control (2D)",
@@ -1748,17 +1758,27 @@
               "source": "paper",
               "where": "Methods, Participants and Experimental procedure",
               "quote": "In separate blocks of trials, participants directed the cursor toward a target that required left/right (LR) movement only, up/down (UD) only, and combined 2D movement (2D)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings (translation algorithm)",
+              "quote": "A balanced estimate of the mean and standard deviation of the horizontal and vertical control signals was calculated by estimating these values across time from data derived from 30 s buffers of individual trial type"
             }
           ],
-          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Within a run all four targets occur, which follows from the four target codes in Table 2 and the 2D task's definition; the order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials."
+          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Within a run all four targets occur: the online normalization balances the horizontal and vertical control signals over buffers of each trial type, which implies that the trial types are mixed during control; the order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials."
         },
         "feedback": {
           "value": [
             "continuous_feedback"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "the BCI decoding tasks are challenging (e.g., up to 4-class continuous 2D control with online feedback)"
+            },
             {
               "source": "paper",
               "where": "Methods, BCI recordings",
@@ -1939,7 +1959,7 @@
       "procedure": [
         {
           "text": "The participant receives the instructions for the task: left hand moves the ball left, right hand right, both hands up, and resting with a clear mind down; horizontal and vertical movement are controlled at the same time.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1952,7 +1972,7 @@
               "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper quotes only the initial instruction for all four directions; the part that applies to this task's axis is taken as the content of the instruction given before each task."
         },
         {
           "text": "The screen is blank for 2 s.",
@@ -2190,7 +2210,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The paper's counts disagree with each other: it says each session had '2 blocks of each task (6 runs total)', but also 3 runs of 25 trials per block and 450 trials per session, which needs 18 runs (Table 2 numbers runs 1-18). The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
     }
   ]
 }

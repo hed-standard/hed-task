@@ -49,8 +49,8 @@
   "sessions": [
     {
       "label": "recording session",
-      "description": "One EEG session of 270 picture-naming trials, with the participant's voice recorded. Nothing else done in the session is described.",
-      "order": "fixed",
+      "description": "An EEG recording of 270 picture-naming trials, with the participant's voice recorded, and a handedness questionnaire used to screen participants. The paper does not say how many sessions there were; one is modeled.",
+      "order": "not_stated",
       "evidence": [
         {
           "source": "paper",
@@ -61,10 +61,21 @@
           "source": "paper",
           "where": "Appendix A.1, Data collection",
           "quote": "voice was recorded and synchronized with EEG (96 EEG channels with sampling frequency 1 kHz)."
+        },
+        {
+          "source": "paper",
+          "where": "Appendix A.1, Data collection",
+          "quote": "Inclusion criteria were normal (or corrected to normal) vision and hearing, and right-handedness as assessed by a handedness questionnaire [37]."
         }
       ],
-      "reasoning": "There is one task, so there is no order of parts to set. The paper does not mention practice, rest, blocks or breaks, or the order of the 70 control-word trials among the others.",
+      "reasoning": "The handedness questionnaire was used for inclusion, but when it was given relative to the recording is not stated, so the order of the parts is not stated. The paper does not mention practice, rest, blocks or breaks, or the order of the 70 control-word trials among the others.",
       "parts": [
+        {
+          "what": "handedness questionnaire (screening)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Used for inclusion; when it was given is not stated."
+        },
         {
           "what": "picture naming",
           "task_label": "Picture naming task (dataset label picturenaming)",
@@ -100,14 +111,14 @@
       "rules": {
         "competitor": {
           "value": "none",
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "No distractor word, mask or competing feature is described with the pictures."
+          "reasoning": "The paper says only that the pictures were shown on a screen; it is silent on anything else in the display, so no distractor word, mask or competing feature is assumed."
         },
         "cue": {
           "value": "none",
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -116,7 +127,7 @@
               "quote": "Baseline ([-2 s, 0 s]) – period before onset of picture presentation"
             }
           ],
-          "reasoning": "Nothing is described as coming before the picture during the 2-s baseline. The naming prompt comes after the picture, so it is not a cue before the target; it is recorded in the procedure and settings."
+          "reasoning": "The 2-s baseline is an analysis window; the paper is silent on what, if anything, is shown before the picture, so a fixation cross or alerting signal is neither stated nor excluded and the default none is taken. The naming prompt comes after the picture, so it is not a cue before the target; it is recorded in the procedure and settings."
         },
         "reference": {
           "value": "none",
@@ -308,16 +319,21 @@
           "value": [
             "fixed_time_trials"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Fig. 7 caption",
               "quote": "Poststim ([0 s, 1.5 s]) – after picture was presented; Denom ([1.5 s, 3 s]) – naming period."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.3, Optical flow patterns in EEG data",
+              "quote": "For each event trial, which lasted 5000 ms"
             }
           ],
-          "reasoning": "Within a trial the picture and the naming prompt come at fixed times. The interval between trials, and whether the participant starts each trial, are not stated."
+          "reasoning": "Within a trial the picture and the naming prompt come at fixed times, and one passage gives a fixed trial length. The interval between trials, and whether the participant starts each trial, are not stated, so the set pace across trials is assumed."
         },
         "feedback": {
           "value": [],
@@ -463,7 +479,7 @@
       "manipulations": [
         {
           "text": "Word: the single control word chien (dog, 70 trials), other words (200 trials)",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -530,7 +546,7 @@
         },
         {
           "text": "Response time per trial, a column of the dataset's events files; the paper does not report it",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "dataset_sidecar",
@@ -538,7 +554,7 @@
               "quote": "Response time measued in seconds."
             }
           ],
-          "reasoning": ""
+          "reasoning": "Only a generic column description in the dataset sidecar mentions a response time; it does not show that the column holds values, and the paper has no response-time measure."
         }
       ],
       "catalog_match": {

@@ -57,6 +57,9 @@ RELATIONS = ("standard_form", "variant", "new_variant", "new_task", "unclear")
 PROCESS_SOURCES = ("authors", "catalog", "coder")
 # Motivator questions whose answer is a single value; the others take a list.
 SINGLE_MOTIVATORS = ("sign", "earned_by")
+# Facets left out of the comparison with the catalog. In a paper model `population` says who
+# was tested; in the catalog it says which versions of the task exist.
+NOT_COMPARED_FACETS = frozenset({"population"})
 
 
 class Vocabulary:
@@ -280,6 +283,8 @@ def _check_answer(
 def _differences(entry: dict, form: dict) -> list[str]:
     """Return the parts on which a paper's task differs from a catalog form.
 
+    The facets in `NOT_COMPARED_FACETS` are skipped.
+
     Parameters:
         entry: One task entry of a paper model.
         form: The catalog form from `Vocabulary.catalog_form`.
@@ -297,6 +302,8 @@ def _differences(entry: dict, form: dict) -> list[str]:
     if entry["phases"]["value"] != list(form["phases"]):
         out.append(f"phases: {entry['phases']['value']}, catalog {list(form['phases'])}")
     for facet, answer in entry["task_facets"].items():
+        if facet in NOT_COMPARED_FACETS:
+            continue
         ours, theirs = _as_set(answer["value"]), _as_set(form["task_facets"].get(facet))
         if ours != theirs:
             out.append(f"facet {facet}: {sorted(ours)}, catalog {sorted(theirs)}")

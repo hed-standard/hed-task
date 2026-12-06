@@ -48,7 +48,7 @@ Two options, left and right, each shown as a colored bar whose length gives its 
 
 **New task; compared with the variant "Probabilistic Discounting" of [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md).** The catalog has no task of choosing between two described lotteries. The nearest described risky choice is the Probabilistic Discounting variant of Delay Discounting, named here only so that the checker shows the differences: it offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability. Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice. A lottery-choice task under risk and ambiguity (Ellsberg-type) would be a new catalog task.
 
-The model differs from that variant on 6 answers; they are marked in the table below.
+The model differs from that variant on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -76,7 +76,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-brain-stimulator">brain stimulator</a>** | keyboard, computer screen (differs) | inferred | Methods, Task: "Each option was represented by a bar color (on each side of the screen)"<br>Methods, Task: "The task was programmed and presented using Presentation Software (Neurobehavioral Systems TM)."<br>Results: "We focused on the time interval preceding participants’ button presses."<br>Methods, Task: "with a double inhibitory pulse separated by 100 ms."<br>The screen is stated; its kind (a monitor or a projection in the scanner) is not. The response device is not named; button_box is inferred from the button presses (keypad is the other defensible reading). The coil gives brain_stimulator. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | adaptive trials, self paced trials (differs) | stated | Methods, Task: "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."<br>Methods, Task: "participants completed 240 trials in 10-trial blocks"<br>Methods, Task: "per condition (no-ambiguity and ambiguity)."<br>Whether trials are response-terminated or fixed in time is not stated. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> (nearest value)** | none (differs) | stated | Methods, Task: "Feedback presentation (red or green circle) lasted for 3 s."<br>The circle reports the outcome (won or not), not right or wrong; see not_in_vocabulary. |
-| Facet: Population | **<a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>** | young adults (differs) | stated | Methods, Participants: "Seventy-four healthy participants between the ages of 18 and 45 participated in the experimental protocol"<br>The quotation is the opening of a longer sentence. The dataset README gives 53 volunteers aged 18 to 31. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "Seventy-four healthy participants between the ages of 18 and 45 participated in the experimental protocol"<br>The quotation is the opening of a longer sentence. The dataset README gives 53 volunteers aged 18 to 31. |
 
 ### Settings and material
 
@@ -158,10 +158,9 @@ Not stated anywhere in the paper (full text read): the response device (response
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 2 answers use the nearest value
-- Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 6 differences from hedvar_delay_discounting__probabilistic_discounting
+- Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 5 differences from hedvar_delay_discounting__probabilistic_discounting
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   motivator real: ['paid'], catalog ['hypothetical', 'paid']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet stimulus_type: ['shapes', 'value_amounts'], catalog ['value_amounts']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet task_io_device: ['brain_stimulator', 'button_box', 'computer_screen'], catalog ['computer_screen', 'keyboard']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet trial_structure: ['blocked_trials'], catalog ['adaptive_trials', 'self_paced_trials']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet feedback: ['trial_feedback'], catalog []
-- Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet population: ['adults', 'young_adults'], catalog ['young_adults']

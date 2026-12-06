@@ -64,6 +64,11 @@
         },
         {
           "source": "paper",
+          "where": "Figure 1 caption",
+          "quote": "The battery of tasks measuring executive functions were collected pre-neurofeedback on the first session and post-neurofeedback on the last session."
+        },
+        {
+          "source": "paper",
           "where": "Materials and Methods, EEG Recordings",
           "quote": "Days 1 and 8 included the pre and post executive functioning assessments in addition to the first and last session of Neurofeedback."
         },
@@ -78,7 +83,7 @@
           "quote": "Two sessions of each task were conducted on the first and last day of the neurofeedback experiment with 24 participants"
         }
       ],
-      "reasoning": "The paper says the battery was collected pre-neurofeedback on the first day, which suggests it came before the first training session; the order of the three tasks within the battery is not stated.",
+      "reasoning": "The paper states, in the Experimental Protocol and in the Figure 1 caption, that the battery was collected before the neurofeedback on the first day, so the battery comes before the first training session. Only the order of the three tasks within the battery is not stated, which is what not_stated refers to.",
       "parts": [
         {
           "what": "N-back task",
@@ -183,11 +188,16 @@
         },
         {
           "source": "paper",
+          "where": "Figure 1 caption",
+          "quote": "The battery of tasks measuring executive functions were collected pre-neurofeedback on the first session and post-neurofeedback on the last session."
+        },
+        {
+          "source": "paper",
           "where": "Materials and Methods, EEG Recordings",
           "quote": "Days 1 and 8 included the pre and post executive functioning assessments in addition to the first and last session of Neurofeedback."
         }
       ],
-      "reasoning": "The paper says the battery was collected post-neurofeedback on the last day, which suggests it followed the last training session; the order of the three tasks is not stated.",
+      "reasoning": "The paper states, in the Experimental Protocol and in the Figure 1 caption, that the battery was collected after the neurofeedback on the last day, so the battery follows the last training session. Only the order of the three tasks within the battery is not stated, which is what not_stated refers to.",
       "parts": [
         {
           "what": "Neurofeedback training session 8",
@@ -404,7 +414,7 @@
             "brain_computer_interface"
           ],
           "basis": "stated",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -413,11 +423,21 @@
             },
             {
               "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback (display)",
+              "quote": "The feedback value from 0 to 1 controlled the color of a blue square 400 × 400 centered on a screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Participants assigned to the neurofeedback group received real-time feedback of their own brain activity, while the sham-neurofeedback group received a playback of the feedback of the matched neurofeedback group participant"
+            },
+            {
+              "source": "paper",
               "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
               "quote": "spectral power over a sliding 1 se window was calculated using the Fast Fourier-transform (FFT; after using a hamming tapering window) on channel Fz."
             }
           ],
-          "reasoning": "The square is shown on a CRT screen. The recorded EEG at Fz is the only input: it is turned in real time into the color of the square. The brain_computer_interface definition speaks of a choice or a movement on the screen; here the decoded signal sets a color, which is taken as the same device role. No key or button is used."
+          "reasoning": "The square is shown on a CRT screen. The recorded EEG at Fz is the only input: it is turned in real time into the color of the square. The brain_computer_interface definition speaks of a choice or a movement on the screen; here the decoded signal sets a continuous display value, a color, so brain_computer_interface is the nearest value and not an exact one. It applies to the real-feedback group only: for the sham group the display replays a partner's feedback, and their own recorded signal is the input to nothing. No key or button is used. See not_in_vocabulary."
         },
         "trial_structure": {
           "value": [
@@ -878,6 +898,19 @@
           "reasoning": ""
         },
         {
+          "part": "facet task_io_device",
+          "proposed": "brain_signal_feedback",
+          "description": "The recorded brain signal drives a continuous value of the feedback display (here the color of a square) rather than a choice or a movement on the screen, as brain_computer_interface says; brain_computer_interface is the nearest value and was used. Another fix is to widen its definition to the choice, the movement or the feedback display.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback (display)",
+              "quote": "The feedback value from 0 to 1 controlled the color of a blue square 400 × 400 centered on a screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
           "part": "setting feedback_update_interval",
           "proposed": "feedback_update_interval",
           "description": "How often the feedback display is updated from the recorded signal. Proposed in another neurofeedback model under the same name.",
@@ -891,7 +924,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
+      "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The feedback band is also given two ways: the Methods compute theta power at 4, 5 and 6 Hz, while the Discussion says the feedback was based on a 4-7 Hz average; the procedure keeps the Methods value. The Experimental Protocol says the breaks between blocks were there to assess the comparability of the groups in motivation, commitment and perceived training difficulty, but no such assessment is described, and the Discussion says motivation was not evaluated quantitatively; no session part is added for it. The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
     },
     {
       "task_label": "N-back task, 1- to 3-back (dataset label NB)",
@@ -1021,10 +1054,16 @@
         },
         "target_rate": {
           "value": "rare_target",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The proportion of targets is not stated; letters are said to be drawn at random from four, which by chance alone would make about one letter in four a target. The catalog value rare_target is kept."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
+            }
+          ],
+          "reasoning": "The proportion of targets is not stated, but letters are drawn at random from four, so about one letter in four matches the letter n back: a minority of trials."
         }
       },
       "motivators": {
@@ -1664,7 +1703,7 @@
           "reasoning": ""
         },
         "target_rate": {
-          "value": "rare_target",
+          "value": "every_trial",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1679,7 +1718,7 @@
               "quote": "The Sustained Attention to response task (SART) is designed to measure a person’s ability to withhold responses to infrequent and unpredictable stimuli during a period of rapid and rhythmic responding to frequent stimuli."
             }
           ],
-          "reasoning": "The digit 3 is one of ten digits drawn at random, so withhold trials are rare; the paper describes them as infrequent. Following the catalog, the rare stimulus that calls for the main (withheld) response is the target."
+          "reasoning": "The main response is the press, and it is called for on every digit but 3, that is on about nine digits in ten; a withheld press is not a response. The vocabulary note on target_rate codes Go/No-Go as every_trial with response_demand withhold_on_some, which is this design. The rareness of the no-go digit is recorded under the setting target_probability. The catalog record of the SART has rare_target."
         }
       },
       "motivators": {
@@ -1869,18 +1908,23 @@
           "reasoning": "The paper calls it the inter-stimulus interval; whether it is blank time or onset to onset is not said. 250 digits in about 10 min fits about 2.4 s onset to onset, which suggests 2 s of blank time after each 400 ms digit."
         },
         {
-          "setting": "number_of_targets",
-          "value": "1 (the digit 3)",
-          "unit": "withhold digits",
-          "basis": "stated",
+          "setting": "target_probability",
+          "value": "not stated (about 1 in 10 if the digits are uniform; the digit 3 is the only no-go digit)",
+          "unit": "no-go digits per digit",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
               "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The Sustained Attention to response task (SART) is designed to measure a person’s ability to withhold responses to infrequent and unpredictable stimuli during a period of rapid and rhythmic responding to frequent stimuli."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper gives no count of 3s in the 250 digits. Digits are drawn at random from ten, so if each digit is equally likely the no-go digit is about one in ten, which the paper's word infrequent agrees with."
         },
         {
           "setting": "number_of_trials",

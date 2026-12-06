@@ -309,7 +309,8 @@
         },
         "population": {
           "value": [
-            "young_adults"
+            "young_adults",
+            "patients"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -320,7 +321,7 @@
               "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
             }
           ],
-          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+          "reasoning": "One participant, 22, an epilepsy patient with implanted sEEG electrodes."
         }
       },
       "settings": [
@@ -384,7 +385,7 @@
               "quote": "Due to an error during reading, one word was repeated five times."
             }
           ],
-          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was repeated only five times; the paper does not say which word or in which speech mode; vocalized trials with mispronunciations were later excluded, number not stated."
         },
         {
           "setting": "number_of_distinct_items",
@@ -514,7 +515,7 @@
       ],
       "manipulations": [
         {
-          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "text": "Unit spoken: word (3-s window), sentence (1-s preparation, then a 5-s window)",
           "basis": "stated",
           "evidence": [
             {
@@ -874,7 +875,8 @@
         },
         "population": {
           "value": [
-            "young_adults"
+            "young_adults",
+            "patients"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -885,7 +887,7 @@
               "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
             }
           ],
-          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+          "reasoning": "One participant, 22, an epilepsy patient with implanted sEEG electrodes."
         }
       },
       "settings": [
@@ -949,7 +951,7 @@
               "quote": "Due to an error during reading, one word was repeated five times."
             }
           ],
-          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was repeated only five times; the paper does not say which word or in which speech mode; vocalized trials with mispronunciations were later excluded, number not stated."
         },
         {
           "setting": "number_of_distinct_items",
@@ -1079,7 +1081,7 @@
       ],
       "manipulations": [
         {
-          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "text": "Unit spoken: word (3-s window), sentence (1-s preparation, then a 5-s window)",
           "basis": "stated",
           "evidence": [
             {
@@ -1137,7 +1139,7 @@
           "reasoning": ""
         },
         {
-          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, aligned by dynamic time warping, as mimed speech has no audio), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
+          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, which the decoder is also trained on, as mimed speech has no audio; DTW alignment is used for the DTW correlation and the pitch metrics), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
           "basis": "stated",
           "evidence": [
             {
@@ -1154,6 +1156,11 @@
               "source": "paper",
               "where": "Technical Validation",
               "quote": "Since mimed and imagined speech lack ground truth mel-spectrograms, we used the vocalized speech mel-spectrogram of the same word or sentence as a reference."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "after aligning the predicted and reference f0 values with DTW"
             }
           ],
           "reasoning": ""
@@ -1422,7 +1429,8 @@
         },
         "population": {
           "value": [
-            "young_adults"
+            "young_adults",
+            "patients"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -1433,7 +1441,7 @@
               "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
             }
           ],
-          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+          "reasoning": "One participant, 22, an epilepsy patient with implanted sEEG electrodes."
         }
       },
       "settings": [
@@ -1497,7 +1505,7 @@
               "quote": "Due to an error during reading, one word was repeated five times."
             }
           ],
-          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was repeated only five times; the paper does not say which word or in which speech mode; vocalized trials with mispronunciations were later excluded, number not stated."
         },
         {
           "setting": "number_of_distinct_items",
@@ -1627,7 +1635,7 @@
       ],
       "manipulations": [
         {
-          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "text": "Unit spoken: word (3-s window), sentence (1-s preparation, then a 5-s window)",
           "basis": "stated",
           "evidence": [
             {
@@ -1685,7 +1693,7 @@
           "reasoning": ""
         },
         {
-          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, aligned by dynamic time warping, as imagined speech has no audio), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
+          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, which the decoder is also trained on, as imagined speech has no audio; DTW alignment is used for the DTW correlation and the pitch metrics), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
           "basis": "stated",
           "evidence": [
             {
@@ -1702,6 +1710,11 @@
               "source": "paper",
               "where": "Technical Validation",
               "quote": "Since mimed and imagined speech lack ground truth mel-spectrograms, we used the vocalized speech mel-spectrogram of the same word or sentence as a reference."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "after aligning the predicted and reference f0 values with DTW"
             }
           ],
           "reasoning": ""

@@ -38,7 +38,7 @@ Eight letters appear one at a time. The black ones are to be remembered and the 
 
 **Variant "Sternberg with Ignored Items" of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md).** The to-be-ignored letters are inside the study series and nothing is shown during the delay. The paper does not say whether an ignored letter can be the probe; the dataset sidecar has task_role levels for probes that were ignored letters.
 
-The model differs from that variant on 7 answers; they are marked in the table below.
+The model differs from that variant on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -66,7 +66,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | keyboard, computer screen (differs) | inferred | Methods, Subjects and task: "pressing one of two buttons (with the thumb or index finger of their dominant hand)"<br>The screen is inferred from the visual letters. The device that played the feedback sound is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | fixed time trials (differs) | stated | Methods, Subjects and task: "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."<br>Methods, Subjects and task: "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials for a total of 75 trials per experimental condition (total of 150 trials)."<br>The fixed letter SOA is a setting, not trial pacing. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>** | none (differs) | stated | Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect." |
-| Facet: Population | **<a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>** | young adults (differs) | stated | Methods, Subjects and task: "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)" |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Subjects and task: "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)" |
 
 ### Settings and material
 
@@ -144,12 +144,11 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers are still `assumed`
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers use the nearest value
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers have no value that fits
-- Modified Sternberg task (dataset label WorkingMemory): 7 differences from hedvar_sternberg_item_recognition__sternberg_with_ignored_items
+- Modified Sternberg task (dataset label WorkingMemory): 6 differences from hedvar_sternberg_item_recognition__sternberg_with_ignored_items
 - Modified Sternberg task (dataset label WorkingMemory):   rule study_instruction: '', catalog 'remember_or_forget_by_cue'
 - Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_type: ['letters'], catalog ['digits', 'letters']
 - Modified Sternberg task (dataset label WorkingMemory):   facet task_io_device: ['button_box', 'computer_screen'], catalog ['computer_screen', 'keyboard']
 - Modified Sternberg task (dataset label WorkingMemory):   facet trial_structure: ['blocked_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
 - Modified Sternberg task (dataset label WorkingMemory):   facet feedback: ['trial_feedback'], catalog []
-- Modified Sternberg task (dataset label WorkingMemory):   facet population: ['adults', 'young_adults'], catalog ['young_adults']
 - Modified Sternberg task (dataset label WorkingMemory): relation is 'variant' but the model differs; see the lines above

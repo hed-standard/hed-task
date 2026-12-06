@@ -996,13 +996,25 @@
       "material": "The same 16 grayscale line images as in Part 1, one at a time at fixation behind a bullseye, followed by a screen of four group numbers in a random order that maps them onto four keys.",
       "combined_with": [
         {
-          "game_type": "",
+          "game_type": "hold_state",
           "task": "",
-          "how": "",
-          "note": ""
+          "how": "throughout",
+          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
         }
       ],
       "procedure": [
+        {
+          "text": "Throughout, each partner keeps their eyes on the central fixation bullseye, behind which the images appear.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The stimuli were always presented behind a central fixation bullseye (18 by 18 pixels, approximately 0.46 by 0.46 degrees of visual angle) (Figs 1C and 6A), and participants were instructed to maintain fixation on the bullseye throughout the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
         {
           "text": "At the start of each block both partners see a reminder of the four groups they made.",
           "basis": "stated",
@@ -1380,7 +1392,7 @@
         "response_demand": {
           "value": "always_respond",
           "basis": "inferred",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -1393,7 +1405,7 @@
               "quote": "To avoid a manual response"
             }
           ],
-          "reasoning": "There is no response to single images; the one response, the count, is given at the end of every stream. Nothing is withheld on purpose."
+          "reasoning": "There is no response to single images; the one response, the count, is given at the end of every stream. Nothing is withheld on purpose. always_respond (a response on every trial) fits only if a whole stream counts as one trial, so it is the nearest value; see not_in_vocabulary."
         },
         "rule_asks": {
           "value": "count",
@@ -1454,7 +1466,7 @@
         },
         "target_rate": {
           "value": "rare_target",
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -1468,7 +1480,7 @@
               "quote": "A single stream consisted of 164 to 172 image presentations, depending on the number of targets in the stream."
             }
           ],
-          "reasoning": "One to three repeats in a stream of 164 to 172 images."
+          "reasoning": "The paper does not call the targets rare; their rarity follows from the counts: one to three repeats in a stream of 164 to 172 images."
         }
       },
       "motivators": {
@@ -1754,13 +1766,25 @@
       "material": "The same 16 grayscale line images as in the categorization task, shown one at a time at fixation in streams with one to three immediate repeats.",
       "combined_with": [
         {
-          "game_type": "",
+          "game_type": "hold_state",
           "task": "",
-          "how": "",
-          "note": ""
+          "how": "throughout",
+          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
         }
       ],
       "procedure": [
+        {
+          "text": "Throughout, the participant keeps their eyes on the central fixation bullseye, behind which the images appear.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The stimuli were always presented behind a central fixation bullseye (18 by 18 pixels, approximately 0.46 by 0.46 degrees of visual angle) (Figs 1C and 6A), and participants were instructed to maintain fixation on the bullseye throughout the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
         {
           "text": "Images appear one at a time at fixation, each for 100 ms followed by 400 ms of blank screen.",
           "basis": "stated",
@@ -1933,6 +1957,24 @@
         "EEG (64 channels, BioSemi, 2048 Hz), recorded from both members of each pair at once (hyperscanning)"
       ],
       "not_in_vocabulary": [
+        {
+          "part": "rule response_demand",
+          "proposed": "report_at_end",
+          "description": "No response is made to single items; the player gives one report (such as a count) after a whole stream or block of items.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "To avoid a manual response"
+            }
+          ],
+          "reasoning": ""
+        },
         {
           "part": "facet social_aspect",
           "proposed": "partner_present",

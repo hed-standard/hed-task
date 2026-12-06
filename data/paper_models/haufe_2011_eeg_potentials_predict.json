@@ -167,10 +167,15 @@
             {
               "source": "paper",
               "where": "Methods, 1.1 Experimental setup",
+              "quote": "The driver was instructed to perform immediate emergency braking in these situations in order to avoid a crash."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.1 Experimental setup",
               "quote": "Subjects were paid for their participation."
             }
           ],
-          "reasoning": "Payment is for taking part, which is not a motivator. No reward, score or penalty tied to performance is described; a crash in the simulation is a consequence of driving, not an outcome that is paid or delivered."
+          "reasoning": "The participant drives and brakes because the instructions say so. Payment is for taking part, which is not a motivator. No reward, score or penalty tied to performance is described; a crash in the simulation is a consequence of driving, not an outcome that is paid or delivered. The word immediate in the braking instruction is not taken as instructed_emphasis: it belongs to the braking, which is modeled as the second game in combined_with, and it asks for the ordinary quick response rather than putting speed before accuracy."
         },
         "sign": {
           "value": "",
@@ -281,7 +286,7 @@
             "computer_screen"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -294,7 +299,7 @@
               "quote": "to drive a virtual racing car using the steering wheel and gas/brake pedals (automatic clutch)"
             }
           ],
-          "reasoning": "Gas and brake pedals and three monitors are in the vocabulary. The steering wheel is not: joystick is the nearest value but does not describe it, so it is not given and is named in not_in_vocabulary."
+          "reasoning": "Gas and brake pedals and three monitors are in the vocabulary, and both values given mean exactly what the paper describes, so the fit is exact. The steering wheel is not in the vocabulary: joystick is the nearest value but does not describe it, so it is not given and is named in not_in_vocabulary."
         },
         "trial_structure": {
           "value": [
@@ -340,6 +345,11 @@
               "source": "paper",
               "where": "Discussion, 3.2 Relevance for driving assistance systems",
               "quote": "This study was conducted in an idealized simulation environment."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, 3.2 Relevance for driving assistance systems",
+              "quote": "the signal quality in real-world recordings will be significantly degraded compared to the laboratory setting"
             }
           ],
           "reasoning": "The simulated road is shown on desktop monitors in front of a simulator seat, not in an immersive scene through a headset, so virtual_world is not given; the setting is the ordinary lab."
@@ -406,9 +416,9 @@
         },
         {
           "setting": "session_duration",
-          "value": "3 blocks of 45 min, with 10-15 min rests between",
-          "unit": "blocks",
-          "basis": "stated",
+          "value": "155-165",
+          "unit": "min",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -416,7 +426,7 @@
               "quote": "Three blocks (45 min each) of driving were conducted with rest periods of 10–15 min in between."
             }
           ],
-          "reasoning": ""
+          "reasoning": "Three blocks of 45 min of driving (135 min) plus two rests of 10 to 15 min between them (20 to 30 min). Time for setup and instructions is not stated and not included."
         },
         {
           "setting": "target_speed",

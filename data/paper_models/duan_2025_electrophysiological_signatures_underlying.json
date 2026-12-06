@@ -269,7 +269,7 @@
         },
         "test_form": {
           "value": "cued_recall",
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -581,7 +581,7 @@
           "reasoning": "No setting in the vocabulary names a learning criterion. Fig. 1 gives it as 150 pixels, the Methods as 3.4 cm. See not_in_vocabulary."
         },
         {
-          "setting": "session_duration",
+          "setting": "block_duration",
           "value": "learning about 30 min; each test about 6 min",
           "unit": "min",
           "basis": "stated",
@@ -589,10 +589,10 @@
             {
               "source": "paper",
               "where": "Methods, Experimental task",
-              "quote": "The average time spent by participants in the experiment as follows: learning, 29.9"
+              "quote": "The average time spent by participants in the experiment as follows: learning, 29.9 ± 9.4 minutes; pre-test, 5.9 ± 0.6 min; post-test, 5.8 ± 1.1 min."
             }
           ],
-          "reasoning": "Means of 29.9 min for learning, 5.9 min for the pre-sleep test and 5.8 min for the post-sleep test."
+          "reasoning": "Means of 29.9 min for learning, 5.9 min for the pre-sleep test and 5.8 min for the post-sleep test. Each is a run within the overnight session, not the whole session."
         }
       ],
       "material": "Fifty objects in small squares (2.3 cm) placed on a grid on a monitor (13.6 cm square), each paired with a characteristic sound of the object, such as a goblet with the sound of breaking.",
@@ -749,18 +749,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "text": "Memory change after cueing: strengthening (top third of cued items), decaying (bottom third)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Index of memory change score",
-              "quote": "For 25 cued items of each subject, we classified the top 1/3 (rounded up to 9 items) as memory-strengthening items and the last 1/3 (rounded up to 9 items) as memory-decaying items according to their relative memory change score."
-            }
-          ],
-          "reasoning": "A grouping of cued items made afterwards from the behaviour, used to sort the sleep recordings; it was not set by the experimenter."
         }
       ],
       "measurements": [
@@ -967,9 +955,9 @@
       },
       "rules": {
         "instruction": {
-          "value": "",
-          "basis": "inferred",
-          "fit": "none",
+          "value": "none",
+          "basis": "assumed",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -982,11 +970,11 @@
               "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
             }
           ],
-          "reasoning": "The participant is asleep while the sounds play, so no instruction applies during play. The paper does not say whether participants were told before sleep that sounds would be played. The value none (told to ignore, or given no instruction) is the nearest but means an awake player; see not_in_vocabulary."
+          "reasoning": "The participant is asleep while the sounds play, so no instruction applies during play. The paper does not say whether participants were told before sleep that sounds would be played. No instruction about the cue sounds is reported anywhere, so the value none (told to ignore, or given no instruction) is taken; it is the nearest value, since the vocabulary has no value for a player who is asleep while the material plays. See not_in_vocabulary."
         },
         "report_after": {
           "value": "none",
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -1215,9 +1203,9 @@
           "reasoning": ""
         },
         {
-          "setting": "set_size",
-          "value": "25 cued sounds and 25 control sounds",
-          "unit": "sounds",
+          "setting": "list_length",
+          "value": "50",
+          "unit": "sounds in the cue sequence (25 cued, 25 control)",
           "basis": "stated",
           "evidence": [
             {
@@ -1226,7 +1214,7 @@
               "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The 50 sounds are the members of one presented sequence, not a display or a memory set; the sequence is played, not studied, so list_length is the nearer setting rather than an exact one."
         },
         {
           "setting": "number_of_trials",
@@ -1391,18 +1379,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "text": "Cued object's later memory change: strengthening, decaying (and control sounds as a third condition)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Index of memory change score",
-              "quote": "For 25 cued items of each subject, we classified the top 1/3 (rounded up to 9 items) as memory-strengthening items and the last 1/3 (rounded up to 9 items) as memory-decaying items according to their relative memory change score."
-            }
-          ],
-          "reasoning": "Grouping made afterwards from the morning test, used to compare the sleep recordings after each cue."
         }
       ],
       "measurements": [
@@ -1465,6 +1441,18 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "text": "Neural measures compared between cued items later classed as memory-strengthening (top third by memory change score), middle (7 items) and memory-decaying (bottom third)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Index of memory change score",
+              "quote": "For 25 cued items of each subject, we classified the top 1/3 (rounded up to 9 items) as memory-strengthening items and the last 1/3 (rounded up to 9 items) as memory-decaying items according to their relative memory change score. The rest (7 items) are used as middle items"
+            }
+          ],
+          "reasoning": "A grouping of cued items made afterwards from the post-sleep test, not set by the experimenter, so it is an analysis of the measures rather than a manipulation."
         }
       ],
       "catalog_match": {

@@ -36,7 +36,7 @@ Then work through the entry in the order of the steps on the site.
 03. `rules` - one answer for every rule question of that game type, defaults included. A game type with no rule questions has `{}`. When no value of a rule means what the study did, leave its `value` empty, set its `fit` to `none` and name the gap under `not_in_vocabulary`.
 04. `motivators` - `drive` always; `sign`, `earned_by`, `what` and `real` only when something is won, lost or delivered. Payment for taking part in the study is not a motivator.
 05. `phases` - phase names in order, or an empty list.
-06. `task_facets` - for each of the nine facets, the values that are present. An empty list means the facet has nothing to say.
+06. `task_facets` - for each of the nine facets, the values that are present. An empty list means the facet has nothing to say. `population` is read differently here than in the catalog: in a paper model it says who was tested (the age groups, and `patients` when the participants are patients), where a catalog record says which versions of the task exist.
 07. `settings` - each quantity the study chose, with its `value` and `unit` as the paper gives them, and its `basis` and `evidence`. `material` - one sentence. `combined_with` - a second job, as a `game_type` or a catalog `task`, with `how` it is combined.
 08. `procedure`, `manipulations`, `measurements` - in the form of a catalog inclusion test: ordered steps; one variable per item with its levels; one measure per item. Each item has its `text`, a `basis`, its `evidence` and, when it is inferred, the `reasoning`.
 09. `catalog_match` - `hedtsk_id` of the catalog task whose procedure this matches, `hedvar_id` if it is one of its variants, and the `relation`: `standard_form`, `variant`, `new_variant`, `new_task` or `unclear`.
@@ -77,6 +77,6 @@ The checker validates each file against the schema and the vocabulary, and repor
 - **problems**, which make the file invalid: a value that is not in the vocabulary, a rule question left out, an unknown task or process id, an evidence entry naming a source that is not listed, an answer with a basis and no `fit`, a `nearest` or `none` whose gap is not named;
 - **notes**: how many answers are still `assumed`, how many use the nearest value or have none, how many are `stated` only by a dataset file, a `stated` answer with no evidence, a setting that is not in the vocabulary, a quotation not found in the text;
 - **the sessions**: a part that names a task entry or a catalog task that does not exist is a problem; a task entry that no session places is a note;
-- **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged.
+- **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged. `population` is not compared, because here it says who was tested.
 
 The differences are computed, so they are never typed into the file.

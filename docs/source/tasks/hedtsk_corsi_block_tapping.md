@@ -100,7 +100,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Sequence learning (dataset labels seqLearning6target, seqLearning8target): new variant; 5 differences (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Sequence learning (dataset labels seqLearning6target, seqLearning8target): new variant; 4 differences (draft model)
 
 ## Cognitive processes
 

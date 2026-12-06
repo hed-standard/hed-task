@@ -148,7 +148,7 @@
     },
     {
       "label": "Experiment 2 (online follow-up, separate sample)",
-      "description": "60 participants online did a simpler memory task with the same two cues: after encoding five items, they said whether a probe item had been one of them. Its methods are in the supplement, not read, so it is not modeled.",
+      "description": "60 participants online did a simpler memory task with the same two cues: after encoding five items, they said whether a probe item had been one of them. The rest of its methods are in the supplement, not read; the task is modeled from the paper's own description.",
       "order": "not_stated",
       "evidence": [
         {
@@ -162,13 +162,13 @@
           "quote": "This 60-participant study replicated the status memory effects"
         }
       ],
-      "reasoning": "Too little is described in the paper to model the task.",
+      "reasoning": "The paper gives the test form (say whether a probe item was one of the five studied), the set size (five), the two cues, cue validity and the measure (presence accuracy); the other details are in the supplement, so the task entry marks them assumed.",
       "parts": [
         {
           "what": "cued item-presence memory task (gaze or stick cue, five items, one probe)",
-          "task_label": "",
+          "task_label": "Socially and non-socially cued item-presence memory task (online)",
           "catalog_task": "",
-          "note": "Not modeled; methods in the supplement."
+          "note": "Modeled from the Results, the Discussion and the Fig. 2 caption; the methods in the supplement were not read, so the number of trials and the order of conditions are not known."
         }
       ]
     }
@@ -177,7 +177,7 @@
     {
       "task_label": "Socially and non-socially cued working memory task in virtual reality",
       "experiment": "Experiment 1, the EEG study in virtual reality; the same task was run once with the avatar cue and once with the stick cue, in counterbalanced order.",
-      "summary": "In a virtual room seen through a headset, an avatar (or a stick) looks at the participant and then turns to one side of a table; four kitchen items appear briefly on that side or the other, and the participant, told to ignore the cue, remembers where each item was and what state it was in. After a short blank, one item reappears in grey at its old place or another item's place and the participant answers same or different; then a written question asks about one item's state, answered yes or no; feedback follows each answer.",
+      "summary": "In a virtual environment seen through a headset, an avatar (or a stick) looks at the participant and then turns to one side of a table; four kitchen items appear briefly on that side or the other, and the participant, told to ignore the cue, remembers where each item was and what state it was in. After a short blank, one item reappears in grey at its old place or another item's place and the participant answers same or different; then a written question asks about one item's state, answered yes or no; feedback follows each answer.",
       "game_type": {
         "value": "study_then_test",
         "basis": "stated",
@@ -276,7 +276,7 @@
         },
         "study_instruction": {
           "value": "remember_all",
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -285,7 +285,7 @@
               "quote": "Participants were asked to remember multidimensional (i.e. Baddeley, 2010) location and status information about the four presented items."
             }
           ],
-          "reasoning": "All four items shown are to be remembered. The instruction to ignore the cue concerns the cue, not the studied items, so no remember-or-forget cue applies."
+          "reasoning": "The paper says participants were asked to remember the location and status of all four items. The instruction to ignore the cue concerns the cue, not the studied items, so no remember-or-forget cue applies."
         },
         "study_job": {
           "value": "view",
@@ -326,7 +326,7 @@
               "quote": "Next, the status of an item at encoding was probed using text ... and participants responded with a button press and received feedback."
             }
           ],
-          "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). The value takes the first test; the gap is named in not_in_vocabulary."
+          "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). Nor is it source_attribution, which asks about the context an item was studied in (a list, a voice, a location), while the status question asks about a feature of the item itself. The value takes the first test; the gap is named in not_in_vocabulary."
         }
       },
       "motivators": {
@@ -433,7 +433,7 @@
               "quote": "Created in Unity as a cylindrical game object which extended to a similar distance from the participant and table as the avatars"
             }
           ],
-          "reasoning": "The cues are computer-rendered 3D avatars, whose face and eyes do the cueing, and a rendered cylinder; the items are rendered 3D kitchen objects on a table in a virtual room; the status question is written text. faces, pictures and scenes are defined for photographs, drawings or renderings and are the nearest values for objects and people rendered in a virtual world; no value names the rendered cylinder. See not_in_vocabulary."
+          "reasoning": "The cues are computer-rendered 3D avatars, whose face and eyes do the cueing, and a rendered cylinder; the items are rendered 3D kitchen objects on a table in a virtual environment; the status question is written text. faces (human faces, in any format) and text fit exactly. scenes, renderings of a place, fits the rendered setting, although the paper describes only a virtual environment and a table, not a room. pictures, defined for drawings, paintings or photographs of things, is only the nearest value for the rendered 3D objects, and no value names the rendered cylinder. See not_in_vocabulary."
         },
         "emotional_aspect": {
           "value": [],
@@ -694,7 +694,7 @@
           "reasoning": ""
         },
         {
-          "text": "The cue appears - a human avatar sitting behind the table, or a stick - looking or pointing down at the table for 1500 ms.",
+          "text": "The cue appears - a human avatar above the table, or a stick - looking or pointing down at the table for 1500 ms.",
           "basis": "stated",
           "evidence": [
             {
@@ -1115,7 +1115,7 @@
         {
           "part": "rule test_form",
           "proposed": "feature_question",
-          "description": "A question names one studied item and asks about one of its features or states (was the cup full, was the teapot cracked), answered yes or no. Differs from old_new (the item is known to have been studied) and from cued_recall (nothing is produced).",
+          "description": "A question names one studied item and asks about one of its features or states (was the cup full, was the teapot cracked), answered yes or no. Differs from old_new (the item is known to have been studied), from cued_recall (nothing is produced) and from source_attribution (the question is about a feature of the item itself, not the context it was studied in).",
           "evidence": [
             {
               "source": "paper",
@@ -1146,7 +1146,7 @@
         {
           "part": "facet stimulus_type",
           "proposed": "virtual_objects",
-          "description": "Computer-rendered 3D people, objects and props shown in a virtual world through a headset (an avatar, a cylinder, kitchen items on a table). faces, pictures and scenes are defined for photographs, drawings or renderings on a flat display; shapes are simple outlines.",
+          "description": "Computer-rendered 3D objects and props shown in a virtual world through a headset (a cylinder, kitchen items on a table). faces (human faces) covers the avatars and scenes (photographs or renderings of a place) covers the setting, but pictures is defined for drawings, paintings or photographs of things, not rendered 3D objects; shapes are simple outlines.",
           "evidence": [
             {
               "source": "paper",
@@ -1163,6 +1163,488 @@
         }
       ],
       "notes": "Not stated in the paper: the wording of the instructions beyond ignoring the cue, any emphasis on speed or accuracy, the form of the feedback (taken as visual), which cue type the 5 familiarization trials used, the button mapping and how many buttons, whether the participant started each trial, and the avatar creation and rating details, the programming error and Experiment 2's methods, all of which the paper sends to Supplementary materials, which were not read. Response times are not reported. Datasets: participants.tsv of on003702 has 47 rows (lines 2-48; 31 female, 16 male, ages 18-32, 3 left-handed), where the paper reports 49 participants (33 female, 16 male); the dataset README (lines 16-21) agrees with the paper on the task. The README calls valid and invalid trials congruent and incongruent (lines 49-53, 72-74), which means the same thing."
+    },
+    {
+      "task_label": "Socially and non-socially cued item-presence memory task (online)",
+      "experiment": "Experiment 2, an online follow-up with a separate sample of 60 participants and no EEG; the same two cues (avatar and stick) in a simpler memory task.",
+      "summary": "A human avatar's gaze or a stick turns to one side, and five items are shown on the cued side or the other one. A probe item then appears and the participant says whether it was one of the five.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results, Behavioural",
+            "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+          }
+        ],
+        "reasoning": "Five items are presented at encoding and a later probe tests whether an item was among them: material is taken in and then tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say how the five items were given out across trials. In Experiment 1 each trial showed its own set once and tested it once, and the follow-up is taken to work the same way."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is mentioned; the paper does not describe the trial in full, so this is the default, as in Experiment 1."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what came between the five items and the probe. The paper does not describe this for Experiment 2 (its methods are in the supplement, not read); the answer is carried over from Experiment 1, whose simpler follow-up this is."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The probe is judged against the items presented at encoding, so the study display comes first and the test follows it."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Contrary to predictions, working memory for status information was modulated by both the social and non-social cues"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "This finding was replicated in Experiment 2 using a different task."
+            }
+          ],
+          "reasoning": "The authors treat the effect of the cues as an effect on working memory and say Experiment 2 replicated it, so the five items are held for seconds, as in Experiment 1. The length of the interval is not given."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The probe asks only whether an item was one of the five, not where or how it was shown, so what must be kept is the set of items. Whether the items also differed in location or state is not said."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The instructions for Experiment 2 are not given; any of the five items could be probed, and in Experiment 1 all items were to be remembered."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No job during encoding is mentioned. The paper does not describe this for Experiment 2 (its methods are in the supplement, not read); the answer is carried over from Experiment 1, whose simpler follow-up this is."
+        },
+        "test_form": {
+          "value": "old_new",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The participant says whether the probe item was one of the five studied, which is a judgment of whether an item was studied."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing about payment, rewards or an emphasis on speed or accuracy is reported for Experiment 2; as in Experiment 1, nothing is taken to be won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No practice, learning or test phases are described for Experiment 2; as in Experiment 1, every trial is the same game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The cues are an avatar's gaze and a moving stick and the items are presented for encoding, all of which are seen. Whether any sound was used is not said."
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "pictures"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": "The social cue is the avatar, whose face and eyes do the cueing, so faces follows from the two cues. What the five items were is not said; they are taken to be pictures of objects shown on a screen, like the kitchen items of Experiment 1. Online, the stick cue is also a picture of a thing. The answer as a whole rests on the assumption about the items."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": "One of the two cues is the social cue, the avatar of Experiment 1, a depicted person whose gaze turns to one side. The participant's job is about the items, not the avatar, so explicit_social_task does not apply."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keyboard"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The study ran online, so it was taken on the participant's own device; the paper does not say which. A computer screen and keyboard are the usual case for an online study, but a phone or tablet is possible."
+        },
+        "trial_structure": {
+          "value": [
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say how the cue types and validity conditions were ordered in Experiment 2. The paper does not describe this for Experiment 2 (its methods are in the supplement, not read); the answer is carried over from Experiment 1, whose simpler follow-up this is. There, cue type was blocked and valid and invalid trials were mixed."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Feedback is not mentioned for Experiment 2. The paper does not describe this for Experiment 2 (its methods are in the supplement, not read); the answer is carried over from Experiment 1, whose simpler follow-up this is. There, accuracy feedback followed each answer."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": "The task was run online, outside the lab, and no value says so; see not_in_vocabulary. It is not virtual_world: nothing says a headset was used."
+        },
+        "population": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": "The paper gives no ages or other details of the 60 online participants, so no age group can be named."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "items",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Five items per encoding display and one probe item, preceded by a gaze cue from a human avatar or a stick cue; what the items were is not stated in the paper.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A cue - a human avatar's gaze or a moving stick - turns to one side.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Due to its size and motion, in the studies presented here the non-social cue is much more potent than the traditional arrow."
+            }
+          ],
+          "reasoning": "The paper names the two cues of Experiment 1 and says the stick cue was the same moving cue in both studies; that the cue turns to one side follows from the analysis by cue validity."
+        },
+        {
+          "text": "Five items are presented for encoding, on the cued side (valid) or the other side (invalid).",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "presence accuracy for Experiment 2 (C) plotted as a function of cue validity."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": "The number of items is stated; that they appear at a cued or an uncued place follows from the validly and invalidly cued items the results compare. Their timing and layout are not given."
+        },
+        {
+          "text": "A probe item is shown and the participant says whether it was one of the five.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Cue type: human avatar (social), stick (non-social)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue validity: items on the cued side (valid), items on the other side (invalid)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "presence accuracy for Experiment 2 (C) plotted as a function of cue validity."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Presence accuracy (proportion correct)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "presence accuracy for Experiment 2 (C) plotted as a function of cue validity."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_sternberg_item_recognition",
+        "hedvar_id": "",
+        "note": "A small memory set followed by one probe judged in the set or not is the procedure of Sternberg Item Recognition (set size 5 is within its 1-6), not of Change Detection, which Experiment 1 is matched to; the old-new test makes the difference. It is a new variant because a non-predictive gaze or stick cue precedes the items, as in a Posner cueing task (hedtsk_posner_spatial_cueing), and cue validity rather than set size is the manipulation; the items are not said to be digits or letters, and accuracy, not response time, is measured."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Contrary to predictions, working memory for status information was modulated by both the social and non-social cues"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "This finding was replicated in Experiment 2 using a different task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": "As in Experiment 1, a non-predictive directional cue that shifts attention to one side is the orienting response studied in cueing tasks."
+        }
+      ],
+      "participants": {
+        "n": 60,
+        "description": "60 participants tested online, a separate sample from Experiment 1; ages, sex and recruitment are not given in the paper."
+      },
+      "recording": [],
+      "not_in_vocabulary": [
+        {
+          "part": "facet experimental_environment",
+          "proposed": "online",
+          "description": "The participant does the task over the internet on their own device, wherever they are, without an experimenter present. None of virtual_world, augmented_reality, real_world or outdoors applies, and the ordinary lab default is not true.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule study_cue",
+          "proposed": "study_cue: none | location_cue",
+          "description": "Study, then be tested has no rule for a cue before the study display. Here, as in Experiment 1, an avatar's gaze or a stick turns to one side before the items appear on that side or the other, and the validity of the cue is the main manipulation.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural",
+              "quote": "with validly cued items (M = 0.63, s.d. = 0.09) being recalled more accurately than invalidly cued items (M = 0.58, s.d. = 0.07) items for both the social and non-social cues"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The supplement, which holds the methods of Experiment 2, was not read; only two sentences in the Results, a sentence in the Discussion and the Fig. 2 caption describe it. Not stated in the paper: what the items were, their timing and layout, the retention interval, whether absent probes were new items, the share of valid trials, the number of trials, the order of cue types, the instructions, feedback, the device used, and the participants' ages, sex and recruitment. Answers carried over from Experiment 1 are marked assumed. Response times are not reported. The paper writes that validly cued items were recalled more accurately, but the test it describes is recognition of a probe, not recall."
     }
   ]
 }

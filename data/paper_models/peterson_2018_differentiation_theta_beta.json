@@ -74,7 +74,7 @@
       "reasoning": "The screening comes first (fixed). The order of the two perturbation types is counterbalanced across subjects by random assignment. The order of standing and walking within a perturbation type, and the place of the baseline walk, are not stated. Hence mixed.",
       "parts": [
         {
-          "what": "virtual reality motion-sickness screening: 5 minutes walking and jumping around a virtual environment by body gestures, with real and virtual movement deliberately mismatched",
+          "what": "virtual reality motion-sickness screening: 5 minutes standing in place while moving (walking, jumping) through a virtual environment by body gestures tracked by a Kinect, with real and virtual movement deliberately mismatched",
           "task_label": "",
           "catalog_task": "",
           "note": "First. A screening, not a modeled task; two potential subjects were excluded by it. No catalog task applies."
@@ -116,8 +116,8 @@
           },
           {
             "source": "paper",
-            "where": "Discussion, Perturbation-evoked EEG",
-            "quote": "whereas our visual perturbation did not necessitate a physical response."
+            "where": "Discussion, Body sway and muscle response",
+            "quote": "The visual perturbation does not physically alter each subject’s movement, instead relying on the disruption of visual input to require a balance response."
           }
         ],
         "reasoning": "The participant keeps the body upright on a narrow beam, standing or walking, for ten minutes at a time while pulls at the waist or rotations of the view come at times they cannot predict. There are no trials apart from the perturbations and no set movement to carry out; what the body must do comes from how balance stands at that moment. That is Keep control, not Make a movement."
@@ -150,6 +150,11 @@
               "source": "paper",
               "where": "Materials and Methods, Experiment design",
               "quote": "Subjects saw the view of a webcam mounted to the headset. This view was digitally rotated 20° clockwise or counterclockwise for 0.5 s."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, Body sway and muscle response",
+              "quote": "The visual perturbation does not physically alter each subject’s movement, instead relying on the disruption of visual input to require a balance response."
             }
           ],
           "reasoning": "Balance is disturbed by a pull at the waist or by a rotation of the view, and the participant corrects."
@@ -289,16 +294,21 @@
             "continuous_recording",
             "blocked_trials"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Materials and Methods, Experiment design",
               "quote": "Both perturbation types were presented using predefined pseudorandom sequences. Subjects were exposed to each perturbation for 10 min conditions of 150 perturbations each (75 per side)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Subjects were exposed to pull and visual rotation perturbations during separate 10 min trials of standing and walking, leading to four total trials per subject."
             }
           ],
-          "reasoning": "Standing or walking runs without a break for 10 minutes, with perturbations dropped into it; there are no trials the participant starts or ends. Each combination of physical task and perturbation type has its own 10-minute block."
+          "reasoning": "Each combination of physical task and perturbation type has its own 10-minute block, as the paper states. That standing or walking runs without a break for those 10 minutes, with perturbations dropped into it and no trials the participant starts or ends, is not said in so many words; it follows from the description of 10-minute conditions of 150 perturbations each."
         },
         "feedback": {
           "value": [],
@@ -451,7 +461,7 @@
           "reasoning": ""
         }
       ],
-      "material": "A treadmill-mounted balance beam one foot wide; a headset showing a live webcam view of the room that is briefly rotated; motors on either side of the treadmill that pull a cable attached to the safety harness.",
+      "material": "A treadmill-mounted balance beam 12.7 cm wide (room for a single foot); a headset showing a live webcam view of the room that is briefly rotated; motors on either side of the treadmill that pull a cable attached to the safety harness.",
       "combined_with": [
         {
           "game_type": "",
@@ -869,7 +879,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Continuous whole-body control does not fit the vocabulary: no game type is about keeping balance against disturbances (Make a movement is the nearest, with no rule questions to describe the perturbations), and no stimulus modality, stimulus type or device names a force that moves the body, a treadmill, or a harness pull. Modeled as one task entry, with standing and walking as levels of a manipulation, because the paper treats the four trials as one 2 x 2 design with the same instructions; they could be split into two entries if standing and walking are to be compared as separate tasks. Not stated in the paper: the interval between perturbations (on average one every 4 s), whether the timing was predictable, whether arms were crossed while standing, the order of standing and walking, when the baseline walk was recorded, rest between trials, practice, the instruction wording beyond posture and gaze, what happened on a step off the beam, and payment. Whether the headset was worn during the pull trials is not stated directly; the Discussion contrasts the headset with unaltered viewing during the pulls, which suggests it was not. The dataset README agrees with the paper on the task and adds only the channel counts. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was produce_movement as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
+      "notes": "No stimulus modality, stimulus type or device names a force that moves the body, a treadmill, or a harness pull. Modeled as one task entry, with standing and walking as levels of a manipulation, because the paper treats the four trials as one 2 x 2 design with the same instructions; they could be split into two entries if standing and walking are to be compared as separate tasks. Not stated in the paper: the interval between perturbations (on average one every 4 s), whether the timing was predictable, whether arms were crossed while standing, the order of standing and walking, when the baseline walk was recorded, rest between trials, practice, the instruction wording beyond posture and gaze, what happened on a step off the beam, and payment. Whether the headset was worn during the pull trials is not stated directly; the Discussion contrasts the headset with unaltered viewing during the pulls, which suggests it was not. The dataset README agrees with the paper on the task and adds only the channel counts. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was produce_movement as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
     }
   ]
 }
