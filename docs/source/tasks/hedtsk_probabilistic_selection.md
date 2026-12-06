@@ -92,6 +92,10 @@ variant is `hedvar_<task>__<variant>`.
   - The probabilities attached to the symbols change partway through training.
 ```
 
+## Studies compared with this task
+
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

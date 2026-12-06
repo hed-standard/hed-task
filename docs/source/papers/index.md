@@ -6,7 +6,7 @@ Each page models the tasks that one paper runs as games, in the terms of
 carries its basis (stated by a source, inferred, or assumed), how well the vocabulary
 fits it, and the passage it rests on, so that it can be checked against the paper.
 
-38 papers and 86 tasks have been modeled so far.
+40 papers and 89 tasks have been modeled so far.
 What the models could not say with the present vocabulary is collected under
 [Vocabulary gaps](vocabulary_gaps.md).
 
@@ -29,6 +29,8 @@ Models marked **draft** have not been reviewed against their papers.
 | [Cavanagh and Castellanos (2016)](cavanagh_2016_identification_canonical_neural.md) | Oddball task (exemplar task) | [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517), [ds003517](https://openneuro.org/datasets/ds003517) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New variant of the variant "Visual Oddball" of [Oddball Task](../tasks/hedtsk_oddball.md) | 3 | 1 of 18 | 0 | 0 | draft |
 | [Cavanagh and Castellanos (2016)](cavanagh_2016_identification_canonical_neural.md) | Doors gambling task (exemplar task) | [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517), [ds003517](https://openneuro.org/datasets/ds003517) | <a href="../tasks/vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> | New task | - | 0 of 19 | 2 | 2 | draft |
 | [Cavanagh and Castellanos (2016)](cavanagh_2016_identification_canonical_neural.md) | Escape from Asteroid Axon video game | [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517), [ds003517](https://openneuro.org/datasets/ds003517) | <a href="../tasks/vocabulary.html#game-keep-control">Keep control</a> | New task | - | 0 of 17 | 3 | 3 | draft |
+| [Cavanagh et al. (2017)](cavanagh_2017_cognitive_states_influence.md) | Cost of conflict task | [on003506](https://nemar.org/dataexplorer/detail?dataset_id=on003506), [ds003506](https://openneuro.org/datasets/ds003506), [on003509](https://nemar.org/dataexplorer/detail?dataset_id=on003509), [ds003509](https://openneuro.org/datasets/ds003509) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New variant of [Simon Task](../tasks/hedtsk_simon.md) | 11 | 0 of 21 | 2 | 2 | draft |
+| [Cavanagh et al. (2017)](cavanagh_2017_cognitive_states_influence.md) | Value of volition task | [on003506](https://nemar.org/dataexplorer/detail?dataset_id=on003506), [ds003506](https://openneuro.org/datasets/ds003506), [on003509](https://nemar.org/dataexplorer/detail?dataset_id=on003509), [ds003509](https://openneuro.org/datasets/ds003509) | <a href="../tasks/vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> | New variant of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md) | 6 | 0 of 17 | 0 | 0 | draft |
 | [Chen et al. (2022)](chen_2022_resource_assessing_dynamic.md) | Food pre-rating | [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766), [ds003766](https://openneuro.org/datasets/ds003766) | <a href="../tasks/vocabulary.html#game-report-on-self">Report on yourself</a> | New task | - | 2 of 9 | 0 | 0 | draft |
 | [Chen et al. (2022)](chen_2022_resource_assessing_dynamic.md) | Food choice task | [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766), [ds003766](https://openneuro.org/datasets/ds003766) | <a href="../tasks/vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> | New task | - | 1 of 14 | 1 | 1 | draft |
 | [Chen et al. (2022)](chen_2022_resource_assessing_dynamic.md) | Image choice task | [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766), [ds003766](https://openneuro.org/datasets/ds003766) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New task | - | 1 of 18 | 0 | 0 | draft |
@@ -54,6 +56,7 @@ Models marked **draft** have not been reviewed against their papers.
 | [Hollenstein et al. (2018)](hollenstein_2018_zuco_simultaneous_eeg.md) | Task 1: Normal reading (Sentiment) (dataset label sr) | [nm000278](https://doi.org/10.82901/nemar.nm000278), [q3zws](https://doi.org/10.17605/OSF.IO/Q3ZWS) | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | New task | - | 2 of 12 | 0 | 0 | draft |
 | [Hollenstein et al. (2018)](hollenstein_2018_zuco_simultaneous_eeg.md) | Task 2: Normal reading (Wikipedia) (dataset label nr) | [nm000278](https://doi.org/10.82901/nemar.nm000278), [q3zws](https://doi.org/10.17605/OSF.IO/Q3ZWS) | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | New task | - | 2 of 11 | 0 | 0 | draft |
 | [Hollenstein et al. (2018)](hollenstein_2018_zuco_simultaneous_eeg.md) | Task 3: Task-specific reading (Wikipedia) (dataset label tsr) | [nm000278](https://doi.org/10.82901/nemar.nm000278), [q3zws](https://doi.org/10.17605/OSF.IO/Q3ZWS) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New task | - | 3 of 18 | 1 | 1 | draft |
+| [Jacobsen and Ferris (2023)](jacobsen_2023_electrocortical_activity_correlated.md) | Split-belt treadmill walking | [on004475](https://nemar.org/dataset/on004475), [ds004475](https://doi.org/10.18112/openneuro.ds004475.v1.0.0) | <a href="../tasks/vocabulary.html#game-keep-control">Keep control</a> | New task | - | 0 of 12 | 4 | 6 | draft |
 | [Kappenman et al. (2021)](kappenman_2021_erp_core.md) | flankers | [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Standard form of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | 3 | 1 of 18 | 0 | 0 | draft |
 | [Kappenman et al. (2021)](kappenman_2021_erp_core.md) | P3 | [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New variant of the variant "Visual Oddball" of [Oddball Task](../tasks/hedtsk_oddball.md) | 5 | 0 of 17 | 1 | 1 | draft |
 | [Kappenman et al. (2021)](kappenman_2021_erp_core.md) | MMN | [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | 4 | 1 of 10 | 1 | 1 | draft |
@@ -113,6 +116,7 @@ Brennan and Hale (2019) <brennan_2019_alice_listening>
 Campbell et al. (2023) <campbell_2023_electrophysiological_markers_aberrant>
 Cao et al. (2019) <cao_2019_sustained_attention_driving>
 Cavanagh and Castellanos (2016) <cavanagh_2016_identification_canonical_neural>
+Cavanagh et al. (2017) <cavanagh_2017_cognitive_states_influence>
 Chen et al. (2022) <chen_2022_resource_assessing_dynamic>
 Chen et al. (2023) <chen_2023_large_finer_grained>
 Diesburg et al. (2021) <diesburg_2021_stop_signal_dbs>
@@ -125,6 +129,7 @@ Gregory et al. (2022) <gregory_2021_eeg_alpha_theta>
 Haufe et al. (2011) <haufe_2011_eeg_potentials_predict>
 He et al. (2025) <he_2025_vocalmind_stereotactic_eeg>
 Hollenstein et al. (2018) <hollenstein_2018_zuco_simultaneous_eeg>
+Jacobsen and Ferris (2023) <jacobsen_2023_electrocortical_activity_correlated>
 Kappenman et al. (2021) <kappenman_2021_erp_core>
 Keles et al. (2024) <keles_2024_multimodal_single_neuron>
 Langer et al. (2017) <langer_2017_hbn_eeg>

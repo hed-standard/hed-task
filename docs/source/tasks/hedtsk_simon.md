@@ -115,6 +115,10 @@ variant is `hedvar_<task>__<variant>`.
   - The response is a mouse movement to an upper-left or upper-right target and the cursor path is the measure; the trial design is unchanged.
 ```
 
+## Studies compared with this task
+
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 11 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:
