@@ -92,6 +92,10 @@ variant is `hedvar_<task>__<variant>`.
   - One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.
 ```
 
+## Studies compared with this task
+
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 8 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

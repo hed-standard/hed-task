@@ -27,7 +27,8 @@ Stroop Color-Word Task, the N-Back Task and the Iowa Gambling Task, drawn from t
 {{ n_variants }} variants and links to {{ n_processes }} cognitive processes. The next
 step is to model the tasks of individual papers and datasets in the same terms;
 [The modeling process](modeling_process.md) says how, and gives the template that is
-filled in for a paper.
+filled in for a paper; the first models are under
+[Task models of papers](papers/index.md).
 
 New here? Start with the [Introduction](introduction.md). To look up a task or to tag a
 dataset, see [How to use the task catalog](how_to_use_the_catalog.md).
@@ -71,6 +72,13 @@ how_to_use_the_catalog
 tasks/index
 processes/index
 task_process_links
+```
+
+```{toctree}
+:hidden:
+:caption: Paper models
+
+papers/index
 ```
 
 ```{toctree}

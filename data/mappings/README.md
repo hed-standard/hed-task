@@ -4,7 +4,7 @@ Four TSV tables, each keyed by a unique entity id, generated and refreshed by `s
 
 | File                       | Rows | Key                | Direction                    |
 | -------------------------- | ---- | ------------------ | ---------------------------- |
-| `hed_task_to_atlas.tsv`    | 110  | `hedtsk_id`        | HED task -> Atlas task       |
+| `hed_task_to_atlas.tsv`    | 112  | `hedtsk_id`        | HED task -> Atlas task       |
 | `atlas_task_to_hed.tsv`    | 857  | `atlas_id`         | Atlas task -> HED task       |
 | `hed_process_to_atlas.tsv` | 172  | `hed_process_id`   | HED process -> Atlas concept |
 | `atlas_concept_to_hed.tsv` | 918  | `atlas_concept_id` | Atlas concept -> HED process |
@@ -33,8 +33,8 @@ All four tables are curated. Every row carries a `match_type`, every matched row
 
 | Table                      | Rows | exact | close | related | none |
 | -------------------------- | ---- | ----- | ----- | ------- | ---- |
-| `hed_task_to_atlas.tsv`    | 110  | 73    | 14    | 4       | 19   |
-| `atlas_task_to_hed.tsv`    | 857  | 98    | 189   | 24      | 546  |
+| `hed_task_to_atlas.tsv`    | 112  | 75    | 14    | 4       | 19   |
+| `atlas_task_to_hed.tsv`    | 857  | 100   | 190   | 24      | 543  |
 | `hed_process_to_atlas.tsv` | 172  | 102   | 14    | 23      | 33   |
 | `atlas_concept_to_hed.tsv` | 918  | 102   | 14    | 16      | 786  |
 
@@ -52,7 +52,7 @@ Two more tables, built and refreshed by `src/build_cogpo_maps.py` from `data/cog
 
 | File                        | Rows | Key         | Direction                  |
 | --------------------------- | ---- | ----------- | -------------------------- |
-| `hed_task_to_cogpo.tsv`     | 110  | `hedtsk_id` | HED task -> CogPO paradigm |
+| `hed_task_to_cogpo.tsv`     | 112  | `hedtsk_id` | HED task -> CogPO paradigm |
 | `cogpo_paradigm_to_hed.tsv` | 86   | `cogpo_id`  | CogPO paradigm -> HED task |
 
 The reverse table holds the 83 paradigm classes of the OWL release plus the three paradigms that exist only on the CogPO wiki (Delayed Match To Sample, Sleep, Tower of London); `cogpo_source` says which (`owl` or `wiki`), and a wiki-only row's id is its wiki title. `cogpo_id` is the last segment of the class IRI: `COGPO_00092` for most classes, a name such as `Naming_(Overt)_Paradigm` for the ten whose IRI is a name.
@@ -65,10 +65,10 @@ Both tables were hand-checked on 2026-09-22 against the CogPO definitions. Every
 
 | Table                       | Rows | exact | close | related | none |
 | --------------------------- | ---- | ----- | ----- | ------- | ---- |
-| `hed_task_to_cogpo.tsv`     | 110  | 24    | 22    | 26      | 38   |
-| `cogpo_paradigm_to_hed.tsv` | 86   | 26    | 16    | 8       | 36   |
+| `hed_task_to_cogpo.tsv`     | 112  | 24    | 23    | 26      | 39   |
+| `cogpo_paradigm_to_hed.tsv` | 86   | 26    | 17    | 8       | 35   |
 
-Of the 36 unmatched CogPO classes, 15 are task-shaped paradigms the Catalog lacks (Braille reading, deception, counting or calculation, film viewing, motor and visual imagery, music, olfactory discrimination, overt reading, recitation, video games, word-stem completion, divided auditory attention), 11 are physiological procedures, 6 are motor acts, 3 are broad perceptual classes and 1 is an imaging protocol. Three reverse rows resolve to a Catalog variant rather than a task (Visual Oddball, Saccades, Word Generation (Covert)); Auditory Oddball and Delayed Non Match To Sample are task rows, because their forms are now the Oddball Task's standard form and a manipulation of Delayed Match-to-Sample.
+Of the 35 unmatched CogPO classes, 14 are task-shaped paradigms the Catalog lacks (Braille reading, deception, film viewing, motor and visual imagery, music, olfactory discrimination, overt reading, recitation, video games, word-stem completion, divided auditory attention), 11 are physiological procedures, 6 are motor acts, 3 are broad perceptual classes and 1 is an imaging protocol. Three reverse rows resolve to a Catalog variant rather than a task (Visual Oddball, Saccades, Word Generation (Covert)); Auditory Oddball and Delayed Non Match To Sample are task rows, because their forms are now the Oddball Task's standard form and a manipulation of Delayed Match-to-Sample.
 
 ## NEMAR task labels to HED tasks (preliminary)
 
@@ -78,8 +78,8 @@ It has one row per dataset and BIDS task label (2946 rows over 900 datasets, mir
 
 | `match_type` | Rows | Meaning at this stage                                      |
 | ------------ | ---- | ---------------------------------------------------------- |
-| `task`       | 383  | A name coincidence with a HED task, `confidence` `review`  |
+| `task`       | 382  | A name coincidence with a HED task, `confidence` `review`  |
 | `variant`    | 1    | A name coincidence with a variant, `confidence` `review`   |
-| `unresolved` | 2562 | No automatic match; says nothing about whether a task fits |
+| `unresolved` | 2563 | No automatic match; says nothing about whether a task fits |
 
 The columns `differs` and `proposal` are empty; they are reserved for curation. How the table will be curated, and whether task labels and short descriptions are enough evidence for it, is not yet decided.

@@ -22602,11 +22602,21 @@
         ]
       },
       {
-        "variant_id": "hedvar_sternberg_item_recognition__sternberg_with_irrelevant_items",
-        "name": "Sternberg with Irrelevant Items",
-        "note": "Some set items are cued as not to be remembered, or extra items are shown during the delay, and some probes match these, so one or both of the study instruction and the interval filler change.",
+        "variant_id": "hedvar_sternberg_item_recognition__sternberg_with_ignored_items",
+        "name": "Sternberg with Ignored Items",
+        "note": "Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.",
         "rules": {
-          "study_instruction": "remember_or_forget_by_cue",
+          "study_instruction": "remember_or_forget_by_cue"
+        },
+        "hed_process_ids": [
+          "hed_interference_control"
+        ]
+      },
+      {
+        "variant_id": "hedvar_sternberg_item_recognition__sternberg_with_delay_distractors",
+        "name": "Sternberg with Delay Distractors",
+        "note": "Extra items that are not to be remembered are shown during the delay, and some probes match them.",
+        "rules": {
           "interval_filler": "interference_list"
         },
         "hed_process_ids": [
@@ -34497,6 +34507,320 @@
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-11-11",
+        "roles": [
+          "review"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_mental_arithmetic",
+    "canonical_name": "Mental Arithmetic Task",
+    "aliases": [
+      "Mental Calculation Task",
+      "Arithmetic Task",
+      "Mental Arithmetic",
+      "Serial Subtraction",
+      "Serial Sevens"
+    ],
+    "short_definition": "Participant works out the answer to an arithmetic problem in the head, without paper or a calculator, and gives the result; speed and accuracy are measured as the size and kind of the problem change.",
+    "description": "A problem of addition, subtraction, multiplication or division is shown or spoken, and the participant works out the answer mentally and says, types or selects it. Difficulty is set by the size of the numbers, by the operation, and by whether a digit must be carried or borrowed. Small problems such as single-digit sums are mostly recalled from memory; larger ones have to be calculated in steps while intermediate results are held in mind, so response time rises with problem size. The task is used to study number processing and calculation in their own right, and also as a way to load working memory or to put a participant under stress. In the load and stress uses the usual form is serial subtraction: the participant counts down from a starting number in steps of a fixed amount for a block of time. When each response in a list is to be judged against the item before it rather than worked out, the task is not this one.",
+    "inclusion_test": {
+      "procedure": [
+        "An arithmetic problem is shown or spoken.",
+        "The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result."
+      ],
+      "manipulations": [
+        "Problem size (number of digits)",
+        "Operation (addition, subtraction, multiplication, division)",
+        "Carrying or borrowing required or not",
+        "Answer produced versus a shown answer verified",
+        "Time limit per problem"
+      ],
+      "measurements": [
+        "Response time per problem",
+        "Accuracy",
+        "Number of problems or steps completed in a fixed time",
+        "Reported strategy (recalled or calculated)"
+      ]
+    },
+    "game_type": "solve_problem",
+    "motivators": {
+      "drive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {
+      "stimulus_modality": [
+        "visual"
+      ],
+      "stimulus_type": [
+        "digits"
+      ],
+      "trial_structure": [
+        "self_paced_trials"
+      ],
+      "population": [
+        "young_adults"
+      ]
+    },
+    "settings": [
+      "number_of_trials"
+    ],
+    "material": "Arithmetic problems made of numbers and an operation sign, one problem at a time.",
+    "candidates": [
+      "cand_facet__stimulus_type__arithmetic_problems",
+      "cand_solve_problem__answer_form__verbal_answer"
+    ],
+    "variants": [
+      {
+        "variant_id": "hedvar_mental_arithmetic__serial_subtraction",
+        "name": "Serial Subtraction",
+        "note": "Instead of separate problems, the participant is given a starting number and a step and keeps subtracting the step from the last result for a block of time; only the start is presented.",
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "task_io_device": [
+            "examiner"
+          ]
+        }
+      },
+      {
+        "variant_id": "hedvar_mental_arithmetic__answer_verification",
+        "name": "Answer Verification",
+        "note": "The problem is shown with an answer, and the participant says whether the answer is right or wrong instead of producing it.",
+        "task_facets": {
+          "task_io_device": [
+            "computer_screen",
+            "keyboard"
+          ]
+        },
+        "candidates": [
+          "cand_solve_problem__answer_form__choose_option"
+        ]
+      },
+      {
+        "variant_id": "hedvar_mental_arithmetic__arithmetic_under_stress",
+        "name": "Arithmetic under Time Pressure and Evaluation",
+        "note": "Problems are given under a tight time limit, with feedback on errors and an observer or a shown comparison with other people's scores, in order to put the participant under stress.",
+        "task_facets": {
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "emotional_aspect": [
+            "emotion_induction"
+          ],
+          "social_aspect": [
+            "being_observed"
+          ]
+        }
+      },
+      {
+        "variant_id": "hedvar_mental_arithmetic__spoken_problems",
+        "name": "Spoken Problems",
+        "note": "The problems are heard instead of read, so the numbers themselves have to be held in mind while the answer is worked out.",
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ]
+        }
+      }
+    ],
+    "source_task_numbers": [],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "executive_and_reasoning",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "An answer is worked out in steps from the numbers given"
+      },
+      {
+        "family_id": "working_memory_span",
+        "role": "secondary",
+        "confidence": "high",
+        "rationale": "Intermediate results are held and updated while calculating"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_working_memory",
+      "hed_verbal_working_memory",
+      "hed_working_memory_updating",
+      "hed_retrieval",
+      "hed_strategy_use"
+    ],
+    "references": [
+      {
+        "title": "Cognitive arithmetic: A review of data and theory",
+        "authors": "Ashcraft, M. H.",
+        "year": 1992,
+        "journal": "Cognition",
+        "venue": "Cognition",
+        "venue_type": "journal",
+        "volume": "44",
+        "issue": "1-2",
+        "pages": "75-106",
+        "ids": {
+          "doi": "10.1016/0010-0277(92)90051-i",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/0010-0277(92)90051-i",
+        "oa_status": "unknown",
+        "citation_string": "Ashcraft, M. H. (1992). Cognitive arithmetic: A review of data and theory. *Cognition*, 44(1-2), 75-106.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-12-04",
+        "roles": [
+          "review"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_meditation",
+    "canonical_name": "Meditation Task",
+    "aliases": [
+      "Focused Attention Meditation",
+      "Breath Awareness Meditation",
+      "Mindfulness Meditation",
+      "Meditation Block"
+    ],
+    "short_definition": "Participant sits still, usually with eyes closed, and keeps attention on the breath for a block of several minutes, bringing it back whenever it wanders; nothing is presented and nothing is reported during the block.",
+    "description": "The participant is asked to sit quietly, usually with eyes closed, and to keep attention on the sensations of breathing. When they notice that the mind has wandered they are to bring attention back to the breath without judging the lapse. The block lasts from a few minutes to half an hour, and no stimulus is presented and no response is required while it runs. The task is used to study the state itself, to compare people with long practice against novices, and to compare meditation against rest or instructed mind wandering in the same people. Other practices replace the breath with another object or with none: a silently repeated phrase, open awareness of whatever arises, or feelings of goodwill toward others. What happened during the block can be asked afterwards, for example how deep the meditation was or how often the mind wandered. When the participant must press a button on each breath, or whenever they catch the mind wandering, there is a response to score and the task is no longer only holding a state.",
+    "inclusion_test": {
+      "procedure": [
+        "Participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make.",
+        "The instruction is to keep attention on a chosen object, usually the breath, and to return to it whenever attention wanders."
+      ],
+      "manipulations": [
+        "Kind of practice (focused attention, open monitoring, mantra, loving-kindness)",
+        "Experience of the participant (long-term practitioner or novice)",
+        "Comparison state (rest, instructed mind wandering)",
+        "Block duration",
+        "Eye state (open or closed)"
+      ],
+      "measurements": [
+        "Spontaneous EEG or MEG spectra during the block",
+        "fMRI activity and connectivity during the block",
+        "Heart rate and respiration",
+        "Ratings after the block (depth of meditation, mind wandering, drowsiness)"
+      ]
+    },
+    "game_type": "hold_state",
+    "motivators": {
+      "drive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {
+      "trial_structure": [
+        "continuous_recording"
+      ],
+      "population": [
+        "adults"
+      ]
+    },
+    "settings": [
+      "block_duration"
+    ],
+    "variants": [
+      {
+        "variant_id": "hedvar_meditation__open_monitoring",
+        "name": "Open Monitoring Meditation",
+        "note": "There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them."
+      },
+      {
+        "variant_id": "hedvar_meditation__mantra",
+        "name": "Mantra Meditation",
+        "note": "The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath."
+      },
+      {
+        "variant_id": "hedvar_meditation__loving_kindness",
+        "name": "Loving-Kindness Meditation",
+        "note": "The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.",
+        "task_facets": {
+          "emotional_aspect": [
+            "emotion_induction"
+          ]
+        }
+      },
+      {
+        "variant_id": "hedvar_meditation__own_practice",
+        "name": "Practitioner's Own Practice",
+        "note": "Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between groups."
+      },
+      {
+        "variant_id": "hedvar_meditation__guided",
+        "name": "Guided Meditation",
+        "note": "Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.",
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "task_io_device": [
+            "headphones"
+          ]
+        }
+      }
+    ],
+    "source_task_numbers": [],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "spontaneous_thought",
+        "role": "primary",
+        "confidence": "review",
+        "rationale": "A held mental state with nothing presented, usually compared with rest or mind wandering"
+      },
+      {
+        "family_id": "metacognition_and_interoception",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "Attention is kept on the sensations of breathing and lapses are noticed"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_sustained_attention",
+      "hed_interoceptive_awareness",
+      "hed_mind_wandering",
+      "hed_metacognitive_control"
+    ],
+    "references": [
+      {
+        "title": "Attention regulation and monitoring in meditation",
+        "authors": "Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J.",
+        "year": 2008,
+        "journal": "Trends in Cognitive Sciences",
+        "venue": "Trends in Cognitive Sciences",
+        "venue_type": "journal",
+        "volume": "12",
+        "issue": "4",
+        "pages": "163-169",
+        "ids": {
+          "doi": "10.1016/j.tics.2008.01.005",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.tics.2008.01.005",
+        "oa_status": "unknown",
+        "citation_string": "Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163-169.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-12-04",
         "roles": [
           "review"
         ]

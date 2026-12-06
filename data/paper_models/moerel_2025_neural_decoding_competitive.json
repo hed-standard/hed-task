@@ -1,0 +1,763 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. L., Smit, S., & Varlet, M. (2025). Neural decoding of competitive decision-making in Rock-Paper-Scissors. Social Cognitive and Affective Neuroscience, 20(1), nsaf101.",
+    "doi": "10.1093/scan/nsaf101",
+    "pmid": "",
+    "url": "https://doi.org/10.1093/scan/nsaf101",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006761",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006761"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006761",
+        "url": "https://openneuro.org/datasets/ds006761"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. It refers to no supplement; analysis code is on OSF (not read).",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on006761 (OpenNeuro ds006761): a two-sentence description of the experiment and its length. The mirror holds no events sidecar.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG hyperscanning session",
+      "description": "Two participants, in separate rooms and each wearing a 64-channel EEG cap, play 480 games of Rock-Paper-Scissors against each other in 12 blocks of 40 games. The game takes about 45 minutes of a session of about 2 hours.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and experiment",
+          "quote": "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games, and took approximately 45 minutes to complete."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "The EEG session took approximately 2 hours in total to complete"
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Experiment Details",
+          "quote": "Experiment length: 1 hour"
+        }
+      ],
+      "reasoning": "There is one task, so there is no order of parts to set. The rest of the 2-hour session (cap preparation, instructions, any practice) is not described. The dataset README gives the experiment length as 1 hour against the paper's 45 minutes.",
+      "parts": [
+        {
+          "what": "Rock-Paper-Scissors against the other participant",
+          "task_label": "Rock-Paper-Scissors game",
+          "catalog_task": "",
+          "note": "480 games in 12 blocks of 40, about 45 minutes."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Rock-Paper-Scissors game",
+      "experiment": "The only task of the study; both players of a pair are recorded with EEG at the same time (hyperscanning).",
+      "summary": "Two people in separate rooms play Rock-Paper-Scissors against each other on computers. In each game the player first thinks about which move to make, then picks Rock, Paper or Scissors with one of three buttons, and then sees both players' moves and who won.",
+      "game_type": {
+        "value": "interact_with_agent",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment",
+            "quote": "During the experiment, the two participants in each pair played a computerised version of the competitive Rock–Paper–Scissors game."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment",
+            "quote": "The outcome of the game is determined by three rules (Fig. 1b): Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie."
+          }
+        ],
+        "reasoning": "Whether a move wins, loses or draws depends on the other player's move, and the other player, a real person, has a stake in the same outcome."
+      },
+      "rules": {
+        "exit_option": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "If one of the participants did not respond, the other participant won the game."
+            }
+          ],
+          "reasoning": "No way to leave the game is described; not responding is not an exit, because it loses the game."
+        },
+        "move_order": {
+          "value": "simultaneous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants. The Response phase was followed by the Feedback phase, where the outcome of the game was displayed for 1 s. Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen."
+            }
+          ],
+          "reasoning": "Both players respond in the same 2-s Response window and see the other's move only on the Feedback screen that follows, so neither sees the other's move before making their own."
+        },
+        "partner": {
+          "value": "human",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "During the experiment, the two participants in each pair played a computerised version of the competitive Rock–Paper–Scissors game. Participants were seated behind a computer screen in separate rooms."
+            }
+          ],
+          "reasoning": "The opponent is the other participant of the pair, a real person in another room."
+        },
+        "players_acting": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+            }
+          ],
+          "reasoning": ""
+        },
+        "repetition": {
+          "value": "iterated",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games"
+            }
+          ],
+          "reasoning": "The same two participants play all 480 games against each other."
+        },
+        "transfer_transformation": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "reward_goal"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.”"
+            }
+          ],
+          "reasoning": "Winning the game is what the game is about. The paper does not say what the players were told to aim for; that each tried to win is inferred from the game being presented as a competition with a win, loss or draw shown after every game."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "For each player, wins, losses, or draws therefore have equal probability."
+            }
+          ],
+          "reasoning": "Each game can be won or lost (or drawn)."
+        },
+        "earned_by": {
+          "value": "joint_moves",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie."
+            }
+          ],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The EEG session took approximately 2 hours in total to complete, and participants received a payment of $60 AUD."
+            }
+          ],
+          "reasoning": "The only payment mentioned is the fixed payment for taking part, which is not a motivator. No money, points or bonus for winning is mentioned, so the outcome of a game is the win, loss or draw shown on the screen with nothing behind it."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "All 480 games are played in the same way. The Decision, Response and Feedback phases the paper names are stages within each game, not phases of the experiment in the sense of the vocabulary."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The experiment was displayed on a mid-grey background using a VIEWPixx monitor at 120 Hz, using custom C++ code."
+            }
+          ],
+          "reasoning": "Everything is shown on the screen; no sound is mentioned."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "During the Response phase, participants saw a prompt to “Select your response,” and the three options were displayed as a cartoon of the hand shapes associated with the game (Fig. 1a); Rock was displayed as a fist, Paper as an open hand, and Scissors as a fist with the index and middle fingers extended, forming a V."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.”"
+            }
+          ],
+          "reasoning": "The moves are cartoon pictures of hand shapes; the prompts and the outcome are short phrases. The fixation cross on the Decision screen is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_interaction"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "During the experiment, the two participants in each pair played a computerised version of the competitive Rock–Paper–Scissors game."
+            }
+          ],
+          "reasoning": "The opponent is a real person playing at the same time."
+        },
+        "task_io_device": {
+          "value": [
+            "button_box",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "During this phase, participants used a 3-button box to select their response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Participants were seated behind a computer screen in separate rooms."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants."
+            }
+          ],
+          "reasoning": "Every game runs on fixed timing whatever the players do. The 12 blocks differ only in the button mapping, which is counterbalancing rather than a condition, so blocked_trials is not given."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen. If no response was given, “No Response” was displayed. The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.”"
+            }
+          ],
+          "reasoning": "After every game the player learns the outcome, but there is no right or wrong move: the screen shows both players' moves and who won. trial_feedback is defined as right or wrong after each trial, so it is only the nearest value. See not_in_vocabulary."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Participants in this sample were 38 females/22 males/2 non-binary, 55 right-handed/6 left-handed/1 ambidextrous, mean age 27.85 years, SD = 6.73 years, range 18–47 years."
+            }
+          ],
+          "reasoning": "Mean age 27.85, range 18 to 47, so both young adults and adults took part."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "3",
+          "unit": "moves (Rock, Paper, Scissors)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "480 in 12 blocks of 40",
+          "unit": "games",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2 (Decision screen); 1 (Feedback screen)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "2",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 45 (game); about 120 (whole EEG session)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "divided into 12 blocks of 40 games, and took approximately 45 minutes to complete."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The EEG session took approximately 2 hours in total to complete"
+            }
+          ],
+          "reasoning": "The dataset README gives 1 hour for the experiment."
+        }
+      ],
+      "material": "Cartoon pictures of a fist (Rock), an open hand (Paper) and a V of two fingers (Scissors), about 8.2 degrees wide, on a mid-grey screen, with short text prompts and a feedback screen showing both players' moves and the outcome.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation cross and the prompt \"Make a decision\" are shown for 2 s; the player decides which move to make.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Decision screen consisted of a central fixation cross and a prompt to “Make a decision.” During this phase, the participants could decide which response to select."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The prompt \"Select your response\" appears with pictures of the three hand shapes side by side; the player presses the one of three buttons whose position matches the chosen picture. The screen ends after 2 s whether or not the player has responded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "During the Response phase, participants saw a prompt to “Select your response,” and the three options were displayed as a cartoon of the hand shapes associated with the game (Fig. 1a)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The order of the three stimuli on the screen indicated the mapping between the buttons and responses, and the response mapping therefore changed between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 1 s the screen shows player 1's move on the left, player 2's on the right (or \"No Response\"), and above them \"Player 1 wins\", \"Player 2 wins\" or \"Draw\". A player who did not respond loses the game.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The Response phase was followed by the Feedback phase, where the outcome of the game was displayed for 1 s. Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen. If no response was given, “No Response” was displayed. The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.” If one of the participants did not respond, the other participant won the game."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next game follows; 40 games make a block and 12 blocks make the experiment.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games"
+            }
+          ],
+          "reasoning": "The paper does not say whether there is any interval between games or a pause between blocks."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Button mapping: the left-to-right order of the three pictures, and so which button means which move, drawn at random for each player and each block (counterbalancing, not a condition of interest)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "The order of the Rock, Paper, and Scissors images was chosen at random for each participant and each block but stayed the same for all games within a block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Decoding analysis",
+              "quote": "In addition, the mapping between the responses and buttons differed between the participants in the dyad"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Own move and opponent's move, in the current and in the previous game: Rock, Paper, Scissors (chosen by the players, not set by the experimenters; the classes decoded from the EEG)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Decoding analysis",
+              "quote": "classifier to determine if there was information about (i) the response made by the player, (ii) the response made by the other player, (iii) the player’s response in the prior trial, and (iv) the response of the other player in the prior trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Outcome of the previous game: win, loss, draw (arises from play; used to split response changes)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioural analysis",
+              "quote": "Additionally, we assessed the distribution of response changes between consecutive responses, split by the outcome of the previous game."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Overall match result: winner, loser of the 480 games (a grouping made after play)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioural strategies and biases",
+              "quote": "The overall match winner is defined as the person with the greatest number of wins out of the full 480 games."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Distribution of game outcomes per pair: wins of the overall winner, wins of the overall loser, draws",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioural analysis",
+              "quote": "we obtained the distribution of game outcomes across pairs, categorising results as wins for the overall match winner, wins for the overall match loser, or ties."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response bias: how often the most, middle and least chosen moves are played, and which moves they are",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioural analysis",
+              "quote": "We examined the response bias by analysing how frequently the most, mid, and least chosen responses were played."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rate of changing move from one game to the next, by the outcome of the previous game",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioural analysis",
+              "quote": "Additionally, we assessed the distribution of response changes between consecutive responses, split by the outcome of the previous game."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Predictability of each player's moves: accuracy of a Markov chain model using 5 to 100 previous games",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioural analysis",
+              "quote": "Finally, we used a Markov chain model (Norris 1998) with varying window sizes (5 to 100 previous games, in steps of 1) to predict each player’s most likely response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG decoding accuracy, per 250-ms time bin across the Decision, Response and Feedback screens, of the player's own move, the opponent's move, and both players' moves in the previous game; with channel-searchlight topographies, and split by overall winners and losers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Decoding analysis",
+              "quote": "classifier to determine if there was information about (i) the response made by the player, (ii) the response made by the other player, (iii) the player’s response in the prior trial, and (iv) the response of the other player in the prior trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG acquisition and pre-processing",
+              "quote": "We then averaged the resulting data into 250 ms time bins, resulting in a total of 20 time bins for the 0 to 5000 ms time-course."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is Rock-Paper-Scissors or another zero-sum competitive game. The nearest is hedtsk_prisoners_dilemma (interact_with_agent, simultaneous moves; its variant hedvar_prisoners_dilemma__iterated_pd_repeated_games has the same partner over many rounds with trial feedback), but its inclusion test requires a cooperate-or-defect choice under a payoff matrix in which mutual cooperation beats mutual defection, and it is played for money. Here there are three moves in a cycle, one player's win is the other's loss, nothing can be gained by cooperating, and nothing is paid. The other interact_with_agent tasks (dictator, ultimatum, trust games, false belief) divide or transfer an amount. Proposed new task: Rock-Paper-Scissors (repeated zero-sum competitive game)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_competition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "a classic paradigm for studying competitive decision-making"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_social_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "this game can serve as a useful model to investigate the neural processes underlying strategic decision-making in a competitive context that requires randomness."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "we found information about decisions made by participants during gameplay, revealing certain strategies."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_other_distinction",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In this study, we investigated how the brain encodes self-other decision-related information during the competitive Rock–Paper–Scissors game."
+            }
+          ],
+          "reasoning": "The authors decode self-related and other-related information separately; whether this is the catalog's self-other distinction process is the coder's reading."
+        },
+        {
+          "process_id": "hed_perspective_taking",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "(ii) the prediction about the likely response of the opponent"
+            }
+          ],
+          "reasoning": "Predicting the opponent's next move calls for taking the opponent's point of view; the paper found no neural evidence of such a prediction at the group level."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Each game ends in choosing one of three moves and mapping it to a button whose meaning changes between blocks."
+        }
+      ],
+      "participants": {
+        "n": 62,
+        "description": "62 participants in 31 pairs (68 in 34 pairs were tested; three pairs' data were excluded): 38 female, 22 male, 2 non-binary; 55 right-handed, 6 left-handed, 1 ambidextrous; mean age 27.85 years (SD 6.73, range 18-47); normal or corrected-to-normal vision."
+      },
+      "recording": [
+        "EEG (64 channels, BioSemi Active-Two, 2048 Hz), both players of a pair recorded at once (hyperscanning)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule payoff_structure",
+          "proposed": "zero_sum",
+          "description": "A rule question for interact_with_agent on how the players' payoffs are related. Here one player's win is the other's loss (a pure competition, with three moves in a cycle), as against the mixed motives of the Prisoner's Dilemma or the shared payoff of a cooperative game. The present rules (exit, move order, partner, players, repetition, transfer) cannot tell Rock-Paper-Scissors from an iterated simultaneous Prisoner's Dilemma.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie. For each player, wins, losses, or draws therefore have equal probability."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet feedback",
+          "proposed": "outcome_feedback",
+          "description": "After each trial the player sees the outcome of a game with no correct move - here both players' moves and who won - rather than whether the response was right or wrong.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: the instructions beyond the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read."
+    }
+  ]
+}

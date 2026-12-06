@@ -1,0 +1,2751 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
+    "doi": "10.3389/fnhum.2020.00246",
+    "pmid": "",
+    "url": "https://www.frontiersin.org/articles/10.3389/fnhum.2020.00246/full",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004350",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004350"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004350",
+        "url": "https://openneuro.org/datasets/ds004350"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Material of the paper, which the paper cites for a video of a feedback block (Supplementary Video 1). Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004350 (OpenNeuro ds004350): the three executive tasks, the design and the exclusion note.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Day 1: pre-training battery and first training session",
+      "description": "64-channel EEG. The executive functioning battery (N-back, SART, local-global; about 40 min) and the first neurofeedback session (1-min start baseline, six 5-min feedback blocks, end baseline), then the strategy question.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Protocol",
+          "quote": "On the first and last days of neurofeedback training participants completed the Executive Functioning Battery"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Protocol",
+          "quote": "The EF battery was collected pre-neurofeedback on the first session and post-neurofeedback on the last session."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, EEG Recordings",
+          "quote": "Days 1 and 8 included the pre and post executive functioning assessments in addition to the first and last session of Neurofeedback."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Executive Functioning Tasks",
+          "quote": "One the first and last day, participants performed and executive functioning battery consisting of a n-back task, SART, and a Local Global task."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, Experiment Design",
+          "quote": "Two sessions of each task were conducted on the first and last day of the neurofeedback experiment with 24 participants"
+        }
+      ],
+      "reasoning": "The paper says the battery was collected pre-neurofeedback on the first day, which suggests it came before the first training session; the order of the three tasks within the battery is not stated.",
+      "parts": [
+        {
+          "what": "N-back task",
+          "task_label": "N-back task, 1- to 3-back (dataset label NB)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated. 280 letters at each of three loads."
+        },
+        {
+          "what": "SART",
+          "task_label": "Sustained Attention to Response Task, SART (dataset label SART)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated. 250 digits, about 10 min."
+        },
+        {
+          "what": "Local-global task",
+          "task_label": "Local-global task (dataset label LG)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated. 200 trials in 4 blocks."
+        },
+        {
+          "what": "Neurofeedback training session 1",
+          "task_label": "Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback)",
+          "catalog_task": "",
+          "note": "1-min start baseline with the display off (calibration), then six 5-min feedback blocks with 2-3 min breaks."
+        },
+        {
+          "what": "End baseline (resting EEG)",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Duration not stated."
+        },
+        {
+          "what": "Question on whether a strategy could be used",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Asked after the daily training; its form is not described."
+        }
+      ]
+    },
+    {
+      "label": "Days 2-7: training sessions",
+      "description": "8-channel EEG. One neurofeedback session a day at the same time of day, Wednesday to Friday of week 1 and Monday to Wednesday of week 2.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Protocol",
+          "quote": "Neurofeedback training sessions were conducted from Tuesday to Friday in the first week, and from Monday to Thursday in the second week (Figure 1)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Protocol",
+          "quote": "Each subject came into the lab for the Neurofeedback sessions at the same time of day as their initial recording throughout the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, EEG Recordings",
+          "quote": "For the remaining Neurofeedback sessions (Days 2–7) EEG activity were recorded from 8 electrodes locations Fpz, FZ, F7, F8, Cz, P7, P8, Oz"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+          "quote": "For artifact rejection, each day an initial EEG baseline was measured for 1 min (start baseline), followed by six training blocks of 5 min each (block 1–6)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+          "quote": "At the end of the training session a second EEG baseline was measured (end baseline)."
+        }
+      ],
+      "reasoning": "Each training session follows the same order: start baseline, six feedback blocks, end baseline.",
+      "parts": [
+        {
+          "what": "Neurofeedback training session",
+          "task_label": "Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback)",
+          "catalog_task": "",
+          "note": "1-min start baseline with the display off (calibration), then six 5-min feedback blocks with 2-3 min breaks; repeated on six days."
+        },
+        {
+          "what": "End baseline (resting EEG)",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Duration not stated."
+        },
+        {
+          "what": "Question on whether a strategy could be used",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Asked after the daily training."
+        }
+      ]
+    },
+    {
+      "label": "Day 8: last training session and post-training battery",
+      "description": "64-channel EEG. The eighth neurofeedback session and the executive functioning battery again.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Protocol",
+          "quote": "The EF battery was collected pre-neurofeedback on the first session and post-neurofeedback on the last session."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, EEG Recordings",
+          "quote": "Days 1 and 8 included the pre and post executive functioning assessments in addition to the first and last session of Neurofeedback."
+        }
+      ],
+      "reasoning": "The paper says the battery was collected post-neurofeedback on the last day, which suggests it followed the last training session; the order of the three tasks is not stated.",
+      "parts": [
+        {
+          "what": "Neurofeedback training session 8",
+          "task_label": "Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback)",
+          "catalog_task": "",
+          "note": "As on the other days."
+        },
+        {
+          "what": "End baseline (resting EEG)",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Duration not stated."
+        },
+        {
+          "what": "N-back task",
+          "task_label": "N-back task, 1- to 3-back (dataset label NB)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated."
+        },
+        {
+          "what": "SART",
+          "task_label": "Sustained Attention to Response Task, SART (dataset label SART)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated."
+        },
+        {
+          "what": "Local-global task",
+          "task_label": "Local-global task (dataset label LG)",
+          "catalog_task": "",
+          "note": "Part of the executive functioning battery (about 40 min in all); the order of the three tasks is not stated."
+        }
+      ]
+    },
+    {
+      "label": "MRI before and after the protocol",
+      "description": "Anatomical and functional MRI before and after the neurofeedback protocol, reported elsewhere.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Executive Functioning Tasks",
+          "quote": "We additionally collected participants’ anatomical and functional MRI before and after the neurofeedback protocol, however the results will be reported separately."
+        }
+      ],
+      "reasoning": "The paper does not say when the scans were made or what was done during the functional scans.",
+      "parts": [
+        {
+          "what": "Anatomical and functional MRI",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before and after the protocol; content not described."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback)",
+      "experiment": "The training of the study: eight daily sessions over two weeks, each a 1-min start baseline, six 5-min feedback blocks and an end baseline. Half the participants saw feedback of their own frontal theta; the other half saw a replay of their matched partner's feedback (sham).",
+      "summary": "The participant sits in front of a screen showing a square and keeps attention on the breath, using one of three taught strategies (sensations at the nostrils, the rise and fall of the abdomen, or silent counting of breaths to 10), and brings attention back to the breath when the mind wanders. The square turns a deeper blue as frontal theta at Fz rises and darker toward black as it falls; the participant tries to keep it saturated blue for as long as possible.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+            "quote": "Prior to the initial neurofeedback session, all participants reviewed a set of instructions which included specific strategies for how to engage with and modulate the neurofeedback with the central strategic element centering on breath focus."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+            "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+            "quote": "Visual feedback of their ongoing EEG FMθ activity was given by means of a colored square (Figure 2)."
+          }
+        ],
+        "reasoning": "The participant's job is focused-attention meditation on the breath for each 5-min block: one instructed mental state kept for the whole block, with no stimulus calling for a response and nothing reported during it. That is the boundary of hold_state, and the catalog Meditation Task is hold_state. The square is the recorded theta shown back to the participant; it calls for no discrete response, so the feedback is coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device rather than as a different game. keep_control is not taken: nothing outward (body, vehicle, cursor, game character) is steered, and the square is not moved to a place. imagine_action is not taken: there are no cues for separate imagined acts, and its boundary assigns one state kept through the recording to hold_state."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "further informed to use whichever strategy would favor a highly saturated and prolonged blue-coloration of the square (reflecting an increase of FMθ from baseline)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Participants received 10 euros per hour"
+            }
+          ],
+          "reasoning": "Nothing is won or lost: payment is per hour of taking part, which is not a motivator. But the participant is asked to work toward a visible outcome, a saturated and lasting blue square, which is more than doing as instructed; the same gap was named for other neurofeedback and BCI models. See not_in_vocabulary."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+            "quote": "For artifact rejection, each day an initial EEG baseline was measured for 1 min (start baseline), followed by six training blocks of 5 min each (block 1–6)."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+            "quote": "This initial baseline was used by the ASR artifact rejection algorithm in order to optimize the filtering all feedback sessions for the day using the asr_calibrate function"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+            "quote": "procedure was also run – although the display was disabled – during the 1 min preparatory baseline period which preceded the first feedback session which allowed the program to calculate an acceptable theta dynamic range for the onset of the first neurofeedback block."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+            "quote": "Analysis windows of 1 s duration with a 75% overlap were considered so the neurofeedback display would be updated 4 times per second."
+          }
+        ],
+        "reasoning": "Each day the 1-min start baseline is recorded with the display disabled, and the recording sets up the ASR artifact filter and the starting dynamic range of the feedback for the blocks that follow: calibration. The paper treats this minute as resting EEG, so the participant's job in it is rest rather than the feedback meditation; the calibration definition does not require the same job. The six feedback blocks are closed_loop_use for the real-feedback group. For the sham group the display replays a partner's recording and does not act on their own signals, so for them the blocks are not closed loop; this is the group manipulation. The end baseline is not a phase of this game; it is listed under sessions as rest."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Visual feedback of their ongoing EEG FMθ activity was given by means of a colored square (Figure 2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback (display)",
+              "quote": "The feedback value from 0 to 1 controlled the color of a blue square 400 × 400 centered on a screen."
+            }
+          ],
+          "reasoning": "A single square whose color carries the feedback."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback (display)",
+              "quote": "Neurofeedback stimuli were presented on a 17” DELL M781 mm CRT computer screen set to 75 Hz with a resolution of 800 × 600."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "spectral power over a sliding 1 se window was calculated using the Fast Fourier-transform (FFT; after using a hamming tapering window) on channel Fz."
+            }
+          ],
+          "reasoning": "The square is shown on a CRT screen. The recorded EEG at Fz is the only input: it is turned in real time into the color of the square. The brain_computer_interface definition speaks of a choice or a movement on the screen; here the decoded signal sets a color, which is taken as the same device role. No key or button is used."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Protocol",
+              "quote": "Each Neurofeedback training session consisted of six 5-min training blocks, separated by short 2–3 min breaks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "This procedure ensured that the dynamic range for the feedback value would adjust to participants’ theta changes over time."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "Dynamic range at the end of each of the 5 min block, was used as a starting point for the following 5 min blocks."
+            }
+          ],
+          "reasoning": "Each block is 5 min with no trials, so continuous_recording is exact. The mapping from theta power to color is rescaled all the time: when the feedback reaches its top the upper edge of the range is raised, so a participant who does better needs more theta for the same blue, and the range carries over from block to block. That is difficulty following performance, which adaptive_trials names, but without trials and without a staircase on a stimulus; adaptive_trials is the nearest value. See not_in_vocabulary."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Visual feedback of their ongoing EEG FMθ activity was given by means of a colored square (Figure 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "The color of the square was updated 4 times per second"
+            }
+          ],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Twenty four right-handed healthy participants (12 women; mean age: 25; SD: 3) participated in the study."
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 25 with a standard deviation of 3, which places nearly all participants in the young-adult range; no range is given, so a participant just over 30 cannot be ruled out. Who was tested is under participants; no version adapted for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5 (feedback blocks); 1 (start baseline)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "For artifact rejection, each day an initial EEG baseline was measured for 1 min (start baseline), followed by six training blocks of 5 min each (block 1–6)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "8 daily sessions over two weeks, about 30 min of training each",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Protocol",
+              "quote": "Participants received either the neurofeedback or shamneurofeedback training over the course of eight training sessions within two consecutive weeks."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "demonstrate an enhanced capacity for modulating FMθ after only eight 30-min neurofeedback sessions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "feedback_update_interval",
+          "value": "250 (4 updates per second)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "Analysis windows of 1 s duration with a 75% overlap were considered so the neurofeedback display would be updated 4 times per second."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "The color of the square was updated 4 times per second"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A 400 x 400 pixel square at the center of an 800 x 600 CRT screen, whose color runs from black (low frontal theta) to saturated blue (high frontal theta), updated four times a second.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the first session the participant reads instructions with three breath-focus strategies: attend to the air at the nostrils, attend to the rise and fall of the abdomen, or silently count breaths up to 10 and start again; and, on noticing that the mind has wandered, bring attention back to the breath without judging, using whichever strategy works best at the moment.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Prior to the initial neurofeedback session, all participants reviewed a set of instructions which included specific strategies for how to engage with and modulate the neurofeedback with the central strategic element centering on breath focus."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "attention on the physical sensations that occur with inhalation and exhalation of air moving in the nostrils, (2) focus their attention on the physical sensations associated with of the rising (inhalation) and falling (exhalation) movement of the abdomen, or (3) they could silently count each breath cycle (inhalation + exhalation = 1) up to 10 and repeat."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant is told to use whichever strategy keeps the square a saturated blue for as long as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "further informed to use whichever strategy would favor a highly saturated and prolonged blue-coloration of the square (reflecting an increase of FMθ from baseline)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each session starts with a 1-min baseline recording with the display off; it sets up the artifact filter and the starting range of the feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "For artifact rejection, each day an initial EEG baseline was measured for 1 min (start baseline), followed by six training blocks of 5 min each (block 1–6)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "procedure was also run – although the display was disabled – during the 1 min preparatory baseline period which preceded the first feedback session which allowed the program to calculate an acceptable theta dynamic range for the onset of the first neurofeedback block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Six 5-min feedback blocks follow, with breaks of 2-3 min between them. Throughout each block the square is shown and its color is updated four times a second from theta power (4-6 Hz) at Fz: deeper blue for more theta, darker for less.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Protocol",
+              "quote": "Each Neurofeedback training session consisted of six 5-min training blocks, separated by short 2–3 min breaks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "spectral power over a sliding 1 se window was calculated using the Fast Fourier-transform (FFT; after using a hamming tapering window) on channel Fz."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "Spectral power p was calculated at 4, 5, and 6 Hz by taking the square amplitude of the FFT at these frequencies"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "The color of the square was updated 4 times per second"
+            }
+          ],
+          "reasoning": "Figure 1 gives the breaks as 2-6 min; see notes."
+        },
+        {
+          "text": "The range that maps theta to color widens or narrows to follow the participant's theta, and the color may change by no more than 5% per update, so the display changes smoothly.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "This procedure ensured that the dynamic range for the feedback value would adjust to participants’ theta changes over time."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "In addition any change to the feedback value larger than 5% compared to the previous value was capped at 5% in the direction of the change."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the sham group the square instead replays the feedback recorded from the matched participant of the real group.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Participants assigned to the sham feedback group viewed a replay of the feedback previously recorded from the matched neurofeedback participant who received real feedback."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Feedback group (between participants): real feedback of own frontal theta, sham replay of a matched partner's feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Participants were assigned to the experimental neurofeedback group (NF; n = 12, 6 women; mean age 25; SD: 3) or the active sham control group (Sham NF; n = 12, 6 women, mean age 25, SD: 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "One participant from each pair was then randomly assigned to either the feedback or sham group."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Participants assigned to the sham feedback group viewed a replay of the feedback previously recorded from the matched neurofeedback participant who received real feedback."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training session: days 1 to 8",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical Analyses: Training Effects on Frequency Amplitudes",
+              "quote": "the relative change in FMθ amplitude across all six neurofeedback blocks for each of the eight sessions was quantified as change in microvolts and percent relative to the corresponding values of the first training session/day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block within the session: start baseline, feedback blocks 1 to 6, end baseline",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical Analyses: Dynamical Changes Within Neurofeedback Sessions",
+              "quote": "training amplitude for each experimental block was extracted and averaged across all sessions (start baseline, blocks 1 through 6, end baseline) for FMθ, alpha, and beta frequencies"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Frontal midline theta amplitude at Fz in the feedback blocks, as change from the first session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical Analyses: Training Effects on Frequency Amplitudes",
+              "quote": "the relative change in FMθ amplitude across all six neurofeedback blocks for each of the eight sessions was quantified as change in microvolts and percent relative to the corresponding values of the first training session/day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Alpha and beta amplitude, computed the same way, for the specificity of training",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical Analyses: Training Effects on Frequency Amplitudes",
+              "quote": "to investigate the specificity of training success this calculation was also performed for alpha and beta activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Resting theta amplitude, the mean of the start and end baselines of each day",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical Analyses: Training Effects on Frequency Amplitudes",
+              "quote": "Resting EEG for each session/day (1–8) was calculated as the mean of the start and end baseline measurements"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG spectral power at Fz, first against last session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Statistical Results: Neurofeedback Effects on Amplitudes",
+              "quote": "Permutation statistics conducted on the EEG spectral power at Fz revealed significant differences for FMθ (3.5–6.5 Hz, p < 0.05), low alpha (9–10 Hz, p < 0.05) and beta frequencies (12–18 Hz, p < 0.05, Figure 6)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Self-report after each session of whether a strategy could be used",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "participants were asked whether they were able to successfully implement one of the specified strategies after completing their daily NFB."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_meditation",
+        "hedvar_id": "",
+        "note": "Focused-attention meditation on the breath, the standard form of the Meditation Task, done in 5-min blocks in front of a screen that shows frontal theta as the color of a square, by novices, with a sham-feedback group. The catalog has no neurofeedback task and no meditation variant with feedback. The eyes are presumably open, since the participant watches the square; the catalog form usually has them closed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "(1) sustained attention (most often focus is on the breath) during focused-attention meditation, (2) the need to detect when the mind has wandered, and (3) the need to redirect attention back to the object of focus."
+            }
+          ],
+          "reasoning": "The authors name sustained attention on the breath as the first of the three demands of the practice."
+        },
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "(1) sustained attention (most often focus is on the breath) during focused-attention meditation, (2) the need to detect when the mind has wandered, and (3) the need to redirect attention back to the object of focus."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
+            }
+          ],
+          "reasoning": "Noticing that the mind has wandered is the second demand the authors name, and the instructions say what to do when it happens."
+        },
+        {
+          "process_id": "hed_attention_shifting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "(1) sustained attention (most often focus is on the breath) during focused-attention meditation, (2) the need to detect when the mind has wandered, and (3) the need to redirect attention back to the object of focus."
+            }
+          ],
+          "reasoning": "The third demand the authors name, bringing attention back to the object of focus, is taken as attention shifting."
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "strengthens the top-down processes involved not only in the focusing of attention, but in the active monitoring of mental sates"
+            }
+          ],
+          "reasoning": "The authors say the cycle trains the active monitoring of mental states."
+        },
+        {
+          "process_id": "hed_interoceptive_awareness",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Attention is on the sensations of breathing."
+        },
+        {
+          "process_id": "hed_metacognitive_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-four right-handed healthy volunteers (12 women), mean age 25 (SD 3), with no previous meditation practice, recruited through a university email list and paid 10 euros per hour. Age- and gender-matched pairs; one of each pair was assigned at random to real neurofeedback (n = 12) and the other to sham feedback (n = 12)."
+      },
+      "recording": [
+        "EEG, 8 channels (Fpz, Fz, F7, F8, Cz, P7, P8, Oz) on days 2-7 and 64 channels on days 1 and 8, Biosemi, 2048 Hz; feedback computed from Fz"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "motivator drive",
+          "proposed": "outcome_goal",
+          "description": "The player works to bring about a visible outcome (here a saturated, lasting blue square) that carries no reward; more than instructions_only, not reward_goal. The same name was proposed in other neurofeedback and BCI models.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "further informed to use whichever strategy would favor a highly saturated and prolonged blue-coloration of the square (reflecting an increase of FMθ from baseline)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet trial_structure",
+          "proposed": "adaptive_feedback_range",
+          "description": "The mapping from the recorded signal to the feedback display is rescaled continually to the participant's recent range, so doing better makes full feedback harder to reach. adaptive_trials says difficulty follows performance but speaks of trials and staircases.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "This procedure ensured that the dynamic range for the feedback value would adjust to participants’ theta changes over time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting feedback_update_interval",
+          "proposed": "feedback_update_interval",
+          "description": "How often the feedback display is updated from the recorded signal. Proposed in another neurofeedback model under the same name.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
+              "quote": "Analysis windows of 1 s duration with a 75% overlap were considered so the neurofeedback display would be updated 4 times per second."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
+    },
+    {
+      "task_label": "N-back task, 1- to 3-back (dataset label NB)",
+      "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "summary": "Letters (A, B, C or D) appear one at a time in the middle of the screen. The participant presses the space bar whenever the letter is the same as the one 1, 2 or 3 letters back, depending on the condition, and otherwise does nothing.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+            "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+          }
+        ],
+        "reasoning": "Each letter is judged under the instructed n-back rule as it appears; the judgment uses earlier letters held in mind, which respond_to_rule codes with reference held_in_mind, as in the catalog N-Back Task."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention lures (letters that match at n-1 or n+1). With only four letters, such matches must often occur by chance, but they are not described as a design feature."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            }
+          ],
+          "reasoning": "Each letter follows a fixation cross; no cue is described."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+            }
+          ],
+          "reasoning": ""
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants responded to each stimulus by pressing the spacebar with their right hand upon target presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 4A caption",
+              "quote": "The red arrow indicates when the subject has been instructed to press the space key."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "Condition by response is significant indicating an effect of the condition (1, 2, or 3 back) on the number of hit and true negative."
+            }
+          ],
+          "reasoning": "The participant presses on targets only; the Results count true negatives (no press on a non-target) as correct responses, so on non-target letters the response is withheld."
+        },
+        "rule_asks": {
+          "value": "compare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "In the 1-back condition, the target was any letter identical to the trial immediately preceding one (i.e., one- back)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+            }
+          ],
+          "reasoning": "The target rule of each condition is defined for the participant."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
+            }
+          ],
+          "reasoning": "Each n-back condition is a run of 280 letters under one rule."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            }
+          ],
+          "reasoning": "One letter per trial, each followed by a fixation cross."
+        },
+        "target_rate": {
+          "value": "rare_target",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The proportion of targets is not stated; letters are said to be drawn at random from four, which by chance alone would make about one letter in four a target. The catalog value rare_target is kept."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward depends on performance; payment is per hour of taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One run per condition; nothing is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "The visual stimuli consisted of a sequence of 4 letters (A, B, C, D) presented black on a gray background."
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keyboard",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "The participants observed stimuli on a visual display and responded using the spacebar on a keyboard."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks",
+              "quote": "For all stimulus presentations, we used a desktop computer running the Matlab Psychophysics toolbox (v3.0.8) under Windows 7 operating systems."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "If no spacebar was pressed within 1500 ms of the stimulus presentation, a new stimulus was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
+            }
+          ],
+          "reasoning": "Each letter is shown for 1 s and followed by 500 ms of fixation, and a new letter comes after 1500 ms if no key is pressed; whether a press brings the next letter sooner is not said, so a fixed pace is inferred. Each load level is a run of its own of 280 letters, which is blocked_trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Twenty four right-handed healthy participants (12 women; mean age: 25; SD: 3) participated in the study."
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 25 with a standard deviation of 3, which places nearly all participants in the young-adult range; no range is given, so a participant just over 30 cannot be ruled out. Who was tested is under participants; no version adapted for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "n_level",
+          "value": "1, 2, 3",
+          "unit": "items back",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "4 (A, B, C, D)",
+          "unit": "letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "The visual stimuli consisted of a sequence of 4 letters (A, B, C, D) presented black on a gray background."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "500 (fixation cross)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1500 from letter onset",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "If no spacebar was pressed within 1500 ms of the stimulus presentation, a new stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "280 per load level",
+          "unit": "letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The letters A, B, C and D, black on a gray background, drawn at random one at a time.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A letter appears for 1 s, then a fixation cross for 500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the letter is the same as the one n letters back (n = 1, 2 or 3 for the run), the participant presses the space bar with the right hand; otherwise no key is pressed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants responded to each stimulus by pressing the spacebar with their right hand upon target presentation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 1500 ms without a press the next letter appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "If no spacebar was pressed within 1500 ms of the stimulus presentation, a new stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each load level is a run of 280 letters.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Load: 1-back, 2-back, 3-back",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Letter: target (matches n back), non-target",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "Condition by response is significant indicating an effect of the condition (1, 2, or 3 back) on the number of hit and true negative."
+            }
+          ],
+          "reasoning": "The Results analyse hits and true negatives; the target rate is not given."
+        },
+        {
+          "text": "Time: before training (day 1), after training (day 8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks",
+              "quote": "One the first and last day, participants performed and executive functioning battery consisting of a n-back task, SART, and a Local Global task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback group of the training: real, sham",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses on the n-back task reaction times revealed a significant interaction effect for the session (pre vs. post), showing faster reaction times for correct n-back trials in the neurofeedback group as compared to the sham feedback group after neurofeedback training (Figure 7)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time on correct target trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Reaction times to each response were recorded."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses on the n-back task reaction times revealed a significant interaction effect for the session (pre vs. post), showing faster reaction times for correct n-back trials in the neurofeedback group as compared to the sham feedback group after neurofeedback training (Figure 7)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of correct responses: hits and true negatives",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses were performed on the number of correct responses and reaction times."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "Condition by response is significant indicating an effect of the condition (1, 2, or 3 back) on the number of hit and true negative."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG gamma power during the 2-back condition, before against after training",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, EEG Activity for the Executive Functioning Tasks",
+              "quote": "A significant increase in gamma power in the frontal midline as well as areas spanning the left temporal parietal areas were observed during the N-2 back task for the participants who received NFB"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_n_back",
+        "hedvar_id": "",
+        "note": "A letter n-back with loads 1 to 3, a press on targets only, and a pool of four letters. The only computed difference is blocked_trials, which the catalog record does not list although running each load as its own block is the usual form; it is not treated as a new variant."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+            }
+          ],
+          "reasoning": "The authors call it a working memory task."
+        },
+        {
+          "process_id": "hed_goal_maintenance",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "the meditation-FMθ combined feedback protocol targeted and reinforced neural mechanisms specific to the n-back task such as goal directed behavioral and working memory"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "as they both require the active maintenance of the goal state"
+            }
+          ],
+          "reasoning": "The authors attribute the training effect on the n-back to goal-directed behavior and the active maintenance of the goal state."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-four right-handed healthy volunteers (12 women), mean age 25 (SD 3), with no previous meditation practice, recruited through a university email list and paid 10 euros per hour. Age- and gender-matched pairs; one of each pair was assigned at random to real neurofeedback (n = 12) and the other to sham feedback (n = 12)."
+      },
+      "recording": [
+        "EEG (64 channels, Biosemi, 2048 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting n_level",
+          "proposed": "n_level",
+          "description": "How many items back the comparison reaches in an n-back task. Already a catalog candidate (cand_setting__n_level).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting number_of_distinct_items",
+          "proposed": "number_of_distinct_items",
+          "description": "How many different items the stimuli are drawn from (here four letters). Proposed under this name in other models; set_size is for a display, memory set or option set.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+              "quote": "The visual stimuli consisted of a sequence of 4 letters (A, B, C, D) presented black on a gray background."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the proportion of targets, whether lures were controlled, the order of the three load levels, practice, instructions on speed or accuracy, and whether a key press shortened the trial. The Results speak of faster reaction times on correct n-back trials, while the Discussion speaks of correct 2-back trials. The dataset README (line 27) says the second run of NB in session 1 of sub-11 was excluded, so each session held more than one NB run; the paper does not say how the 840 letters were divided into runs. This is extra information, not a contradiction. The README text of the task (line 17) otherwise repeats the paper."
+    },
+    {
+      "task_label": "Sustained Attention to Response Task, SART (dataset label SART)",
+      "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "summary": "Digits from 0 to 9 appear one at a time, every 2 s. The participant presses the space bar for every digit except 3, for which no key is pressed.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+            "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+          }
+        ],
+        "reasoning": "Each digit calls for a press or a withheld press under an instructed rule that depends only on the digit shown."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": "One digit is shown at a time; nothing else competes with the response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            }
+          ],
+          "reasoning": "Only a fixation cross comes between digits."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": "The response depends on the present digit alone."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": "Each digit is classed as 3 or not 3."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": "One rule for the whole run."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_rate": {
+          "value": "rare_target",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The Sustained Attention to response task (SART) is designed to measure a person’s ability to withhold responses to infrequent and unpredictable stimuli during a period of rapid and rhythmic responding to frequent stimuli."
+            }
+          ],
+          "reasoning": "The digit 3 is one of ten digits drawn at random, so withhold trials are rare; the paper describes them as infrequent. Following the catalog, the rare stimulus that calls for the main (withheld) response is the target."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward depends on performance; payment is per hour of taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single run."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Each number was presented for 400 ms in white on a gray background and took about 1/5 of the screen height."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "digits"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keyboard",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks",
+              "quote": "For all stimulus presentations, we used a desktop computer running the Matlab Psychophysics toolbox (v3.0.8) under Windows 7 operating systems."
+            }
+          ],
+          "reasoning": "The space bar is pressed; the digits take about a fifth of the screen height."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Twenty four right-handed healthy participants (12 women; mean age: 25; SD: 3) participated in the study."
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 25 with a standard deviation of 3, which places nearly all participants in the young-adult range; no range is given, so a participant just over 30 cannot be ruled out. Who was tested is under participants; no version adapted for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Each number was presented for 400 ms in white on a gray background and took about 1/5 of the screen height."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "2",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            }
+          ],
+          "reasoning": "The paper calls it the inter-stimulus interval; whether it is blank time or onset to onset is not said. 250 digits in about 10 min fits about 2.4 s onset to onset, which suggests 2 s of blank time after each 400 ms digit."
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "1 (the digit 3)",
+          "unit": "withhold digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "250",
+          "unit": "digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "10 min corresponding to 250 digit presentations (Figure 4B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 10",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants performed the SART for"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "10 min corresponding to 250 digit presentations (Figure 4B)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "White digits 0 to 9 on a gray background, about a fifth of the screen high, in random order with no digit twice in a row.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation cross is on the screen between digits.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A digit from 0 to 9 appears for 400 ms; the same digit never comes twice in a row.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Each number was presented for 400 ms in white on a gray background and took about 1/5 of the screen height."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the space bar for every digit except 3, for which no key is pressed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next digit comes after 2 s whatever the participant did; 250 digits in about 10 min.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "10 min corresponding to 250 digit presentations (Figure 4B)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Digit: go (any digit but 3), no-go (3)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time: before training (day 1), after training (day 8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks",
+              "quote": "One the first and last day, participants performed and executive functioning battery consisting of a n-back task, SART, and a Local Global task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback group of the training: real, sham",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "Analysis of the SART and the local-global tasks pre and post neurofeedback yielded no statistically significant results."
+            }
+          ],
+          "reasoning": "The SART was analysed before and after training for both groups."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of correct responses",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses were performed on the number of correct responses and reaction times."
+            }
+          ],
+          "reasoning": "The paper names the measures of the GLM analyses generally and reports no SART result; the measures for the SART are taken to be the same."
+        },
+        {
+          "text": "Reaction time",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses were performed on the number of correct responses and reaction times."
+            }
+          ],
+          "reasoning": "As above."
+        },
+        {
+          "text": "EEG during the task, before against after training",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, EEG Activity for the Executive Functioning Tasks",
+              "quote": "Differences in EEG activity and behavioral measures for the SART and local-global tasks were absent."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_sustained_attention_to_response",
+        "hedvar_id": "",
+        "note": "The standard SART with 3 as the no-go digit. Digits run from 0 to 9 rather than 1 to 9, and the pace is slower (2 s between digits) than the usual 1150 ms; both are settings, not a different form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "Performance on the task is measured in participants’ ability to self-sustain mindful and conscious processing of stimuli whose repetitive, non-arousing qualities would otherwise lead to habituation and distraction to other stimuli, and is proved to be a sensitive measure of vigilance."
+            }
+          ],
+          "reasoning": "The authors call it a measure of vigilance and of self-sustained processing of stimuli."
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+              "quote": "The Sustained Attention to response task (SART) is designed to measure a person’s ability to withhold responses to infrequent and unpredictable stimuli during a period of rapid and rhythmic responding to frequent stimuli."
+            }
+          ],
+          "reasoning": "The authors say it measures the ability to withhold responses."
+        },
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-four right-handed healthy volunteers (12 women), mean age 25 (SD 3), with no previous meditation practice, recruited through a university email list and paid 10 euros per hour. Age- and gender-matched pairs; one of each pair was assigned at random to real neurofeedback (n = 12) and the other to sham feedback (n = 12)."
+      },
+      "recording": [
+        "EEG (64 channels, Biosemi, 2048 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "notes": "Not stated: the proportion of 3s, practice, instructions on speed or accuracy, the measures used (only the general GLM measures, number correct and reaction time), and the place of the SART in the battery. The paper reports no significant SART effect. The dataset README (line 27) says the SART run in session 1 of sub-18 was excluded; its description of the task (line 19) repeats the paper."
+    },
+    {
+      "task_label": "Local-global task (dataset label LG)",
+      "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "summary": "A large H or T made of small Hs or Ts appears on the screen. In some blocks the participant presses the H or T key for the large letter, in others for the small letters; the figure stays until the key is pressed.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+            "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+          }
+        ],
+        "reasoning": "Each figure is classified under the instructed rule for the block, from the figure in front of the participant alone."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "The large letters were made up of an aggregate of small letters that could be congruent (large H made of small Hs or large T made of small Ts) or incongruent (large H made of small T’s or large T made of small Hs) with respect to the large letter."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "The local-global task measures the ability to focus attention on a specific feature of a stimulus, either global or local, while resisting distraction from other features and is thought to be a relatively broad measure of conflict detection."
+            }
+          ],
+          "reasoning": "On incongruent figures the letter at the level to be ignored calls for the other key."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Before each sequence of letters, instructions were shown on a computer screen indicating to participants whether they should respond to the presence of small (local condition) or large (global condition) letters."
+            }
+          ],
+          "reasoning": "The level to report is given by instructions before each block of 50, not by a cue before each figure."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            }
+          ],
+          "reasoning": "The answer depends on the present figure alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Letters were shown on the computer screen until the subject responded."
+            }
+          ],
+          "reasoning": "Every figure stays until a key is pressed."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Before each sequence of letters, instructions were shown on a computer screen indicating to participants whether they should respond to the presence of small (local condition) or large (global condition) letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
+            }
+          ],
+          "reasoning": "The rule is fixed within each block of 50 trials and changes between blocks (large letters in blocks 1 and 3, small letters in blocks 2 and 4), announced by instructions at the start of each block. The catalog Navon Task codes this blocked design as fixed, which is kept; switches_on_cue suggests a cue on each trial, which is the mixed-cued variant. See not_in_vocabulary."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_rate": {
+          "value": "every_trial",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            }
+          ],
+          "reasoning": "Every figure calls for a classification."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward depends on performance; payment is per hour of taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Four blocks of the same game; nothing is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In the local-global task, participants were shown large letters (H and T) on a computer screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In the local-global task, participants were shown large letters (H and T) on a computer screen."
+            }
+          ],
+          "reasoning": "Compound letters: a large H or T made of small Hs or Ts."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keyboard",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In the local-global task, participants were shown large letters (H and T) on a computer screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Letters were shown on the computer screen until the subject responded."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
+            }
+          ],
+          "reasoning": "Each level is run in its own blocks (blocked_trials, exact). Each figure stays until the participant responds and the next follows 1 s later, so the participant's responses set the pace, but the participant does not choose when to start a trial; self_paced_trials is the nearest value and fixed_time_trials does not apply. See not_in_vocabulary."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Twenty four right-handed healthy participants (12 women; mean age: 25; SD: 3) participated in the study."
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 25 with a standard deviation of 3, which places nearly all participants in the young-adult range; no range is given, so a participant just over 30 cannot be ruled out. Who was tested is under participants; no version adapted for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "until response",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Letters were shown on the computer screen until the subject responded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1 (from the response to the next figure)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "200 in 4 blocks of 50",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Participants performed a total of 200 trials in 4 sessions of 50 trials each."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (H, T)",
+          "unit": "keys",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Compound letters on a computer screen: a large H or T, 8 cm high, made of small Hs or Ts, 0.8 cm high; congruent (same letter at both levels) or incongruent.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before each block of 50 figures, instructions say whether to report the large letter (global) or the small letters (local).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Before each sequence of letters, instructions were shown on a computer screen indicating to participants whether they should respond to the presence of small (local condition) or large (global condition) letters."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Participants performed a total of 200 trials in 4 sessions of 50 trials each."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown between figures.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "A fixation cross was present at all times except when the stimulus letters were presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A large H or T made of small Hs or Ts appears and stays until the participant presses the H or T key for the letter at the instructed level.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In the local-global task, participants were shown large letters (H and T) on a computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Letters were shown on the computer screen until the subject responded."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next figure comes 1 s after the response.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Blocks 1 and 3 ask for the large letter, blocks 2 and 4 for the small letters.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Level to report: global (large letter), local (small letters), by block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Before each sequence of letters, instructions were shown on a computer screen indicating to participants whether they should respond to the presence of small (local condition) or large (global condition) letters."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Congruency: same letter at both levels, different letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "The large letters were made up of an aggregate of small letters that could be congruent (large H made of small Hs or large T made of small Ts) or incongruent (large H made of small T’s or large T made of small Hs) with respect to the large letter."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time: before training (day 1), after training (day 8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks",
+              "quote": "One the first and last day, participants performed and executive functioning battery consisting of a n-back task, SART, and a Local Global task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback group of the training: real, sham",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "Analysis of the SART and the local-global tasks pre and post neurofeedback yielded no statistically significant results."
+            }
+          ],
+          "reasoning": "The task was analysed before and after training for both groups."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of correct responses",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses were performed on the number of correct responses and reaction times."
+            }
+          ],
+          "reasoning": "The paper names the measures of the GLM analyses generally and reports no local-global result; the measures are taken to be the same."
+        },
+        {
+          "text": "Reaction time",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results on Executive Functioning Tasks",
+              "quote": "GLM analyses were performed on the number of correct responses and reaction times."
+            }
+          ],
+          "reasoning": "As above."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_navon",
+        "hedvar_id": "",
+        "note": "The Navon Task with H and T at two levels and the level fixed per block. It differs from the standard form in pacing: each figure stays until the response (no exposure limit) and the next follows 1 s after it, where the catalog form has fixed-time trials with a set exposure duration. No catalog variant is about response-terminated display."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "The local-global task measures the ability to focus attention on a specific feature of a stimulus, either global or local, while resisting distraction from other features and is thought to be a relatively broad measure of conflict detection."
+            }
+          ],
+          "reasoning": "The authors say it measures focusing on one feature while resisting distraction from others."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "The local-global task measures the ability to focus attention on a specific feature of a stimulus, either global or local, while resisting distraction from other features and is thought to be a relatively broad measure of conflict detection."
+            }
+          ],
+          "reasoning": "The authors call it a broad measure of conflict detection."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-four right-handed healthy volunteers (12 women), mean age 25 (SD 3), with no previous meditation practice, recruited through a university email list and paid 10 euros per hour. Age- and gender-matched pairs; one of each pair was assigned at random to real neurofeedback (n = 12) and the other to sham feedback (n = 12)."
+      },
+      "recording": [
+        "EEG (64 channels, Biosemi, 2048 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_stability",
+          "proposed": "changes_by_block",
+          "description": "The rule keeps its form, but what counts as the answer is set by an instruction at the start of each block and changes between blocks. `fixed` is not quite true and `switches_on_cue` suggests a cue on each trial. Proposed under the same name in another model.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet trial_structure",
+          "proposed": "response_paced_trials",
+          "description": "Each stimulus stays until the response and the next follows after a fixed delay, so the participant's response times set the pace, without the participant choosing when a trial starts. Differs from self_paced_trials (the participant starts each trial) and fixed_time_trials.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "Letters were shown on the computer screen until the subject responded."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the proportion of congruent figures, the stimulus size in visual angle, practice, instructions on speed or accuracy, and the measures used beyond the general number correct and reaction time. The paper reports no significant local-global effect. The paper calls the four blocks 'sessions'. The dataset README (line 21) repeats the paper's description and does not give the number of trials; nothing contradicts the paper."
+    }
+  ]
+}

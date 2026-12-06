@@ -41,13 +41,13 @@ as in a dual n-back, are one game, not two.
 
 ### 2. Choose the game type
 
-Read the "How to tell" sentence of each of the ten
+Read the "How to tell" sentence of each of the twelve
 [game types](task_model.md#game-type) and choose the one that is true of the main game.
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
 
 - Is any answer scored against a correct one? If not, the game is Experience passively,
-  Report on yourself, or Hold a state.
+  Report on yourself, Hold a state, or Imagine performing an action.
 - Is the correct answer fixed by a rule and the stimulus in front of the player
   (Respond under a rule), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve a puzzle)?
@@ -163,29 +163,47 @@ assistance of Claude. They are a first pass under review, not a finished referen
 A paper is modeled by filling in a JSON template, one file per paper, with one entry
 for each task the paper runs. The template, its JSON Schema and its instructions are in
 the [repository](https://github.com/hed-standard/hed-task) under `data/paper_models/`.
-It is a first version: no paper has yet been modeled with it, and it is expected to
-change as papers are worked through.
+It is a first version, and it is expected to change as papers are worked through. The
+papers modeled with it so far are listed under
+[Task models of papers](papers/index.md).
 
-The template follows the steps above. For each task it holds
+The template follows the steps above. It first lists the **sources** the model is made
+from: the paper, its supplement, the files of a public dataset, the task code. Each says
+whether it was read whole, in part or not at all. For each task it then holds
 
 - the name the paper gives the task and a plain summary of what the participant did;
 - the **game type**, each **game rule** of that type, the **game motivators**, the
-  **game phases** and the **game facets**, every answer written out and each with its
-  basis (`stated` in the paper, `inferred` from it, or `assumed`) and the passage that
-  supports it;
+  **game phases** and the **game facets**, every answer written out and each with
+  - its basis: `stated` by a source, `inferred` from what the sources say, or `assumed`
+    because they are silent;
+  - its fit: `exact` when the value means what the study did, `nearest` when it is only
+    the closest value the vocabulary has, and `none` when no value fits and the answer
+    is left empty;
+  - its evidence: each passage with the source it comes from, its place there and the
+    quotation, kept apart from the reasoning of the person doing the modeling;
 - the **settings** with the values the study used, the **material**, and any
   **combined game**;
-- the **procedure**, **manipulations** and **measurements**;
+- the **procedure**, **manipulations** and **measurements**, each item with its basis
+  and evidence;
 - the **match to the catalog**: the task, the variant if there is one, and which of the
   four relations holds;
 - the **cognitive processes**, each with its source;
 - the participants and what was recorded; and
 - what the vocabulary **could not say**.
 
+Once for the paper it also holds the **sessions**: what a participant goes through, in
+order, with the modeled tasks and whatever comes between them, such as rest, practice
+or a questionnaire.
+
 A model of a paper differs from a model in the catalog in three ways. It describes one
 game, not a standard form with variants. Every answer is written out, defaults
 included, so that a reader can see that each question was asked. And each answer
 carries its evidence, so that it can be checked against the paper.
+
+The fit is what makes the models evidence about the vocabulary. An answer marked
+`nearest` or `none` must name what is missing under what the vocabulary **could not
+say**, so the forced answers can be counted across papers instead of being hidden in
+the nearest value.
 
 Two commands in the repository support the template:
 
@@ -198,4 +216,6 @@ The first writes a blank entry for a game type, with every rule question of that
 listed and, when a catalog task is named, the answers of its standard form filled in as
 assumptions to confirm or change. The second checks filled-in files against the schema
 and the vocabulary, and reports how each task differs from the standard form of the
-catalog task it names.
+catalog task it names. Given a folder with the text of the sources (`--texts`), it also
+looks up every quotation from the paper or its supplement and reports the ones it does
+not find.

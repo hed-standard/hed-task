@@ -76,6 +76,10 @@ variant is `hedvar_<task>__<variant>`.
   - An interviewer reads each item aloud and the participant answers in speech, the interviewer recording the answers.
 ```
 
+## Studies compared with this task
+
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: unclear, compared with the standard form; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

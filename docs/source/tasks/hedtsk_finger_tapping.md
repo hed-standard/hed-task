@@ -106,6 +106,10 @@ variant is `hedvar_<task>__<variant>`.
   - The participant taps along with a metronome, then keeps the same rate unaided after it stops.
 ```
 
+## Studies compared with this task
+
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

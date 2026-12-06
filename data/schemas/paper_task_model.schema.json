@@ -8,6 +8,8 @@
     "template_version",
     "paper",
     "coding",
+    "sources",
+    "sessions",
     "tasks"
   ],
   "properties": {
@@ -74,7 +76,6 @@
       "required": [
         "coded_by",
         "coded_on",
-        "sources_read",
         "status"
       ],
       "properties": {
@@ -86,18 +87,138 @@
           "type": "string",
           "description": "Date, YYYY-MM-DD."
         },
-        "sources_read": {
-          "type": "array",
-          "description": "What was read: the paper, its supplement, a dataset README, the task code.",
-          "items": {
-            "type": "string"
-          }
-        },
         "status": {
           "enum": [
             "draft",
             "reviewed"
           ]
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "What the model was made from. Every evidence entry names one of these by its id.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "description",
+          "read",
+          "read_on"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^([a-z][a-z0-9_]*)?$",
+            "description": "A short name used by evidence entries: `paper`, `supplement`, `dataset_readme`."
+          },
+          "kind": {
+            "description": "paper: the published paper. supplement: its supplementary material. dataset_file: a file of a public dataset (README, sidecar, participants file). task_code: the code that ran the task. other: anything else.",
+            "enum": [
+              "",
+              "paper",
+              "supplement",
+              "dataset_file",
+              "task_code",
+              "other"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "description": "What it is and where it was found: a file name, a URL, a dataset id."
+          },
+          "read": {
+            "description": "full_text: read whole. fragments: only parts were seen. not_read: known to exist and not read.",
+            "enum": [
+              "",
+              "full_text",
+              "fragments",
+              "not_read"
+            ]
+          },
+          "read_on": {
+            "type": "string",
+            "description": "Date, YYYY-MM-DD."
+          }
+        }
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "description": "What a participant goes through, in order, when the study is more than one task: the modeled tasks and whatever comes between them (rest, practice, a questionnaire). One entry per kind of session.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "description",
+          "order",
+          "evidence",
+          "reasoning",
+          "parts"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "description": "The name the paper gives the session, or a plain one such as `recording session`."
+          },
+          "description": {
+            "type": "string",
+            "description": "One or two sentences: how long, how many times, where."
+          },
+          "order": {
+            "description": "How the order of the parts is set. fixed: the same for everyone. randomized: drawn for each participant. counterbalanced: balanced across participants. mixed: some parts fixed and others not; say which in the parts' notes. not_stated: the paper does not say.",
+            "enum": [
+              "",
+              "fixed",
+              "randomized",
+              "counterbalanced",
+              "mixed",
+              "not_stated"
+            ]
+          },
+          "evidence": {
+            "$ref": "#/definitions/evidence"
+          },
+          "reasoning": {
+            "type": "string",
+            "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
+          },
+          "parts": {
+            "type": "array",
+            "description": "The parts of the session in the order they are run, or in the order the paper lists them when the order varies.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "what",
+                "task_label",
+                "catalog_task",
+                "note"
+              ],
+              "properties": {
+                "what": {
+                  "type": "string",
+                  "description": "The part in a few words: `flanker task`, `rest, eyes open`, `questionnaire`."
+                },
+                "task_label": {
+                  "type": "string",
+                  "description": "The task_label of the entry under `tasks` that models this part, or empty when the part is not modeled in this file."
+                },
+                "catalog_task": {
+                  "type": "string",
+                  "pattern": "^(hedtsk_[a-z][a-z0-9_]*)?$",
+                  "description": "For a part not modeled in this file, the catalog task it is, if any: hedtsk_rest, hedtsk_take_questionnaire."
+                },
+                "note": {
+                  "type": "string",
+                  "description": "Duration, repeats, or how this part's place in the order is set."
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -111,7 +232,7 @@
   },
   "definitions": {
     "basis": {
-      "description": "stated: the paper says it. inferred: it follows from what the paper says. assumed: the paper is silent and the default or the usual form was taken. Empty when the question is not answered.",
+      "description": "stated: a source says it; the evidence names which. inferred: it follows from what the sources say. assumed: the sources are silent and the default or the usual form was taken. Empty when the question is not answered.",
       "enum": [
         "",
         "stated",
@@ -125,7 +246,9 @@
       "required": [
         "value",
         "basis",
-        "evidence"
+        "fit",
+        "evidence",
+        "reasoning"
       ],
       "properties": {
         "value": {
@@ -134,9 +257,15 @@
         "basis": {
           "$ref": "#/definitions/basis"
         },
+        "fit": {
+          "$ref": "#/definitions/fit"
+        },
         "evidence": {
+          "$ref": "#/definitions/evidence"
+        },
+        "reasoning": {
           "type": "string",
-          "description": "A quotation from the paper, or where the passage is (section, page)."
+          "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
         }
       }
     },
@@ -146,7 +275,9 @@
       "required": [
         "value",
         "basis",
-        "evidence"
+        "fit",
+        "evidence",
+        "reasoning"
       ],
       "properties": {
         "value": {
@@ -159,8 +290,15 @@
         "basis": {
           "$ref": "#/definitions/basis"
         },
+        "fit": {
+          "$ref": "#/definitions/fit"
+        },
         "evidence": {
-          "type": "string"
+          "$ref": "#/definitions/evidence"
+        },
+        "reasoning": {
+          "type": "string",
+          "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
         }
       }
     },
@@ -266,7 +404,9 @@
               "setting",
               "value",
               "unit",
-              "evidence"
+              "basis",
+              "evidence",
+              "reasoning"
             ],
             "properties": {
               "setting": {
@@ -279,8 +419,15 @@
               "unit": {
                 "type": "string"
               },
+              "basis": {
+                "$ref": "#/definitions/basis"
+              },
               "evidence": {
-                "type": "string"
+                "$ref": "#/definitions/evidence"
+              },
+              "reasoning": {
+                "type": "string",
+                "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
               }
             }
           }
@@ -319,21 +466,21 @@
           "type": "array",
           "description": "What the participant does, as ordered steps.",
           "items": {
-            "type": "string"
+            "$ref": "#/definitions/statement"
           }
         },
         "manipulations": {
           "type": "array",
           "description": "What the experimenter varies: one variable per item, with its levels.",
           "items": {
-            "type": "string"
+            "$ref": "#/definitions/statement"
           }
         },
         "measurements": {
           "type": "array",
           "description": "What is recorded: one measure per item.",
           "items": {
-            "type": "string"
+            "$ref": "#/definitions/statement"
           }
         },
         "catalog_match": {
@@ -378,7 +525,8 @@
             "required": [
               "process_id",
               "source",
-              "evidence"
+              "evidence",
+              "reasoning"
             ],
             "properties": {
               "process_id": {
@@ -395,7 +543,11 @@
                 ]
               },
               "evidence": {
-                "type": "string"
+                "$ref": "#/definitions/evidence"
+              },
+              "reasoning": {
+                "type": "string",
+                "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
               }
             }
           }
@@ -438,7 +590,8 @@
               "part",
               "proposed",
               "description",
-              "evidence"
+              "evidence",
+              "reasoning"
             ],
             "properties": {
               "part": {
@@ -453,13 +606,78 @@
                 "type": "string"
               },
               "evidence": {
-                "type": "string"
+                "$ref": "#/definitions/evidence"
+              },
+              "reasoning": {
+                "type": "string",
+                "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
               }
             }
           }
         },
         "notes": {
           "type": "string"
+        }
+      }
+    },
+    "fit": {
+      "description": "How well the vocabulary says it. exact: the value means what the study did. nearest: the closest value, which does not quite fit. none: no value fits, and the value is left empty. nearest and none need a row under not_in_vocabulary that names this part.",
+      "enum": [
+        "",
+        "exact",
+        "nearest",
+        "none"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "description": "The passages the answer rests on, one entry per passage.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "where",
+          "quote"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "The id of an entry under `sources`."
+          },
+          "where": {
+            "type": "string",
+            "description": "Where in the source: section, paragraph, table, figure caption, file name."
+          },
+          "quote": {
+            "type": "string",
+            "description": "The passage, copied exactly. `...` marks words left out. Empty when `where` points to a table or a figure."
+          }
+        }
+      }
+    },
+    "statement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "basis",
+        "evidence",
+        "reasoning"
+      ],
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "basis": {
+          "$ref": "#/definitions/basis"
+        },
+        "evidence": {
+          "$ref": "#/definitions/evidence"
+        },
+        "reasoning": {
+          "type": "string",
+          "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
         }
       }
     }

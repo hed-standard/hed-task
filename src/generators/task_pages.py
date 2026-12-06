@@ -71,6 +71,7 @@ def generate(
     cogpo_map: dict[str, dict] | None = None,
     atlas_variant_map: dict[str, list[dict]] | None = None,
     game_defs: dict | None = None,
+    studies: dict[str, list[str]] | None = None,
 ) -> int:
     """Write the task index, the family pages, the alphabetical list and the task pages.
 
@@ -86,6 +87,8 @@ def generate(
             close at the variant level, keyed by hed_variant_id.
         game_defs: data/task_game_defs.json, for the questions the "Game model" block
             and the Variants table ask.
+        studies: hedtsk_id -> list items naming the papers modeled as the task, from
+            `paper_pages.study_lines`.
 
     Returns the number of files written.
     """
@@ -123,6 +126,7 @@ def generate(
             atlas_variant_map or {},
             game_defs or {},
             task_names,
+            (studies or {}).get(task["hedtsk_id"], []),
         )
     return count
 
@@ -623,6 +627,7 @@ def _write_task_page(
     atlas_variant_map: dict[str, list[dict]] | None = None,
     game_defs: dict | None = None,
     task_names: dict[str, str] | None = None,
+    studies: list[str] | None = None,
 ) -> int:
     """Write an individual task page docs/tasks/{hedtsk_id}.md."""
     hedtsk_id = task["hedtsk_id"]
@@ -698,6 +703,11 @@ def _write_task_page(
             parts.append(f"  - {', '.join(added) if added else '-'}\n")
             parts.append(f"  - {var.get('note', '')}\n")
         parts.append("```\n\n")
+
+    if studies:
+        parts.append("## Studies compared with this task\n\n")
+        parts.extend(f"- {line}\n" for line in studies)
+        parts.append("\n")
 
     if hed_process_ids:
         parts.append("## Cognitive processes\n\n")

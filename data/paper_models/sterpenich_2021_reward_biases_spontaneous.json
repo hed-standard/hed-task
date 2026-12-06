@@ -1,0 +1,2443 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
+    "doi": "10.1038/s41467-021-24357-5",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41467-021-24357-5",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003574",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003574"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003574",
+        "url": "https://openneuro.org/datasets/ds003574/versions/1.0.2"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Information: classifier and region-of-interest details, Supplementary Fig. 2 with the memory-test displays, sleep tables. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003574 (OpenNeuro ds003574): overview of the game, sleep and memory sessions.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-game_run-1_events.json and task-game_run-2_events.json of dataset on003574: trial_type levels of the game session.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on003574: won game, whether N3 was reached, age, sex, memory scores.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "visit 1: habituation",
+      "description": "A structural MRI scan in the scanner, then at least 5 days at home with an actimeter and a sleep diary, keeping a regular sleep schedule.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "During the first visit or habituation phase, participants were placed inside the MRI scanner and one structural volume was acquired"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "asked to fill out a sleep diary including an assessment of subjective sleep quality, during at least 5 days prior to the second visit"
+        }
+      ],
+      "reasoning": "The paper gives the steps in this order.",
+      "parts": [
+        {
+          "what": "structural MRI scan (habituation to the scanner)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "No task."
+        },
+        {
+          "what": "sleep diary and actimetry at home",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "At least 5 days before visit 2."
+        }
+      ]
+    },
+    {
+      "label": "visit 2: scanning (evening)",
+      "description": "Arrival at 6 pm, sleep questionnaire, meal, EEG cap; at 8.15 pm a short training on both games, then in the scanner rating scales and the 40-min game session (two runs of 20 min). Then a break of about 15 min outside the scanner with a snack, and at 10 pm the sleep session in the scanner with EEG-fMRI (51 min to 2 h 40 min). Afterwards a shower and rating scales about the game and sleep sessions; the participant goes home to sleep and keeps the sleep diary.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "participants arrived at 6.00 pm at the laboratory and were asked to fill out the St. Mary"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "At 8.15 pm, participants underwent a short training of the tasks and were then installed in the scanner."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Vigilance, attention, and anxiety states were assessed using 10-points visual analog scales"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Timing and delivery of the tasks",
+          "quote": "During the main scanning experiment, participants performed 8 blocks of face game and 8 blocks of maze game organized in a pseudo-random order (i.e., no more than 2 repetitions of the same game in an immediate succession)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Once the games were over, participants were taken out of the scanner and allowed to relax, walk in the lab, and eat a small snack (one piece of cake). At 10.00 pm, they were placed back inside the scanner for the sleep session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "were then instructed to try to fall asleep."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "The sleep session lasted between 51 min and 2 h 40 min (mean: 1 h 43 min)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Finally, participants answered a series of questions presented as VAS about their thoughts and feelings during the game and sleep sessions (sleepiness, anxiety, physical comfort, game-related thoughts)."
+        },
+        {
+          "source": "paper",
+          "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+          "quote": "After a short debriefing on sleep quality and mentation during the sleep session, all participants left the lab to complete their night of sleep at home."
+        }
+      ],
+      "reasoning": "The parts follow a fixed order; within the game session the face and maze blocks come in pseudorandom order, each followed by rest.",
+      "parts": [
+        {
+          "what": "St. Mary's Hospital sleep questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "On arrival at 6 pm."
+        },
+        {
+          "what": "practice of both games",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Short versions: face game with 6 faces and 3 clues, maze with a simpler map and no arrows; 3 blocks each, before scanning."
+        },
+        {
+          "what": "rating scales of vigilance (Karolinska Sleepiness Scale), attention and anxiety",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "In the scanner, before the games."
+        },
+        {
+          "what": "face game",
+          "task_label": "Face game",
+          "catalog_task": "",
+          "note": "8 blocks of 60 s, mixed with the maze blocks (no more than 2 of one game in a row); each preceded by a 3-s screen naming the game."
+        },
+        {
+          "what": "maze game",
+          "task_label": "Maze game",
+          "catalog_task": "",
+          "note": "8 blocks of 60 s, mixed with the face blocks."
+        },
+        {
+          "what": "rest after each game block",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "90 s, eyes closed, letting thoughts wander; a short sound ends it. 16 blocks."
+        },
+        {
+          "what": "break outside the scanner",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 15 min; relax, walk, a piece of cake."
+        },
+        {
+          "what": "rating scales of vigilance, attention and anxiety",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Back in the scanner at 10 pm."
+        },
+        {
+          "what": "sleep session in the scanner",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Told to try to fall asleep, with a 4-button box to signal discomfort; EEG-fMRI throughout, 51 min to 2 h 40 min (mean 1 h 43 min); 13 participants reached sustained N3, none REM. No task entry: nothing is presented or asked. hedtsk_rest is not used because rest is wakeful."
+        },
+        {
+          "what": "debriefing on sleep quality and mentation, and rating scales about the game and sleep sessions (including satisfaction with each game)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the sleep session and a shower."
+        }
+      ]
+    },
+    {
+      "label": "visit 3: memory tests",
+      "description": "Two days after the scanning visit, after one full recovery night at home, the participant comes back at noon and is tested on memory for both games.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "For the third visit or Memory test phase, all participants came at 12.00 am to perform tests assessing their memory for elements of the face and maze games."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Before leaving the laboratory, all participants were reminded to wear the actimeter and to fill out the sleep diary until the third visit, which was scheduled two days later (thus allowing for one full recovery night)."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 3",
+          "quote": "Finally, a memory test was performed the next day on the 2 tasks (face and maze)."
+        }
+      ],
+      "reasoning": "The paper does not say in which order the two tests were given. The dataset README says the test was the next day, which disagrees with the paper's two days.",
+      "parts": [
+        {
+          "what": "face location memory test",
+          "task_label": "Face location memory test",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "maze start-point memory test",
+          "task_label": "Maze start-point memory test",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Face game",
+      "experiment": "Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the maze game, each game block followed by 90 s of rest.",
+      "summary": "The participant tries to find a target face among 18 hidden faces, like the game Guess Who. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, and only if the maze game has not already been won.",
+      "game_type": {
+        "value": "solve_problem",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Face game",
+            "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Face game",
+            "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+          }
+        ],
+        "reasoning": "The participant must work out which face is the target from clues that each describe one feature, so the answer cannot be read off a stimulus by a rule. It is not navigate (the faces do not form a space to move through; the torch only reveals them) and not respond_to_rule (there is one answer per block, worked out across blocks)."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "reward_stake"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            }
+          ],
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block, with nothing behind it. Nothing outside the game is won (the financial compensation is payment for taking part). reward_stake is the nearest value because the win is attached to performing well at a game about finding a face or an exit; the closer idea, that the player tries for the game's own goal, is not in the vocabulary. See not_in_vocabulary."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The player can win or fail to win; nothing is taken away."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": "The player is led to believe the win comes from their own performance, and the first game solved does depend on what the player does in the last blocks, but which game can still be won is arranged by the experimenters. performance is the nearest value; the deception is not in the vocabulary. See not_in_vocabulary."
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The outcome is a win message; no money, points or other reward is mentioned."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The win message is actually delivered at the end of the last block."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The blocks are all of one kind; the three training blocks before scanning are practice, placed in sessions."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Each clue was shown as a written sentence in a cartoon bubble, as if uttered by the female presenter whose face was displayed on the lower left corner of the screen"
+            }
+          ],
+          "reasoning": "Faces, clues and feedback are shown on the screen. The sound at the end of each rest period belongs to the rest, not to the game."
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "They were clearly distinguishable, including men and women, of various ages and ethnic origins, smiling or not, and some exhibiting specific characteristics like a tattoo or a scar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Each clue was shown as a written sentence in a cartoon bubble, as if uttered by the female presenter whose face was displayed on the lower left corner of the screen"
+            }
+          ],
+          "reasoning": "Computer-generated human faces (FaceGen), and each clue as a written sentence; the feedback is also a written message."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The faces were not chosen for emotional content (some smile, as a clue feature), and no mood is induced on purpose. Winning or losing may have emotional effects, which the paper mentions only in its discussion; the reward manipulation is recorded under motivators."
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "They were clearly distinguishable, including men and women, of various ages and ethnic origins, smiling or not, and some exhibiting specific characteristics like a tattoo or a scar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Each clue was shown as a written sentence in a cartoon bubble, as if uttered by the female presenter whose face was displayed on the lower left corner of the screen"
+            }
+          ],
+          "reasoning": "The stimuli are faces of people, and the clues come from a pictured female presenter. The presenter has no stake in the outcome, so this is not social_interaction."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": "The response device is a trackball, for which mouse is the nearest value, and the display is a back-projection screen seen in a mirror, for which computer_screen is the nearest value. See not_in_vocabulary."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "The game was split into 8 blocks (60 s each), each starting with a different clue, with both the presenter and the current clue remaining visible throughout the block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "Each block is one trial of fixed timing: 40 s of exploration, up to 15 s to choose a face, 5 s of feedback. The blocks of the two games are mixed in pseudorandom order, which is between games, not within this one."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "A message after each block says whether the chosen face is the correct one."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "An MRI scanner; no value applies."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Population",
+              "quote": "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."
+            }
+          ],
+          "reasoning": "Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "18",
+          "unit": "faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "8",
+          "unit": "blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "The game was split into 8 blocks (60 s each), each starting with a different clue, with both the presenter and the current clue remaining visible throughout the block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "60",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "The game was split into 8 blocks (60 s each), each starting with a different clue, with both the presenter and the current clue remaining visible throughout the block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "15 (after 40 s of exploration during which no face can be chosen)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "5 (feedback message)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Eighteen computer-generated faces (men and women, various ages and ethnic origins, some smiling, some with a tattoo or a scar) hidden in the top half of the screen, revealed by a torch the size of one face; written clues in a cartoon bubble from a female presenter shown at the lower left.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A screen shows for 3 s which game is about to start.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "Before each game, a screen indicated during 3 s which game was about to start"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-game_run-1_events.json, trial_type",
+              "quote": "prepa_face"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A new written clue about the target face appears, said by a pictured presenter; the clue and the presenter stay on screen for the whole 60-s block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "The game was split into 8 blocks (60 s each), each starting with a different clue, with both the presenter and the current clue remaining visible throughout the block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 40 s the participant moves a torch with a trackball over the 18 hidden faces; a green bar shows the time.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The bar turns orange and the participant has 15 s to click on one face.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A message for 5 s says the face is not the correct one, or, in the last block if the participant wins, that it is.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The block is followed by 90 s of rest with eyes closed; a short sound ends the rest.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "Each game block (60 s) was followed by a resting state period of 90 s, during which participants were instructed to close their eyes and let their thoughts wander."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "A short sound was played at the end of the rest period, indicating that participants could open their eyes and get ready for the next game block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Only the last two clues point to the answer, which is the presenter's own face; if the maze game was won first, the last two clues fit several faces and the face game cannot be won.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "As mentioned above, the game was rigged. After a series of poorly informative clues, the two last clues were more likely to guide participants towards the correct face, which was the presenter"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "For those participants who first won the maze game, the two last clues of the face game did not point to one single correct answer"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome of the game: won (the target face found in the last blocks), not won (made unsolvable once the maze game was won); set by the rigging, so that each participant wins one of the two games",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "we manipulated the games so that, at the very end of the session, each participant would randomly win either the face or the maze game."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Clue informativeness: poorly informative clues in the first six blocks, informative clues in the last two (only if the maze game has not been won)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "As mentioned above, the game was rigged. After a series of poorly informative clues, the two last clues were more likely to guide participants towards the correct face, which was the presenter"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "For those participants who first won the maze game, the two last clues of the face game did not point to one single correct answer"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Game: face game, maze game (blocks mixed in pseudorandom order); used to train the classifier to tell the two games apart",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "During the main scanning experiment, participants performed 8 blocks of face game and 8 blocks of maze game organized in a pseudo-random order (i.e., no more than 2 repetitions of the same game in an immediate succession)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "A pattern classifier was trained on the fMRI data collected during game playing, and then applied to the sleep data."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whether the participant found the target face (8 of the 18 analysed did)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "Eight participants found the correct face and 10 participants reached the exit of the maze."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD fMRI during the game blocks, the 3-s pre-game screens and the rest blocks, used to define regions of interest and to train a classifier later applied to the sleep data",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "A pattern classifier was trained on the fMRI data collected during game playing, and then applied to the sleep data."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MRI data analysis",
+              "quote": "For the game session, 13 conditions were modeled"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "we used a neural decoding approach (see Supplementary Information)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Satisfaction with one's own performance in each game, rated after the sleep session on a 0-10 scale",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants were more satisfied by their performance on the rewarded (or successful) game"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task finds a target by deduction from feature clues (Guess Who). Of the solve_problem tasks, none has hidden items explored with a pointer. The rigging and the win are what the study manipulates."
+      },
+      "processes": [
+        {
+          "process_id": "hed_face_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "The games were designed to recruit distinct and well-characterized brain networks specialized in the processing of face information (face game) and in spatial navigation (maze game)."
+            }
+          ],
+          "reasoning": "The authors designed the game to engage face-processing networks (FFA, OFA)."
+        },
+        {
+          "process_id": "hed_deductive_reasoning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+            }
+          ],
+          "reasoning": "Each clue rules faces in or out; the target follows from combining the clues."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+            }
+          ],
+          "reasoning": "The torch reveals one face at a time, so the participant chooses where to look."
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen."
+            }
+          ],
+          "reasoning": "The faces and their places are taken in during the game and tested two days later."
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Task-related neural reactivation in sleep boosts consolidation."
+            }
+          ],
+          "reasoning": "The paper's question is whether the game is replayed and consolidated in the sleep that follows."
+        }
+      ],
+      "participants": {
+        "n": 26,
+        "description": "Twenty-six right-handed healthy participants (18 women, 8 men; mean age 22.0, SD 2.3 years), non-smokers, not regular video game players. Eight were excluded (4 technical problems, 2 won no game, 2 did not sleep), leaving 18 for the game session and classifier training (12 women, mean age 22.1); 13 who reached sustained N3 sleep were used for the sleep analysis (9 women, mean age 22.0)."
+      },
+      "recording": [
+        "fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min",
+        "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "motivator drive",
+          "proposed": "game_goal",
+          "description": "The player tries to win the game for its own sake (here finding the target face or the exit); the win is the only outcome and nothing outside the game is won. Same proposal as in cavanagh_2016_identification_canonical_neural.json.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "motivator earned_by",
+          "proposed": "rigged_performance",
+          "description": "The outcome appears to the player to be earned by performance but is arranged by the experimenter; here a game is made unsolvable once the other game is won, and the player is not told.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet task_io_device",
+          "proposed": "trackball",
+          "description": "A trackball used to move a pointer or to steer through a virtual scene; not a mouse, not a joystick.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet task_io_device",
+          "proposed": "projection_screen",
+          "description": "A back-projection screen in the scanner bore, seen through a mirror on the head coil; computer_screen is the nearest value. Same proposal as in keles_2024 and wakeman_2015.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2."
+    },
+    {
+      "task_label": "Maze game",
+      "experiment": "Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the face game, each game block followed by 90 s of rest.",
+      "summary": "The participant steers with a trackball through a virtual maze (built on the game Duke Nukem 3D) to find the exit. Every 60-s block starts at the same place, with one more arrow pointing the way. The game is rigged: the exit can be reached only from block 7 on, and not at all if the face game was won first.",
+      "game_type": {
+        "value": "navigate",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Maze game",
+            "quote": "In the maze game, participants had to find the exit of a maze, which was indicated by an"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Maze game",
+            "quote": "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."
+          }
+        ],
+        "reasoning": "The participant moves through a virtual space to reach a goal, the exit. It is not keep_control: there is no course to hold and no disturbance; the goal is a place."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "reward_stake"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            }
+          ],
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block, with nothing behind it. Nothing outside the game is won (the financial compensation is payment for taking part). reward_stake is the nearest value because the win is attached to performing well at a game about finding a face or an exit; the closer idea, that the player tries for the game's own goal, is not in the vocabulary. See not_in_vocabulary."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The player can win or fail to win; nothing is taken away."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": "The player is led to believe the win comes from their own performance, and the first game solved does depend on what the player does in the last blocks, but which game can still be won is arranged by the experimenters. performance is the nearest value; the deception is not in the vocabulary. See not_in_vocabulary."
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The outcome is a win message; no money, points or other reward is mentioned."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The win message is actually delivered at the end of the last block."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The blocks are all of one kind; the three training blocks with a simpler map are practice, placed in sessions."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": "The maze, the arrows and the feedback are shown on the screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes",
+            "symbols",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "The maze game also integrated portions of the commercial game Duke Nukem 3D (3D Realms Entertainment, Inc. Garland, Texas, US), with a homemade map."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "A rendered 3-D maze, arrows placed in it, and written feedback messages; the exit is marked by an Exit sign."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No emotional stimuli or mood induction; the reward manipulation is recorded under motivators."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No people are shown and no other player takes part."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": "The response device is a trackball, for which mouse is the nearest value, and the display is a back-projection screen seen in a mirror, for which computer_screen is the nearest value. See not_in_vocabulary."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "Each block is one trial of 55 s of play and 5 s of feedback, starting from the same point."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "A message after each block says whether the exit was reached."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": "A computer-generated maze moved through with a first-person game engine, on a projection screen rather than a headset; the definition says usually through a headset, and the catalog codes desktop virtual mazes as virtual_world."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Population",
+              "quote": "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."
+            }
+          ],
+          "reasoning": "Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "8",
+          "unit": "blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "During the main scanning experiment, participants performed 8 blocks of face game and 8 blocks of maze game organized in a pseudo-random order (i.e., no more than 2 repetitions of the same game in an immediate succession)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "60 (55 of play, 5 of feedback)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "5 (feedback message)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A homemade map in the Duke Nukem 3D engine (Eduke32 port, high-resolution textures), with an Exit sign, a hallway to the exit hidden by an optical illusion, and arrows added one per block.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A screen shows for 3 s which game is about to start.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "Before each game, a screen indicated during 3 s which game was about to start"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-game_run-1_events.json, trial_type",
+              "quote": "prepa_maze"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant starts at the same point in the maze as in every block; one more arrow towards the exit is now visible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 55 s the participant steers through the maze with the trackball, looking for the Exit sign.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A message for 5 s says the exit was not reached, or, in the last block if the participant wins, that it was found.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The block is followed by 90 s of rest with eyes closed; a short sound ends the rest.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "Each game block (60 s) was followed by a resting state period of 90 s, during which participants were instructed to close their eyes and let their thoughts wander."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "A short sound was played at the end of the rest period, indicating that participants could open their eyes and get ready for the next game block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The exit cannot be reached before block 7, and is blocked if the face game was won first.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "However none of the participants would reach the exit until block number 7."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "Whenever participants would first win the face game on the last blocks, the exit of the maze was blocked."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome of the game: won (exit reached in the last blocks), not won (exit blocked once the face game was won); set by the rigging",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "we manipulated the games so that, at the very end of the session, each participant would randomly win either the face or the maze game."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "Whenever participants would first win the face game on the last blocks, the exit of the maze was blocked."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Guidance: number of arrows visible, one more in each block (1 to 8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Game: maze game, face game (blocks mixed in pseudorandom order); used to train the classifier to tell the two games apart",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Timing and delivery of the tasks",
+              "quote": "During the main scanning experiment, participants performed 8 blocks of face game and 8 blocks of maze game organized in a pseudo-random order (i.e., no more than 2 repetitions of the same game in an immediate succession)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "A pattern classifier was trained on the fMRI data collected during game playing, and then applied to the sleep data."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whether the participant reached the exit (10 of the 18 analysed did)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "Eight participants found the correct face and 10 participants reached the exit of the maze."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD fMRI during the game blocks, the 3-s pre-game screens and the rest blocks, used to define regions of interest and to train a classifier later applied to the sleep data",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "A pattern classifier was trained on the fMRI data collected during game playing, and then applied to the sleep data."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Satisfaction with one's own performance in each game, rated after the sleep session on a 0-10 scale",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants were more satisfied by their performance on the rewarded (or successful) game"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_virtual_morris_water_maze",
+        "hedvar_id": "",
+        "note": "Finding a fixed goal from the same start over repeated trials in a virtual environment; the catalog lists maze layouts and large-scale environments as manipulations of this task. Here it is a corridor maze with arrows added each block, the goal is reachable only at the end, and the outcome is rigged. No path measure is reported."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Task-related neural reactivation in sleep boosts consolidation."
+            }
+          ],
+          "reasoning": "The paper's question is whether the game is replayed and consolidated in the sleep that follows."
+        }
+      ],
+      "participants": {
+        "n": 26,
+        "description": "Twenty-six right-handed healthy participants (18 women, 8 men; mean age 22.0, SD 2.3 years), non-smokers, not regular video game players. Eight were excluded (4 technical problems, 2 won no game, 2 did not sleep), leaving 18 for the game session and classifier training (12 women, mean age 22.1); 13 who reached sustained N3 sleep were used for the sleep analysis (9 women, mean age 22.0)."
+      },
+      "recording": [
+        "fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min",
+        "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "motivator drive",
+          "proposed": "game_goal",
+          "description": "The player tries to win the game for its own sake (here finding the target face or the exit); the win is the only outcome and nothing outside the game is won. Same proposal as in cavanagh_2016_identification_canonical_neural.json.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "motivator earned_by",
+          "proposed": "rigged_performance",
+          "description": "The outcome appears to the player to be earned by performance but is arranged by the experimenter; here a game is made unsolvable once the other game is won, and the player is not told.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet task_io_device",
+          "proposed": "trackball",
+          "description": "A trackball used to move a pointer or to steer through a virtual scene; not a mouse, not a joystick.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet task_io_device",
+          "proposed": "projection_screen",
+          "description": "A back-projection screen in the scanner bore, seen through a mirror on the head coil; computer_screen is the nearest value. Same proposal as in keles_2024 and wakeman_2015.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The authors say the game recruits spatial navigation networks (PPA, hippocampus); the vocabulary has no navigation process, so spatial memory is taken from the catalog task. Not stated: any path or time measure during the game, and the instructions' wording. The size of the maze is described only as relatively large for the time allowed."
+    },
+    {
+      "task_label": "Face location memory test",
+      "experiment": "Third visit, two days after the scanning visit (one recovery night at home in between); tests memory for the face game.",
+      "summary": "The participant sees a grid of 18 empty rectangles where the faces of the face game had been. The faces appear one at a time in random order at the bottom of the screen, and the participant drags each one to the place where they think it was.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Delayed memory tests",
+            "quote": "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen."
+          }
+        ],
+        "reasoning": "The material (the faces at their places) was taken in during the face game and is tested two days later; the study phase is the face game itself."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The faces were seen during one game and are tested once."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about one's own memory is described."
+        },
+        "interval_filler": {
+          "value": "",
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "After the game session and a short pause outside the scanner, the participants were invited to sleep in the scanner, while continuous EEG-fMRI data was recorded"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "After a short debriefing on sleep quality and mentation during the sleep session, all participants left the lab to complete their night of sleep at home."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Before leaving the laboratory, all participants were reminded to wear the actimeter and to fill out the sleep diary until the third visit, which was scheduled two days later (thus allowing for one full recovery night)."
+            }
+          ],
+          "reasoning": "The interval holds a 15-min break, about 1 h 43 min of sleep in the scanner, the rest of that night asleep at home, a day awake, and a full recovery night. Sleep is what the study is about, and it is neither an unfilled interval, nor a distraction job, nor an interference list, so the value is left empty. The proposed name is in not_in_vocabulary."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "hours_or_days",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": "Two days."
+        },
+        "studied_material": {
+          "value": "items_with_context",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen."
+            }
+          ],
+          "reasoning": "The faces together with where each was on the screen; only the place is tested."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say whether participants were told during the game that the faces or their places would be tested; the default is taken."
+        },
+        "study_job": {
+          "value": "incidental_judgment",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            }
+          ],
+          "reasoning": "During study the participant was playing the face game, judging faces against clues to find the target, not studying the layout. incidental_judgment is the nearest value; it is defined as a judgment about each item without knowing a test is coming, and whether a test was announced is not stated. See not_in_vocabulary."
+        },
+        "test_form": {
+          "value": "source_attribution",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": "The participant says where each face was, by dragging it to one of the 18 places."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward for the memory tests is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The study_then_test game type already holds the study (the face game) and the test; no other phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": "The faces of the game and a grid of empty rectangles."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing emotional is built into the test."
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": "The items are faces; the job is about their places, not the people."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": "Faces are dragged on a screen; the pointing device is not named (it may be a mouse or the trackball of the games)."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The pacing of the placements is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "In the laboratory."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Population",
+              "quote": "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."
+            }
+          ],
+          "reasoning": "Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation."
+        }
+      },
+      "settings": [
+        {
+          "setting": "retention_interval",
+          "value": "2",
+          "unit": "days",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "18",
+          "unit": "faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "18 (6 columns by 3 rows)",
+          "unit": "locations",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Three points were attributed for the correct location (out of 18 possible locations), 1 point was given for a correct column (out of 6 possible columns), and 0.5 point for a correct row (out of 3 possible rows"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The 18 faces of the face game and a 6-by-3 grid of empty rectangles at their original places.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Study: during the face game, two days earlier, the participant explored the 18 faces at fixed places on the screen.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": "The places are those of the game, so the game is the study phase."
+        },
+        {
+          "text": "A grid of 18 empty rectangles is shown where the faces had been.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The faces appear one at a time, in random order, at the bottom of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant drags each face to the rectangle where they think it was.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome of the studied game: face game won, face game not won (between participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "A repeated-measures ANOVA on these values with Memory task (face, maze) as within-subjects factor and Won game (participants who won at the face game and those who won at the maze game) as between-subjects factor"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Placement score: 3 points for the right place, 1 for the right column, 0.5 for the right row",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Three points were attributed for the correct location (out of 18 possible locations), 1 point was given for a correct column (out of 6 possible columns), and 0.5 point for a correct row (out of 3 possible rows"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, column memory_face_game",
+              "quote": "memory for the FACE game, performance for the placement of face according to the original location"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Z-scored placement score, compared with the maze memory test and correlated with the reactivation of the face network during N3 sleep",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We computed z-scores from the face and maze memory tests to be able to compare performance on both memory tasks within the same ANOVA"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We then performed Spearman correlations to test for a link between task-specific neural reactivation during sleep and delayed memory performance for each game."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_source_memory",
+        "hedvar_id": "",
+        "note": "Closest to the variant hedvar_source_memory__spatial_source_monitoring (report where each item was studied), but the study was a game played two days earlier with no instruction to learn the places, the interval holds sleep, and placement is reconstructed on a grid with partial credit."
+      },
+      "processes": [
+        {
+          "process_id": "hed_source_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen."
+            }
+          ],
+          "reasoning": "What is tested is where each face was."
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Task-related neural reactivation in sleep boosts consolidation."
+            }
+          ],
+          "reasoning": "The test measures what survived the sleep after the game."
+        },
+        {
+          "process_id": "hed_declarative_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Task-related neural reactivation in sleep boosts consolidation",
+              "quote": "These findings also suggest that early post-learning NREM sleep might be critical for the consolidation of declarative memory."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 26,
+        "description": "All participants came back for the memory tests; the correlations with reactivation use the 13 participants who reached N3 sleep. Twenty-six right-handed healthy participants were recruited (18 women, 8 men; mean age 22.0, SD 2.3 years); 18 were analysed. The dataset participants.tsv gives memory scores for all 18."
+      },
+      "recording": [],
+      "not_in_vocabulary": [
+        {
+          "part": "rule interval_filler",
+          "proposed": "sleep",
+          "description": "The retention interval holds sleep (here about 1 h 43 min recorded in the scanner, the rest of the night at home, and a recovery night). Same proposal as in duan_2025_electrophysiological_signatures_underlying.json.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "After the game session and a short pause outside the scanner, the participants were invited to sleep in the scanner, while continuous EEG-fMRI data was recorded"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Before leaving the laboratory, all participants were reminded to wear the actimeter and to fill out the sleep diary until the third visit, which was scheduled two days later (thus allowing for one full recovery night)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule study_job",
+          "proposed": "play_game",
+          "description": "The material is taken in while playing a game with its own goal (here searching the faces for a target), and the test is about features of the game that were never set as material to learn (here where each face was).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "How the vocabulary handles the sleep: the sleep period can be modeled as what fills the retention interval of this waking memory test, with no separate task for the sleeper, but only with a new interval_filler value (proposed: sleep); the existing values nothing, distraction and interference_list do not cover it, and retention_interval hours_or_days gives only the length. The interval is not pure sleep: it also holds a break, a day awake and a second night. The recorded sleep session itself is a part of the visit-2 session with no task entry, because nothing is presented or asked; the paper's main measure (classifier output on the sleep fMRI) belongs to that part, so the vocabulary has no place to say that the face and maze games are replayed there except through these memory tests and the sessions list. Not stated: whether participants knew their memory would be tested, the device used to drag the faces, time limits, and how many participants were tested (the analyses use 13; the dataset participants.tsv has scores for 18). The dataset README says the memory test was performed the next day; the paper says two days after the scanning visit, after one recovery night. Supplementary Fig. 2 shows the test displays; the supplement was not read."
+    },
+    {
+      "task_label": "Maze start-point memory test",
+      "experiment": "Third visit, two days after the scanning visit; tests memory for the maze game.",
+      "summary": "The participant is put at a new place in the maze of the maze game and asked to get back to the starting point used in the game as fast as possible. After 30 s the remaining map distance to the starting point is measured.",
+      "game_type": {
+        "value": "navigate",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Delayed memory tests",
+            "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Delayed memory tests",
+            "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
+          }
+        ],
+        "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_test was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under navigate."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": "Asked to be as fast as possible; no reward mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "test"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Delayed memory tests",
+            "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+          }
+        ],
+        "reasoning": "A later phase that measures what was learned of the maze during the maze game, with no further learning intended."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": "The virtual maze is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": "The rendered maze."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": "The maze must be shown on a display; the display and the steering device at the third visit are not named."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The number of trials is not stated; performance is measured once, after 30 s."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": "The virtual maze of the game; the display is not named. The catalog codes desktop virtual mazes as virtual_world."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Population",
+              "quote": "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."
+            }
+          ],
+          "reasoning": "Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation."
+        }
+      },
+      "settings": [
+        {
+          "setting": "retention_interval",
+          "value": "2",
+          "unit": "days",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "30",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
+            }
+          ],
+          "reasoning": "The time after which the distance to the goal is measured."
+        }
+      ],
+      "material": "The maze of the maze game, entered at a place other than the game's starting point.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Study: during the maze game, two days earlier, every block started from the same point in the maze.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Maze game",
+              "quote": "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+            }
+          ],
+          "reasoning": "The goal of the test is the game's starting point, so the game is the study phase."
+        },
+        {
+          "text": "The participant is placed at one specific place in the maze.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant tries to reach the game's starting point as fast as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 30 s the shortest map distance from the participant's position to the starting point is taken.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome of the studied game: maze game won, maze game not won (between participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "A repeated-measures ANOVA on these values with Memory task (face, maze) as within-subjects factor and Won game (participants who won at the face game and those who won at the maze game) as between-subjects factor"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Shortest map distance to the starting point after 30 s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Z-scored distance (sign inverted so that higher is better), compared with the face memory test and correlated with the reactivation of the maze network during N3 sleep",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We computed z-scores from the face and maze memory tests to be able to compare performance on both memory tasks within the same ANOVA"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Delayed memory tests",
+              "quote": "We then performed Spearman correlations to test for a link between task-specific neural reactivation during sleep and delayed memory performance for each game."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_virtual_morris_water_maze",
+        "hedvar_id": "",
+        "note": "Like a probe of a learned goal location from a new start, but in a corridor maze, two days after learning, with the goal being the old start point and a single 30-s distance measure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Task-related neural reactivation in sleep boosts consolidation."
+            }
+          ],
+          "reasoning": "The test measures what survived the sleep after the game."
+        },
+        {
+          "process_id": "hed_declarative_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Task-related neural reactivation in sleep boosts consolidation",
+              "quote": "These findings also suggest that early post-learning NREM sleep might be critical for the consolidation of declarative memory."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 26,
+        "description": "All participants came back for the memory tests; the correlations with reactivation use the 13 participants who reached N3 sleep. Twenty-six right-handed healthy participants were recruited (18 women, 8 men; mean age 22.0, SD 2.3 years); 18 were analysed. The dataset participants.tsv gives memory scores for all 18."
+      },
+      "recording": [],
+      "not_in_vocabulary": [],
+      "notes": "Navigate has no rule questions, so the two-day interval and the sleep in it can be given only as the retention_interval setting and the test phase; the face location test, modeled as study_then_test, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later."
+    }
+  ]
+}

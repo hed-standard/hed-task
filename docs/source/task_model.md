@@ -34,7 +34,7 @@ not say which mental processes the task engages, which is the job of
 
 | Part | The question it answers | How it is recorded |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of ten types |
+| [Game type](#game-type) | What kind of game is the player playing? | One of twelve types |
 | [Game rules](#game-rules) | How is this game played? | Answers to the rule questions of the game type; only the answers that differ from the default are stated |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
@@ -43,7 +43,7 @@ not say which mental processes the task engages, which is the job of
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are ten, and every task has exactly
+The game type says what the player is doing. There are twelve, and every task has exactly
 one. Each type has a sentence that tells it from the others, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 
@@ -73,6 +73,11 @@ Five game types (Solve a puzzle, Make a movement, Find the way, Report on yourse
 Hold a state) have no rule questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
+
+Two game types, Imagine performing an action and Keep control, have no task in the
+catalog yet. They were added for tasks modeled from papers - motor imagery and imagined
+speech for the first; driving, balance and video games for the second - which the
+traditional tasks of the catalog do not include.
 
 Three tasks of one game type, respond under a rule, show how rules separate tasks:
 

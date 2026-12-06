@@ -20,8 +20,10 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement itself is measured, not a choice it expresses. |
+| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. | Nothing outward is produced or scored; the measure is the recording made while the action is imagined. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state. |
 | <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. | No judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report may follow; a second job done meanwhile is a combined game. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
+| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. |
 | <span id="game-report-on-self"></span>`report_on_self` | Report on yourself | The player reports an internal state, a timing, or a memory of their own. | No answer can be checked against a correct one. |
 | <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the state is the whole job (rest, fixation). |
 
@@ -289,6 +291,18 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
 | <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
 
+### Imagine performing an action
+
+Rules of the game type `imagine_action`.
+
+<span id="rule-imagine-action-imagined-action"></span>**What kind of action does the player imagine?** Rule `imagined_action`, default `moving`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-imagine-action-imagined-action-moving"></span>`moving` | The player imagines making a movement, such as grasping with one hand. |
+| <span id="rule-imagine-action-imagined-action-speaking"></span>`speaking` | The player imagines saying a sound, a word or a sentence. |
+| <span id="rule-imagine-action-imagined-action-thinking"></span>`thinking` | The player imagines something other than a movement or speech: a picture, a scene, or a mental task such as silent counting whose answer is not reported. |
+
 ### Experience passively
 
 Rules of the game type `experience_passively`.
@@ -309,6 +323,29 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
 | <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
 | <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
+
+### Keep control
+
+Rules of the game type `keep_control`.
+
+<span id="rule-keep-control-controlled-thing"></span>**What does the player keep under control?** Rule `controlled_thing`, default `vehicle`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-keep-control-controlled-thing-own-body"></span>`own_body` | The player's own posture or gait, as in standing or walking on a narrow beam. |
+| <span id="rule-keep-control-controlled-thing-vehicle"></span>`vehicle` | A real or simulated vehicle that the player drives or flies, whether or not the seat moves. |
+| <span id="rule-keep-control-controlled-thing-cursor"></span>`cursor` | A cursor or other mark on a display that the player moves with a control. |
+| <span id="rule-keep-control-controlled-thing-game-character"></span>`game_character` | A character or craft in a video game. |
+
+<span id="rule-keep-control-challenge"></span>**What makes keeping control hard?** Rule `challenge`, default `hold_steady`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-keep-control-challenge-hold-steady"></span>`hold_steady` | The player keeps a set course or value, such as a lane or a speed, with nothing arranged to push it off. |
+| <span id="rule-keep-control-challenge-disturbances"></span>`disturbances` | Something pushes the controlled thing off course at times the player cannot predict, and the player corrects. |
+| <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
+| <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
+| <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
 
 ## Game motivators
 
@@ -372,6 +409,8 @@ reports separately. A task with no such part names no phase.
 | <span id="phase-transfer"></span>`transfer` | What was learned is tested on new material or under new conditions. |
 | <span id="phase-devaluation"></span>`devaluation` | An outcome is made less valuable before responding is tested. |
 | <span id="phase-test"></span>`test` | A later phase that measures what was learned, with no further learning intended. |
+| <span id="phase-calibration"></span>`calibration` | A phase played without the system acting on the player's recorded signals; the recording is used to set up a decoder or other system for the phase that follows. |
+| <span id="phase-closed-loop-use"></span>`closed_loop_use` | A phase in which a system acts on the player's recorded signals as they are produced and shows the player the result. |
 
 ## Game facets
 
@@ -498,6 +537,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-brain-stimulator"></span>`brain_stimulator` | A device that stimulates the brain directly, such as a transcranial magnetic stimulation coil. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-stereoscopic-display"></span>`stereoscopic_display` | A display that shows each eye its own image, such as a stereoscope or shutter glasses. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-grip-force-device"></span>`grip_force_device` | A hand grip that measures how hard the participant squeezes. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-brain-computer-interface"></span>`brain_computer_interface` | The player's recorded brain signal is the input to the task: a decoder turns it into the choice or the movement on the screen. | No standard tag; catalog only. |
 
 ### Trial structure
 
@@ -518,12 +558,13 @@ How the run of trials is delivered to the participant: one trial after another a
 
 <span id="facet-feedback"></span>**Does the participant learn how they did, and when?** Facet `feedback`.
 
-Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block.
+Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block; some show a running display while the participant acts.
 
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-feedback-trial-feedback"></span>`trial_feedback` | Right or wrong after each trial. | `Feedback`, `Correct-action`, `Incorrect-action` Exact tags: Feedback with Correct-action or Incorrect-action. |
 | <span id="facet-feedback-block-feedback"></span>`block_feedback` | A score or summary at the end of a run. | `Feedback` Exact tag; HED has no tag for the timing. |
+| <span id="facet-feedback-continuous-feedback"></span>`continuous_feedback` | A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score. | `Feedback` Exact tag; HED has no tag for the timing. |
 
 ### Experimental environment
 

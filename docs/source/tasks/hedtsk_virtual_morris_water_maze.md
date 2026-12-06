@@ -89,6 +89,11 @@ variant is `hedvar_<task>__<variant>`.
   - The environment provides the enclosure's shape, separate landmark objects, or both, and the two are moved independently at test to see which guides the participant.
 ```
 
+## Studies compared with this task
+
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze game: new variant; 9 differences (draft model)
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze start-point memory test: new variant; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

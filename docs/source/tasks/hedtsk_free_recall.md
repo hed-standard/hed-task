@@ -96,6 +96,11 @@ variant is `hedvar_<task>__<variant>`.
   - The participant says every word that comes to mind, including ones they believe are wrong, and flags each one they reject.
 ```
 
+## Studies compared with this task
+
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 10 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 7 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

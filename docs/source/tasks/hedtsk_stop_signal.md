@@ -107,6 +107,10 @@ variant is `hedvar_<task>__<variant>`.
   - A display feature such as background color is paired with a stop probability, and the participant learns the pairing rather than being told it.
 ```
 
+## Studies compared with this task
+
+- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

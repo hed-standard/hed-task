@@ -52,6 +52,12 @@ least one of the listed variables, and it records at least one of the listed mea
     - Self-reported drowsiness or thought content after the block
 ```
 
+## Studies compared with this task
+
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 1 difference (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Resting-state (dataset label RestingState): new variant; 5 differences (draft model)
+- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Rest with eyes closed (dataset label rest): standard form; 0 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

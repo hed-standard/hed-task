@@ -1,0 +1,142 @@
+# Gifford et al. (2022)
+
+:::{warning}
+**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+:::
+
+Gifford, A. T., Dwivedi, K., Roig, G., &amp; Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.
+
+**Paper:** DOI [10.1016/j.neuroimage.2022.119754](https://doi.org/10.1016/j.neuroimage.2022.119754); [full text read](https://doi.org/10.1016/j.neuroimage.2022.119754)
+
+**Datasets:** NEMAR [nm000232](https://nemar.org/dataset/nm000232); OSF [3jk45](https://osf.io/3jk45/)
+
+**Model file:** `data/paper_models/gifford_2022_large_rich_eeg.json` (template version 0.3)
+
+**Sources:**
+
+- **paper** (paper; full text, 2026-12-04): The published paper; full text extracted from the PDF.
+- **supplement** (supplement; not read): Supplementary material of the paper: the text refers to Supplementary Figs. 1-13 (ERPs of all participants and further analyses). The methods of the task are in the paper itself.
+- **dataset readme** (dataset file; full text, 2026-12-04): README.md of NEMAR dataset nm000232 (THINGS-EEG2 converted to BIDS): session layout, task labels, events columns and trial_type levels.
+- **dataset participants** (dataset file; full text, 2026-12-04): participants.tsv of NEMAR dataset nm000232: age, sex and number of sessions of the 10 participants.
+
+## Session structure
+
+**recording session (four per participant).** Each participant came for four equivalent EEG sessions. A session opened with five minutes of rest with fixation, then 19 runs of about 5 minutes of rapid image streams with target detection (4 runs of the 200 test images, then 15 runs of half of the training images), and closed with another five minutes of rest.
+
+**Order of the parts:** fixed. Methods, 2.3 Experimental paradigm: "All 10 participants completed four equivalent experimental sessions" Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m. In each of the first 4 runs we showed participants the 200 test image conditions through 51 rapid serial sequences of 20 images" Methods, 2.3 Experimental paradigm: "In each of the following 15 runs we showed 8270 training image conditions (half of all the training image conditions, as different halves were shown on different sessions) through 56 rapid serial sequences of 20 images" Methods, 2.3 Experimental paradigm: "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements." The paper puts the test runs first and the training runs after them in every session, and the rest recordings at the beginning and the end, so the order is fixed. Breaks between runs are not described.
+
+| Step | Part | Model | Note |
+|---|---|---|---|
+| 1 | resting state with fixation, before the runs | not modeled here; catalog task [Rest Task](../tasks/hedtsk_rest.md) | 5 minutes; fixate a bull's eye on a gray background, blink as little as possible, do not move. The paper did not analyze these data. |
+| 2 | test runs | modeled below: **RSVP of object images with target detection (dataset labels train and test)** | 4 runs of about 5 minutes, each 51 sequences of 20 images drawn from the 200 test images. |
+| 3 | training runs | modeled below: **RSVP of object images with target detection (dataset labels train and test)** | 15 runs of about 5 minutes, each 56 sequences of 20 images; together they show the half of the training images assigned to the session. |
+| 4 | resting state with fixation, after the runs | not modeled here; catalog task [Rest Task](../tasks/hedtsk_rest.md) | 5 minutes, as at the start. |
+
+## RSVP of object images with target detection (dataset labels train and test)
+
+While keeping their eyes on a bull's eye in the middle of the screen, the participant watches streams of 20 photographs of objects on natural backgrounds, five per second. After each stream they blink and then press a key to say whether a picture of the Toy Story character Buzz Lightyear was in it.
+
+**In the study:** The only task of the study, run in four sessions per participant; test runs and training runs differ only in which images are shown and how often they repeat.
+
+### Relation to the catalog
+
+**New task.** Viewing a very large set of object photographs in rapid streams so that the EEG response to each image can be modeled; no catalog task has this as its procedure. Nearest: hedtsk_face_processing (experience_passively, faces vs objects), whose inclusion test is about face-selective responses; and hedtsk_rapid_serial_visual_presentation, whose inclusion test (a rapid stream, targets among distractors) the cover job meets, which is why that task is named under combined_with. A reviewer could instead model the whole as respond_to_rule matched to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence of a target reported once per stream), with object photographs instead of scenes and a keypress after every stream; that reading takes what the participant is scored on as the game and ignores that the targets are dropped from all analysis. Proposed new task: rapid serial viewing of object images for neural encoding (THINGS-style).
+
+### Game model
+
+Each answer has a basis: **stated** by a source, **inferred** from what the sources say, or
+**assumed** because they are silent. The evidence is the passage, with its place, and then
+the coder's reasoning. A value marked *nearest value* is the closest the vocabulary has,
+and *no value fits* means the answer was left empty.
+
+| Part | This study | Basis | Evidence |
+|---|---|---|---|
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | Methods, 2.3 Experimental paradigm: "The experiment consisted in a RSVP paradigm (Intraub, 1981; Keysers et al., 2001; Grootswagers et al., 2019) with an orthogonal target detection task to ensure participants paid attention to the visual stimuli (Fig. 1C)."<br>Abstract: "Here we collected a large and rich dataset of high temporal resolution EEG responses to images of objects on a natural background."<br>Methods, 2.4 EEG recording and preprocessing: "All trials containing target stimuli were not analyzed further"<br>What is measured is the EEG response to each object image, and nothing is asked about the object images themselves. The paper calls the target detection orthogonal and gives its purpose as making participants attend, and it drops every trial with a target from the analysis; so the detection is a second game played throughout (see combined_with), and the main game is taking in the object images. Respond under a rule (an RSVP target detection) is the other defensible reading, since the participant's only scored job is detection; see catalog_match. |
+| Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | inferred | Methods, 2.3 Experimental paradigm: "with an orthogonal target detection task to ensure participants paid attention to the visual stimuli"<br>The participant is not told to ignore the object images; the detection job is there to keep attention on them. The wording of the instructions about the images is not given. |
+| Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | Methods, 2.3 Experimental paradigm: "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."<br>The only report after a stream is the answer of the target-detection job, which is modeled as the combined game. Nothing is asked about the object images. |
+| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | assumed | Methods, 2.1 Participants: "They all provided informed written consent and received monetary reimbursement."<br>The reimbursement is payment for taking part, not a motivator. No reward tied to performance is mentioned, so instructions only is taken. |
+| Phases | none | inferred | The test runs and the training runs are the same game with different images; the split into training and test partitions is for fitting and evaluating encoding models, not a learning phase for the participant. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, 2.3 Experimental paradigm: "to ensure participants paid attention to the visual stimuli"<br>No sound is described. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a> | stated | Methods, 2.2 Stimuli: "All images came from THINGS (Hebart et al., 2019), a database of 12 or more images of objects on a natural background for each of 1854 object concepts"<br>Methods, 2.2 Stimuli: "as task-relevant target stimuli we used 10 different images of the ... character Buzz Lightyear."<br>Images of objects on a natural background, and images of a cartoon character as targets, are pictures of things. The object is the subject of each image, not a place, so scenes is not given. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | inferred | Methods, 2.3 Experimental paradigm: "then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."<br>Methods, 2.3 Experimental paradigm: "A central bull’s eye fixation target (Thaler et al., 2013) was present on the screen throughout the entire experiment"<br>The paper says a keypress but does not name the device; keyboard is taken from that word (the dataset README speaks of a button). The screen is named. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | inferred | Methods, 2.3 Experimental paradigm: "Every rapid serial sequence started with 750 ms of blank screen, then each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms, and it ended with another 750 ms of blank screen."<br>Methods, 2.3 Experimental paradigm: "In each of the first 4 runs we showed participants the 200 test image conditions"<br>Each sequence runs on fixed timing whatever the participant does. The response window is 'up to 2 s'; whether a keypress ends it early is not said. The test images and the training images are shown in separate runs, but that split is a partition for the analysis and not a condition for the participant, so blocked_trials is not coded. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | inferred | Methods, 2.1 Participants: "Ten healthy adults (mean age 28.5 years, SD = 4; 8 female, 2 male) participated"<br>Discussion, 4.8 Dataset limitations: "our participants’ sample is biased towards young adults"<br>participants.tsv, age column (source: dataset participants)<br>The paper gives a mean of 28.5 years with SD 4 and no range. participants.tsv gives ages 24 to 34, so five of the ten are over 30; adults is taken from the dataset file only. |
+
+### Settings and material
+
+**Material:** Square photographs from the THINGS database of single objects on natural backgrounds, shown at 500 x 500 pixels and 7 degrees of visual angle: 16,540 training images (10 per object concept for 1654 concepts) and 200 test images (1 per concept for 200 other concepts), with the concepts of the two sets balanced over 27 higher-level categories; 10 images of Buzz Lightyear as targets; a bull's eye fixation target throughout.
+
+| Setting | Value | Unit | Basis | Evidence |
+|---|---|---|---|---|
+| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 100 | ms | stated | Methods, 2.3 Experimental paradigm: "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms" |
+| <a href="../tasks/vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a> | 200 | ms | stated | Methods, 2.3 Experimental paradigm: "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms" |
+| <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 100 | ms | inferred | Methods, 2.3 Experimental paradigm: "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms"<br>The 200 ms SOA minus the 100 ms duration; the paper does not say what is shown in the gap (presumably the fixation target on a blank screen). |
+| <a href="../tasks/vocabulary.html#setting-presentation-rate">presentation rate</a> | 5 | images per second | inferred | Methods, 2.3 Experimental paradigm: "a stimulus onset asynchrony (SOA) of 200 ms"<br>README.md, Overview: "using rapid serial visual presentation (RSVP) at 5 Hz" (source: dataset readme)<br>One image every 200 ms is five per second; the dataset README states 5 Hz. |
+| `sequence_length` | 20 | images per sequence | stated | Fig. 1 caption: "The paradigm consisted of rapid serial sequences of 20 images."<br>Not a setting of the vocabulary; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-response-deadline">response deadline</a> | up to 2 | s after each sequence | stated | Methods, 2.3 Experimental paradigm: "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence." |
+| <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 6 of 51 sequences per test run, 6 of 56 per training run | sequences with a target | stated | Methods, 2.3 Experimental paradigm: "The images were presented in a pseudo-randomized order, and a target image appeared in 6 sequences per run."<br>About one sequence in nine holds a target. How many target images such a sequence holds is not said. |
+| <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 4 test runs x 51 sequences x 20 images = 4080 and 15 training runs x 56 sequences x 20 images = 16,800 per session; 82,160 image trials per participant kept for analysis | image trials | stated | Methods, 2.3 Experimental paradigm: "for a total of 4 test runs × 51 sequences per run × 20 images per sequence = 4080 image trials."<br>Methods, 2.3 Experimental paradigm: "for a total of 15 training runs × 56 sequences per run × 20 images per sequence = 16,800 image trials."<br>Results, 3.1: "for a total of 82,160 image trials per participant over the course of four sessions." |
+| <a href="../tasks/vocabulary.html#setting-number-of-repetitions">number of repetitions</a> | each training image 4 times, each test image 80 times, over the four sessions | presentations | stated | Results, 3.1: "We presented each training image condition 4 times and each test image condition 80 times" |
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | around 5 | min per run | stated | Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m." |
+| <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 4 sessions of 19 runs each | sessions | stated | Methods, 2.3 Experimental paradigm: "All 10 participants completed four equivalent experimental sessions"<br>Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m." |
+
+### Combined games
+
+- Rapid Serial Visual Presentation Task, throughout. Target detection: watch each 20-image stream for any of 10 images of Buzz Lightyear and, after the stream, report with a keypress whether one appeared. Targets are in 6 sequences per run; mean accuracy 99.55%. The paper calls the job orthogonal and uses it to keep attention on the images; trials with targets are left out of the analysis. As a game it is respond_to_rule with rule_asks detect, rare_target and rapid_stream, closest to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence reported once per stream), but with object photographs instead of scenes.
+- hold state, throughout. Gaze constantly at the central bull's eye present throughout the experiment; blink or move only in the response window after each stream.
+
+### Procedure, manipulations and measurements
+
+| Step | What happens | Basis | Evidence |
+|---|---|---|---|
+| 1 | The participant keeps their eyes on a bull's eye in the middle of the screen for the whole run. | stated | Methods, 2.3 Experimental paradigm: "A central bull’s eye fixation target (Thaler et al., 2013) was present on the screen throughout the entire experiment, and we asked participants to constantly gaze at it." |
+| 2 | Each sequence starts with 750 ms of blank screen. | stated | Methods, 2.3 Experimental paradigm: "Every rapid serial sequence started with 750 ms of blank screen" |
+| 3 | Twenty object photographs appear one after another in the centre, each for 100 ms, one every 200 ms; in some sequences a picture of Buzz Lightyear appears. | stated | Methods, 2.3 Experimental paradigm: "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms"<br>Methods, 2.3 Experimental paradigm: "The images were presented in a pseudo-randomized order, and a target image appeared in 6 sequences per run." |
+| 4 | The sequence ends with another 750 ms of blank screen. | stated | Methods, 2.3 Experimental paradigm: "and it ended with another 750 ms of blank screen." |
+| 5 | Within up to 2 s the participant first blinks (or moves) and then presses a key to say whether Buzz Lightyear appeared in the sequence. | stated | Methods, 2.3 Experimental paradigm: "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."<br>Methods, 2.3 Experimental paradigm: "This reduced the chances of eye blinks and other artifacts during the image presentations." |
+| 6 | A run is 51 sequences (test runs) or 56 sequences (training runs) and lasts about 5 minutes. | stated | Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m."<br>Methods, 2.3 Experimental paradigm: "through 56 rapid serial sequences of 20 images" |
+
+| Manipulation | Basis | Evidence |
+|---|---|---|
+| Image: 16,740 object images (16,540 training images of 1654 concepts, 200 test images of 200 other concepts), spanning 27 higher-level categories | stated | Methods, 2.2 Stimuli: "we pseudo-randomly divided the 1854 object concepts into non-overlapping 1654 training (Fig. 1A) and 200 test (Fig. 1B) concepts under the constraint that the same proportion of the 27 higher-level categories had to be kept in both partitions."<br>Methods, 2.2 Stimuli: "We then selected ten images for each training partition concept and one image for each test partition concept" |
+| Image partition: training (4 repetitions, half of the images per session) or test (80 repetitions, all in every session), in separate runs | stated | Results, 3.1: "We presented each training image condition 4 times and each test image condition 80 times"<br>Methods, 2.3 Experimental paradigm: "In each of the following 15 runs we showed 8270 training image conditions (half of all the training image conditions, as different halves were shown on different sessions)" |
+| Sequence: with a Buzz Lightyear target, without | stated | Methods, 2.3 Experimental paradigm: "a target image appeared in 6 sequences per run." |
+
+| Measurement | Basis | Evidence |
+|---|---|---|
+| EEG response to each non-target image (epoch -200 to 800 ms, 17 occipital and parietal channels in the analysis) | stated | Methods, 2.4 EEG recording and preprocessing: "We epoched the continuous EEG data into trials ranging from 200 ms before stimulus onset to 800 ms after stimulus onset"<br>Methods, 2.4 EEG recording and preprocessing: "All trials containing target stimuli were not analyzed further" |
+| Target detection accuracy | stated | Results, 3.1: "The participants performed the target detection task well above chance (mean accuracy = 99.55%, SD = 0.41, P &lt; 0.05, one-sample one-sided t-test)" |
+| How well encoding models built on deep neural networks predict the EEG responses to the test images (correlation, pairwise decoding, zero-shot identification) | stated | Methods, 2.5 DNN models used: "We built linearizing encoding models ... of EEG visual responses using four different DNNs" |
+
+### Cognitive processes
+
+The source says who links the process to the task: the **authors** of the paper, the
+**catalog** task it matches, or the **coder** of this model.
+
+| Process | Source | Evidence |
+|---|---|---|
+| [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition) | authors | Title: "A large and rich EEG dataset for modeling human visual object recognition" |
+| [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception) | coder | The EEG responses analyzed are the visual responses to each image, from 60 ms after onset. |
+| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | coder | Methods, 2.3 Experimental paradigm: "with an orthogonal target detection task to ensure participants paid attention to the visual stimuli"<br>The cover job keeps attention on runs of about 5 minutes of rapid streams with rare targets; the paper does not analyze attention. |
+
+### Participants and recording
+
+**Participants:** n = 10. Ten healthy adults (8 female, 2 male), mean age 28.5 years (SD 4), with normal or corrected-to-normal vision; paid for taking part. participants.tsv gives ages 24-34.
+
+**Recorded:** EEG (64 channels, 1000 Hz)
+
+### What the vocabulary could not say
+
+| Part of the model | Proposed | What it means | Evidence |
+|---|---|---|---|
+| setting sequence_length | `sequence_length` | Number of items in one stream or sequence of a rapid presentation, as against list_length, which is for a studied list. | Fig. 1 caption: "The paradigm consisted of rapid serial sequences of 20 images." |
+
+### Notes
+
+Not stated in the paper: the wording of the instructions, whether the keypress after a stream is made on every stream (two keys, yes or no) or only when a target was seen, the response device, how many target images a target sequence holds and where in the stream, what is on the screen in the 100 ms between images, whether a keypress ends the 2-s window, practice, breaks between runs, and feedback. The supplement (figures only, by its citations) was not read. Dataset files that differ from the paper: README.md lines 14-16 give 5 training runs of about 3,360 trials and 1 test run of about 4,080 trials per session, where the paper has 15 training runs of 1120 image trials and 4 test runs of 1020 (the totals agree, so the dataset probably joins the runs); README.md line 15 says the training runs of a session cover about 16,540 unique images, where the paper shows half of them (8270) per session; README.md line 19 gives about 32,540 training trials per subject, where the paper has 16,540 x 4 = 66,160 kept (67,200 shown); README.md line 28 gives an online band-pass of 0.01-100 Hz, where the paper has 0.1-100 Hz; README.md line 36 describes rest with a fixation cross, where the paper has a bull's eye on a gray background; README.md line 58 describes a target as a random catch trial on which the subject must press a button, where the paper has a keypress report after every stream of whether the target appeared. .nemar/metadata.json line 6 repeats the run counts and the 0.01-100 Hz band-pass of the README. participants.tsv agrees with the paper (mean 28.5, 8 F and 2 M).
+
+## Checker notes
+
+What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
+
+- RSVP of object images with target detection (dataset labels train and test): 1 answers are still `assumed`

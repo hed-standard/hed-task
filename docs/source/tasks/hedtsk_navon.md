@@ -113,6 +113,10 @@ variant is `hedvar_<task>__<variant>`.
   - Geometric shapes replace letters at both levels so reading plays no part.
 ```
 
+## Studies compared with this task
+
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Local-global task (dataset label LG): new variant; 1 difference (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

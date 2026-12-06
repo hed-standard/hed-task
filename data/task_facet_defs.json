@@ -609,6 +609,12 @@
           "definition": "A hand grip that measures how hard the participant squeezes.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "brain_computer_interface",
+          "definition": "The player's recorded brain signal is the input to the task: a decoder turns it into the choice or the movement on the screen.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         }
       ]
     },
@@ -662,7 +668,7 @@
     {
       "facet": "feedback",
       "question": "Does the participant learn how they did, and when?",
-      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block.",
+      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block; some show a running display while the participant acts.",
       "values": [
         {
           "value": "trial_feedback",
@@ -677,6 +683,14 @@
         {
           "value": "block_feedback",
           "definition": "A score or summary at the end of a run.",
+          "hed_tags": [
+            "Feedback"
+          ],
+          "hed_note": "Exact tag; HED has no tag for the timing."
+        },
+        {
+          "value": "continuous_feedback",
+          "definition": "A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score.",
           "hed_tags": [
             "Feedback"
           ],

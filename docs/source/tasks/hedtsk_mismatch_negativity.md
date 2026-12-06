@@ -104,6 +104,10 @@ variant is `hedvar_<task>__<variant>`.
   - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
 ```
 
+## Studies compared with this task
+
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: standard form; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

@@ -1,0 +1,1777 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
+    "doi": "10.1038/s41597-025-04741-2",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-04741-2",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000251",
+        "url": "https://nemar.org/dataset/nm000251"
+      },
+      {
+        "repository": "Zenodo",
+        "id": "14696348",
+        "url": "https://doi.org/10.5281/zenodo.14696348"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF. It has no supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000251: task names and the BIDS conversion.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000251: one row, all values n/a.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of NEMAR dataset nm000251: licence, funding, conversion notes.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording",
+      "description": "After a training session and several practice sessions, the participant did the three speech-mode tasks, each in rounds of the 20 words (six repetitions) and of the 100 sentences (two repetitions), with pauses allowed between rounds. Only the formal recording is in the dataset.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "Prior to the experiment, the participant underwent a training session to ensure a comprehensive understanding of the procedures and tasks involved."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment Protocol",
+          "quote": "Prior to the formal data collection, participants engaged in several practice sessions to become familiar with the tasks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment Protocol",
+          "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment Protocol",
+          "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment Protocol",
+          "quote": "The experiment consisted of tasks for three speech modes: Vocalized Speech, Mimed Speech, and Imagined Speech, each involving both words and sentences."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Summary",
+          "quote": "three tasks corresponding to the speech modes:"
+        }
+      ],
+      "reasoning": "The paper does not say in what order the speech modes or the word and sentence rounds came, nor whether everything was recorded on one day.",
+      "parts": [
+        {
+          "what": "training session and practice of the three tasks",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not in the dataset."
+        },
+        {
+          "what": "vocalized speech",
+          "task_label": "Vocalized speech (dataset label vocalized)",
+          "catalog_task": "",
+          "note": "Word rounds (6) and sentence rounds (2); position in the order not stated."
+        },
+        {
+          "what": "mimed speech",
+          "task_label": "Mimed speech (dataset label mimed)",
+          "catalog_task": "",
+          "note": "Word rounds (6) and sentence rounds (2); position in the order not stated."
+        },
+        {
+          "what": "imagined speech",
+          "task_label": "Imagined speech (dataset label imagined)",
+          "catalog_task": "",
+          "note": "Word rounds (6) and sentence rounds (2); position in the order not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Vocalized speech (dataset label vocalized)",
+      "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "summary": "A Mandarin word or sentence appears on the screen and the participant reads it aloud, slowly and clearly, while his voice is recorded. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he reads it within 5 s.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Participants were instructed to read the displayed words or sentences aloud"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Please read the words or sentences aloud. Speak slowly, and pronounce each character clearly and fully."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Data Acquisition",
+            "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
+          }
+        ],
+        "reasoning": "The participant carries out a speech movement on a displayed text, and the movement itself is what is recorded and modeled: the audio of the spoken word or sentence is the target the decoder reconstructs. No choice is expressed and no answer is scored against a rule; reading aloud is not here a naming response timed or scored for accuracy, as in the Respond under a rule tasks of the catalog (Picture Naming)."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the vocalized mode."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": "The words and sentences are shown on the screen; nothing is presented by sound."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "text",
+            "asian_characters"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            }
+          ],
+          "reasoning": "Single words and sentences of 5 to 8 characters are shown. That they are shown in Chinese characters is inferred from the sentence length being counted in characters and the instruction to pronounce each character; the paper does not say whether pinyin was shown as well (Fig. 2 gives a word as pinyin with an English gloss)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
+            }
+          ],
+          "reasoning": "The text is shown on the computer screen and the voice is recorded with a microphone (a speakerphone) connected to the same computer."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": "Each word has a fixed 3-s window and each sentence a fixed 1-s preparation and 5-s window, so the trials come at a set pace. A round holds the full set of words or of sentences for one speech mode, so words and sentences are run in separate blocks. The participant could pause only between rounds."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback to the participant is described; mispronounced vocalized trials were found and excluded after data collection."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
+            }
+          ],
+          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "6 per word, 2 per sentence, per speech mode",
+          "unit": "repetitions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "120 word trials and 200 sentence trials",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Due to an error during reading, one word was repeated five times."
+            }
+          ],
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "20 words, 100 sentences",
+          "unit": "items",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the formal recording the participant had a training session and several practice sessions on the tasks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Prior to the experiment, the participant underwent a training session to ensure a comprehensive understanding of the procedures and tasks involved."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Prior to the formal data collection, participants engaged in several practice sessions to become familiar with the tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The instruction for the speech mode is shown on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Participants were instructed to read the displayed words or sentences aloud"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Please read the words or sentences aloud. Speak slowly, and pronounce each character clearly and fully."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Word rounds: each of the 20 words is shown in turn for 3 s, and the participant reads it aloud while it is shown; a round is the full set of words once, and each word comes six times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sentence rounds: each sentence is shown for 1 s to prepare, then its text turns green and the participant reads it aloud within 5 s; a round is the full set of 100 sentences once, and each sentence comes twice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant may pause between rounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "The experiment consisted of tasks for three speech modes: Vocalized Speech, Mimed Speech, and Imagined Speech, each involving both words and sentences."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Item: 20 words chosen to cover all four Mandarin tones; 100 sentences of 5 to 8 characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Decoding Spectrograms of Speech",
+              "quote": "we ensured the inclusion of exactly one sample for each of the 20-word classes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Speech audio recorded at 48 kHz, downsampled to 16 kHz and turned into 80-bin mel-spectrograms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "to downsample the recordings to 16 kHz and extract mel-spectrograms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mispronunciations, found by reviewing the audio after recording; those trials were excluded",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Following data collection, the audio quality of the vocalized speech was reviewed, and trials with mispronunciations were excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "sEEG high gamma amplitude (70-150 Hz) and low-frequency signal (below 100 Hz), both at 200 Hz, normalized per electrode within each 3-s word or 5-s sentence trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "neural oscillations in the 70-150 Hz frequency range, was extracted by band-pass filtering the signals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "To obtain low-frequency signals, a low-pass anti-aliasing filter with a cutoff frequency of 100 Hz was applied"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the recorded speech of the same trial), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "We evaluated the resulting mel-spectrograms using five metrics"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task of reading text aloud for its articulation. Picture Naming and the pronunciation variant of Affective Priming have a spoken response, but they are Respond under a rule tasks whose measure is naming latency or accuracy; here the speech itself is recorded and reconstructed, with no time pressure (speak slowly). Mimed speech in this paper has the same game type and differs only in that no sound is made."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "totaling over one hour of intracranial neural recordings related to speech production."
+            }
+          ],
+          "reasoning": "The authors describe all the recordings as related to speech production."
+        },
+        {
+          "process_id": "hed_vocal_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant is asked to pronounce each character clearly and fully, which is control of the articulators."
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The words and sentences are read from the screen."
+        },
+        {
+          "process_id": "hed_language_production",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Spoken words and sentences are produced, though their content is given, not generated."
+        }
+      ],
+      "participants": {
+        "n": 1,
+        "description": "One 22-year-old male native Mandarin speaker with intact language functions, a neurosurgical patient with epilepsy implanted with sEEG electrodes for clinical reasons."
+      },
+      "recording": [
+        "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)",
+        "Audio (microphone, 48 kHz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting number_of_distinct_items",
+          "proposed": "number_of_distinct_items",
+          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
+        }
+      ],
+      "notes": "Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence."
+    },
+    {
+      "task_label": "Mimed speech (dataset label mimed)",
+      "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "summary": "A Mandarin word or sentence appears on the screen and the participant mouths it: he moves his mouth and face as if speaking but makes no sound. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he mouths it within 5 s.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Participants were instructed to silently articulate the words or sentences without producing sound"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Please silently articulate the words or sentences. Move your mouth and face as if speaking, but do not make any sound."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "This involves the silent articulation of speech without producing sound"
+          },
+          {
+            "source": "paper",
+            "where": "Data Records",
+            "quote": "No audio recordings were available for the mimed and imagined speech modes, as these modes do not produce any vocal output."
+          }
+        ],
+        "reasoning": "Mouthing is a real articulatory movement made without voice. The boundary of Imagine performing an action sends a movement that is really made to Make a movement, so mimed speech is not imagined speech. The movement itself is not recorded (there is no audio, video or EMG); what is measured is the brain activity while it is made, in the same way as for an attempted movement, which the same boundary also assigns to Make a movement."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the mimed mode."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": "The words and sentences are shown on the screen; nothing is presented by sound."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "text",
+            "asian_characters"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            }
+          ],
+          "reasoning": "Single words and sentences of 5 to 8 characters are shown. That they are shown in Chinese characters is inferred from the sentence length being counted in characters and the instruction to pronounce each character; the paper does not say whether pinyin was shown as well (Fig. 2 gives a word as pinyin with an English gloss)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "Note that audio data for the mimed and imagined speech is not available, as no recordings were made for these speech modes."
+            }
+          ],
+          "reasoning": "The text is shown on the computer screen. Nothing was recorded from the microphone in this mode, so it is not a device of this task."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": "Each word has a fixed 3-s window and each sentence a fixed 1-s preparation and 5-s window, so the trials come at a set pace. A round holds the full set of words or of sentences for one speech mode, so words and sentences are run in separate blocks. The participant could pause only between rounds."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback to the participant is described; mispronounced vocalized trials were found and excluded after data collection."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
+            }
+          ],
+          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "6 per word, 2 per sentence, per speech mode",
+          "unit": "repetitions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "120 word trials and 200 sentence trials",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Due to an error during reading, one word was repeated five times."
+            }
+          ],
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "20 words, 100 sentences",
+          "unit": "items",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the formal recording the participant had a training session and several practice sessions on the tasks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Prior to the experiment, the participant underwent a training session to ensure a comprehensive understanding of the procedures and tasks involved."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Prior to the formal data collection, participants engaged in several practice sessions to become familiar with the tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The instruction for the speech mode is shown on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Participants were instructed to silently articulate the words or sentences without producing sound"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Please silently articulate the words or sentences. Move your mouth and face as if speaking, but do not make any sound."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Word rounds: each of the 20 words is shown in turn for 3 s, and the participant mouths it without sound while it is shown; a round is the full set of words once, and each word comes six times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sentence rounds: each sentence is shown for 1 s to prepare, then its text turns green and the participant mouths it without sound within 5 s; a round is the full set of 100 sentences once, and each sentence comes twice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant may pause between rounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "The experiment consisted of tasks for three speech modes: Vocalized Speech, Mimed Speech, and Imagined Speech, each involving both words and sentences."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Item: 20 words chosen to cover all four Mandarin tones; 100 sentences of 5 to 8 characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Decoding Spectrograms of Speech",
+              "quote": "we ensured the inclusion of exactly one sample for each of the 20-word classes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "sEEG high gamma amplitude (70-150 Hz) and low-frequency signal (below 100 Hz), both at 200 Hz, normalized per electrode within each 3-s word or 5-s sentence trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "neural oscillations in the 70-150 Hz frequency range, was extracted by band-pass filtering the signals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "To obtain low-frequency signals, a low-pass anti-aliasing filter with a cutoff frequency of 100 Hz was applied"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, aligned by dynamic time warping, as mimed speech has no audio), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "We evaluated the resulting mel-spectrograms using five metrics"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Decoding Spectrograms of Speech",
+              "quote": "Due to the absence of ground truth for mimed and imagined speech, vocalized speech data for the same target words or sentences was used to train the models for mimed and imagined speech decoding."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "Since mimed and imagined speech lack ground truth mel-spectrograms, we used the vocalized speech mel-spectrogram of the same word or sentence as a reference."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no speech articulation task. Mimed speech has the same game type (Make a movement) as vocalized speech and differs only in that the voice is not used; the two could be one task with voicing as a condition. It is kept as its own entry because the paper and the dataset (task-mimed) treat it as a separate task run in separate rounds, and because its measurements differ (no audio). The paper also calls it covert or silently attempted speech; it is not imagined speech."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "totaling over one hour of intracranial neural recordings related to speech production."
+            }
+          ],
+          "reasoning": "The authors describe all the recordings as related to speech production."
+        },
+        {
+          "process_id": "hed_vocal_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The articulators are moved as in speech, without voicing."
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The words and sentences are read from the screen."
+        }
+      ],
+      "participants": {
+        "n": 1,
+        "description": "One 22-year-old male native Mandarin speaker with intact language functions, a neurosurgical patient with epilepsy implanted with sEEG electrodes for clinical reasons."
+      },
+      "recording": [
+        "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting number_of_distinct_items",
+          "proposed": "number_of_distinct_items",
+          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
+        }
+      ],
+      "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: Make a movement says the movement itself is measured; here only the brain activity during it is, so the fit rests on the Imagine performing an action boundary, which puts made and attempted movements under Make a movement. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
+    },
+    {
+      "task_label": "Imagined speech (dataset label imagined)",
+      "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "summary": "A Mandarin word or sentence appears on the screen and the participant imagines saying it, without any sound or movement of the mouth or face. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he imagines saying it within 5 s.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Participants were instructed to imagine speaking the words or sentences without any overt articulation or sound productions."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experiment Protocol",
+            "quote": "Please imagine saying the words or sentences. Do not make any sound or actual orofacial movements; instead, imagine completing the speaking movement in your mind."
+          }
+        ],
+        "reasoning": "The participant imagines an action on a cue without doing it outwardly, nothing is produced or scored, and the measure is the recording made meanwhile."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "speaking",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Please imagine saying the words or sentences. Do not make any sound or actual orofacial movements; instead, imagine completing the speaking movement in your mind."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "In this dataset, we focus on the latter, also known as speech motor imagery."
+            }
+          ],
+          "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the imagined mode."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": "The words and sentences are shown on the screen; nothing is presented by sound."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "text",
+            "asian_characters"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            }
+          ],
+          "reasoning": "Single words and sentences of 5 to 8 characters are shown. That they are shown in Chinese characters is inferred from the sentence length being counted in characters and the instruction to pronounce each character; the paper does not say whether pinyin was shown as well (Fig. 2 gives a word as pinyin with an English gloss)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "Note that audio data for the mimed and imagined speech is not available, as no recordings were made for these speech modes."
+            }
+          ],
+          "reasoning": "The text is shown on the computer screen. Nothing was recorded from the microphone in this mode."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": "Each word has a fixed 3-s window and each sentence a fixed 1-s preparation and 5-s window, so the trials come at a set pace. A round holds the full set of words or of sentences for one speech mode, so words and sentences are run in separate blocks. The participant could pause only between rounds."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback to the participant is described; mispronounced vocalized trials were found and excluded after data collection."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The participant in this study was a 22-year-old male neurosurgical patient"
+            }
+          ],
+          "reasoning": "The one participant is 22. He is an epilepsy patient with implanted electrodes, but the task is not adapted for patients, so patients is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "6 per word, 2 per sentence, per speech mode",
+          "unit": "repetitions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "120 word trials and 200 sentence trials",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Due to an error during reading, one word was repeated five times."
+            }
+          ],
+          "reasoning": "20 words times 6 and 100 sentences times 2. One word was given only five repetitions in one mode, which the paper does not name; vocalized trials with mispronunciations were later excluded, number not stated."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "20 words, 100 sentences",
+          "unit": "items",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the formal recording the participant had a training session and several practice sessions on the tasks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Prior to the experiment, the participant underwent a training session to ensure a comprehensive understanding of the procedures and tasks involved."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Prior to the formal data collection, participants engaged in several practice sessions to become familiar with the tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The instruction for the speech mode is shown on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Participants were instructed to imagine speaking the words or sentences without any overt articulation or sound productions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Please imagine saying the words or sentences. Do not make any sound or actual orofacial movements; instead, imagine completing the speaking movement in your mind."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition",
+              "quote": "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Word rounds: each of the 20 words is shown in turn for 3 s, and the participant imagines saying it while it is shown; a round is the full set of words once, and each word comes six times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "the participant repeated each of the 20 words six times per speech mode, with a 3-second interval between repetitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sentence rounds: each sentence is shown for 1 s to prepare, then its text turns green and the participant imagines saying it within 5 s; a round is the full set of 100 sentences once, and each sentence comes twice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "For sentences, each of the 100 sentences was repeated twice per speech mode."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "was defined as completing the full set of words or sentences for a given speech mode in one repetition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant may pause between rounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "To minimize fatigue and maintain focus, the participant could pause the experiment between rounds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Unit spoken: word (3-s window, no preparation), sentence (1-s preparation, then a 5-s window)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "The experiment consisted of tasks for three speech modes: Vocalized Speech, Mimed Speech, and Imagined Speech, each involving both words and sentences."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Item: 20 words chosen to cover all four Mandarin tones; 100 sentences of 5 to 8 characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "These sentences, ranging from 5 to 8 characters, represented varied syntactic structures and semantic content."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Decoding Spectrograms of Speech",
+              "quote": "we ensured the inclusion of exactly one sample for each of the 20-word classes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "sEEG high gamma amplitude (70-150 Hz) and low-frequency signal (below 100 Hz), both at 200 Hz, normalized per electrode within each 3-s word or 5-s sentence trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "neural oscillations in the 70-150 Hz frequency range, was extracted by band-pass filtering the signals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Preprocessing",
+              "quote": "To obtain low-frequency signals, a low-pass anti-aliasing filter with a cutoff frequency of 100 Hz was applied"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Decoding of the speech mel-spectrogram from the sEEG (reference: the vocalized speech of the same word or sentence, aligned by dynamic time warping, as imagined speech has no audio), scored by mel-cepstral distance, correlation, correlation after dynamic time warping, pitch RMSE and pitch correlation over six-fold cross-validation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "We evaluated the resulting mel-spectrograms using five metrics"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Decoding Spectrograms of Speech",
+              "quote": "Due to the absence of ground truth for mimed and imagined speech, vocalized speech data for the same target words or sentences was used to train the models for mimed and imagined speech decoding."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "Since mimed and imagined speech lack ground truth mel-spectrograms, we used the vocalized speech mel-spectrogram of the same word or sentence as a reference."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no imagery task of any kind; the game type Imagine performing an action has no catalog task yet. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "totaling over one hour of intracranial neural recordings related to speech production."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "In this dataset, we focus on the latter, also known as speech motor imagery."
+            }
+          ],
+          "reasoning": "The authors describe all the recordings as related to speech production and call this mode speech motor imagery; the planning of speech, not its articulation, is engaged."
+        },
+        {
+          "process_id": "hed_phonological_encoding",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Imagining saying a given word or sentence calls for assembling its sound form, including the tones the decoder is tested on."
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The words and sentences are read from the screen."
+        }
+      ],
+      "participants": {
+        "n": 1,
+        "description": "One 22-year-old male native Mandarin speaker with intact language functions, a neurosurgical patient with epilepsy implanted with sEEG electrodes for clinical reasons."
+      },
+      "recording": [
+        "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting number_of_distinct_items",
+          "proposed": "number_of_distinct_items",
+          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment Protocol",
+              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
+            }
+          ],
+          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
+        }
+      ],
+      "notes": "Not stated: the order of the speech modes and of the rounds, and how the absence of movement was checked. The Background says imagined speech can be imagining hearing or imagining reading and that the dataset focuses on 'the latter, also known as speech motor imagery'; read literally that is imagined reading, but the instruction (imagine saying, imagine completing the speaking movement) makes it imagined speaking, which is what is coded. The process list has no motor or speech imagery process. The dataset README names the task imagined and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
+    }
+  ]
+}

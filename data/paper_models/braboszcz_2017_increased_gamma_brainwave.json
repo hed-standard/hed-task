@@ -1,0 +1,1141 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
+    "doi": "10.1371/journal.pone.0170647",
+    "pmid": "",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0170647",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003969",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003969"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003969",
+        "url": "https://openneuro.org/datasets/ds003969"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. The paper has no methods supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003969 (OpenNeuro ds003969): setting and block structure. The mirror holds no task events sidecar.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "practice visit",
+      "description": "The day before the recording, participants visited the experimental room and practised the two tasks for 10 minutes. Controls also asked questions about the breath practice and did it for 5 minutes before starting the experiment; the paper does not say whether this is the same practice.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "The day preceding the study, participants were invited to visit the experimental room to practice the tasks for 10 minutes (5 minutes instructed mind-wandering and 5 minutes meditation)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Meditation practice, Control subjects",
+          "quote": "They were allowed to ask questions about the practice and performed the task for 5 minutes to ensure understanding of the instructions prior to starting the experiment."
+        }
+      ],
+      "reasoning": "The order of the two practice parts is not given.",
+      "parts": [
+        {
+          "what": "practice of instructed mind wandering",
+          "task_label": "Instructed mind wandering block (IMW)",
+          "catalog_task": "",
+          "note": "5 minutes."
+        },
+        {
+          "what": "practice of meditation (breath focus for controls)",
+          "task_label": "Meditation block (MED)",
+          "catalog_task": "",
+          "note": "5 minutes."
+        }
+      ]
+    },
+    {
+      "label": "recording session",
+      "description": "One EEG session with eyes closed in a dark, soundproof room. A questionnaire on habitual meditative state comes first; then the meditation and instructed mind wandering blocks, 20 minutes each, in counterbalanced order, each followed by a questionnaire on the block just finished and a break to stand and walk; then auditory and visual tasks that the paper does not report. Meditators were asked not to meditate before coming in that day.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Psychometric data collection",
+          "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Psychometric data collection",
+          "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "and were allowed to stand up, stretch and walk around."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "The order of the sessions was counterbalanced between participants to prevent any order effects."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Participants",
+          "quote": "In each groups, 8 of the subjects performed the mind-wandering task first and 8 subjects performed the meditation task first."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "after the instructed mind-wandering and meditation blocks, participants were presented with a diverse set of auditory and visual tasks"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "Participants entering the study as meditators were asked to avoid meditating before coming to the laboratory on the day of the experiment."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README",
+          "quote": "Half of the participants start with a meditation block, and half of them start with a thinking block."
+        }
+      ],
+      "reasoning": "Only the order of the two blocks is counterbalanced, with 8 of the 16 in each group taking each order; the questionnaires and the later tasks are fixed in place around them.",
+      "parts": [
+        {
+          "what": "questionnaire on habitual meditation depth, thought density, relaxation and hindrance",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Before the blocks."
+        },
+        {
+          "what": "meditation block",
+          "task_label": "Meditation block (MED)",
+          "catalog_task": "",
+          "note": "20 minutes; first for half the participants."
+        },
+        {
+          "what": "questionnaire on the block just finished, then a break to stand and walk",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After each block, at a table."
+        },
+        {
+          "what": "instructed mind wandering block",
+          "task_label": "Instructed mind wandering block (IMW)",
+          "catalog_task": "",
+          "note": "20 minutes; first for the other half."
+        },
+        {
+          "what": "questionnaire on the block just finished, then a break to stand and walk",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After each block, at a table."
+        },
+        {
+          "what": "auditory and visual tasks, not reported in this paper",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "After both blocks; not described."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Meditation block (MED)",
+      "experiment": "One of the two 20-minute eyes-closed blocks of the recording session; the other is the instructed mind wandering block, and their order was counterbalanced. Four groups of 16: Vipassana, Himalayan Yoga and Isha Shoonya meditators, and controls with no meditation practice.",
+      "summary": "With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators scan sensations through the body, Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "In the MED block, participants were first instructed to pay attention to their breathing as to prepare for their meditation practice (breath focus): they were told to focus on noticing the air flowing in and out their noses, or if this was too difficult for them, they were given the alternative of attending to the sensations of their abdomen associated with inhalation and exhalation."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Meditation practice, Control subjects",
+            "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
+          }
+        ],
+        "reasoning": "The participant keeps an instructed mental state, attention on the breath and then a meditative practice, for the whole recording. Nothing is presented that calls for a response and nothing is reported during the block; the ratings come in a separate questionnaire afterwards. That is the boundary of hold_state. imagine_action does not fit: there are no cues calling for an imagined action, only one state held through each 10-minute sub-block, which its boundary assigns to hold_state. The switch from breath focus to the tradition practice after 10 minutes changes the state to be held; it is recorded as a manipulation."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Subjects which lived close to the Institute received about 10 US dollars (500 Rupees) as compensation"
+            }
+          ],
+          "reasoning": "Nothing is won or lost during the block. The payment is for taking part in the study, which is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+          }
+        ],
+        "reasoning": "The breath-focus and meditation sub-blocks are two instructed states, not phases of learning, extinction, transfer, devaluation, test, calibration or closed-loop use."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "An intercom allowed communication between the experimental and the recording room."
+            }
+          ],
+          "reasoning": "Nothing is presented for the participant to process: eyes are closed in a dark room. The only thing heard is the spoken instruction over the intercom at the start and after 10 minutes, which is an instruction, not a stimulus."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            }
+          ],
+          "reasoning": "Nothing is presented for the participant to process: eyes are closed in a dark room. The only thing heard is the spoken instruction over the intercom at the start and after 10 minutes, which is an instruction, not a stimulus."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "An intercom allowed communication between the experimental and the recording room."
+            }
+          ],
+          "reasoning": "No response is made, so no response device is used. The intercom carries spoken instructions from the experimenter; it is not a task device in the vocabulary's sense, and how the sound was played in the recording room is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Data processing and artifact rejection",
+              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
+            }
+          ],
+          "reasoning": "Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Data collection",
+              "quote": "The experimental room was soundproof and the floor was electrically shielded and grounded."
+            }
+          ],
+          "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
+        },
+        "population": {
+          "value": [
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Following this matching procedure we obtained 4 groups of 16 subjects each."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."
+            }
+          ],
+          "reasoning": "Table 1 gives group mean ages of 40 to 49 years with standard deviations of 10 to 15, so most participants are adults of 31 to 59; the range is not given, and some were probably younger or older. Three of the four groups are long-term meditation practitioners selected for their years of practice, and the control group was selected for having no practice. The vocabulary has no value for a group defined by expertise, so adults is the nearest value; see not_in_vocabulary."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (10 of breath focus, then 10 of tradition-specific meditation; controls 20 of breath focus)",
+          "unit": "minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Fig 2 caption",
+              "quote": "Control subjects practiced breath watching throughout the whole MED block."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None presented: eyes closed in a dark, soundproof room; spoken instructions over an intercom at the start and after 10 minutes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits on a blanket on the floor or on a chair, as preferred, with eyes closed; the room lights are off.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants sat either on a blanket on the floor or on a chair for both experimental periods depending on their personal preference."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For the first 10 minutes the participant pays attention to the breath: the air flowing in and out of the nose, or, if that is too hard, the sensations of the abdomen during inhalation and exhalation.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the MED block, participants were first instructed to pay attention to their breathing as to prepare for their meditation practice (breath focus): they were told to focus on noticing the air flowing in and out their noses, or if this was too difficult for them, they were given the alternative of attending to the sensations of their abdomen associated with inhalation and exhalation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 10 minutes the experimenter tells the participant over the intercom to do their regular meditation practice for the remaining 10 minutes: Vipassana body scanning of sensations, Himalayan Yoga silent mantra repetition with or without breath awareness, or Isha Shoonya meditation.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Vipassana meditation",
+              "quote": "The main practice of Vipassana consists in mentally scanning one by one each body part and feeling the sensations in each of these body parts."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Himalayan Yoga tradition",
+              "quote": "For this specific experiment, Himalayan Yoga meditators mentally repeated their Mantra with or without awareness of the breath."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Isha Yoga tradition",
+              "quote": "For the purpose of the experiment, Isha meditators were asked to practice Shoonya meditation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Control participants keep attending to the breath for the whole 20 minutes, bringing the mind back to the breath when it wanders.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Control subjects",
+              "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Control subjects",
+              "quote": "keep paying attention to the sensations of the breath, both of the inhalation and the exhalation. If your mind starts to wander, please bring it back to your breath."
+            },
+            {
+              "source": "paper",
+              "where": "Fig 2 caption",
+              "quote": "Control subjects practiced breath watching throughout the whole MED block."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Group (between participants): Vipassana, Himalayan Yoga, Isha Shoonya meditators, controls with no meditation practice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Following this matching procedure we obtained 4 groups of 16 subjects each."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Control subjects were chosen for inclusion in this study based on age and gender and their absence of a meditation practice."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sub-block within the block: breath focus (first 10 minutes), tradition-specific meditation (last 10 minutes; breath focus again for controls)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Gamma frequency band activity",
+              "quote": "Specific effects of the different meditation practices were investigated by comparing the first 10 minutes of the meditation block in which participants practiced focusing on the breath with the last 10 minutes of the meditation block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: this block versus the instructed mind wandering block (within participants, order counterbalanced)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 2 caption",
+              "quote": "When analyzing the data we compared the last 10 minutes of the MED block to the last 10 minutes of the IMW block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The order of the sessions was counterbalanced between participants to prevent any order effects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG spectral power, chiefly 60-110 Hz gamma over parieto-occipital electrodes and 7-11 Hz alpha, in the last 10 minutes (and in the breath-focus first 10 minutes for the meditators)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "All meditators showed higher parieto-occipital 60–110 Hz gamma amplitude than control subjects as a trait effect observed during meditation and when considering meditation and IMW periods together."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In addition, we observed higher 7–11 Hz alpha activity in the Vipassana group compared to all the other groups during both meditation and instructed mind wandering"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Gamma frequency band activity",
+              "quote": "Specific effects of the different meditation practices were investigated by comparing the first 10 minutes of the meditation block in which participants practiced focusing on the breath with the last 10 minutes of the meditation block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ratings after the block: depth of meditation and thought density on 10-point scales, and MEDEQ relaxation and hindrance items on 1 to 4 scales (collected in the questionnaire that follows the block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Psychometric data collection",
+              "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Psychometric data collection",
+              "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_meditation",
+        "hedvar_id": "hedvar_meditation__own_practice",
+        "note": "The Meditation Task was added to the catalog on 2026-12-04 after this paper was modeled. The first 10 minutes (attention on the breath) are its standard form; in the second 10 minutes the practitioners do the practice of their own tradition, which is this variant, while the controls keep to the breath. The authors chose a non-rest comparison because meditators slip into meditation at rest."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Granted the growing understanding that meditative practices involve the active engagement of attentional processes"
+            }
+          ],
+          "reasoning": "The authors say meditation engages attentional processes; keeping attention on the breath, a mantra or body sensations for 10 to 20 minutes is sustained attention."
+        },
+        {
+          "process_id": "hed_interoceptive_awareness",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the MED block, participants were first instructed to pay attention to their breathing as to prepare for their meditation practice (breath focus): they were told to focus on noticing the air flowing in and out their noses, or if this was too difficult for them, they were given the alternative of attending to the sensations of their abdomen associated with inhalation and exhalation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Vipassana meditation",
+              "quote": "The main practice of Vipassana consists in mentally scanning one by one each body part and feeling the sensations in each of these body parts."
+            }
+          ],
+          "reasoning": "Breath focus and Vipassana body scanning direct attention to bodily sensations."
+        },
+        {
+          "process_id": "hed_attentional_awareness",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Control subjects",
+              "quote": "keep paying attention to the sensations of the breath, both of the inhalation and the exhalation. If your mind starts to wander, please bring it back to your breath."
+            }
+          ],
+          "reasoning": "The instruction to notice when the mind wanders and bring it back to the breath requires awareness of where attention is."
+        }
+      ],
+      "participants": {
+        "n": 64,
+        "description": "Four groups of 16 matched on age and gender, drawn from 20 Vipassana, 27 Himalayan Yoga and 20 Isha Shoonya meditators and 32 controls; group mean ages 40 to 49 (Table 1). Recorded at the Meditation Research Institute, Rishikesh, India."
+      },
+      "recording": [
+        "EEG (64 scalp channels, Biosemi Active-Two, 1024 Hz)",
+        "EOG and mastoids (external electrodes)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet population",
+          "proposed": "expert_practitioners",
+          "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The paper does not give the exact instructions for the tradition-specific meditation, the age range, or what was said over the intercom beyond its content. Whether participants were told to keep still or to stay awake is not stated. The dataset README describes the session as four blocks with a breath counting meditation first, where the paper describes two 20-minute blocks with breath focus (noticing the breath, not counting) in the first 10 minutes; the paper is followed. The dataset lists 98 participants, including 4 in a group labeled tm that the paper does not mention; the paper analyzes 64."
+    },
+    {
+      "task_label": "Instructed mind wandering block (IMW)",
+      "experiment": "The control block of the recording session: 20 minutes, eyes closed, order counterbalanced with the meditation block. The dataset calls it the thinking block.",
+      "summary": "With eyes closed in a dark room, the participant spends 20 minutes deliberately remembering everyday events of their own life, from childhood to the recent past, avoiding emotionally charged ones. After 10 minutes they are told over the intercom to carry on. Nothing is said or reported during the block.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "after the first 10 minutes participants were told ... to continue doing the instructed mind wandering task for the next 10 minutes."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "we incorporated an instructed mindwandering (IMW) task as a control mental state during which participants were instructed to consistently remember non-emotional autobiographical memories."
+          }
+        ],
+        "reasoning": "The participant keeps an instructed mental activity, recalling non-emotional autobiographical events, for the whole recording, with nothing presented and nothing reported during it. That is hold_state. imagine_action (thinking) is not chosen because there are no cues for separate imagined acts: one instruction holds for the whole block, which its boundary assigns to hold_state. report_on_self does not fit because the memories are not reported; the ratings come in a separate questionnaire afterwards."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Subjects which lived close to the Institute received about 10 US dollars (500 Rupees) as compensation"
+            }
+          ],
+          "reasoning": "Nothing is won or lost during the block. The payment is for taking part in the study, which is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Procedure",
+            "quote": "after the first 10 minutes participants were told ... to continue doing the instructed mind wandering task for the next 10 minutes."
+          }
+        ],
+        "reasoning": "The two 10-minute halves have the same instruction; there are no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "An intercom allowed communication between the experimental and the recording room."
+            }
+          ],
+          "reasoning": "Nothing is presented for the participant to process: eyes are closed in a dark room. The only thing heard is the spoken instruction over the intercom at the start and after 10 minutes, which is an instruction, not a stimulus."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            }
+          ],
+          "reasoning": "Nothing is presented for the participant to process: eyes are closed in a dark room. The only thing heard is the spoken instruction over the intercom at the start and after 10 minutes, which is an instruction, not a stimulus."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were explicitly told to avoid remembering emotionally charged events."
+            }
+          ],
+          "reasoning": "Autobiographical recall can be used to induce a mood, but here participants were told to avoid emotionally charged events, so no emotional aspect is built in."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "An intercom allowed communication between the experimental and the recording room."
+            }
+          ],
+          "reasoning": "No response is made, so no response device is used. The intercom carries spoken instructions from the experimenter; it is not a task device in the vocabulary's sense, and how the sound was played in the recording room is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Data processing and artifact rejection",
+              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
+            }
+          ],
+          "reasoning": "Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Data collection",
+              "quote": "The experimental room was soundproof and the floor was electrically shielded and grounded."
+            }
+          ],
+          "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
+        },
+        "population": {
+          "value": [
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Following this matching procedure we obtained 4 groups of 16 subjects each."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."
+            }
+          ],
+          "reasoning": "Table 1 gives group mean ages of 40 to 49 years with standard deviations of 10 to 15, so most participants are adults of 31 to 59; the range is not given, and some were probably younger or older. Three of the four groups are long-term meditation practitioners selected for their years of practice, and the control group was selected for having no practice. The vocabulary has no value for a group defined by expertise, so adults is the nearest value; see not_in_vocabulary."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (two halves of 10, with the same instruction)",
+          "unit": "minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "after the first 10 minutes participants were told ... to continue doing the instructed mind wandering task for the next 10 minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistics",
+              "quote": "During both the instructed mind wandering and the meditation block, our subjects had to sit for 20 minutes, which were decomposed into 2 sub-blocks of 10 minutes each."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None presented during the block; beforehand the participant is given a list of example events to remember, such as daily childhood life and travels.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the recording the participant is given a list of example events to remember, such as daily childhood life and travels.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were given a list of potential events to remember before the recording session as examples (the list involved daily childhood life, travels, etc.)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits on a blanket on the floor or on a chair, as preferred, with eyes closed; the room lights are off.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants sat either on a blanket on the floor or on a chair for both experimental periods depending on their personal preference."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 10 minutes the participant remembers autobiographical events, from childhood to the recent past, avoiding emotionally charged events.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were explicitly told to avoid remembering emotionally charged events."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 10 minutes the experimenter tells the participant over the intercom to continue for another 10 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "after the first 10 minutes participants were told ... to continue doing the instructed mind wandering task for the next 10 minutes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Group (between participants): Vipassana, Himalayan Yoga, Isha Shoonya meditators, controls with no meditation practice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Following this matching procedure we obtained 4 groups of 16 subjects each."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Control subjects were chosen for inclusion in this study based on age and gender and their absence of a meditation practice."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: this block versus the meditation block (within participants, order counterbalanced)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 2 caption",
+              "quote": "When analyzing the data we compared the last 10 minutes of the MED block to the last 10 minutes of the IMW block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The order of the sessions was counterbalanced between participants to prevent any order effects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG spectral power, chiefly 60-110 Hz gamma over parieto-occipital electrodes and 7-11 Hz alpha, in the last 10 minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "All meditators showed higher parieto-occipital 60–110 Hz gamma amplitude than control subjects as a trait effect observed during meditation and when considering meditation and IMW periods together."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In addition, we observed higher 7–11 Hz alpha activity in the Vipassana group compared to all the other groups during both meditation and instructed mind wandering"
+            },
+            {
+              "source": "paper",
+              "where": "Fig 2 caption",
+              "quote": "When analyzing the data we compared the last 10 minutes of the MED block to the last 10 minutes of the IMW block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ratings after the block: thought density on a 10-point scale and MEDEQ relaxation and hindrance items on 1 to 4 scales (collected in the questionnaire that follows the block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Psychometric data collection",
+              "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Psychometric data collection",
+              "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Demographic and psychometric data",
+              "quote": "Ratings of thought density were significantly lower for all three groups after the meditation period than after the instructed mind-wandering period"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Rest with the eyes closed in which the content of thought is instructed: recall non-emotional autobiographical events. The catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it precisely because plain rest instructions let meditators slip into meditation. Not hedtsk_autobiographical_memory: there the memories are cued and reported, here nothing is reported."
+      },
+      "processes": [
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we incorporated an instructed mindwandering (IMW) task as a control mental state during which participants were instructed to consistently remember non-emotional autobiographical memories."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            }
+          ],
+          "reasoning": "Remembering events for 20 minutes is continued strategic retrieval of personal memories."
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            }
+          ],
+          "reasoning": "The memories are of the participant's own life. hed_mind_wandering is not listed: despite the block's name, the thought is directed by the instruction, not spontaneous."
+        }
+      ],
+      "participants": {
+        "n": 64,
+        "description": "The same 64 participants as the meditation block: four groups of 16 (Vipassana, Himalayan Yoga, Isha Shoonya meditators, controls); 8 in each group did this block first."
+      },
+      "recording": [
+        "EEG (64 scalp channels, Biosemi Active-Two, 1024 Hz)",
+        "EOG and mastoids (external electrodes)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet population",
+          "proposed": "expert_practitioners",
+          "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The paper does not give the full list of example events, whether participants were told to keep still or stay awake, or whether compliance was checked other than by the thought-density rating afterwards. The dataset README calls this a thinking block in which participants are instructed to think actively, and describes it as two blocks interleaved with two meditation blocks; the paper describes one 20-minute block with a reminder after 10 minutes, and is followed."
+    }
+  ]
+}

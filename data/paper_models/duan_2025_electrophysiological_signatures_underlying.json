@@ -1,0 +1,1598 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
+    "doi": "10.1038/s41467-025-57766-x",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41467-025-57766-x",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000374",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000374"
+      },
+      {
+        "repository": "Zenodo",
+        "id": "14885382",
+        "url": "https://doi.org/10.5281/zenodo.14885382"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Information of the paper (Tables S1 to S6 and Figs. S1 to S22: demographics, cue counts by sleep stage, trial counts); not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000374 (iEEG-BIDS repackaging of Zenodo record 14885382).",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000374: per-subject recording sites and TMR cue counts by sleep stage, copied from Supplementary Tables S1 and S3.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "learning, sleep and test (one evening to the next morning)",
+      "description": "One overnight session at the bedside: preview and learning to criterion, about 40 minutes of rest, the pre-sleep test, a night of sleep with cue sounds replayed in NREM sleep, and the post-sleep test the next morning.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental task",
+          "quote": "The experiment consisted of five consecutive stages: preview, learning, pre-sleep test, sleep, and post-sleep test."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental task",
+          "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental task",
+          "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+        }
+      ],
+      "reasoning": "The five stages are consecutive and the same for every participant. The paper does not say at what time of day learning began.",
+      "parts": [
+        {
+          "what": "preview and learning to criterion",
+          "task_label": "Object-location association task: learning, pre-sleep test and post-sleep test (dataset label learning)",
+          "catalog_task": "",
+          "note": "About 30 min (mean 29.9)."
+        },
+        {
+          "what": "rest",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 40 min in which participants were allowed to rest; not a recorded rest block, and what they did is not stated."
+        },
+        {
+          "what": "pre-sleep test",
+          "task_label": "Object-location association task: learning, pre-sleep test and post-sleep test (dataset label learning)",
+          "catalog_task": "",
+          "note": "About 6 min, no feedback."
+        },
+        {
+          "what": "sleep with cue sounds replayed",
+          "task_label": "Targeted memory reactivation during NREM sleep (dataset label sleeptmr)",
+          "catalog_task": "",
+          "note": "Cueing about 30 min, starting at the first NREM 2 or 3; sleep continues until morning."
+        },
+        {
+          "what": "post-sleep test",
+          "task_label": "Object-location association task: learning, pre-sleep test and post-sleep test (dataset label learning)",
+          "catalog_task": "",
+          "note": "Next morning, about 6 min, no feedback."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Object-location association task: learning, pre-sleep test and post-sleep test (dataset label learning)",
+      "experiment": "The waking task of the only experiment: a preview, learning to criterion with feedback, a test about 40 minutes later, and a second test the next morning after a night of sleep in which the sounds of half the objects were replayed (the second task entry).",
+      "summary": "Fifty objects, each with its own sound, are shown at places on a grid on a screen. In learning rounds each object appears in the middle of the screen with its sound, the participant moves it to where they think it belongs and confirms with a button press, and the object is then shown at its correct place for 3 s; rounds go on until every object has been placed close enough twice in a row. About 40 minutes later, and again the next morning after sleep, every object is placed once more with no feedback.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental task",
+            "quote": "The experiment consisted of five consecutive stages: preview, learning, pre-sleep test, sleep, and post-sleep test."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental task",
+            "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+          }
+        ],
+        "reasoning": "The participant learns object-location pairs and is tested on them later, so the task is studying then being tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "learn_to_criterion",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "If an object was placed correctly on two consecutive rounds, it did not appear in the subsequent round."
+            }
+          ],
+          "reasoning": "Learning rounds repeat until all objects meet the placement criterion on two consecutive rounds; objects that meet it drop out."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described."
+        },
+        "interval_filler": {
+          "value": "",
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": "Between learning and the morning test the participant rests about 40 minutes, takes the pre-sleep test, and then sleeps through the night while the sounds of 25 objects are replayed. Sleep is neither an unfilled interval nor an unrelated job nor another list, so no value fits; see not_in_vocabulary. The replay itself is the second task entry and is recorded under combined_with."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "In the learning stage (including study and retrieval phase), participants attempted to place each object in the correct location (i.e., retrieval phase)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The object was then displayed in the correct location for 3000 ms as the feedback (i.e., study phase)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The process of pre-sleep test and the post-sleep test were identical with learning except there was no feedback in the tests."
+            }
+          ],
+          "reasoning": "A preview of each object at its place comes first, and each learning trial is a retrieval attempt followed by the correct location as feedback; the two tests come after learning. Items are never at once new material and a test of earlier items, so this is not the merged form."
+        },
+        "retention_interval": {
+          "value": "hours_or_days",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": "The first test comes about 40 minutes after learning and the second the next morning. The main measure, the memory change score, compares the two, so the interval that matters is the night: hours."
+        },
+        "studied_material": {
+          "value": "pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Participants learned to associate each of 50 unique objects (small squares with a side length of 2.3 cm) with a specific location on a grid displayed on a monitor (13.6 cm square)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "At the same time, each object was paired with a characteristic sound (e.g., goblet with breaking sound)."
+            }
+          ],
+          "reasoning": "Each object is paired with a location; the sound goes with the object and is the cue later replayed in sleep, but the test asks only for the location."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During preview phase (left), item paired with a characteristic sound was presented at specific locations one after the other and participants were instructed to remember the location of each item."
+            }
+          ],
+          "reasoning": "Participants are told to remember the location of every item."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During preview phase (left), item paired with a characteristic sound was presented at specific locations one after the other and participants were instructed to remember the location of each item."
+            }
+          ],
+          "reasoning": "In the preview the items are shown at their locations with nothing else to do; during learning the job is retrieval with feedback, which belongs to the test side of each trial."
+        },
+        "test_form": {
+          "value": "cued_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the learning stage (middle), trials started with an item presented in the center of the screen (also paired with a sound)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Experimental task and behavioral results",
+              "quote": "Drop error was assessed as the Euclidean distance between the response location and the correct location."
+            }
+          ],
+          "reasoning": "The object (with its sound) is the cue and the participant recalls its location by placing it; the answer is scored as the distance from the correct location, not chosen from a set."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "They voluntarily participated in this study without compensation."
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task, and the participants were not paid. The correct location shown after each learning trial is feedback, recorded under the feedback facet."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "test"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental task",
+            "quote": "The experiment consisted of five consecutive stages: preview, learning, pre-sleep test, sleep, and post-sleep test."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "The process of pre-sleep test and the post-sleep test were identical with learning except there was no feedback in the tests."
+          }
+        ],
+        "reasoning": "Preview and learning rounds with feedback are the acquisition phase; the pre-sleep and post-sleep tests are test phases with no feedback, so no further learning is intended."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Participants learned to associate each of 50 unique objects (small squares with a side length of 2.3 cm) with a specific location on a grid displayed on a monitor (13.6 cm square)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the learning stage (middle), trials started with an item presented in the center of the screen (also paired with a sound)."
+            }
+          ],
+          "reasoning": "Objects and grid are on a monitor; each object comes with its sound."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "nonvocal_sounds"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Participants learned to associate each of 50 unique objects (small squares with a side length of 2.3 cm) with a specific location on a grid displayed on a monitor (13.6 cm square)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "At the same time, each object was paired with a characteristic sound (e.g., goblet with breaking sound)."
+            }
+          ],
+          "reasoning": "The objects are named things (a goblet is the example) shown in small squares, which makes them pictures of objects; the paper does not say whether they are photographs or drawings. The characteristic sounds are sounds of things, such as something breaking."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Participants learned to associate each of 50 unique objects (small squares with a side length of 2.3 cm) with a specific location on a grid displayed on a monitor (13.6 cm square)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Trials were self-paced and terminated after the participant confirmed object placement by a button press."
+            }
+          ],
+          "reasoning": "The grid is on a monitor. The paper says placement is confirmed by a button press but not what device moves the object or holds the button (a mouse is likely but not stated), nor what plays the sounds during learning, so no input or sound device is given."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Trials were self-paced and terminated after the participant confirmed object placement by a button press."
+            }
+          ],
+          "reasoning": "Each trial ends when the participant confirms the placement. Items come in random order within a round; there are no conditions that are blocked or interleaved during learning, since cued and uncued objects are chosen only after the pre-sleep test."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The object was then displayed in the correct location for 3000 ms as the feedback (i.e., study phase)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The process of pre-sleep test and the post-sleep test were identical with learning except there was no feedback in the tests."
+            }
+          ],
+          "reasoning": "During learning only; the tests have no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "when conducting experiments in the bedside, it is difficult to control factors such as the sleep stages"
+            }
+          ],
+          "reasoning": "The study was run at the patient's bedside in hospital, not in a laboratory, and the participant slept there overnight. No value of the facet says this; the ordinary lab setting has no value, and the four values are virtual, augmented, real-world or outdoor settings."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Eleven patients (2 females and 9 males; mean age ± standard deviation (SD): 23.9 ± 5.4 years) with medically refractory temporal lobe epilepsy"
+            }
+          ],
+          "reasoning": "The mean age of 23.9 years (SD 5.4) places most participants in the young-adult range; the age range is in Table S1 of the supplement, which was not read, so some may be over 30. All were epilepsy patients; the task was not adapted for them."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "50",
+          "unit": "object-location pairs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Participants learned to associate each of 50 unique objects (small squares with a side length of 2.3 cm) with a specific location on a grid displayed on a monitor (13.6 cm square)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "until each object is placed correctly on two consecutive rounds",
+          "unit": "rounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "If an object was placed correctly on two consecutive rounds, it did not appear in the subsequent round."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "3000",
+          "unit": "ms (correct location shown as feedback)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The object was then displayed in the correct location for 3000 ms as the feedback (i.e., study phase)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "retention_interval",
+          "value": "about 40 min (pre-sleep test); overnight (post-sleep test)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "accuracy_criterion",
+          "value": "within 3.4 cm of the correct location",
+          "unit": "criterion distance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Learning of items stopped once these items were placed within 150 pixels"
+            }
+          ],
+          "reasoning": "No setting in the vocabulary names a learning criterion. Fig. 1 gives it as 150 pixels, the Methods as 3.4 cm. See not_in_vocabulary."
+        },
+        {
+          "setting": "session_duration",
+          "value": "learning about 30 min; each test about 6 min",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The average time spent by participants in the experiment as follows: learning, 29.9"
+            }
+          ],
+          "reasoning": "Means of 29.9 min for learning, 5.9 min for the pre-sleep test and 5.8 min for the post-sleep test."
+        }
+      ],
+      "material": "Fifty objects in small squares (2.3 cm) placed on a grid on a monitor (13.6 cm square), each paired with a characteristic sound of the object, such as a goblet with the sound of breaking.",
+      "combined_with": [
+        {
+          "game_type": "experience_passively",
+          "task": "",
+          "how": "inserted",
+          "note": "Between the pre-sleep and post-sleep tests the participant sleeps while the sounds of 25 of the 50 objects, and 25 control sounds, are replayed; modeled as the second task entry 'Targeted memory reactivation during NREM sleep (dataset label sleeptmr)'."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Preview: each object, with its sound, is shown at its place on the grid, one after another; the participant is told to remember where each one goes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During preview phase (left), item paired with a characteristic sound was presented at specific locations one after the other and participants were instructed to remember the location of each item."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The preview stage was to ensure that the subjects understood the experimental instruction and the unique locations of each object."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Learning trial: an object appears in the middle of the screen with its sound; the participant moves it to where they think it belongs and confirms with a button press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the learning stage (middle), trials started with an item presented in the center of the screen (also paired with a sound)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Trials were self-paced and terminated after the participant confirmed object placement by a button press."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The object is then shown at its correct place for 3 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The object was then displayed in the correct location for 3000 ms as the feedback (i.e., study phase)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rounds of all remaining objects, in random order, repeat; an object placed correctly (within 3.4 cm) on two consecutive rounds is dropped, and learning ends when all are dropped.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "If an object was placed correctly on two consecutive rounds, it did not appear in the subsequent round."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "About 40 minutes later, during which the participant may rest, every object is placed once more with no feedback (pre-sleep test).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sleeps; during NREM sleep the sounds of 25 objects and 25 control sounds are played (second task entry).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On waking the next morning, every object is placed once more with no feedback (post-sleep test).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The process of pre-sleep test and the post-sleep test were identical with learning except there was no feedback in the tests."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sleep cueing: object's sound replayed during NREM sleep (25 objects), not replayed (25 objects)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The 25 cued sounds presented during NREM sleep were randomly chosen for each participant with the requirement that pre-sleep test accuracy was matched for cued and un-cued objects"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Experimental task and behavioral results",
+              "quote": "During NREM sleep, the sounds for 25 objects were played in the expectation of causing a TMR effect"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test time: pre-sleep (about 40 min after learning), post-sleep (next morning)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Memory change after cueing: strengthening (top third of cued items), decaying (bottom third)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Index of memory change score",
+              "quote": "For 25 cued items of each subject, we classified the top 1/3 (rounded up to 9 items) as memory-strengthening items and the last 1/3 (rounded up to 9 items) as memory-decaying items according to their relative memory change score."
+            }
+          ],
+          "reasoning": "A grouping of cued items made afterwards from the behaviour, used to sort the sleep recordings; it was not set by the experimenter."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Drop error: distance between the placed location and the correct location, per trial in learning and per object in each test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Experimental task and behavioral results",
+              "quote": "Drop error was assessed as the Euclidean distance between the response location and the correct location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Memory change score per object, comparing the pre-sleep and post-sleep drop errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Index of memory change score",
+              "quote": "For each item, we calculated the memory change score according to three positions: the correct position for each item, the indicated position during the pre-sleep test and the indicated position during the post-sleep test."
+            }
+          ],
+          "reasoning": "The formula is (a - b) / (a + b), a and b being the pre-sleep and post-sleep distances; the extracted text of the equation is garbled, so it is not quoted."
+        },
+        {
+          "text": "TMR effect: memory change score of cued against uncued objects",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Experimental task and behavioral results",
+              "quote": "memory change score was higher for objects cued by their sounds during sleep than for those not cued"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Hippocampal ripples during learning (rate after object onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Item-level cortical pattern around hippocampal ripples in learning stage",
+              "quote": "The dataset included 7,763 ripples during the learning stage"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical high-gamma pattern similarity around learning ripples between trials of the same object and of different objects (retrieval-retrieval similarity)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Item-level cortical pattern around hippocampal ripples in learning stage",
+              "quote": "We applied Spearman correlation to assess the retrieval-retrieval neural pattern similarity (RRS) in high-gamma band"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_paired_associates_learning",
+        "hedvar_id": "",
+        "note": "Closest to the variant Object-Location Pairs (hedvar_paired_associates_learning__object_location_pairs), with learning to criterion with corrective feedback, a sound attached to each object, a test the next morning after sleep, and the sounds of half the objects replayed during sleep (targeted memory reactivation). No catalog variant has the overnight interval or the sleep cueing."
+      },
+      "processes": [
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "variability in human memory consolidation"
+            }
+          ],
+          "reasoning": "The study is about which object-location memories are consolidated over sleep."
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the variant Object-Location Pairs."
+        },
+        {
+          "process_id": "hed_associative_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "In the learning stage (including study and retrieval phase), participants attempted to place each object in the correct location (i.e., retrieval phase)."
+            }
+          ],
+          "reasoning": "The paper calls the placement part of each learning trial the retrieval phase."
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_declarative_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 11,
+        "description": "Eleven patients with medically refractory temporal lobe epilepsy, implanted with depth electrodes for clinical reasons (2 female, 9 male; mean age 23.9, SD 5.4 years), recruited at Beijing Sanbo Brain Hospital; they took part without compensation."
+      },
+      "recording": [
+        "Intracranial EEG (stereo-EEG depth contacts; Nicolet, 128 channels, 512 Hz)",
+        "Polysomnography: eight scalp EEG electrodes and two EOG electrodes, for sleep staging"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule interval_filler",
+          "proposed": "sleep",
+          "description": "The retention interval holds a period of sleep (here a night, with cue sounds replayed in NREM sleep). Sleep is not an unfilled waking interval, a distraction job or an interference list, and sleep-versus-wake intervals are a standard manipulation in consolidation studies.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet experimental_environment",
+          "proposed": "hospital_bedside",
+          "description": "The task is run at the patient's bedside on a hospital ward (here an epilepsy monitoring unit), where the participant also sleeps; neither the default laboratory nor any listed setting.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "when conducting experiments in the bedside, it is difficult to control factors such as the sleep stages"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting accuracy_criterion",
+          "proposed": "accuracy_criterion",
+          "description": "The level of performance that ends learning to criterion: here placement within 3.4 cm of the correct location on two consecutive rounds. No setting names a criterion.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: the instructions' wording; what device was used to move objects and to press the button (a mouse is likely); what played the sounds during learning; whether the objects are photographs or drawings; the age range and per-subject details (Table S1 of the supplement, not read); what participants did in the 40-minute rest; the clock time of learning and of the tests. The learning criterion is given as 3.4 cm in the Methods and as 150 pixels in Fig. 1. The extracted equation of the memory change score (Methods, Index of memory change score) is garbled in the text; a pdftotext -raw re-extraction of that page gave the same garbled glyphs, and the formula (a - b)/(a + b) is read from the layout, not quoted. The dataset README describes the task as the paper does; the release has no events marking which object each learning marker belongs to, and the pre-sleep and post-sleep tests were not recorded in the released iEEG arrays (README line 52)."
+    },
+    {
+      "task_label": "Targeted memory reactivation during NREM sleep (dataset label sleeptmr)",
+      "experiment": "The sleep stage of the only experiment, between the pre-sleep and the post-sleep test of the object-location task.",
+      "summary": "The participant sleeps in the hospital bed with the lights off and quiet white noise playing from a speaker. Once they are in deep NREM sleep, the sounds of 25 of the 50 learned objects and 25 guitar strums are played in random order, one every 5.5 s or so, six times over (about 30 minutes in all); the participant does nothing and is not meant to wake.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "nearest",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental task",
+            "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "we hypothesized that when auditory cues were presented during NREM sleep, some memories were selectively strengthened"
+          }
+        ],
+        "reasoning": "Sounds are presented, nothing is asked of the participant, and the measure is the brain's reaction to each sound, which is the shape of Experience passively (the same type as Mismatch Negativity, where sounds are played to a participant who does not attend to them). But the game type describes a player who takes in what is presented; here the player is asleep and the presentation is meant not to be noticed. No game type is defined for a sleeper, so this is the nearest; see not_in_vocabulary."
+      },
+      "rules": {
+        "instruction": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": "The participant is asleep while the sounds play, so no instruction applies during play. The paper does not say whether participants were told before sleep that sounds would be played. The value none (told to ignore, or given no instruction) is the nearest but means an awake player; see not_in_vocabulary."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": "Nothing is asked about the sounds afterwards; the morning test is of the object locations and belongs to the first task entry. Whether participants were asked if they heard the sounds is not stated."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "They voluntarily participated in this study without compensation."
+            }
+          ],
+          "reasoning": "Nothing is won or lost and the participants were not paid. But instructions_only means the player tries because asked; a sleeper does not try anything. See not_in_vocabulary."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The cue sounds run as one sequence repeated six times; there are no phases. Cue delivery starts when scalp EEG shows NREM stage 2 or 3, but the system does not act on the signal sound by sound and shows the participant nothing, so it is not closed_loop_use; the authors name closed-loop TMR as future work."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "nonvocal_sounds",
+            "chord_sequences",
+            "noise"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "At the same time, each object was paired with a characteristic sound (e.g., goblet with breaking sound)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
+            }
+          ],
+          "reasoning": "The cue sounds are the objects' characteristic sounds (sounds of things); the control sound is a guitar strum, a single strummed chord, for which chord_sequences (musical chords) is the nearest value but implies a sequence; white noise plays throughout as a background. See not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
+            }
+          ],
+          "reasoning": "The white noise is played from a Bluetooth speaker near the head; the paper does not say the cue sounds came from the same speaker, but no other device is mentioned."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The interval between two sound onsets was about 5.5 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": "Sounds come about every 5.5 s whatever the participant does, and cued and control sounds are mixed in one randomized sequence."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "when conducting experiments in the bedside, it is difficult to control factors such as the sleep stages"
+            }
+          ],
+          "reasoning": "The study was run at the patient's bedside in hospital, not in a laboratory, and the participant slept there overnight. No value of the facet says this; the ordinary lab setting has no value, and the four values are virtual, augmented, real-world or outdoor settings."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Eleven patients (2 females and 9 males; mean age ± standard deviation (SD): 23.9 ± 5.4 years) with medically refractory temporal lobe epilepsy"
+            }
+          ],
+          "reasoning": "The mean age of 23.9 years (SD 5.4) places most participants in the young-adult range; the age range is in Table S1 of the supplement, which was not read, so some may be over 30. All were epilepsy patients; the task was not adapted for them."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "about 5.5",
+          "unit": "s (sound onset to sound onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The interval between two sound onsets was about 5.5 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "6 (3 and 4 for the first two participants)",
+          "unit": "presentations of each sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Each sound stimulus was presented 6 times (total TMR stimulation time about 30 min) during NREM sleep (for the first two participants in Table S3, the cued sound stimuli were played 3 and 4 times, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "25 cued sounds and 25 control sounds",
+          "unit": "sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "300",
+          "unit": "sound presentations (50 sounds x 6)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Each sound stimulus was presented 6 times (total TMR stimulation time about 30 min) during NREM sleep (for the first two participants in Table S3, the cued sound stimuli were played 3 and 4 times, respectively)."
+            }
+          ],
+          "reasoning": "Fifty sounds each presented six times; fewer for the first two participants."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 30",
+          "unit": "min of cueing",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Each sound stimulus was presented 6 times (total TMR stimulation time about 30 min) during NREM sleep (for the first two participants in Table S3, the cued sound stimuli were played 3 and 4 times, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "about 55",
+          "unit": "dB SPL (background white noise)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
+            }
+          ],
+          "reasoning": "The loudness of the cue sounds is not stated."
+        },
+        {
+          "setting": "sleep_stage",
+          "value": "NREM stage 2 or 3 at the start of cueing",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG recordings for off-line sleep stage identification",
+              "quote": "To verify that the majority of cues were presented during NREM sleep, offline sleep staging was performed according to the criteria of the American Academy of Sleep Medicine (AASM)"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, columns tmr_cues_N3, tmr_cues_N2, tmr_cues_N1, tmr_cues_wake",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Not a setting of the vocabulary. Cueing starts at the first NREM 2 or 3; offline staging is used to check that most cues fell in NREM sleep. The per-subject counts by stage (Table S3, copied into the dataset's participants.tsv) include some cues in N1 and in wake."
+        }
+      ],
+      "material": "The characteristic sounds of 25 of the 50 learned objects (chosen at random with pre-sleep accuracy matched to the uncued objects), 25 guitar strums as control sounds, and low white noise throughout.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "After the pre-sleep test the participant goes to sleep; lights are turned off and low white noise is played from a speaker about 0.5 m from the head.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "When scalp EEG shows the first NREM stage 2 or 3, a randomized sequence of 25 learned object sounds and 25 guitar strums starts, one sound about every 5.5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "The interval between two sound onsets was about 5.5 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each sound is played six times in all, about 30 minutes of cueing.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "Each sound stimulus was presented 6 times (total TMR stimulation time about 30 min) during NREM sleep (for the first two participants in Table S3, the cued sound stimuli were played 3 and 4 times, respectively)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During NREM sleep (right), the sounds for 25 items and 25 control sound (guitar strum) were played for six rounds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sleeps on until the next morning.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sound: learned object sound (cue), guitar strum (control)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Two behavioral-relevant item reactivations during sleep",
+              "quote": "We also conducted two control analyses to verify the specificity of the reactivation pattern by using non-learning-ripple trials data and control condition (guitar strum) data"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cued object's later memory change: strengthening, decaying (and control sounds as a third condition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Index of memory change score",
+              "quote": "For 25 cued items of each subject, we classified the top 1/3 (rounded up to 9 items) as memory-strengthening items and the last 1/3 (rounded up to 9 items) as memory-decaying items according to their relative memory change score."
+            }
+          ],
+          "reasoning": "Grouping made afterwards from the morning test, used to compare the sleep recordings after each cue."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reactivation: similarity of the cortical high-gamma pattern after each cue to the pattern around hippocampal ripples when the same object was retrieved during learning, and its correlation with memory change",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Two behavioral-relevant item reactivations during sleep",
+              "quote": "Firstly, we computed the Retrieval-Sleep Similarity (RSS) by calculating Spearman correlation between the cortical highgamma patterns during learning ripples and patterns during sleep after corresponding TMR cue onset"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Hippocampal ripple rate and cortical spindle rate after each cue",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Differential occurrence rate of hippocampal ripples and cortical spindles during two reactivations",
+              "quote": "We first detected hippocampal ripples and cortical spindles during sleep"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Hippocampal-cortical coherence after each cue",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Dynamic hippocampal-cortical synchronization during two reactivations",
+              "quote": "We calculated hippocampal-cortical coherence to measure interregional synchronization during time periods of two reactivations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical high-frequency broadband power coupled to hippocampal ripples",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Dynamic hippocampal-cortical synchronization during two reactivations",
+              "quote": "we tested whether cortical HFB activities were coupled with hippocampal ripples during the two reactivations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sleep stage of each 30-s window (AASM scoring of scalp EEG and EOG)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG recordings for off-line sleep stage identification",
+              "quote": "To verify that the majority of cues were presented during NREM sleep, offline sleep staging was performed according to the criteria of the American Academy of Sleep Medicine (AASM)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for targeted memory reactivation or for any stimulation during sleep. The nearest in shape is hedtsk_mismatch_negativity (sounds played to a participant who does not attend, Experience passively with instruction none), but its purpose and material differ."
+      },
+      "processes": [
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "the present study used the procedure of targeted memory reactivation (TMR) following learning of object-location associations to selectively reactivate memories during human NREM sleep."
+            }
+          ],
+          "reasoning": "Replaying the sounds is meant to reactivate and consolidate the matching memories."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The sleeping brain responds to the sounds; whether this counts as perception in a sleeper is open."
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The memories reactivated are object-location associations."
+        }
+      ],
+      "participants": {
+        "n": 11,
+        "description": "Eleven patients with medically refractory temporal lobe epilepsy, implanted with depth electrodes for clinical reasons (2 female, 9 male; mean age 23.9, SD 5.4 years), recruited at Beijing Sanbo Brain Hospital; they took part without compensation."
+      },
+      "recording": [
+        "Intracranial EEG (stereo-EEG depth contacts; Nicolet, 128 channels, 512 Hz)",
+        "Polysomnography: eight scalp EEG electrodes and two EOG electrodes, for sleep staging"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "game_type",
+          "proposed": "stimulated_during_sleep",
+          "description": "Stimuli are presented to a participant who is asleep, so nothing is taken in knowingly, no instruction can be followed, and the measure is the brain's response (here targeted memory reactivation; the same holds for auditory oddballs or closed-loop stimulation in sleep). Could instead be a value of a participant-state facet or a value of the instruction rule of Experience passively.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule instruction",
+          "proposed": "asleep",
+          "description": "The player is asleep while the material is presented, so no instruction applies during play.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "After this test, participants went to sleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "motivator drive",
+          "proposed": "none_asleep",
+          "description": "The player is not trying anything, because they are asleep; no drive value applies.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet stimulus_type",
+          "proposed": "musical_sound",
+          "description": "A single musical sound such as one guitar strum: not a pure tone, not a sequence of chords, not music.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet experimental_environment",
+          "proposed": "hospital_bedside",
+          "description": "The participant sleeps in a hospital bed on the ward; neither the default laboratory nor any listed setting.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "when conducting experiments in the bedside, it is difficult to control factors such as the sleep stages"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting sleep_stage",
+          "proposed": "sleep_stage",
+          "description": "The sleep stage in which stimuli are delivered (here NREM 2 or 3 at the start of cueing, checked offline with AASM scoring).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental task",
+              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "How the vocabulary handles a sleeping participant: poorly. Experience passively is the nearest game type (sounds played, nothing asked, the brain response measured) but every part of the vocabulary assumes a player who is awake: the instruction rule (attend, none, regulate), the drive motivator (the player tries because asked), and there is no facet or setting for the participant's state or the sleep stage. Sleep also cannot be said in the first task's interval_filler. The gaps are named under not_in_vocabulary: game type, instruction value, drive, sleep_stage setting, plus the guitar-strum sound and the bedside environment. Not stated in the paper: whether participants knew the sounds would be played, whether they were asked afterwards if they heard them, the loudness of the cue sounds, how long each sound lasted, whether cueing paused on arousal, and when the participant was woken. Each sound was presented six times (three and four times for the first two participants). Dataset differences: participants.tsv lines 4, 8, 9, 11 and 12 count some cues in N1 and lines 8, 9 and 12 count 8, 6 and 3 cues in wake, while the Methods say every sound was presented during NREM sleep (the Discussion grants that the stage was hard to control); README lines 98-99 report 230 sound markers for sub-02, where 50 sounds presented 4 times would give 200."
+    }
+  ]
+}

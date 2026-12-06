@@ -1,0 +1,699 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Thapa, B. R., Boggess, J., & Bae, J. (2025). A large electroencephalogram database of freewill reaching and grasping tasks for brain machine interfaces. Scientific Data, 12, 1760.",
+    "doi": "10.1038/s41597-025-06039-9",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-06039-9",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000324",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000324"
+      },
+      {
+        "repository": "Figshare",
+        "id": "10.6084/m9.figshare.28632599",
+        "url": "https://doi.org/10.6084/m9.figshare.28632599"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Data Descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Table 1 of the paper, which by the paper's account lists 20 other public EEG datasets for BMIs; it is not cited for the methods. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000324, a MOABB re-release of the Figshare deposit: sections Experimental Protocol and Dataset Overview.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording day",
+      "description": "Each participant came on two or three days (one day for two participants). Each day began with a health questionnaire and the fitting of the EEG cap, followed by three to seven runs of the reaching and grasping task, each run usually 30 trials, with breaks of 2 to 5 minutes between runs.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "At the start of each recording day, a detailed questionnaire was used to review the participant's general health condition, including caffeine intake, medication usage, and fatigue levels"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm",
+          "quote": "Participants typically completed two or three recording sessions on different days except for two participants (sub-02 and sub-17), who completed only one recording"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm",
+          "quote": "Each recording session included multiple runs, ranging from three to seven, where each run contained a block of trials, which typically included 30 trials, ranging from 20 to 35 trials."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm",
+          "quote": "Between runs, a break of around 2 to 5 minutes was provided mainly to allow participants to rest."
+        }
+      ],
+      "reasoning": "The questionnaire is said to come at the start of each recording day, and the cap must be fitted before recording, so the order is fixed. Every day repeats the same task; there is nothing to counterbalance.",
+      "parts": [
+        {
+          "what": "health questionnaire (caffeine, medication, fatigue)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "At the start of each recording day; used to confirm eligibility."
+        },
+        {
+          "what": "EEG cap and EOG electrode fitting",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task; listed because it sets the time left for runs."
+        },
+        {
+          "what": "freewill reaching and grasping task",
+          "task_label": "Freewill reaching and grasping task (dataset label reachingandgrasping)",
+          "catalog_task": "",
+          "note": "Three to seven runs of 20 to 35 trials (usually 30), with 2 to 5 minute breaks between runs; the number of runs and trials depended on time left and the participant's fatigue."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Freewill reaching and grasping task (dataset label reachingandgrasping)",
+      "experiment": "The only task of the study, run on one to three days per participant.",
+      "summary": "Four cups stand on the desk, two with water and two empty. After a 'start' audio cue the participant, whenever they like within 12 seconds, picks any one of the cups with the right hand; a water cup is sipped from and then set on a red square, an empty cup is set on the square directly. After the 'end' cue the participant puts the cup back and rests the hands until the next trial.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "During the experiment, subjects moved their dominant arm and hand to complete a reaching and grasping task."
+          },
+          {
+            "source": "paper",
+            "where": "Data Processing, Movement Onset Time",
+            "quote": "Movement onset was marked at the first sample where the difference exceeded the threshold within the time window between the 'start' and 'end' of the trial."
+          }
+        ],
+        "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset have no rule question in this game type; they are named under not_in_vocabulary."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward, payment or score. The sip of water is part of the instructed movement for the water cups, not an outcome earned by performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme",
+            "where": "Experimental Protocol",
+            "quote": "Mode: offline"
+          }
+        ],
+        "reasoning": "Every run is the same task. The EEG decoding was done afterwards on the recorded data, so there is no calibration phase and no closed-loop use."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Both 'start' and 'end' cues are played through two speakers"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Four different cups were placed on the table in front of the subject"
+            }
+          ],
+          "reasoning": "The cues are auditory (stated). Visual is inferred: the cups, the red square and the white rectangles are seen and guide the reach; the paper does not say the participant looks at them."
+        },
+        "stimulus_type": {
+          "value": [
+            "real_objects"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "The cups Tgt1 and Tgt3 were filled with water, while Tgt2 and Tgt4 were empty."
+            }
+          ],
+          "reasoning": "The cups are real objects that the participant grasps and moves. The audio cues are not described beyond their names 'start' and 'end' and the files Start.wav and End.wav, so it is not known whether they are words or sounds, and no value is given for them. The water is drunk as part of the movement and marks two of the targets; it is not presented as a food stimulus, so food is not given."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker",
+            "motion_capture"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Both 'start' and 'end' cues are played through two speakers (Bose Companion 2 Series III Multimedia Speaker System for PC), which are placed on the left side of the subjects"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition System",
+              "quote": "A lightweight 3D accelerometer sensor ... was placed left to the distal end of the ulna to record the tri-axial acceleration (channel names of X, Y, and Z) from the hand movements"
+            }
+          ],
+          "reasoning": "The wrist accelerometer records the limb movement and is used to find movement onset, which is what motion_capture means here; it is one sensor, not a camera system. There is no screen and no response button."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Each trial starts with a 'start' audio cue and ends with an 'end' audio cue, and lasts a total of 12 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "A 7-second break starts with the 'end' cue and ends with the next 'start' cue for the next trial, and the sequence continues until the run ends."
+            }
+          ],
+          "reasoning": "The cues are played by a timed script whatever the participant does; only the moment of movement inside the 12-s window is the participant's. There are no conditions, so neither blocked nor interleaved applies."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Protocol",
+              "quote": "Feedback type: none"
+            }
+          ],
+          "reasoning": "The paper describes no feedback, and there is no correct cup to give feedback about; the dataset README says none."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During the experiment, the participant was comfortably seated on an office chair in front of a sturdy brown desk, wearing an EEG cap."
+            }
+          ],
+          "reasoning": "The task uses real cups and water but in a laboratory, at a desk, so real_world (daily life) does not apply."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Twenty-three healthy right-handed young adults participated in this study."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "cups (targets)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "12",
+          "unit": "s (trial window from 'start' to 'end' cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "7",
+          "unit": "s (break from 'end' cue to next 'start' cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each trial lasts 12 seconds, and it is followed by a 7-second break."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "approximately 65",
+          "unit": "dB (cue volume)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "with the volume maintained at approximately 65 dB"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "20-35 per run (typically 30); 3-7 runs per session; 6808 in all (76-207 per session, Table 1)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Each recording session included multiple runs, ranging from three to seven, where each run contained a block of trials, which typically included 30 trials, ranging from 20 to 35 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 6808 trials were collected in 49 recording days."
+            }
+          ],
+          "reasoning": "The range per session is read from Table 1."
+        },
+        {
+          "setting": "session_duration",
+          "value": "1-3 (49 in all for 23 participants)",
+          "unit": "recording sessions on different days",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Participants typically completed two or three recording sessions on different days except for two participants (sub-02 and sub-17), who completed only one recording"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Four real cups on transparent shelves on a desk, numbered counterclockwise from the participant's view (two filled with water, two empty, one of each on the left and the right), a red square marking where the chosen cup goes, two white rectangles where the hands rest, and two recorded audio cues, 'start' and 'end', from loudspeakers on the left.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits at a desk facing a plain white wall, with both hands resting in two white rectangles. Four numbered cups stand in front: Tgt1 and Tgt3 hold water, Tgt2 and Tgt4 are empty. A red square on the desk marks where the chosen cup is to be put.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Four different cups were placed on the table in front of the subject, and each cup was numbered in a counterclockwise manner from the participant's perspective."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "The red square indicates the final destination where the selected cup must be placed, and the white rectangles show where subjects are instructed to keep both hands while resting. To minimize visual disturbances, participants were seated facing a plain white cement wall."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 'start' cue sounds from loudspeakers on the left and opens a 12-s trial. The participant is told to wait about 1 to 2 s after it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "They are instructed to wait for around 1 to 2 seconds after hearing the start cue to avoid event-related potentials (ERPs) in EEG caused by the auditory stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At a moment of their own choosing within the 12 s, the participant picks any one of the four cups, with no cue saying which, and reaches for and grasps it with the right hand, at an even speed and with a consistent posture.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "They were instructed to perform the task as naturally as possible using only their dominant hand (right), while maintaining a uniform speed and consistent hand and arm postures throughout the entire recording."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the cup holds water, the participant takes a sip and then puts the cup on the red square; an empty cup is put on the red square directly.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "If they chose a cup with water (Tgt1 or Tgt3), they were instructed to take a sip of water and then place the cup in the designated red square on the table. When the subject selects an empty cup (Tgt2 or Tgt4), the subject is instructed to place the cup directly onto the red square."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An 'end' cue closes the trial and starts a 7-s break, in which the participant puts the cup back in its place, returns the hand to the rest area and relaxes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During the 7-second break, the subject is instructed to place the selected cup back to its original location and then put their hand back to the resting area within the white rectangle on the table."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During the resting phase, the participants were asked to relax their muscles to minimize the artifacts caused by voluntary muscle contraction"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next 'start' cue follows, until the run of about 30 trials ends; runs are separated by breaks of 2 to 5 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "A 7-second break starts with the 'end' cue and ends with the next 'start' cue for the next trial, and the sequence continues until the run ends."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Between runs, a break of around 2 to 5 minutes was provided mainly to allow participants to rest."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target cup, chosen freely by the participant on each trial: Tgt1 (water), Tgt2 (empty), Tgt3 (water), Tgt4 (empty)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "We evenly distributed water-filled cups (Tgt1 and Tgt3) and empty cups (Tgt2 and Tgt4) across left and right positions, eliminating the water content in the cup as an unintended indicator of left or right target location."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Movement Intention Classification",
+              "quote": "In our experimental paradigm, each target corresponds to a unique class, making it a four-class classification task."
+            }
+          ],
+          "reasoning": "The target is not set by the experimenter; it is the participant's free choice, and it is the variable by which ERPs are averaged and classified. Water content is tied to the target by design, so whether the cup is sipped from goes with the target."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "The cup chosen on each trial (TgtID) and whether the trial was completed as instructed (TrialDiscardIndex)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, MATLAB Data Structure",
+              "quote": "TgtID: an integer value from 1 to 4 indicating the selected target number."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, MATLAB Data Structure",
+              "quote": "Bad trials include the trials where the subject failed to complete the instructed movement"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Movement onset time, from the wrist accelerometer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data Acquisition System",
+              "quote": "The accelerometer values were used primarily to detect the movement onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Average EEG potentials (0.1-30 Hz) at C3 for 3 s from movement onset, by target",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Event-Related Potential (ERP)",
+              "quote": "Starting from movement onset, we display average ERPs with respect to the four different targets for 3 seconds"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of decoding the chosen target from 0.5-s EEG windows after movement onset (four-class linear SVM, five-fold cross-validation)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Movement Intention Classification",
+              "quote": "LSVM was trained and evaluated for each time segment, and average accuracies over five-fold stratified cross-validation are displayed"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no reach-to-grasp task and no self-initiated (freewill) movement task. Its Make a movement tasks are finger tapping (whose self-paced form is the nearest in pacing), mirror tracing (whose prism-adaptation variant reaches to targets) and motor sequence learning; none has a free choice among real objects to reach for, grasp and move."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reaching",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "freewill reaching and grasping tasks"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_grasping",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "freewill reaching and grasping tasks"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_planning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "we provide continuous EEG data, containing both movement planning"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Event-Related Potential (ERP)",
+              "quote": "movement-related cortical potential (MRCP) is known to be a unique slow EEG dynamic, containing 0.1-4 Hz components, which can be observed before and during movement"
+            }
+          ],
+          "reasoning": "The authors give the MRCP before movement as a reason for the filter band; they do not analyse the period before onset in the paper."
+        },
+        {
+          "process_id": "hed_action_initiation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "subjects were allowed to decide the movement initiation time and target object by their own will"
+            }
+          ],
+          "reasoning": "The participant decides when to start each movement, which is self-initiated action; the paper names the freewill design but not this process."
+        }
+      ],
+      "participants": {
+        "n": 23,
+        "description": "Twenty-three healthy right-handed young adults, 8 female and 15 male, aged 18 to 24 years (mean 20.74), screened for neurological disorders and medication."
+      },
+      "recording": [
+        "EEG (31 channels, actiCHamp Plus; 250 Hz, 1000 Hz for two participants)",
+        "EOG (4 channels)",
+        "Wrist accelerometer (3 axes)",
+        "Audio cue channel (TRIG)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule target_choice",
+          "proposed": "free_choice_of_target",
+          "description": "Make a movement has no rule question for where the movement goes. Here the player freely chooses, with no cue and no payoff, which of several targets to move to on each trial, and the chosen target is recorded. It is not Choose for a payoff (the options do not differ in what they pay) and not Respond under a rule (no stimulus says which target).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule pacing",
+          "proposed": "self_paced_within_window",
+          "description": "The player chooses when to start the movement, but inside a window opened and closed by timed cues. The catalog candidate self_paced (cand_produce_movement__pacing__self_paced) does not say that trials are externally timed.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule movement",
+          "proposed": "reach_grasp_and_place",
+          "description": "Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_produce_movement__movement__reach_to_target) has no grasp or transport of an object.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "If they chose a cup with water (Tgt1 or Tgt3), they were instructed to take a sip of water and then place the cup in the designated red square on the table."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials."
+    }
+  ]
+}

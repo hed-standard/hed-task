@@ -83,12 +83,18 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The set is presented in one modality and the probe in the other, so the match is made on identity rather than on the item's look or sound.
-* - Sternberg with Irrelevant Items
+* - Sternberg with Ignored Items
 
-    `hedvar_sternberg_item_recognition__sternberg_with_irrelevant_items`
-  - study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>; interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    `hedvar_sternberg_item_recognition__sternberg_with_ignored_items`
+  - study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
   - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-  - Some set items are cued as not to be remembered, or extra items are shown during the delay, and some probes match these, so one or both of the study instruction and the interval filler change.
+  - Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.
+* - Sternberg with Delay Distractors
+
+    `hedvar_sternberg_item_recognition__sternberg_with_delay_distractors`
+  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+  - Extra items that are not to be remembered are shown during the delay, and some probes match them.
 * - Recent-Probes Sternberg
 
     `hedvar_sternberg_item_recognition__recent_probes_sternberg`
@@ -98,6 +104,10 @@ variant is `hedvar_<task>__<variant>`.
   - [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
   - Some negative probes were members of the previous trial's set, so rejecting them is slower; a negative-probe subtype rather than a change in structure.
 ```
+
+## Studies compared with this task
+
+- [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 7 differences (draft model)
 
 ## Cognitive processes
 

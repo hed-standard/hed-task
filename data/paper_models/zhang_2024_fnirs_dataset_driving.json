@@ -1,0 +1,780 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang, Y., & Wang, H. (2024). An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios. Scientific Data, 11, 546.",
+    "doi": "10.1038/s41597-024-03353-6",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-024-03353-6",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004973",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004973"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004973",
+        "url": "https://openneuro.org/datasets/ds004973"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF. It names the dataset by its OpenNeuro DOI (ds004973 v1.0.1).",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004973 (OpenNeuro ds004973): summary, notes on removed recordings and on the subjective evaluations.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.json and participants.tsv of dataset on004973: age, sex, driving experience and the subjective evaluation of how dangerous the VTD segments were.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "task_code",
+      "kind": "task_code",
+      "description": "The authors' code repository named under Code availability (github.com/benchidefeng/fNIRS-experiment-for-automated-driving-scenarios), said to hold the VTD project file, a video of the scenarios and processing code. Not read; the web was not used.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "testing day",
+      "description": "On each testing day the participant watches four VTD segments (tasks) in the driving simulator, each about 13 minutes, and rests for about 5 minutes after each. Twelve segments in all, so three days are implied. A rating of how dangerous the segments were is in the dataset; the paper does not say when it was taken.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experiment",
+          "quote": "Each participant need to finish 12 tasks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment",
+          "quote": "Participants is asked to rest for approximately 5 minutes at the end of each task, and during any one day, participants only take part in four tasks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Building fourteen types of highly automated driving scenarios",
+          "quote": "A total of twelve VTD segments are prepared, each segment is approximately 13 minutes."
+        }
+      ],
+      "reasoning": "Three days is inferred from twelve tasks at no more than four a day; the paper does not give the number of days. Table 1 gives the fixed order of scenarios inside each of the twelve segments, but the paper does not say in what order the segments were given to a participant or whether that order differed between participants, so the order is not stated.",
+      "parts": [
+        {
+          "what": "one VTD segment watched as a passenger, pressing the keyboard on sensing danger or hearing a sound",
+          "task_label": "Watching highly automated drives as a passenger",
+          "catalog_task": "",
+          "note": "About 13 minutes; four per day, twelve in all."
+        },
+        {
+          "what": "rest after each segment",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5 minutes. The paper does not say whether the rest was recorded, so it is not coded as hedtsk_rest."
+        },
+        {
+          "what": "rating of how dangerous the VTD segment was",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Named only under Data Records as a column of participants.tsv; participants.json gives a scale on which 4 is the most dangerous. When and how it was asked is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Watching highly automated drives as a passenger",
+      "experiment": "The only task of the study, done twelve times (twelve different VTD segments, called tasks in the paper). The dataset files in the local mirror do not give the BIDS task label.",
+      "summary": "The participant sits in a driving simulator as a passenger and watches a simulated car drive itself along a three-lane road for about 13 minutes, without touching the controls. Now and then a vehicle ahead or alongside cuts in, cuts out or brakes, or a pedestrian crosses or stands at the roadside; the participant presses the keyboard on sensing danger, and also whenever an occasional sound is heard.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment",
+            "quote": "The participants act as a passenger and do not directly operate driving simulator."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experiment",
+            "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Building fourteen types of highly automated driving scenarios",
+            "quote": "Ego vehicle is one highly autonomous vehicle, and it is controlled by an algorithm in the VTD software."
+          }
+        ],
+        "reasoning": "Keep control does not apply: its definition needs a player who acts all the time to keep the vehicle on course, and here the car is driven by the simulator software and the participant does not operate anything. Experience passively was considered, since the measure of interest is the prefrontal reaction to risk defined from the scenario data; but its boundary excludes any judgment about what is presented while it runs, and the participant is told to press a key whenever they sense danger. That is an instructed rule applied to what is on the screen, so the main game is Respond under a rule, with the danger as the target. The key press on hearing a sound is a second, unrelated detection job, entered under combined_with."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is described that calls for a different response. Scenarios in which a vehicle runs alongside without cutting in or a pedestrian stands without crossing are events without the hazard, not competitors in the sense of the definitions."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "When ego vehicle arrives at a trigger position, a target vehicle or pedestrian will take an action, such as cut-in, cut-out or cross road and so on."
+            }
+          ],
+          "reasoning": "The trigger position is internal to the simulation; nothing announces a coming event to the participant."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Sensing danger depends on the traffic on the screen, not on anything held in mind."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+            }
+          ],
+          "reasoning": "There is no no-go stimulus and no stop signal: every danger the participant senses calls for the press. Moments without danger call for no press only because there is no target, as in a vigilance task."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+            }
+          ],
+          "reasoning": "The press says that a danger is there. The criterion is the participant's own sense of danger; the paper gives no answer key for it and defines risk separately from the scenario data, and it does not analyse the danger presses."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One instruction is described for all twelve segments."
+        },
+        "stream": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "Secondly, twenty-five scenarios are randomly chosen from these fourteen types of highly automated driving scenarios to compose a VTD segment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "A total of twelve VTD segments are prepared, each segment is approximately 13 minutes."
+            }
+          ],
+          "reasoning": "The scenarios happen one after another inside one unbroken simulated drive; for the participant there are no trial boundaries. The scenarios are cut into epochs only in the analysis."
+        },
+        "target_rate": {
+          "value": "rare_target",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "When ego vehicle arrives at a trigger position, a target vehicle or pedestrian will take an action, such as cut-in, cut-out or cross road and so on."
+            }
+          ],
+          "reasoning": "The possible dangers are 25 events spread over a 13-minute drive (about two a minute), and four of the fourteen scenario types have no cut-in, braking or crossing. Most of the drive calls for no press."
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or score is mentioned. The paper says only that participation was voluntary and could be stopped without penalty."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Building fourteen types of highly automated driving scenarios",
+            "quote": "Within the initial 1000 meters(ms) of each VTD segment there are no event thus allowing the participant to acclimatize to the simulated driving environment"
+          }
+        ],
+        "reasoning": "Nothing is learned and later tested, and no system acts on the recorded signals. The event-free first 1000 m of each segment is a lead-in, given under procedure, not a phase of the vocabulary."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "A few random stimulating sounds are added in each task"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "film_clips"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "focus on watching a different virtual test drive (VTD) segment"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
+            }
+          ],
+          "reasoning": "What is watched is a computer-rendered drive of about 13 minutes played on a monitor. film_clips (short videos) is the nearest value; scenes are still places. The sounds are called only stimulating sounds, so no auditory stimulus type is given. See not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The scenarios vary in objective risk, and the authors speak of risk cognition, not emotion; no emotional stimuli, induction or emotion judgment is described."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Pedestrians and other vehicles are traffic, not people judged as people."
+        },
+        "task_io_device": {
+          "value": [
+            "keyboard",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "The peripheral equipment includes one camera and one keyboard."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
+            }
+          ],
+          "reasoning": "The device that played the sounds is not stated (Fig. 1 names an auditory stimulation system). The participant sits in the driving simulator but does not use its controls."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "A total of twelve VTD segments are prepared, each segment is approximately 13 minutes."
+            }
+          ],
+          "reasoning": "Each segment is one unbroken drive recorded throughout."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the key presses is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
+            }
+          ],
+          "reasoning": "The drive is shown on a monitor in a driving simulator; no headset, surround projection or motion platform is described, so virtual_world (an immersive scene) is not given."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant",
+              "quote": "The ages of ten of the participants are in the range of 20 to 25 years, furthermore, there are 2, 4 and 4 participants whose ages are between 26 to 30 years, between 31 to 35 years, and between 36 to 46 years, respectively."
+            }
+          ],
+          "reasoning": "Ages 21 to 46: twelve participants are 30 or younger and eight are older."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "about 13",
+          "unit": "minutes per VTD segment",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "A total of twelve VTD segments are prepared, each segment is approximately 13 minutes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "25 per segment (the first 24 analysed); 12 segments, 300 scenarios in all (288 analysed)",
+          "unit": "scenarios",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "Secondly, twenty-five scenarios are randomly chosen from these fourteen types of highly automated driving scenarios to compose a VTD segment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "The data of the last scenario in each VTD segment are rejected, and only the data of the ahead twenty-four scenarios are extracted for data analysis."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "300 and 288 are 12 times 25 and 12 times 24; the Number column of Table 2 sums to 288."
+        },
+        {
+          "setting": "session_duration",
+          "value": "4 segments per day, 12 in all (three days implied)",
+          "unit": "VTD segments",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Participants is asked to rest for approximately 5 minutes at the end of each task, and during any one day, participants only take part in four tasks."
+            }
+          ],
+          "reasoning": "The number of days is inferred, not stated."
+        },
+        {
+          "setting": "ego_vehicle_speed",
+          "value": "70",
+          "unit": "km/h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "ego vehicle simply moves straight ahead on a three-lane road at 70 km/h."
+            }
+          ],
+          "reasoning": "Stated for the event-free lead-in; the paper does not say whether the ego vehicle's speed changes during the scenarios."
+        }
+      ],
+      "material": "A computer-rendered drive (VTD software) on a three-lane road seen from a self-driving car, shown on a monitor, with cut-in, cut-out, emergency-braking and pedestrian scenarios; occasional sounds of an unstated kind.",
+      "combined_with": [
+        {
+          "game_type": "respond_to_rule",
+          "task": "",
+          "how": "throughout",
+          "note": "The participant also presses the keyboard on hearing a sound played at random times in each segment. The authors use the delay of these presses to judge whether the participant was attending. The number, kind and timing of the sounds are not stated."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a driving simulator as a passenger and watches a simulated drive on a monitor, without operating the simulator and without doing anything else.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "For each task, participants need to sit in a driving simulator and focus on watching a different virtual test drive (VTD) segment, and they not free to perform other tasks, as this could disrupt their situation awareness."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "The participants act as a passenger and do not directly operate driving simulator."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For the first 1000 m nothing happens: the self-driving car goes straight ahead on a three-lane road at 70 km/h.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "Within the initial 1000 meters(ms) of each VTD segment there are no event thus allowing the participant to acclimatize to the simulated driving environment, ego vehicle simply moves straight ahead on a three-lane road at 70 km/h."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Then 25 scenarios follow one another: when the car reaches a set point, a vehicle ahead cuts out or brakes hard, a vehicle alongside cuts in or keeps to its lane, or a pedestrian crosses or stays at the roadside.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "When ego vehicle arrives at a trigger position, a target vehicle or pedestrian will take an action, such as cut-in, cut-out or cross road and so on."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "Secondly, twenty-five scenarios are randomly chosen from these fourteen types of highly automated driving scenarios to compose a VTD segment."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whenever the participant senses danger, they press the keyboard.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At a few random times a sound plays, and the participant presses the keyboard on hearing it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "A few random stimulating sounds are added in each task, with the motivation of judging whether or not the participants are focusing on those task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the segment of about 13 minutes, the participant rests for about 5 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "Participants is asked to rest for approximately 5 minutes at the end of each task"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Scenario type (14 types, within subjects): lead vehicle cuts out to the right or to the left; lead vehicle brakes hard at a long or a short distance; surrounding vehicle cuts in from the left or the right at a short or a long distance; surrounding vehicle runs in the left or the right lane without cutting in; pedestrian crosses from the right or the left; pedestrian stands on the left or the right side without crossing",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "These fourteen types of scenarios belong to one of these three typical single-car scenarios: cut-in, emergency braking, and pedestrian crossing road."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 2 gives for each type the speeds and the distance at which the action starts, and how often it appears over the twelve segments (9 to 33 times)."
+        },
+        {
+          "text": "Risk episode within each scenario, set in the analysis: low risk before and high risk after the point where the kinetic energy field computed from the scenario data reaches 0.05",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "the value 0.05 of the kinetic energy field is chosen as the split point (stimulus point) based on experience."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "The front-half is considered as a low-risk segment, and later-half is considered as a high-risk segment."
+            }
+          ],
+          "reasoning": "This is not shown to the participant; it divides each scenario's recording into the two episodes the dataset is built to compare."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "fNIRS raw intensity over the prefrontal cortex (8 channels), convertible to oxy- and deoxy-hemoglobin changes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background and Summary",
+              "quote": "This dataset contains the raw intensity data which can be converted into"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Blood oxygen monitoring device",
+              "quote": "The device consists of 8 active channels"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Times of the key presses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "The python module and keyboard work together to record the the current time of host computer when participants press the keyboard."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Delay of the key press after each sound, as a check of attention",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "with the motivation of judging whether or not the participants are focusing on those task by comparing the time delays at which"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment (continued on page 3)",
+              "quote": "participants pressed the keyboard when they heard a stimulating sound."
+            }
+          ],
+          "reasoning": "The sentence is broken by a page break; the two parts are quoted separately. No result of this check is reported."
+        },
+        {
+          "text": "Rating of how dangerous the VTD segment was",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "The file of participants.tsv records age, sex, driving experience and subjective evaluations about dangerous degree of VTD segment."
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.json, subjective evaluations",
+              "quote": "Here 4 denotes the most dangerous"
+            }
+          ],
+          "reasoning": "The paper does not describe the rating; the scale comes from participants.json, and participants.tsv gives one value per participant."
+        },
+        {
+          "text": "Scenario data from the simulator: positions, velocities and accelerations of the self-driving car and of the target vehicle or pedestrian, from which the kinetic energy field is computed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building a human factor signal acquisition system",
+              "quote": "The driving scenario data are compose of the positions, velocits and accelerations of ego vehicle and target vehicle (or pedestrian)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has a participant watch a simulated drive and report sensed danger. The nearest are the Continuous Performance and Psychomotor Vigilance tasks (occasional targets in a long run, detected by a key press) and Affective Picture Viewing (viewing while physiology is recorded), but none of their inclusion tests is met: the stimulus is a 13-minute rendered drive, the target is the participant's own sense of danger, and the measure of interest is the prefrontal response in low- versus high-risk episodes. Not Keep control, which needs the participant to drive."
+      },
+      "processes": [
+        {
+          "process_id": "hed_risk_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background and Summary",
+              "quote": "we assume that objective driving risk of environment will cause changes in the prefrontal cortex activity of passengers."
+            }
+          ],
+          "reasoning": "The authors call the target of study driving risk cognition. hed_risk_processing (evaluation of outcome uncertainty) is the nearest process id; it is a coder's mapping, not the authors' term."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "A few random stimulating sounds are added in each task, with the motivation of judging whether or not the participants are focusing on those task"
+            }
+          ],
+          "reasoning": "Watching a 13-minute drive for occasional dangers and sounds asks for attention held over minutes; the authors check that the participant is focusing."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The scenarios are seen on a monitor."
+        },
+        {
+          "process_id": "hed_motion_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Danger is judged from the motion of the self-driving car and of the vehicle or pedestrian near it."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "Twenty participants, all Chinese, ages 21-46 (ten aged 20-25, two 26-30, four 31-35, four 36-46), 5 female and 15 male; seven had driving experience (1 to 17 years). All were free from any disease or predisposition for simulator sickness. participants.tsv agrees on ages, sex and driving experience."
+      },
+      "recording": [
+        "fNIRS, prefrontal cortex: Artinis OctaMon continuous-wave device, 8 channels, 760 and 850 nm, sampled at 50 Hz",
+        "Simulator scenario data (positions, velocities and accelerations of the vehicles or pedestrian)",
+        "Key press times",
+        "A 4K USB camera (what it filmed is not stated)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet stimulus_type",
+          "proposed": "rendered_moving_scene",
+          "description": "A computer-rendered scene that moves continuously for minutes, such as the view from a simulated vehicle or a game, played to the participant. film_clips names short videos and scenes names still places.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment",
+              "quote": "focus on watching a different virtual test drive (VTD) segment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting ego_vehicle_speed",
+          "proposed": "vehicle_speed",
+          "description": "The speed of the simulated vehicle the participant drives or rides in. The same proposal was made for cao_2019_sustained_attention_driving.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Building fourteen types of highly automated driving scenarios",
+              "quote": "ego vehicle simply moves straight ahead on a three-lane road at 70 km/h."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Paper and dataset agree: the paper names the dataset by its OpenNeuro DOI (ds004973 v1.0.1), the titles and author lists match, and participants.tsv matches the paper on ages, sex and the seven participants' years of driving experience. Not stated in the paper: the wording of the instructions; the kind, number, loudness and timing of the sounds and the device that played them; whether the danger presses were analysed or released; when and how the danger rating was taken and on what scale; the order of the twelve segments for each participant and the number of testing days; whether the rests were recorded; any practice beyond the event-free first 1000 m; payment. The paper says each segment is 25 scenarios chosen from fourteen types, but Fig. 1 lists a fifteenth, an empty scenario with no events, which Table 2 does not have. Table 1 is the same for every participant, so 'randomly chosen' describes how the twelve fixed segments were built. Unsure: whether the main game is better read as Experience passively with a danger report; it is coded as Respond under a rule because the participant is told to press on sensing danger while the drive runs. Dataset differences: README.md line 9 says 20 of the 240 tasks were removed because they were not recorded correctly, which the paper does not mention; README.md line 13 cites version 1.0.0 where the paper cites 1.0.1 (CHANGES says 1.0.1 only added the citation); participants.json line 21 describes the subjective evaluation per VTD segment (4 most dangerous, * for lost data), but participants.tsv lines 2-21 give one non-integer value per participant (for example 2.83), presumably a mean over segments, which the paper does not describe."
+    }
+  ]
+}

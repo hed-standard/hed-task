@@ -93,6 +93,10 @@ variant is `hedvar_<task>__<variant>`.
   - The prime is a picture and the target a word, or the reverse, so the relation is conceptual rather than lexical.
 ```
 
+## Studies compared with this task
+
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N400: new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

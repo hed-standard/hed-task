@@ -1,0 +1,886 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
+    "doi": "10.3390/data4010014",
+    "pmid": "",
+    "url": "https://doi.org/10.3390/data4010014",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000109",
+        "url": "https://nemar.org/dataset/nm000109"
+      },
+      {
+        "repository": "PhysioNet",
+        "id": "eegmat",
+        "url": "https://physionet.org/content/eegmat/1.0.0/"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF. Section 3.1 (Experiment Design) is unreadable on page 4 of the extraction (two text layers mixed letter by letter); it was read from a second extraction of that page in raw reading order, added at the end of the text file. Figure 1 itself was not seen.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000109 (BIDS conversion of PhysioNet eegmat), sections Overview of the experiment and Description of the event values.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session in a dark soundproof chamber, the participant reclining in an armchair: instructions, 3 min of adaptation, 3 min of rest with eyes closed, 4 min of serial subtraction ending with a report of the result, then an interview about strategy and experience. The dataset keeps the last 3 min of rest and the first 1 min of subtraction as two recordings.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Section 3.1, Experiment Design",
+          "quote": "After 3 min of adaptation to experimental conditions, EEG registration of the rest state with closed eyes was made (over the next 3 min). Then the participants performed a mental arithmetic task"
+        },
+        {
+          "source": "paper",
+          "where": "Section 3.1, Experiment Design",
+          "quote": "Participants were interviewed about their strategies and experience after the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Section 3.3, Good/Bad Counters Selection",
+          "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+        }
+      ],
+      "reasoning": "The paper gives one order for everyone: adaptation, then rest, then the arithmetic task, then the interview. No participant is said to have done it differently.",
+      "parts": [
+        {
+          "what": "instructions for the rest state and the arithmetic task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the experiment."
+        },
+        {
+          "what": "adaptation to the experimental conditions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "3 min. The paper does not say what the participant did; it may have been part of the rest period, since only 'the last three minutes of the rest period' were stored."
+        },
+        {
+          "what": "rest with eyes closed",
+          "task_label": "Rest with eyes closed (dataset label rest)",
+          "catalog_task": "",
+          "note": "3 min; all 180 s are in the dataset."
+        },
+        {
+          "what": "mental serial subtraction",
+          "task_label": "Mental serial subtraction (dataset label mentalArithmetic)",
+          "catalog_task": "",
+          "note": "4 min, then the result is reported; only the first 60 s are in the dataset."
+        },
+        {
+          "what": "interview about strategies and experience",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "After the experiment; content not described."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Mental serial subtraction (dataset label mentalArithmetic)",
+      "experiment": "The task condition of the study, done once by each participant after a 3-min eyes-closed rest recording.",
+      "summary": "The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they say the number they reached.",
+      "game_type": {
+        "value": "solve_problem",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.1, Experiment Design",
+            "quote": "Arithmetic tasks in this study involved the serial subtraction of two numbers."
+          },
+          {
+            "source": "paper",
+            "where": "Section 3.3, Good/Bad Counters Selection",
+            "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+          },
+          {
+            "source": "paper",
+            "where": "Section 3.3, Good/Bad Counters Selection",
+            "quote": "The task performance was considered accurate if the score was an exact multiple of a corresponding 2-digit subtrahend."
+          }
+        ],
+        "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Participants",
+              "quote": "All volunteers participated in the study for course credits."
+            }
+          ],
+          "reasoning": "The instruction asks for both accuracy and speed, which is the ordinary instruction, not an emphasis on one. Course credit is payment for taking part, not a motivator, and nothing is won or lost by performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The task is a single 4-min run with nothing learned and tested in separate phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
+            }
+          ],
+          "reasoning": "The two numbers are given orally; nothing else is presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
+            }
+          ],
+          "reasoning": "The stimulus is a spoken subtraction problem: a 4-digit and a 2-digit number. digits is defined as single digits 0 to 9 and words as real words, so neither means what was presented. See not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotion_induction"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Mental arithmetic performance is considered as a standardized stress-inducing experimental protocol [19,20]."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Intensive mental load is accompanied by a change in the emotional background when the subject makes additional effort to resolve tasks, so one can talk about evoked emotions in this case."
+            }
+          ],
+          "reasoning": "The authors present serial subtraction as a stress-inducing procedure and say it evokes emotions, and emotion_induction names a stress procedure during the task. The stress here comes from the task itself; no audience, time pressure or negative feedback is added, and no emotional state was measured, so this rests on the authors' framing."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "examiner"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers"
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+            }
+          ],
+          "reasoning": "The numbers are given orally and the result is reported, with no keys, screen or microphone mentioned. That a person spoke the numbers and took the answer is assumed; the paper does not say who did, or whether the result was spoken."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "in the rhythm they had determined."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.3, Characteristics of Participating Subjects",
+              "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."
+            }
+          ],
+          "reasoning": "Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries and no events in the recording."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the steps or the result is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Participants",
+              "quote": "aged 18 to 26 years (Mage = 18.6 years, standard deviation (SD) = 0.87 years)"
+            }
+          ],
+          "reasoning": "University students. Table 1 lists ages 16 to 26 for the 36 kept, with many at 16 or 17, which disagrees with the text; see notes."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4 (first 1 min stored)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Then the participants performed a mental arithmetic task ... for 4 min."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, EEG Selection",
+              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "1",
+          "unit": "problem per participant",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "For each participant, a mental arithmetic score was obtained by subtracting the last number reached from the initial 4-digit number."
+            }
+          ],
+          "reasoning": "A single initial number and a single last number per participant means one problem worked on for the whole 4 min. The paper's 'Each trial' in Section 3.1 is read as this one run."
+        },
+        {
+          "setting": "operand_size",
+          "value": "4-digit minuend, 2-digit subtrahend",
+          "unit": "digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A spoken subtraction problem: a 4-digit starting number and a 2-digit number to subtract repeatedly (for example 4753 and 17, or 3141 and 42).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the experiment the participant is told to count mentally, without speaking or moving the fingers, accurately and quickly, at a pace of their own choosing.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sitting in a dark soundproof chamber, reclining in an armchair, the participant is told a 4-digit number and a 2-digit number.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "During EEG recording, the participants sat in a dark soundproof chamber, comfortably reclined in an armchair."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 4 min the participant silently subtracts the 2-digit number from the running result again and again.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Arithmetic tasks in this study involved the serial subtraction of two numbers."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Then the participants performed a mental arithmetic task ... for 4 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end the participant reports the number reached.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Problem: the starting number and the number subtracted differ between participants (examples 4753 and 17, 3141 and 42)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "(e.g., 4753 and 17, 3141 and 42, etc.)"
+            }
+          ],
+          "reasoning": "The examples show that more than one problem was used. How problems were assigned, and whether this was meant as a manipulation, is not stated."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of subtractions: the starting number minus the reported result, divided by the subtrahend (a non-integer marks an error)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.3, Characteristics of Participating Subjects",
+              "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend. Note that if the calculation was inaccurate for a particular subject, the corresponding value is not an integer."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of the reported result (exact multiple of the subtrahend; engaged if within 20% of the correct value)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "The task performance was considered accurate if the score was an exact multiple of a corresponding 2-digit subtrahend."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "concluded that the participant had successfully engaged in the task if their reported result did not differ by more than 20% from the correct value."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group: good counters (G) or bad counters (B), split by the number of operations per minute",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "Based on the number of arithmetic operations per minute, we divided the sample (36 subjects) into two groups"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG during the task compared with the rest EEG: power spectra, coherence and detrended fluctuation analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Summary",
+              "quote": "of the EEG during cognitive activity and to compare the result to the data provided by conventional methods, such as Fourier power spectral density mapping and coherence."
+            }
+          ],
+          "reasoning": "This is the stated aim of collecting the data; the data descriptor reports no EEG results."
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_mental_arithmetic",
+        "hedvar_id": "hedvar_mental_arithmetic__serial_subtraction",
+        "note": "Serial subtraction is a variant of the Mental Arithmetic Task, which was added to the catalog on 2026-12-04 after this paper was modeled: a starting number and a step are given once and the participant keeps subtracting for a block of time."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mathematical_reasoning",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Repeated subtraction of multi-digit numbers is numerical manipulation."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The running result has to be held and replaced after each subtraction, with no external record."
+        },
+        {
+          "process_id": "hed_effort_allocation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Intensive mental load is accompanied by a change in the emotional background when the subject makes additional effort to resolve tasks"
+            }
+          ],
+          "reasoning": "The authors frame the task as cognitive workload and speak of the effort it calls for, and group participants by how difficult they found it."
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "These periods were selected since the task performance strategy is being formed simultaneously as the task is executed"
+            }
+          ],
+          "reasoning": "The authors chose the first minute because the strategy forms then, and asked about strategies afterwards."
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 of 66 healthy right-handed students (47 women and 19 men at the start) kept after 30 were excluded for EEG artifacts. Text: aged 18 to 26, mean 18.6; Table 1 lists ages 16 to 26 for the 36. The dataset README gives 9 male and 27 female."
+      },
+      "recording": [
+        "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet stimulus_type",
+          "proposed": "arithmetic_problems",
+          "description": "Arithmetic problems or the numbers of a problem, here a spoken multi-digit minuend and subtrahend. Already a candidate value (cand_facet__stimulus_type__arithmetic_problems, seen in Operation Span); digits covers only single digits 0 to 9.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting operand_size",
+          "proposed": "operand_size",
+          "description": "Number of digits in the numbers of an arithmetic problem, which sets its difficulty. No setting names the size of the problem.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task."
+    },
+    {
+      "task_label": "Rest with eyes closed (dataset label rest)",
+      "experiment": "The reference recording of the study, made before the arithmetic task.",
+      "summary": "The participant reclines in an armchair in a dark soundproof chamber with eyes closed and tries to relax for 3 minutes.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.1, Experiment Design",
+            "quote": "participants were instructed to try to relax during the rest state"
+          },
+          {
+            "source": "paper",
+            "where": "Section 3.1, Experiment Design",
+            "quote": "After 3 min of adaptation to experimental conditions, EEG registration of the rest state with closed eyes was made (over the next 3 min)."
+          }
+        ],
+        "reasoning": "Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job."
+      },
+      "rules": {},
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Participants",
+              "quote": "All volunteers participated in the study for course credits."
+            }
+          ],
+          "reasoning": "Nothing can be won or lost during rest; course credit is payment for taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single rest block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented: eyes closed in a dark soundproof chamber."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, EEG Selection",
+              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Description of the event values if any",
+              "quote": "No events.tsv files are provided."
+            }
+          ],
+          "reasoning": "One continuous 180-s segment with no events."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Participants",
+              "quote": "aged 18 to 26 years (Mage = 18.6 years, standard deviation (SD) = 0.87 years)"
+            }
+          ],
+          "reasoning": "Table 1 lists ages 16 to 26 for the 36 kept; see the notes of the arithmetic task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "3 (after 3 min of adaptation); all 180 s stored",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "After 3 min of adaptation to experimental conditions, EEG registration of the rest state with closed eyes was made (over the next 3 min)."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, EEG Selection",
+              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None; eyes closed in a dark soundproof chamber.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the experiment the participant is told to try to relax during the rest state.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Prior to the experiment, participants were instructed to try to relax during the rest state"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant reclines in an armchair in a dark soundproof chamber and adapts for 3 min.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "During EEG recording, the participants sat in a dark soundproof chamber, comfortably reclined in an armchair."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "After 3 min of adaptation to experimental conditions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests with eyes closed for 3 min.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "EEG registration of the rest state with closed eyes was made (over the next 3 min)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Background EEG as the reference for the arithmetic task: power spectra, coherence and detrended fluctuation analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Summary",
+              "quote": "For comparison, the background EEG was recorded from each subject."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes closed, 3 min, before the task block, as a baseline. Eye state and position relative to the task are among the catalog manipulations of the Rest Task, and it has no variants."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "The same 36 participants as the arithmetic task."
+      },
+      "recording": [
+        "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: what the participant did during the 3-min adaptation (the paper also speaks of 'the last three minutes of the rest period', which suggests adaptation and rest formed one longer period); whether the lights or the chamber changed between rest and task. The authors assign no cognitive processes to rest; the processes are those of the catalog task."
+    }
+  ]
+}

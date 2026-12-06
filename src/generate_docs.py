@@ -57,6 +57,7 @@ from generators import (  # noqa: E402
     crossref_cogpo_pages,
     crossref_page,
     fragments,
+    paper_pages,
     process_pages,
     task_pages,
     vocabulary_pages,
@@ -68,6 +69,7 @@ from generators.utils import load_json, primary_category, primary_family, read_t
 GENERATED_PATHS = [
     "tasks",
     "processes",
+    "papers",
     "task_process_links.md",
     "_generated",
 ]
@@ -607,7 +609,18 @@ def main() -> None:
 
     print("Generating docs/source/tasks/ ...")
     game_defs = load_json(data_dir / "task_game_defs.json")
-    n = task_pages.generate(docs_dir, tasks, processes_by_id, families, atlas_map, cogpo_map, atlas_variant_map, game_defs)
+    paper_models = paper_pages.load_models(data_dir)
+    n = task_pages.generate(
+        docs_dir,
+        tasks,
+        processes_by_id,
+        families,
+        atlas_map,
+        cogpo_map,
+        atlas_variant_map,
+        game_defs,
+        paper_pages.study_lines(paper_models),
+    )
     total += n
     print(
         f"  Wrote {n} task files (index, tasks_by_family, {len(families)} family pages, tasks_alphabetically, {len(tasks)} task pages)."
@@ -620,6 +633,11 @@ def main() -> None:
     n = process_pages.generate(docs_dir, processes, categories, tasks_by_id)
     total += n
     print(f"  Wrote {n} process files (index, processes_by_category, processes_alphabetically, {n - 3} category pages).")
+
+    print("Generating docs/source/papers/ ...")
+    n = paper_pages.generate(docs_dir, data_dir, paper_models, processes_by_id)
+    total += n
+    print(f"  Wrote {n} paper model files (index, vocabulary_gaps, {len(paper_models)} paper pages).")
 
     print("Generating docs/source/task_process_links.md ...")
     total += crossref_page.generate(docs_dir, tasks, processes, categories)

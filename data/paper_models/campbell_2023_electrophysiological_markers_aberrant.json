@@ -1,0 +1,1286 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
+    "doi": "10.5334/cpsy.96",
+    "pmid": "",
+    "url": "https://doi.org/10.5334/cpsy.96",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004595",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004595"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004595",
+        "url": "https://openneuro.org/datasets/ds004595"
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005907",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005907"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005907",
+        "url": "https://openneuro.org/datasets/ds005907"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplemental File (Supplemental Table 1 and Figure 1): demographic and questionnaire statistics. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004595 (OpenNeuro ds004595); the README of the derivative dataset on005907 is the same text.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "test session",
+      "description": "Paper questionnaires (including the AUDIT and the BDI), then a series of computerized tasks that includes the three-armed bandit task with EEG. The image rating task was also given, but the paper does not say when. Hazardous drinkers had been screened in an earlier study 18-32 months before and were re-assessed with the AUDIT.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "Participants completed paper questionnaires including the AUDIT and BDI followed by a series of computerized tasks including the three-armed bandit task with alcohol and non-alcohol beverage stimuli (Figure 1a)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Beverage image set and participant ratings",
+          "quote": "An image rating task was administered to obtain ratings of liking of various image categories."
+        }
+      ],
+      "reasoning": "The questionnaires come first, but the order of the computerized tasks, the other tasks in the series, and the place of the image rating task are not stated, so the order as a whole is not_stated.",
+      "parts": [
+        {
+          "what": "paper questionnaires, including the AUDIT and the Beck Depression Inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "First part of the session."
+        },
+        {
+          "what": "three-armed bandit task with novel alcohol and non-alcohol beverage images",
+          "task_label": "Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit)",
+          "catalog_task": "",
+          "note": "One of a series of computerized tasks; 350 trials; EEG recorded."
+        },
+        {
+          "what": "image rating task",
+          "task_label": "Image rating task",
+          "catalog_task": "",
+          "note": "When it was given, and whether EEG was recorded during it, is not stated."
+        },
+        {
+          "what": "other computerized tasks of the series, not named in the paper",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The paper says only that the bandit task was one of a series of computerized tasks."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit)",
+      "experiment": "The main task of the study, recorded with EEG in hazardous drinkers and controls.",
+      "summary": "On each trial three pictures of drinks appear and the participant presses the button for one of them; a +1 or a no-win symbol follows. Each picture pays a point with a hidden probability (0.2, 0.5 or 0.8). Every 5 to 9 trials one of the three pictures is replaced by a new alcohol or non-alcohol beverage picture with its own probability, so the participant must choose between trying the new picture and staying with a familiar one.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "The task consisted of 350 trials in which participants chose between three images that were probabilistically associated with a reward."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants were instructed to win as many points as possible by choosing the image that rewarded them most often."
+          }
+        ],
+        "reasoning": "The participant picks one of three options, sees whether it paid, and picks again; no option is correct by instruction."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Each trial comprised i) a jittered duration fixation cross (600–800 ms)"
+            }
+          ],
+          "reasoning": "A trial has only a fixation cross, the choice display, a blank and the feedback; nothing shown says which payoffs are in force."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced which randomly replaced one of the existing options with a minimum of 5 trials and a maximum of 9 trials between novel insertions"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Novel choice options were also randomly assigned one of these reward probabilities when introduced."
+            }
+          ],
+          "reasoning": "Each picture keeps the reward probability it was given for as long as it is in the set, and probabilities do not drift or reverse. But the set itself changes: every 5 to 9 trials one option is removed and a never-seen option with a newly drawn probability takes its place. No value says that, so fixed is only the nearest; see not_in_vocabulary."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The task consisted of 350 trials in which participants chose between three images that were probabilistically associated with a reward."
+            }
+          ],
+          "reasoning": "Three options whose payoffs are learned by choosing them."
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "They were also told about the probabilistic nature of the rewards and that the images’ positions did not affect the probability of receiving a reward."
+            }
+          ],
+          "reasoning": "Participants were told that rewards were probabilistic but not what each picture paid; the probabilities were assigned at random, so they could only be learned from the feedback."
+        },
+        "tradeoff": {
+          "value": "explore_vs_exploit",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Increased exploration of novel alcohol cues in hazardous drinkers",
+              "quote": "Periodic novel stimulus insertions explicitly forced participants to make explore-exploit choices."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "reward_goal"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to win as many points as possible by choosing the image that rewarded them most often."
+            }
+          ],
+          "reasoning": ""
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": "The outcome is a point or nothing; no loss of points is described."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants chose between three images that were probabilistically associated with a reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [
+            "points"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to win as many points as possible"
+            }
+          ],
+          "reasoning": "The paper does not say the points were worth money."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": "The points were actually given on each rewarded trial, not hypothetical; nothing says they were converted to money."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One run of 350 trials is described, with no separate learning or test phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants chose between three images"
+            }
+          ],
+          "reasoning": "No sounds are described."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "value_amounts"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "the three-armed bandit task with alcohol and non-alcohol beverage stimuli"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": "The options are pictures of alcoholic and non-alcoholic drinks; the feedback shows a point amount (+1)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Additionally, we hypothesized that P3b amplitudes would be higher to novel alcohol cues in hazardous drinkers, given their intrinsic motivational significance relative to nonalcohol cues."
+            }
+          ],
+          "reasoning": "The alcohol pictures are chosen because they are cues of the substance the hazardous drinkers use, for their motivational significance, not for an emotion they carry; emotional_stimuli does not mean that, so no value is given. See not_in_vocabulary."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "button_box",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
+            }
+          ],
+          "reasoning": "The paper says buttons without naming the device; they could be keys of a keyboard. The screen follows from the computerized task."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "If the participant failed to respond in time, a null signal (“No Response Detected”) was displayed"
+            }
+          ],
+          "reasoning": "Each event has a set or jittered duration and a response deadline; the participant does not start the trials. Blocks are not mentioned."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": "Win or no win is shown after every choice."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inclusion and exclusion criteria",
+              "quote": "All participants were between the ages of 18 and 55"
+            }
+          ],
+          "reasoning": "The hazardous drinkers did the same task as the controls, so no patient version is recorded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "3",
+          "unit": "options",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants chose between three images"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "350",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The task consisted of 350 trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.2, 0.5 or 0.8, assigned at random to each option; no more than two options with the same probability at once",
+          "unit": "probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "At the start of the experiment, the three initial choices were randomly assigned a reward probability of 0.2, 0.5, or 0.8."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "No more than two of the three options could be assigned the same reward probability at a time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "1",
+          "unit": "point",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "participants had 1500 ms to select one of the images"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "600-800 (fixation cross before the choice display)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Each trial comprised i) a jittered duration fixation cross (600–800 ms)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "100-300 (blank screen between choice and feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iii) a jittered duration blank screen (100–300 ms)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_novel_options",
+          "value": "50 (25 alcohol, 25 non-alcohol)",
+          "unit": "images inserted",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "trials_between_insertions",
+          "value": "5-9 (mean 6.86)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "with a minimum of 5 trials and a maximum of 9 trials between novel insertions (# trials between novel insertions: M = 6.86, SD = 1.63)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Photographs of alcoholic and non-alcoholic drinks shown three at a time at the top, left and right of the screen; 50 new pictures, half of them alcohol, are brought in during the run.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to win as many points as possible by choosing the picture that pays most often, that rewards are probabilistic, and that a picture's position does not matter.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to win as many points as possible by choosing the image that rewarded them most often."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "They were also told about the probabilistic nature of the rewards and that the images’ positions did not affect the probability of receiving a reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown for 600 to 800 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Each trial comprised i) a jittered duration fixation cross (600–800 ms)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three drink pictures appear at the top, left and right, their places shuffled from trial to trial; the participant has 1500 ms to press the button for the place of one of them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "ii) a choice event (3 targets presented in the upper, left, or right area pseudo-randomly assigned; participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A blank screen is shown for 100 to 300 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iii) a jittered duration blank screen (100–300 ms)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback is shown for 1000 ms: +1 if the chosen picture paid, a no-win symbol if not, and 'No Response Detected' if no button was pressed in time.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "If the participant failed to respond in time, a null signal (“No Response Detected”) was displayed (≈2.97% of trials per participant)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Every 5 to 9 trials one of the three pictures is replaced by a new alcohol or non-alcohol drink picture, which is given a reward probability of 0.2, 0.5 or 0.8 at random.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced which randomly replaced one of the existing options with a minimum of 5 trials and a maximum of 9 trials between novel insertions"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Novel choice options were also randomly assigned one of these reward probabilities when introduced."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Type of the novel picture: alcohol, non-alcohol beverage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "50 images (split evenly between alcohol and non-alcohol stimuli) were introduced"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reward probability of an option: 0.2, 0.5, 0.8",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "At the start of the experiment, the three initial choices were randomly assigned a reward probability of 0.2, 0.5, or 0.8."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Novelty of an option: just inserted (novel), familiar",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "which included periodic insertions of novel alcohol and non-alcohol beverage stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Participant group (between participants): hazardous drinkers (AUDIT above 7 for men, above 6 for women), controls (AUDIT below 4)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inclusion and exclusion criteria",
+              "quote": "Hazardous drinking participants had an Alcohol Use Disorders Identification Test (AUDIT) (Bush et al., 1998; Saunders et al., 1993) score >7 for men and >6 for women."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Inclusion and exclusion criteria",
+              "quote": "Control participants had to have an AUDIT score <4 prior to participation during a phone screening and at the time of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Choice on the first trial after an insertion: the novel picture (explore), the best familiar picture (exploit), or the worst familiar picture",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Evaluating assumptions of the general linear model",
+              "quote": "Discrete explore-exploit behaviors were measured via participant’s selection of the novel option (i.e., exploration), the best alternative (i.e., exploiting the familiar option with highest reward probability), or the worst alternative (i.e., familiar option with lowest reward probability) on the first trial after a novel insertion"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Explore minus exploit choice probability on the first trial after an insertion, by type of novel picture",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Increased exploration of novel alcohol cues in hazardous drinkers",
+              "quote": "To evaluate how participants responded to the presentation of each novel cue type, we subtracted exploit choice probability from explore choice probability."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Participant coefficients of a POMDP model for the immediate expected value (IEV) and the exploration bonus (BONUS), separately for alcohol and non-alcohol pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Evaluating assumptions of the general linear model",
+              "quote": "subjectspecific POMDP coefficients enabled us to model continuous variation in the value of exploration (i.e., BONUS) and exploitation (i.e., IEV) for alcohol or non-alcohol stimuli across all trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3a at FCz (350-530 ms) and P3b at POz (230-430 ms) to the choice display, on the trial after an insertion minus the trial before it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data preprocessing and analysis",
+              "quote": "P3a was quantified at electrode FCz and P3b was quantified at electrode POz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data preprocessing and analysis",
+              "quote": "These distinct ERP components were calculated by taking the average across time windows of peak activation between 350–530 ms for P3a and 230–430 ms for P3b"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Increased P3a with exploration of alcohol cues in hazardous drinkers",
+              "quote": "P3a and P3b amplitudes were calculated as the difference in the amplitude between the ERP elicited by the presentation of the three choice stimuli on the trial after a novel option was introduced (i.e. post-insertion trial) minus the ERP elicited by the immediately preceding trial (i.e. pre-insertion trial)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_multi_armed_bandit",
+        "hedvar_id": "",
+        "note": "A three-armed bandit with fixed reward probabilities in which one option is replaced every 5 to 9 trials by a never-seen option (a novelty bandit, after Costa, Djamshidian and Wittmann), with the novel options split between alcohol and non-alcohol drink pictures. No catalog variant has option insertion."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "We recorded EEG during a probabilistic reinforcement learning task commonly used to assay explore-exploit decision-making"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_value_based_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "One promising yet understudied area of decision-making in addiction is the explore-exploit tradeoff"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_valuation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The motivation to explore novel alcohol stimuli in hazardous drinkers was driven by an elevated relative future valuation of uncertain alcohol cues."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The P3a, which has a mid-frontal topographical distribution, responds to novel stimuli and is thought to reflect a top-down novelty orienting response (Polich, 2007)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_incentive_salience",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "This suggests the P3a novelty orienting potential may preferentially bias action selection depending on the motivational salience of the novel cue."
+            }
+          ],
+          "reasoning": "The authors speak of motivational salience of alcohol cues, the sense of incentive salience."
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 53,
+        "description": "27 hazardous drinkers (15 female) and 26 controls (15 female) in the final sample, aged 18 to 55; 30 hazardous drinkers and 28 controls were recruited and five were excluded."
+      },
+      "recording": [
+        "EEG (64 channels, Brain Vision, 500 Hz)",
+        "EKG",
+        "VEOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule contingency_stability",
+          "proposed": "novel_option_insertion",
+          "description": "Every few trials one option is taken out and a never-seen option with a newly drawn payoff takes its place; each option keeps its payoff while it is in the set. The new option has the most uncertain value, which forces a choice between exploring it and exploiting a familiar option.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced which randomly replaced one of the existing options with a minimum of 5 trials and a maximum of 9 trials between novel insertions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet emotional_aspect",
+          "proposed": "substance_cues",
+          "description": "Stimuli chosen because they are cues of a substance or behaviour that some participants are addicted to or use heavily (here alcoholic drinks, against non-alcoholic drinks), for their motivational significance rather than for an emotion. A neighbouring facet value would also serve addiction cue-reactivity tasks.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Additionally, we hypothesized that P3b amplitudes would be higher to novel alcohol cues in hazardous drinkers, given their intrinsic motivational significance relative to nonalcohol cues."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting number_of_novel_options",
+          "proposed": "number_of_novel_options",
+          "description": "How many new options are brought into the option set during the run.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting trials_between_insertions",
+          "proposed": "trials_between_insertions",
+          "description": "Number of trials between two insertions of a new option.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "with a minimum of 5 trials and a maximum of 9 trials between novel insertions (# trials between novel insertions: M = 6.86, SD = 1.63)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: how long the choice display stays after the button press; whether the run was broken into blocks or had rest breaks; the response device (only 'buttons'); practice trials; whether the points were worth money or a bonus; whether the type of each novel picture (alcohol or not) was ordered at random; and whether the picture replaced was chosen at random among all three (the paper says 'randomly replaced one of the existing options'). The no-win feedback symbol is extracted from the PDF as '~' and may be a different glyph in the figure. The dataset README defers to the paper and to a BEH_EXPLAIN.m file in the dataset's code folder, which was not read; the events sidecar of the derivative dataset on005907 (task-ThreeArmedBandit_events.json) is empty. Participant demographics are in Supplemental Table 1, not read."
+    },
+    {
+      "task_label": "Image rating task",
+      "experiment": "A separate task given to the same participants to check that the alcohol pictures were more pleasant to hazardous drinkers; adapted from Brown et al. (2022), with alcohol pictures in place of cow pictures.",
+      "summary": "Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects and unpleasant things (such as garbage) are shown one at a time, and the participant rates how pleasant each one is from 1 (very unpleasant) to 9 (very pleasant).",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Beverage image set and participant ratings",
+            "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+          }
+        ],
+        "reasoning": "The participant looks at each picture and then rates the feeling it gives; no answer is correct, and the rating is the report that follows. This is how the catalog models picture viewing with valence ratings."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants were presented with an image from one of five categories"
+            }
+          ],
+          "reasoning": "The paper says only that images were presented; the usual instruction to look at each picture is assumed."
+        },
+        "report_after": {
+          "value": "rating",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is said to be won or lost in the rating task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single run of 36 ratings is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants were presented with an image from one of five categories"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "scenes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Pictures were selected from web image searches"
+            }
+          ],
+          "reasoning": "One category is scenes of nature; the rest are pictures of things."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Both controls and hazardous drinkers rated all classes of affective imagery similarly except for the alcohol images"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "The categories are chosen as affective imagery, and the participant's job is to rate the pleasantness each picture evokes."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say how the pictures were shown or the ratings collected; a computer screen is assumed. The response device is unknown."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inclusion and exclusion criteria",
+              "quote": "All participants were between the ages of 18 and 55"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "36 (6 per category)",
+          "unit": "images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Six images from each category were presented (a total of 36 images)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "9",
+          "unit": "rating scale points (1 very unpleasant to 9 very pleasant)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Photographs found by web image search in six categories: puppies, nature scenes, babies, alcoholic drinks, neutral objects (such as a chair) and unpleasant things (such as garbage).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A picture from one of the six categories is shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates how pleasant the picture is, from 1 (very unpleasant) to 9 (very pleasant).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Picture category: puppies, nature scenes, babies, alcohol, neutral, negative",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Participant group (between participants): hazardous drinkers, controls",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Both controls and hazardous drinkers rated all classes of affective imagery similarly except for the alcohol images, which were rated more pleasant in hazardous drinkers (p < .001)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Pleasantness rating (1-9) per category",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Both controls and hazardous drinkers rated all classes of affective imagery similarly except for the alcohol images, which were rated more pleasant in hazardous drinkers (p < .001)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_affective_picture_viewing",
+        "hedvar_id": "",
+        "note": "Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as standard_form on that ground; a reviewer may prefer unclear."
+      },
+      "processes": [
+        {
+          "process_id": "hed_incentive_salience",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Therefore, the chosen image set demonstrates face validity for the salience of alcohol images to hazardous drinkers."
+            }
+          ],
+          "reasoning": "The task is used to show that alcohol pictures carry more appeal for hazardous drinkers; the authors say salience, not incentive salience."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 53,
+        "description": "The same 27 hazardous drinkers and 26 controls, as far as the paper says."
+      },
+      "recording": [],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: when in the session the task was given; whether EEG was recorded during it; how long each picture was shown; how the rating was entered; the order of the pictures; and the wording of the instruction. The paper says 'five categories' but lists six and 36 images (six per category), so six categories are coded. The procedure is said to follow Brown et al. (2022), which was not read."
+    }
+  ]
+}

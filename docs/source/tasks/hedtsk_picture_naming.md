@@ -106,6 +106,10 @@ variant is `hedvar_<task>__<variant>`.
   - When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.
 ```
 
+## Studies compared with this task
+
+- [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): standard form; 1 difference (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

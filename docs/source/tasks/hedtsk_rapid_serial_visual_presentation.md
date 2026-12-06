@@ -133,6 +133,10 @@ variant is `hedvar_<task>__<variant>`.
   - The targets themselves are emotional words or faces to be reported.
 ```
 
+## Studies compared with this task
+
+- [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

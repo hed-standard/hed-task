@@ -80,6 +80,11 @@ variant is `hedvar_<task>__<variant>`.
   - Pictures are chosen to evoke one discrete emotion at a time and shown in blocks of a single emotion instead of a mixed valence-by-arousal set.
 ```
 
+## Studies compared with this task
+
+- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: standard form; 4 differences (draft model)
+- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new variant; 5 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

@@ -45,6 +45,8 @@
 | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO. |
 | [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md) | none | - | No metacognition class in CogPO. |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | close | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination. |
+| [Meditation Task](../tasks/hedtsk_meditation.md) | none | - | CogPO has no meditation class. |
+| [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | close | [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) | The CogPO class also covers counting, which this task does not. |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | close | Auditory Oddball Paradigm | A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction. |

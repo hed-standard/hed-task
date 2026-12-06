@@ -112,6 +112,11 @@ variant is `hedvar_<task>__<variant>`.
   - The items are heard (tones or spoken letters) rather than seen.
 ```
 
+## Studies compared with this task
+
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): standard form; 1 difference (draft model)
+- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

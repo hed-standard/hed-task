@@ -4204,6 +4204,34 @@
         "Wisconsin Card Sorting Task :: Probabilistic WCST"
       ],
       "promote_when": "The same difference is found in a second task."
+    },
+    {
+      "candidate_id": "cand_facet__feedback__continuous_feedback",
+      "kind": "facet_value",
+      "definition": "A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score.",
+      "status": "promoted",
+      "issue": "unclear boundary",
+      "discussion": "Stated since 2026-12-04 by the `feedback` facet value `continuous_feedback`. Named by the paper models of Lee et al. 2019, Cavanagh and Castellanos 2016 and Lioi et al. 2020, and usual in biofeedback experiments. Whether the feedback facet is divided into when feedback comes and what it says is still open.",
+      "seen_in": [
+        "Lee et al. 2019 (paper model): MI paradigm",
+        "Cavanagh and Castellanos 2016 (paper model): video game",
+        "Lioi et al. 2020 (paper model): neurofeedback, XP1 and XP2",
+        "Stieger et al. 2021 (paper model): LR, UD and 2D cursor control"
+      ],
+      "promote_when": ""
+    },
+    {
+      "candidate_id": "cand_facet__feedback__decoded_choice_feedback",
+      "kind": "facet_value",
+      "definition": "After the trial the player is shown what a decoder took their choice to be, with no statement of right or wrong.",
+      "status": "candidate",
+      "issue": "unclear boundary",
+      "discussion": "One paper so far. The feedback facet says when feedback comes, not what it says. Named by the paper model of Lee et al. 2019 (data/paper_models/lee_2019_openbmi_bci.json). Held as a candidate until it is decided whether the feedback facet is divided into when feedback comes and what it says.",
+      "seen_in": [
+        "Lee et al. 2019 (paper model): ERP speller paradigm",
+        "Lee et al. 2019 (paper model): SSVEP paradigm"
+      ],
+      "promote_when": "Seen in a second paper, and the feedback facet question is settled."
     }
   ]
 }

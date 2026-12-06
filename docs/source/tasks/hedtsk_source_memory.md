@@ -108,6 +108,10 @@ variant is `hedvar_<task>__<variant>`.
   - Each item is studied under one of two judgments (pleasantness, letter count) and the test asks which judgment was made.
 ```
 
+## Studies compared with this task
+
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 8 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

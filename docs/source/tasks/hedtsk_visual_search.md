@@ -124,6 +124,11 @@ variant is `hedvar_<task>__<variant>`.
   - The participant first memorizes a set of possible targets (from a few to a hundred) and then searches each display for any of them.
 ```
 
+## Studies compared with this task
+
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 6 differences (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 6 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

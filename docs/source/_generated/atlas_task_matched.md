@@ -79,6 +79,9 @@
 | [gambling fMRI task paradigm](https://www.cognitiveatlas.org/task/id/trm_550b5c1a7f4db) | `related` | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling fMRI paradigm |
 | [gambling task](https://www.cognitiveatlas.org/task/id/trm_4f24496a80587) | `related` | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling task |
 | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | `exact` | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | `exact` | [Meditation Task](../tasks/hedtsk_meditation.md) | - | Same task; the Atlas entry covers any school of meditation, recorded here as variants. |
+| [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | `exact` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | Same task: arithmetic worked out with no external record. |
+| [Counting/Calculation](https://www.cognitiveatlas.org/task/id/trm_4c898b02722d2) | `close` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | The Atlas entry also covers counting, which this task does not. |
 | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | `exact` | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | `exact` | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | `exact` | [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md) | - | Primary match from hed_task_to_atlas.tsv |

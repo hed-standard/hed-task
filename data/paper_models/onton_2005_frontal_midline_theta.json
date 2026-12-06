@@ -1,0 +1,764 @@
+{
+  "template_version": "0.3",
+  "paper": {
+    "citation": "Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.",
+    "doi": "10.1016/j.neuroimage.2005.04.014",
+    "pmid": "",
+    "url": "http://sccn.ucsd.edu/~arno/mypapers/OntonPaper.pdf",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004117",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004117"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004117",
+        "url": "https://openneuro.org/datasets/ds004117"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude Fable 5.2, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-02",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004117 (OpenNeuro ds004117), sections Task details and Independent variables.",
+      "read": "fragments",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-WorkingMemory_events.json of dataset on004117 (OpenNeuro ds004117): event_type, task_role and memory_cond levels, with HED.",
+      "read": "fragments",
+      "read_on": "2026-12-03"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session holding only the modified Sternberg task, in blocks of 25 trials; the participant starts each trial. For the 11 subjects who also did the 150-ms condition, long and short blocks of 25 trials alternated. Two of these subjects were recorded in two sessions: long letters only in one, both conditions in the other.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Subjects and task",
+          "quote": "Task sessions consisted of 100 – 150 trials separated into four to six 25trial blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Subjects and task",
+          "quote": "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Long and short letter presentations",
+          "quote": "Two other subjects participated in two separate recording sessions. In one session, they performed the Long-presentation task only, in the other, both tasks."
+        }
+      ],
+      "reasoning": "There is one task, so there is no order of parts to set; the paper does not say which block type came first.",
+      "parts": [
+        {
+          "what": "modified Sternberg task",
+          "task_label": "Modified Sternberg task (dataset label WorkingMemory)",
+          "catalog_task": "",
+          "note": "Blocks of 25 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Modified Sternberg task (dataset label WorkingMemory)",
+      "experiment": "The only task of the study. Eleven of the 23 subjects also did it with letters shown for 150 ms instead of 1200 ms, in alternating blocks.",
+      "summary": "Eight letters appear one at a time. The black ones are to be remembered and the green ones ignored. After a few seconds a red letter appears and the participant presses one of two buttons to say whether it was among the black letters; a beep or a buzz says whether the answer was right.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Subjects and task",
+            "quote": "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."
+          }
+        ],
+        "reasoning": ""
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Each trial has one letter series and one probe."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_instruction": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": "The only value, remember_or_forget_by_cue, is defined as a cue after each item or list that says whether to remember or forget it. Here the color of each letter, shown with the letter, says to memorize or ignore it, so the value does not mean what the study did and is left empty. The proposed name is in not_in_vocabulary."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Letters are viewed; nothing is done with them during the series."
+        },
+        "test_form": {
+          "value": "old_new",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "drive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned in what was read. The beep or buzz is feedback, recorded under the feedback facet."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond study, maintenance and test is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
+            }
+          ],
+          "reasoning": "Letters are shown on a screen; the feedback sound is auditory."
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "8 consonant letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a confirmatory beep or cautionary buzz"
+            }
+          ],
+          "reasoning": "The feedback sound is only called a beep or a buzz; the paper does not say it is a tone, so tones is not given. See not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "button_box",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "pressing one of two buttons (with the thumb or index finger of their dominant hand)"
+            }
+          ],
+          "reasoning": "The screen is inferred from the visual letters. The device that played the feedback sound is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials for a total of 75 trials per experimental condition (total of 150 trials)."
+            }
+          ],
+          "reasoning": "The fixed letter SOA is a setting, not trial pacing."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
+            }
+          ],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "3, 5 or 7",
+          "unit": "letters to memorize",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "5, 3 or 1",
+          "unit": "letters to ignore",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "list_length",
+          "value": "8",
+          "unit": "letters shown",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "8 consonant letters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1200 (150 in the short-stimulus condition)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Letter stimulus duration was 1.2 s, with stimulus onset asynchrony (SOA) fixed at 1.4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "(In a separate short-stimulus control condition, letter duration was 0.15 s.)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Letter stimulus duration was 1.2 s, with stimulus onset asynchrony (SOA) fixed at 1.4 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "retention_interval",
+          "value": "2-4",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "100-150 in four to six blocks of 25; 75 per letter duration (150 in all) for the 11 subjects who did both",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Task sessions consisted of 100 – 150 trials separated into four to six 25trial blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "for a total of 75 trials per experimental condition (total of 150 trials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Consonant letters shown one at a time at fixation: black letters to memorize, green letters to ignore, and a red probe letter.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant presses either button to start the trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown for 5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Trials began with a 5-s presentation of a central fixation cross"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Eight letters appear one at a time, each for 1.2 s with 0.2 s between; black letters are memorized and green letters ignored.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "8 consonant letters (spanning approximately 2- of visual angle) were presented in succession at fixation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Letter stimulus duration was 1.2 s, with stimulus onset asynchrony (SOA) fixed at 1.4 s."
+            }
+          ],
+          "reasoning": "The 0.2 s between letters is the 1.4 s SOA minus the 1.2 s duration."
+        },
+        {
+          "text": "A dash starts a maintenance period of 2 to 4 s, during which the memorized letters are silently rehearsed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A red probe letter appears and the participant presses one of two buttons: in the memorized set or not.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons (with the thumb or index finger of their dominant hand) to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A beep (correct) or a buzz (incorrect) sounds 400 ms after the button press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Memory load: 3, 5 or 7 letters to memorize (with 5, 3 or 1 to ignore)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Letter category: to memorize (black), to ignore (green)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probe: in the memorized set, not in the set",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Table 1 gives mean response times for negative responses (Probe letter not in the memorized set) and positive responses (Probe letter in the memorized set)."
+            }
+          ],
+          "reasoning": "The paper compares responses to probes in and not in the set; it does not say the probe type was planned as a manipulation."
+        },
+        {
+          "text": "Letter duration: 1200 ms, 150 ms (11 subjects)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Eleven of the 23 subjects also performed the same task with letter durations shortened from 1200 ms to 150 ms, while letter SOA remained unchanged at 1.4 s."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time to the probe",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Table 1 gives mean response times for negative responses (Probe letter not in the memorized set) and positive responses (Probe letter in the memorized set)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Mean percent correct responses in both the Short- and Long-letter presentation conditions were 94%"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Spectral power of frontal midline EEG components (theta 5-7 Hz, low beta 12-15 Hz, a 3-Hz burst after the probe)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The same components produced a brief 3-Hz burst 500 ms after onset of the probe letter following each letter sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Component power spectra",
+              "quote": "Component power spectra for each task epoch were calculated by averaging fast Fourier transform (FFT) spectra"
+            }
+          ],
+          "reasoning": "The abstract names the 5-7 Hz theta band; the low-beta band is from the Results (12-15 Hz)."
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_sternberg_item_recognition",
+        "hedvar_id": "hedvar_sternberg_item_recognition__sternberg_with_ignored_items",
+        "note": "The to-be-ignored letters are inside the study series and nothing is shown during the delay. The paper does not say whether an ignored letter can be the probe; the dataset sidecar has task_role levels for probes that were ignored letters."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "during working memory"
+            }
+          ],
+          "reasoning": "The title names working memory as the context of the frontal midline activity."
+        },
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the variant."
+        }
+      ],
+      "participants": {
+        "n": 23,
+        "description": "Twenty-three subjects (10 male, 13 female; 21 right-handed), ages 20-40 years. The dataset README gives 19-40 and a different sex breakdown."
+      },
+      "recording": [
+        "EEG (71 channels)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule study_instruction",
+          "proposed": "remember_or_ignore_by_cue",
+          "description": "A feature of each item (here its color) says, as the item appears, whether it is to be remembered or ignored. Differs from directed forgetting, where the cue follows the item.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet stimulus_type",
+          "proposed": "buzz",
+          "description": "A feedback sound the paper calls a beep or a buzz, not described further. `tones` and `noise` are the nearest values; neither is given in stimulus_type.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events."
+    }
+  ]
+}

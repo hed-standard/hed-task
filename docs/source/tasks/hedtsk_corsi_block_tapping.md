@@ -98,6 +98,10 @@ variant is `hedvar_<task>__<variant>`.
   - In the simultaneous condition all blocks of a set are highlighted at once with numbers or arrows giving the order, instead of being tapped one after another, and the participant still reproduces them in order.
 ```
 
+## Studies compared with this task
+
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Sequence learning (dataset labels seqLearning6target, seqLearning8target): new variant; 5 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

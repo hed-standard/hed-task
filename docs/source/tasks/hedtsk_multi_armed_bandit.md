@@ -113,6 +113,10 @@ variant is `hedvar_<task>__<variant>`.
   - Choosing or sampling an option costs key presses or a hard task, so exploration carries an effort cost on top of the usual tradeoff.
 ```
 
+## Studies compared with this task
+
+- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): new variant; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

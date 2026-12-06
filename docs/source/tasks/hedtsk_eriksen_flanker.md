@@ -105,6 +105,10 @@ variant is `hedvar_<task>__<variant>`.
   - On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.
 ```
 
+## Studies compared with this task
+
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), flankers: standard form; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

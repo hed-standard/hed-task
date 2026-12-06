@@ -120,6 +120,11 @@ variant is `hedvar_<task>__<variant>`.
   - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
 ```
 
+## Studies compared with this task
+
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 7 differences (draft model)
+- [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task: learning, pre-sleep test and post-sleep test (dataset label learning): new variant; 11 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

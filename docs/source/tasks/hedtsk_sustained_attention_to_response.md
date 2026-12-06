@@ -110,6 +110,10 @@ variant is `hedvar_<task>__<variant>`.
   - Pictures of animals or objects replace the digits and the pace is slowed for children.
 ```
 
+## Studies compared with this task
+
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Sustained Attention to Response Task, SART (dataset label SART): standard form; 0 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:
