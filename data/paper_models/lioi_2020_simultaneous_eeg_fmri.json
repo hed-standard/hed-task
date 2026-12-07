@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
     "doi": "10.1038/s41597-020-0498-3",
@@ -226,7 +226,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -315,6 +315,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -610,21 +617,7 @@
         "fMRI (BOLD, 3T, TR 2 s)",
         "structural MRI (T1 MPRAGE)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting movement_rate",
-          "proposed": "movement_rate",
-          "description": "The rate at which an instructed repeated movement is made, when it is set by instruction and not by a metronome.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm, XP1",
-              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: whether anything paced the clenching (no metronome is mentioned), the exact cue text of this run (inferred from the cue sentence for XP1), and practice. The paper gives no measure of the movement; it was only watched by camera. The dataset README of XP1 agrees with the paper on this run (8 blocks of 20 s rest and 20 s task)."
     },
     {
@@ -670,7 +663,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -785,6 +778,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -973,7 +973,7 @@
           "reasoning": "The paper gives MIpost only as 3 min 20 s, the same length as MIpre, hence 5 blocks; the dataset README also says 5."
         },
         {
-          "setting": "feedback_update_interval",
+          "setting": "display_update_interval",
           "value": "250 ms (EEG, vertical); 2 s, one TR (BOLD, horizontal)",
           "unit": "",
           "basis": "stated",
@@ -1284,24 +1284,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting feedback_update_interval",
-          "proposed": "feedback_update_interval",
-          "description": "How often the feedback display is updated from the recorded signal, for each modality that drives it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Real-Time Data processing and NF computation, XP1",
-              "quote": "The EEG laterality index was then smoothed by averaging over the last 6 values, normalized and eventually translated as the ordinate of the NF ball and updated every 250 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Real-Time Data processing and NF computation, XP1",
-              "quote": "The fMRI NF dimension was updated every 2 s (TR)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "Not stated: the wording of the instructions beyond what is quoted, any practice, any payment, and what the participant saw during MIpre and MIpost task blocks beyond the cue (the dataset lists an instruction image). The cue imagine right is in a sentence that names the XP1 cues together. The abstract's 'five training sessions' does not match the protocol (one session of six runs in XP1); it is read as runs. The detailed methods are referred to an earlier paper (Perronnet et al. 2017), which was not read. The dataset README of XP1 agrees with the paper on the runs, the blocks and the random order of the feedback runs. One sentence of the XP1 real-time methods says the fMRI laterality index was translated in the ordinate of the ball, which conflicts with two statements that fMRI drives the horizontal axis (the ball abscissa); it is read as a slip."
@@ -1354,7 +1336,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1480,6 +1462,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1675,7 +1664,7 @@
           "reasoning": "320 s divided by 40 s per rest-task pair gives 8; the dataset README says 8 blocks per run. The length of MIpost is not given in the paper."
         },
         {
-          "setting": "feedback_update_interval",
+          "setting": "display_update_interval",
           "value": "250 ms (EEG); 1 s (BOLD)",
           "unit": "",
           "basis": "stated",
@@ -1937,26 +1926,7 @@
         "fMRI (BOLD, 3T, TR 1 s, upper half of the brain)",
         "structural MRI (T1 MPRAGE)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting feedback_update_interval",
-          "proposed": "feedback_update_interval",
-          "description": "How often the feedback display is updated from the recorded signal, for each modality that drives it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Real-Time Data processing and NF computation, XP2",
-              "quote": "EEG NF scores were then smoothed over the last 4 values, normalized and converted in the visual feedback (ball movement) every 250 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Real-Time Data processing and NF computation, XP2",
-              "quote": "The fMRI NF index was averaged over the last three volumes and translated in a movement of the ball in the NF animation every second."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper for XP2: the rest and task block lengths (from the dataset README), the cue text, the length of MIpost, practice and payment. The paper says participants in the 1d group imagined moving their left hand, but the target is the left motor cortex (C3), the XP1 instruction is the right hand, and the dataset README says right-hand imagery; the left hand is probably a slip. How the 1d gauge combines EEG and fMRI is not said in the paper; the dataset README says it shows the mean of the two scores. Group assignment is called random only in the README. Detailed methods are referred to Perronnet et al. (preprint, ref. 16), not read. Dataset differences: the README of XP2 says 16 subjects (line 15) where the paper says 20 volunteers and 17 public; participants.tsv lists 23; the NF events files end with a ninth rest block (onset 322 s), so the run is 340 s from the first onset against 5 min 20 s in the paper; the README gives an 8-mm smoothing kernel and background slice 3 of 16 for the offline fMRI scores where the paper says 6 mm and slice 6. participants.tsv and the NF events files of on002338 were read but are not cited."
     }
   ]

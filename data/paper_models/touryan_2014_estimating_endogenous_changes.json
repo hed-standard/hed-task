@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -249,7 +249,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -357,9 +357,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "steering_wheel",
+            "vehicle_controls",
             "computer_screen"
           ],
           "basis": "inferred",
@@ -376,7 +383,7 @@
               "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
             }
           ],
-          "reasoning": "The response device is a steering wheel; the pedals were present but the speed was computer controlled, so pedal is not given. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
+          "reasoning": "The driver steers with a steering wheel, which vehicle_controls covers; the pedals were present but the speed was computer controlled, which the rule controlled_dimensions records. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
         },
         "trial_structure": {
           "value": [
@@ -768,7 +775,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -882,10 +889,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "steering_wheel",
-            "pedal",
+            "vehicle_controls",
             "computer_screen"
           ],
           "basis": "inferred",
@@ -907,7 +920,7 @@
               "quote": "that utilized steering wheel and foot pedal controls"
             }
           ],
-          "reasoning": "A steering wheel and accelerator and brake pedals are stated; the paper says only 'the screen', so computer_screen is inferred."
+          "reasoning": "A steering wheel and accelerator and brake pedals are stated, which vehicle_controls covers; the paper says only 'the screen', so computer_screen is inferred."
         },
         "trial_structure": {
           "value": [
@@ -1429,7 +1442,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1531,9 +1544,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "button_box",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "inferred",

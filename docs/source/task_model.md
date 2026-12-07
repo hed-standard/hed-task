@@ -38,7 +38,7 @@ not say which mental processes the task engages, which is the job of
 | [Game rules](#game-rules) | How is this game played? | Answers to the rule questions of the game type; only the answers that differ from the default are stated |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
-| [Game facets](#game-facets) | How is the game delivered? | Values for ten facets, the same for every game type |
+| [Game facets](#game-facets) | How is the game delivered? | Values for eleven facets, the same for every game type |
 
 (game-type)=
 ### Game type
@@ -91,25 +91,25 @@ Three tasks of one game type, respond under a rule, show how rules separate task
 (game-motivators)=
 ### Game motivators
 
-The motivators say why the player tries. There are five questions, the same for every
-game type. The first is answered for every task. The other four are answered only when
-something is won, lost or delivered.
+The motivators say what, if anything, the player has to gain or lose. There are five
+questions, the same for every game type. The first, `incentive`, is answered for every
+task. The other four are answered only when something is gained, lost or delivered.
 
 ```{include} _generated/game_motivators_table.md
 ```
 
-The answers to the first question, `drive`, separate four situations that are easy to
-confuse:
+The first question, `incentive`, has three answers:
 
 - `instructions_only` - the player tries because they were asked to. This is most
-  tasks. The ordinary instruction "as fast and as accurately as you can" is this value.
-- `reward_goal` - winning or avoiding a loss is what the game is about, as in the Iowa
-  Gambling Task.
-- `reward_stake` - a reward or loss is attached to doing well at a game that is about
-  something else, as in the Monetary Incentive Delay Task, where money depends on how
-  fast the player responds to a target.
-- `unearned_outcome` - something pleasant or unpleasant is delivered whatever the
-  player does, as in Pavlovian fear conditioning.
+  tasks. The ordinary instruction "as fast and as accurately as you can" is this value,
+  and so is a task that only tells the player whether each response was right.
+- `outcome` - something is gained, lost or delivered in the game. The other four
+  questions then tell the cases apart. In the Iowa Gambling Task the outcome is earned
+  by the player's `choice`. In the Monetary Incentive Delay Task it is earned by
+  `performance`: money depends on how fast the player responds to a target. In Pavlovian
+  fear conditioning it is earned by `nothing`: the shock comes whatever the player does.
+  An outcome need not be worth anything outside the game; points, or a bare win or
+  loss, count.
 - `instructed_emphasis` - the instruction puts one of speed or accuracy first.
 
 The motivators are not the cognitive processes of reward or motivation. They record
@@ -184,7 +184,7 @@ the rest.
 Three variants of the Stroop Color-Word Task, as the catalog records them:
 
 - **Manual (Button-Press) Stroop** changes one facet: the task I/O device becomes a
-  computer screen and a keyboard. The ink color is reported by key press instead of
+  computer screen and keys. The ink color is reported by key press instead of
   aloud.
 - **Counting Stroop** changes one rule: the rule asks the player to `count`. A number
   word is printed one to four times and the player reports how many words there are.
@@ -206,7 +206,7 @@ test. The rules are in
 - **Game rules:** one stated. *What competes with the correct response?*
   `irrelevant_dimension`. Every other rule takes its default: no cue, nothing held in
   mind, a response on every trial, the rule is instructed and does not change.
-- **Game motivators:** `drive` is `instructions_only`.
+- **Game motivators:** `incentive` is `instructions_only`.
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `words`; task I/O device
   `computer_screen` and `microphone`; trial structure `fixed_time_trials`; population
@@ -220,7 +220,7 @@ test. The rules are in
   is asked and no answer is scored against a correct one; the measure is the reaction
   to what is presented.
 - **Game rules:** one stated. *What is the player told to do while it runs?* `none`.
-- **Game motivators:** `drive` is `unearned_outcome`; `sign` is `loss`; `earned_by` is
+- **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
   `nothing`; `what` is `aversive`; `real` is `paid`. The shock comes whatever the player
   does.
 - **Game phases:** `acquisition`, then `extinction`.
@@ -235,12 +235,12 @@ test. The rules are in
 - **Game rules:** none stated. It is the default game of its type: several options with
   hidden payoffs, learned by trying them, trading the amount won against the risk of
   loss.
-- **Game motivators:** `drive` is `reward_goal`; `sign` is `both`; `earned_by` is
+- **Game motivators:** `incentive` is `outcome`; `sign` is `both`; `earned_by` is
   `choice`; `what` is `money`; `real` is `paid` or `hypothetical`, because the task is
   commonly run both ways.
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `value_amounts` and
-  `game_objects`; task I/O device `keyboard` and `computer_screen`; trial structure
+  `game_objects`; task I/O device `keys_or_buttons` and `computer_screen`; trial structure
   `self_paced_trials`; feedback `trial_feedback`; population `young_adults`.
 
 ### A second game: the Operation Span Task
@@ -248,7 +248,7 @@ test. The rules are in
 - **Game type:** Study, then be tested.
 - **Game rules:** four stated. The studied material is a `sequence_order`; it is held
   for `seconds`; the interval is filled by a `distraction`; the test is `serial_recall`.
-- **Game motivators:** `drive` is `instructions_only`.
+- **Game motivators:** `incentive` is `instructions_only`.
 - **Combined with:** a game of responding under a rule, `interleaved`: an equation is
   verified between each item to be remembered.
 
@@ -262,11 +262,11 @@ answers side by side. Three tasks of the catalog, in their standard forms:
 | Game type | Respond under a rule | Respond under a rule | Respond under a rule |
 | Rule: what competes? | `irrelevant_dimension` | `neighbouring_items` | `none` (default) |
 | Rule: must the player hold back? | `always_respond` (default) | `always_respond` (default) | `withhold_on_some` |
-| Motivators: drive | `instructions_only` | `instructions_only` | `instructions_only` |
+| Motivators: incentive | `instructions_only` | `instructions_only` | `instructions_only` |
 | Phases | none | none | none |
 | Facet: stimulus modality | `visual` | `visual` | `visual` |
 | Facet: stimulus type | `words` | `symbols` | `letters` |
-| Facet: task I/O device | `computer_screen`, `microphone` | `computer_screen`, `button_box` | `computer_screen`, `keyboard` |
+| Facet: task I/O device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
 | Facet: trial structure | `fixed_time_trials` | `fixed_time_trials` | `fixed_time_trials` |
 
 The three are the same kind of game, motivated and delivered in much the same way. What

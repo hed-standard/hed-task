@@ -141,7 +141,9 @@ class TestChecker(PaperModelTestCase):
 
     def test_empty_game_type_needs_the_gap_named(self):
         model = paper_models.new_model(self.vocab)
-        model["tasks"][0]["motivators"]["drive"].update({"value": ["instructions_only"], "basis": "assumed", "fit": "exact"})
+        model["tasks"][0]["motivators"]["incentive"].update(
+            {"value": ["instructions_only"], "basis": "assumed", "fit": "exact"}
+        )
         problems, _notes = self.check(model)
         self.assertTrue(any("game_type is empty" in p for p in problems))
         model["tasks"][0]["not_in_vocabulary"] = [

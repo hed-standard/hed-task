@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
     "doi": "10.1038/s41467-025-57766-x",
@@ -287,7 +287,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -378,11 +378,11 @@
           "value": [
             "pictures",
             "nonvocal_sounds",
-            "chord_sequences",
+            "music",
             "noise"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -405,7 +405,7 @@
               "quote": "The experimenter turned off the lights and played white noise at a low intensity (~55 dB sound-pressure level) from a Bluetooth speaker placed ~0.5 m from the participant"
             }
           ],
-          "reasoning": "The objects are named things (a goblet is the example) shown in small squares, which makes them pictures of objects; the paper does not say whether they are photographs or drawings. The characteristic sounds are sounds of things, such as something breaking. During sleep the cue sounds are the same object sounds; the control sound is a guitar strum, a single strummed chord, for which chord_sequences (musical chords) is the nearest value but implies a sequence; white noise plays throughout the night as a background. See not_in_vocabulary."
+          "reasoning": "The objects are named things (a goblet is the example) shown in small squares, which makes them pictures of objects; the paper does not say whether they are photographs or drawings. The characteristic sounds are sounds of things, such as something breaking. During sleep the cue sounds are the same object sounds; the control sound is a guitar strum, a single strummed chord, which music covers; white noise plays throughout the night as a background."
         },
         "emotional_aspect": {
           "value": [],
@@ -415,6 +415,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -511,7 +518,9 @@
         },
         "participant_state": {
           "value": [
-            "asleep"
+            "asleep",
+            "sleep_stage_n2",
+            "sleep_stage_n3"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -525,9 +534,19 @@
               "source": "paper",
               "where": "Methods, Experimental task",
               "quote": "The interval between two sound onsets was about 5.5 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG recordings for off-line sleep stage identification",
+              "quote": "To verify that the majority of cues were presented during NREM sleep, offline sleep staging was performed according to the criteria of the American Academy of Sleep Medicine (AASM)"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, columns tmr_cues_N3, tmr_cues_N2, tmr_cues_N1, tmr_cues_wake",
+              "quote": ""
             }
           ],
-          "reasoning": "The participant is asleep while the cue sounds are played, and awake in the preview, the learning rounds and both tests."
+          "reasoning": "The participant is asleep while the cue sounds are played, and awake in the preview, the learning rounds and both tests. Cueing starts at the first NREM stage 2 or 3, and offline staging is used to check that most cues fell in NREM sleep, so the two stages are listed. The per-subject counts by stage (Table S3, copied into the dataset's participants.tsv) include some cues in N1 and in wake."
         },
         "population": {
           "value": [
@@ -624,7 +643,7 @@
           "reasoning": ""
         },
         {
-          "setting": "accuracy_criterion",
+          "setting": "performance_criterion",
           "value": "within 3.4 cm of the correct location",
           "unit": "criterion distance",
           "basis": "stated",
@@ -640,7 +659,7 @@
               "quote": "Learning of items stopped once these items were placed within 150 pixels"
             }
           ],
-          "reasoning": "No setting in the vocabulary names a learning criterion. Fig. 1 gives it as 150 pixels, the Methods as 3.4 cm. See not_in_vocabulary."
+          "reasoning": "Fig. 1 gives it as 150 pixels, the Methods as 3.4 cm."
         },
         {
           "setting": "block_duration",
@@ -707,30 +726,6 @@
             }
           ],
           "reasoning": "The loudness of the cue sounds is not stated."
-        },
-        {
-          "setting": "sleep_stage",
-          "value": "NREM stage 2 or 3 at the start of cueing",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG recordings for off-line sleep stage identification",
-              "quote": "To verify that the majority of cues were presented during NREM sleep, offline sleep staging was performed according to the criteria of the American Academy of Sleep Medicine (AASM)"
-            },
-            {
-              "source": "dataset_participants",
-              "where": "participants.tsv, columns tmr_cues_N3, tmr_cues_N2, tmr_cues_N1, tmr_cues_wake",
-              "quote": ""
-            }
-          ],
-          "reasoning": "Not a setting of the vocabulary. Cueing starts at the first NREM 2 or 3; offline staging is used to check that most cues fell in NREM sleep. The per-subject counts by stage (Table S3, copied into the dataset's participants.tsv) include some cues in N1 and in wake."
         }
       ],
       "material": "Fifty objects in small squares (2.3 cm) placed on a grid on a monitor (13.6 cm square), each paired with a characteristic sound of the object, such as a goblet with the sound of breaking; during sleep, the sounds of 25 of the objects (chosen at random with pre-sleep accuracy matched to the uncued objects), 25 guitar strums as control sounds, and low white noise throughout.",
@@ -1162,47 +1157,7 @@
         "Intracranial EEG (stereo-EEG depth contacts; Nicolet, 128 channels, 512 Hz)",
         "Polysomnography: eight scalp EEG electrodes and two EOG electrodes, for sleep staging"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting accuracy_criterion",
-          "proposed": "accuracy_criterion",
-          "description": "The level of performance that ends learning to criterion: here placement within 3.4 cm of the correct location on two consecutive rounds. No setting names a criterion.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "participants completed several rounds of learning with items in random order until all objects were placed within 3.4 cm of the correct location on two consecutive rounds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "musical_sound",
-          "description": "A single musical sound such as one guitar strum: not a pure tone, not a sequence of chords, not music.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting sleep_stage",
-          "proposed": "sleep_stage",
-          "description": "The sleep stage in which stimuli are delivered (here NREM 2 or 3 at the start of cueing, checked offline with AASM scoring).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "When the participant entered the first NREM stage 2 or 3 (detected using scalp EEG, see below), a randomized stimulus sequence including 25 old cued sounds and 25 new standard sounds (all guitar strum) was presented."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: the instructions' wording; what device was used to move objects and to press the button (a mouse is likely); what played the sounds during learning; whether the objects are photographs or drawings; the age range and per-subject details (Table S1 of the supplement, not read); what participants did in the 40-minute rest; the clock time of learning and of the tests. The learning criterion is given as 3.4 cm in the Methods and as 150 pixels in Fig. 1. The extracted equation of the memory change score (Methods, Index of memory change score) is garbled in the text; a pdftotext -raw re-extraction of that page gave the same garbled glyphs, and the formula (a - b)/(a + b) is read from the layout, not quoted. The dataset README describes the task as the paper does; the release has no events marking which object each learning marker belongs to, and the pre-sleep and post-sleep tests were not recorded in the released iEEG arrays (README line 52). The sounds replayed during sleep are modeled as part of this task: a manipulation of which objects are cued, with sleep as the interval filler and the participant's state under participant_state. About the cueing: Not stated in the paper: whether participants knew the sounds would be played, whether they were asked afterwards if they heard them, the loudness of the cue sounds, how long each sound lasted, whether cueing paused on arousal, and when the participant was woken. Each sound was presented six times (three and four times for the first two participants). Dataset differences: participants.tsv lines 4, 8, 9, 11 and 12 count some cues in N1 and lines 8, 9 and 12 count 8, 6 and 3 cues in wake, while the Methods say every sound was presented during NREM sleep (the Discussion grants that the stage was hard to control); README lines 98-99 report 230 sound markers for sub-02, where 50 sounds presented 4 times would give 200."
     }
   ]

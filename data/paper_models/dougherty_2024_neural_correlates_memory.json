@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -161,7 +161,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -250,6 +250,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -601,7 +608,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -679,10 +686,11 @@
         "stimulus_type": {
           "value": [
             "words",
-            "scenes"
+            "scenes",
+            "tones"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -695,7 +703,7 @@
               "quote": "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."
             }
           ],
-          "reasoning": "Words for the items and the rendered town. The beep that starts recall is not described further, so tones is not given; see not_in_vocabulary."
+          "reasoning": "Words for the items and the rendered town. The beep that starts recall is a simple signal sound, which tones covers."
         },
         "emotional_aspect": {
           "value": [],
@@ -705,6 +713,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1229,21 +1244,7 @@
         "Audio of spoken recalls",
         "Navigation path in the virtual town"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet stimulus_type",
-          "proposed": "beep",
-          "description": "A signal sound the paper calls a beep, not described further. tones is the nearest value and is not given.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title."
     },
     {
@@ -1381,7 +1382,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1485,6 +1486,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1894,7 +1902,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1997,6 +2005,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",

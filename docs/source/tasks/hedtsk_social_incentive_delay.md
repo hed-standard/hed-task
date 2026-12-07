@@ -24,9 +24,9 @@ parts. A variant states only what it changes.
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
   - *Does a cue come before the target?* <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-reward-stake">reward stake</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-social">social</a>
   - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
 - **Game phases:** none beyond the game's own structure
@@ -35,7 +35,7 @@ parts. A variant states only what it changes.
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
   - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
   - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
   - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -95,7 +95,7 @@ variant is `hedvar_<task>__<variant>`.
 * - SID with Real Social Interaction
 
     `hedvar_social_incentive_delay__sid_with_real_social_interaction`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The social reward is delivered live by an experimenter or confederate over a video link instead of by a stored photograph.
 ```

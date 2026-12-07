@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., & Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.",
     "doi": "10.1038/s41597-024-03029-1",
@@ -302,7 +302,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -366,7 +366,7 @@
         },
         "stimulus_type": {
           "value": [
-            "film_clips",
+            "video",
             "pictures"
           ],
           "basis": "stated",
@@ -407,9 +407,16 @@
           ],
           "reasoning": "The drama shows characters and their faces, annotated by identity and emotion; the participant's job is not about the people."
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "button_box",
+            "keys_or_buttons",
             "computer_screen",
             "eye_tracker"
           ],
@@ -936,7 +943,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1000,7 +1007,7 @@
         },
         "stimulus_type": {
           "value": [
-            "film_clips",
+            "video",
             "text"
           ],
           "basis": "inferred",
@@ -1041,12 +1048,19 @@
           ],
           "reasoning": "The drama shows people interacting; the participant's job is not about them."
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
             "computer_screen"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1054,7 +1068,7 @@
               "quote": "The movie was presented during MRI scanning using a back-projection system viewed through a head coil-mounted mirror."
             }
           ],
-          "reasoning": "A back-projection screen seen in a mirror; computer_screen is the nearest value. The device used to answer the questions and the sound system are not stated. See not_in_vocabulary."
+          "reasoning": "A back-projection screen seen in a mirror, which computer_screen covers. The device used to answer the questions and the sound system are not stated."
         },
         "trial_structure": {
           "value": [
@@ -1316,21 +1330,7 @@
         "fMRI BOLD, 3 T Siemens TIM Trio, 32-channel head coil, multiband EPI, TR 1016 ms, 2.5 mm isotropic (TR 700 ms after an upgrade to Prisma Fit, for three participants)",
         "Structural T1w and T2w MRI"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet task_io_device",
-          "proposed": "projection_screen",
-          "description": "A projector and screen, here back-projected and seen through a mirror on the head coil, as usual in MRI. computer_screen ('A monitor or laptop screen') is the nearest value.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "The movie was presented during MRI scanning using a back-projection system viewed through a head coil-mounted mirror."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: how the questions were shown and answered (device, time allowed), how the sound was delivered in the scanner, the wording of the instructions, and the questions themselves (they are in Naci et al. 2014, not read). Eye tracking was not reliable in the scanner and is not released. The abstract's '11 of these participants' for fMRI disagrees with Table 1 and the Methods, which give 15 participants with fMRI runs (11 with both sessions and 4 with fMRI only). Dataset differences: none; nm000357 holds only the EMU iEEG, and its participants.tsv lists n_fmri_runs for its 16 participants in agreement with Table 1."
     }
   ]

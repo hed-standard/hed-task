@@ -47,7 +47,7 @@ if str(_HERE) not in sys.path:
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
-TEMPLATE_VERSION = "0.3"
+TEMPLATE_VERSION = "0.5"
 BASES = ("stated", "inferred", "assumed")
 FITS = ("exact", "nearest", "none")
 # Source kinds whose quotations `check --texts` looks up, with the suffix of the text file.
@@ -404,8 +404,8 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
             problems.append(f"{label}: {key!r} is not a motivator question")
             continue
         _check_answer(f"{label}: motivator {key}", key, answer, vocab.motivators[key], entry, sources, problems, notes)
-    if not _as_set(entry["motivators"].get("drive", {}).get("value")):
-        problems.append(f"{label}: motivator drive is not answered")
+    if not _as_set(entry["motivators"].get("incentive", {}).get("value")):
+        problems.append(f"{label}: motivator incentive is not answered")
 
     _check_answer(f"{label}: phases", "phases", entry["phases"], vocab.phases, entry, sources, problems, notes)
     for facet, answer in entry["task_facets"].items():

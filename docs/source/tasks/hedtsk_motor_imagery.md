@@ -22,7 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-imagine-action">Imagine performing an action</a> (`imagine_action`)
 - **Game rules:** every rule takes the default of the game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -98,7 +98,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Imagined Walking with an Exoskeleton
 
     `hedvar_motor_imagery__imagined_walking_with_exoskeleton`
-  - named form
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-proprioceptive">proprioceptive</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-imposed-movement">imposed movement</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-body-moving-device">body moving device</a>
   - -
   - The participant imagines walking while an exoskeleton moves the legs through the steps, so the imagined movement is at the same time imposed on the limbs.
 * - Visual Imagery Instruction

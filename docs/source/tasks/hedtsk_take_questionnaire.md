@@ -22,12 +22,12 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-report-on-self">Report on yourself</a> (`report_on_self`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Material:** The items of a self-report instrument, on paper, on screen or read aloud, with the instrument's response options.
@@ -78,7 +78,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: unclear, compared with the standard form; 3 differences (draft model)
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: unclear, compared with the standard form; 2 differences (draft model)
 
 ## Cognitive processes
 

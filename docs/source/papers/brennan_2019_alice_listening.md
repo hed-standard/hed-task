@@ -10,7 +10,7 @@ Brennan, J. R., &amp; Hale, J. T. (2019). Hierarchical structure guides rapid li
 
 **Datasets:** NEMAR [nm000180](https://nemar.org/dataexplorer/detail?dataset_id=nm000180)
 
-**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.3)
+**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.5)
 
 **Sources:**
 
@@ -39,7 +39,7 @@ The participant sits in a booth and listens through earphones to a recording of 
 
 ### Relation to the catalog
 
-**New task.** Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keyboard and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening.
+**New task.** Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening.
 
 ### Game model
 
@@ -53,7 +53,7 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | stated | Introduction: "asking participants to simply listen passively to a 12 minute audiobook story"<br>Abstract: "recorded from human participants who listen passively to an audiobook story" |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | stated | Introduction: "asking participants to simply listen passively to a 12 minute audiobook story"<br>The rule note puts 'listen' under attend. The paper does not give the wording of the instruction given to participants. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-comprehension-question">comprehension question</a> (nearest value) | stated | Methods, Procedure: "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire"<br>Methods, Procedure: "asking about events in the story."<br>comprehension_question is the nearest value; it does not say that the questions only screen participants. See not_in_vocabulary. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | inferred | Methods, Participants: "$15/h for their participation"<br>Nothing is won or lost for listening or for the answers. The payment is for taking part, which is not a motivator. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | Methods, Participants: "$15/h for their participation"<br>Nothing is won or lost for listening or for the answers. The payment is for taking part, which is not a motivator. |
 | Phases | none | inferred | One continuous story followed by the questions; no learning or test phase is described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | stated | Methods, Procedure: "Participants listened to the stimulus with insert earphones (EA-2, Etymotic Inc.) in an isolated booth."<br>The paper does not say how the questions were presented (paper or screen). |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a> | stated | Methods, Stimulus: "The stimulus chapter comprises 2,129 words in 84 sentences ..."<br>A spoken passage is `text` with modality auditory, by the facet definition ('written or spoken'). |
@@ -73,6 +73,8 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 8 | comprehension questions | stated | Methods, Procedure: "Participants completed an eight-question multiple choice questionnaire concerning the contents of the story at the end of the experimental session."<br>The dataset README gives 4 questions for an early subset; see notes. |
 | <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 4 | answers per question | stated | Methods, Procedure: "Each question had four possible answers." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 1-1.5 | h | stated | Methods, Procedure: "The entire experimental session lasted 1–1.5 h." |
+| <a href="../tasks/vocabulary.html#setting-presentation-rate">presentation rate</a> | recording slowed by 20% | - | stated | Methods, Stimulus: "The audio was slowed by 20%" |
+| <a href="../tasks/vocabulary.html#setting-performance-criterion">performance criterion</a> | at least 5 of 8 comprehension questions correct, to be kept | - | stated | Methods, Procedure: "Under the binomial distribution, correctly answering at least 5 questions is required to exceed chance at" |
 
 ### Procedure, manipulations and measurements
 
@@ -115,8 +117,6 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule report_after | `comprehension_check` | The vocabulary says that a report follows, not what it is for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG. | Methods, Procedure: "Under the binomial distribution, correctly answering at least 5 questions is required to exceed chance at"<br>Methods, Participants: "ten participants did not meet behavioral criteria"<br>The paper uses the score only to exclude participants, not as a measure analysed with the EEG. |
-| setting | `speech_rate` | A change to the speaking rate of a recording (here slowed by 20% with pitch preserved). presentation_rate is items per second in a stream and does not say that the recording itself was time-stretched. | Methods, Stimulus: "The audio was slowed by 20%" |
-| setting | `inclusion_criterion` | A performance level a participant must reach to be kept in the analysis (here 5 of 8 questions correct). | Methods, Procedure: "Under the binomial distribution, correctly answering at least 5 questions is required to exceed chance at" |
 
 ### Notes
 

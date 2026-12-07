@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Gifford, A. T., Dwivedi, K., Roig, G., & Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.",
     "doi": "10.1016/j.neuroimage.2022.119754",
@@ -166,7 +166,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -267,9 +267,17 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "computer_screen"
+            "computer_screen",
+            "keys_or_buttons"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -285,7 +293,7 @@
               "quote": "A central bull’s eye fixation target (Thaler et al., 2013) was present on the screen throughout the entire experiment"
             }
           ],
-          "reasoning": "The screen is named, and Psychtoolbox ran the presentation. The paper says the answer is given by a keypress but does not name the device, which could be a keyboard, a response box or a keypad (the dataset README speaks of a button), so no response device is coded; see notes."
+          "reasoning": "The screen is named, and Psychtoolbox ran the presentation. The paper says the answer is given by a keypress without naming the device (the dataset README speaks of a button); keys_or_buttons covers it."
         },
         "trial_structure": {
           "value": [

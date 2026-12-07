@@ -23,9 +23,9 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *In what order?* <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-reward-goal">reward goal</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
   - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
 - **Game phases:** none beyond the game's own structure
@@ -33,7 +33,7 @@ parts. A variant states only what it changes.
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
   - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>

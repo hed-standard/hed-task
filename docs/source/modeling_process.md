@@ -84,7 +84,7 @@ structure its game type already has, name them in order from the list of
 
 ### 6. Answer the game facets, and record what else defines the game
 
-For each of the ten [game facets](task_model.md#game-facets), list the values that are
+For each of the eleven [game facets](task_model.md#game-facets), list the values that are
 present. Then record
 
 - the **settings**: for a catalog task, the names of the quantities studies vary; for a

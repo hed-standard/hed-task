@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., & Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.",
     "doi": "10.1371/journal.pbio.3002452",
@@ -217,9 +217,9 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_goal"
+            "outcome"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -321,7 +321,8 @@
         "stimulus_type": {
           "value": [
             "value_amounts",
-            "shapes"
+            "shapes",
+            "neuromodulation"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -330,9 +331,14 @@
               "source": "paper",
               "where": "Methods, Task",
               "quote": "a reward, represented by a number placed above each colored bar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Stimulation was applied 200 and 300 ms before the Feedback epoch with a double inhibitory pulse separated by 100 ms."
             }
           ],
-          "reasoning": "Colored bars, a gray mask and green or red circles are the shapes."
+          "reasoning": "Colored bars, a gray mask and green or red circles are the shapes. In the TMS-EEG session a double magnetic pulse is delivered to the brain before each feedback: neuromodulation."
         },
         "emotional_aspect": {
           "value": [],
@@ -348,13 +354,20 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
             "computer_screen",
-            "button_box",
-            "brain_stimulator"
+            "keys_or_buttons",
+            "stimulator"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -378,7 +391,7 @@
               "quote": "with a double inhibitory pulse separated by 100 ms."
             }
           ],
-          "reasoning": "The screen is stated; its kind (a monitor or a projection in the scanner) is not. The response device is not named; button_box is inferred from the button presses (keypad is the other defensible reading). The coil gives brain_stimulator."
+          "reasoning": "The screen is stated; its kind (a monitor or a projection in the scanner) is not. The response device is not named; the button presses give keys_or_buttons. The coil is a stimulator."
         },
         "trial_structure": {
           "value": [
@@ -505,7 +518,7 @@
           "reasoning": "No amounts or currency are given anywhere in the paper; only the rule that the larger amount goes with the lower probability and that the amounts are random."
         },
         {
-          "setting": "ambiguity_level",
+          "setting": "information_completeness",
           "value": "0 (no ambiguity) or 40, 50, 60, 70, 80",
           "unit": "percent of the bar hidden by the mask",
           "basis": "stated",
@@ -526,7 +539,7 @@
               "quote": "Ambiguity area as a proportion of the bar [0, 0.8]."
             }
           ],
-          "reasoning": "Not in the vocabulary; see not_in_vocabulary."
+          "reasoning": "The paper gives the share of the bars that is hidden (its ambiguity level); the share of the odds the player is shown is the rest. With nothing hidden the choice is one under risk."
         },
         {
           "setting": "number_of_trials",
@@ -640,7 +653,7 @@
               "quote": "at the vertex, as an active control condition."
             }
           ],
-          "reasoning": "Not in the vocabulary; see not_in_vocabulary."
+          "reasoning": ""
         }
       ],
       "material": "Two colored bars in the center of the screen whose lengths show the two options' probabilities, a number above each bar for its money reward, a gray mask over part of both bars on ambiguity trials, and a green or red circle as the outcome.",
@@ -989,42 +1002,6 @@
               "source": "paper",
               "where": "Methods, Task",
               "quote": "about the probability distribution of possible outcomes (i.e., ambiguity or second-order uncertainty)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting ambiguity_level",
-          "proposed": "ambiguity_level",
-          "description": "The share of the probability information that is hidden from the player.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "The size of this mask could vary from 40% to 80%."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting stimulation_site",
-          "proposed": "stimulation_site",
-          "description": "Where on the head brain stimulation is applied during the task; with its timing it makes TMS a manipulation of the player, which the device facet `brain_stimulator` alone does not say.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "2 runs of 40 trials with TMS interference on the PPC"
-            },
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "2 runs of 40 trials with TMS interference at the IPS"
-            },
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "at the vertex, as an active control condition."
             }
           ],
           "reasoning": ""

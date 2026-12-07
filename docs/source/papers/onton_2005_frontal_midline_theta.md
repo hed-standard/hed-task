@@ -10,7 +10,7 @@ Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics du
 
 **Datasets:** NEMAR [on004117](https://nemar.org/dataexplorer/detail?dataset_id=on004117); OpenNeuro [ds004117](https://openneuro.org/datasets/ds004117)
 
-**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.3)
+**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.5)
 
 **Sources:**
 
@@ -38,7 +38,7 @@ Eight letters appear one at a time. The black ones are to be remembered and the 
 
 **Variant "Sternberg with Ignored Items" of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md).** The to-be-ignored letters are inside the study series and nothing is shown during the delay. The paper does not say whether an ignored letter can be the probe; the dataset sidecar has task_role levels for probes that were ignored letters.
 
-The model differs from that variant on 6 answers; they are marked in the table below.
+The model differs from that variant on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -59,11 +59,11 @@ and *no value fits* means the answer was left empty.
 | Rule: *What is the player told to remember?* | **no value fits** | remember or forget by cue (differs) | inferred | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."<br>The only value, remember_or_forget_by_cue, is defined as a cue after each item or list that says whether to remember or forget it. Here the color of each letter, shown with the letter, says to memorize or ignore it, so the value does not mean what the study did and is left empty. The proposed name is in not_in_vocabulary. |
 | Rule: *What does the player do while studying?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-job-view">view</a> (default) | view | inferred | Letters are viewed; nothing is done with them during the series. |
 | Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> | old new | stated | Methods, Subjects and task: "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial." |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | assumed | No payment or reward is mentioned in what was read. The beep or buzz is feedback, recorded under the feedback facet. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No payment or reward is mentioned in what was read. The beep or buzz is feedback, recorded under the feedback facet. |
 | Phases | none | none | inferred | No part beyond study, maintenance and test is described. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual (differs) | stated | Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."<br>Letters are shown on a screen; the feedback sound is auditory. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-letters">letters</a> (nearest value)** | numbers, letters (differs) | stated | Methods, Subjects and task: "8 consonant letters"<br>Methods, Subjects and task: "a confirmatory beep or cautionary buzz"<br>The feedback sound is only called a beep or a buzz; the paper does not say it is a tone, so tones is not given. See not_in_vocabulary. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | keyboard, computer screen (differs) | inferred | Methods, Subjects and task: "pressing one of two buttons (with the thumb or index finger of their dominant hand)"<br>The screen is inferred from the visual letters. The device that played the feedback sound is not stated. |
+| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>** | numbers, letters (differs) | stated | Methods, Subjects and task: "8 consonant letters"<br>Methods, Subjects and task: "a confirmatory beep or cautionary buzz"<br>Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."<br>The items are letters. The feedback sound is a confirmatory beep or a cautionary buzz, simple signal sounds, which tones covers. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Methods, Subjects and task: "pressing one of two buttons (with the thumb or index finger of their dominant hand)"<br>The screen is inferred from the visual letters. The device that played the feedback sound is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | fixed time trials (differs) | stated | Methods, Subjects and task: "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."<br>Methods, Subjects and task: "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials for a total of 75 trials per experimental condition (total of 150 trials)."<br>The fixed letter SOA is a setting, not trial pacing. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>** | none (differs) | stated | Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect." |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Subjects and task: "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)" |
@@ -131,7 +131,6 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule study_instruction | `remember_or_ignore_by_cue` | A feature of each item (here its color) says, as the item appears, whether it is to be remembered or ignored. Differs from directed forgetting, where the cue follows the item. | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
-| facet stimulus_type | `buzz` | A feedback sound the paper calls a beep or a buzz, not described further. `tones` and `noise` are the nearest values; neither is given in stimulus_type. | Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect." |
 
 ### Notes
 
@@ -142,13 +141,11 @@ Not stated in the paper: the instructions' wording, any emphasis on speed or acc
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers are still `assumed`
-- Modified Sternberg task (dataset label WorkingMemory): 1 answers use the nearest value
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers have no value that fits
-- Modified Sternberg task (dataset label WorkingMemory): 6 differences from hedvar_sternberg_item_recognition__sternberg_with_ignored_items
+- Modified Sternberg task (dataset label WorkingMemory): 5 differences from hedvar_sternberg_item_recognition__sternberg_with_ignored_items
 - Modified Sternberg task (dataset label WorkingMemory):   rule study_instruction: '', catalog 'remember_or_forget_by_cue'
 - Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
-- Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_type: ['letters'], catalog ['letters', 'numbers']
-- Modified Sternberg task (dataset label WorkingMemory):   facet task_io_device: ['button_box', 'computer_screen'], catalog ['computer_screen', 'keyboard']
+- Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_type: ['letters', 'tones'], catalog ['letters', 'numbers']
 - Modified Sternberg task (dataset label WorkingMemory):   facet trial_structure: ['blocked_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
 - Modified Sternberg task (dataset label WorkingMemory):   facet feedback: ['trial_feedback'], catalog []
 - Modified Sternberg task (dataset label WorkingMemory): relation is 'variant' but the model differs; see the lines above

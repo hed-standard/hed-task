@@ -24,7 +24,7 @@ parts. A variant states only what it changes.
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
   - *How do the stimuli arrive?* <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructed-emphasis">instructed emphasis</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -86,7 +86,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Computerized DSST/SDMT
 
     `hedvar_digit_symbol_substitution__computerized_dsst_sdmt`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
   - -
   - Items appear one at a time on a screen and each key press or tap brings the next, so the continuous page becomes a series of self-paced discrete trials timed individually.
 * - Paired-Associate Variant

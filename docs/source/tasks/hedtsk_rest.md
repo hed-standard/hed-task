@@ -22,7 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-hold-state">Hold a state</a> (`hold_state`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>

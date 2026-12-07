@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -222,7 +222,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -276,10 +276,11 @@
       "task_facets": {
         "stimulus_modality": {
           "value": [
-            "auditory"
+            "auditory",
+            "proprioceptive"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -292,11 +293,12 @@
               "quote": "24 seconds of MI task, with the exoskeleton moving and the subject focused on the kinesthetic imagination of the limbs movement."
             }
           ],
-          "reasoning": "The cue is spoken. The felt movement of the legs, which the exoskeleton imposes and on which the participant is told to focus, reaches the sense of limb position and movement; no value names it (vestibular is defined as tilting or rotating the whole participant, somatic as pain, heat, electrical stimulation or interoception). See not_in_vocabulary."
+          "reasoning": "The cue is spoken. The exoskeleton moves the participant's legs, which is felt as the position and movement of the limbs (proprioceptive), and the participant is told to focus on that feeling."
         },
         "stimulus_type": {
           "value": [
-            "words"
+            "words",
+            "imposed_movement"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -305,9 +307,19 @@
               "source": "paper",
               "where": "Methods, Experience protocol",
               "quote": "Instructions were given by voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Equipment",
+              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Equipment",
+              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
             }
           ],
-          "reasoning": "The cue is the spoken word 'Imagine'. In the Slopes scenario the paper says only that staff marked the change of task; that it was also a voice command is assumed."
+          "reasoning": "The cue is the spoken word 'Imagine'. In the Slopes scenario the paper says only that staff marked the change of task; that it was also a voice command is assumed. The exoskeleton moves the participant's legs throughout the task: imposed_movement."
         },
         "emotional_aspect": {
           "value": [],
@@ -329,18 +341,32 @@
           ],
           "reasoning": "Staff stand behind the participant for safety, and consent for video and images was obtained, but neither is part of the design of the task, so being_observed is not given."
         },
-        "task_io_device": {
+        "deception": {
           "value": [],
-          "basis": "inferred",
-          "fit": "none",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "body_moving_device"
+          ],
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Equipment",
               "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Equipment",
+              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
             }
           ],
-          "reasoning": "No response device is used. The device that sets the condition of the task is a powered lower-limb exoskeleton, for which there is no value; the paper does not say whether the voice command came from a person or a loudspeaker. See not_in_vocabulary."
+          "reasoning": "No response device is used. The powered lower-limb exoskeleton that moves the participant's legs is a body_moving_device. The paper does not say whether the voice command came from a person or a loudspeaker."
         },
         "trial_structure": {
           "value": [
@@ -457,7 +483,7 @@
           "reasoning": ""
         },
         {
-          "setting": "exoskeleton_assistance",
+          "setting": "effort_level",
           "value": "100",
           "unit": "% assistance, same speed level",
           "basis": "stated",
@@ -471,7 +497,7 @@
           "reasoning": ""
         },
         {
-          "setting": "slope_angle",
+          "setting": "effort_level",
           "value": "0 (Experience); 1, 2, 3, 4 (Slopes), on a 5 m ramp",
           "unit": "degrees",
           "basis": "stated",
@@ -746,32 +772,6 @@
           "reasoning": ""
         },
         {
-          "part": "facet stimulus_modality",
-          "proposed": "proprioceptive",
-          "description": "Felt as the position and movement of one's own limbs, here the leg movement imposed by an exoskeleton. Not covered by vestibular (tilting or rotating the whole participant) or somatic (pain, heat, electrical stimulation, interoception).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Protocols",
-              "quote": "the subject was focused on the kinesthetic imagery of the lower-limbs."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "exoskeleton",
-          "description": "A powered exoskeleton worn by the participant that moves their limbs; here a lower-limb exoskeleton at full assistance.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Equipment",
-              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet trial_structure",
           "proposed": "event_marked_periods",
           "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant. Neither fixed_time_trials nor self_paced_trials.",
@@ -780,32 +780,6 @@
               "source": "paper",
               "where": "Methods, Slopes protocol",
               "quote": "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting exoskeleton_assistance",
-          "proposed": "exoskeleton_assistance",
-          "description": "How much of the movement a powered exoskeleton does for the wearer, with its speed level.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Protocols",
-              "quote": "Moving parts were recorded with the H3 exoskeleton at 100% assistance and the same speed level."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting slope_angle",
-          "proposed": "slope_angle",
-          "description": "Incline of the walking surface.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Slopes protocol",
-              "quote": "The slope began at 1 degree and it was increased one by one till 4 degrees after four consecutive trials"
             }
           ],
           "reasoning": ""
@@ -846,7 +820,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -900,7 +874,8 @@
       "task_facets": {
         "stimulus_modality": {
           "value": [
-            "auditory"
+            "auditory",
+            "proprioceptive"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -909,13 +884,19 @@
               "source": "paper",
               "where": "Methods, Experience protocol",
               "quote": "Instructions were also given by voice command."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving."
             }
           ],
-          "reasoning": "The cue is spoken. The leg movement imposed by the exoskeleton is not attended to in this task; it is part of the condition, recorded under settings."
+          "reasoning": "The cue is spoken. The exoskeleton moves the participant's legs in this task too, which is felt as the position and movement of the limbs (proprioceptive); the value is given whether or not the participant attends to the feeling. Here the count is meant to draw attention away from it."
         },
         "stimulus_type": {
           "value": [
-            "words"
+            "words",
+            "imposed_movement"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -924,9 +905,14 @@
               "source": "paper",
               "where": "Methods, Experience protocol",
               "quote": "Instructions were also given by voice command."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Equipment",
+              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
             }
           ],
-          "reasoning": "A voice command is spoken words; the paper does not give the wording, or say whether the starting number and step were spoken in each trial or set once."
+          "reasoning": "A voice command is spoken words; the paper does not give the wording, or say whether the starting number and step were spoken in each trial or set once. The exoskeleton moves the participant's legs throughout the task: imposed_movement."
         },
         "emotional_aspect": {
           "value": [],
@@ -948,18 +934,32 @@
           ],
           "reasoning": "Staff stand behind the participant for safety, and consent for video and images was obtained, but neither is part of the design of the task."
         },
-        "task_io_device": {
+        "deception": {
           "value": [],
-          "basis": "inferred",
-          "fit": "none",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "body_moving_device"
+          ],
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Protocols",
               "quote": "it does not require a screen which would be difficult to employ with the exoskeleton setup."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Equipment",
+              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
             }
           ],
-          "reasoning": "No screen and no response device are used. The device that sets the condition of the task is a powered lower-limb exoskeleton, for which there is no value. See not_in_vocabulary."
+          "reasoning": "No screen and no response device are used. The powered lower-limb exoskeleton that moves the participant's legs is a body_moving_device."
         },
         "trial_structure": {
           "value": [
@@ -1059,7 +1059,7 @@
           "reasoning": ""
         },
         {
-          "setting": "subtraction_step",
+          "setting": "problem_size",
           "value": "typically 5 to 10, from a start such as 900, adjusted for each participant",
           "unit": "",
           "basis": "stated",
@@ -1073,7 +1073,7 @@
           "reasoning": "The paper does not say how the step was adjusted."
         },
         {
-          "setting": "exoskeleton_assistance",
+          "setting": "effort_level",
           "value": "100",
           "unit": "% assistance, same speed level",
           "basis": "stated",
@@ -1087,7 +1087,7 @@
           "reasoning": ""
         },
         {
-          "setting": "slope_angle",
+          "setting": "effort_level",
           "value": "0 (Experience); 1, 2, 3, 4 (Slopes)",
           "unit": "degrees",
           "basis": "stated",
@@ -1269,19 +1269,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "exoskeleton",
-          "description": "A powered exoskeleton worn by the participant that moves their limbs; here a lower-limb exoskeleton at full assistance.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Equipment",
-              "quote": "The exoskeleton used was a H3 (Technaid, Madrid, Spain). It was configured for 100% assisted walking."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet trial_structure",
           "proposed": "event_marked_periods",
           "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant.",
@@ -1290,45 +1277,6 @@
               "source": "paper",
               "where": "Methods, Slopes protocol",
               "quote": "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting subtraction_step",
-          "proposed": "subtraction_step",
-          "description": "The amount subtracted at each step of a serial subtraction, and the starting number.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experience protocol",
-              "quote": "The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting exoskeleton_assistance",
-          "proposed": "exoskeleton_assistance",
-          "description": "How much of the movement a powered exoskeleton does for the wearer, with its speed level.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Protocols",
-              "quote": "Moving parts were recorded with the H3 exoskeleton at 100% assistance and the same speed level."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting slope_angle",
-          "proposed": "slope_angle",
-          "description": "Incline of the walking surface.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Slopes protocol",
-              "quote": "The slope began at 1 degree and it was increased one by one till 4 degrees after four consecutive trials"
             }
           ],
           "reasoning": ""

@@ -65,14 +65,14 @@
       "candidate_id": "cand_facet__task_io_device__tactile_stimulator",
       "kind": "facet_value",
       "definition": "A device that delivers touch or vibration.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "duplicates a facet or setting",
-      "discussion": "Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c). The stimulus facets name the touch.",
+      "discussion": "Promoted on 2026-12-07 under the name `stimulator`, a device value for any equipment that applies stimulation directly to the body or the brain; the stimulus type still says what is applied. Before that: used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c). The stimulus facets name the touch.",
       "seen_in": [
         "Posner Spatial Cueing Task :: Cross-Modal Cueing",
         "Contextual Cueing Task :: Cross-Modal Contextual Cueing"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_facet__trial_structure__response_terminated_trials",
@@ -123,22 +123,22 @@
       "promote_when": "Kay or the NEMAR review settles which measure is primary."
     },
     {
-      "candidate_id": "cand_drive__competition",
+      "candidate_id": "cand_what__competition",
       "kind": "motivator_value",
       "definition": "The player competes against others: a leaderboard, a score against other players.",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Unused in the catalog on 2026-11-12 (4a).",
+      "discussion": "Unused in the catalog on 2026-11-12 (4a). Moved on 2026-12-07 from the first motivator question, then called drive, to what: with the reward values of that question merged into outcome, this names what the player plays for.",
       "seen_in": [],
       "promote_when": "A task or dataset uses it."
     },
     {
-      "candidate_id": "cand_drive__information",
+      "candidate_id": "cand_what__information",
       "kind": "motivator_value",
       "definition": "Choices pay off in what the player learns rather than in reward (curiosity).",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Unused in the catalog on 2026-11-12 (4a).",
+      "discussion": "Unused in the catalog on 2026-11-12 (4a). Moved on 2026-12-07 from the first motivator question, then called drive, to what: with the reward values of that question merged into outcome, this names what the player plays for.",
       "seen_in": [],
       "promote_when": "A task or dataset uses it."
     },
@@ -2996,21 +2996,21 @@
       "candidate_id": "cand_setting__criterion_run_length",
       "kind": "setting",
       "definition": "Number of consecutive correct before shift.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `performance_criterion`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__effort_level",
       "kind": "setting",
       "definition": "Force, repetitions or cost required.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `effort_level`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__intertrial_interval",
@@ -3026,11 +3026,11 @@
       "candidate_id": "cand_setting__minimum_moves",
       "kind": "setting",
       "definition": "Problem difficulty (minimum moves: 2-7).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `problem_size`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__multiplier",
@@ -3046,31 +3046,31 @@
       "candidate_id": "cand_setting__n_level",
       "kind": "setting",
       "definition": "How far back, or how many steps, a rule reaches (n-back level, stages).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `lag`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_changes",
       "kind": "setting",
       "definition": "Number of changes.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `number_of_changes`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_reversals",
       "kind": "setting",
       "definition": "Number of reversals.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `number_of_changes`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_tasks",
@@ -3096,11 +3096,11 @@
       "candidate_id": "cand_setting__stimulus_speed",
       "kind": "setting",
       "definition": "Speed of motion.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `stimulus_speed`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_uncaptured__anti_saccade_task__double_step_anti_saccade",

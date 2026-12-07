@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -158,7 +158,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -227,7 +227,7 @@
         },
         "stimulus_type": {
           "value": [
-            "film_clips"
+            "video"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -278,6 +278,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The clips came from film databases and probably show people, but the paper does not describe their content (it is in Supplementary Table S1, not read), and no other person takes part."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -727,7 +734,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -822,6 +829,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "No other person is involved."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [],

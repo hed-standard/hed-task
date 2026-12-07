@@ -10,7 +10,7 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 
 **Datasets:** NEMAR [on005776](https://nemar.org/dataexplorer/detail?dataset_id=on005776); OpenNeuro [ds005776](https://openneuro.org/datasets/ds005776)
 
-**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.3)
+**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.5)
 
 **Sources:**
 
@@ -65,15 +65,15 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | Methods, Subjects and Experimental Design: "During the actual experiment, randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD). Each stimulus lasted 5 seconds, followed by a 25 second rest."<br>Abstract: "Here we used functional NIRS to evaluate brain activation to an innocuous and a noxious electrical stimulus on healthy human subjects"<br>Stimuli are applied to the participant and the measure is the hemodynamic response to them. The methods describe no judgment, choice or response during the run, so the participant only receives what is presented. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what participants were told to do during the run. The default is taken; none (no instruction) is as likely. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | assumed | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>The paper does not say whether participants rated the stimuli during or after the run; the run is described as stimuli and rest only. The default (rating) was not taken because no rating of the run appears anywhere in the analysis; the only ratings in the paper are those made before the run to set the currents, which are modeled as a separate task. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-unearned-outcome">unearned outcome</a> | inferred | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>Half of the stimuli are set to a pain rating of 7 of 10; they come in a random order fixed in advance, whatever the participant does. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-outcome">outcome</a> | inferred | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>Half of the stimuli are set to a pain rating of 7 of 10; they come in a random order fixed in advance, whatever the participant does. |
 | Motivator: *Can the player gain, lose, or both?* | <a href="../tasks/vocabulary.html#motivator-sign-loss">loss</a> | inferred | The only outcome delivered is an unpleasant (painful) or a neutral stimulus; nothing is gained. |
-| Motivator: *What earns the outcome?* | <a href="../tasks/vocabulary.html#motivator-earned-by-nothing">nothing</a> | inferred | The stimuli follow a random schedule, not anything the participant does. |
+| Motivator: *What earns the outcome, as the task is presented to the player?* | <a href="../tasks/vocabulary.html#motivator-earned-by-nothing">nothing</a> | inferred | The stimuli follow a random schedule, not anything the participant does. |
 | Motivator: *What is the outcome?* | <a href="../tasks/vocabulary.html#motivator-what-aversive">aversive</a> | stated | Methods, Subjects and Experimental Design: "to determine current levels that elicited subjective ratings of 3/10 (innocuous) and 7/10 (noxious) from each subject."<br>The noxious stimulus is an electrical current rated 7 of 10 for pain. |
 | Motivator: *Is the outcome real?* | <a href="../tasks/vocabulary.html#motivator-real-paid">paid</a> | stated | Methods, Subjects and Experimental Design: "These current values were used in the actual experiment."<br>The stimuli are really delivered. |
 | Phases | none | inferred | The run is one phase. The current setting before it is modeled as its own task; the vocabulary's calibration phase means a recording used to set up a decoder, which is not what happens here. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer"<br>Electrical stimulation and pain are somatic in the vocabulary's definition. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pain">pain</a> | stated | Methods, Subjects and Experimental Design: "to determine current levels that elicited subjective ratings of 3/10 (innocuous) and 7/10 (noxious) from each subject."<br>An electric current on the skin; the noxious level is meant to hurt. |
-| Facet: Task I/O device | no value fits | stated | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD)."<br>The task is delivered by an electrical stimulator with electrodes on the thumb, and no response is collected. No device value names a stimulator for the skin; brain_stimulator is for direct brain stimulation. See not_in_vocabulary. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | stated | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD)."<br>The task is delivered by an electrical stimulator with electrodes on the thumb, a stimulator, and no response is collected. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a> | stated | Methods, Subjects and Experimental Design: "Each stimulus lasted 5 seconds, followed by a 25 second rest. Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>A fixed 5-s stimulus and 25-s rest; the two intensities are mixed in random order within the run. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Methods, Subjects and Experimental Design: "Eleven healthy subjects were included in the study (right handed, male, 28 6 5 (mean 6 std) years old)."<br>The extracted text reads as a mean age of 28 with a standard deviation of 5, which spans the young-adult and adult ranges. |
 
@@ -86,7 +86,7 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 5 | s | stated | Methods, Subjects and Experimental Design: "Each stimulus lasted 5 seconds, followed by a 25 second rest." |
 | <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 25 | s | stated | Methods, Subjects and Experimental Design: "Each stimulus lasted 5 seconds, followed by a 25 second rest." |
 | <a href="../tasks/vocabulary.html#setting-stimulus-intensity">stimulus intensity</a> | the current each participant rated 3/10 (innocuous) and 7/10 (noxious) for pain | mA, set per participant | stated | Methods, Subjects and Experimental Design: "to determine current levels that elicited subjective ratings of 3/10 (innocuous) and 7/10 (noxious) from each subject."<br>Methods, Subjects and Experimental Design: "These current values were used in the actual experiment."<br>The currents themselves are not reported. |
-| `pulse_frequency` | 5 | Hz | stated | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer"<br>Not a setting of the vocabulary; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-stimulus-frequency">stimulus frequency</a> | 5 | Hz | stated | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer" |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 24 per run (12 innocuous, 12 noxious) | stimuli | stated | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli" |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 12.5 | min per run | stated | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes" |
 
@@ -126,13 +126,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** fNIRS (TechEn CW6, 690 and 830 nm; 11 sources, 16 long-separation detectors at about 3 cm and 11 short-separation detectors at about 8 mm, over somatosensory, motor and frontal cortex)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet task_io_device | `peripheral_stimulator` | A device that applies a stimulus to the body surface - electrodes of an electrical stimulator, a thermode, a vibrator. brain_stimulator is for stimulation of the brain itself. | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD)." |
-| setting pulse_frequency | `pulse_frequency` | The repetition rate of pulses within one stimulus, such as an electrical train or a flicker; presentation_rate is items per second in a stream. | Methods, Subjects and Experimental Design: "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer" |
-
 ### Notes
 
 Not stated in the paper: what participants were told to do or attend to during the run, whether they rated the stimuli afterwards, whether eyes were open, the actual currents, how many runs each participant did (the paper counts 66 trials across the 11 subjects, 6 per subject, which matches one three-minute epoch at 30 s per trial rather than the 24 stimuli of a whole run; the paper does not say which trials these are), and payment. Dataset differences: dataset_description.json line 2 names the dataset Electrical_Thermal_FingerTapping_2015 and .nemar/metadata.json lines 5-6 describe responses to electrical and thermal painful stimuli and to a finger-tapping task (line 6: finger-tapping tasks with thermal and electrical stimulation); the paper describes electrical stimulation only. dataset_description.json line 7 lists Juliette Selb as an author, who is an author of the companion Neurophotonics paper, not of this one. participants.tsv lists 11 participants, as the paper does.
@@ -157,11 +150,11 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-report-on-self">Report on yourself</a> | inferred | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"<br>The participant reports their own pain level; no report can be checked against a correct answer. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | inferred | The participant reports because asked to; the stimulation is the thing rated, not an outcome of the report. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | The participant reports because asked to; the stimulation is the thing rated, not an outcome of the report. |
 | Phases | none | inferred | One ascending series; no phases. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)" |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pain">pain</a> | stated | Methods, Subjects and Experimental Design: "to determine current levels that elicited subjective ratings of 3/10 (innocuous) and 7/10 (noxious) from each subject."<br>The current is raised until it hurts at a rating of 7. |
-| Facet: Task I/O device | no value fits | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)"<br>The stimulus comes from an electrical stimulator, for which there is no device value. How the participant gave the rating (aloud, by button) is not stated. See not_in_vocabulary. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)"<br>The stimulus comes from an electrical stimulator with electrodes on the thumb, a stimulator. How the participant gave the rating (aloud, by button) is not stated. |
 | Facet: Trial structure | no value fits | stated | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"<br>An ascending series in fixed steps until the participant reports a level (method of limits). adaptive_trials is for difficulty that tracks performance in a staircase, which this is not. See not_in_vocabulary. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Methods, Subjects and Experimental Design: "Eleven healthy subjects were included in the study (right handed, male, 28 6 5 (mean 6 std) years old)."<br>Mean age 28, SD 5, as the extracted text reads. |
 
@@ -172,7 +165,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-stimulus-intensity">stimulus intensity</a> | from 0.7, in steps of 0.05 | mA | stated | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments" |
-| `pulse_frequency` | 5 | Hz | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator"<br>Not a setting of the vocabulary; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-stimulus-frequency">stimulus frequency</a> | 5 | Hz | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator" |
 
 ### Procedure, manipulations and measurements
 
@@ -208,9 +201,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| facet task_io_device | `peripheral_stimulator` | A device that applies a stimulus to the body surface - electrodes of an electrical stimulator, a thermode, a vibrator. brain_stimulator is for stimulation of the brain itself. | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)" |
 | facet trial_structure | `ascending_series` | Stimulus intensity is stepped in one direction in fixed steps until the participant reports a set level (method of limits); differs from a staircase, which reverses with the responses. | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments" |
-| setting pulse_frequency | `pulse_frequency` | The repetition rate of pulses within one stimulus, such as an electrical train or a flicker; presentation_rate is items per second in a stream. | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator" |
 
 ### Notes
 
@@ -221,5 +212,4 @@ Not stated: whether the stimulation was continuous or in trains while the curren
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Innocuous and noxious electrical stimulation of the left thumb: 2 answers are still `assumed`
-- Innocuous and noxious electrical stimulation of the left thumb: 1 answers have no value that fits
-- Pain rating of rising electrical stimulation (current setting): 2 answers have no value that fits
+- Pain rating of rising electrical stimulation (current setting): 1 answers have no value that fits

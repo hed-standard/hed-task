@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
     "doi": "10.3389/fnhum.2020.00246",
@@ -283,7 +283,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -408,13 +408,33 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Participants assigned to the sham feedback group viewed a replay of the feedback previously recorded from the matched neurofeedback participant who received real feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "8 of the 12 NFB-Sham participants reported a lack of coherence with their perceived successful implementation of the strategies and the feedback of the visual stimulus"
+            }
+          ],
+          "reasoning": "The sham half of the participants did the same training while the square replayed a matched partner's feedback. The paper does not give what the sham group was told; that they took the square for their own signal is inferred from the group being an active sham control and from their reports that the feedback did not agree with what they were doing. The value holds for the sham group only."
+        },
         "task_io_device": {
           "value": [
             "computer_screen",
             "brain_computer_interface"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -437,7 +457,7 @@
               "quote": "spectral power over a sliding 1 se window was calculated using the Fast Fourier-transform (FFT; after using a hamming tapering window) on channel Fz."
             }
           ],
-          "reasoning": "The square is shown on a CRT screen. The recorded EEG at Fz is the only input: it is turned in real time into the color of the square. The brain_computer_interface definition speaks of a choice or a movement on the screen; here the decoded signal sets a continuous display value, a color, so brain_computer_interface is the nearest value and not an exact one. It applies to the real-feedback group only: for the sham group the display replays a partner's feedback, and their own recorded signal is the input to nothing. No key or button is used. See not_in_vocabulary."
+          "reasoning": "The square is shown on a CRT screen. The recorded EEG at Fz is the only input: it is turned in real time into the color of the square, a display the participant tries to change, which brain_computer_interface covers. It applies to the real-feedback group only: for the sham group the display replays a partner's feedback, and their own recorded signal is the input to nothing. No key or button is used."
         },
         "trial_structure": {
           "value": [
@@ -550,7 +570,7 @@
           "reasoning": ""
         },
         {
-          "setting": "feedback_update_interval",
+          "setting": "display_update_interval",
           "value": "250 (4 updates per second)",
           "unit": "ms",
           "basis": "stated",
@@ -890,32 +910,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "brain_signal_feedback",
-          "description": "The recorded brain signal drives a continuous value of the feedback display (here the color of a square) rather than a choice or a movement on the screen, as brain_computer_interface says; brain_computer_interface is the nearest value and was used. Another fix is to widen its definition to the choice, the movement or the feedback display.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback (display)",
-              "quote": "The feedback value from 0 to 1 controlled the color of a blue square 400 × 400 centered on a screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting feedback_update_interval",
-          "proposed": "feedback_update_interval",
-          "description": "How often the feedback display is updated from the recorded signal. Proposed in another neurofeedback model under the same name.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
-              "quote": "Analysis windows of 1 s duration with a 75% overlap were considered so the neurofeedback display would be updated 4 times per second."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The feedback band is also given two ways: the Methods compute theta power at 4, 5 and 6 Hz, while the Discussion says the feedback was based on a 4-7 Hz average; the procedure keeps the Methods value. The Experimental Protocol says the breaks between blocks were there to assess the comparability of the groups in motivation, commitment and perceived training difficulty, but no such assessment is described, and the Discussion says motivation was not evaluated quantitatively; no session part is added for it. The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
@@ -1061,7 +1055,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1151,9 +1145,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "keyboard",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "stated",
@@ -1237,7 +1238,7 @@
       },
       "settings": [
         {
-          "setting": "n_level",
+          "setting": "lag",
           "value": "1, 2, 3",
           "unit": "items back",
           "basis": "stated",
@@ -1551,34 +1552,7 @@
       "recording": [
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting n_level",
-          "proposed": "n_level",
-          "description": "How many items back the comparison reaches in an n-back task. Already a catalog candidate (cand_setting__n_level).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "Participants performed a visual sequential letter n-back working memory task, with memory load ranging from 1-back to 3-back."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting number_of_distinct_items",
-          "proposed": "number_of_distinct_items",
-          "description": "How many different items the stimuli are drawn from (here four letters). Proposed under this name in other models; set_size is for a display, memory set or option set.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "The visual stimuli consisted of a sequence of 4 letters (A, B, C, D) presented black on a gray background."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the proportion of targets, whether lures were controlled, the order of the three load levels, practice, instructions on speed or accuracy, and whether a key press shortened the trial. The Results speak of faster reaction times on correct n-back trials, while the Discussion speaks of correct 2-back trials. The dataset README (line 27) says the second run of NB in session 1 of sub-11 was excluded, so each session held more than one NB run; the paper does not say how the 840 letters were divided into runs. This is extra information, not a contradiction. The README text of the task (line 17) otherwise repeats the paper."
     },
     {
@@ -1723,7 +1697,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1813,9 +1787,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "keyboard",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "stated",
@@ -2315,7 +2296,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -2405,9 +2386,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "keyboard",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "stated",

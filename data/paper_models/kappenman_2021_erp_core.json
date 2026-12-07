@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -350,7 +350,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -470,6 +470,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1212,7 +1219,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1317,6 +1324,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1891,7 +1905,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1988,10 +2002,10 @@
         "stimulus_type": {
           "value": [
             "tones",
-            "film_clips"
+            "video"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -2017,9 +2031,14 @@
               "source": "dataset_readme",
               "where": "README, Passive auditory oddball",
               "quote": "Participants watched a silent movie of sand drawings by artist Kseniya Simonova."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Stimuli and Tasks",
+              "quote": "while participants watched a silent video and ignored the tones."
             }
           ],
-          "reasoning": "The tone frequency is in the supplement and the README. The film of sand drawings plays in the center of the display through the whole task, which is longer than a clip; `film_clips` is the nearest value; see not_in_vocabulary."
+          "reasoning": "The tone frequency is in the supplement and the README. The film of sand drawings plays in the center of the display through the whole task; video covers a film of any length."
         },
         "emotional_aspect": {
           "value": [],
@@ -2029,6 +2048,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2453,31 +2479,7 @@
         "EEG",
         "EOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet stimulus_type",
-          "proposed": "films",
-          "description": "A whole silent film watched for the length of the run, not a short video clip; `film_clips` is defined as short videos.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "while participants watched a silent video and ignored the tones."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
-              "quote": "Participants watched a silent movie of sand drawings (by artist Kseniya Simonova, https://www.youtube.com/watch?v=TtBOuPMZdoQ) that was presented in the center of the video display (5 x 5° visual angle) while the tones were presented."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Passive auditory oddball",
-              "quote": "Participants watched a silent movie of sand drawings by artist Kseniya Simonova."
-            }
-          ],
-          "reasoning": "The film plays through the whole run of tones, so it is longer than a clip; `film_clips` is used as the nearest value."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper or the supplement: any check that the film was watched and any question afterwards. The supplement shows the film in the center of the video display (5 x 5 degrees) and puts the speakers 195 cm in front of the participant, 90 cm to either side of the midline. The catalog links `hed_pitch_perception`, left out here because the deviant differs in loudness, not pitch. The paper does not name the process the MMN reflects. The sketch's proposal of a new `instruction` value for 'ignore' is not needed: `none` is defined to cover it."
     },
     {
@@ -2645,7 +2647,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -2774,6 +2776,13 @@
             }
           ],
           "reasoning": "Faces are shown, though the judgment is about object versus texture, not about the faces."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -3418,7 +3427,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -3528,6 +3537,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -4333,7 +4349,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -4438,6 +4454,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",

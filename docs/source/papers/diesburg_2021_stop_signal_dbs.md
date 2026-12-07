@@ -10,7 +10,7 @@ Diesburg, D. A., Greenlee, J. D. W., &amp; Wessel, J. R. (2021). Cortico-subcort
 
 **Datasets:** NEMAR [nm000465](https://nemar.org/dataexplorer/detail?dataset_id=nm000465)
 
-**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.3)
+**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.5)
 
 **Sources:**
 
@@ -65,11 +65,11 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | One mapping of side to button is described for the whole task. |
 | Rule: *How do the stimuli arrive?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Behavioral paradigm: "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval." |
 | Rule: *How often is there a target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-rate-every-trial">every trial</a> (default) | every trial | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal) presented in both ears"<br>A go tone on every trial; the stop signal is added on one third of them. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | inferred | Methods, Behavioral paradigm: "To prevent proactive strategies, participants were instructed that it was equally important to (1) respond as fast as possible"<br>Methods, Behavioral paradigm: "try to cancel movements successfully when the stop-signal occurred."<br>Acknowledgements: "the patient participants for volunteering their time."<br>Neither instruction is put first, so this is not instructed_emphasis. No reward or payment is mentioned in the paper. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Methods, Behavioral paradigm: "To prevent proactive strategies, participants were instructed that it was equally important to (1) respond as fast as possible"<br>Methods, Behavioral paradigm: "try to cancel movements successfully when the stop-signal occurred."<br>Acknowledgements: "the patient participants for volunteering their time."<br>Neither instruction is put first, so this is not instructed_emphasis. No reward or payment is mentioned in the paper. |
 | Phases | none | none | inferred | No learning or test phase; the pre-surgery practice is a shorter run of the same game and is listed under sessions. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual, auditory (differs) | stated | Methods, Behavioral paradigm: "Task stimuli were played through in-ear headphones"<br>No visual stimulus is described. |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>** | symbols, tones (differs) | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "a second, 1500 Hz tone"<br>The go tone is a 500 Hz sine tone; the stop signal is a second, higher tone. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a> (nearest value)** | headphones, keyboard, computer screen (differs) | stated | Methods, Behavioral paradigm: "Task stimuli were played through in-ear headphones"<br>Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands"<br>Two hand-held buttons are not a box; button_box is the nearest value. |
+| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>** | headphones, keys or buttons, computer screen (differs) | stated | Methods, Behavioral paradigm: "Task stimuli were played through in-ear headphones"<br>Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands"<br>Two buttons held in the hands, which keys_or_buttons covers. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a> | fixed time trials, adaptive trials | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "was adjusted throughout the task to ideally converge on a stopping accuracy of 50%."<br>Fixed timing (a tone every 4 s) together with a stop-signal delay that adapts to performance. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-block-feedback">block feedback</a>** | none (differs) | inferred | Methods, Data collection procedure: "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."<br>What the feedback was, and how often it was given, is not stated. |
 | Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | stated | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery."<br>The task was done in the operating room during awake surgery to implant stimulation leads. |
@@ -134,12 +134,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** LFP from the four contacts of each DBS lead (STN or thalamus), Subgaleal strip electrodes over sensorimotor cortex (4 to 8 contacts), Tucker-Davis Technologies system
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet task_io_device | `handheld_buttons` | One button held in each hand, rather than a box on a table. button_box is the nearest value and was used. | Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands" |
-
 ### Notes
 
 Not stated in what was read: any reward or payment; what the between-block feedback was and how often it was given ('if necessary'); the stop tone's duration and loudness; whether trial order beyond the random go side was constrained. The population facet records patients, but the paper does not say the task was adapted for them beyond being short. Diagnosis and medication state have no place in the facets and are kept in participants. The dataset events files carry only TDT epoc stores; trial-level behavior is in the Dryad sourcedata, which was not read.
@@ -173,11 +167,11 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | inferred | Identical to the main task. |
 | Rule: *How do the stimuli arrive?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (default) | inferred | Identical to the main task: a tone every 4 s, 2 s to respond. |
 | Rule: *How often is there a target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-rate-every-trial">every trial</a> (default) | stated | Results: "it was a speeded two-choice response task"<br>Every trial calls for a press. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | inferred | Results: "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals (in other words, it was a speeded two-choice response task)"<br>Nothing is won or lost in the main task, whose drive is instructions_only; the localizer is identical to it apart from the stop signals. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | Results: "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals (in other words, it was a speeded two-choice response task)"<br>Nothing is won or lost in the main task, whose drive is instructions_only; the localizer is identical to it apart from the stop signals. |
 | Phases | none | inferred | A single short block. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | inferred | Identical to the main task, played through in-ear headphones. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a> | inferred | Identical to the main task: a 500 Hz go tone. |
-| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a> (nearest value) | inferred | Identical to the main task: in-ear headphones and two buttons held in the hands; button_box is the nearest value. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a> | inferred | Identical to the main task: in-ear headphones and two buttons held in the hands. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | inferred | Identical to the main task: a tone every 4 s. With no stop signals there is no staircase. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | stated | Methods, Data collection procedure: "During surgery, two recording sessions took place."<br>Done in the operating room during the same surgery as the stop-signal task. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | inferred | Methods, Participants: "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."<br>Methods, Participants: "21 participants (nine female, mean age: 67 years, age range: 52–78)"<br>Patients with Parkinson's disease or essential tremor, as in the main task. The ages are stated; patients is inferred, since the paper does not say the task was adapted for them. |
@@ -227,12 +221,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** Subgaleal strip electrodes over sensorimotor cortex (DBS leads not yet implanted), Tucker-Davis Technologies system
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet task_io_device | `handheld_buttons` | One button held in each hand; button_box is the nearest value and was used. | Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands" |
-
 ### Notes
 
 Most of this entry is inferred from 'identical to the main stop-signal task but did not contain stop signals'; the localizer's own instructions, timing, deadline and feedback are not described. Its purpose is technical (checking electrode placement), which no field records. The catalog has no choice reaction time task to match; a catalog entry for a two-choice reaction time task would make this a standard form.
@@ -241,13 +229,11 @@ Most of this entry is inferred from 'identical to the main stop-signal task but 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Stop-signal task (dataset label stopsignal): 1 answers use the nearest value
 - Stop-signal task (dataset label stopsignal): 6 differences from the standard form of hedtsk_stop_signal
 - Stop-signal task (dataset label stopsignal):   rule rule_asks: 'localize', catalog 'classify'
 - Stop-signal task (dataset label stopsignal):   facet stimulus_modality: ['auditory'], catalog ['auditory', 'visual']
 - Stop-signal task (dataset label stopsignal):   facet stimulus_type: ['tones'], catalog ['symbols', 'tones']
-- Stop-signal task (dataset label stopsignal):   facet task_io_device: ['button_box', 'headphones'], catalog ['computer_screen', 'headphones', 'keyboard']
+- Stop-signal task (dataset label stopsignal):   facet task_io_device: ['headphones', 'keys_or_buttons'], catalog ['computer_screen', 'headphones', 'keys_or_buttons']
 - Stop-signal task (dataset label stopsignal):   facet feedback: ['block_feedback'], catalog []
 - Stop-signal task (dataset label stopsignal):   facet experimental_environment: ['clinical_setting'], catalog []
 - Go-only localizer (dataset label localizer): 1 answers are still `assumed`
-- Go-only localizer (dataset label localizer): 1 answers use the nearest value

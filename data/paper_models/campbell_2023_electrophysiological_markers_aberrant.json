@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -198,9 +198,9 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_goal"
+            "outcome"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -339,12 +339,19 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "button_box",
+            "keys_or_buttons",
             "computer_screen"
           ],
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -353,7 +360,7 @@
               "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
             }
           ],
-          "reasoning": "The screen is inferred from the computerized task. The response device is assumed: the paper says buttons without naming the device, and they could be keys of a keyboard. One answer carries one basis, so the answer as a whole is assumed."
+          "reasoning": "The screen is inferred from the computerized task. The paper says the choice was made by pressing buttons, which keys_or_buttons covers whatever the device. One answer carries one basis, so the answer as a whole is inferred."
         },
         "trial_structure": {
           "value": [
@@ -552,7 +559,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_novel_options",
+          "setting": "number_of_changes",
           "value": "50 (25 alcohol, 25 non-alcohol)",
           "unit": "images inserted",
           "basis": "stated",
@@ -566,7 +573,7 @@
           "reasoning": ""
         },
         {
-          "setting": "trials_between_insertions",
+          "setting": "lag",
           "value": "5-9 (mean 6.86)",
           "unit": "trials",
           "basis": "stated",
@@ -914,32 +921,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting number_of_novel_options",
-          "proposed": "number_of_novel_options",
-          "description": "How many new options are brought into the option set during the run.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting trials_between_insertions",
-          "proposed": "trials_between_insertions",
-          "description": "Number of trials between two insertions of a new option.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "with a minimum of 5 trials and a maximum of 9 trials between novel insertions (# trials between novel insertions: M = 6.86, SD = 1.63)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "Not stated: how long the choice display stays after the button press; whether the run was broken into blocks or had rest breaks; the response device (only 'buttons'); practice trials; whether the points were worth money or a bonus; whether the type of each novel picture (alcohol or not) was ordered at random; and whether the picture replaced was chosen at random among all three (the paper says 'randomly replaced one of the existing options'). The no-win feedback symbol is extracted from the PDF as '~' and may be a different glyph in the figure. The dataset README defers to the paper and to a BEH_EXPLAIN.m file in the dataset's code folder, which was not read; the events sidecar of the derivative dataset on005907 (task-ThreeArmedBandit_events.json) is empty. Participant demographics are in Supplemental Table 1, not read."
@@ -990,7 +971,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1094,6 +1075,13 @@
           "reasoning": "The categories are chosen as affective imagery, and the participant's job is to rate the pleasantness each picture evokes."
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",

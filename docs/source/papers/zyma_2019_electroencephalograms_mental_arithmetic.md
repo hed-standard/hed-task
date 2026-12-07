@@ -10,7 +10,7 @@ Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., &amp; S
 
 **Datasets:** NEMAR [nm000109](https://nemar.org/dataset/nm000109); PhysioNet [eegmat](https://physionet.org/content/eegmat/1.0.0/)
 
-**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.3)
+**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.5)
 
 **Sources:**
 
@@ -55,7 +55,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-solve-problem">Solve a puzzle</a> | Solve a puzzle | inferred | Section 3.1, Experiment Design: "Arithmetic tasks in this study involved the serial subtraction of two numbers."<br>Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>Section 3.3, Good/Bad Counters Selection: "The task performance was considered accurate if the score was an exact multiple of a corresponding 2-digit subtrahend."<br>Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | stated | Section 3.1, Experiment Design: "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."<br>Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>The instruction asks for both accuracy and speed, which is the ordinary instruction, not an emphasis on one. Course credit is payment for taking part, not a motivator, and nothing is won or lost by performance. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | stated | Section 3.1, Experiment Design: "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."<br>Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>The instruction asks for both accuracy and speed, which is the ordinary instruction, not an emphasis on one. Course credit is payment for taking part, not a motivator, and nothing is won or lost by performance. |
 | Phases | none | none | inferred | The task is a single 4-min run with nothing learned and tested in separate phases. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | auditory | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The two numbers are given orally; nothing else is presented. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-numbers">numbers</a> | numbers | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The stimulus is two spoken numbers, a 4-digit number to start from and a 2-digit number to subtract, given once at the start of the trial. Nothing more is presented while the participant subtracts. |
@@ -72,7 +72,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 4 (first 1 min stored) | min | stated | Section 3.1, Experiment Design: "Then the participants performed a mental arithmetic task ... for 4 min."<br>Section 2.2, EEG Selection: "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 1 | problem per participant | inferred | Section 3.3, Good/Bad Counters Selection: "For each participant, a mental arithmetic score was obtained by subtracting the last number reached from the initial 4-digit number."<br>A single initial number and a single last number per participant means one problem worked on for the whole 4 min. The paper's 'Each trial' in Section 3.1 is read as this one run. |
-| `operand_size` | 4-digit minuend, 2-digit subtrahend | digits | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)." |
+| <a href="../tasks/vocabulary.html#setting-problem-size">problem size</a> | 4-digit minuend, 2-digit subtrahend | digits | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)." |
 
 ### Procedure, manipulations and measurements
 
@@ -112,12 +112,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| setting operand_size | `operand_size` | Number of digits in the numbers of an arithmetic problem, which sets its difficulty. No setting names the size of the problem. | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers" |
-
 ### Notes
 
 Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task.
@@ -144,7 +138,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Section 3.1, Experiment Design: "participants were instructed to try to relax during the rest state"<br>Section 3.1, Experiment Design: "After 3 min of adaptation to experimental conditions, EEG registration of the rest state with closed eyes was made (over the next 3 min)."<br>Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | inferred | Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>Nothing can be won or lost during rest; course credit is payment for taking part. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>Nothing can be won or lost during rest; course credit is payment for taking part. |
 | Phases | none | none | inferred | A single rest block with no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Section 2.2, EEG Selection: "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."<br>Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Table 1: "Subjects and population data."<br>Section 3.2, Participants: "aged 18 to 26 years (Mage = 18.6 years, standard deviation (SD) = 0.87 years)"<br>The same 36 participants as the arithmetic task. Table 1 gives the age of each: 19 are 16 or 17, the rest 18 to 26. The text says 18 to 26, mean 18.6, which the table contradicts. |

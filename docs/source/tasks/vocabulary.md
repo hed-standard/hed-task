@@ -335,7 +335,7 @@ Rules of the game type `keep_control`.
 | Value | Definition |
 |---|---|
 | <span id="rule-keep-control-controlled-thing-own-body"></span>`own_body` | The player's own posture or gait, as in standing or walking on a narrow beam. |
-| <span id="rule-keep-control-controlled-thing-vehicle"></span>`vehicle` | A real or simulated vehicle that the player drives or flies, whether or not the seat moves. |
+| <span id="rule-keep-control-controlled-thing-vehicle"></span>`vehicle` | A real or simulated vehicle that the player drives, flies or operates remotely, whether or not the seat moves. |
 | <span id="rule-keep-control-controlled-thing-cursor"></span>`cursor` | A cursor or other mark on a display that the player moves with a control. |
 | <span id="rule-keep-control-controlled-thing-game-character"></span>`game_character` | A character or craft in a video game. |
 
@@ -361,15 +361,13 @@ Rules of the game type `keep_control`.
 
 Why the player tries. Every task answers the first question; the others are answered where they apply.
 
-<span id="motivator-drive"></span>**Why does the player try?** Key `drive`. Every task answers it.
+<span id="motivator-incentive"></span>**Is there an incentive or motivating factor beyond being asked?** Key `incentive`. Every task answers it.
 
 | Value | Definition |
 |---|---|
-| <span id="motivator-drive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. |
-| <span id="motivator-drive-reward-goal"></span>`reward_goal` | Obtaining a reward or avoiding a loss is what the game is about. |
-| <span id="motivator-drive-reward-stake"></span>`reward_stake` | A reward or loss is attached to performing well at a game that is about something else. |
-| <span id="motivator-drive-unearned-outcome"></span>`unearned_outcome` | Something pleasant or unpleasant is delivered whatever the player does. |
-| <span id="motivator-drive-instructed-emphasis"></span>`instructed_emphasis` | The instruction puts one of speed or accuracy first. The ordinary 'as fast and as accurately as you can' is `instructions_only`. |
+| <span id="motivator-incentive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for. |
+| <span id="motivator-incentive-outcome"></span>`outcome` | Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real. |
+| <span id="motivator-incentive-instructed-emphasis"></span>`instructed_emphasis` | The instruction puts one of speed or accuracy first. The ordinary 'as fast and as accurately as you can' is `instructions_only`. |
 
 <span id="motivator-sign"></span>**Can the player gain, lose, or both?** Key `sign`.
 
@@ -379,21 +377,21 @@ Why the player tries. Every task answers the first question; the others are answ
 | <span id="motivator-sign-loss"></span>`loss` | The player can only lose or receive something unpleasant. |
 | <span id="motivator-sign-both"></span>`both` | The player can gain and can lose. |
 
-<span id="motivator-earned-by"></span>**What earns the outcome?** Key `earned_by`.
+<span id="motivator-earned-by"></span>**What earns the outcome, as the task is presented to the player?** Key `earned_by`.
 
 | Value | Definition |
 |---|---|
 | <span id="motivator-earned-by-choice"></span>`choice` | The option the player chooses. |
-| <span id="motivator-earned-by-performance"></span>`performance` | How fast or how accurately the player responds. |
+| <span id="motivator-earned-by-performance"></span>`performance` | How fast, how accurately or how well the player performs. |
 | <span id="motivator-earned-by-joint-moves"></span>`joint_moves` | The player's move together with another player's move. |
-| <span id="motivator-earned-by-nothing"></span>`nothing` | Nothing the player does; the outcome is delivered regardless. |
+| <span id="motivator-earned-by-nothing"></span>`nothing` | Nothing the player does: the outcome is set by a schedule or by which stimulus appears. A response may be needed before it is shown. |
 
 <span id="motivator-what"></span>**What is the outcome?** Key `what`.
 
 | Value | Definition |
 |---|---|
 | <span id="motivator-what-money"></span>`money` | Money. |
-| <span id="motivator-what-points"></span>`points` | Points with no stated money value. |
+| <span id="motivator-what-points"></span>`points` | A tally the game keeps, with no stated value outside it: points, credits, lives, health, ammunition. |
 | <span id="motivator-what-food"></span>`food` | Food or drink. |
 | <span id="motivator-what-social"></span>`social` | Approval, disapproval or another social outcome. |
 | <span id="motivator-what-aversive"></span>`aversive` | An unpleasant stimulus, such as a shock or a loud noise. |
@@ -425,14 +423,14 @@ reports separately. A task with no such part names no phase.
 ## Game facets
 
 How the game is delivered: what the participant sees, uses and is, recorded as values
-that are present (there are no 'none' values). There are 10 facets. The HED
+that are present (there are no 'none' values). There are 11 facets. The HED
 tags column gives the tags a value corresponds to.
 
 ### Stimulus modality
 
 <span id="facet-stimulus-modality"></span>**Which sense does the stimulus reach?** Facet `stimulus_modality`.
 
-Which sense the stimulus reaches. One value per sense. A task that presents in two senses at once (a sound and a picture) lists both. The values are the seven children of the HED Sensory-presentation tag.
+Which sense the stimulus reaches. One value per sense. A task that presents in two senses at once (a sound and a picture) lists both. What the participant feels from their own movement is listed only when the design makes it information to be used, as when turning the body is how a heading is learned; the feel of making a response is not listed. The values are the seven children of the HED Sensory-presentation tag, plus `proprioceptive`, which HED does not have yet.
 
 | Value | Definition | HED tags |
 |---|---|---|
@@ -441,6 +439,7 @@ Which sense the stimulus reaches. One value per sense. A task that presents in t
 | <span id="facet-stimulus-modality-tactile"></span>`tactile` | Felt through the skin by touch. | `Tactile-presentation` Exact tag. |
 | <span id="facet-stimulus-modality-somatic"></span>`somatic` | Felt through the body's nervous system other than by touch: pain, heat, electrical stimulation, and signals from inside the body such as the heartbeat. | `Somatic-presentation` Exact tag; HED's definition is 'the nervous system is used in the presentation'. |
 | <span id="facet-stimulus-modality-vestibular"></span>`vestibular` | Felt as balance or body motion (tilting, rotating the participant). | `Vestibular-presentation` Exact tag. |
+| <span id="facet-stimulus-modality-proprioceptive"></span>`proprioceptive` | Felt as the position and movement of one's own limbs and body, through muscles and joints: a limb moved by a machine, a pull or push on the body, a surface that moves underfoot. | No standard tag yet; Proprioceptive-presentation is to be proposed for HED under Sensory-presentation. |
 | <span id="facet-stimulus-modality-olfactory"></span>`olfactory` | Smelled. | `Olfactory-presentation` Exact tag. |
 | <span id="facet-stimulus-modality-gustatory"></span>`gustatory` | Tasted. | `Gustatory-presentation` Exact tag. |
 
@@ -462,24 +461,22 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-asian-characters"></span>`asian_characters` | Chinese, Japanese or Korean characters. | `Character` Nearest tag; no script distinction. |
 | <span id="facet-stimulus-type-false-fonts"></span>`false_fonts` | Letter-like shapes that are not letters. | `Glyph` Nearest tag. |
 | <span id="facet-stimulus-type-symbols"></span>`symbols` | Signs such as arrows, plus signs, asterisks. | `Glyph`, `Arrow` Glyph in general; Arrow for arrows (exact). |
-| <span id="facet-stimulus-type-shapes"></span>`shapes` | Simple outlines: circles, squares, triangles. | `2D-shape` Exact tag; its children name the shapes. |
-| <span id="facet-stimulus-type-abstract-patterns"></span>`abstract_patterns` | Complex geometric patterns with no meaning. | `Pattern` Exact tag. |
-| <span id="facet-stimulus-type-pictures"></span>`pictures` | Drawings, paintings or photographs of things. | `Image` Exact tag; Photograph, Drawing, Painting and Cartoon are its children. |
+| <span id="facet-stimulus-type-shapes"></span>`shapes` | Simple geometric forms, drawn or rendered: circles, squares, triangles, spheres, cylinders. | `2D-shape` Exact tag for a flat shape, and its children name the shapes; a rendered solid is HED's 3D-shape. |
+| <span id="facet-stimulus-type-abstract-patterns"></span>`abstract_patterns` | Patterns with no meaning, simple or complex: gratings, Gabor patches, textures, fractals, kaleidoscope figures, images scrambled so that nothing can be recognized. | `Pattern` Exact tag. |
+| <span id="facet-stimulus-type-pictures"></span>`pictures` | Drawings, paintings, photographs or renderings of things. | `Image` Exact tag; Photograph, Drawing, Painting and Cartoon are its children. |
 | <span id="facet-stimulus-type-scenes"></span>`scenes` | Photographs or renderings of a place. | `Photograph` Nearest tag; HED has no scene item. |
 | <span id="facet-stimulus-type-faces"></span>`faces` | Human faces. | `Face` Exact tag. |
-| <span id="facet-stimulus-type-film-clips"></span>`film_clips` | Short videos. | `Video-clip` Exact tag. |
+| <span id="facet-stimulus-type-video"></span>`video` | Moving images of any length, recorded, animated or live from a camera: a video clip, a film, an animation. The changing view of a computer-generated world is said by `scenes` or `game_objects` and the environment value `virtual_world`. | `Video-clip`, `Movie`, `Animation` The tag is the one for what was shown. |
 | <span id="facet-stimulus-type-real-objects"></span>`real_objects` | Real objects given to the participant to hold or handle. | `3D-shape` Nearest tag; HED means a geometric solid. |
 | <span id="facet-stimulus-type-points-of-light"></span>`points_of_light` | Dots placed on a moving body to show motion without form. | `Point-light-visualization`, `Dots` Point-light-visualization is exact for biological motion; Dots otherwise. |
 | <span id="facet-stimulus-type-random-dots"></span>`random_dots` | Fields of many dots, often moving. | `Dots` Exact tag. |
-| <span id="facet-stimulus-type-fractals"></span>`fractals` | Self-similar patterns. | `Pattern` Nearest tag. |
-| <span id="facet-stimulus-type-flashing-checkerboard"></span>`flashing_checkerboard` | A checkerboard whose squares swap color at a set rate. | `Pattern` Nearest tag. |
+| <span id="facet-stimulus-type-flickering-pattern"></span>`flickering_pattern` | A patch, shape or pattern whose brightness or color alternates at a set rate, usually to drive a steady-state response: a flashing checkerboard, a flickering square or light. | `Pattern` Nearest tag. |
 | <span id="facet-stimulus-type-game-objects"></span>`game_objects` | Cards, dice, tokens, pegs, blocks, discs or boards used to play a game or puzzle, real or on a screen. Covers Wisconsin Card Sorting, Iowa Gambling, Wason Selection, Weather Prediction cards, Tower of London and Hanoi, Corsi blocks. | `Game-object` Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add). |
 | <span id="facet-stimulus-type-value-amounts"></span>`value_amounts` | An amount of money, points, tokens or other worth, shown as a number, a score, coins or bills; offered, won or lost. | `Quantity/# dollar`, `Quantity/# euro`, `Quantity/# point` Quantity takes any unit, and the worth units are dollar, euro and point. The role is Reward or Penalty. No new tag needed. |
 | <span id="facet-stimulus-type-food"></span>`food` | Something to eat or drink. | `Ingestible-object` Exact tag. |
-| <span id="facet-stimulus-type-tones"></span>`tones` | Pure tones of one frequency. | `Tone` Exact tag. |
+| <span id="facet-stimulus-type-tones"></span>`tones` | Simple synthesized sounds with no meaning of their own: a pure tone, a complex tone, a beep, a buzz. | `Tone`, `Beep`, `Buzz` The tag is the one for the sound that was used. |
 | <span id="facet-stimulus-type-clicks"></span>`clicks` | Brief ticks. | `Click` Exact tag. |
-| <span id="facet-stimulus-type-chord-sequences"></span>`chord_sequences` | Musical chords. | `Musical-sound` Nearest tag. |
-| <span id="facet-stimulus-type-music"></span>`music` | Music. | `Musical-sound` Exact tag. |
+| <span id="facet-stimulus-type-music"></span>`music` | Musical sound of any length: a single note or chord from an instrument, a chord sequence, a melody, a piece. | `Musical-sound` Exact tag. |
 | <span id="facet-stimulus-type-noise"></span>`noise` | Broadband noise. | `Signal-noise` Exact tag. |
 | <span id="facet-stimulus-type-nonverbal-vocal-sounds"></span>`nonverbal_vocal_sounds` | Laughs, cries, screams, sighs. | `Vocalized-sound` Exact tag. |
 | <span id="facet-stimulus-type-nonvocal-sounds"></span>`nonvocal_sounds` | Sounds of animals, machines, nature. | `Environmental-sound` Exact tag. |
@@ -492,6 +489,8 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-texture"></span>`texture` | A surface felt for roughness or pattern. | `Tactile-texture` Exact tag. |
 | <span id="facet-stimulus-type-electrical"></span>`electrical` | An electric current applied to the skin. | `Tactile-electrical` Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add); intensity is High or Low, a painful shock adds Pain. |
 | <span id="facet-stimulus-type-pain"></span>`pain` | A stimulus delivered to hurt, whatever produces it. | `Pain` Exact tag, under Somatic-attribute. |
+| <span id="facet-stimulus-type-imposed-movement"></span>`imposed_movement` | Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device. | No standard tag; catalog only. |
+| <span id="facet-stimulus-type-neuromodulation"></span>`neuromodulation` | Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`. | No standard tag; catalog only. |
 
 ### Emotional aspect
 
@@ -515,41 +514,53 @@ How other people are built into the experiment, if they are. As with emotion, th
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-social-aspect-social-stimuli"></span>`social_stimuli` | The stimuli depict people as people: faces, bodies, interactions, eyes to read. | No standard tag; catalog only. |
-| <span id="facet-social-aspect-social-interaction"></span>`social_interaction` | A real or simulated other person takes part: a partner or opponent, a confederate, a computer agent presented as a person. | No standard tag; catalog only. |
+| <span id="facet-social-aspect-social-interaction"></span>`social_interaction` | A real or simulated other person takes part: a partner or opponent, a confederate, a computer agent presented as a person. When the participant is not told that the other is simulated or a confederate, the facet `deception` says so. | No standard tag; catalog only. |
 | <span id="facet-social-aspect-being-observed"></span>`being_observed` | The participant is watched or judged as part of the design: an audience, an observer, or a recording the participant is told will be evaluated. | No standard tag; catalog only. |
 | <span id="facet-social-aspect-explicit-social-task"></span>`explicit_social_task` | The participant's job is about the people: judge trustworthiness, infer what someone thinks or feels, rate attractiveness. The implicit version judges the same stimuli for something else (age, gender). | No standard tag; catalog only. |
+
+### Deception
+
+<span id="facet-deception"></span>**Is the participant misled about the task?** Facet `deception`.
+
+Whether the design depends on the participant believing something about the task that is not so, and what the false belief is about. A task without deception has no value here. Not telling the participant the hypothesis is not deception; neither is feedback that is right only some of the time when the participant is told so, a perceptual illusion, or a memory test that was not announced. A sham or placebo version of something applied to the participant from outside the game - a drug, a brain stimulation - is blinding, a property of the study and not of the task, and is not a value; a sham version of something inside the game is, as when the feedback shown is not the participant's own.
+
+| Value | Definition | HED tags |
+|---|---|---|
+| <span id="facet-deception-result"></span>`result` | What the participant is shown or given as the result of what they do is arranged, and presented as their own: a game rigged to be won or lost, false feedback about performance, a replay of another person's signal shown as neurofeedback. | No standard tag; catalog only. |
+| <span id="facet-deception-partner"></span>`partner` | The other party is not who or what the participant is told: a computer or a recording presented as a person, a confederate presented as another participant. | No standard tag; catalog only. |
+| <span id="facet-deception-purpose"></span>`purpose` | The participant is given a purpose for the task other than the real one: a cover story, a test presented as something else. | No standard tag; catalog only. |
 
 ### Task I/O device
 
 <span id="facet-task-io-device"></span>**What equipment delivers the task and collects the response?** Facet `task_io_device`.
 
-The equipment the task is delivered on and the response is collected through: the screen and keyboard of a computer task, a button box, a touchscreen tablet, a microphone for spoken answers, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.
+The equipment the task is delivered on and the response is collected through: the screen and keys of a computer task, a touchscreen tablet, a microphone for spoken answers, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.
 
 | Value | Definition | HED tags |
 |---|---|---|
-| <span id="facet-task-io-device-keyboard"></span>`keyboard` | A full computer keyboard. | `Keyboard` Exact tag. |
-| <span id="facet-task-io-device-keypad"></span>`keypad` | A small block of keys. | `Keypad` Exact tag. |
-| <span id="facet-task-io-device-button-box"></span>`button_box` | A response box with one or more buttons. | `Push-button` Exact tag. |
-| <span id="facet-task-io-device-mouse"></span>`mouse` | A computer mouse. | `Computer-mouse` Exact tag. |
+| <span id="facet-task-io-device-keys-or-buttons"></span>`keys_or_buttons` | Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`. | `Keyboard`, `Keypad`, `Push-button` The tag is the one for the device that was used. |
+| <span id="facet-task-io-device-mouse"></span>`mouse` | A pointer moved by the hand: a computer mouse, a trackball, a trackpad. | `Computer-mouse` Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag. |
 | <span id="facet-task-io-device-touchscreen"></span>`touchscreen` | A touch-sensitive screen, including phones and tablets. | `Touchscreen` Exact tag. |
 | <span id="facet-task-io-device-joystick"></span>`joystick` | A joystick or similar handle. | `Joystick` Exact tag. |
-| <span id="facet-task-io-device-steering-wheel"></span>`steering_wheel` | A steering wheel, as in a driving simulator. | No standard tag; catalog only. |
-| <span id="facet-task-io-device-pedal"></span>`pedal` | A foot pedal or foot switch. | `Pedal` Proposed for HED 8.6.0 under Input-device. |
+| <span id="facet-task-io-device-vehicle-controls"></span>`vehicle_controls` | The controls of a driver's or pilot's station in a real or simulated vehicle: a steering wheel and pedals, handlebars, a flight yoke and throttle, a gear lever. The value covers whichever of them the task uses. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-pedal"></span>`pedal` | A foot pedal or foot switch used to respond; the pedals of a vehicle are `vehicle_controls`. | `Pedal` Proposed for HED 8.6.0 under Input-device. |
 | <span id="facet-task-io-device-stylus"></span>`stylus` | A pen-like pointer on a tablet or digitizer. | `Stylus` Proposed for HED 8.6.0 under Input-device. |
 | <span id="facet-task-io-device-writing-device"></span>`writing_device` | A pen or pencil on paper. | `Writing-device` Exact tag; Pen and Pencil are its children. |
 | <span id="facet-task-io-device-microphone"></span>`microphone` | Records spoken answers. | `Microphone` Exact tag. |
 | <span id="facet-task-io-device-eye-tracker"></span>`eye_tracker` | Records gaze position. | `Eye-tracker` Proposed for HED 8.6.0 under Recording-device. |
 | <span id="facet-task-io-device-motion-capture"></span>`motion_capture` | Records limb or body movement. | `Motion-capture` Exact tag. |
-| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | A monitor or laptop screen. | `Computer-screen` Exact tag. |
-| <span id="facet-task-io-device-head-mounted-display"></span>`head_mounted_display` | A headset display, as in virtual reality. | `Head-mounted-display` Exact tag. |
+| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | A flat screen showing the computer's image: a monitor, a laptop screen, or a projector and screen, seen directly or through a mirror. | `Computer-screen` Exact tag for a monitor; nearest tag for a projected image, for which HED has no tag. |
+| <span id="facet-task-io-device-immersive-display"></span>`immersive_display` | A display that puts the scene all around the participant, so that turning the head changes what is seen: a virtual-reality headset, a CAVE, a dome, the wrap-around screens of a vehicle simulator. | `Head-mounted-display` Exact tag for a headset; nearest tag for a room or simulator display, for which HED has no tag. |
 | <span id="facet-task-io-device-headphones"></span>`headphones` | Sound through headphones. | `Headphones` Exact tag. |
 | <span id="facet-task-io-device-loudspeaker"></span>`loudspeaker` | Sound through a speaker. | `Loudspeaker` Exact tag. |
 | <span id="facet-task-io-device-examiner"></span>`examiner` | A person presents the items and records the answers, with no equipment between examiner and participant. | No standard tag; catalog only. |
-| <span id="facet-task-io-device-handheld-controller"></span>`handheld_controller` | A hand-held game or virtual-reality controller. | No standard tag; catalog only. |
-| <span id="facet-task-io-device-brain-stimulator"></span>`brain_stimulator` | A device that stimulates the brain directly, such as a transcranial magnetic stimulation coil. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-handheld-controller"></span>`handheld_controller` | A hand-held controller with sticks or buttons: a gamepad, a virtual-reality controller, the remote of a drone or a model car. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-stimulator"></span>`stimulator` | A device that applies stimulation directly to the body or the brain: a magnetic coil, electrodes on the scalp or the skin, a thermode, a vibrator, an air puff. What it applies is named by stimulus_type. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-stereoscopic-display"></span>`stereoscopic_display` | A display that shows each eye its own image, such as a stereoscope or shutter glasses. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-grip-force-device"></span>`grip_force_device` | A hand grip that measures how hard the participant squeezes. | No standard tag; catalog only. |
-| <span id="facet-task-io-device-brain-computer-interface"></span>`brain_computer_interface` | The player's recorded brain signal is the input to the task: a decoder turns it into the choice or the movement on the screen. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-brain-computer-interface"></span>`brain_computer_interface` | The player's recorded brain signal is the input to the task: it is turned into a choice, a movement or a display the player tries to change. | No standard tag; catalog only. |
+| <span id="facet-task-io-device-stationary-movement-device"></span>`stationary_movement_device` | A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort. | No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one. |
+| <span id="facet-task-io-device-body-moving-device"></span>`body_moving_device` | A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`. | No standard tag for the class; a motion platform has HED's Motion-platform. |
 
 ### Trial structure
 
@@ -596,11 +607,15 @@ Where the participant is while doing the task. The ordinary lab setting is the d
 
 <span id="facet-participant-state"></span>**What state is the participant in while doing the task?** Facet `participant_state`.
 
-The participant's state of consciousness while the task runs. Awake is the default and gets no value. A value is listed when it holds for any part of the task.
+The participant's state of consciousness while the task runs. Awake is the default and gets no value. A value is listed when it holds for any part of the task. The value asleep says only that the participant sleeps; a sleep stage is listed beside it when the design places the task, or a part of it, in that stage.
 
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-participant-state-asleep"></span>`asleep` | The participant is asleep while the task, or a part of it, runs. | `Asleep` Exact tag. |
+| <span id="facet-participant-state-sleep-stage-n1"></span>`sleep_stage_n1` | The participant is in stage N1 of sleep, the light sleep at the transition from waking, while the task, or a part of it, runs. | `Sleep-stage-N1` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
+| <span id="facet-participant-state-sleep-stage-n2"></span>`sleep_stage_n2` | The participant is in stage N2 of sleep, the non-REM stage with sleep spindles and K-complexes, while the task, or a part of it, runs. | `Sleep-stage-N2` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
+| <span id="facet-participant-state-sleep-stage-n3"></span>`sleep_stage_n3` | The participant is in stage N3 of sleep, the deep non-REM stage (slow-wave sleep), while the task, or a part of it, runs. | `Sleep-stage-N3` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
+| <span id="facet-participant-state-sleep-stage-rem"></span>`sleep_stage_rem` | The participant is in REM (rapid eye movement) sleep, while the task, or a part of it, runs. | `Sleep-stage-REM` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
 
 ### Population
 
@@ -643,7 +658,7 @@ the task in one paper gives their values.
 | <span id="setting-number-of-targets"></span>`number_of_targets` | Targets per display or stream. |
 | <span id="setting-reward-probability"></span>`reward_probability` | Chance an option pays off. |
 | <span id="setting-stimulus-intensity"></span>`stimulus_intensity` | Contrast, loudness, coherence, signal-to-noise, noise density. |
-| <span id="setting-presentation-rate"></span>`presentation_rate` | Items per second in a stream. |
+| <span id="setting-presentation-rate"></span>`presentation_rate` | Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up. |
 | <span id="setting-proportion-congruent"></span>`proportion_congruent` | Share of congruent or valid or related trials (cue validity, relatedness proportion). |
 | <span id="setting-feedback-reliability"></span>`feedback_reliability` | Share of feedback that is correct. |
 | <span id="setting-delay-to-outcome"></span>`delay_to_outcome` | Time until a reward or outcome is delivered. |
@@ -655,7 +670,20 @@ the task in one paper gives their values.
 | <span id="setting-number-of-rules"></span>`number_of_rules` | Number of relational rules to integrate. |
 | <span id="setting-travel-speed"></span>`travel_speed` | Speed of the vehicle, the walker or the surface walked on, set by the program or instructed. |
 | <span id="setting-disturbance-interval"></span>`disturbance_interval` | Time between disturbances, or the least time back on course before the next one. |
-| <span id="setting-disturbance-size"></span>`disturbance_size` | How large a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds. |
+| <span id="setting-disturbance-size"></span>`disturbance_size` | How large or how sudden a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds, the acceleration with which a change comes on. |
+| <span id="setting-display-update-interval"></span>`display_update_interval` | How often a display driven by the participant's recorded signal is updated. |
+| <span id="setting-stimulus-frequency"></span>`stimulus_frequency` | The frequency of a periodic stimulus: a flicker, a train of pulses, a vibration. |
+| <span id="setting-movement-rate"></span>`movement_rate` | The rate of a repeated movement the participant makes, instructed or paced by a signal: taps, clenches, steps. |
+| <span id="setting-lag"></span>`lag` | How many items or trials lie between two related events: an item and its repeat, an item and the one it is compared with (the n of n-back), two changes of the option set. |
+| <span id="setting-problem-size"></span>`problem_size` | How large the problem is: the digits of the operands, the step of a serial subtraction, the minimum number of moves of a puzzle. |
+| <span id="setting-performance-criterion"></span>`performance_criterion` | A level of performance the design acts on: learning runs until it is reached, a rule shifts after it, a participant is kept only above it. |
+| <span id="setting-number-of-changes"></span>`number_of_changes` | How many times something changes during a run: reversals of a contingency, rule shifts, new options brought in. |
+| <span id="setting-number-of-distinct-items"></span>`number_of_distinct_items` | How many different items the stimuli are drawn from, as against how many trials or repetitions there are. |
+| <span id="setting-effort-level"></span>`effort_level` | How much physical effort the task demands: a force to produce, a slope to walk, the share of the movement a machine does. |
+| <span id="setting-stimulation-site"></span>`stimulation_site` | Where on the body or the head a stimulus is applied: a finger, a hand, a site on the scalp. |
+| <span id="setting-stimulus-speed"></span>`stimulus_speed` | Speed of a moving stimulus or target. |
+| <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
+| <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
 
 ## Ways of combining games
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
     "doi": "10.3390/data4010014",
@@ -126,7 +126,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -234,6 +234,13 @@
           "reasoning": "The authors present serial subtraction as a stress-inducing procedure and say it evokes emotions, and emotion_induction names a stress procedure during the task. The stress here comes from the task itself; no audience, time pressure or negative feedback is added, and no emotional state was measured, so this rests on the authors' framing."
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -358,7 +365,7 @@
           "reasoning": "A single initial number and a single last number per participant means one problem worked on for the whole 4 min. The paper's 'Each trial' in Section 3.1 is read as this one run."
         },
         {
-          "setting": "operand_size",
+          "setting": "problem_size",
           "value": "4-digit minuend, 2-digit subtrahend",
           "unit": "digits",
           "basis": "stated",
@@ -561,21 +568,7 @@
       "recording": [
         "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting operand_size",
-          "proposed": "operand_size",
-          "description": "Number of digits in the numbers of an arithmetic problem, which sets its difficulty. No setting names the size of the problem.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers"
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task."
     },
     {
@@ -602,7 +595,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -676,6 +669,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",

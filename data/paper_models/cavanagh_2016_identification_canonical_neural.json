@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -243,7 +243,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -333,6 +333,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -766,9 +773,9 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_goal"
+            "outcome"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -906,6 +913,13 @@
             }
           ],
           "reasoning": "The opponent is called an artificial intelligence, so it is a computer, not a person; social_interaction does not apply."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -1384,12 +1398,12 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_goal"
+            "outcome"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1407,7 +1421,7 @@
               "quote": "it is fun for the participant."
             }
           ],
-          "reasoning": "The game is about keeping health (avoiding crashes, collecting stars) and destroying enemies, so gains and losses are what it is about; but these are the game's own goals, not a reward or loss outside it. See not_in_vocabulary."
+          "reasoning": "The player keeps a health bar and an ammunition count that rise and fall with how they steer and shoot, and a round ends when health reaches zero. These are outcomes to play for, though nothing outside the game is won or lost; what they are is said by the answer to what."
         },
         "sign": {
           "value": "both",
@@ -1436,9 +1450,11 @@
           "reasoning": "Gains and losses follow from how the player steers and shoots."
         },
         "what": {
-          "value": [],
+          "value": [
+            "points"
+          ],
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1451,7 +1467,7 @@
               "quote": "6) Missile hits on an enemy cause it to explode with a unique visual splash effect."
             }
           ],
-          "reasoning": "The outcomes are game resources (health, missiles) and the survival of the round, plus an enemy exploding; none of money, points, food, social, aversive, effort cost or signal only fits. See not_in_vocabulary."
+          "reasoning": "The outcomes are tallies the game keeps - health and missiles - and with them the survival of the round; points covers a tally with no stated value outside the game."
         },
         "real": {
           "value": [
@@ -1503,7 +1519,7 @@
             "game_objects"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1516,7 +1532,7 @@
               "quote": "Drones were most probable and flew a straight trajectory. Interceptors followed the Starfighter trying to cause a crash. Patrollers navigated a sin wave (with varied frequencies and amplitudes)."
             }
           ],
-          "reasoning": "Animated sprites in a scrolling space scene (a ship, enemy ships, walls, stars, ammo boxes, explosion effects), plus a health bar and an ammo magazine. game_objects is the nearest value. See not_in_vocabulary."
+          "reasoning": "Animated sprites in a scrolling space scene (a ship, enemy ships, walls, stars, ammo boxes, explosion effects), plus a health bar and an ammo magazine: game_objects. That they move in a computer-generated world is said by virtual_world under experimental_environment."
         },
         "emotional_aspect": {
           "value": [],
@@ -1537,6 +1553,13 @@
             }
           ],
           "reasoning": "The enemies are computer-driven ships, not presented as people."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -1600,7 +1623,9 @@
           "reasoning": "The health bar, ammo magazine and splash effects tell the player at every moment how they are doing; this is neither trial feedback nor a score at the end of a run."
         },
         "experimental_environment": {
-          "value": [],
+          "value": [
+            "virtual_world"
+          ],
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1608,9 +1633,14 @@
               "source": "paper",
               "where": "Materials and methods, Participants",
               "quote": "All experiments were run on a Dell Optiplex 9010 PC (Intel i7-3770 processor) running Windows 7, with an AMD Radeon HD 7570 video card and a Dell P2213 LCD display"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
             }
           ],
-          "reasoning": "A two-dimensional game on an ordinary monitor, not an immersive virtual world."
+          "reasoning": "A two-dimensional game on an ordinary monitor: a computer-generated space scene that scrolls as the participant steers a ship through it. virtual_world is any rendered world the participant moves through or acts in, on a screen as well as in a headset."
         },
         "participant_state": {
           "value": [],
@@ -1951,58 +1981,8 @@
         "VEOG and HEOG",
         "Game log in CSV at about 100 Hz"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "game_goal",
-          "description": "The player tries to meet the game's own goals (survive, destroy enemies, keep health) for their own sake; nothing outside the game is won or lost.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Escape from Asteroid Axon",
-              "quote": "Participants were given brief instructions about the nature of controls, the location of the health bar and ammo magazine, how stars increased health and ammo boxes refilled the magazine, and how enemy crashes and wall crashes diminished the health bar."
-            },
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "it is fun for the participant."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "motivator what",
-          "proposed": "game_resources",
-          "description": "Outcomes inside the game: health, ammunition, survival of the round, an enemy destroyed.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Escape from Asteroid Axon",
-              "quote": "Participants were given brief instructions about the nature of controls, the location of the health bar and ammo magazine, how stars increased health and ammo boxes refilled the magazine, and how enemy crashes and wall crashes diminished the health bar."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, Escape from Asteroid Axon",
-              "quote": "If the participant's health bar reached zero, the round ended, and they had to press the missile launch button to begin a new round."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "video_game_scene",
-          "description": "An animated, scrolling video-game scene with sprites (avatar, enemies, walls, pick-ups) and status displays (health bar, ammo magazine).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "notes": "Continuous play does not fit the vocabulary in three places: the motivators drive and what, and the facet stimulus_type; each is named under not_in_vocabulary. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
+      "not_in_vocabulary": [],
+      "notes": "Continuous play did not fit the vocabulary in three places when it was first coded. Two were the motivators, settled on 2026-12-07 by the incentive value outcome and by points as any tally the game keeps; the third, the facet stimulus_type, was settled the same day: the sprites are game_objects and the moving scene is said by virtual_world. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
     }
   ]
 }

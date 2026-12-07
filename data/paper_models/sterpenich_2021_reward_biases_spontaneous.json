@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -271,12 +271,12 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_stake"
+            "outcome"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -289,7 +289,7 @@
               "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
             }
           ],
-          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block, with nothing behind it. Nothing outside the game is won (the financial compensation is payment for taking part). reward_stake is the nearest value because the win is attached to performing well at a game about finding a face or an exit; the closer idea, that the player tries for the game's own goal, is not in the vocabulary. See not_in_vocabulary."
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, signal_only."
         },
         "sign": {
           "value": "gain",
@@ -301,7 +301,7 @@
         "earned_by": {
           "value": "performance",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -314,7 +314,7 @@
               "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
             }
           ],
-          "reasoning": "The player is led to believe the win comes from their own performance, and the first game solved does depend on what the player does in the last blocks, but which game can still be won is arranged by the experimenters. performance is the nearest value; the deception is not in the vocabulary. See not_in_vocabulary."
+          "reasoning": "As the game is presented to the player, the win comes from their own performance, and the study needed them to believe so; earned_by is answered as the task is presented. That the experimenters arranged which game could still be won is a different kind of fact, the player being misled, and it is recorded under the facet deception."
         },
         "what": {
           "value": [
@@ -406,13 +406,33 @@
           ],
           "reasoning": "The stimuli are faces of people, and the clues come from a pictured female presenter. The presenter has no stake in the outcome, so this is not social_interaction."
         },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": "The player is led to believe that the win comes from their own ability, while the experimenters arrange which game can still be won: misled about the result of what they do."
+        },
         "task_io_device": {
           "value": [
             "mouse",
             "computer_screen"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -425,7 +445,7 @@
               "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
             }
           ],
-          "reasoning": "The response device is a trackball, for which mouse is the nearest value, and the display is a back-projection screen seen in a mirror, for which computer_screen is the nearest value. See not_in_vocabulary."
+          "reasoning": "The response device is a trackball, which mouse covers. The display is a back-projection screen seen in a mirror, which computer_screen covers."
         },
         "trial_structure": {
           "value": [
@@ -866,65 +886,7 @@
         "fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min",
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "game_goal",
-          "description": "The player tries to win the game for its own sake (here finding the target face or the exit); the win is the only outcome and nothing outside the game is won. Same proposal as in cavanagh_2016_identification_canonical_neural.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
-              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "motivator earned_by",
-          "proposed": "rigged_performance",
-          "description": "The outcome appears to the player to be earned by performance but is arranged by the experimenter; here a game is made unsolvable once the other game is won, and the player is not told.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
-              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "trackball",
-          "description": "A trackball used to move a pointer or to steer through a virtual scene; not a mouse, not a joystick.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MRI data acquisition",
-              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "projection_screen",
-          "description": "A back-projection screen in the scanner bore, seen through a mirror on the head coil; computer_screen is the nearest value. Same proposal as in keles_2024 and wakeman_2015.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MRI data acquisition",
-              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods."
     },
     {
@@ -951,12 +913,12 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_stake"
+            "outcome"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -969,7 +931,7 @@
               "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
             }
           ],
-          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block, with nothing behind it. Nothing outside the game is won (the financial compensation is payment for taking part). reward_stake is the nearest value because the win is attached to performing well at a game about finding a face or an exit; the closer idea, that the player tries for the game's own goal, is not in the vocabulary. See not_in_vocabulary."
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, signal_only."
         },
         "sign": {
           "value": "gain",
@@ -981,7 +943,7 @@
         "earned_by": {
           "value": "performance",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -994,7 +956,7 @@
               "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
             }
           ],
-          "reasoning": "The player is led to believe the win comes from their own performance, and the first game solved does depend on what the player does in the last blocks, but which game can still be won is arranged by the experimenters. performance is the nearest value; the deception is not in the vocabulary. See not_in_vocabulary."
+          "reasoning": "As the game is presented to the player, the win comes from their own performance, and the study needed them to believe so; earned_by is answered as the task is presented. That the experimenters arranged which game could still be won is a different kind of fact, the player being misled, and it is recorded under the facet deception."
         },
         "what": {
           "value": [
@@ -1079,13 +1041,33 @@
           "evidence": [],
           "reasoning": "No people are shown and no other player takes part."
         },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
+              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
+            }
+          ],
+          "reasoning": "The player is led to believe that the win comes from their own ability, while the experimenters arrange which game can still be won: misled about the result of what they do."
+        },
         "task_io_device": {
           "value": [
             "mouse",
             "computer_screen"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1098,7 +1080,7 @@
               "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
             }
           ],
-          "reasoning": "The response device is a trackball, for which mouse is the nearest value, and the display is a back-projection screen seen in a mirror, for which computer_screen is the nearest value. See not_in_vocabulary."
+          "reasoning": "The response device is a trackball, which mouse covers. The display is a back-projection screen seen in a mirror, which computer_screen covers."
         },
         "trial_structure": {
           "value": [
@@ -1474,65 +1456,7 @@
         "fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min",
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "game_goal",
-          "description": "The player tries to win the game for its own sake (here finding the target face or the exit); the win is the only outcome and nothing outside the game is won. Same proposal as in cavanagh_2016_identification_canonical_neural.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
-              "quote": "To investigate effects of reward on neural reactivation, we manipulated the games so that, at the very end of the session, each participant randomly won either the face or the maze game."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "motivator earned_by",
-          "proposed": "rigged_performance",
-          "description": "The outcome appears to the player to be earned by performance but is arranged by the experimenter; here a game is made unsolvable once the other game is won, and the player is not told.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
-              "quote": "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "trackball",
-          "description": "A trackball used to move a pointer or to steer through a virtual scene; not a mouse, not a joystick.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MRI data acquisition",
-              "quote": "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "projection_screen",
-          "description": "A back-projection screen in the scanner bore, seen through a mirror on the head coil; computer_screen is the nearest value. Same proposal as in keles_2024 and wakeman_2015.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MRI data acquisition",
-              "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "The authors say the game recruits spatial navigation networks (PPA, hippocampus); the vocabulary has no navigation process, so spatial memory is taken from the catalog task. Not stated: any path or time measure during the game, and the instructions' wording. The size of the maze is described only as relatively large for the time allowed."
     },
     {
@@ -1669,7 +1593,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1767,6 +1691,13 @@
             }
           ],
           "reasoning": "The items are faces; the job is about their places, not the people."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -2092,7 +2023,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -2193,6 +2124,13 @@
           "value": [],
           "basis": "inferred",
           "fit": "exact",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
           "evidence": [],
           "reasoning": ""
         },

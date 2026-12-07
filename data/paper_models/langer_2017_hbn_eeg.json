@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
     "doi": "10.1038/sdata.2017.40",
@@ -203,7 +203,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -294,6 +294,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -613,7 +620,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -703,6 +710,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1104,7 +1118,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1174,7 +1188,7 @@
         },
         "stimulus_type": {
           "value": [
-            "film_clips"
+            "video"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -1205,6 +1219,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1587,7 +1608,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1695,6 +1716,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2266,7 +2294,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -2356,6 +2384,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2892,7 +2927,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructed_emphasis"
           ],
@@ -2982,6 +3017,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3341,21 +3383,7 @@
         "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting",
-          "proposed": "time_limit",
-          "description": "A limit on the whole game, with the score taken as items done within it. block_duration is used here and is honestly the length of the block, but it does not say that the block ends the player's work and sets the score.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #6, Stimuli & Experimental Design",
-              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "The processing-speed construct (Table 1) has no process id; the nearest are listed. The proportion of target-present rows was not stated; in the WISC-IV form about half are. The dataset sidecar defines a page as 15 items of 7 symbols each, which agrees with the paper."
     }
   ]

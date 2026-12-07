@@ -10,7 +10,7 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 
 **Datasets:** NEMAR [on004554](https://nemar.org/dataexplorer/detail?dataset_id=on004554); OpenNeuro [ds004554](https://openneuro.org/datasets/ds004554)
 
-**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.3)
+**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.5)
 
 **Sources:**
 
@@ -60,7 +60,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Only one job, naming, is described for all 270 trials. |
 | Rule: *How do the stimuli arrive?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Section 3.3, Optical flow patterns in EEG data: "The EEG data for all 16 subjects and 270 trials are included in the analyses." |
 | Rule: *How often is there a target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-rate-every-trial">every trial</a> (default) | every trial | inferred | Every trial shows a picture to be named. |
-| Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | assumed | The paper says nothing about payment, reward, feedback or an instruction to favour speed or accuracy. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper says nothing about payment, reward, feedback or an instruction to favour speed or accuracy. |
 | Phases | none | none | inferred | No learning, transfer or calibration phase is described; the three intervals of a trial (baseline, after the picture, naming) are parts of each trial, not phases of the game. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Appendix A.1, Data collection: "Pictures were shown on a screen."<br>The form of the naming prompt is not described, so it adds no modality. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a> | pictures | stated | Appendix A.1, Data collection: "Pictures for the task were taken from the Snodgrass &amp; Vanderwart black-and-white line drawing corpus [38]." |

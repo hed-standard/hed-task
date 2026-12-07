@@ -25,7 +25,7 @@ parts. A variant states only what it changes.
   - *Where does the rule come from?* <a href="vocabulary.html#rule-respond-to-rule-rule-source-learned-from-feedback">learned from feedback</a>
   - *Does the rule change during play?* <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -91,7 +91,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Berg Card Sorting Test
 
     `hedvar_wisconsin_card_sorting__berg_card_sorting`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - -
   - A named simplified precursor with fewer cards and clearly separated sorting features, available as a computerized form.
 * - Intra-/Extra-Dimensional Set Shifting (IED)

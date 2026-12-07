@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -149,7 +149,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -240,6 +240,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -680,26 +687,7 @@
         "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)",
         "Audio (microphone, 48 kHz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting number_of_distinct_items",
-          "proposed": "number_of_distinct_items",
-          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
-            }
-          ],
-          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence."
     },
     {
@@ -736,7 +724,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -827,6 +815,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1245,26 +1240,7 @@
       "recording": [
         "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting number_of_distinct_items",
-          "proposed": "number_of_distinct_items",
-          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
-            }
-          ],
-          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make a movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
     },
     {
@@ -1310,7 +1286,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1401,6 +1377,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1824,26 +1807,7 @@
       "recording": [
         "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting number_of_distinct_items",
-          "proposed": "number_of_distinct_items",
-          "description": "How many different items (words, sentences, pictures) make up the stimulus set, as against how many trials or repetitions there are. Here 20 words and 100 sentences, each the class a decoder must reproduce.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "A set of 20 words was selected to cover a diverse range of phonetic features, covering all four tones in Mandarin Chinese."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Additionally, 100 sentences were chosen from the WenetSpeech corpus"
-            }
-          ],
-          "reasoning": "set_size is the number of items in one display or memory set, and list_length the length of a studied list; neither is the size of the stimulus vocabulary."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the order of the speech modes and of the rounds, and how the absence of movement was checked. The Background says imagined speech can be imagining hearing or imagining reading and that the dataset focuses on 'the latter, also known as speech motor imagery'; read literally that is imagined reading, but the instruction (imagine saying, imagine completing the speaking movement) makes it imagined speaking, which is what is coded. The process list has no motor or speech imagery process. The dataset README names the task imagined and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
     }
   ]

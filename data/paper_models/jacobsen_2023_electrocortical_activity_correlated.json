@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -210,7 +210,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -276,7 +276,7 @@
         "stimulus_modality": {
           "value": [
             "tactile",
-            "somatic"
+            "proprioceptive"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -292,12 +292,14 @@
               "quote": "sensorimotor and posterior parietal regions are realigning proprioception of each stride and indirectly updating the feed-forward motor plan."
             }
           ],
-          "reasoning": "The change of the belts reaches the participant through the soles of the feet (touch) and through the sense of leg position and movement (proprioception, signals from inside the body, which somatic covers). Sound was reduced with earplugs and the participant looked straight ahead rather than at the belts, so auditory and visual are not given. The loss of balance after the change is caused by the participant's own walking, not by tilting or moving the participant, so vestibular is not given."
+          "reasoning": "The change of the belts reaches the participant through the soles of the feet (touch) and through the sense of leg position and movement (proprioceptive). Sound was reduced with earplugs and the participant looked straight ahead rather than at the belts, so auditory and visual are not given. The loss of balance after the change is caused by the participant's own walking, not by tilting or moving the participant, so vestibular is not given."
         },
         "stimulus_type": {
-          "value": [],
+          "value": [
+            "imposed_movement"
+          ],
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -305,7 +307,7 @@
               "quote": "On a split-belt treadmill, there are two belts that can move at different speeds so that one foot moves faster than the other."
             }
           ],
-          "reasoning": "The only thing presented is the moving surface under the feet: two treadmill belts whose speeds change. No value of the facet (tactile values such as vibration, pressure or texture included) describes a moving support surface, so none is given and the gap is named under not_in_vocabulary."
+          "reasoning": "The only thing presented is the moving surface under the feet: two treadmill belts whose speeds change, which is movement imposed on the participant through the surface that supports them: imposed_movement."
         },
         "emotional_aspect": {
           "value": [],
@@ -321,12 +323,20 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "motion_capture"
+            "motion_capture",
+            "stationary_movement_device"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -339,7 +349,7 @@
               "quote": "The treadmill was instrumented with force transducers under each belt to capture foot contact events for each limb"
             }
           ],
-          "reasoning": "Leg movement was recorded with motion capture, which is in the vocabulary. The split-belt treadmill, with force plates under each belt, is both what presents the change and what records the steps, and it has no value; it is named under not_in_vocabulary."
+          "reasoning": "Leg movement was recorded with motion capture. The split-belt treadmill, with force plates under each belt, is both what presents the change and what records the steps; stationary_movement_device covers it."
         },
         "trial_structure": {
           "value": [
@@ -503,7 +513,7 @@
           "reasoning": ""
         },
         {
-          "setting": "belt_acceleration",
+          "setting": "disturbance_size",
           "value": "0.2 (the split reached within 1.5 s)",
           "unit": "m/s2",
           "basis": "stated",
@@ -755,45 +765,6 @@
               "source": "paper",
               "where": "Methods, Experiment design",
               "quote": "Adaptation was followed by an abrupt change back to normal tied-belt walking, referred to as post-adaptation, for 10 min, which is long enough to ensure a complete wash-out of after-effects"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "moving_surface",
-          "description": "A surface the participant stands or walks on that moves under them, such as treadmill belts or a moving platform, whose speed or position is what changes.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "On a split-belt treadmill, there are two belts that can move at different speeds so that one foot moves faster than the other."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "treadmill",
-          "description": "A treadmill, with one belt or a belt under each foot (split-belt), possibly with force plates under the belts; it both presents the walking condition and records the steps.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioural data",
-              "quote": "The treadmill was instrumented with force transducers under each belt to capture foot contact events for each limb"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting belt_acceleration",
-          "proposed": "perturbation_onset_rate",
-          "description": "How fast a change is applied in a Keep control game, here the acceleration of the treadmill belts when their speeds change.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment design",
-              "quote": "Next, the belt speeds were abruptly split to a 2:1 ratio within 1.5 s (vright = 1.2 m/s, vleft = 0.6 m/s, a = 0.2 m/s2) for a 15 min period referred to as adaptation."
             }
           ],
           "reasoning": ""

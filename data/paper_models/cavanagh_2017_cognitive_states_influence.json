@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., & Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.",
     "doi": "10.1016/j.cortex.2017.02.021",
@@ -432,12 +432,12 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "unearned_outcome"
+            "outcome"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -470,7 +470,7 @@
               "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
             }
           ],
-          "reasoning": "After a correct response the participant gets a +1 or a 0 set by which stimulus appeared (and, for B and C, by congruency), not by a choice and not by how fast or how well the participant responded; errors and misses only repeat the trial, and the schedule is delivered exactly. unearned_outcome is the nearest value, but it is not exact, because the outcome only follows a correct response and the participant is told to learn from it. See not_in_vocabulary."
+          "reasoning": "After a correct response the participant gets a +1 or a 0 set by which stimulus appeared (and, for B and C, by congruency), not by a choice and not by how fast or how well the participant responded; errors and misses only repeat the trial, and the schedule is delivered exactly. Points are gained or not, so there is an outcome; how it comes about is said by the answer to earned_by."
         },
         "sign": {
           "value": "gain",
@@ -493,7 +493,7 @@
         "earned_by": {
           "value": "nothing",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -506,7 +506,7 @@
               "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
             }
           ],
-          "reasoning": "The outcome follows from the stimulus schedule; the nearest value is nothing, but a correct response is needed before it appears. See not_in_vocabulary."
+          "reasoning": "The outcome follows from which stimulus appeared (and, for B and C, from congruency), and the schedule is delivered exactly whatever the participant does; errors and misses only repeat the trial. A correct response comes before the outcome is shown, which the definition of nothing allows."
         },
         "what": {
           "value": [
@@ -612,6 +612,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1291,49 +1298,7 @@
         "UPDRS motor examination, videotaped in each patient visit",
         "EEG and a hand accelerometer, according to the dataset README (not reported in this paper)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "outcome_by_stimulus_schedule",
-          "description": "A reward or no reward is delivered after each correct rule response by a fixed schedule attached to the stimulus (and here to congruency), and the participant is asked to learn the values; it is neither chosen nor earned by speed or accuracy, but it is not delivered whatever the player does either.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "Following an accurate response, participants could gain points"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "Although these points were not relevant for learning the Simon rule contingencies (which again were instructed), participants were informed that some stimuli would be more often rewarding than others and that they should learn which ones were better so they could identify them after the training block (Fig. 1b)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "participants always experienced the exact reinforcement schedule regardless of errors or delays."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "motivator earned_by",
-          "proposed": "stimulus_schedule",
-          "description": "The outcome is set by which stimulus appeared (and the congruency of the trial), given a correct response.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made faster and easier for the patients (more discriminating probabilities, fewer blocks). Dataset on003509 holds this task (its README: Simon conflict task with cost of conflict reinforcement manipulation). Not stated in the paper: whether the test phase gave feedback (Fig. 1c and the methods do not mention any; assumed none); the stimulus duration and screen positions; how the four stimuli and congruency were ordered within a block; what the practice consisted of; the order of the two tasks within a visit. The test has 48 trials with each pair 4 times; four stimuli make 6 unordered pairs (24 trials), so the 48 presumably counts each pair in both left-right orders (12 ordered pairs); the paper does not say. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files give 28 patients and 28 controls, 17 men and 11 women in each group, mean ages 69.75 and 69.21, and 14 patients ON first and 14 OFF first, all matching the paper. The READMEs add EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read."
     },
     {
@@ -1441,9 +1406,9 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "reward_goal"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1607,6 +1572,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.",
     "doi": "10.1016/j.neuroimage.2005.04.014",
@@ -199,7 +199,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -263,10 +263,11 @@
         },
         "stimulus_type": {
           "value": [
-            "letters"
+            "letters",
+            "tones"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -277,9 +278,14 @@
               "source": "paper",
               "where": "Methods, Subjects and task",
               "quote": "a confirmatory beep or cautionary buzz"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
             }
           ],
-          "reasoning": "The feedback sound is only called a beep or a buzz; the paper does not say it is a tone, so tones is not given. See not_in_vocabulary."
+          "reasoning": "The items are letters. The feedback sound is a confirmatory beep or a cautionary buzz, simple signal sounds, which tones covers."
         },
         "emotional_aspect": {
           "value": [],
@@ -295,9 +301,16 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "button_box",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "inferred",
@@ -747,19 +760,6 @@
               "source": "paper",
               "where": "Methods, Subjects and task",
               "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "buzz",
-          "description": "A feedback sound the paper calls a beep or a buzz, not described further. `tones` and `noise` are the nearest values; neither is given in stimulus_type.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect."
             }
           ],
           "reasoning": ""

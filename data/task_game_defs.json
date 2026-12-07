@@ -756,7 +756,7 @@
             },
             {
               "value": "vehicle",
-              "definition": "A real or simulated vehicle that the player drives or flies, whether or not the seat moves."
+              "definition": "A real or simulated vehicle that the player drives, flies or operates remotely, whether or not the seat moves."
             },
             {
               "value": "cursor",
@@ -834,25 +834,17 @@
   ],
   "motivators": [
     {
-      "key": "drive",
-      "question": "Why does the player try?",
+      "key": "incentive",
+      "question": "Is there an incentive or motivating factor beyond being asked?",
       "required": true,
       "values": [
         {
           "value": "instructions_only",
-          "definition": "The player tries because they were asked to; nothing is won or lost."
+          "definition": "The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for."
         },
         {
-          "value": "reward_goal",
-          "definition": "Obtaining a reward or avoiding a loss is what the game is about."
-        },
-        {
-          "value": "reward_stake",
-          "definition": "A reward or loss is attached to performing well at a game that is about something else."
-        },
-        {
-          "value": "unearned_outcome",
-          "definition": "Something pleasant or unpleasant is delivered whatever the player does."
+          "value": "outcome",
+          "definition": "Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real."
         },
         {
           "value": "instructed_emphasis",
@@ -881,7 +873,7 @@
     },
     {
       "key": "earned_by",
-      "question": "What earns the outcome?",
+      "question": "What earns the outcome, as the task is presented to the player?",
       "required": false,
       "values": [
         {
@@ -890,7 +882,7 @@
         },
         {
           "value": "performance",
-          "definition": "How fast or how accurately the player responds."
+          "definition": "How fast, how accurately or how well the player performs."
         },
         {
           "value": "joint_moves",
@@ -898,7 +890,7 @@
         },
         {
           "value": "nothing",
-          "definition": "Nothing the player does; the outcome is delivered regardless."
+          "definition": "Nothing the player does: the outcome is set by a schedule or by which stimulus appears. A response may be needed before it is shown."
         }
       ]
     },
@@ -913,7 +905,7 @@
         },
         {
           "value": "points",
-          "definition": "Points with no stated money value."
+          "definition": "A tally the game keeps, with no stated value outside it: points, credits, lives, health, ammunition."
         },
         {
           "value": "food",
@@ -1076,7 +1068,7 @@
     },
     {
       "setting": "presentation_rate",
-      "definition": "Items per second in a stream."
+      "definition": "Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up."
     },
     {
       "setting": "proportion_congruent",
@@ -1124,7 +1116,59 @@
     },
     {
       "setting": "disturbance_size",
-      "definition": "How large a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds."
+      "definition": "How large or how sudden a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds, the acceleration with which a change comes on."
+    },
+    {
+      "setting": "display_update_interval",
+      "definition": "How often a display driven by the participant's recorded signal is updated."
+    },
+    {
+      "setting": "stimulus_frequency",
+      "definition": "The frequency of a periodic stimulus: a flicker, a train of pulses, a vibration."
+    },
+    {
+      "setting": "movement_rate",
+      "definition": "The rate of a repeated movement the participant makes, instructed or paced by a signal: taps, clenches, steps."
+    },
+    {
+      "setting": "lag",
+      "definition": "How many items or trials lie between two related events: an item and its repeat, an item and the one it is compared with (the n of n-back), two changes of the option set."
+    },
+    {
+      "setting": "problem_size",
+      "definition": "How large the problem is: the digits of the operands, the step of a serial subtraction, the minimum number of moves of a puzzle."
+    },
+    {
+      "setting": "performance_criterion",
+      "definition": "A level of performance the design acts on: learning runs until it is reached, a rule shifts after it, a participant is kept only above it."
+    },
+    {
+      "setting": "number_of_changes",
+      "definition": "How many times something changes during a run: reversals of a contingency, rule shifts, new options brought in."
+    },
+    {
+      "setting": "number_of_distinct_items",
+      "definition": "How many different items the stimuli are drawn from, as against how many trials or repetitions there are."
+    },
+    {
+      "setting": "effort_level",
+      "definition": "How much physical effort the task demands: a force to produce, a slope to walk, the share of the movement a machine does."
+    },
+    {
+      "setting": "stimulation_site",
+      "definition": "Where on the body or the head a stimulus is applied: a finger, a hand, a site on the scalp."
+    },
+    {
+      "setting": "stimulus_speed",
+      "definition": "Speed of a moving stimulus or target."
+    },
+    {
+      "setting": "target_size",
+      "definition": "The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep."
+    },
+    {
+      "setting": "information_completeness",
+      "definition": "How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot)."
     }
   ]
 }

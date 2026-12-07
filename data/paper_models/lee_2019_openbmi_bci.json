@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
     "doi": "10.1093/gigascience/giz002",
@@ -137,7 +137,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -235,6 +235,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -845,7 +852,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -963,6 +970,13 @@
             }
           ],
           "reasoning": "A familiar face is shown in each flash. It serves to strengthen the ERP, not as something to judge, but it does depict a person."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -1710,7 +1724,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1786,9 +1800,11 @@
           "reasoning": ""
         },
         "stimulus_type": {
-          "value": [],
-          "basis": "inferred",
-          "fit": "none",
+          "value": [
+            "flickering_pattern"
+          ],
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1801,7 +1817,7 @@
               "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
             }
           ],
-          "reasoning": "The stimuli are patches flickering at a set frequency. Their form is shown only in Fig. 2C, which was not available in the extracted text; flashing_checkerboard is one kind of flickering stimulus but the paper does not say the patches are checkerboards. See not_in_vocabulary."
+          "reasoning": "The stimuli are four targets that flicker at set frequencies. Their form is shown only in Fig. 2C, which was not available in the extracted text; flickering_pattern does not depend on it."
         },
         "emotional_aspect": {
           "value": [],
@@ -1811,6 +1827,13 @@
           "reasoning": ""
         },
         "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1943,7 +1966,7 @@
           "reasoning": ""
         },
         {
-          "setting": "flicker_frequency",
+          "setting": "stimulus_frequency",
           "value": "5.45 (down), 6.67 (right), 8.57 (left), 12 (up)",
           "unit": "Hz",
           "basis": "stated",
@@ -2272,34 +2295,7 @@
         "EEG (62 channels)",
         "EMG (4 channels, both forearms)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet stimulus_type",
-          "proposed": "flickering_patch",
-          "description": "A patch or shape whose luminance or color alternates at a set frequency to drive a steady-state evoked response; flashing_checkerboard is one kind.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
-            }
-          ],
-          "reasoning": "The paper names the stimuli only by their flicker frequencies."
-        },
-        {
-          "part": "setting flicker_frequency",
-          "proposed": "flicker_frequency",
-          "description": "The rate at which a stimulus flickers, in Hz; presentation_rate counts items in a stream, not the cycles of one stimulus.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
-            }
-          ],
-          "reasoning": "Each target is defined by its flicker frequency."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Whether all four patches flicker on every trial or only the highlighted one is not stated in the text; Fig. 2C, not available in the extracted text, may show it. The form, size, color and eccentricity of the patches are not given, nor how long the highlight precedes or overlaps the flicker. The paper says CCA needs no calibration, so how the online decoder was set up is not stated; the reported accuracies use all data. Gaze was not tracked. The paper mentions no payment. The SSVEP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
     }
   ]

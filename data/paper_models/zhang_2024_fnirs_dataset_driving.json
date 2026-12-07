@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang, Y., & Wang, H. (2024). An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios. Scientific Data, 11, 546.",
     "doi": "10.1038/s41597-024-03353-6",
@@ -238,7 +238,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -313,10 +313,10 @@
         },
         "stimulus_type": {
           "value": [
-            "film_clips"
+            "scenes"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -329,7 +329,7 @@
               "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
             }
           ],
-          "reasoning": "What is watched is a computer-rendered drive of about 13 minutes played on a monitor. film_clips (short videos) is taken as the nearest value because it fits the moving format, though not the length; scenes (photographs or renderings of a place) fits the content, a rendered road, and is also defensible, but says nothing of the motion. The sounds are called only stimulating sounds, so no auditory stimulus type is given. See not_in_vocabulary."
+          "reasoning": "What is watched is a computer-rendered drive of about 13 minutes played on a monitor: a rendering of a place, scenes. That it is a computer-generated world that moves is said by virtual_world under experimental_environment, as in the other driving models. The sounds are called only stimulating sounds, so no auditory stimulus type is given."
         },
         "emotional_aspect": {
           "value": [],
@@ -345,9 +345,16 @@
           "evidence": [],
           "reasoning": "Pedestrians and other vehicles are traffic, not people judged as people."
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "keyboard",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "stated",
@@ -762,19 +769,6 @@
         "Participant's status, with timestamps"
       ],
       "not_in_vocabulary": [
-        {
-          "part": "facet stimulus_type",
-          "proposed": "rendered_moving_scene",
-          "description": "A computer-rendered scene that moves continuously for minutes, such as the view from a simulated vehicle or a game, played to the participant. film_clips names short videos, and scenes names photographs or renderings of a place without saying that they move.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment",
-              "quote": "focus on watching a different virtual test drive (VTD) segment"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "part": "rule target_rate",
           "proposed": "event_rate",

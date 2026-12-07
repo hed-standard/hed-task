@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., & Becerra, L. (2015). Specificity of hemodynamic brain responses to painful stimuli: a functional near-infrared spectroscopy study. Scientific Reports, 5, 9469.",
     "doi": "10.1038/srep09469",
@@ -183,9 +183,9 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
-            "unearned_outcome"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -296,10 +296,19 @@
           "evidence": [],
           "reasoning": ""
         },
-        "task_io_device": {
+        "deception": {
           "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -307,7 +316,7 @@
               "quote": "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD)."
             }
           ],
-          "reasoning": "The task is delivered by an electrical stimulator with electrodes on the thumb, and no response is collected. No device value names a stimulator for the skin; brain_stimulator is for direct brain stimulation. See not_in_vocabulary."
+          "reasoning": "The task is delivered by an electrical stimulator with electrodes on the thumb, a stimulator, and no response is collected."
         },
         "trial_structure": {
           "value": [
@@ -412,7 +421,7 @@
           "reasoning": "The currents themselves are not reported."
         },
         {
-          "setting": "pulse_frequency",
+          "setting": "stimulus_frequency",
           "value": "5",
           "unit": "Hz",
           "basis": "stated",
@@ -423,7 +432,7 @@
               "quote": "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer"
             }
           ],
-          "reasoning": "Not a setting of the vocabulary; see not_in_vocabulary."
+          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -626,34 +635,7 @@
       "recording": [
         "fNIRS (TechEn CW6, 690 and 830 nm; 11 sources, 16 long-separation detectors at about 3 cm and 11 short-separation detectors at about 8 mm, over somatosensory, motor and frontal cortex)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet task_io_device",
-          "proposed": "peripheral_stimulator",
-          "description": "A device that applies a stimulus to the body surface - electrodes of an electrical stimulator, a thermode, a vibrator. brain_stimulator is for stimulation of the brain itself.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting pulse_frequency",
-          "proposed": "pulse_frequency",
-          "description": "The repetition rate of pulses within one stimulus, such as an electrical train or a flicker; presentation_rate is items per second in a stream.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer"
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: what participants were told to do or attend to during the run, whether they rated the stimuli afterwards, whether eyes were open, the actual currents, how many runs each participant did (the paper counts 66 trials across the 11 subjects, 6 per subject, which matches one three-minute epoch at 30 s per trial rather than the 24 stimuli of a whole run; the paper does not say which trials these are), and payment. Dataset differences: dataset_description.json line 2 names the dataset Electrical_Thermal_FingerTapping_2015 and .nemar/metadata.json lines 5-6 describe responses to electrical and thermal painful stimuli and to a finger-tapping task (line 6: finger-tapping tasks with thermal and electrical stimulation); the paper describes electrical stimulation only. dataset_description.json line 7 lists Juliette Selb as an author, who is an author of the companion Neurophotonics paper, not of this one. participants.tsv lists 11 participants, as the paper does."
     },
     {
@@ -675,7 +657,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -766,10 +748,19 @@
           "evidence": [],
           "reasoning": ""
         },
-        "task_io_device": {
+        "deception": {
           "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -777,7 +768,7 @@
               "quote": "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)"
             }
           ],
-          "reasoning": "The stimulus comes from an electrical stimulator, for which there is no device value. How the participant gave the rating (aloud, by button) is not stated. See not_in_vocabulary."
+          "reasoning": "The stimulus comes from an electrical stimulator with electrodes on the thumb, a stimulator. How the participant gave the rating (aloud, by button) is not stated."
         },
         "trial_structure": {
           "value": [],
@@ -846,7 +837,7 @@
           "reasoning": ""
         },
         {
-          "setting": "pulse_frequency",
+          "setting": "stimulus_frequency",
           "value": "5",
           "unit": "Hz",
           "basis": "stated",
@@ -857,7 +848,7 @@
               "quote": "left thumb through electrodes with a 5 Hz electrical stimulator"
             }
           ],
-          "reasoning": "Not a setting of the vocabulary; see not_in_vocabulary."
+          "reasoning": ""
         }
       ],
       "material": "5 Hz electrical stimulation of the left thumb through electrodes, rising from 0.7 mA in 0.05 mA steps; pain rated on a 0 to 10 scale.",
@@ -978,19 +969,6 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "peripheral_stimulator",
-          "description": "A device that applies a stimulus to the body surface - electrodes of an electrical stimulator, a thermode, a vibrator. brain_stimulator is for stimulation of the brain itself.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet trial_structure",
           "proposed": "ascending_series",
           "description": "Stimulus intensity is stepped in one direction in fixed steps until the participant reports a set level (method of limits); differs from a staircase, which reverses with the responses.",
@@ -999,19 +977,6 @@
               "source": "paper",
               "where": "Methods, Subjects and Experimental Design",
               "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting pulse_frequency",
-          "proposed": "pulse_frequency",
-          "description": "The repetition rate of pulses within one stimulus, such as an electrical train or a flicker; presentation_rate is items per second in a stream.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "left thumb through electrodes with a 5 Hz electrical stimulator"
             }
           ],
           "reasoning": ""

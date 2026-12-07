@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -132,7 +132,7 @@
       },
       "rules": {},
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -204,7 +204,7 @@
             "abstract_patterns"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -212,7 +212,7 @@
               "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
             }
           ],
-          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square. abstract_patterns (complex geometric patterns with no meaning) is the nearest value; the images are simple gratings, not complex patterns, and shapes (simple outlines) describes only one of the four dimensions."
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
         },
         "emotional_aspect": {
           "value": [],
@@ -240,6 +240,13 @@
             }
           ],
           "reasoning": "A real partner takes part: the two talk, move the same images and must both approve the result."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -517,19 +524,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "gratings",
-          "description": "Fields of regular lines (straight or wavy, of a given thickness and contrast) inside an outline, varied along a few feature dimensions. abstract_patterns, the nearest value, is defined as complex patterns.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3, Stimuli and experiment procedure",
-              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed."
@@ -686,7 +680,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -769,7 +763,7 @@
             "abstract_patterns"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -777,7 +771,7 @@
               "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
             }
           ],
-          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square. abstract_patterns (complex geometric patterns with no meaning) is the nearest value; the images are simple gratings, not complex patterns, and shapes (simple outlines) describes only one of the four dimensions."
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
         },
         "emotional_aspect": {
           "value": [],
@@ -811,9 +805,16 @@
           ],
           "reasoning": "The partner is in the room, does the same trials at the same time, shares the feedback, and talks with the participant in the breaks."
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
-            "keyboard",
+            "keys_or_buttons",
             "computer_screen"
           ],
           "basis": "stated",
@@ -1311,19 +1312,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "gratings",
-          "description": "Fields of regular lines (straight or wavy, of a given thickness and contrast) inside an outline, varied along a few feature dimensions. abstract_patterns, the nearest value, is defined as complex patterns.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3, Stimuli and experiment procedure",
-              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed."
@@ -1485,7 +1473,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1557,7 +1545,7 @@
             "abstract_patterns"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1565,7 +1553,7 @@
               "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
             }
           ],
-          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square. abstract_patterns (complex geometric patterns with no meaning) is the nearest value; the images are simple gratings, not complex patterns, and shapes (simple outlines) describes only one of the four dimensions."
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
         },
         "emotional_aspect": {
           "value": [],
@@ -1593,6 +1581,13 @@
             }
           ],
           "reasoning": "The partner sits back to back in the same room and sees the same stream, but the paper describes no interaction during this task. social_interaction (a partner takes part) is the nearest value for a partner who is present and doing the same task without interacting; see not_in_vocabulary."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "task_io_device": {
           "value": [
@@ -1997,19 +1992,6 @@
               "source": "paper",
               "where": "Methods 4.3, Stimuli and experiment procedure",
               "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "gratings",
-          "description": "Fields of regular lines (straight or wavy, of a given thickness and contrast) inside an outline, varied along a few feature dimensions. abstract_patterns, the nearest value, is defined as complex patterns.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3, Stimuli and experiment procedure",
-              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
             }
           ],
           "reasoning": ""

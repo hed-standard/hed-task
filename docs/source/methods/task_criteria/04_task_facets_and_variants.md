@@ -52,7 +52,7 @@ language.
 Three variants of the Stroop task, as the record states them:
 
 - **Manual (Button-Press) Stroop** changes the task I/O device to a computer screen and
-  a keyboard: "The ink color is reported by key press, one key per color, instead of
+  keys: "The ink color is reported by key press, one key per color, instead of
   aloud."
 - **Counting Stroop** changes one rule, so that the rule asks the participant to count:
   "A number word is printed one to four times and the participant reports how many

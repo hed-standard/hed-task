@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
     "doi": "10.7554/eLife.70270",
@@ -233,7 +233,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -344,13 +344,20 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
             "headphones",
-            "button_box"
+            "keys_or_buttons"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -363,7 +370,7 @@
               "quote": "Participants responded using two USB response buttons held in the hands"
             }
           ],
-          "reasoning": "Two hand-held buttons are not a box; button_box is the nearest value."
+          "reasoning": "Two buttons held in the hands, which keys_or_buttons covers."
         },
         "trial_structure": {
           "value": [
@@ -844,21 +851,7 @@
         "Subgaleal strip electrodes over sensorimotor cortex (4 to 8 contacts)",
         "Tucker-Davis Technologies system"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet task_io_device",
-          "proposed": "handheld_buttons",
-          "description": "One button held in each hand, rather than a box on a table. button_box is the nearest value and was used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral paradigm",
-              "quote": "Participants responded using two USB response buttons held in the hands"
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in what was read: any reward or payment; what the between-block feedback was and how often it was given ('if necessary'); the stop tone's duration and loudness; whether trial order beyond the random go side was constrained. The population facet records patients, but the paper does not say the task was adapted for them beyond being short. Diagnosis and medication state have no place in the facets and are kept in participants. The dataset events files carry only TDT epoc stores; trial-level behavior is in the Dryad sourcedata, which was not read."
     },
     {
@@ -968,7 +961,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -1052,15 +1045,22 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
             "headphones",
-            "button_box"
+            "keys_or_buttons"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": "Identical to the main task: in-ear headphones and two buttons held in the hands; button_box is the nearest value."
+          "reasoning": "Identical to the main task: in-ear headphones and two buttons held in the hands."
         },
         "trial_structure": {
           "value": [
@@ -1312,21 +1312,7 @@
         "Subgaleal strip electrodes over sensorimotor cortex (DBS leads not yet implanted)",
         "Tucker-Davis Technologies system"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet task_io_device",
-          "proposed": "handheld_buttons",
-          "description": "One button held in each hand; button_box is the nearest value and was used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral paradigm",
-              "quote": "Participants responded using two USB response buttons held in the hands"
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Most of this entry is inferred from 'identical to the main stop-signal task but did not contain stop signals'; the localizer's own instructions, timing, deadline and feedback are not described. Its purpose is technical (checking electrode placement), which no field records. The catalog has no choice reaction time task to match; a catalog entry for a two-choice reaction time task would make this a standard form."
     }
   ]

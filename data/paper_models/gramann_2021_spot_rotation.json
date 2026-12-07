@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3",
+  "template_version": "0.5",
   "paper": {
     "citation": "Gramann, K., Hohlefeld, F. U., Gehrke, L., & Klug, M. (2021). Human cortical dynamics during full-body heading changes. Scientific Reports, 11, 18186.",
     "doi": "10.1038/s41598-021-97749-8",
@@ -259,7 +259,7 @@
         }
       },
       "motivators": {
-        "drive": {
+        "incentive": {
           "value": [
             "instructions_only"
           ],
@@ -314,10 +314,11 @@
         "stimulus_modality": {
           "value": [
             "visual",
-            "vestibular"
+            "vestibular",
+            "proprioceptive"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -330,14 +331,14 @@
               "quote": "They followed the sphere by tilting the joystick and were thus only able to use visual flow information"
             }
           ],
-          "reasoning": "Both conditions are visual; vestibular in physR only. The body motion is self-produced, not delivered, and proprioception has no value. See not_in_vocabulary."
+          "reasoning": "Both conditions are visual. In the physical-rotation condition the participant turns their own body, and the design makes the vestibular and proprioceptive input from that turn the information to be used, so both are given though the motion is self-produced. In the joystick condition only the visual flow is available."
         },
         "stimulus_type": {
           "value": [
             "shapes"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -345,7 +346,7 @@
               "quote": "an infinite floor granulated in green and black"
             }
           ],
-          "reasoning": "A red pole and a red (then blue) sphere over the floor. These are rendered 3D objects in a virtual world, not outlines; `shapes` is the nearest value. See not_in_vocabulary."
+          "reasoning": "A red pole and a red (then blue) sphere over the floor: simple geometric forms, rendered in a virtual world, which shapes covers. That the world is rendered is said by experimental_environment."
         },
         "emotional_aspect": {
           "value": [],
@@ -361,11 +362,18 @@
           "evidence": [],
           "reasoning": ""
         },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "task_io_device": {
           "value": [
             "joystick",
             "computer_screen",
-            "head_mounted_display",
+            "immersive_display",
             "motion_capture"
           ],
           "basis": "stated",
@@ -518,7 +526,7 @@
           "reasoning": ""
         },
         {
-          "setting": "target_velocity",
+          "setting": "stimulus_speed",
           "value": "slow or fast",
           "unit": "velocity profile of the sphere",
           "basis": "stated",
@@ -840,48 +848,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_modality",
-          "proposed": "proprioceptive",
-          "description": "Information from the player's own movement through muscles and joints. Self-produced, so not a delivered stimulus; `vestibular` covers only the balance part.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design and task",
-              "quote": "motor and kinesthetic information (i.e., vestibular input and proprioception)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "virtual_objects",
-          "description": "Rendered 3D objects in a virtual world (a pole, a sphere, a textured floor), not 2D outlines.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design and task",
-              "quote": "an infinite floor granulated in green and black"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting target_velocity",
-          "proposed": "target_velocity",
-          "description": "The speed or velocity profile of a moving target.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design and task",
-              "quote": "this movement was either slow or fast (randomized), depending on two different velocity profiles"
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "notes": "The two conditions are one task with different senses and devices. physR: visual and vestibular (plus proprioception), head-mounted display, whole-body turning, task halts and a yellow sphere guides the participant back if they leave the centre. joyR: visual only, joystick and a 40-inch TV monitor at 1.5 m, standing and told to move as little as possible. The facet lists hold the union; vestibular and head_mounted_display belong to physR, joystick and computer_screen to joyR; motion capture is worn in both. The game type is a judgment: the task fits study_then_test's boundary (a heading kept and tested seconds later), but four rule answers are nearest values (studied_material, test_form, interval_filler, and study_job only loosely), so a dedicated spatial-updating or path-integration game type may be the better fix. The authors frame the task as heading computation and translating between reference frames ('computing heading direction and translating between distinct spatial reference frames', Abstract); the process list has no heading, spatial updating or path integration process. Not stated in the paper: feedback on accuracy, the wording of the instructions, any emphasis on speed or accuracy, the device used for the button press, the duration of each turn, the session length. The sphere moving clockwise or anticlockwise is stated in the Methods ('The sphere moved either clockwise or anticlockwise around the participant'), and direction is a factor of the heading-error ANOVA."
+      "notes": "The two conditions are one task with different senses and devices. physR: visual and vestibular (plus proprioception), head-mounted display, whole-body turning, task halts and a yellow sphere guides the participant back if they leave the centre. joyR: visual only, joystick and a 40-inch TV monitor at 1.5 m, standing and told to move as little as possible. The facet lists hold the union; vestibular and immersive_display belong to physR, joystick and computer_screen to joyR; motion capture is worn in both. The game type is a judgment: the task fits study_then_test's boundary (a heading kept and tested seconds later), but four rule answers are nearest values (studied_material, test_form, interval_filler, and study_job only loosely), so a dedicated spatial-updating or path-integration game type may be the better fix. The authors frame the task as heading computation and translating between reference frames ('computing heading direction and translating between distinct spatial reference frames', Abstract); the process list has no heading, spatial updating or path integration process. Not stated in the paper: feedback on accuracy, the wording of the instructions, any emphasis on speed or accuracy, the device used for the button press, the duration of each turn, the session length. The sphere moving clockwise or anticlockwise is stated in the Methods ('The sphere moved either clockwise or anticlockwise around the participant'), and direction is a factor of the heading-error ANOVA."
     }
   ]
 }
