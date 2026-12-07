@@ -288,7 +288,7 @@
             "instructions_only"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -301,7 +301,7 @@
               "quote": "Participants received 10 euros per hour"
             }
           ],
-          "reasoning": "Nothing is won or lost: payment is per hour of taking part, which is not a motivator. But the participant is asked to work toward a visible outcome, a saturated and lasting blue square, which is more than doing as instructed; the same gap was named for other neurofeedback and BCI models. See not_in_vocabulary."
+          "reasoning": "Nothing is won or lost: payment is per hour of taking part, which is not a motivator. The participant is asked to work toward a visible outcome, a saturated and lasting blue square, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -486,6 +486,13 @@
           "reasoning": ""
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -872,19 +879,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (here a saturated, lasting blue square) that carries no reward; more than instructions_only, not reward_goal. The same name was proposed in other neurofeedback and BCI models.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
-              "quote": "further informed to use whichever strategy would favor a highly saturated and prolonged blue-coloration of the square (reflecting an increase of FMθ from baseline)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet trial_structure",
           "proposed": "adaptive_feedback_range",
           "description": "The mapping from the recorded signal to the feedback display is rescaled continually to the participant's recent range, so doing better makes full feedback harder to reach. adaptive_trials says difficulty follows performance but speaks of trials and staircases.",
@@ -1212,6 +1206,13 @@
           "reasoning": "No feedback is mentioned."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1785,7 +1786,7 @@
         },
         "stimulus_type": {
           "value": [
-            "digits"
+            "numbers"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -1856,6 +1857,13 @@
           "reasoning": "No feedback is mentioned."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2267,9 +2275,9 @@
           "reasoning": ""
         },
         "rule_stability": {
-          "value": "fixed",
+          "value": "changes_by_block",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -2277,7 +2285,7 @@
               "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
             }
           ],
-          "reasoning": "The rule is fixed within each block of 50 trials and changes between blocks (large letters in blocks 1 and 3, small letters in blocks 2 and 4), announced by instructions at the start of each block. The catalog Navon Task codes this blocked design as fixed, which is kept; switches_on_cue suggests a cue on each trial, which is the mixed-cued variant. See not_in_vocabulary."
+          "reasoning": "The rule is the same within each block of 50 trials and changes between blocks (large letters in blocks 1 and 3, small letters in blocks 2 and 4), announced by instructions at the start of each block. Which level is judged is a change of the rule, not of the target."
         },
         "stream": {
           "value": "discrete_trials",
@@ -2424,7 +2432,7 @@
             "blocked_trials"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -2442,7 +2450,7 @@
               "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
             }
           ],
-          "reasoning": "Each level is run in its own blocks (blocked_trials, exact). Each figure stays until the participant responds and the next follows 1 s later, so the participant's responses set the pace, but the participant does not choose when to start a trial; self_paced_trials is the nearest value and fixed_time_trials does not apply. See not_in_vocabulary."
+          "reasoning": "Each level is run in its own blocks (blocked_trials). Each figure stays until the participant responds, with no time limit, and the next follows 1 s later, so the run waits for the participant (self_paced_trials)."
         },
         "feedback": {
           "value": [],
@@ -2452,6 +2460,13 @@
           "reasoning": "No feedback is mentioned."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2756,39 +2771,7 @@
       "recording": [
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule rule_stability",
-          "proposed": "changes_by_block",
-          "description": "The rule keeps its form, but what counts as the answer is set by an instruction at the start of each block and changes between blocks. `fixed` is not quite true and `switches_on_cue` suggests a cue on each trial. Proposed under the same name in another model.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "In sessions 1 and 3, participants were instructed to focus on large letters and in sessions 2 and 4 they were instructed to focus on small letters (Figure 4C)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet trial_structure",
-          "proposed": "response_paced_trials",
-          "description": "Each stimulus stays until the response and the next follows after a fixed delay, so the participant's response times set the pace, without the participant choosing when a trial starts. Differs from self_paced_trials (the participant starts each trial) and fixed_time_trials.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "Letters were shown on the computer screen until the subject responded."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the proportion of congruent figures, the stimulus size in visual angle, practice, instructions on speed or accuracy, and the measures used beyond the general number correct and reaction time. The paper reports no significant local-global effect. The paper calls the four blocks 'sessions'. The dataset README (line 21) repeats the paper's description and does not give the number of trials; nothing contradicts the paper."
     }
   ]

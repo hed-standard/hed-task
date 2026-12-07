@@ -130,7 +130,7 @@ Between blocks of film clips the participant solves 20 arithmetic problems, one 
 
 ### Relation to the catalog
 
-**Standard form of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. The one computed difference, stimulus_type, comes from the paper not describing the problems, not from a known change. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described.
+**Standard form of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described.
 
 The model differs from the standard form on 1 answer; they are marked in the table below.
 
@@ -147,8 +147,8 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | assumed | No reward or score is mentioned. |
 | Phases | none | none | inferred | Each set of 20 problems is of one kind; no phases are described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | assumed | Methods, Stimuli and experiment procedure: "The experimental procedure was programmed with Psychophysics Toolbox 3.0 extensions"<br>The procedure ran on a monitor under Psychophysics Toolbox, and the problems were presented by the program, so they were probably shown on the screen; the paper does not say. |
-| Facet: Stimulus type | **no value fits** | digits (differs) | stated | Methods, Stimuli and experiment procedure: "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"<br>The stimuli are arithmetic problems whose form (operation, size of the numbers) is not described. digits means single digits 0 to 9, which does not say what was presented. See not_in_vocabulary. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a> (nearest value) | self paced trials | inferred | Methods, Stimuli and experiment procedure: "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."<br>The next problem appears when the current one is completed, or after 4 s at most, so the participant's answers set the pace within a deadline. The participant does not choose when to start a problem, so the trials are response-terminated rather than self-started; self_paced_trials is the nearest value, as in the catalog record of mental arithmetic. See not_in_vocabulary. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a> | math expressions | stated | Methods, Stimuli and experiment procedure: "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"<br>The stimuli are arithmetic problems. Their form (the operation, the size of the numbers) is not described. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | self paced trials (differs) | stated | Methods, Stimuli and experiment procedure: "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."<br>A problem that is not completed in 4 s is skipped and the next one is shown, so the run does not wait for the participant; within that limit a completed answer brings the next problem sooner. The limit is the setting response_deadline. The catalog record of mental arithmetic is self_paced_trials, which is problems with no time limit. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | inferred | Methods, Subjects: "A total of 123 subjects (75 females, mean age = 23.2 years, ranging from 17 to 38 years; all native Chinese) were recruited for the experiment."<br>The facet says who was tested. The sample is 17 to 38 years, mean 23.2, so mostly college-age young adults; the range includes a few participants just below and above the young-adult band of about 18 to 30, but the paper does not say how many, so only young_adults is listed. |
 
 ### Settings and material
@@ -193,13 +193,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet stimulus_type | `arithmetic_problems` | Arithmetic problems, the numbers and operation signs of a problem. Already a candidate value (cand_facet__stimulus_type__arithmetic_problems); digits covers only single digits 0 to 9. | Methods, Stimuli and experiment procedure: "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block" |
-| facet trial_structure | `response_terminated_trials` | Each trial ends when the participant responds, or at a deadline, and the next trial follows at once; the participant does not choose when to start it. | Methods, Stimuli and experiment procedure: "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."<br>self_paced_trials is defined as the participant starting each trial when ready, which does not describe a problem that follows the previous answer or a 4-s timeout. |
-
 ### Notes
 
 Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202.
@@ -216,8 +209,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Emotion elicitation by film clips with ratings:   facet task_io_device: ['computer_screen', 'loudspeaker'], catalog ['computer_screen', 'keyboard']
 - Emotion elicitation by film clips with ratings:   facet trial_structure: ['blocked_trials'], catalog ['fixed_time_trials']
 - Inter-block arithmetic problems: 4 answers are still `assumed`
-- Inter-block arithmetic problems: 1 answers use the nearest value
-- Inter-block arithmetic problems: 1 answers have no value that fits
 - Inter-block arithmetic problems: 1 differences from the standard form of hedtsk_mental_arithmetic
-- Inter-block arithmetic problems:   facet stimulus_type: [], catalog ['digits']
+- Inter-block arithmetic problems:   facet trial_structure: ['fixed_time_trials'], catalog ['self_paced_trials']
 - Inter-block arithmetic problems: relation is 'standard_form' but the model differs; see the lines above

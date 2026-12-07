@@ -76,7 +76,7 @@ variant is `hedvar_<task>__<variant>`.
 * - 2D Shape Rotation
 
     `hedvar_mental_rotation__2d_shape_rotation`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
   - -
   - Flat letters, digits or polygons are rotated in the picture plane and a single rotated item is judged normal or mirror-reversed against its remembered canonical form, instead of being compared with a partner on screen.
 * - Body Part Rotation (Hand Laterality)

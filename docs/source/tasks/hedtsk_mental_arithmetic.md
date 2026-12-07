@@ -26,7 +26,7 @@ parts. A variant states only what it changes.
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>
+  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
@@ -74,7 +74,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Serial Subtraction
 
     `hedvar_mental_arithmetic__serial_subtraction`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
   - -
   - Instead of separate problems, the participant is given a starting number and a step and keeps subtracting the step from the last result for a block of time; only the start is presented.
 * - Answer Verification
@@ -100,7 +100,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: standard form; 1 difference (draft model)
-- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): the variant "Serial Subtraction"; 2 differences (draft model)
+- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): the variant "Serial Subtraction"; 1 difference (draft model)
 
 ## Cognitive processes
 

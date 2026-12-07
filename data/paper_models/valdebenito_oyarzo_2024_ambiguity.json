@@ -410,7 +410,7 @@
             "trial_feedback"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -418,9 +418,16 @@
               "quote": "Feedback presentation (red or green circle) lasted for 3 s."
             }
           ],
-          "reasoning": "The circle reports the outcome (won or not), not right or wrong; see not_in_vocabulary."
+          "reasoning": "After each trial the circle reports the outcome of the gamble, won or not, which is what was won or lost on the trial."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1018,19 +1025,6 @@
               "source": "paper",
               "where": "Methods",
               "quote": "at the vertex, as an active control condition."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet feedback",
-          "proposed": "trial_outcome",
-          "description": "After each trial the player sees whether the gamble paid (won or not won), not whether the choice was right; `trial_feedback` is defined as right or wrong. Nearest value used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig 1 caption",
-              "quote": "A green circle indicates that the participant won, whereas a red circle signals that he/she did not."
             }
           ],
           "reasoning": ""

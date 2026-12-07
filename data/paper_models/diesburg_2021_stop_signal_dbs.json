@@ -402,9 +402,11 @@
           "reasoning": "What the feedback was, and how often it was given, is not stated."
         },
         "experimental_environment": {
-          "value": [],
+          "value": [
+            "clinical_setting"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -412,7 +414,14 @@
               "quote": "Data collection for this study took place during awake bilateral DBS lead implantation surgery."
             }
           ],
-          "reasoning": "The operating room has no value; see not_in_vocabulary."
+          "reasoning": "The task was done in the operating room during awake surgery to implant stimulation leads."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -837,19 +846,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
-          "proposed": "operating_room",
-          "description": "The task is done during surgery, in the operating room, with the patient lying awake after sedation. The values (virtual_world, augmented_reality, real_world, outdoors) have nothing for a clinical or surgical setting, and the ordinary lab default is not true here.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Data collection procedure",
-              "quote": "Data collection for this study took place during awake bilateral DBS lead implantation surgery."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet task_io_device",
           "proposed": "handheld_buttons",
           "description": "One button held in each hand, rather than a box on a table. button_box is the nearest value and was used.",
@@ -1083,9 +1079,11 @@
           "reasoning": "No feedback is mentioned for the localizer."
         },
         "experimental_environment": {
-          "value": [],
+          "value": [
+            "clinical_setting"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1093,7 +1091,14 @@
               "quote": "During surgery, two recording sessions took place."
             }
           ],
-          "reasoning": "The operating room has no value; see not_in_vocabulary."
+          "reasoning": "Done in the operating room during the same surgery as the stop-signal task."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1308,19 +1313,6 @@
         "Tucker-Davis Technologies system"
       ],
       "not_in_vocabulary": [
-        {
-          "part": "facet experimental_environment",
-          "proposed": "operating_room",
-          "description": "Done during surgery, in the operating room. No value covers a clinical or surgical setting.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Data collection procedure",
-              "quote": "During surgery, two recording sessions took place."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "part": "facet task_io_device",
           "proposed": "handheld_buttons",

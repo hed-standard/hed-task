@@ -85,12 +85,18 @@
           "hed_note": "Nearest tag; HED's Letter means a piece of correspondence."
         },
         {
-          "value": "digits",
-          "definition": "Single digits 0 to 9.",
+          "value": "numbers",
+          "definition": "Digits and numbers, written or spoken: a single digit, a number of several digits, a count on a display.",
           "hed_tags": [
             "Character"
           ],
-          "hed_note": "Nearest tag; HED has no digit item."
+          "hed_note": "Nearest tag; HED has no item for a number."
+        },
+        {
+          "value": "math_expressions",
+          "definition": "Numbers, letters that stand for quantities, and operation signs set out as an expression, an equation or a problem: 47 - 18, (2 x 3) + 1 = 8, 3x + 2 = 11.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "syllables",
@@ -435,7 +441,7 @@
         },
         {
           "value": "being_observed",
-          "definition": "The participant is watched or judged while doing the task: an audience, an observer, being recorded.",
+          "definition": "The participant is watched or judged as part of the design: an audience, an observer, or a recording the participant is told will be evaluated.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -499,6 +505,12 @@
             "Joystick"
           ],
           "hed_note": "Exact tag."
+        },
+        {
+          "value": "steering_wheel",
+          "definition": "A steering wheel, as in a driving simulator.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "pedal",
@@ -621,7 +633,7 @@
     {
       "facet": "trial_structure",
       "question": "How is the run of trials delivered?",
-      "description": "How the run of trials is delivered to the participant: one trial after another at a set pace, or when the participant is ready, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.",
+      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.",
       "values": [
         {
           "value": "continuous_recording",
@@ -633,7 +645,7 @@
         },
         {
           "value": "fixed_time_trials",
-          "definition": "Trials come at a set pace with fixed timing, whatever the participant does.",
+          "definition": "The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds.",
           "hed_tags": [
             "Discrete"
           ],
@@ -641,7 +653,7 @@
         },
         {
           "value": "self_paced_trials",
-          "definition": "The participant starts each trial when ready.",
+          "definition": "The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -668,17 +680,17 @@
     {
       "facet": "feedback",
       "question": "Does the participant learn how they did, and when?",
-      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block; some show a running display while the participant acts.",
+      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some show after every trial how it came out; some show a score at the end of a block; some show a running display while the participant acts.",
       "values": [
         {
           "value": "trial_feedback",
-          "definition": "Right or wrong after each trial.",
+          "definition": "After each trial the participant is shown how it came out: right or wrong, what was won or lost, or what the system took their response to be.",
           "hed_tags": [
             "Feedback",
             "Correct-action",
             "Incorrect-action"
           ],
-          "hed_note": "Exact tags: Feedback with Correct-action or Incorrect-action."
+          "hed_note": "Feedback is the exact tag; Correct-action or Incorrect-action is added when the feedback says right or wrong."
         },
         {
           "value": "block_feedback",
@@ -701,11 +713,11 @@
     {
       "facet": "experimental_environment",
       "question": "Where is the participant while doing the task?",
-      "description": "Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list.",
+      "description": "Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list, except `clinical_setting`, which HED does not have yet.",
       "values": [
         {
           "value": "virtual_world",
-          "definition": "An immersive computer-generated scene, usually through a headset.",
+          "definition": "A computer-generated world the participant moves through or acts in, on a screen, a projection or a headset.",
           "hed_tags": [
             "Virtual-world"
           ],
@@ -732,6 +744,27 @@
           "definition": "Outside a building, as in walking or navigation versions.",
           "hed_tags": [
             "Outdoors"
+          ],
+          "hed_note": "Exact tag."
+        },
+        {
+          "value": "clinical_setting",
+          "definition": "At the bedside on a hospital ward or in an operating room, where the participant is a patient under care.",
+          "hed_tags": [],
+          "hed_note": "No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (Kay, 2026-12-07)."
+        }
+      ]
+    },
+    {
+      "facet": "participant_state",
+      "question": "What state is the participant in while doing the task?",
+      "description": "The participant's state of consciousness while the task runs. Awake is the default and gets no value. A value is listed when it holds for any part of the task.",
+      "values": [
+        {
+          "value": "asleep",
+          "definition": "The participant is asleep while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Asleep"
           ],
           "hed_note": "Exact tag."
         }

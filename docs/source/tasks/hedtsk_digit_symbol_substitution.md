@@ -28,7 +28,7 @@ parts. A variant states only what it changes.
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>

@@ -136,6 +136,19 @@
           ],
           "reasoning": "What is controlled is the participant's own balance on the beam."
         },
+        "controlled_dimensions": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experiment design",
+              "quote": "We instructed subjects to move only their hips side-to-side to balance when on the balance beam, avoiding rotations across the longitudinal axis of their body."
+            }
+          ],
+          "reasoning": "The participant controls one thing, sideways balance, by moving the hips; when walking, the treadmill sets the speed. Counting quantities fits the body less well than a vehicle or a cursor."
+        },
         "challenge": {
           "value": "disturbances",
           "basis": "inferred",
@@ -330,6 +343,13 @@
           ],
           "reasoning": "The headset shows the real laboratory through a camera, not a computer-generated world, and adds no overlays, so neither virtual_world nor augmented_reality is true; the setting is the laboratory. The virtual environment of the screening is not part of the task."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -433,9 +453,9 @@
           "reasoning": ""
         },
         {
-          "setting": "walking_speed",
+          "setting": "travel_speed",
           "value": "0.22",
-          "unit": "m/s",
+          "unit": "m/s (walking speed, set by the treadmill)",
           "basis": "stated",
           "evidence": [
             {
@@ -848,19 +868,6 @@
               "source": "paper",
               "where": "Materials and Methods, Experiment design",
               "quote": "For the pull perturbation, subjects were physically pulled by one of two electromechanical motors (Chiaphua Industries Motor) placed on either side of the treadmill."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting walking_speed",
-          "proposed": "walking_speed",
-          "description": "The speed at which the participant walks, here set by the treadmill.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experiment design",
-              "quote": "Subjects walked at a speed of 0.22 m/s to enable subjects to maintain balance consistently on the balance beam."
             }
           ],
           "reasoning": ""

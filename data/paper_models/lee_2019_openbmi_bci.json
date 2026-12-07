@@ -119,7 +119,7 @@
             "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
           }
         ],
-        "reasoning": "On each cue the player imagines a hand movement and makes none; nothing outward is scored and the measure is the EEG during the imagery. That is Imagine performing an action, not Make a movement (no movement) and not Respond under a rule (no response)."
+        "reasoning": "On each cue the player imagines a hand movement and makes none; nothing outward is produced and the measure is the EEG during the imagery. That is Imagine performing an action, not Make a movement (no movement) and not Respond under a rule (no response)."
       },
       "rules": {
         "imagined_action": {
@@ -142,9 +142,9 @@
             "instructions_only"
           ],
           "basis": "assumed",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": "No payment or reward is mentioned in what was read. In the online run the participant works to move the cross; see not_in_vocabulary."
+          "reasoning": "No payment or reward is mentioned in what was read. In the online run the participant works to move the cross, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -225,7 +225,7 @@
               "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
             }
           ],
-          "reasoning": "A fixation cross and a left or right arrow."
+          "reasoning": "A left or right arrow, which is the cue. The fixation cross is not listed."
         },
         "emotional_aspect": {
           "value": [],
@@ -303,6 +303,13 @@
           "reasoning": "Online run only. The feedback is continuous within a trial, not right or wrong after each trial."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -631,10 +638,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no motor imagery task. It is the most frequent task label in the NEMAR mirror (imagery, 87 repositories)."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The offline run, cued imagery of a hand grasp with no feedback, is its standard form; in the online run a cross moves with the classifier output, which is this variant. The task label imagery is the most frequent in the NEMAR mirror (87 repositories)."
       },
       "processes": [
         {
@@ -658,22 +665,8 @@
         "EEG (62 channels)",
         "EMG (4 channels, both forearms)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (move the cross, spell the phrase) that carries no reward; more than instructions_only, not reward_goal.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "During the online test phase, the fixation cross appeared at the center of the monitor and moved right or left, according to the real-time classifier output of the EEG signal"
-            }
-          ],
-          "reasoning": "In the online phase the player works to move the cross; no reward is mentioned."
-        }
-      ],
-      "notes": "No game type fits, so game_type is empty and the gap is named under not_in_vocabulary. The nearest by subject matter is produce_movement, but nothing is moved and no movement is measured, so the boundary of that type ('The movement itself is measured') is not met. The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent."
+      "not_in_vocabulary": [],
+      "notes": "The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent."
     },
     {
       "task_label": "ERP speller paradigm",
@@ -857,9 +850,9 @@
             "instructions_only"
           ],
           "basis": "assumed",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": "No payment or reward is mentioned in the paper. In the offline run the player only does as asked; in the online run the player also works to spell the given phrase, which is more than instructions_only and is not a reward. See not_in_vocabulary."
+          "reasoning": "No payment or reward is mentioned in the paper. In the online run the player works to spell the given phrase, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -930,7 +923,7 @@
         "stimulus_type": {
           "value": [
             "letters",
-            "digits",
+            "numbers",
             "faces"
           ],
           "basis": "stated",
@@ -1022,7 +1015,7 @@
             "trial_feedback"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1035,9 +1028,16 @@
               "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
             }
           ],
-          "reasoning": "Online run only. After each character the character the system selected is shown, which is not a right or wrong verdict but lets the player see whether it matches the target. See not_in_vocabulary."
+          "reasoning": "Online run only. After each character the character the system selected is shown, which is what the system took the response to be; the player can see whether it matches the target."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1544,37 +1544,6 @@
             }
           ],
           "reasoning": "The flashes come every 215 ms at different groups of a 6 by 6 grid."
-        },
-        {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (move the cursor, spell the phrase, select the target) that carries no reward; more than instructions_only, not reward_goal.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "In the test session, subjects were instructed to copy-spell “PATTERN RECOGNITION MACHINE LEARNING” (36 characters including spaces)"
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
-            }
-          ],
-          "reasoning": "In the online run the player works to spell the phrase; no reward is mentioned."
-        },
-        {
-          "part": "facet feedback",
-          "proposed": "decoded_choice_feedback",
-          "description": "After each trial the system shows the choice it decoded from the player's brain signal (the selected character, the selected target). It is not a verdict of right or wrong, though the player can tell one by comparing it with the intended target.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
-            }
-          ],
-          "reasoning": "The speller shows the character it selected after each character."
         }
       ],
       "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
@@ -1746,9 +1715,9 @@
             "instructions_only"
           ],
           "basis": "assumed",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": "No payment or reward is mentioned in the paper. In the offline run the player only does as asked; in the online run the player also works to select the intended target, which is more than instructions_only and is not a reward. See not_in_vocabulary."
+          "reasoning": "No payment or reward is mentioned in the paper. In the online run the player works to select the intended target, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -1889,7 +1858,7 @@
             "trial_feedback"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1897,9 +1866,16 @@
               "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
             }
           ],
-          "reasoning": "Online run only. At the end of each trial the target the system selected is outlined in red for 1 s; this is not a right or wrong verdict, but the player can see whether it matches the highlighted one. See not_in_vocabulary."
+          "reasoning": "Online run only. At the end of each trial the target the system selected is outlined in red for 1 s, which is what the system took the response to be; the player can see whether it matches the highlighted one."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2298,19 +2274,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (move the cursor, spell the phrase, select the target) that carries no reward; more than instructions_only, not reward_goal.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
-            }
-          ],
-          "reasoning": "In the online run the player works to select the intended target; no reward is mentioned."
-        },
-        {
           "part": "facet stimulus_type",
           "proposed": "flickering_patch",
           "description": "A patch or shape whose luminance or color alternates at a set frequency to drive a steady-state evoked response; flashing_checkerboard is one kind.",
@@ -2322,19 +2285,6 @@
             }
           ],
           "reasoning": "The paper names the stimuli only by their flicker frequencies."
-        },
-        {
-          "part": "facet feedback",
-          "proposed": "decoded_choice_feedback",
-          "description": "After each trial the system shows the choice it decoded from the player's brain signal (the selected character, the selected target). It is not a verdict of right or wrong, though the player can tell one by comparing it with the intended target.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
-            }
-          ],
-          "reasoning": "The decoded target is outlined in red at the end of each trial."
         },
         {
           "part": "setting flicker_frequency",

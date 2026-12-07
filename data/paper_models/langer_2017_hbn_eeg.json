@@ -273,7 +273,6 @@
         },
         "stimulus_type": {
           "value": [
-            "symbols",
             "text"
           ],
           "basis": "stated",
@@ -285,7 +284,7 @@
               "quote": "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’"
             }
           ],
-          "reasoning": "A fixation cross (symbols) and spoken phrases (text, spoken)."
+          "reasoning": "The spoken phrases that say when to open and close the eyes (text, spoken) are cues. The fixation cross is not listed."
         },
         "emotional_aspect": {
           "value": [],
@@ -362,6 +361,13 @@
           "reasoning": ""
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -753,6 +759,13 @@
           "reasoning": ""
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1248,6 +1261,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "children",
@@ -1530,8 +1550,8 @@
           "reasoning": "The same left-right rule holds for all three blocks."
         },
         "stream": {
-          "value": "discrete_trials",
-          "basis": "inferred",
+          "value": "continuous",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -1550,14 +1570,20 @@
               "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
             }
           ],
-          "reasoning": "The display runs without a break, but each contrast change is a separate event with its own response and feedback. The authors call the task continuous, so continuous is also defensible."
+          "reasoning": "The flickering pattern is shown without a break and nothing marks the start of a trial; the contrast changes are events inside the stream, each with its own response and feedback, and are cut into epochs only in the analysis. The catalog codes the same shape as continuous (the gradual-onset continuous performance variant and the clock variant of sustained attention)."
         },
         "target_rate": {
-          "value": "every_trial",
-          "basis": "inferred",
+          "value": "rare_target",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Every contrast change calls for a response; there are no non-target changes."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "The authors call the target onsets infrequent and unpredictable. A change lasts 2.4 s and the next begins 2.8, 4.4 or 6 s after it ends, with 24 changes in a block of about 3.1 min, so a change is under way about a third of the time. Every change calls for a response; there are no non-target changes."
         }
       },
       "motivators": {
@@ -1704,8 +1730,7 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials",
-            "interleaved_trials"
+            "continuous_recording"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -1719,9 +1744,19 @@
               "source": "paper",
               "where": "Paradigm #4, Stimuli & Experimental Design",
               "quote": "the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
             }
           ],
-          "reasoning": ""
+          "reasoning": "One unbroken stream in each block, with responses recorded throughout. The two kinds of change (left-tilted or right-tilted pattern getting stronger) come in mixed order within the stream."
         },
         "feedback": {
           "value": [
@@ -1744,6 +1779,13 @@
           "reasoning": "trial_feedback covers the smiley and sad faces. The voice after three misses is a further, streak-keyed warning that no feedback value names; see not_in_vocabulary."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2099,7 +2141,7 @@
           "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.' The stream rule is a judgment: the display is continuous but the targets are discrete events; continuous would also be defensible."
+      "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.'"
     },
     {
       "task_label": "Sequence learning (dataset labels seqLearning6target, seqLearning8target)",
@@ -2382,6 +2424,13 @@
           "reasoning": "Feedback was given in the training block only, which is not part of the modeled game."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3000,6 +3049,13 @@
           "reasoning": "Feedback was given in the training block only, which is not part of the modeled game."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -388,6 +388,13 @@
           ],
           "reasoning": "Overground walking indoors in a hospital testing facility; none of virtual_world, augmented_reality, real_world or outdoors applies."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -678,10 +685,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no motor imagery task (no catalog task has the game type imagine_action). The motor imagery paradigm of lee_2019_openbmi_bci.json is the nearest modeled task; this one differs in that the imagined movement is imposed on the legs by an exoskeleton at the same time, the cue is spoken, and a count task is the second active class."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__imagined_walking_with_exoskeleton",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The participant imagines walking while the exoskeleton moves the legs, which is this variant; the cue is spoken, and a silent count is the comparison task."
       },
       "processes": [
         {
@@ -987,6 +994,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "Overground walking indoors in a hospital testing facility; none of the values applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

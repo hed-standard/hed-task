@@ -168,10 +168,15 @@
           "rule": "rule_stability",
           "question": "Does the rule change during play?",
           "default": "fixed",
+          "note": "A rule change is a change in what the player does with the stimuli: which dimension is judged, or which response goes with which class. A change of which item is the target, or of difficulty or load, under the same rule is not a rule change; record it under manipulations or settings. `switches_on_cue` is for a cue within a block; `changes_by_block` is for an instruction between blocks.",
           "values": [
             {
               "value": "fixed",
               "definition": "The rule stays the same throughout."
+            },
+            {
+              "value": "changes_by_block",
+              "definition": "The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies."
             },
             {
               "value": "shifts_unsignalled",
@@ -282,6 +287,10 @@
             {
               "value": "interference_list",
               "definition": "Another list to learn fills the interval."
+            },
+            {
+              "value": "sleep",
+              "definition": "The participant sleeps during the interval between study and test."
             }
           ]
         },
@@ -642,14 +651,14 @@
       "game_type": "produce_movement",
       "name": "Make a movement",
       "what_the_player_does": "The player carries out or learns a movement pattern.",
-      "boundary": "The movement itself is measured, not a choice it expresses.",
+      "boundary": "The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured.",
       "rules": []
     },
     {
       "game_type": "imagine_action",
       "name": "Imagine performing an action",
       "what_the_player_does": "On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly.",
-      "boundary": "Nothing outward is produced or scored; the measure is the recording made while the action is imagined. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state.",
+      "boundary": "Nothing outward is produced: imagining is not a motor action. The measure is the recording made while the action is imagined, whatever a decoder then moves on a screen. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state.",
       "rules": [
         {
           "rule": "imagined_action",
@@ -734,7 +743,7 @@
       "game_type": "keep_control",
       "name": "Keep control",
       "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change.",
-      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule.",
+      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action.",
       "rules": [
         {
           "rule": "controlled_thing",
@@ -760,9 +769,25 @@
           ]
         },
         {
+          "rule": "controlled_dimensions",
+          "question": "How many things, or quantities of one thing, does the player control at once?",
+          "default": "one",
+          "values": [
+            {
+              "value": "one",
+              "definition": "The player controls one quantity of one thing: the steering of a car whose speed the simulator holds, a cursor that moves along one line, balance on a beam."
+            },
+            {
+              "value": "several",
+              "definition": "The player controls several things, or several quantities of one thing, at once: steering and speed, a cursor moved in two directions, several objects kept in the air."
+            }
+          ]
+        },
+        {
           "rule": "challenge",
           "question": "What makes keeping control hard?",
           "default": "hold_steady",
+          "note": "The rule takes one value. When a task has more than one challenge, give the one whose effect the study measures and describe the others in the procedure.",
           "values": [
             {
               "value": "hold_steady",
@@ -771,6 +796,10 @@
             {
               "value": "disturbances",
               "definition": "Something pushes the controlled thing off course at times the player cannot predict, and the player corrects."
+            },
+            {
+              "value": "sustained_disturbance",
+              "definition": "Something pushes the controlled thing off its usual course and stays on for a long period, such as treadmill belts set to different speeds; the player adapts to it, and after-effects show when it is removed."
             },
             {
               "value": "moving_target",
@@ -1084,6 +1113,18 @@
     {
       "setting": "number_of_rules",
       "definition": "Number of relational rules to integrate."
+    },
+    {
+      "setting": "travel_speed",
+      "definition": "Speed of the vehicle, the walker or the surface walked on, set by the program or instructed."
+    },
+    {
+      "setting": "disturbance_interval",
+      "definition": "Time between disturbances, or the least time back on course before the next one."
+    },
+    {
+      "setting": "disturbance_size",
+      "definition": "How large a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds."
     }
   ]
 }

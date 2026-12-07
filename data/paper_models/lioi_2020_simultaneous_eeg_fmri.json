@@ -209,7 +209,7 @@
       "game_type": {
         "value": "produce_movement",
         "basis": "stated",
-        "fit": "nearest",
+        "fit": "exact",
         "evidence": [
           {
             "source": "paper",
@@ -222,7 +222,7 @@
             "quote": "An additional limit of the experimental setup is that hand movements were only monitored online by means of a camera in the MR bore and were not recorded (by measuring the electromyographic signal, for instance)."
           }
         ],
-        "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block. The imagine_action type says that a movement really made is Make a movement. The movement itself is not recorded (only watched on a camera); the measure is the brain recording, used to localize the motor cortex. The boundary of produce_movement says the movement itself is measured, so this is the nearest value, not an exact one; see not_in_vocabulary."
+        "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make a movement includes."
       },
       "rules": {},
       "motivators": {
@@ -382,6 +382,13 @@
             }
           ],
           "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -605,19 +612,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "game_type",
-          "proposed": "execute_movement_unmeasured",
-          "description": "A movement made on cue whose measure is the brain recording, not the movement itself, as in a motor localizer; Make a movement requires the movement to be measured.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Usage Notes",
-              "quote": "An additional limit of the experimental setup is that hand movements were only monitored online by means of a camera in the MR bore and were not recorded (by measuring the electromyographic signal, for instance)."
-            }
-          ],
-          "reasoning": "The clenching is watched on a camera but not recorded; the run serves to localize the motor cortex in the BOLD data. A boundary note on produce_movement would serve as well as a new game type."
-        },
-        {
           "part": "setting movement_rate",
           "proposed": "movement_rate",
           "description": "The rate at which an instructed repeated movement is made, when it is set by instruction and not by a metronome.",
@@ -681,7 +675,7 @@
             "instructions_only"
           ],
           "basis": "assumed",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -689,7 +683,7 @@
               "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
             }
           ],
-          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, which is more than instructions_only and is not a reward; see not_in_vocabulary."
+          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -876,6 +870,13 @@
             }
           ],
           "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1225,10 +1226,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no motor imagery task and no neurofeedback task. The paper motor imagery task of lee_2019_openbmi_bci.json is the nearest modeled game."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone."
       },
       "processes": [
         {
@@ -1283,19 +1284,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (move the ball to the target) that carries no reward; more than instructions_only, not reward_goal.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm, XP1",
-              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
-            }
-          ],
-          "reasoning": "In the feedback runs the player works to bring the ball to the target; no reward is mentioned. The same gap was named for the motor imagery task of lee_2019_openbmi_bci.json."
         },
         {
           "part": "setting feedback_update_interval",
@@ -1371,7 +1359,7 @@
             "instructions_only"
           ],
           "basis": "assumed",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1379,7 +1367,7 @@
               "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
             }
           ],
-          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, which is more than instructions_only and is not a reward; see not_in_vocabulary."
+          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, but nothing is won or lost by it."
         },
         "sign": {
           "value": "",
@@ -1597,6 +1585,13 @@
             }
           ],
           "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1914,10 +1909,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no motor imagery task and no neurofeedback task. Same game as the XP1 entry with a calibration run and a between-group display manipulation."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone."
       },
       "processes": [
         {
@@ -1943,19 +1938,6 @@
         "structural MRI (T1 MPRAGE)"
       ],
       "not_in_vocabulary": [
-        {
-          "part": "motivator drive",
-          "proposed": "outcome_goal",
-          "description": "The player works to bring about a visible outcome (move the ball to the target) that carries no reward; more than instructions_only, not reward_goal.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm, XP1",
-              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
-            }
-          ],
-          "reasoning": "In the feedback runs the player works to bring the ball to the target; no reward is mentioned. The same gap was named for the motor imagery task of lee_2019_openbmi_bci.json."
-        },
         {
           "part": "setting feedback_update_interval",
           "proposed": "feedback_update_interval",

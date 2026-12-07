@@ -29,7 +29,7 @@ parts. A variant states only what it changes.
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>
+  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -81,7 +81,7 @@ variant is `hedvar_<task>__<variant>`.
     `hedvar_digit_span__letter_number_sequencing`
 
     Cognitive Atlas: [letter number sequencing](https://www.cognitiveatlas.org/task/id/trm_4c3e0a9576c3b)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
   - -
   - The list mixes letters and digits and the participant reports the digits in ascending order then the letters in alphabetical order, the sequencing direction applied twice to one list.
 * - Auditory vs. Visual Presentation

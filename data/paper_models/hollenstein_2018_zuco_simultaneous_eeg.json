@@ -428,6 +428,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -976,6 +983,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1343,7 +1357,7 @@
               "quote": "The sentences were presented in blocks of the same relations, so the subjects would know which relation to look for without having to read the questions. Each of these blocks had a separate practice round with a definition of the relations and three sample sentences."
             }
           ],
-          "reasoning": "No cue comes before each sentence. The relation is set for the whole block by a definition screen and named again in the question shown with each sentence; that change between blocks is recorded under rule_stability."
+          "reasoning": "No cue comes before each sentence. The relation is set for the whole block by a definition screen and named again in the question shown with each sentence; that change between blocks is recorded under manipulations."
         },
         "reference": {
           "value": "none",
@@ -1408,9 +1422,9 @@
           "reasoning": "Each block starts with a definition of the relation."
         },
         "rule_stability": {
-          "value": "switches_on_cue",
+          "value": "fixed",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1423,7 +1437,7 @@
               "quote": "While reading the following sentences please watch out for the relation between a person or their work and the award they/it received or were nominated for."
             }
           ],
-          "reasoning": "The relation to detect changes from one block to the next, nine relation types in all, and a definition screen at the start of each block says which applies. The definition of switches_on_cue (the rule changes and a cue says which rule applies) does not limit it to changes within a run, so the value can be read as exact. It is kept as nearest because here the rule changes only between blocks, announced by a block-opening instruction screen rather than a cue among the trials; whether that deserves its own value is proposed under not_in_vocabulary as a refinement, not as a missing value."
+          "reasoning": "The participant does the same thing throughout: says whether the sentence contains the relation named for the block. Which relation it is changes from block to block, nine relation types in all, and a definition screen at the start of each block says which applies. That is a change of the target under the same rule, not a rule change, and it is recorded under manipulations."
         },
         "stream": {
           "value": "discrete_trials",
@@ -1614,6 +1628,13 @@
           "reasoning": "No feedback on the answers to the control questions is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2002,21 +2023,7 @@
         "EEG (128 channels, EGI Geodesic Hydrocel, 500 Hz)",
         "eye tracking (EyeLink 1000 Plus, 500 Hz, eye position and pupil size)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule rule_stability",
-          "proposed": "changes_between_blocks",
-          "description": "The rule, here which relation to detect, is fixed within a block and changes from block to block, announced by an instruction screen at the start of each block. A proposed refinement of switches_on_cue, whose definition does not say whether the cue comes within a run or between blocks.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
-              "quote": "The sentences were presented in blocks of the same relations, so the subjects would know which relation to look for without having to read the questions. Each of these blocks had a separate practice round with a definition of the relations and three sample sentences."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated: the order of the relation blocks, how many sentences each block held exactly, whether the three practice sentences per block are among the 407, feedback, payment, and any speed or accuracy emphasis. 48 sentences also appear in Task 2. The dataset README describes the task as annotating relations, which agrees with the paper."
     }
   ]

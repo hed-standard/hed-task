@@ -19,11 +19,11 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays, and picks again. | No option is correct by instruction; the options differ in what they pay. |
 | <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
-| <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement itself is measured, not a choice it expresses. |
-| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. | Nothing outward is produced or scored; the measure is the recording made while the action is imagined. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state. |
+| <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
+| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. | Nothing outward is produced: imagining is not a motor action. The measure is the recording made while the action is imagined, whatever a decoder then moves on a screen. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state. |
 | <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. | No judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report may follow; a second job done meanwhile is a combined game. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
-| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. |
+| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. |
 | <span id="game-report-on-self"></span>`report_on_self` | Report on yourself | The player reports an internal state, a timing, or a memory of their own. | No answer can be checked against a correct one. |
 | <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the state is the whole job (rest, fixation). |
 
@@ -100,6 +100,7 @@ Rules of the game type `respond_to_rule`.
 | Value | Definition |
 |---|---|
 | <span id="rule-respond-to-rule-rule-stability-fixed"></span>`fixed` | The rule stays the same throughout. |
+| <span id="rule-respond-to-rule-rule-stability-changes-by-block"></span>`changes_by_block` | The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies. |
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes and a cue says which rule applies. |
 
@@ -145,6 +146,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-interval-filler-nothing"></span>`nothing` | The interval between study and test is unfilled. |
 | <span id="rule-study-then-test-interval-filler-distraction"></span>`distraction` | An unrelated job fills the interval. |
 | <span id="rule-study-then-test-interval-filler-interference-list"></span>`interference_list` | Another list to learn fills the interval. |
+| <span id="rule-study-then-test-interval-filler-sleep"></span>`sleep` | The participant sleeps during the interval between study and test. |
 
 <span id="rule-study-then-test-study-and-test"></span>**Are study and test separate?** Rule `study_and_test`, default `separate`.
 
@@ -337,12 +339,20 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-controlled-thing-cursor"></span>`cursor` | A cursor or other mark on a display that the player moves with a control. |
 | <span id="rule-keep-control-controlled-thing-game-character"></span>`game_character` | A character or craft in a video game. |
 
+<span id="rule-keep-control-controlled-dimensions"></span>**How many things, or quantities of one thing, does the player control at once?** Rule `controlled_dimensions`, default `one`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-keep-control-controlled-dimensions-one"></span>`one` | The player controls one quantity of one thing: the steering of a car whose speed the simulator holds, a cursor that moves along one line, balance on a beam. |
+| <span id="rule-keep-control-controlled-dimensions-several"></span>`several` | The player controls several things, or several quantities of one thing, at once: steering and speed, a cursor moved in two directions, several objects kept in the air. |
+
 <span id="rule-keep-control-challenge"></span>**What makes keeping control hard?** Rule `challenge`, default `hold_steady`.
 
 | Value | Definition |
 |---|---|
 | <span id="rule-keep-control-challenge-hold-steady"></span>`hold_steady` | The player keeps a set course or value, such as a lane or a speed, with nothing arranged to push it off. |
 | <span id="rule-keep-control-challenge-disturbances"></span>`disturbances` | Something pushes the controlled thing off course at times the player cannot predict, and the player corrects. |
+| <span id="rule-keep-control-challenge-sustained-disturbance"></span>`sustained_disturbance` | Something pushes the controlled thing off its usual course and stays on for a long period, such as treadmill belts set to different speeds; the player adapts to it, and after-effects show when it is removed. |
 | <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
 | <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
@@ -415,7 +425,7 @@ reports separately. A task with no such part names no phase.
 ## Game facets
 
 How the game is delivered: what the participant sees, uses and is, recorded as values
-that are present (there are no 'none' values). There are 9 facets. The HED
+that are present (there are no 'none' values). There are 10 facets. The HED
 tags column gives the tags a value corresponds to.
 
 ### Stimulus modality
@@ -444,7 +454,8 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 |---|---|---|
 | <span id="facet-stimulus-type-words"></span>`words` | Real words, printed or spoken. | `Word` Exact tag. |
 | <span id="facet-stimulus-type-letters"></span>`letters` | Single letters of an alphabet. | `Character` Nearest tag; HED's Letter means a piece of correspondence. |
-| <span id="facet-stimulus-type-digits"></span>`digits` | Single digits 0 to 9. | `Character` Nearest tag; HED has no digit item. |
+| <span id="facet-stimulus-type-numbers"></span>`numbers` | Digits and numbers, written or spoken: a single digit, a number of several digits, a count on a display. | `Character` Nearest tag; HED has no item for a number. |
+| <span id="facet-stimulus-type-math-expressions"></span>`math_expressions` | Numbers, letters that stand for quantities, and operation signs set out as an expression, an equation or a problem: 47 - 18, (2 x 3) + 1 = 8, 3x + 2 = 11. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-syllables"></span>`syllables` | Single spoken syllables. | `Syllable` Exact tag. |
 | <span id="facet-stimulus-type-pseudowords"></span>`pseudowords` | Made-up pronounceable non-words. | `Pseudoword` Exact tag. |
 | <span id="facet-stimulus-type-text"></span>`text` | Language longer than a single word - a phrase, a sentence or a passage of any length, written or spoken; stimulus_modality says which. | `Sentence`, `Textblock` Sentence for one sentence, Textblock for longer text (both exact). |
@@ -505,7 +516,7 @@ How other people are built into the experiment, if they are. As with emotion, th
 |---|---|---|
 | <span id="facet-social-aspect-social-stimuli"></span>`social_stimuli` | The stimuli depict people as people: faces, bodies, interactions, eyes to read. | No standard tag; catalog only. |
 | <span id="facet-social-aspect-social-interaction"></span>`social_interaction` | A real or simulated other person takes part: a partner or opponent, a confederate, a computer agent presented as a person. | No standard tag; catalog only. |
-| <span id="facet-social-aspect-being-observed"></span>`being_observed` | The participant is watched or judged while doing the task: an audience, an observer, being recorded. | No standard tag; catalog only. |
+| <span id="facet-social-aspect-being-observed"></span>`being_observed` | The participant is watched or judged as part of the design: an audience, an observer, or a recording the participant is told will be evaluated. | No standard tag; catalog only. |
 | <span id="facet-social-aspect-explicit-social-task"></span>`explicit_social_task` | The participant's job is about the people: judge trustworthiness, infer what someone thinks or feels, rate attractiveness. The implicit version judges the same stimuli for something else (age, gender). | No standard tag; catalog only. |
 
 ### Task I/O device
@@ -522,6 +533,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-mouse"></span>`mouse` | A computer mouse. | `Computer-mouse` Exact tag. |
 | <span id="facet-task-io-device-touchscreen"></span>`touchscreen` | A touch-sensitive screen, including phones and tablets. | `Touchscreen` Exact tag. |
 | <span id="facet-task-io-device-joystick"></span>`joystick` | A joystick or similar handle. | `Joystick` Exact tag. |
+| <span id="facet-task-io-device-steering-wheel"></span>`steering_wheel` | A steering wheel, as in a driving simulator. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-pedal"></span>`pedal` | A foot pedal or foot switch. | `Pedal` Proposed for HED 8.6.0 under Input-device. |
 | <span id="facet-task-io-device-stylus"></span>`stylus` | A pen-like pointer on a tablet or digitizer. | `Stylus` Proposed for HED 8.6.0 under Input-device. |
 | <span id="facet-task-io-device-writing-device"></span>`writing_device` | A pen or pencil on paper. | `Writing-device` Exact tag; Pen and Pencil are its children. |
@@ -543,13 +555,13 @@ The equipment the task is delivered on and the response is collected through: th
 
 <span id="facet-trial-structure"></span>**How is the run of trials delivered?** Facet `trial_structure`.
 
-How the run of trials is delivered to the participant: one trial after another at a set pace, or when the participant is ready, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
+How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
 
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-trial-structure-continuous-recording"></span>`continuous_recording` | No trial boundaries: a stream of stimuli or a continuous task, with responses recorded throughout. | `Continuous` Temporal attribute. |
-| <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | Trials come at a set pace with fixed timing, whatever the participant does. | `Discrete` Nearest tag; Discrete is a temporal attribute. |
-| <span id="facet-trial-structure-self-paced-trials"></span>`self_paced_trials` | The participant starts each trial when ready. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds. | `Discrete` Nearest tag; Discrete is a temporal attribute. |
+| <span id="facet-trial-structure-self-paced-trials"></span>`self_paced_trials` | The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-blocked-trials"></span>`blocked_trials` | Each condition is run in its own block of trials. | No standard tag; catalog only (Time-block and Condition-variable mark runs in a dataset). |
 | <span id="facet-trial-structure-interleaved-trials"></span>`interleaved_trials` | Conditions are mixed trial by trial within a block. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | Difficulty changes with the participant's performance, as in a staircase. | No standard tag; catalog only. |
@@ -558,11 +570,11 @@ How the run of trials is delivered to the participant: one trial after another a
 
 <span id="facet-feedback"></span>**Does the participant learn how they did, and when?** Facet `feedback`.
 
-Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block; some show a running display while the participant acts.
+Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some show after every trial how it came out; some show a score at the end of a block; some show a running display while the participant acts.
 
 | Value | Definition | HED tags |
 |---|---|---|
-| <span id="facet-feedback-trial-feedback"></span>`trial_feedback` | Right or wrong after each trial. | `Feedback`, `Correct-action`, `Incorrect-action` Exact tags: Feedback with Correct-action or Incorrect-action. |
+| <span id="facet-feedback-trial-feedback"></span>`trial_feedback` | After each trial the participant is shown how it came out: right or wrong, what was won or lost, or what the system took their response to be. | `Feedback`, `Correct-action`, `Incorrect-action` Feedback is the exact tag; Correct-action or Incorrect-action is added when the feedback says right or wrong. |
 | <span id="facet-feedback-block-feedback"></span>`block_feedback` | A score or summary at the end of a run. | `Feedback` Exact tag; HED has no tag for the timing. |
 | <span id="facet-feedback-continuous-feedback"></span>`continuous_feedback` | A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score. | `Feedback` Exact tag; HED has no tag for the timing. |
 
@@ -570,14 +582,25 @@ Whether the participant finds out how they did, and when. A task that gives no f
 
 <span id="facet-experimental-environment"></span>**Where is the participant while doing the task?** Facet `experimental_environment`.
 
-Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list.
+Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list, except `clinical_setting`, which HED does not have yet.
 
 | Value | Definition | HED tags |
 |---|---|---|
-| <span id="facet-experimental-environment-virtual-world"></span>`virtual_world` | An immersive computer-generated scene, usually through a headset. | `Virtual-world` Exact tag. |
+| <span id="facet-experimental-environment-virtual-world"></span>`virtual_world` | A computer-generated world the participant moves through or acts in, on a screen, a projection or a headset. | `Virtual-world` Exact tag. |
 | <span id="facet-experimental-environment-augmented-reality"></span>`augmented_reality` | Digital overlays on the real surroundings. | `Augmented-reality` Exact tag. |
 | <span id="facet-experimental-environment-real-world"></span>`real_world` | Carried out in daily life under realistic conditions: an errand, a phone call to make. | `Real-world` Exact tag. |
 | <span id="facet-experimental-environment-outdoors"></span>`outdoors` | Outside a building, as in walking or navigation versions. | `Outdoors` Exact tag. |
+| <span id="facet-experimental-environment-clinical-setting"></span>`clinical_setting` | At the bedside on a hospital ward or in an operating room, where the participant is a patient under care. | No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (Kay, 2026-12-07). |
+
+### Participant state
+
+<span id="facet-participant-state"></span>**What state is the participant in while doing the task?** Facet `participant_state`.
+
+The participant's state of consciousness while the task runs. Awake is the default and gets no value. A value is listed when it holds for any part of the task.
+
+| Value | Definition | HED tags |
+|---|---|---|
+| <span id="facet-participant-state-asleep"></span>`asleep` | The participant is asleep while the task, or a part of it, runs. | `Asleep` Exact tag. |
 
 ### Population
 
@@ -630,6 +653,9 @@ the task in one paper gives their values.
 | <span id="setting-number-of-distractors"></span>`number_of_distractors` | Distractors per display. |
 | <span id="setting-viewpoint-angle"></span>`viewpoint_angle` | Rotation or viewing angle. |
 | <span id="setting-number-of-rules"></span>`number_of_rules` | Number of relational rules to integrate. |
+| <span id="setting-travel-speed"></span>`travel_speed` | Speed of the vehicle, the walker or the surface walked on, set by the program or instructed. |
+| <span id="setting-disturbance-interval"></span>`disturbance_interval` | Time between disturbances, or the least time back on course before the next one. |
+| <span id="setting-disturbance-size"></span>`disturbance_size` | How large a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds. |
 
 ## Ways of combining games
 

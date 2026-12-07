@@ -1,7 +1,7 @@
 # Task-process links
 
-Every link between the 112 tasks and 172 processes in the Catalog, in both
-directions: 533 links in all. A task is linked to a process when its inclusion test
+Every link between the 113 tasks and 172 processes in the Catalog, in both
+directions: 535 links in all. A task is linked to a process when its inclusion test
 engages that process; the [process criteria](methods/process_criteria/index.md) say when a
 link is justified. The same links appear on the individual task and process pages;
 this page is the single place to see the whole matrix.
@@ -159,7 +159,7 @@ Catalog and are marked as such.
 | [Source memory](processes/long_term_memory.md#hed-source-memory) | [Source Memory Task](tasks/hedtsk_source_memory.md) |
 | [Verbal memory](processes/long_term_memory.md#hed-verbal-memory) | [Rey Auditory Verbal Learning Task](tasks/hedtsk_rey_auditory_verbal_learning.md) |
 
-### Motor Preparation, Timing, and Execution (24 tasks)
+### Motor Preparation, Timing, and Execution (25 tasks)
 
 | Process | Tasks |
 |---|---|
@@ -168,8 +168,8 @@ Catalog and are marked as such.
 | [Fine motor control](processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control) | [Finger Tapping Task](tasks/hedtsk_finger_tapping.md), [Mirror Tracing Task](tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](tasks/hedtsk_motor_sequence_learning.md) |
 | [Grasping](processes/motor_preparation_timing_and_execution.md#hed-grasping) | *none* |
 | [Motor memory](processes/motor_preparation_timing_and_execution.md#hed-motor-memory) | *none* |
-| [Motor planning](processes/motor_preparation_timing_and_execution.md#hed-motor-planning) | [Intentional Binding Task](tasks/hedtsk_intentional_binding.md), [Mirror Tracing Task](tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](tasks/hedtsk_trail_making.md) |
-| [Motor preparation](processes/motor_preparation_timing_and_execution.md#hed-motor-preparation) | [Anti-Saccade Task](tasks/hedtsk_anti_saccade.md), [Finger Tapping Task](tasks/hedtsk_finger_tapping.md), [Psychological Refractory Period Task](tasks/hedtsk_psychological_refractory_period.md), [Serial Reaction Time Task](tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](tasks/hedtsk_stop_signal.md) |
+| [Motor planning](processes/motor_preparation_timing_and_execution.md#hed-motor-planning) | [Intentional Binding Task](tasks/hedtsk_intentional_binding.md), [Mirror Tracing Task](tasks/hedtsk_mirror_tracing.md), [Motor Imagery Task](tasks/hedtsk_motor_imagery.md), [Motor Sequence Learning Task](tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](tasks/hedtsk_trail_making.md) |
+| [Motor preparation](processes/motor_preparation_timing_and_execution.md#hed-motor-preparation) | [Anti-Saccade Task](tasks/hedtsk_anti_saccade.md), [Finger Tapping Task](tasks/hedtsk_finger_tapping.md), [Motor Imagery Task](tasks/hedtsk_motor_imagery.md), [Psychological Refractory Period Task](tasks/hedtsk_psychological_refractory_period.md), [Serial Reaction Time Task](tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](tasks/hedtsk_stop_signal.md) |
 | [Motor sequence learning](processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning) | [Motor Sequence Learning Task](tasks/hedtsk_motor_sequence_learning.md), [Serial Reaction Time Task](tasks/hedtsk_serial_reaction_time.md) |
 | [Motor timing](processes/motor_preparation_timing_and_execution.md#hed-motor-timing) | [Finger Tapping Task](tasks/hedtsk_finger_tapping.md) |
 | [Proprioception](processes/motor_preparation_timing_and_execution.md#hed-proprioception) | *none* |
@@ -334,6 +334,7 @@ Catalog and are marked as such.
 | [Mismatch Negativity Task](tasks/hedtsk_mismatch_negativity.md) | [Auditory perception](processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Auditory tone discrimination](processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-tone-discrimination), [Pitch perception](processes/auditory_and_pre_attentive_deviance_processing.md#hed-pitch-perception), [Acoustic processing](processes/auditory_and_pre_attentive_deviance_processing.md#hed-acoustic-processing) |
 | [Mnemonic Similarity Task](tasks/hedtsk_mnemonic_similarity.md) | [Pattern separation](processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](processes/long_term_memory.md#hed-pattern-completion), [Recognition](processes/long_term_memory.md#hed-recognition), [Encoding](processes/long_term_memory.md#hed-encoding), [Episodic memory](processes/long_term_memory.md#hed-episodic-memory), [Familiarity](processes/long_term_memory.md#hed-familiarity) |
 | [Monetary Incentive Delay Task](tasks/hedtsk_monetary_incentive_delay.md) | [Reward anticipation](processes/reward_anticipation_and_motivation.md#hed-reward-anticipation), [Incentive salience](processes/reward_anticipation_and_motivation.md#hed-incentive-salience), [Approach motivation](processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Response execution](processes/motor_preparation_timing_and_execution.md#hed-response-execution) |
+| [Motor Imagery Task](tasks/hedtsk_motor_imagery.md) | [Motor planning](processes/motor_preparation_timing_and_execution.md#hed-motor-planning), [Motor preparation](processes/motor_preparation_timing_and_execution.md#hed-motor-preparation) |
 | [Motor Sequence Learning Task](tasks/hedtsk_motor_sequence_learning.md) | [Motor sequence learning](processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning), [Procedural memory](processes/implicit_and_statistical_learning.md#hed-procedural-memory), [Motor planning](processes/motor_preparation_timing_and_execution.md#hed-motor-planning), [Fine motor control](processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Consolidation](processes/long_term_memory.md#hed-consolidation) |
 | [Multi-Armed Bandit Task](tasks/hedtsk_multi_armed_bandit.md) | [Reinforcement learning](processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Value learning](processes/associative_learning_and_reinforcement.md#hed-value-learning), [Reward prediction error](processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error), [Value-based decision making](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making), [Strategy use](processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use) |
 | [Multiple Object Tracking Task](tasks/hedtsk_multiple_object_tracking.md) | [Selective attention](processes/selective_and_sustained_attention.md#hed-selective-attention), [Divided attention](processes/selective_and_sustained_attention.md#hed-divided-attention), [Sustained attention](processes/selective_and_sustained_attention.md#hed-sustained-attention), [Visual working memory](processes/short_term_and_working_memory.md#hed-visual-working-memory), [Object-based attention](processes/selective_and_sustained_attention.md#hed-object-based-attention) |

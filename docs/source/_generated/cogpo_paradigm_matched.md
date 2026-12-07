@@ -10,6 +10,7 @@
 | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | exact | task | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | Same paradigm. |
 | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | exact | task | [Free Recall Task](../tasks/hedtsk_free_recall.md) | Same paradigm. Rey Auditory Verbal Learning is the Catalog's standardized multi-trial version. |
 | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | exact | task | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | Same paradigm. CogPO has no stop-signal or SART class; the Catalog's Stop-Signal and Sustained Attention to Response tasks map here as close. |
+| [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm) | exact | task | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | Motor imagery. Same paradigm as the Motor Imagery Task. |
 | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | exact | task | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | Same paradigm. |
 | [n-back Paradigm](http://www.wiki.cogpo.org/index.php?title=N-back_Paradigm) | exact | task | [N-Back Task](../tasks/hedtsk_n_back.md) | Same paradigm. |
 | [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm) | exact | task | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | Aloud object naming: the Catalog's Picture Naming Task. |

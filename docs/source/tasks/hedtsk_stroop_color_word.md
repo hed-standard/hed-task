@@ -99,7 +99,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Numerical Stroop
 
     `hedvar_stroop_color_word__numerical_stroop`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
   - -
   - Two digits of different physical sizes are shown and the participant picks the numerically larger (ignoring size) or physically larger (ignoring value), a comparison between two simultaneous items.
 * - Face-Word Stroop

@@ -199,9 +199,11 @@
           "reasoning": "The two numbers are given orally; nothing else is presented."
         },
         "stimulus_type": {
-          "value": [],
+          "value": [
+            "numbers"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -209,7 +211,7 @@
               "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
             }
           ],
-          "reasoning": "The stimulus is a spoken subtraction problem: a 4-digit and a 2-digit number. digits is defined as single digits 0 to 9 and words as real words, so neither means what was presented. See not_in_vocabulary."
+          "reasoning": "The stimulus is two spoken numbers, a 4-digit number to start from and a 2-digit number to subtract, given once at the start of the trial. Nothing more is presented while the participant subtracts."
         },
         "emotional_aspect": {
           "value": [
@@ -286,6 +288,13 @@
           "reasoning": "No feedback on the steps or the result is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -554,19 +563,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet stimulus_type",
-          "proposed": "arithmetic_problems",
-          "description": "Arithmetic problems or the numbers of a problem, here a spoken multi-digit minuend and subtrahend. Already a candidate value (cand_facet__stimulus_type__arithmetic_problems, seen in Operation Span); digits covers only single digits 0 to 9.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "setting operand_size",
           "proposed": "operand_size",
           "description": "Number of digits in the numbers of an arithmetic problem, which sets its difficulty. No setting names the size of the problem.",
@@ -716,6 +712,13 @@
           "reasoning": ""
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

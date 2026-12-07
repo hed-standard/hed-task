@@ -79,7 +79,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Identical Pairs CPT (IP-CPT)
 
     `hedvar_continuous_performance__identical_pairs_cpt_ip_cpt`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>; reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>; reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
   - [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
   - The target is any item identical to the one just before it, so each item is compared with the previous one instead of with a fixed letter.
 * - Gradual-Onset CPT (gradCPT)

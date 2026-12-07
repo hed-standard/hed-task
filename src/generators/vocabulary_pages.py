@@ -5,7 +5,7 @@ Files written, all under docs/source/tasks/ (a generated path):
 - vocabulary.md     every term a task page uses to model a task as a game, in the order
                     of the five parts of the model: the game types, the rules of each
                     game type with their defaults and values, the motivator questions,
-                    the phases, and the nine facets with their values, definitions and
+                    the phases, and the ten facets with their values, definitions and
                     HED tags; then the settings and the ways of combining games
 - by_game_type.md   one section per game type, listing the tasks whose standard form is
                     that game

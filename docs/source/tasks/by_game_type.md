@@ -131,8 +131,9 @@ The player carries out or learns a movement pattern. Game type <a href="vocabula
 
 ## Imagine performing an action
 
-On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. Game type <a href="vocabulary.html#game-imagine-action">imagine action</a>; 0 tasks.
+On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. Game type <a href="vocabulary.html#game-imagine-action">imagine action</a>; 1 task.
 
+- [Motor Imagery Task](hedtsk_motor_imagery.md)
 
 ## Experience passively
 

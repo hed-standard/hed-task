@@ -22,6 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+  - *Does the rule change during play?* <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
 - **Game motivators:**
   - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
@@ -84,7 +85,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Divided Attention Navon
 
     `hedvar_navon__divided_attention_navon`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The target may be at the global or the local level, and both are monitored)
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The target may be at the global or the local level, and both are monitored)
   - [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
   - The target may appear at either level, or both levels must be reported, so attention is divided across both levels instead of set to one.
 * - Sparse vs. Dense Local Elements

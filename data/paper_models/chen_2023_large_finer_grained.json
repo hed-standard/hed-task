@@ -340,6 +340,13 @@
           ],
           "reasoning": "The participant sits at a monitor in an ordinary office room rather than a shielded lab; for the task this is the ordinary setting, which gets no value. real_world is meant for tasks carried out in daily life."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -782,9 +789,11 @@
           "reasoning": "The procedure ran on a monitor under Psychophysics Toolbox, and the problems were presented by the program, so they were probably shown on the screen; the paper does not say."
         },
         "stimulus_type": {
-          "value": [],
+          "value": [
+            "math_expressions"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -792,7 +801,7 @@
               "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
             }
           ],
-          "reasoning": "The stimuli are arithmetic problems whose form (operation, size of the numbers) is not described. digits means single digits 0 to 9, which does not say what was presented. See not_in_vocabulary."
+          "reasoning": "The stimuli are arithmetic problems. Their form (the operation, the size of the numbers) is not described."
         },
         "emotional_aspect": {
           "value": [],
@@ -823,10 +832,10 @@
         },
         "trial_structure": {
           "value": [
-            "self_paced_trials"
+            "fixed_time_trials"
           ],
-          "basis": "inferred",
-          "fit": "nearest",
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -834,7 +843,7 @@
               "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
             }
           ],
-          "reasoning": "The next problem appears when the current one is completed, or after 4 s at most, so the participant's answers set the pace within a deadline. The participant does not choose when to start a problem, so the trials are response-terminated rather than self-started; self_paced_trials is the nearest value, as in the catalog record of mental arithmetic. See not_in_vocabulary."
+          "reasoning": "A problem that is not completed in 4 s is skipped and the next one is shown, so the run does not wait for the participant; within that limit a completed answer brings the next problem sooner. The limit is the setting response_deadline. The catalog record of mental arithmetic is self_paced_trials, which is problems with no time limit."
         },
         "feedback": {
           "value": [],
@@ -855,6 +864,13 @@
             }
           ],
           "reasoning": "An ordinary office room; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -990,7 +1006,7 @@
         "relation": "standard_form",
         "hedtsk_id": "hedtsk_mental_arithmetic",
         "hedvar_id": "",
-        "note": "Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. The one computed difference, stimulus_type, comes from the paper not describing the problems, not from a known change. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described."
+        "note": "Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described."
       },
       "processes": [
         {
@@ -1049,34 +1065,7 @@
       "recording": [
         "EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet stimulus_type",
-          "proposed": "arithmetic_problems",
-          "description": "Arithmetic problems, the numbers and operation signs of a problem. Already a candidate value (cand_facet__stimulus_type__arithmetic_problems); digits covers only single digits 0 to 9.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment procedure",
-              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet trial_structure",
-          "proposed": "response_terminated_trials",
-          "description": "Each trial ends when the participant responds, or at a deadline, and the next trial follows at once; the participant does not choose when to start it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment procedure",
-              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
-            }
-          ],
-          "reasoning": "self_paced_trials is defined as the participant starting each trial when ready, which does not describe a problem that follows the previous answer or a 4-s timeout."
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202."
     }
   ]

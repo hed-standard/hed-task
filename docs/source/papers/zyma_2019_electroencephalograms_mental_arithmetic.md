@@ -43,7 +43,7 @@ The participant is told a 4-digit number and a 2-digit number and, for 4 minutes
 
 **Variant "Serial Subtraction" of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Serial subtraction is a variant of the Mental Arithmetic Task, which was added to the catalog on 2026-12-04 after this paper was modeled: a starting number and a step are given once and the participant keeps subtracting for a block of time.
 
-The model differs from that variant on 2 answers; they are marked in the table below.
+The model differs from that variant on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -58,7 +58,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Why does the player try?* | <a href="../tasks/vocabulary.html#motivator-drive-instructions-only">instructions only</a> | instructions only | stated | Section 3.1, Experiment Design: "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."<br>Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>The instruction asks for both accuracy and speed, which is the ordinary instruction, not an emphasis on one. Course credit is payment for taking part, not a motivator, and nothing is won or lost by performance. |
 | Phases | none | none | inferred | The task is a single 4-min run with nothing learned and tested in separate phases. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | auditory | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The two numbers are given orally; nothing else is presented. |
-| Facet: Stimulus type | **no value fits** | digits (differs) | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The stimulus is a spoken subtraction problem: a 4-digit and a 2-digit number. digits is defined as single digits 0 to 9 and words as real words, so neither means what was presented. See not_in_vocabulary. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-numbers">numbers</a> | numbers | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The stimulus is two spoken numbers, a 4-digit number to start from and a 2-digit number to subtract, given once at the start of the trial. Nothing more is presented while the participant subtracts. |
 | Facet: Emotional aspect | **<a href="../tasks/vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>** | none (differs) | inferred | Section 3.1, Experiment Design: "Mental arithmetic performance is considered as a standardized stress-inducing experimental protocol [19,20]."<br>Section 3.1, Experiment Design: "Intensive mental load is accompanied by a change in the emotional background when the subject makes additional effort to resolve tasks, so one can talk about evoked emotions in this case."<br>The authors present serial subtraction as a stress-inducing procedure and say it evokes emotions, and emotion_induction names a stress procedure during the task. The stress here comes from the task itself; no audience, time pressure or negative feedback is added, and no emotional state was measured, so this rests on the authors' framing. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-examiner">examiner</a> | examiner | assumed | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers"<br>Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>The numbers are given orally and the result is reported, with no keys, screen or microphone mentioned. That a person spoke the numbers and took the answer is assumed; the paper does not say who did, or whether the result was spoken. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Section 3.1, Experiment Design: "in the rhythm they had determined."<br>Section 2.3, Characteristics of Participating Subjects: "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."<br>Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries. |
@@ -116,7 +116,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| facet stimulus_type | `arithmetic_problems` | Arithmetic problems or the numbers of a problem, here a spoken multi-digit minuend and subtrahend. Already a candidate value (cand_facet__stimulus_type__arithmetic_problems, seen in Operation Span); digits covers only single digits 0 to 9. | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)." |
 | setting operand_size | `operand_size` | Number of digits in the numbers of an arithmetic problem, which sets its difficulty. No setting names the size of the problem. | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers" |
 
 ### Notes
@@ -197,9 +196,7 @@ Not stated: what the participant did during the 3-min adaptation (the paper also
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Mental serial subtraction (dataset label mentalArithmetic): 1 answers are still `assumed`
-- Mental serial subtraction (dataset label mentalArithmetic): 1 answers have no value that fits
-- Mental serial subtraction (dataset label mentalArithmetic): 2 differences from hedvar_mental_arithmetic__serial_subtraction
-- Mental serial subtraction (dataset label mentalArithmetic):   facet stimulus_type: [], catalog ['digits']
+- Mental serial subtraction (dataset label mentalArithmetic): 1 differences from hedvar_mental_arithmetic__serial_subtraction
 - Mental serial subtraction (dataset label mentalArithmetic):   facet emotional_aspect: ['emotion_induction'], catalog []
 - Mental serial subtraction (dataset label mentalArithmetic): relation is 'variant' but the model differs; see the lines above
 - Rest with eyes closed (dataset label rest): 0 differences from the standard form of hedtsk_rest

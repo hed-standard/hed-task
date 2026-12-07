@@ -44,7 +44,7 @@ The patient holds a button in each hand and wears earphones. Every 4 s a short l
 
 **New variant of [Stop-Signal Task](../tasks/hedtsk_stop_signal.md).** The standard stop-signal procedure with a staircase SSD, run entirely by ear: the go stimulus is a tone whose side (ear) chooses the hand. No listed variant records an auditory, lateralized go stimulus; the listed ones are fixed SSD, stop-change, proactive manipulation, reaching or saccade, and context-dependent. Patients in the operating room are a population and setting, not a different procedure.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the standard form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -72,7 +72,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a> (nearest value)** | headphones, keyboard, computer screen (differs) | stated | Methods, Behavioral paradigm: "Task stimuli were played through in-ear headphones"<br>Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands"<br>Two hand-held buttons are not a box; button_box is the nearest value. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a> | fixed time trials, adaptive trials | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "was adjusted throughout the task to ideally converge on a stopping accuracy of 50%."<br>Fixed timing (a tone every 4 s) together with a stop-signal delay that adapts to performance. |
 | Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-block-feedback">block feedback</a>** | none (differs) | inferred | Methods, Data collection procedure: "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."<br>What the feedback was, and how often it was given, is not stated. |
-| Facet: Experimental environment | no value fits | none | stated | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery."<br>The operating room has no value; see not_in_vocabulary. |
+| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | stated | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery."<br>The task was done in the operating room during awake surgery to implant stimulation leads. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | inferred | Methods, Participants: "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."<br>Methods, Participants: "21 participants (nine female, mean age: 67 years, age range: 52–78)"<br>The ages (adults, older_adults) are stated; patients is inferred: the participants were patients, but the paper does not say the task was adapted for them. |
 
 ### Settings and material
@@ -138,7 +138,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| facet experimental_environment | `operating_room` | The task is done during surgery, in the operating room, with the patient lying awake after sedation. The values (virtual_world, augmented_reality, real_world, outdoors) have nothing for a clinical or surgical setting, and the ordinary lab default is not true here. | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery." |
 | facet task_io_device | `handheld_buttons` | One button held in each hand, rather than a box on a table. button_box is the nearest value and was used. | Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands" |
 
 ### Notes
@@ -180,7 +179,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a> | inferred | Identical to the main task: a 500 Hz go tone. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a> (nearest value) | inferred | Identical to the main task: in-ear headphones and two buttons held in the hands; button_box is the nearest value. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | inferred | Identical to the main task: a tone every 4 s. With no stop signals there is no staircase. |
-| Facet: Experimental environment | no value fits | stated | Methods, Data collection procedure: "During surgery, two recording sessions took place."<br>The operating room has no value; see not_in_vocabulary. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | stated | Methods, Data collection procedure: "During surgery, two recording sessions took place."<br>Done in the operating room during the same surgery as the stop-signal task. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | inferred | Methods, Participants: "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."<br>Methods, Participants: "21 participants (nine female, mean age: 67 years, age range: 52–78)"<br>Patients with Parkinson's disease or essential tremor, as in the main task. The ages are stated; patients is inferred, since the paper does not say the task was adapted for them. |
 
 ### Settings and material
@@ -232,7 +231,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| facet experimental_environment | `operating_room` | Done during surgery, in the operating room. No value covers a clinical or surgical setting. | Methods, Data collection procedure: "During surgery, two recording sessions took place." |
 | facet task_io_device | `handheld_buttons` | One button held in each hand; button_box is the nearest value and was used. | Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands" |
 
 ### Notes
@@ -244,13 +242,12 @@ Most of this entry is inferred from 'identical to the main stop-signal task but 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Stop-signal task (dataset label stopsignal): 1 answers use the nearest value
-- Stop-signal task (dataset label stopsignal): 1 answers have no value that fits
-- Stop-signal task (dataset label stopsignal): 5 differences from the standard form of hedtsk_stop_signal
+- Stop-signal task (dataset label stopsignal): 6 differences from the standard form of hedtsk_stop_signal
 - Stop-signal task (dataset label stopsignal):   rule rule_asks: 'localize', catalog 'classify'
 - Stop-signal task (dataset label stopsignal):   facet stimulus_modality: ['auditory'], catalog ['auditory', 'visual']
 - Stop-signal task (dataset label stopsignal):   facet stimulus_type: ['tones'], catalog ['symbols', 'tones']
 - Stop-signal task (dataset label stopsignal):   facet task_io_device: ['button_box', 'headphones'], catalog ['computer_screen', 'headphones', 'keyboard']
 - Stop-signal task (dataset label stopsignal):   facet feedback: ['block_feedback'], catalog []
+- Stop-signal task (dataset label stopsignal):   facet experimental_environment: ['clinical_setting'], catalog []
 - Go-only localizer (dataset label localizer): 1 answers are still `assumed`
 - Go-only localizer (dataset label localizer): 1 answers use the nearest value
-- Go-only localizer (dataset label localizer): 1 answers have no value that fits

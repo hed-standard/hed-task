@@ -93,7 +93,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Blocked Pro/Anti-Saccade
 
     `hedvar_anti_saccade__blocked_pro_anti_saccade`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
   - -
   - Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the standard form and the prosaccade control.
 * - Emotional Anti-Saccade

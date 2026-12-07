@@ -282,7 +282,7 @@
             "self_paced_trials"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -290,7 +290,7 @@
               "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
             }
           ],
-          "reasoning": "Each next business is named when the participant reaches the current one, so travel sets the pace; the paper implies this rather than stating it. self_paced_trials is the nearest value; see not_in_vocabulary."
+          "reasoning": "Each next business is named when the participant reaches the current one, so the run waits for the participant's travel; the paper implies this rather than stating it."
         },
         "feedback": {
           "value": [],
@@ -317,7 +317,14 @@
               "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
             }
           ],
-          "reasoning": "A virtual town shown on a desktop screen, not through a headset; the definition says a headset is usual, not required, and the catalog's virtual maze tasks, also desktop, use this value."
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -455,21 +462,7 @@
         "Audio of spoken recalls",
         "Navigation path in the virtual town"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet trial_structure",
-          "proposed": "arrival_triggered_trials",
-          "description": "Each trial event (here an item to study, or the next target) comes when the player reaches a goal in the environment, so the player's travel sets the pace. Differs from self_paced_trials, where the player starts a trial when ready.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "The paper does not say whether EEG was analyzed or recorded in usable form during town learning, how long it took, or whether the participant was told the layout would matter later."
     },
     {
@@ -745,7 +738,7 @@
             "self_paced_trials"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -758,7 +751,7 @@
               "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
             }
           ],
-          "reasoning": "Each item appears when the participant reaches the business, so the pace is set by how quickly the participant travels, not by a fixed clock and not by a ready press. self_paced_trials is the nearest value; see not_in_vocabulary."
+          "reasoning": "Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock."
         },
         "feedback": {
           "value": [],
@@ -785,7 +778,14 @@
               "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
             }
           ],
-          "reasoning": "A virtual town shown on a desktop screen, not through a headset; the definition says a headset is usual, not required, and the catalog's virtual maze tasks, also desktop, use this value."
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1231,19 +1231,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
-          "proposed": "arrival_triggered_trials",
-          "description": "Each trial event (here an item to study, or the next target) comes when the player reaches a goal in the environment, so the player's travel sets the pace. Differs from self_paced_trials, where the player starts a trial when ready.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet stimulus_type",
           "proposed": "beep",
           "description": "A signal sound the paper calls a beep, not described further. tones is the nearest value and is not given.",
@@ -1565,7 +1552,14 @@
               "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
             }
           ],
-          "reasoning": "A virtual town shown on a desktop screen, not through a headset; the definition says a headset is usual, not required, and the catalog's virtual maze tasks, also desktop, use this value."
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -2057,7 +2051,14 @@
               "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
             }
           ],
-          "reasoning": "A virtual town shown on a desktop screen, not through a headset; the definition says a headset is usual, not required, and the catalog's virtual maze tasks, also desktop, use this value."
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

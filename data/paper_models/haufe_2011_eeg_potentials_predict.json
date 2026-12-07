@@ -137,6 +137,19 @@
           ],
           "reasoning": "A simulated car, driven with a wheel and pedals."
         },
+        "controlled_dimensions": {
+          "value": "several",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 1.1 Experimental setup",
+              "quote": "to drive a virtual racing car using the steering wheel and gas/brake pedals (automatic clutch), and to tightly follow a computer-controlled lead vehicle"
+            }
+          ],
+          "reasoning": "The participant steers with the wheel through the curves and sets the speed with the gas and brake pedals to keep the distance to the lead car."
+        },
         "challenge": {
           "value": "moving_target",
           "basis": "stated",
@@ -282,6 +295,7 @@
         },
         "task_io_device": {
           "value": [
+            "steering_wheel",
             "pedal",
             "computer_screen"
           ],
@@ -299,7 +313,7 @@
               "quote": "to drive a virtual racing car using the steering wheel and gas/brake pedals (automatic clutch)"
             }
           ],
-          "reasoning": "Gas and brake pedals and three monitors are in the vocabulary, and both values given mean exactly what the paper describes, so the fit is exact. The steering wheel is not in the vocabulary: joystick is the nearest value but does not describe it, so it is not given and is named in not_in_vocabulary."
+          "reasoning": "A steering wheel, gas and brake pedals and three monitors; each value given means what the paper describes."
         },
         "trial_structure": {
           "value": [
@@ -337,8 +351,10 @@
           "reasoning": "The circle shows all the time whether the participant is within the required distance. No score or right-or-wrong signal for the braking responses is described; a crash is seen in the scene."
         },
         "experimental_environment": {
-          "value": [],
-          "basis": "inferred",
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -352,7 +368,14 @@
               "quote": "the signal quality in real-world recordings will be significantly degraded compared to the laboratory setting"
             }
           ],
-          "reasoning": "The simulated road is shown on desktop monitors in front of a simulator seat, not in an immersive scene through a headset, so virtual_world is not given; the setting is the ordinary lab."
+          "reasoning": "The participant drives along a simulated road shown on three monitors in front of a simulator seat."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -373,7 +396,7 @@
       },
       "settings": [
         {
-          "setting": "interstimulus_interval",
+          "setting": "disturbance_interval",
           "value": "20-40, randomized",
           "unit": "s",
           "basis": "stated",
@@ -384,7 +407,7 @@
               "quote": "the lead vehicle occasionally (20–40 s inter-stimulus-interval, randomized) decelerated abruptly"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper calls it the inter-stimulus interval; the disturbance is the braking of the lead car."
         },
         {
           "setting": "number_of_trials",
@@ -429,7 +452,7 @@
           "reasoning": "Three blocks of 45 min of driving (135 min) plus two rests of 10 to 15 min between them (20 to 30 min). Time for setup and instructions is not stated and not included."
         },
         {
-          "setting": "target_speed",
+          "setting": "travel_speed",
           "value": "100",
           "unit": "km/h",
           "basis": "stated",
@@ -440,7 +463,7 @@
               "quote": "to tightly follow a computer-controlled lead vehicle at a driving speed of 100 km h−1"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The speed of the lead car, which the participant matches to stay within 20 m of it."
         },
         {
           "setting": "following_distance",
@@ -457,8 +480,8 @@
           "reasoning": ""
         },
         {
-          "setting": "lead_vehicle_deceleration",
-          "value": "from 100 to 60-80, randomized; back to 100 after 3 s",
+          "setting": "disturbance_size",
+          "value": "the lead car's speed drops from 100 to 60-80, randomized; back to 100 after 3 s",
           "unit": "km/h",
           "basis": "stated",
           "evidence": [
@@ -777,32 +800,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "steering_wheel",
-          "description": "A vehicle steering wheel as an input device, as in driving simulators. joystick ('a joystick or similar handle') is the nearest value and was not given.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "to drive a virtual racing car using the steering wheel and gas/brake pedals (automatic clutch)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting target_speed",
-          "proposed": "target_speed",
-          "description": "The speed the participant is told to keep, or that the followed object keeps, in a Keep control game.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "to tightly follow a computer-controlled lead vehicle at a driving speed of 100 km h−1"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "setting following_distance",
           "proposed": "following_distance",
           "description": "The distance to a followed object that the participant must keep (here at most 20 m).",
@@ -811,19 +808,6 @@
               "source": "paper",
               "where": "Methods, 1.1 Experimental setup",
               "quote": "While the participants were within the desired maximal distance of 20 m"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting lead_vehicle_deceleration",
-          "proposed": "perturbation_size",
-          "description": "How large the change is that the participant must react to in a Keep control game: here the speed the lead car drops to (60-80 km/h from 100).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "decelerated abruptly to between 60 and 80 km h−1 (randomized)"
             }
           ],
           "reasoning": ""

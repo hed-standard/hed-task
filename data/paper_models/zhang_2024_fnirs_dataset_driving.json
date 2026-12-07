@@ -389,7 +389,9 @@
           "reasoning": "The paper says nothing about feedback on the key presses, so none is assumed."
         },
         "experimental_environment": {
-          "value": [],
+          "value": [
+            "virtual_world"
+          ],
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -399,7 +401,14 @@
               "quote": "VTD software sends driving scenario data and exports VTD segments to a monitor for video visualization."
             }
           ],
-          "reasoning": "The drive is shown on a monitor in a driving simulator; no headset, surround projection or motion platform is described, so virtual_world (an immersive scene) is not given."
+          "reasoning": "The participant rides through a simulated drive shown on a monitor in a driving simulator; no headset, surround projection or motion platform is described."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -472,9 +481,9 @@
           "reasoning": "The number of days is inferred, not stated."
         },
         {
-          "setting": "ego_vehicle_speed",
+          "setting": "travel_speed",
           "value": "70",
-          "unit": "km/h",
+          "unit": "km/h (the automated vehicle the participant rides in)",
           "basis": "stated",
           "evidence": [
             {
@@ -775,19 +784,6 @@
               "source": "paper",
               "where": "Table 2",
               "quote": ""
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting ego_vehicle_speed",
-          "proposed": "vehicle_speed",
-          "description": "The speed of the simulated vehicle the participant drives or rides in. The same proposal was made for cao_2019_sustained_attention_driving.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Building fourteen types of highly automated driving scenarios",
-              "quote": "ego vehicle simply moves straight ahead on a three-lane road at 70 km/h."
             }
           ],
           "reasoning": ""

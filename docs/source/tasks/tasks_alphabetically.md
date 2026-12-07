@@ -1,6 +1,6 @@
 # Tasks alphabetically
 
-All 112 tasks in name order, each with the task family it is filed
+All 113 tasks in name order, each with the task family it is filed
 under. [Tasks by family](tasks_by_family.md) presents the same tasks grouped by
 family.
 
@@ -211,6 +211,10 @@ Incidental encoding of images followed by a test with old, new, and lure items; 
 ## [Monetary Incentive Delay](hedtsk_monetary_incentive_delay.md)
 
 Cue predicts potential monetary gain or loss; speeded target response determines outcome. Striatal activity to cues indexes reward anticipation. Filed under [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md). Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../processes/reward_anticipation_and_motivation.html#hed-reward-anticipation">Reward anticipation</a></span><span><a href="../processes/reward_anticipation_and_motivation.html#hed-incentive-salience">Incentive salience</a></span><span><a href="../processes/reward_anticipation_and_motivation.html#hed-approach-motivation">Approach motivation</a></span><span><a href="../processes/motor_preparation_timing_and_execution.html#hed-response-execution">Response execution</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>MID</span><span>Monetary Incentive Delay</span></span></span>, <span class="pop" tabindex="0">3 variants<span class="pop-card"><span><a href="hedtsk_monetary_incentive_delay.html#variants">MID with Drug Cues</a></span><span><a href="hedtsk_monetary_incentive_delay.html#variants">Passive MID</a></span><span><a href="hedtsk_monetary_incentive_delay.html#variants">MID with Effort Component</a></span></span></span>.
+
+## [Motor Imagery](hedtsk_motor_imagery.md)
+
+On a cue, the participant imagines making a movement of a part of the body - a hand, a foot, the tongue, the legs in walking - for a few seconds without moving; the measure is the brain activity recorded while the movement is imagined. Filed under [Motor performance and speeded response tasks](families/motor_performance.md). Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../processes/motor_preparation_timing_and_execution.html#hed-motor-planning">Motor planning</a></span><span><a href="../processes/motor_preparation_timing_and_execution.html#hed-motor-preparation">Motor preparation</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Kinesthetic Motor Imagery</span><span>Imagined Movement</span><span>Motor Imagery Paradigm</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="hedtsk_motor_imagery.html#variants">Other Body Parts</a></span><span><a href="hedtsk_motor_imagery.html#variants">Blocked Imagery</a></span><span><a href="hedtsk_motor_imagery.html#variants">With Neurofeedback</a></span><span><a href="hedtsk_motor_imagery.html#variants">Cursor Control</a></span><span><a href="hedtsk_motor_imagery.html#variants">Imagined Walking with an Exoskeleton</a></span><span><a href="hedtsk_motor_imagery.html#variants">Visual Imagery Instruction</a></span></span></span>.
 
 ## [Motor Sequence Learning](hedtsk_motor_sequence_learning.md)
 
@@ -508,6 +512,7 @@ Mirror Tracing <hedtsk_mirror_tracing>
 Mismatch Negativity <hedtsk_mismatch_negativity>
 Mnemonic Similarity <hedtsk_mnemonic_similarity>
 Monetary Incentive Delay <hedtsk_monetary_incentive_delay>
+Motor Imagery <hedtsk_motor_imagery>
 Motor Sequence Learning <hedtsk_motor_sequence_learning>
 Multi-Armed Bandit <hedtsk_multi_armed_bandit>
 Multiple Object Tracking <hedtsk_multiple_object_tracking>

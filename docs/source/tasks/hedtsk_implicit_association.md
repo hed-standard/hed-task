@@ -20,7 +20,8 @@ of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) expl
 parts. A variant states only what it changes.
 
 - **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** every rule takes the default of the game type
+- **Game rules:** the answers that differ from the defaults of the game type
+  - *Does the rule change during play?* <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
 - **Game motivators:**
   - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure

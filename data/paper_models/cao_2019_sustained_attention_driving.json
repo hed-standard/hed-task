@@ -135,6 +135,19 @@
           ],
           "reasoning": "What is controlled is a simulated car, steered with a wheel."
         },
+        "controlled_dimensions": {
+          "value": "one",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "participants only reacted to the lane-perturbation event by turning the steering wheel and did not have to control the accelerator or brake pedals in this experiment."
+            }
+          ],
+          "reasoning": "The participant only steers; the simulator holds the speed and the pedals are not used."
+        },
         "challenge": {
           "value": "disturbances",
           "basis": "inferred",
@@ -262,10 +275,8 @@
           "reasoning": ""
         },
         "social_aspect": {
-          "value": [
-            "being_observed"
-          ],
-          "basis": "stated",
+          "value": [],
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -279,12 +290,14 @@
               "quote": "The experimenters visually observed the subjects’ facial features ... via the surveillance video to determine whether the subject took his/her eyes off the road."
             }
           ],
-          "reasoning": "The paper does not say whether the drivers were told about the camera; it is mounted on the dashboard in front of them."
+          "reasoning": "The drivers were monitored from the control room by a dashboard camera, to check where they were looking. Being watched is not part of the design, so being_observed is not given."
         },
         "task_io_device": {
-          "value": [],
-          "basis": "inferred",
-          "fit": "none",
+          "value": [
+            "steering_wheel"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -292,7 +305,7 @@
               "quote": "participants only reacted to the lane-perturbation event by turning the steering wheel and did not have to control the accelerator or brake pedals in this experiment."
             }
           ],
-          "reasoning": "The response device is a steering wheel and the display is six projection screens around a real vehicle frame; neither is in the vocabulary, so the list is empty. See not_in_vocabulary."
+          "reasoning": "The response device is a steering wheel. The display is six projection screens around a real vehicle frame on a motion platform; neither is in the vocabulary, so only the wheel is given. See not_in_vocabulary."
         },
         "trial_structure": {
           "value": [
@@ -353,6 +366,13 @@
           ],
           "reasoning": "Projection screens all around, not a headset."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -385,7 +405,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "disturbance_interval",
           "value": "5-10",
           "unit": "s from the end of one trial to the next drift",
           "basis": "stated",
@@ -399,7 +419,7 @@
           "reasoning": ""
         },
         {
-          "setting": "vehicle_speed",
+          "setting": "travel_speed",
           "value": "100",
           "unit": "km/h",
           "basis": "stated",
@@ -670,19 +690,6 @@
       "not_in_vocabulary": [
         {
           "part": "facet task_io_device",
-          "proposed": "steering_wheel",
-          "description": "A vehicle steering wheel as the response device. `joystick` ('a joystick or similar handle') is the nearest value but was not used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "participants only reacted to the lane-perturbation event by turning the steering wheel and did not have to control the accelerator or brake pedals in this experiment."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
           "proposed": "projection_screen",
           "description": "Projected scenes on screens surrounding the participant (here six, near 360 degrees). Neither `computer_screen` nor `head_mounted_display` is true.",
           "evidence": [
@@ -703,19 +710,6 @@
               "source": "paper",
               "where": "Methods, Virtual-reality driving environment",
               "quote": "A VR driving environment with a dynamic driving simulator mounted on a six-degree-of-freedom Stewart motion platform ..."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting",
-          "proposed": "vehicle_speed",
-          "description": "The speed of the simulated vehicle.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Virtual-reality driving environment",
-              "quote": "The refresh rate of the scenario frame was set to emulate cruising at a speed of 100 km/hr."
             }
           ],
           "reasoning": ""

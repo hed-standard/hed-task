@@ -172,10 +172,23 @@
           ],
           "reasoning": "What is kept under control is the participant's own gait on the treadmill, which the definition of own_body names (posture or gait)."
         },
-        "challenge": {
-          "value": "disturbances",
+        "controlled_dimensions": {
+          "value": "one",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "When walking on the treadmill with contrasting belt speeds, humans first have a very asymmetric stepping pattern that gradually becomes more symmetric with practice."
+            }
+          ],
+          "reasoning": "The participant controls one thing, the stepping pattern; the belts set the walking speed and there is nothing else to operate. Counting quantities fits the body less well than a vehicle or a cursor."
+        },
+        "challenge": {
+          "value": "sustained_disturbance",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -193,7 +206,7 @@
               "quote": "Participants increased step-length asymmetry during split-belt adaptation and demonstrated after-effects during post-adaptation (Fig. 5)."
             }
           ],
-          "reasoning": "disturbances is the closest value: the split comes at a time the participant cannot predict, it pushes the gait off its usual symmetric pattern, and the participant corrects. It does not quite fit, because the definition describes pushes that come and go at unpredictable times, while here there is one change that lasts 15 minutes: the relation between the legs' actions and their effect is altered for the whole period, the correction is a slow adaptation over hundreds of strides, and removing the change produces after-effects in the opposite direction. hold_steady fits the tied-belt walking before the split but not the condition the study is about. The gap is named under not_in_vocabulary."
+          "reasoning": "The belts are split once, at a time the participant cannot predict, and stay split for 15 minutes: the gait is pushed off its usual symmetric pattern, the correction is a slow adaptation over hundreds of strides, and removing the split produces after-effects in the opposite direction. That is sustained_disturbance. disturbances describes pushes that come and go and are corrected each time; hold_steady fits the tied-belt walking before the split but not the condition the study is about."
         }
       },
       "motivators": {
@@ -374,6 +387,13 @@
           ],
           "reasoning": "Walking on a laboratory treadmill, with no virtual scene and not outdoors."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -440,9 +460,9 @@
           "reasoning": ""
         },
         {
-          "setting": "belt_speed",
+          "setting": "travel_speed",
           "value": "tied 0.6, then 1.2, then 0.9; split right 1.2 and left 0.6 (2:1, faster belt under the dominant right foot); tied 0.9",
-          "unit": "m/s",
+          "unit": "m/s (speed of each treadmill belt)",
           "basis": "stated",
           "evidence": [
             {
@@ -464,6 +484,20 @@
               "source": "paper",
               "where": "Fig. 2 caption",
               "quote": "After a 15 min adaptation period, the belts were, without warning, abruptly returned to the same speed (v = 0.9 m/s, 0.2 m/s2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "disturbance_size",
+          "value": "2:1 (right belt 1.2 m/s, left belt 0.6 m/s)",
+          "unit": "ratio of the two belt speeds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment design",
+              "quote": "Next, the belt speeds were abruptly split to a 2:1 ratio within 1.5 s (vright = 1.2 m/s, vleft = 0.6 m/s, a = 0.2 m/s2) for a 15 min period referred to as adaptation."
             }
           ],
           "reasoning": ""
@@ -713,24 +747,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule challenge",
-          "proposed": "altered_dynamics",
-          "description": "The relation between the player's actions and their effect is changed for a lasting period - belts under the two feet at different speeds, a force field on the arm, a rotated cursor - and the player adapts to it over many movements; when the change is removed, after-effects appear. disturbances describes brief pushes at unpredictable times and was given as the nearest value.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "When walking on the treadmill with contrasting belt speeds, humans first have a very asymmetric stepping pattern that gradually becomes more symmetric with practice."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Behavioural performance",
-              "quote": "Participants increased step-length asymmetry during split-belt adaptation and demonstrated after-effects during post-adaptation (Fig. 5)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "phases",
           "proposed": "baseline, adaptation, washout",
           "description": "The phases of a motor adaptation design: baseline (the unperturbed condition before the change), adaptation (the lasting change is in force and the movement is relearned) and washout or de-adaptation (the change is removed and the after-effects are measured as they fade).",
@@ -765,19 +781,6 @@
               "source": "paper",
               "where": "Methods, Behavioural data",
               "quote": "The treadmill was instrumented with force transducers under each belt to capture foot contact events for each limb"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting belt_speed",
-          "proposed": "belt_speed",
-          "description": "The speed of each treadmill belt in each condition, and the ratio between the belts when they are split.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment design",
-              "quote": "Next, the belt speeds were abruptly split to a 2:1 ratio within 1.5 s (vright = 1.2 m/s, vleft = 0.6 m/s, a = 0.2 m/s2) for a 15 min period referred to as adaptation."
             }
           ],
           "reasoning": ""

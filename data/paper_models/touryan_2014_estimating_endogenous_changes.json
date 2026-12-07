@@ -216,6 +216,19 @@
           ],
           "reasoning": "A simulated car steered with a wheel."
         },
+        "controlled_dimensions": {
+          "value": "one",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
+            }
+          ],
+          "reasoning": "The participant only steers; the computer holds the speed."
+        },
         "challenge": {
           "value": "disturbances",
           "basis": "stated",
@@ -346,10 +359,11 @@
         },
         "task_io_device": {
           "value": [
+            "steering_wheel",
             "computer_screen"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -362,7 +376,7 @@
               "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
             }
           ],
-          "reasoning": "The response device is a steering wheel, which is not in the vocabulary (see not_in_vocabulary); the pedals were present but the speed was computer controlled. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
+          "reasoning": "The response device is a steering wheel; the pedals were present but the speed was computer controlled, so pedal is not given. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
         },
         "trial_structure": {
           "value": [
@@ -403,8 +417,10 @@
           "reasoning": "The paper calls the rumble-strip noise feedback, but it comes only when the car drifts far beyond the road edge; it is not trial, block or continuous feedback. See not_in_vocabulary."
         },
         "experimental_environment": {
-          "value": [],
-          "basis": "inferred",
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -413,7 +429,14 @@
               "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
             }
           ],
-          "reasoning": "A driving simulator on a screen; the paper does not describe it as immersive, so virtual_world is not given."
+          "reasoning": "A simulated highway shown on a screen, which the participant is driven along and steers on."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -651,19 +674,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "steering_wheel",
-          "description": "A vehicle steering wheel as the response device. `joystick` ('a joystick or similar handle') is the nearest value but was not used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "that utilized steering wheel and foot pedal controls"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet feedback",
           "proposed": "limit_warning",
           "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
@@ -675,40 +685,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule controlled_dimensions",
-          "proposed": "controlled_dimensions: one | several",
-          "description": "A Keep control rule for how many dimensions of the controlled thing the player operates: `one` (steering only, the simulator holds the speed) or `several` (steering and speed). It is what tells this study's calibration drive from its driving task, and the cruise and manual conditions of other driving studies from each other; `challenge` cannot say it because it takes one value.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting disturbance_interval",
-          "proposed": "disturbance_interval",
-          "description": "Time between disturbances in a Keep control game, or the minimum time the controlled thing must be back on course before the next one. `interstimulus_interval` ('blank time between two stimuli') does not fit a continuous drive.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "notes": "Not stated in the paper: the vehicle's speed, the size and rate of the perturbations (only 'random intervals' and the 8 s rule), the instruction wording, the display (one screen, its size), and whether calibration data entered any analysis; the abstract and results report no calibration result. The paper calls the session's three tasks 'phases'; none is the vocabulary's calibration phase. Challenge rule and settings against other driving studies: challenge is disturbances here, in the driving task, in Cao et al. 2019, and would be the same in the BCIT Speed Control and Traffic Complexity studies (on004122, on004123, which the paper does not cover). The vocabulary cannot tell steering-only from steering-and-speed control (proposed rule controlled_dimensions), has no setting for perturbation rate or size, visual or traffic complexity, or vehicle speed, and challenge takes one value, so traffic to avoid on top of perturbations could not be coded as both disturbances and hazards_and_goals. So the challenge rule and the settings are not enough to tell this task from speed-control or traffic-complexity driving studies. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
+      "notes": "Not stated in the paper: the vehicle's speed, the size and rate of the perturbations (only 'random intervals' and the 8 s rule), the instruction wording, the display (one screen, its size), and whether calibration data entered any analysis; the abstract and results report no calibration result. The paper calls the session's three tasks 'phases'; none is the vocabulary's calibration phase. Challenge rule and settings against other driving studies: challenge is disturbances here, in the driving task, in Cao et al. 2019, and would be the same in the BCIT Speed Control and Traffic Complexity studies (on004122, on004123, which the paper does not cover). Steering-only and steering-and-speed control are told apart by the rule controlled_dimensions. The settings disturbance_interval, disturbance_size and travel_speed hold the rate and size of the perturbations and the vehicle speed. There is no setting for visual or traffic complexity, and challenge takes one value, so traffic to avoid on top of perturbations could not be coded as both disturbances and hazards_and_goals. So the challenge rule and the settings are not enough to tell this task from traffic-complexity driving studies; cruise against manual speed control is told by controlled_dimensions. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
     },
     {
       "task_label": "Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange)",
@@ -746,6 +725,24 @@
           ],
           "reasoning": "A simulated car with steering wheel, accelerator and brake."
         },
+        "controlled_dimensions": {
+          "value": "several",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Participants were asked to maintain both the vehicle position and speed."
+            }
+          ],
+          "reasoning": "The participant steers and also sets the speed with the accelerator and brake, keeping to the posted limit."
+        },
         "challenge": {
           "value": "disturbances",
           "basis": "inferred",
@@ -767,7 +764,7 @@
               "quote": "Again, the simulated environment was minimal and included no traffic or scenery."
             }
           ],
-          "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is not something challenge can say; see not_in_vocabulary (controlled_dimensions)."
+          "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is said by the rule controlled_dimensions."
         }
       },
       "motivators": {
@@ -847,11 +844,11 @@
         "stimulus_type": {
           "value": [
             "scenes",
-            "digits",
+            "numbers",
             "nonvocal_sounds"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -869,7 +866,7 @@
               "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
             }
           ],
-          "reasoning": "A rendered highway (scenes); the digital speedometer and the speed-limit numbers, multi-digit numerals for which digits (single digits 0 to 9) is only the nearest value (see not_in_vocabulary); rumble-strip noise (nonvocal_sounds), inferred from the calibration task."
+          "reasoning": "A rendered highway (scenes); the digital speedometer and the values on the speed-limit signs (numbers); rumble-strip noise (nonvocal_sounds), inferred from the calibration task."
         },
         "emotional_aspect": {
           "value": [],
@@ -887,11 +884,12 @@
         },
         "task_io_device": {
           "value": [
+            "steering_wheel",
             "pedal",
             "computer_screen"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -909,7 +907,7 @@
               "quote": "that utilized steering wheel and foot pedal controls"
             }
           ],
-          "reasoning": "Accelerator and brake pedals are stated; the paper says only 'the screen', so computer_screen is inferred. The steering wheel is not in the vocabulary (see not_in_vocabulary). The kind of screen is not stated."
+          "reasoning": "A steering wheel and accelerator and brake pedals are stated; the paper says only 'the screen', so computer_screen is inferred."
         },
         "trial_structure": {
           "value": [
@@ -955,8 +953,10 @@
           "reasoning": "The rumble-strip noise of the calibration task is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target. See not_in_vocabulary."
         },
         "experimental_environment": {
-          "value": [],
-          "basis": "inferred",
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -965,7 +965,14 @@
               "quote": "Again, the simulated environment was minimal and included no traffic or scenery."
             }
           ],
-          "reasoning": "A driving simulator on a screen; not described as immersive."
+          "reasoning": "The same simulated highway, shown on a screen, which the participant drives along."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1000,7 +1007,7 @@
           "reasoning": ""
         },
         {
-          "setting": "vehicle_speed",
+          "setting": "travel_speed",
           "value": "25 or 45",
           "unit": "mph, posted speed limits the driver keeps to",
           "basis": "stated",
@@ -1270,19 +1277,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "steering_wheel",
-          "description": "A vehicle steering wheel as the response device. `joystick` ('a joystick or similar handle') is the nearest value but was not used.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "that utilized steering wheel and foot pedal controls"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet feedback",
           "proposed": "limit_warning",
           "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
@@ -1294,66 +1288,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule controlled_dimensions",
-          "proposed": "controlled_dimensions: one | several",
-          "description": "A Keep control rule for how many dimensions of the controlled thing the player operates: `one` (steering only, the simulator holds the speed) or `several` (steering and speed). It is what tells this study's calibration drive from its driving task, and the cruise and manual conditions of other driving studies from each other; `challenge` cannot say it because it takes one value.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting disturbance_interval",
-          "proposed": "disturbance_interval",
-          "description": "Time between disturbances in a Keep control game, or the minimum time the controlled thing must be back on course before the next one. `interstimulus_interval` ('blank time between two stimuli') does not fit a continuous drive.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "numbers",
-          "description": "Multi-digit numerals, such as a digital speedometer readout or the values on speed-limit signs. `digits` ('Single digits 0 to 9') is the nearest value.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting vehicle_speed",
-          "proposed": "vehicle_speed",
-          "description": "The speed of the simulated vehicle, or the speed the driver is told to keep.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "notes": "Inferred from 'similar to the calibration task': the perturbations, the 8 s rule and the rumble-strip noise, which are described only for calibration. Not stated: the instruction wording beyond maintaining position and speed, how the perturbations relate to speed, whether speed-keeping was measured (only lane deviation is analysed), and how the speed-limit changes were scheduled beyond 'regular intervals'. The paper found no significant increase in mean lane deviation across blocks but a steeper rise within later blocks. Challenge rule and settings against other driving studies: the only difference from the calibration task (speed control) is not expressible in the vocabulary; it is carried by the proposed rule controlled_dimensions and the proposed setting vehicle_speed. BCIT Speed Control (on004122, cruise vs. manual, stronger and more frequent perturbations) and Traffic Complexity (on004123, pedestrians and traffic, perturbation frequency) would code with the same game type and challenge value; perturbation frequency and visual complexity have no setting. So the challenge rule and settings are not enough to tell these driving studies apart. The README files of on004121, on004122 and on004123 name this paper but describe other tasks (Mind Wandering with audio, Speed Control A/B of 45 minutes, Traffic Complexity with pedestrians and traffic) that the paper does not cover. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
+      "notes": "Inferred from 'similar to the calibration task': the perturbations, the 8 s rule and the rumble-strip noise, which are described only for calibration. Not stated: the instruction wording beyond maintaining position and speed, how the perturbations relate to speed, whether speed-keeping was measured (only lane deviation is analysed), and how the speed-limit changes were scheduled beyond 'regular intervals'. The paper found no significant increase in mean lane deviation across blocks but a steeper rise within later blocks. Challenge rule and settings against other driving studies: the only difference from the calibration task (speed control) is carried by the rule controlled_dimensions and the setting travel_speed. BCIT Speed Control (on004122, cruise vs. manual, stronger and more frequent perturbations) and Traffic Complexity (on004123, pedestrians and traffic, perturbation frequency) would code with the same game type and challenge value; perturbation frequency and strength would go under disturbance_interval and disturbance_size, and visual complexity has no setting. So the challenge rule alone does not tell these driving studies apart; controlled_dimensions and the settings do so in part. The README files of on004121, on004122 and on004123 name this paper but describe other tasks (Mind Wandering with audio, Speed Control A/B of 45 minutes, Traffic Complexity with pedestrians and traffic) that the paper does not cover. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
     },
     {
       "task_label": "RSVP image triage task",
@@ -1639,6 +1576,13 @@
           "reasoning": "No feedback is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

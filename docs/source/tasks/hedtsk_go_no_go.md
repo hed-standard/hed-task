@@ -80,7 +80,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Emotional Go/No-Go
 
     `hedvar_go_no_go__emotional_go_no_go`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
   - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
   - Go and no-go are defined by facial expression or emotional word, with the assignment reversed in other blocks; the structure is unchanged.
 * - Reward/Punishment Go/No-Go

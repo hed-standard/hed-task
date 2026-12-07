@@ -52,6 +52,7 @@
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | `none` | - | No MMN entry despite its size in the ERP literature |
 | [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md) | `exact` | [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | Added to the Atlas after the 2025 harvest |
 | [Monetary Incentive Delay Task](../tasks/hedtsk_monetary_incentive_delay.md) | `exact` | [monetary incentive delay task](https://www.cognitiveatlas.org/task/id/trm_4f23fc8c42d28) | Zero concepts |
+| [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | `exact` | [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | Same task; the Atlas entry names finger tapping and reaching as examples of the movement imagined |
 | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | `close` | [sequence recall/learning](https://www.cognitiveatlas.org/task/id/trm_4c8a83cac75f5) | Atlas sequence recall/learning is broader than motor sequence learning |
 | [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md) | `close` | [Volatile Bandit](https://www.cognitiveatlas.org/task/id/trm_5696b180169bd) | Atlas has Volatile and contextual bandit variants but no canonical bandit entry |
 | [Multiple Object Tracking Task](../tasks/hedtsk_multiple_object_tracking.md) | `none` | - | No MOT entry; visual pursuit/tracking is smooth pursuit, a different paradigm |

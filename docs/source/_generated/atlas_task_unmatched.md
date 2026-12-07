@@ -1,4 +1,4 @@
-### Experimental paradigms not in the Catalog (457)
+### Experimental paradigms not in the Catalog (456)
 
 | Atlas entry | Definition chars | Concepts |
 |---|---|---|
@@ -172,7 +172,6 @@
 | [Hungry Donkey Task](https://www.cognitiveatlas.org/task/id/trm_50b40bca8cf83) | 500 | 3 |
 | [ideational praxis task](https://www.cognitiveatlas.org/task/id/trm_5798d0fbe2bd1) | 592 | 2 |
 | [image monitoring](https://www.cognitiveatlas.org/task/id/trm_5667436296862) | 181 | - |
-| [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | 75 | 3 |
 | [imagined objects/scenes](https://www.cognitiveatlas.org/task/id/trm_4c89903149aeb) | 128 | 2 |
 | [immediate memory task](https://www.cognitiveatlas.org/task/id/trm_4fba857ad04ac) | 194 | 2 |
 | [incentive modulated antisaccade task](https://www.cognitiveatlas.org/task/id/trm_565a2e79b22f2) | 2526 | 2 |

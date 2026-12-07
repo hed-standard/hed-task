@@ -346,7 +346,7 @@
             "trial_feedback"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -354,9 +354,16 @@
               "quote": "Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen. If no response was given, “No Response” was displayed. The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.”"
             }
           ],
-          "reasoning": "After every game the player learns the outcome, but there is no right or wrong move: the screen shows both players' moves and who won. trial_feedback is defined as right or wrong after each trial, so it is only the nearest value. See not_in_vocabulary."
+          "reasoning": "After every game the player learns how it came out: the screen shows both players' moves and who won. There is no right or wrong move."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -751,19 +758,6 @@
               "source": "paper",
               "where": "Methods, Stimuli and experiment",
               "quote": "Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie. For each player, wins, losses, or draws therefore have equal probability."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet feedback",
-          "proposed": "outcome_feedback",
-          "description": "After each trial the player sees the outcome of a game with no correct move - here both players' moves and who won - rather than whether the response was right or wrong.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment",
-              "quote": "Participants saw the response of player 1 on the left of the screen, and the response of player 2 on the right of the screen."
             }
           ],
           "reasoning": ""

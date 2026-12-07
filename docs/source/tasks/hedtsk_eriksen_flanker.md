@@ -94,7 +94,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Numerical Flanker
 
     `hedvar_eriksen_flanker__numerical_flanker`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
   - -
   - Digits replace arrows and the participant classifies the central digit against a boundary (larger or smaller than 5) while flanking digits fall on the same or the other side.
 * - Combined Flanker + Go/No-Go

@@ -29,9 +29,9 @@ The difference in scale follows from the difference in purpose.
 
 |  | The Catalog | Cognitive Atlas |
 |---|---|---|
-| Experimental paradigms | 112 | 857 |
+| Experimental paradigms | 113 | 857 |
 | Cognitive processes or concepts | 172 | 918 |
-| Links between the two | 533 | 1422 |
+| Links between the two | 535 | 1422 |
 | Mean processes or concepts per paradigm | 4.72 | 1.66 |
 | Variants | {{ n_variants }} | not modelled |
 
@@ -116,7 +116,7 @@ them was checked. Inclusion tests and variants have no Atlas equivalent at all.
 The traffic runs both ways, and the Atlas holds several things worth keeping in view.
 
 - **Breadth.** 857 task entries and 918 concepts against
-  112 and 172 here. For a construct the Catalog does not cover, the
+  113 and 172 here. For a construct the Catalog does not cover, the
   Atlas usually has something.
 - **A concept relation graph.** 1398 `KINDOF` and `PARTOF` edges between
   concepts. The Catalog groups processes into categories but asserts no relations

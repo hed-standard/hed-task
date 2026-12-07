@@ -474,6 +474,13 @@
           "evidence": [],
           "reasoning": "An MRI scanner; no value applies."
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -1141,7 +1148,14 @@
               "quote": "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."
             }
           ],
-          "reasoning": "A computer-generated maze moved through with a first-person game engine, on a projection screen rather than a headset; the definition says usually through a headset, and the catalog codes desktop virtual mazes as virtual_world."
+          "reasoning": "A computer-generated maze moved through with a first-person game engine, on a projection screen."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1554,9 +1568,9 @@
           "reasoning": "No judgment about one's own memory is described."
         },
         "interval_filler": {
-          "value": "",
+          "value": "sleep",
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1574,7 +1588,7 @@
               "quote": "Before leaving the laboratory, all participants were reminded to wear the actimeter and to fill out the sleep diary until the third visit, which was scheduled two days later (thus allowing for one full recovery night)."
             }
           ],
-          "reasoning": "The interval holds a 15-min break, about 1 h 43 min of sleep in the scanner, the rest of that night asleep at home, a day awake, and a full recovery night. Sleep is what the study is about, and it is neither an unfilled interval, nor a distraction job, nor an interference list, so the value is left empty. The proposed name is in not_in_vocabulary."
+          "reasoning": "The interval holds a 15-min break, about 1 h 43 min of sleep in the scanner, the rest of that night asleep at home, a day awake, and a full recovery night. Sleep is what the study is about."
         },
         "study_and_test": {
           "value": "separate",
@@ -1789,6 +1803,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "In the laboratory."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -2027,24 +2048,6 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "rule interval_filler",
-          "proposed": "sleep",
-          "description": "The retention interval holds sleep (here about 1 h 43 min recorded in the scanner, the rest of the night at home, and a recovery night). Same proposal as in duan_2025_electrophysiological_signatures_underlying.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Brain decoding approach to revealing reactivation in sleep",
-              "quote": "After the game session and a short pause outside the scanner, the participants were invited to sleep in the scanner, while continuous EEG-fMRI data was recorded"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Before leaving the laboratory, all participants were reminded to wear the actimeter and to fill out the sleep diary until the third visit, which was scheduled two days later (thus allowing for one full recovery night)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "rule study_job",
           "proposed": "play_game",
           "description": "The material is taken in while playing a game with its own goal (here searching the faces for a target), and the test is about features of the game that were never set as material to learn (here where each face was).",
@@ -2235,7 +2238,14 @@
               "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
             }
           ],
-          "reasoning": "The virtual maze of the game; the display is not named. The catalog codes desktop virtual mazes as virtual_world."
+          "reasoning": "The virtual maze of the game; the display is not named."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

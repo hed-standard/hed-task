@@ -463,9 +463,11 @@
           "reasoning": ""
         },
         "experimental_environment": {
-          "value": [],
+          "value": [
+            "clinical_setting"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -473,7 +475,14 @@
               "quote": "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)"
             }
           ],
-          "reasoning": "The runs were done in a hospital epilepsy monitoring unit, which none of the values names and which is not the ordinary lab. See not_in_vocabulary."
+          "reasoning": "The runs were done in a hospital epilepsy monitoring unit, by in-patients with implanted electrodes."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -872,19 +881,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet experimental_environment",
-          "proposed": "hospital_bedside",
-          "description": "The task is done in a hospital ward, here the epilepsy monitoring unit, by an in-patient with implanted electrodes. None of virtual_world, augmented_reality, real_world or outdoors applies and the ordinary lab default is not true.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Participants",
-              "quote": "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "Not stated in the paper: the wording of the instructions, how long each test frame stayed on screen, whether a frame stayed up until the response, the length of the inter-trial interval and of the delay between movie and test, how the movie sound was played, practice, and the interval between the two runs. In the second run the participant sees the movie a second time and is tested on new frames; the authors note that familiarity from the first viewing may affect the second run, and found no difference in accuracy between runs. 11 of the 16 participants had also done the fMRI session, typically several weeks before implantation, where they watched the same edited movie in two runs and answered 14 multiple-choice questions about it; for them the first EMU run is the third viewing, for the other 5 it is the first. The novel test frames come from scenes cut from the edit, so they were not seen in the scanner either. The neural analysis of the test excluded runs that failed behavioral criteria (the paper words the first as 'behavioral AUC > 0.6 on all trials', which reads as the opposite of what is meant, and the second as fewer than 10 correct trials per condition): P44CS run 1, P51CS run 2, P56CS run 2, P57CS runs 1 and 2. Dataset differences: the dataset README (README.md line 94) says recording CS53/P53CSR2 has 34 recognition trials instead of 40, as in the source trials table; the paper says every run had 40 test frames. participants.tsv agrees with Table 1 of the paper on age, sex, diagnosis and run counts for all 16 participants."
@@ -1077,6 +1073,13 @@
           "reasoning": ""
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

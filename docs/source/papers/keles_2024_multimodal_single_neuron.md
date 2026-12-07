@@ -52,7 +52,7 @@ The participant, told beforehand that a memory test will follow, watches an 8-mi
 
 **New variant of [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md).** The old/new test with a six-point confidence scale is the standard form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the standard form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -80,7 +80,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Social aspect | **<a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>** | none (differs) | inferred | Fig. 1 caption: "Face areas, emotions, and head pose were provided for each video frame with a face."<br>The drama shows characters and their faces, annotated by identity and emotion; the participant's job is not about the people. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>** | keyboard, computer screen (differs) | stated | Methods, Task: "They provided their answers by pressing buttons on an external response box (Fig. 1b)."<br>Technical Validation, Eye tracking data quality: "either missing data points from the eye tracker or gaze out of the stimulus presentation monitor"<br>Methods, Eye tracking in EMU: "The EyeLink 1000 (SR Research Inc.) eye tracker was used to record monocular gaze position at a sampling rate of 500 Hz"<br>How the movie sound was played in the EMU is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>** | fixed time trials (differs) | inferred | Background &amp; Summary: "This task was intentionally designed as a classic trial-by-trial design to allow direct comparison of neural responses to continuous versus trial-by-trial protocols."<br>Methods, Task: "The sequence of these images was randomized for each run"<br>The movie runs without trials; the test is a run of trials with novel and familiar frames in random order. How long each frame stays up and whether the next trial waits for the response is not stated; the trigger list has an inter-trial interval that starts at the key press. |
-| Facet: Experimental environment | no value fits | none | stated | Methods, Participants: "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)"<br>The runs were done in a hospital epilepsy monitoring unit, which none of the values names and which is not the ordinary lab. See not_in_vocabulary. |
+| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | stated | Methods, Participants: "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)"<br>The runs were done in a hospital epilepsy monitoring unit, by in-patients with implanted electrodes. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | Table 1: "Age 21 25 42 53 29 41 32 32 24 25 17 60 59 43 48 46 32 34 67 25 Mean (SD): 37.75 (13.86)"<br>Methods, Participants: "We invited 20 patients with intractable epilepsy to participate in two visits"<br>The 16 EMU participants are epilepsy patients aged 17 to 67. |
 
 ### Settings and material
@@ -148,7 +148,6 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule studied_material | `continuous_episode` | One continuous audio-visual episode, such as a film or a story, is studied as a whole, and the test probes parts of it (here still frames). items describes the probes, not the studied material. | Background &amp; Summary: "During this task, individual frames extracted from the movie were shown while patients performed a recognition confidence judgment" |
-| facet experimental_environment | `hospital_bedside` | The task is done in a hospital ward, here the epilepsy monitoring unit, by an in-patient with implanted electrodes. None of virtual_world, augmented_reality, real_world or outdoors applies and the ordinary lab default is not true. | Methods, Participants: "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)" |
 
 ### Notes
 
@@ -248,12 +247,12 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Movie watching followed by a recognition memory test (EMU runs): 1 answers are still `assumed`
 - Movie watching followed by a recognition memory test (EMU runs): 1 answers use the nearest value
-- Movie watching followed by a recognition memory test (EMU runs): 1 answers have no value that fits
-- Movie watching followed by a recognition memory test (EMU runs): 5 differences from the standard form of hedtsk_old_new_recognition_memory
+- Movie watching followed by a recognition memory test (EMU runs): 6 differences from the standard form of hedtsk_old_new_recognition_memory
 - Movie watching followed by a recognition memory test (EMU runs):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Movie watching followed by a recognition memory test (EMU runs):   facet stimulus_type: ['film_clips', 'pictures'], catalog ['words']
 - Movie watching followed by a recognition memory test (EMU runs):   facet social_aspect: ['social_stimuli'], catalog []
 - Movie watching followed by a recognition memory test (EMU runs):   facet task_io_device: ['button_box', 'computer_screen', 'eye_tracker'], catalog ['computer_screen', 'keyboard']
 - Movie watching followed by a recognition memory test (EMU runs):   facet trial_structure: ['continuous_recording', 'interleaved_trials'], catalog ['fixed_time_trials']
+- Movie watching followed by a recognition memory test (EMU runs):   facet experimental_environment: ['clinical_setting'], catalog []
 - Movie watching followed by multiple-choice questions (fMRI runs): 1 answers are still `assumed`
 - Movie watching followed by multiple-choice questions (fMRI runs): 1 answers use the nearest value

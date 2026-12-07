@@ -1,6 +1,6 @@
 | Match type | CogPO classes | Share |
 |---|---|---|
-| exact | 26 | 30% |
+| exact | 27 | 31% |
 | close | 17 | 20% |
 | related | 8 | 9% |
-| none | 35 | 41% |
+| none | 34 | 40% |

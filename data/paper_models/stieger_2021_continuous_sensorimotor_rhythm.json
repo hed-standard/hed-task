@@ -164,10 +164,15 @@
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
       "summary": "A yellow bar appears at the left or right edge of the screen; then a pink ball appears in the centre. The participant imagines the left or the right hand opening and closing, and the ball moves sideways under the control of their EEG until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "keep_control",
+        "value": "imagine_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Participants and Experimental procedure",
+            "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
+          },
           {
             "source": "paper",
             "where": "Methods, Participants and Experimental procedure",
@@ -177,51 +182,23 @@
             "source": "paper",
             "where": "Methods, BCI recordings",
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-          },
-          {
-            "source": "paper",
-            "where": "Methods, BCI recordings",
-            "quote": "Finally, the normalized control signals were used to update the position of the cursor every 40 ms."
           }
         ],
-        "reasoning": "Within each trial the participant steers a cursor continuously: its position, updated every 40 ms from the EEG, is shown all the time, so what the participant must do next depends on where the cursor is now. That is Keep control, with the cursor as the controlled thing. The run is divided into trials of up to 6 s, each with a target to reach and a hit, miss or timeout as the measure, which Keep control allows. Imagine performing an action was not chosen: its boundary says that nothing outward is produced or scored, but here the imagery moves a cursor on the screen and each trial is scored as a hit, miss or timeout, and the down direction is reached by resting, which is not an imagined action. Keep control combined with Imagine performing an action was not chosen either: the imagery is not a second job with its own goal or measure; it is the way the participant operates the brain-computer interface, which the task_io_device facet records. Respond under a rule was also considered, since each target calls for the instructed imagery, but the response is not one discrete act: it is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
-        "controlled_thing": {
-          "value": "cursor",
+        "imagined_action": {
+          "value": "moving",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Participants and Experimental procedure",
-              "quote": "During the BCI tasks, users attempted to steer a virtual cursor from the center of the screen out to one of four targets."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "After the target presentation, a cursor (i.e., a pink ball) appeared in the center of the screen."
+              "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": "A pink ball on the computer screen is moved by the decoded EEG signal."
-        },
-        "challenge": {
-          "value": "reach_target",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            }
-          ],
-          "reasoning": "The cursor starts in the centre and has to be brought to a target that stays at one edge of the screen; the trial ends when it touches an edge or after 6 s. That is reach_target. It is not the others: hold_steady keeps a set course with nothing pushing it off; disturbances needs something arranged to push the cursor; moving_target needs a target that moves; hazards_and_goals describes a scene of things to avoid and collect that come one after another."
+          "reasoning": "The participant imagines the left or the right hand opening and closing."
         }
       },
       "motivators": {
@@ -421,6 +398,13 @@
           "reasoning": "The cursor is visible throughout the feedback period and follows the decoded signal, so the participant sees all the time how they are doing, and sees whether the cursor reaches the target. The paper does not say whether a hit or miss was also signalled separately, or whether a score was shown after a run, so trial_feedback and block_feedback are not coded."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -802,10 +786,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no task in which a participant steers a cursor with a brain-computer interface, and no task with the game type keep_control or imagine_action. The three BCI tasks of this paper (LR, UD, 2D) would be one catalog task with the controlled axes as a variant."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__cursor_control",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The decoded imagery moves a cursor toward a target on every trial, which is this variant. The three tasks of this paper (LR, UD, 2D) differ in the axes the cursor moves on."
       },
       "processes": [
         {
@@ -832,7 +816,7 @@
         {
           "part": "setting cursor_update_interval",
           "proposed": "cursor_update_interval",
-          "description": "How often a decoder or controller moves the controlled thing on the display.",
+          "description": "How often a decoder moves the cursor or other mark on the display.",
           "evidence": [
             {
               "source": "paper",
@@ -850,10 +834,15 @@
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
       "summary": "A yellow bar appears at the top or bottom edge of the screen; then a pink ball appears in the centre. The participant imagines both hands opening and closing to move the ball up, or rests and clears the mind to move it down, until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "keep_control",
+        "value": "imagine_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Participants and Experimental procedure",
+            "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
+          },
           {
             "source": "paper",
             "where": "Methods, Participants and Experimental procedure",
@@ -863,51 +852,23 @@
             "source": "paper",
             "where": "Methods, BCI recordings",
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-          },
-          {
-            "source": "paper",
-            "where": "Methods, BCI recordings",
-            "quote": "Finally, the normalized control signals were used to update the position of the cursor every 40 ms."
           }
         ],
-        "reasoning": "Within each trial the participant steers a cursor continuously: its position, updated every 40 ms from the EEG, is shown all the time, so what the participant must do next depends on where the cursor is now. That is Keep control, with the cursor as the controlled thing. The run is divided into trials of up to 6 s, each with a target to reach and a hit, miss or timeout as the measure, which Keep control allows. Imagine performing an action was not chosen: its boundary says that nothing outward is produced or scored, but here the imagery moves a cursor on the screen and each trial is scored as a hit, miss or timeout, and the down direction is reached by resting, which is not an imagined action. Keep control combined with Imagine performing an action was not chosen either: the imagery is not a second job with its own goal or measure; it is the way the participant operates the brain-computer interface, which the task_io_device facet records. Respond under a rule was also considered, since each target calls for the instructed imagery, but the response is not one discrete act: it is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
-        "controlled_thing": {
-          "value": "cursor",
+        "imagined_action": {
+          "value": "moving",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Participants and Experimental procedure",
-              "quote": "During the BCI tasks, users attempted to steer a virtual cursor from the center of the screen out to one of four targets."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "After the target presentation, a cursor (i.e., a pink ball) appeared in the center of the screen."
+              "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": "A pink ball on the computer screen is moved by the decoded EEG signal."
-        },
-        "challenge": {
-          "value": "reach_target",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            }
-          ],
-          "reasoning": "The cursor starts in the centre and has to be brought to a target that stays at one edge of the screen; the trial ends when it touches an edge or after 6 s. That is reach_target. It is not the others: hold_steady keeps a set course with nothing pushing it off; disturbances needs something arranged to push the cursor; moving_target needs a target that moves; hazards_and_goals describes a scene of things to avoid and collect that come one after another."
+          "reasoning": "The participant imagines both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
         }
       },
       "motivators": {
@@ -1107,6 +1068,13 @@
           "reasoning": "The cursor is visible throughout the feedback period and follows the decoded signal, so the participant sees all the time how they are doing, and sees whether the cursor reaches the target. The paper does not say whether a hit or miss was also signalled separately, or whether a score was shown after a run, so trial_feedback and block_feedback are not coded."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1488,10 +1456,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no task in which a participant steers a cursor with a brain-computer interface, and no task with the game type keep_control or imagine_action. The three BCI tasks of this paper (LR, UD, 2D) would be one catalog task with the controlled axes as a variant."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__cursor_control",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The decoded imagery moves a cursor toward a target on every trial, which is this variant. The three tasks of this paper (LR, UD, 2D) differ in the axes the cursor moves on."
       },
       "processes": [
         {
@@ -1518,7 +1486,7 @@
         {
           "part": "setting cursor_update_interval",
           "proposed": "cursor_update_interval",
-          "description": "How often a decoder or controller moves the controlled thing on the display.",
+          "description": "How often a decoder moves the cursor or other mark on the display.",
           "evidence": [
             {
               "source": "paper",
@@ -1536,10 +1504,15 @@
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
       "summary": "A yellow bar appears at one of the four edges of the screen; then a pink ball appears in the centre. The participant uses the four instructed imageries (left hand, right hand, both hands, rest) to steer the ball in two dimensions until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "keep_control",
+        "value": "imagine_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Participants and Experimental procedure",
+            "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
+          },
           {
             "source": "paper",
             "where": "Methods, Participants and Experimental procedure",
@@ -1549,51 +1522,23 @@
             "source": "paper",
             "where": "Methods, BCI recordings",
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-          },
-          {
-            "source": "paper",
-            "where": "Methods, BCI recordings",
-            "quote": "Finally, the normalized control signals were used to update the position of the cursor every 40 ms."
           }
         ],
-        "reasoning": "Within each trial the participant steers a cursor continuously: its position, updated every 40 ms from the EEG, is shown all the time, so what the participant must do next depends on where the cursor is now. That is Keep control, with the cursor as the controlled thing. The run is divided into trials of up to 6 s, each with a target to reach and a hit, miss or timeout as the measure, which Keep control allows. Imagine performing an action was not chosen: its boundary says that nothing outward is produced or scored, but here the imagery moves a cursor on the screen and each trial is scored as a hit, miss or timeout, and the down direction is reached by resting, which is not an imagined action. Keep control combined with Imagine performing an action was not chosen either: the imagery is not a second job with its own goal or measure; it is the way the participant operates the brain-computer interface, which the task_io_device facet records. Respond under a rule was also considered, since each target calls for the instructed imagery, but the response is not one discrete act: it is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
-        "controlled_thing": {
-          "value": "cursor",
+        "imagined_action": {
+          "value": "moving",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Participants and Experimental procedure",
-              "quote": "During the BCI tasks, users attempted to steer a virtual cursor from the center of the screen out to one of four targets."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "After the target presentation, a cursor (i.e., a pink ball) appeared in the center of the screen."
+              "quote": "Imagine your left (right) hand opening and closing to move the cursor left (right). Imagine both hands opening and closing to move the cursor up. Finally, to move the cursor down, voluntarily rest; in other words, clear your mind."
             }
           ],
-          "reasoning": "A pink ball on the computer screen is moved by the decoded EEG signal."
-        },
-        "challenge": {
-          "value": "reach_target",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            }
-          ],
-          "reasoning": "The cursor starts in the centre and has to be brought to a target that stays at one edge of the screen; the trial ends when it touches an edge or after 6 s. That is reach_target. It is not the others: hold_steady keeps a set course with nothing pushing it off; disturbances needs something arranged to push the cursor; moving_target needs a target that moves; hazards_and_goals describes a scene of things to avoid and collect that come one after another."
+          "reasoning": "The participant imagines the left hand, the right hand or both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
         }
       },
       "motivators": {
@@ -1793,6 +1738,13 @@
           "reasoning": "The cursor is visible throughout the feedback period and follows the decoded signal, so the participant sees all the time how they are doing, and sees whether the cursor reaches the target. The paper does not say whether a hit or miss was also signalled separately, or whether a score was shown after a run, so trial_feedback and block_feedback are not coded."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2169,10 +2121,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "The catalog has no task in which a participant steers a cursor with a brain-computer interface, and no task with the game type keep_control or imagine_action. The three BCI tasks of this paper (LR, UD, 2D) would be one catalog task with the controlled axes as a variant."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__cursor_control",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The decoded imagery moves a cursor toward a target on every trial, which is this variant. The three tasks of this paper (LR, UD, 2D) differ in the axes the cursor moves on."
       },
       "processes": [
         {
@@ -2199,7 +2151,7 @@
         {
           "part": "setting cursor_update_interval",
           "proposed": "cursor_update_interval",
-          "description": "How often a decoder or controller moves the controlled thing on the display.",
+          "description": "How often a decoder moves the cursor or other mark on the display.",
           "evidence": [
             {
               "source": "paper",

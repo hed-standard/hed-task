@@ -282,6 +282,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -850,7 +857,7 @@
             "trial_feedback"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -863,9 +870,16 @@
               "quote": "On each trial, participants received feedback at the level of the pair."
             }
           ],
-          "reasoning": "Feedback follows every trial, but it is about the pair: three colors for both right, one right, neither right, without saying which partner erred. trial_feedback (right or wrong after each trial) is the nearest value; see not_in_vocabulary."
+          "reasoning": "Feedback follows every trial and is about the pair: three colors for both right, one right, neither right, without saying which partner erred. That the feedback is shared is said by the social facet."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1299,19 +1313,6 @@
           "reasoning": ""
         },
         {
-          "part": "facet feedback",
-          "proposed": "joint_trial_feedback",
-          "description": "After each trial, one signal shown to both partners says how many of them were right (both, one, none), without saying which one erred.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "The fixation bullseye turned green if both participants were correct, orange if one of the participants was correct and the other incorrect, and red if both participants were incorrect. The same feedback was always presented to both individuals in the pair, which means that in the case of one correct response, it was not specific about which individual made the error."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet stimulus_type",
           "proposed": "gratings",
           "description": "Fields of regular lines (straight or wavy, of a given thickness and contrast) inside an outline, varied along a few feature dimensions. abstract_patterns, the nearest value, is defined as complex patterns.",
@@ -1636,6 +1637,13 @@
           "reasoning": "No feedback on the count is mentioned."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

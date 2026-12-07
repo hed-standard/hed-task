@@ -68,6 +68,13 @@
       "description": "participants.tsv and participants.json of datasets on003506 and on003509 (the two participants.tsv files are identical): group, medication state in session 1 and session 2, sex and age.",
       "read": "full_text",
       "read_on": "2026-12-06"
+    },
+    {
+      "id": "cockburn_2014_supplement",
+      "kind": "other",
+      "description": "Supplemental Experimental Procedures of Cockburn, Collins and Frank (2014), Neuron 83, doi:10.1016/j.neuron.2014.06.035, the study whose task the value of volition task adapts; read only for the participant instructions and the feedback display.",
+      "read": "fragments",
+      "read_on": "2026-12-06"
     }
   ],
   "sessions": [
@@ -694,6 +701,13 @@
           "reasoning": "Error and no-response messages after a failed trial; points after a correct one."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1475,7 +1489,7 @@
         },
         "what": {
           "value": [
-            "signal_only"
+            "points"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1484,9 +1498,29 @@
               "source": "paper",
               "where": "Materials and methods, 2.3 Value of volition task",
               "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "This task was highly similar to the seminal study (Cockburn et al., 2014)"
+            },
+            {
+              "source": "paper",
+              "where": "Acknowledgements",
+              "quote": "Jeff Cockburn for use of his task"
+            },
+            {
+              "source": "cockburn_2014_supplement",
+              "where": "Supplemental Experimental Procedures, instructions before the training phase",
+              "quote": "Some symbols will award points more reliably than others, but you'll have to learn which ones those are."
+            },
+            {
+              "source": "cockburn_2014_supplement",
+              "where": "Supplemental Experimental Procedures, instructions before the training phase",
+              "quote": "The symbol you select will either award (+1) or lose a point (-1)."
             }
           ],
-          "reasoning": "A green 1 or a red 0 with nothing said to stand behind it; the paper does not call them points."
+          "reasoning": "The paper calls the feedback reinforcing (green 1) or punishing (red 0) and does not say what the 1 is. The task is Cockburn's, adapted, and in the source task the instructions call the feedback points, awarded (+1) or lost (-1); here the losing outcome is 0. The paper also calls the like display of its cost of conflict task points. It does not say the points were worth money; payment was by the hour."
         },
         "real": {
           "value": [],
@@ -1662,6 +1696,13 @@
           "reasoning": "Feedback after each training trial; none in the test."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",

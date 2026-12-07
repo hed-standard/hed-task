@@ -253,6 +253,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -453,9 +460,9 @@
       "experiment": "Session 2 of the single experimental visit; preceded by ratings of the same food pictures.",
       "summary": "Two food pictures appear in the upper left and upper right corners of the screen. The participant moves the mouse from a start box at the bottom of the screen to the food they prefer and clicks it; the chosen picture is outlined for a second.",
       "game_type": {
-        "value": "choose_for_payoff",
+        "value": "report_on_self",
         "basis": "inferred",
-        "fit": "nearest",
+        "fit": "exact",
         "evidence": [
           {
             "source": "paper",
@@ -468,80 +475,9 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "No option is correct: the participant picks the food they prefer, and the options differ only in how much the participant values them. The choice is a single selection made by moving the cursor to one of two fixed boxes, so it was weighed against Keep control with challenge reach_target and rejected: what the participant must do is set by the choice, not by how things stand from moment to moment, nothing makes steering hard, and the measures are the choice, the response time and how far the path bends toward the other option, not how well the cursor is controlled. Respond under a rule was rejected because there is no rule that makes one answer correct; Report on yourself was rejected because the response is a choice between two options, which is the form the catalog gives to choices between described options even when nothing is paid (Delay Discounting with hypothetical rewards); Make a movement and Find the way were rejected because the path matters as an expression of the choice, not as a movement or route in itself. Unlike the usual Choose for a payoff game, no outcome is shown or delivered after the choice, so the game type is the nearest one rather than an exact fit; the gap is named in not_in_vocabulary."
+        "reasoning": "The participant says which of two foods they prefer. A preference is an internal state and no choice can be checked against a correct one, which is Report on yourself; the food ratings before the task are the same report in another form. Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay (unlike Delay Discounting with hypothetical rewards, where each option states an amount and a delay). This rests on the paper's silence: if a chosen food was in fact given to the participant, the task would be Choose for a payoff with a real outcome. Respond under a rule was rejected because no rule makes one answer correct. Keep control with challenge reach_target was weighed and rejected: what the participant must do is set by the choice, not by how things stand from moment to moment, nothing makes steering hard, and the measures are the choice, the response time and how far the path bends toward the other option. Make a movement and Find the way were rejected because the path matters as an expression of the choice, not as a movement or route in itself."
       },
-      "rules": {
-        "contingency_cue": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
-            }
-          ],
-          "reasoning": "Only the two foods are shown; nothing says which payoffs are in force."
-        },
-        "contingency_stability": {
-          "value": "fixed",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "There were 160 pairs of pictures in the formal task, with each pair appearing twice."
-            }
-          ],
-          "reasoning": "The worth of each food is the participant's own preference, and the experimenters change nothing about it; each pair is simply shown twice."
-        },
-        "option_set": {
-          "value": "two_described",
-          "basis": "inferred",
-          "fit": "nearest",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
-            }
-          ],
-          "reasoning": "There are two options on each trial, and each shows what it is (a picture of the food), so what the option offers is in view before the choice. The options show what they are, not what they pay, so the value is the nearest one."
-        },
-        "outcome_knowledge": {
-          "value": "described",
-          "basis": "inferred",
-          "fit": "nearest",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
-            }
-          ],
-          "reasoning": "The participant sees the two foods before choosing; nothing is learned by choosing. Nothing is paid, so the participant is not told what each option pays; the value is the nearest one."
-        },
-        "tradeoff": {
-          "value": "",
-          "basis": "inferred",
-          "fit": "none",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "The second rating relates to participants’ perception of food healthiness."
-            }
-          ],
-          "reasoning": "No value fits: the experimenters set no amount, risk, delay or effort against one another. The options differ only in how much the participant likes each food (the ratings of taste, healthiness and wanting are measured beforehand, not traded by design). The value is left empty and a name is proposed in not_in_vocabulary."
-        }
-      },
+      "rules": {},
       "motivators": {
         "drive": {
           "value": [
@@ -690,6 +626,13 @@
           "reasoning": "The blue frame marks the option the participant clicked; it does not say whether the choice was right. No other feedback is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -947,7 +890,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is a choice between two goods by preference with nothing paid. The nearest choice tasks with described options (Delay Discounting, Effort-Based Decision Making) trade amount against delay or effort, which this task does not."
+        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not."
       },
       "processes": [
         {
@@ -1007,34 +950,7 @@
         "EEG (128 channels, EGI, 1000 Hz)",
         "mouse tracking (cursor trajectory)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "game_type",
-          "proposed": "choose_by_preference",
-          "description": "A choice between options by preference, with no payoff shown or delivered; Choose for a payoff is the nearest game type.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it. Upon click, the selected picture would be highlighted in blue for 1000 ms."
-            }
-          ],
-          "reasoning": "After the click the choice is only highlighted; no outcome is shown and no food is said to be delivered."
-        },
-        {
-          "part": "rule tradeoff, rule option_set, rule outcome_knowledge",
-          "proposed": "preference_only",
-          "description": "The options differ only in how much the player likes them (foods, goods, pictures); no amount, risk, delay or effort is set against another by the experimenter, and nothing need be delivered. The options show what they are, not what they pay, so two_described and described are the nearest values of option_set and outcome_knowledge.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "not_in_vocabulary": [],
       "notes": "Not stated in the paper: the wording of the instruction (beyond choosing the preferred food), any emphasis on speed, a response deadline, whether the cursor was visible and where it started, how the food pairs were formed, whether the left and right positions of a pair were swapped on its second showing, practice trials, and whether any chosen food was given to the participant (the wanting rating asks about eating after the experiment, but delivery is not described). The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Game type: Keep control (challenge reach_target) was weighed and rejected because the cursor movement only carries out a single choice between two fixed boxes; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders."
     },
     {
@@ -1307,6 +1223,13 @@
           "reasoning": "The blue frame marks the option the participant clicked; it does not say whether the choice was right. No other feedback is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1933,6 +1856,13 @@
           "reasoning": "The blue frame marks the option the participant clicked; it does not say whether the choice was right. No other feedback is described."
         },
         "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
           "value": [],
           "basis": "",
           "fit": "",
