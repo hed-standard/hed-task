@@ -122,6 +122,11 @@ variant is `hedvar_<task>__<variant>`.
   - Each item is preceded by a prime that is neutral, matches or conflicts with it, giving advance feature information that may be valid or invalid.
 ```
 
+## Studies compared with this task
+
+- [Anderson et al. (2025)](../papers/anderson_2025_high_density_multidistance.md), Word-color Stroop (WCS) task: new variant of the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Stroop task: new variant of the variant "Manual (Button-Press) Stroop"; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

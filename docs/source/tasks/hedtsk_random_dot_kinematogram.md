@@ -90,6 +90,11 @@ variant is `hedvar_<task>__<variant>`.
   - The coherent motion can be in one of four or more directions and the participant indicates which, often with an eye movement.
 ```
 
+## Studies compared with this task
+
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Active condition: numerosity judgment followed by a confidence rating (dataset task label main): new task, compared with the standard form; 10 differences (draft model)
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Simultaneous choice and confidence condition (follow-up experiment 1): new task, compared with the standard form; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

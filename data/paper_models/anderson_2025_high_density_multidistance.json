@@ -1,0 +1,870 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi, P., Farzam, P. Y., Zaman, M. H., Boas, D. A., & Yücel, M. A. (2025). High-density multidistance fNIRS enhances detection of brain activity during a word-color Stroop task. Neurophotonics, 12(3), 035010.",
+    "doi": "10.1117/1.NPh.12.3.035010",
+    "pmid": "",
+    "url": "https://doi.org/10.1117/1.nph.12.3.035010",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006459",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006459"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006459",
+        "url": "https://openneuro.org/datasets/ds006459"
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on006460",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006460"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006460",
+        "url": "https://openneuro.org/datasets/ds006460"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Material of the paper (Figs. S1-S12, Tables S1-S2: HbR results, individual-subject maps, channel-length comparisons, pruned channels). The paper cites it only for results, not for the task. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of datasets on006459 (sparse array, OpenNeuro ds006459) and on006460 (high-density array, OpenNeuro ds006460). Both hold only the NEMAR provenance note; nothing about the task.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of datasets on006459 and on006460 (the two tsv files are identical): age, sex, handedness, head measurements, which array was worn first, cap size, for 17 participants. dataset_description.json was also read.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One session of about 2 to 2.5 h. The participant does the word-color Stroop run once wearing one fNIRS array, rests about 30 min while the optodes are moved to the other cap, and does the run again wearing the other array. Instructions and practice come before each run. Which array came first was randomized so that about half the participants started with each.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, 2.3.1 Experimental procedure",
+          "quote": "For a given session, a subject first wore one array while performing the task, then after an ∼30- min break during which optodes were moved to the other cap, the subject repeated the task while wearing the other array."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3.1 Experimental procedure",
+          "quote": "We randomized the order in which the arrays are worn to ensure roughly half the data was from subjects who first wore the sparse array and half from subjects who first wore the HD array."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3.2 Paradigm",
+          "quote": "Instructions and practices were repeated when the subject performed another run for the second array."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3.1 Experimental procedure",
+          "quote": "The duration of sessions from the time of consent to completion was ∼2 to 2.5 h."
+        }
+      ],
+      "reasoning": "The order of the parts is the same for everyone; only which fNIRS array is worn in the first run varies, and that is a recording condition, not a task. The participants file gives the array worn first for each participant (9 sparse, 8 high-density).",
+      "parts": [
+        {
+          "what": "instructions and practice for both conditions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Instructions on screen and read aloud; practices twice with feedback for each condition, more if needed."
+        },
+        {
+          "what": "word-color Stroop run, first array",
+          "task_label": "Word-color Stroop (WCS) task",
+          "catalog_task": "",
+          "note": "About 11 min: 20 s rest, then 18 blocks of 18 s."
+        },
+        {
+          "what": "break while the optodes are moved to the other cap",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 30 min; not recorded."
+        },
+        {
+          "what": "instructions and practice again",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "word-color Stroop run, second array",
+          "task_label": "Word-color Stroop (WCS) task",
+          "catalog_task": "",
+          "note": "Same run, recorded with the other array."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Word-color Stroop (WCS) task",
+      "experiment": "The only task of the study, run twice in one session, once with a sparse 30 mm grid fNIRS array and once with a high-density multidistance array over the prefrontal cortex.",
+      "summary": "Color words printed in colored letters appear on a black screen, in 18-s blocks of six 3-s trials. In congruent blocks two words appear and the participant presses the left or right arrow key for the word printed in the color it names. In incongruent blocks one word appears with three words above it, and the participant presses the left, up or right arrow key for the top word that names the print color of the lower word; every word is printed in a color other than the one it names.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3.2 Paradigm",
+            "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+          }
+        ],
+        "reasoning": "Each display calls for one key press under an instructed rule, and the answer depends only on the words on the screen."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "The design of the incongruent task ensured all four words (the prompt word and three option words) were always incongruent to their own font color."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, 4.2 Capturing different cognitive load",
+              "quote": "This is expected since the congruent condition does not require interference resolution and response inhibition to identify the correct response, which supplies noninterfering information."
+            }
+          ],
+          "reasoning": "In incongruent blocks the meaning of the lower word, which is to be ignored, names a color other than its print color and so favours a different option; this is the Stroop competitor. The paper does not say in so many words that the word meaning competes with the correct answer; that is the Stroop logic applied to this design. Congruency is recorded as a manipulation rather than as a second competitor value. The congruent condition is easier but not conflict-free: each display holds one word printed in the color it names and one that is not, and the task is to find the former. The paper does not say whether one of the three option words is always the one that the lower word itself names, which would make the competing answer one of the choices; that is likely but not stated."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "After completing instruction and practice, a run began with a 20 s rest, then 18 × 18 s blocks with interstimulus rest jittered between 10 and 15 s."
+            }
+          ],
+          "reasoning": "No cue before a trial or a block is described. The block type is evident from the display itself (two words or four), so nothing is needed to announce it; whether a cue marked block onset is not stated."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The answer comes from the words on the screen; nothing has to be held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "In both conditions, the location of the correct response was randomized."
+            }
+          ],
+          "reasoning": "Every trial has a correct key and there are no trials on which the participant is to hold back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+            }
+          ],
+          "reasoning": "The participant does not name the print color or press a key fixed to a color, as in the catalog form. The participant picks, from two or three words shown together, the one that meets the rule, and answers with the key for its position, which changes from trial to trial. In incongruent blocks this amounts to reporting the print color of the lower word, which is classify; in congruent blocks it is a match between each word's meaning and its own print color, which is nearer compare, but compare is defined as a yes-or-no match. classify is the nearest value; the proposed value is in not_in_vocabulary."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Prior to a run, instructions for the congruent condition were provided on the screen and read aloud to the subject as follows"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "There were 9 blocks of each condition, with the total block order randomized."
+            }
+          ],
+          "reasoning": "In both block types the participant judges a print color against the meaning of a color word and presses the key for the position of the word that matches; what changes between blocks is the display (two words or four) and the number of keys in use, which are recorded as the congruency manipulation and as settings. The two conditions are given separate instructions, so a reading as changes_by_block is possible, but the dimension judged does not change and nothing before a block announces a rule."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Each block had 6 trials with a duration of 3 s per trial"
+            }
+          ],
+          "reasoning": "One display at a time, each a 3-s trial, with no pause between trials inside a block."
+        },
+        "target_rate": {
+          "value": "every_trial",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "In both conditions, the location of the correct response was randomized."
+            }
+          ],
+          "reasoning": "Every trial has a word that meets the rule and calls for the main response; there is no rare target."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward, payment or points, and the quoted instructions put neither speed nor accuracy first."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Practice comes before each run and is placed under sessions; the run itself has no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "A trial of the congruent condition would display two words on a black background."
+            }
+          ],
+          "reasoning": "The instructions are also read aloud, but general instructions are left out."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "A trial of the incongruent condition would display four words on a black background."
+            }
+          ],
+          "reasoning": "Color words printed in colored letters."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant about a result, a partner or its purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.1 Experimental procedure",
+              "quote": "To prevent effects on frontal detectors from ambient signal emitted by the paradigm-presentation laptop"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "The lower-right legend demonstrates accurate user keyboard press for each condition."
+            }
+          ],
+          "reasoning": "The words are shown on a laptop screen and the answer is a press of an arrow key on a keyboard; the answer is not spoken."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Each block had 6 trials with a duration of 3 s per trial, and a given block was either all congruent or all incongruent trials with no feedback on accuracy provided to the subject."
+            }
+          ],
+          "reasoning": "Six 3-s trials fill each 18-s block, so the program sets the pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "with no feedback on accuracy provided to the subject."
+            }
+          ],
+          "reasoning": "Feedback is given only in the practice before each run."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Participants",
+              "quote": "Their demographics are as follows: mean age = 25.8 ± 4.3 years"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, column age",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives only the mean and SD of age for the 17 analysed participants, healthy adults. The participants file gives ages 19 to 36, so most are young adults and a few are 31 or over."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "6 per block; 18 blocks per run (9 congruent, 9 incongruent), 108 trials per run",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "There were 9 blocks of each condition, with the total block order randomized."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Each block had 6 trials with a duration of 3 s per trial"
+            }
+          ],
+          "reasoning": "108 is 18 blocks of 6 trials."
+        },
+        {
+          "setting": "block_duration",
+          "value": "18",
+          "unit": "s per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "After completing instruction and practice, a run began with a 20 s rest, then 18 × 18 s blocks with interstimulus rest jittered between 10 and 15 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 11",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "The total run time was ∼11 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "3",
+          "unit": "s, trial to trial",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Each block had 6 trials with a duration of 3 s per trial"
+            }
+          ],
+          "reasoning": "Each trial lasts 3 s and six fill an 18-s block, so a new display comes every 3 s. Whether the words stay on for the whole 3 s or go off at the key press, and whether 3 s is a response deadline, is not stated."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "10-15, jittered",
+          "unit": "s of rest between blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "After completing instruction and practice, a run began with a 20 s rest, then 18 × 18 s blocks with interstimulus rest jittered between 10 and 15 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "2 (congruent), 4 (incongruent)",
+          "unit": "words per display",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "A trial of the congruent condition would display two words on a black background."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "A trial of the incongruent condition would display four words on a black background."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (congruent: left, right), 3 (incongruent: left, up, right)",
+          "unit": "arrow keys",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50 (9 of 18 blocks)",
+          "unit": "% of blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "There were 9 blocks of each condition, with the total block order randomized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 2 to 2.5",
+          "unit": "h, from consent to completion",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.1 Experimental procedure",
+              "quote": "The duration of sessions from the time of consent to completion was ∼2 to 2.5 h."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Color words printed in colored letters on a black background: two words, one on the left and one on the right (implied by the left and right arrow keys), one printed in the color it names and one not (congruent), or one word below a row of three words, all printed in colors other than those they name (incongruent).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the run, the instructions for each condition are shown on the screen and read aloud, and the participant practices twice with feedback for each condition, more if needed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Prior to a run, instructions for the congruent condition were provided on the screen and read aloud to the subject as follows"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "The subject practiced twice with feedback, with additional practice if needed for a clearer understanding."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Again, the subject practiced twice with feedback, with additional practice if needed for clearer understanding."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The run starts with 20 s of rest, then 18 blocks of 18 s, 9 congruent and 9 incongruent in random order, separated by 10 to 15 s of rest.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "After completing instruction and practice, a run began with a 20 s rest, then 18 × 18 s blocks with interstimulus rest jittered between 10 and 15 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "There were 9 blocks of each condition, with the total block order randomized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In a congruent block, each trial shows two color words, one printed in the color it names and one not; the participant presses the left or right arrow key for the one printed in its own color.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "The design of the congruent task ensured that per trial, one word was congruent to its font color and the other was incongruent to its font color."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In an incongruent block, each trial shows one color word in the middle and three above it, all printed in colors other than the ones they name; the participant presses the left, up or right arrow key for the top word that names the print color of the lower word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "For the following, a word will appear in the middle and a set of three words will appear above it."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "The design of the incongruent task ensured all four words (the prompt word and three option words) were always incongruent to their own font color."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The position of the correct word varies at random; each block has six 3-s trials and no feedback is given.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "In both conditions, the location of the correct response was randomized."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Each block had 6 trials with a duration of 3 s per trial, and a given block was either all congruent or all incongruent trials with no feedback on accuracy provided to the subject."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a break of about 30 min the instructions, practice and run are repeated while the participant wears the other fNIRS array.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.1 Experimental procedure",
+              "quote": "For a given session, a subject first wore one array while performing the task, then after an ∼30- min break during which optodes were moved to the other cap, the subject repeated the task while wearing the other array."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Instructions and practices were repeated when the subject performed another run for the second array."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Condition, by block: congruent (two words, one printed in the color it names), incongruent (four words, none printed in the color it names)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Our WCS had two conditions: an easier congruent task and a more difficult incongruent task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "fNIRS array worn (a recording condition, not part of the task): sparse 30 mm grid, high-density multidistance; order randomized across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.1 Experimental procedure",
+              "quote": "We randomized the order in which the arrays are worn to ensure roughly half the data was from subjects who first wore the sparse array and half from subjects who first wore the HD array."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy, per condition and array",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Performance metrics",
+              "quote": "Table 1 provides the group accuracy and response times (RT) per array and WCS condition, based on data from 16 subjects whose performance metrics were available for analysis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time, per condition and array (Stroop effect: slower in incongruent blocks)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Performance metrics",
+              "quote": "Response times differed significantly between the conditions, with slower responses in the incongruent task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block-averaged change in oxygenated and deoxygenated hemoglobin (7-18 s after block onset minus the 2 s before), with t-statistics, in dorsolateral prefrontal channels and in reconstructed images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.6.2 Array comparison statistics",
+              "quote": "we calculated a delta concentration by subtracting the mean of the concentration time course from −2 to 0 s prior to block onset from the mean of the concentration time course between 7 and 18 s after the block onset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_stroop_color_word",
+        "hedvar_id": "hedvar_stroop_color_word__manual_button_press_stroop",
+        "note": "A manual Stroop (hedvar_stroop_color_word__manual_button_press_stroop: keys, not speech) in a color-word matching form after Jahani et al.: the participant picks, by the arrow key for its position, which of two or three displayed words meets the rule, so the key-to-color mapping changes on every trial. The congruent condition is not congruent trials of the catalog form: each display holds one congruent and one incongruent word, and the task is to find the congruent one. Blocked design of 18-s blocks for fNIRS. No catalog variant has option words chosen by position."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The WCS paradigm has been shown to elicit activation in the dorsolateral prefrontal cortex (dlPFC) due to the required response inhibition processing"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, 4.2 Capturing different cognitive load",
+              "quote": "This is expected since the congruent condition does not require interference resolution and response inhibition to identify the correct response, which supplies noninterfering information."
+            }
+          ],
+          "reasoning": "The authors' interference resolution is the catalog's interference control."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 17,
+        "description": "Twenty-three healthy adults recruited (eligible ages 18 to 89); 17 analysed after exclusions for technical errors and poor data quality: mean age 25.8 +/- 4.3 years, 8 female and 9 male, 14 right-handed, 2 left-handed, 1 not reported. Performance data were available for 16."
+      },
+      "recording": [
+        "fNIRS, sparse array over the prefrontal cortex (30 mm grid, 52 long and 8 short channels; NIRSport2, 24.4 Hz)",
+        "fNIRS, high-density multidistance array over the prefrontal cortex (19 and 33 mm channels, 206 long and 8 short channels; NIRSport2, 17.5 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_asks",
+          "proposed": "choose_matching_option",
+          "description": "Several items are shown together and the player picks the one that meets the rule (names a given color, matches a sample, differs from the others), answering with the key or touch for its position, so the answer is not tied to a fixed key per category. Here the participant picks which of two words is printed in its own color, or which of three option words names the print color of a fourth. Another task in the class: a respond-under-a-rule match-to-sample with choices, or an odd-one-out display. No candidate in data/vocabulary_candidates.json is the same idea; cand_solve_problem__answer_form__choose_option is the nearest, but for puzzles.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3.2 Paradigm",
+              "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: whether the words stay on the screen for the whole 3-s trial or go off at the key press, whether a response after 3 s counts, the set of colors and color words, whether one of the three option words in incongruent trials always names the lower word's meaning (the competing answer), any cue at block onset, the wording on speed or accuracy, and payment. The supplement was not read; the paper cites it only for results. The paper's ethnicity counts (10 White, 8 Asian, 1 not reported) add to 19, not 17. The Methods say the cap was chosen from the measurement made at the session; the Discussion says the cap was assembled beforehand from each participant's self-reported head size and kept even when the measurement differed by up to 2 cm, which is what participants.json says. Dataset files that differ from the paper: dataset_description.json line 5 (both datasets) cites the paper as under review at Neurophotonics, with a preprint DOI, and leaves Rahimi and Farzam out of the author list, while the published paper has ten authors; participants.json line 29 (both datasets) describes NasiontoInion as a measurement from nasion to nasion, while the paper measures from inion to nasion. participants.tsv agrees with the paper on the 17 participants' sex, handedness and mean age (25.8 years) and gives 9 who wore the sparse array first and 8 who wore the high-density array first, which fits the paper's roughly half. The citation given with the brief named Kura as first author; the paper's first author is Jessica E. Anderson, and the citation here follows the paper."
+    }
+  ]
+}

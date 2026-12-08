@@ -1,0 +1,848 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., & Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.",
+    "doi": "10.7554/elife.92938",
+    "pmid": "",
+    "url": "https://doi.org/10.7554/elife.92938",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000375",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000375"
+      },
+      {
+        "repository": "Dryad",
+        "id": "10.5061/dryad.jdfn2z3k4",
+        "url": "https://doi.org/10.5061/dryad.jdfn2z3k4"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (eLife Version of Record); full text extracted from the PDF. The figure supplements are online only and were not in the text.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "gueguen_2021",
+      "kind": "other",
+      "description": "Gueguen et al. (2021), Anatomical dissociation of intracerebral signals for reward and punishment prediction errors in humans, Nature Communications 12:3344. The first report of the task and the patients; this paper refers to it for the model fits and the task timing shown in its Figure 1. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset nm000375 (Dryad 10.5061/dryad.jdfn2z3k4), sections Participants / cohort, Task and Known caveats.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-pblt_events.json of dataset nm000375: one row per released trial, with condition (rew, pun), prediction error and outcome levels.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset nm000375: trials and bipolar derivations per patient; age, sex and handedness are n/a.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "testing occurrence",
+      "description": "Patients implanted with depth electrodes for presurgical evaluation read written instructions, then trained: one short session of 16 trials with two pairs of cues, then two or three short sessions of 5 min; by the end of training all had reached at least 70% correct choices in both the reward and the punishment condition. They then did three to six sessions of 96 trials, each with four new pairs of cues, with short breaks between sessions, all on a single testing occurrence.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Behavioral task and set-up",
+          "quote": "Participants started with a short session, with only two pairs of cues presented on 16 trials, followed by 2–3 short sessions of 5 min."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Behavioral task and set-up",
+          "quote": "Participants then performed three to six sessions on a single testing occurrence, with short breaks between sessions."
+        }
+      ],
+      "reasoning": "Training precedes testing as described. The paper does not say whether the iEEG analyzed includes the training sessions; the released data hold 288 to 576 trials per patient, the range of the three to six test sessions.",
+      "parts": [
+        {
+          "what": "training on the task (practice)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "One session of 16 trials with two pairs of cues, then 2-3 sessions of 5 min; criterion of at least 70% correct choices in both conditions."
+        },
+        {
+          "what": "probabilistic instrumental learning task",
+          "task_label": "Probabilistic instrumental learning task (dataset label pblt)",
+          "catalog_task": "",
+          "note": "Three to six sessions of 96 trials, each with four new pairs of cues; short breaks between sessions."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Probabilistic instrumental learning task (dataset label pblt)",
+      "experiment": "The only task of the study; first reported by Gueguen et al. (2021), whose patients and recordings are reanalyzed here.",
+      "summary": "On each trial two abstract symbols appear left and right of a cross and the patient presses the left or right button to pick one. The chosen symbol turns red and then the outcome is shown: for two of the four pairs it is +1 euro or nothing, for the other two it is -1 euro or nothing. Within a pair one symbol gives the better outcome on 75% of trials, and the patient learns by trial and error which one to pick.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results, iEEG data, behavioral task, and computational modeling",
+            "quote": "Participants performed a probabilistic instrumental learning task and had to choose between two cues to either maximize monetary gains (for reward cues) or minimize monetary losses (for punishment cues)"
+          }
+        ],
+        "reasoning": "The patient picks one of two options and sees what it pays; no option is correct by instruction."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Rewarding and punishing pairs of cues were presented in an intermingled random manner and participants had to learn the four pairs at once."
+            }
+          ],
+          "reasoning": "No cue apart from the pair itself says whether a trial is a reward or a punishment trial; which pair belongs to which condition has to be learned from the outcomes."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Within each pair, the two cues were associated with the two possible outcomes with reciprocal probabilities (0.75/0.25 and 0.25/0.75)."
+            }
+          ],
+          "reasoning": "The probabilities are given once for each pair and no reversal or drift is described; each session brings new pairs rather than changing the old ones."
+        },
+        "option_set": {
+          "value": "stimulus_pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Each session was an independent task, with four new pairs of cues to be learned."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "To win money, participants had to learn by trial and error which cue-outcome association was the most rewarding in the rewarding condition and the least penalizing in the punishment condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        "tradeoff": {
+          "value": "probability_learning",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Within each pair, the two cues were associated with the two possible outcomes with reciprocal probabilities (0.75/0.25 and 0.25/0.75)."
+            }
+          ],
+          "reasoning": "Both options of a pair have the same two outcomes; what differs is how often each gives the better one."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants received written instructions that the goal of the task was to maximize their financial payoff by considering reward-seeking and punishment avoidance as equally important."
+            }
+          ],
+          "reasoning": ""
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "A rewarding condition where the two pairs could either lead the participants to win one euro or nothing (+1€ vs. 0€) and a symmetric punishment condition where the participants could either lose one euro or nothing (–1€ vs. 0€)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "To win money, participants had to learn by trial and error which cue-outcome association was the most rewarding in the rewarding condition and the least penalizing in the punishment condition."
+            }
+          ],
+          "reasoning": "The outcome follows from which cue is chosen, with the cue's probability."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "A rewarding condition where the two pairs could either lead the participants to win one euro or nothing (+1€ vs. 0€)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants received written instructions that the goal of the task was to maximize their financial payoff"
+            }
+          ],
+          "reasoning": "The instruction speaks of the patient's financial payoff, which implies the winnings were paid; the paper does not say how or whether they were paid out."
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Behavioral task and set-up",
+            "quote": "Each session was an independent task, with four new pairs of cues to be learned."
+          }
+        ],
+        "reasoning": "Every session is a learning phase on new pairs with feedback on every trial. No test on recombined cues or without feedback is described, so there is no transfer phase. The training before the test sessions is practice, not a phase of the game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Visual stimuli were delivered on a 19-inch TFT monitor with a refresh rate of 60 Hz"
+            }
+          ],
+          "reasoning": "No sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "false_fonts",
+            "value_amounts"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Cues were abstract visual stimuli taken from the Agathodaimon alphabet."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Number of trials where participants received outcomes +1€ (142±44, mean ± std) vs. 0€ (93±33) in the rewarding condition (blue) and outcomes 0€ (141±42) to –1€ (93±27) in the punishment condition (red)"
+            }
+          ],
+          "reasoning": "The cues are characters of a made-up alphabet, letter-like shapes that are not letters, which is what false_fonts covers. The outcome shown on the screen is an amount in euros; the paper says the outcome was displayed but not in what form, and the euro amounts of the Fig. 1 caption are taken as what was shown."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the patient was misled: the outcomes follow the stated probabilities of the chosen cue."
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "To choose between the left or right cues, participants used their left or right index to press the corresponding button on a joystick (Logitech Dual Action)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Visual stimuli were delivered on a 19-inch TFT monitor with a refresh rate of 60 Hz"
+            }
+          ],
+          "reasoning": "The paper calls the device a joystick, but the response is a button press with each index finger, and the Logitech Dual Action is a hand-held gamepad with two sticks and buttons (this identification of the product is from general knowledge, not from the paper). A device is named by what it physically is, and the buttons of a controller belong to the controller, so handheld_controller rather than joystick or keys_or_buttons."
+        },
+        "trial_structure": {
+          "value": [
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Rewarding and punishing pairs of cues were presented in an intermingled random manner and participants had to learn the four pairs at once."
+            }
+          ],
+          "reasoning": "Whether the trials were paced by the program (a response deadline) or waited for the patient is not stated in the text; the timeline of Fig. 1C, which gives durations in milliseconds, is not readable in the extracted text, and the task was first described in Gueguen et al. (2021), not read. So neither fixed_time_trials nor self_paced_trials is listed."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition and experimental procedure",
+              "quote": "iEEG recordings were performed at the clinical neurophysiology epilepsy departments of Grenoble and Lyon Hospitals (France)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition and experimental procedure",
+              "quote": "Recordings were conducted using an audio–video-EEG monitoring system (Micromed, Treviso, Italy)"
+            }
+          ],
+          "reasoning": "The patients were implanted with depth electrodes and recorded on the clinical video-EEG monitoring system of the epilepsy departments, so they did the task as inpatients under care; the paper does not describe the room."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition and experimental procedure",
+              "quote": "Intracranial electroencephalography (iEEG) recordings were collected from sixteen patients presenting pharmaco-resistant focal epilepsy and undergoing presurgical evaluation (33.5±12.4 years old, 10 females)."
+            }
+          ],
+          "reasoning": "The patients have drug-resistant focal epilepsy. Only the mean and SD of age are given (33.5 +/- 12.4 years), which spans young adults and adults; the range is not stated, so adolescents or older adults cannot be ruled in or out."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "cues per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "4 pairs (8 cues) per session: 2 reward pairs and 2 punishment pairs",
+          "unit": "pairs of cues",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Each session was an independent task, with four new pairs of cues to be learned."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The four pairs of cues were divided into two conditions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.75 / 0.25 within each pair (the better outcome: +1 euro in reward pairs, 0 in punishment pairs)",
+          "unit": "probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Within each pair, the two cues were associated with the two possible outcomes with reciprocal probabilities (0.75/0.25 and 0.25/0.75)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "+1 or 0 (reward pairs); -1 or 0 (punishment pairs)",
+          "unit": "euro",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "A rewarding condition where the two pairs could either lead the participants to win one euro or nothing (+1€ vs. 0€) and a symmetric punishment condition where the participants could either lose one euro or nothing (–1€ vs. 0€)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "96 per session (24 per pair); 3 to 6 sessions",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Each pair of cues was presented 24 times for a total of 96 trials per session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants then performed three to six sessions on a single testing occurrence, with short breaks between sessions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "250 (chosen cue shown in red)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            }
+          ],
+          "reasoning": "The sentence does not make clear whether the 1000 ms run from the choice or from the end of the 250 ms red period."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "at least 70% correct choices in both the reward and the punishment condition, by the end of training",
+          "unit": "percent correct",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "At the end of this short training, all participants were familiar with the timing of events, with the response buttons and all reached a threshold of at least 70% of correct choices during both reward and punishment conditions."
+            }
+          ],
+          "reasoning": "The paper reports that all patients reached the threshold; it does not say whether training continued until it was reached. That the threshold was a criterion the design acted on is inferred from its being called a threshold."
+        },
+        {
+          "setting": "session_duration",
+          "value": "3 to 6 sessions of 96 trials, after training (one session of 16 trials, then 2-3 sessions of 5 min)",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants started with a short session, with only two pairs of cues presented on 16 trials, followed by 2–3 short sessions of 5 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants then performed three to six sessions on a single testing occurrence, with short breaks between sessions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Abstract symbols from the Agathodaimon alphabet in four new pairs per session, two pairs leading to +1 euro or nothing and two to -1 euro or nothing, with 0.75/0.25 probabilities within a pair.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient reads written instructions: earn as much money as possible, where seeking rewards and avoiding punishments count equally; the instructions are repeated orally if needed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants received written instructions that the goal of the task was to maximize their financial payoff by considering reward-seeking and punishment avoidance as equally important. Instructions were reformulated orally if necessary."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training: one short session of 16 trials with two pairs of cues, then two or three sessions of 5 min, ending with at least 70% correct choices in both conditions.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants started with a short session, with only two pairs of cues presented on 16 trials, followed by 2–3 short sessions of 5 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "all reached a threshold of at least 70% of correct choices during both reward and punishment conditions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On each trial one of the four pairs, chosen at random, appears as two symbols left and right of a central fixation cross; which symbol is on which side varies across trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "On each trial, one pair was randomly presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient picks a symbol by pressing the left or right button with the left or right index finger.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "To choose between the left or right cues, participants used their left or right index to press the corresponding button on a joystick (Logitech Dual Action)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The chosen symbol turns red for 250 ms, and the outcome (+1 euro or nothing for a reward pair, -1 euro or nothing for a punishment pair) is shown 1000 ms later.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A session has 96 trials (each pair 24 times, reward and punishment pairs mixed); the patient does three to six sessions, each with four new pairs, with short breaks between them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Each pair of cues was presented 24 times for a total of 96 trials per session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Participants then performed three to six sessions on a single testing occurrence, with short breaks between sessions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Condition (valence of the pair): reward pairs (+1 euro vs 0), punishment pairs (-1 euro vs 0), mixed within a session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "A rewarding condition where the two pairs could either lead the participants to win one euro or nothing (+1€ vs. 0€) and a symmetric punishment condition where the participants could either lose one euro or nothing (–1€ vs. 0€)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue within a pair: better cue (0.75 chance of the better outcome), worse cue (0.25)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "Within each pair, the two cues were associated with the two possible outcomes with reciprocal probabilities (0.75/0.25 and 0.25/0.75)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Choices and outcomes: number of trials with each outcome in each condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Number of trials where participants received outcomes +1€ (142±44, mean ± std) vs. 0€ (93±33) in the rewarding condition (blue) and outcomes 0€ (141±42) to –1€ (93±27) in the punishment condition (red)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Trial-wise reward and punishment prediction errors from a Q-learning model (learning rate, choice temperature, choice-repetition parameter) fitted to the choices",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, iEEG data, behavioral task, and computational modeling",
+              "quote": "We estimated trial-wise prediction errors by fitting a Q-learning model to behavioral data."
+            },
+            {
+              "source": "paper",
+              "where": "Results, iEEG data, behavioral task, and computational modeling",
+              "quote": "The RPE and PPE were obtained by taking the PE for rewarding and punishing pairs of cues, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Gamma power (50-100 Hz) of bipolar iEEG derivations in anterior insula, dorsolateral prefrontal, lateral orbitofrontal and ventromedial prefrontal cortex, time-locked to the outcome",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Local mixed encoding of PE signals",
+              "quote": "We thus extracted for each trial time-resolved gamma power within the 50–100 Hz range using a multi-taper approach for further analyses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Information between gamma power and prediction errors: mutual information per derivation, interaction information per pair of derivations, and transfer entropy between derivations in each condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Local correlates of PE signals",
+              "quote": "we computed the time-resolved mutual information (MI) between the single-trial gamma-band responses and the outcome-related PE signals."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Encoding of PE signals occurs with redundancy-dominated subsystems",
+              "quote": "We computed the time-resolved II across trials between the gamma activity of pairs of iEEG signals and PEs."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Contextual directional interactions within redundant subsystems",
+              "quote": "we estimated the transfer entropy (TE) (Schreiber, 2000) on the gamma power during the rewarding (TERew) and punishment conditions (TEPun), between all possible pairs of contacts."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedvar_id": "",
+        "note": "Learning of stimulus pairs from probabilistic outcomes (0.75/0.25), as in the training phase of the probabilistic selection task, and close to hedvar_probabilistic_selection__gain_only_and_loss_only_variants (win-or-nothing and lose-or-nothing pairs, real money). It differs from that variant in two ways: the gain and the loss pairs are mixed within a session rather than blocked, and there is no transfer test on recombined cues; each session brings four new pairs instead. The paper names its source as Pessiglione et al. (2006) and Palminteri et al. (2012), which are not catalog tasks. hedtsk_instrumental_conditioning (reinforcement schedules, rate of responding) and hedtsk_multi_armed_bandit (explore against exploit) fit less well."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "by means of intracerebral EEG (iEEG) data collected from epileptic patients while performing a reinforcement learning task (Gueguen et al., 2021)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, iEEG data, behavioral task, and computational modeling",
+              "quote": "The RPE and PPE were obtained by taking the PE for rewarding and punishing pairs of cues, respectively."
+            }
+          ],
+          "reasoning": "The study is built on reward and punishment prediction errors; the process list has no separate punishment prediction error."
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "the goal of the task was to maximize their financial payoff by considering reward-seeking and punishment avoidance as equally important."
+            }
+          ],
+          "reasoning": "The punishment pairs are learned by avoiding losses."
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_model_free_learning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computational model of learning",
+              "quote": "To model choice behavior and estimate prediction error signals, we used a standard Q-learning model (Watkins and Dayan, 1992) from reinforcement learning theory (Sutton and Barto, 2018)."
+            }
+          ],
+          "reasoning": "Q-learning is a model-free learning model; the authors do not use the term."
+        }
+      ],
+      "participants": {
+        "n": 16,
+        "description": "Sixteen patients with pharmaco-resistant focal epilepsy undergoing presurgical evaluation with stereotactic intracerebral EEG at Grenoble and Lyon hospitals, 33.5 +/- 12.4 years old, 10 females."
+      },
+      "recording": [
+        "Intracranial stereotactic EEG (depth electrodes; 248 bipolar derivations in anterior insula, dlPFC, lOFC and vmPFC analyzed), sampled at 512 or 1024 Hz; the dataset holds only the authors' high-gamma power, time-locked to the outcome"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in this paper, and probably in Gueguen et al. (2021), which first reported the task and was not read: whether there was a response deadline or the trial waited for the choice; the durations of the fixation cross, of the outcome display and of the interval between trials (they are in Fig. 1C, whose values are not in the extracted text); whether the 1000 ms delay to the outcome runs from the choice or from the end of the red highlight; whether training continued until the 70% criterion was reached; how and whether the winnings were paid out; the model-fit results (the paper refers to Gueguen et al. 2021, Table 1 and Figure 1). The paper says 512 Hz for six patients and 1024 Hz for 12 patients, 18 in all for a cohort of 16; the dataset README notes the same. The device is called a joystick in the paper; it is modeled as a hand-held controller because the responses are button presses on a Logitech Dual Action, which is a gamepad (identification from general knowledge). Places where a dataset file differs from the paper: (1) participants.tsv line 8 (sub-08) gives 575 trials, not a multiple of the 96 trials per session that the paper describes; (2) README.md lines 20-23 and 70-71, and participants.json line 17, say the demographics the paper gives for its 16 patients (33.5 +/- 12.4 years, 10 females) are identical to those of the 20-patient cohort of Gueguen et al. (2021) and may not describe these 16 patients, where the paper presents them as the demographics of the 16; (3) dataset_description.json lines 6-13 and README.md line 52 list the authors without Maelle CM Gueguen, whom the paper lists among the authors of the paper and of its Dryad dataset; (4) task-pblt_events.json lines 39-43 give the displayed null outcomes as +0 and -0 euro, where the paper writes 0 euro for both conditions."
+    }
+  ]
+}

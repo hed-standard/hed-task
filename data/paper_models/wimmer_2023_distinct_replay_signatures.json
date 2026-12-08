@@ -1,0 +1,2466 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Wimmer, G. E., Liu, Y., McNamee, D. C., & Dolan, R. J. (2023). Distinct replay signatures for prospective decision-making and memory preservation. Proceedings of the National Academy of Sciences, 120(6), e2205211120.",
+    "doi": "10.1073/pnas.2205211120",
+    "pmid": "",
+    "url": "https://doi.org/10.1073/pnas.2205211120",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004398",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004398"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004398",
+        "url": "https://openneuro.org/datasets/ds004398"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "SI Appendix of the paper, which holds the full localizer methods, the trial timing of the structure and reward learning phases, Fig. S1 and the behavioural model details. Not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004398 (OpenNeuro ds004398): triggers and projector delay; trigger codes marked as to be added.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_loc",
+      "kind": "dataset_file",
+      "description": "task-loc_events.json of dataset on004398: column names, most described as 'temp'.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_struct",
+      "kind": "dataset_file",
+      "description": "task-struct_events.json of dataset on004398: column names, most described as 'temp'; identical to the rew and post sidecars.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_rew",
+      "kind": "dataset_file",
+      "description": "task-rew_events.json of dataset on004398: identical to the struct and post sidecars.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_post",
+      "kind": "dataset_file",
+      "description": "task-post_events.json of dataset on004398: identical to the struct and rew sidecars.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on004398: one row.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "session 1, behavioural training",
+      "description": "Run on a day before the MEG session for 22 participants (1 to 13 days before) and 2 hours before it for two. Detailed instructions in the two-world task, then the structure learning task and a short reward learning task, both with pictures different from those of session 2. One participant was not invited to session 2 for poor memory performance.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+          "quote": "In the first experimental session, participants were first instructed in the two-world task, then completed a structure learning phase, and finally completed a brief reward learning phase. This session utilized the same abstract structure as the subsequent MEG session, but the structures were populated with different visual stimuli."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Task",
+          "quote": "We conducted the first session on a preceding day for almost all participants (n = 22, range 1 to 13 d) or after a 2-h break in two participants"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Reward Learning Session 1",
+          "quote": "As noted above, one participant was not invited for MEG scanning based on very poor session 1 memory probe performance (40% correct)."
+        }
+      ],
+      "reasoning": "The paper gives the order of the three parts.",
+      "parts": [
+        {
+          "what": "instructions in the two-world task and its structure",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Detailed instructions with examples of the equivalent start states."
+        },
+        {
+          "what": "structure learning with path memory tests",
+          "task_label": "Structure learning with path memory tests (dataset label struct)",
+          "catalog_task": "",
+          "note": "Training pictures; two blocks of 20 trials, eight test trials after each."
+        },
+        {
+          "what": "short reward learning task",
+          "task_label": "Two-world reward learning task (dataset label rew)",
+          "catalog_task": "",
+          "note": "Training pictures; mean 50 trials (29-105), later capped at 40 (the paper's figures do not agree); memory probes interleaved with the trials; timing slightly different from session 2."
+        }
+      ]
+    },
+    {
+      "label": "session 2, MEG",
+      "description": "Localizer, then the structure learning task with the localizer pictures, then the reward learning task in 6 blocks of 24 trials with memory tests after each block. The dataset also has a task labelled post, which the paper does not describe.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Session 2 MEG Procedure, Localizer",
+          "quote": "After initial setup in the MEG room, participants were given instructions for the localizer phase."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Structure Learning Session 2",
+          "quote": "Participants then engaged in a structure learning phase where the new stimuli from the preceding localizer populated the two worlds. This phase was the same as the no-reward structure learning phase in session 1 (above). Participants were reminded of the world structure. For analyses, accuracy focused on the response for the first transition."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Reward Learning Session 2",
+          "quote": "Participants then engaged in the primary reward learning phase. The design of this phase was the same as the reward phase in session 1 (Fig. 1B and SI Appendix, Fig. S1A). Participants aimed to earn as many points as possible in the two different worlds. This phase was composed of 6 blocks of 24 trials for MEG data collection, yielding 144 total reward learning trials. See SI Appendix, Methods for full details."
+        },
+        {
+          "source": "paper",
+          "where": "Results, Behavior",
+          "quote": "Knowledge of these paths was tested after each scanning block."
+        }
+      ],
+      "reasoning": "The paper gives the order localizer, structure learning, reward learning. The post part is placed last only from its dataset label.",
+      "parts": [
+        {
+          "what": "localizer",
+          "task_label": "Localizer: picture name identification (dataset label loc)",
+          "catalog_task": "",
+          "note": "Each of the 12 path pictures many times."
+        },
+        {
+          "what": "structure learning with path memory tests",
+          "task_label": "Structure learning with path memory tests (dataset label struct)",
+          "catalog_task": "",
+          "note": "Two blocks of 20 trials with the new pictures, eight test trials after each; MEG recorded."
+        },
+        {
+          "what": "reward learning task",
+          "task_label": "Two-world reward learning task (dataset label rew)",
+          "catalog_task": "",
+          "note": "6 blocks of 24 trials (144), path memory tests after each block."
+        },
+        {
+          "what": "post (dataset label only)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The dataset has events for a task 'post' whose sidecar is identical to those of struct and rew; the paper describes no part after the reward learning phase. Possibly the post-block memory tests or a phase described in the supplement; not modeled."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Localizer: picture name identification (dataset label loc)",
+      "experiment": "Session 2 (MEG), first task, before the structure learning task. Its recordings train the classifiers for the 12 path pictures used in the replay analyses.",
+      "summary": "A picture is shown in the centre of the screen. After it disappears the participant picks its correct name from two alternatives. Each of the 12 path pictures is shown many times.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Session 2 MEG Procedure, Localizer",
+            "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+          }
+        ],
+        "reasoning": "Each picture calls for one answer, its name, chosen under an instructed rule; nothing studied earlier decides the answer, so the job is Respond under a rule rather than Study, then be tested."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not describe the two name alternatives or anything competing with the correct one; the details are in the supplement, which was not read."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before the picture is described in the paper. The dataset sidecar names a pre-stimulus word onset, which may be a cue; the paper does not mention it, so the paper's account is kept."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": "The name is chosen just after the picture disappears, so the picture is held for a moment, but the answer depends on the picture just shown and the instructed naming rule, not on an earlier item it is compared with."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The localizer design was adapted from those used previously, where a picture name identification task followed the presentation of each picture stimulus (11)."
+            }
+          ],
+          "reasoning": "The paper says the name task followed each picture."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": "The participant says which picture it was by choosing its name."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": "Only one rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": "One picture and one name choice per trial."
+        },
+        "target_rate": {
+          "value": "every_trial",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The localizer design was adapted from those used previously, where a picture name identification task followed the presentation of each picture stimulus (11)."
+            }
+          ],
+          "reasoning": "A name choice follows every picture, as the paper describes it."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "A bonus of up to 2 pounds was paid for performance in the localizer."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "Only a bonus can be earned."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "The bonus depends on how well the participant performs."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The localizer is one run of the same trials; the decoder it trains is used offline in the analysis, not by a system acting during a later phase, so calibration is not given."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": "The stimuli are pictures; the two name alternatives are taken to be written words, which the paper does not say outright."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README",
+              "quote": "The delay between the trigger and the visual onset of an on-screen event sent by the projector is approximately 20 ms"
+            }
+          ],
+          "reasoning": "The picture is on a screen (projected, by the dataset README). The response device for the localizer is not stated; the button box used in the other tasks of the session is assumed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "For complete localizer phase details, see SI Appendix, Methods."
+            }
+          ],
+          "reasoning": "The timing of the localizer is given only in the supplement, which was not read; program-paced trials are assumed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "This resulted in the inclusion of data from 24 participants for behavioral and MEG analyses (14 females; mean age 23.8 y; range 18 to 34)."
+            }
+          ],
+          "reasoning": "The ages run from 18 to 34, so the participants fall in the young-adult band with a few in the adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_distinct_items",
+          "value": "12",
+          "unit": "path pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The purpose of the functional localizer was to derive participant-specific sensor patterns that discriminated each of the 12 stimuli that made up the world paths by presenting each stimulus many times."
+            }
+          ],
+          "reasoning": "The eight start shapes were not shown in the localizer."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "names to choose from",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The 12 pictures that make up the four paths of the two worlds of the MEG session, each shown many times, with two names to choose from after each.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is instructed in the localizer after setup in the MEG room.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "After initial setup in the MEG room, participants were given instructions for the localizer phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A picture is shown in the centre of the screen and the participant attends to it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the picture disappears, the participant selects the correct name for it from two alternatives.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each of the 12 path pictures is presented many times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The purpose of the functional localizer was to derive participant-specific sensor patterns that discriminated each of the 12 stimuli that made up the world paths by presenting each stimulus many times."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Picture: the 12 path pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The purpose of the functional localizer was to derive participant-specific sensor patterns that discriminated each of the 12 stimuli that made up the world paths by presenting each stimulus many times."
+            }
+          ],
+          "reasoning": "The picture identity is the variable the classifiers are trained to discriminate."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy of the name choice (paid as a bonus)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "The bonus for localizer performance implies the answers were scored; the paper reports no localizer behaviour."
+        },
+        {
+          "text": "MEG sensor patterns for each picture, used to train lasso logistic regression classifiers; decoding accuracy over time after onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG Data Decoding and Cross-Validation",
+              "quote": "Lasso-regularized logistic regression models were trained for each of the 12 stimuli from the paths."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Sequenceness Identification",
+              "quote": "A classifier trained during a pre-task localizer showed successful discrimination of all path stimuli, with peak decoding evident from 140 to 210 ms after stimulus onset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_picture_naming",
+        "hedvar_id": "",
+        "note": "Same job as Picture Naming (identify a pictured object by name), but the name is chosen from two alternatives with a button after the picture goes off, not spoken, and the task serves as a decoder localizer with a small set of 12 pictures each shown many times. The paper also calls it a target detection task in the payment paragraph; see notes."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to Picture Naming; the participant must recognize each picture to choose its name."
+        },
+        {
+          "process_id": "hed_naming",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to Picture Naming; here the name is selected, not produced."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-seven healthy volunteers took part; 24 were analysed (14 female; mean age 23.8 years, range 18 to 34). The MEG session was not run for three: one scheduling conflict, one scanner problem, one excluded for poor memory in the behavioural training session."
+      },
+      "recording": [
+        "MEG"
+      ],
+      "not_in_vocabulary": [],
+      "notes": "The localizer is described in two sentences; its timing, the number of presentations, the form of the name alternatives, the response device and any feedback are in the SI Appendix, which was not read. The paper is not consistent with itself: the localizer Methods describe a choice of name after each picture, while the payment paragraph speaks of a 'localizer phase target detection task'. Dataset files that differ from the paper: (1) task-loc_events.json lines 7-11 name a column onsetsword, 'pre-stimulus word onset', which suggests a word shown before each picture; the paper describes no word before the picture. (2) task-loc_events.json lines 32-46 name columns tgttrial, tgtrt and tgtcorrect, which suggest that only some trials were target trials calling for a response; the paper says the name task followed each picture. Every other description in that file is 'temp', so these are readings of column names, not statements."
+    },
+    {
+      "task_label": "Structure learning with path memory tests (dataset label struct)",
+      "experiment": "Run in both sessions: in session 1 with training pictures, in session 2 (MEG) after the localizer with the localizer pictures. Each run is two blocks of 20 exploration trials, each followed by eight memory test trials.",
+      "summary": "On each trial the participant chooses one of two shapes and then sees the three pictures of the path that shape leads to, pressing a button for the side of the screen each picture is on; there are no reward points. The goal is to learn which three pictures, in which order, follow each of the eight shapes. After each block of 20 trials, each shape is shown in turn and the participant picks the first, second and third picture of its path from four choices each, then rates confidence.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Structure Learning Session 1",
+            "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Structure Learning Session 1",
+            "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Structure Learning Session 1",
+            "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+          }
+        ],
+        "reasoning": "The participant takes in the shape-to-path sequences with the instruction to remember them, and memory for them is tested after each block; the choice of shape on a study trial earns nothing and only decides which sequence is seen."
+      },
+      "rules": {
+        "cycles": {
+          "value": "repeated_lists",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Structure memory performance increased from 56.9% (range, 0 to 100) after the first 20 learning trials to 90.1% (range, 12.5 to 100) after the second 20 learning trials."
+            }
+          ],
+          "reasoning": "The same eight shape-path sequences are studied over two blocks and tested after each, so the same material is studied and tested twice (and again with new pictures in session 2)."
+        },
+        "inserted_judgment": {
+          "value": "",
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+            }
+          ],
+          "reasoning": "After the three answers of a test trial the participant rates confidence in them on a four-point scale. The values say a judgment after failed recall or at study; a confidence rating of answers just given at test has no value. The gap is named in not_in_vocabulary."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            }
+          ],
+          "reasoning": "The test trials follow the block of study trials directly; no other job is described between them. Within the block, the study of one path is followed by the study of others, which are part of the same material."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            }
+          ],
+          "reasoning": "Blocks of study trials are followed by test trials."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
+            }
+          ],
+          "reasoning": "A block of 20 trials with 4-6 s intertrial intervals lasts minutes, and the test follows the block."
+        },
+        "studied_material": {
+          "value": "sequence_order",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": "What is to be kept is the ordered sequence of three pictures that follows each shape."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Each path stimulus was randomly presented on the left or right side of the screen and participants needed to press the corresponding 1 or 2 button to indicate the stimulus location on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": "The participant does more than view: on each study trial they choose which shape, and so which path, to see, and press a button for the side of the screen each picture is on. The side press is a minor attention job; the self-chosen study is not said by any value. View is the nearest value; the gap is named in not_in_vocabulary."
+        },
+        "test_form": {
+          "value": "forced_choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "At each stage, one of the four stimuli was correct, while the other three stimuli came from the same state (first, second, or third) across the other three paths."
+            }
+          ],
+          "reasoning": "Cued by a shape, the participant picks the first, second and third picture of its path, each from four alternatives drawn from the same position of the other paths."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "Correct answers on the memory questions were paid."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "Payment rises with percent correct above chance; nothing is lost."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "Accuracy on the memory test earns the payment."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Study and test alternate in blocks under one game; no phase from the list (acquisition, extinction, transfer and so on) is set apart."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+            }
+          ],
+          "reasoning": "The start options are shapes and the path states are pictures (images)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Each path stimulus was randomly presented on the left or right side of the screen and participants needed to press the corresponding 1 or 2 button to indicate the stimulus location on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README",
+              "quote": "The delay between the trigger and the visual onset of an on-screen event sent by the projector is approximately 20 ms"
+            }
+          ],
+          "reasoning": "Buttons 1 and 2, and 1 to 4 at test; the pictures are on a screen, projected in the MEG session by the dataset README."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Trial events were the same as in reward learning phase trials (see below; Fig. 1B and SI Appendix, Fig. S1A) with the exception that no reward points were shown at the end of the paths and no stakes information was shown during shape presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response."
+            }
+          ],
+          "reasoning": "The trial events are said to be those of the reward learning trials, where the choice waits for a central cross to disappear after a planning period, and the intertrial interval is set by the program, so the program sets the pace. Whether the choice and the side presses have deadlines is given only in the supplement, which was not read."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "This resulted in the inclusion of data from 24 participants for behavioral and MEG analyses (14 females; mean age 23.8 y; range 18 to 34)."
+            }
+          ],
+          "reasoning": "The ages run from 18 to 34, so the participants fall in the young-adult band with a few in the adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "40 study trials in two blocks of 20, each followed by 8 test trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "list_length",
+          "value": "3",
+          "unit": "pictures per path, after the start shape",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "8 start shapes and 12 path pictures (4 paths of 3) per session",
+          "unit": "items",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The purpose of the functional localizer was to derive participant-specific sensor patterns that discriminated each of the 12 stimuli that made up the world paths by presenting each stimulus many times."
+            }
+          ],
+          "reasoning": "Two worlds, each with two pairs of start shapes and two paths of three pictures."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 shapes at each study choice; 4 pictures at each test step; 4 confidence levels",
+          "unit": "options",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "4-6",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "0.25",
+          "unit": "s (frame around the chosen test picture)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two worlds, each with two pairs of start shapes that lead deterministically to the same two paths of three pictures; different pictures in session 1 and session 2.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is reminded of the world structure (in session 1, given detailed instructions about it).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 2",
+              "quote": "Participants then engaged in a structure learning phase where the new stimuli from the preceding localizer populated the two worlds. This phase was the same as the no-reward structure learning phase in session 1 (above). Participants were reminded of the world structure. For analyses, accuracy focused on the response for the first transition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "First, we provided extensive instructions to minimize misunderstanding."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A trial starts in one of the four start states of the two worlds, chosen pseudorandomly, and shows a pair of shapes on the left and right; after a planning period the participant chooses one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The three pictures of the path that shape leads to appear one after another, each on the left or right; the participant presses button 1 or 2 for its side and tries to remember the sequence from shape to third picture. No reward points are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Each path stimulus was randomly presented on the left or right side of the screen and participants needed to press the corresponding 1 or 2 button to indicate the stimulus location on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "with the exception that no reward points were shown at the end of the paths and no stakes information was shown during shape presentation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown for a 4-6 s intertrial interval.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block of 20 trials, eight test trials follow, one per start shape: the participant selects the shape, then picks the first picture of its path from four (buttons 1-4), and likewise the second and third; each choice is framed in blue for 0.25 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates confidence in the three answers: guess, low, medium or certain.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Block: first or second block of 20 study trials (memory tested after each)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Structure memory performance increased from 56.9% (range, 0 to 100) after the first 20 learning trials to 90.1% (range, 12.5 to 100) after the second 20 learning trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test position: first, second or third picture of the path",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Memory test accuracy (in session 2 analyses, for the first transition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Structure memory performance increased from 56.9% (range, 0 to 100) after the first 20 learning trials to 90.1% (range, 12.5 to 100) after the second 20 learning trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 2",
+              "quote": "Participants then engaged in a structure learning phase where the new stimuli from the preceding localizer populated the two worlds. This phase was the same as the no-reward structure learning phase in session 1 (above). Participants were reminded of the world structure. For analyses, accuracy focused on the response for the first transition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Confidence ratings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Similarly, mean confidence ratings increased from 2.89 to 3.65."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "How often each shape-path combination was explored",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 2",
+              "quote": "We found that participants explored all of the eight potential shape"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "MEG backward sequenceness (replay) during the intertrial interval, early versus late trials, and its correlation with memory across participants (session 2)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Backward Replay Prioritization at Feedback and Memory Preservation",
+              "quote": "However, in the preceding brief structure learning phase, when participants first experienced the sequential paths, mean memory performance was lower (78.6% [68.0 89.3]), allowing us to test for a link with backward replay within the ITI (as no reward feedback was presented)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Backward Replay Prioritization at Feedback and Memory Preservation",
+              "quote": "Notably, increased backward replay from early to late trials in this initial phase correlated significantly with individual differences in memory performance during this phase"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_paired_associates_learning",
+        "hedvar_id": "",
+        "note": "Nearest is Paired Associates Learning, close to its Multi-Trial Learning Curves variant: a cue (a start shape) is studied with what follows it and later cues a choice of the associate, over repeated study-test cycles. It differs in that the associate is an ordered sequence of three pictures, the participant chooses which cue to study on each trial, the test picks each picture from four, and a confidence rating follows. No catalog study_then_test task has self-chosen study of cue-sequence links."
+      },
+      "processes": [
+        {
+          "process_id": "hed_encoding",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+            }
+          ],
+          "reasoning": "The participant is told to remember the sequences while they are shown."
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            }
+          ],
+          "reasoning": "Each test step retrieves the next picture of a cued path."
+        },
+        {
+          "process_id": "hed_declarative_memory",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": "The shape-to-path structure is explicit knowledge, tested by forced choice."
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+            }
+          ],
+          "reasoning": "The participant rates confidence in the answers."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-seven healthy volunteers took part; 24 were analysed (14 female; mean age 23.8 years, range 18 to 34). The MEG session was not run for three: one scheduling conflict, one scanner problem, one excluded for poor memory in the behavioural training session."
+      },
+      "recording": [
+        "MEG (session 2 only; session 1 is behavioural)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule inserted_judgment",
+          "proposed": "confidence_at_test",
+          "description": "After answering a test item or set of items, the player rates confidence in the answer. A class of retrospective judgments of one's own memory at test; it differs from after_failed_recall (a prediction about a later test) and at_study. It would take in recognition tasks with confidence ratings, such as old/new tests with a confidence scale. Same idea as candidate cand_report_on_self__inserted_judgment__confidence_at_test, which was raised for Report on yourself.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule study_job",
+          "proposed": "self_directed_study",
+          "description": "The player chooses which item or sequence to study next, so the order and amount of study of each piece of material is set by the player, not the program. Other tasks in the class: self-regulated study where participants pick items to restudy (related to candidate cand_uncaptured__judgment_of_learning_task__self_regulated_study_paradigm) and active-learning exploration tasks. Here the player also presses a button for the side of each picture, an attention job that has no value of its own.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting intertrial_interval",
+          "proposed": "intertrial_interval",
+          "description": "Time from the end of one trial to the start of the next. Candidate cand_setting__intertrial_interval; interstimulus_interval is the blank between two stimuli within a trial. Any trial-based task with a timed rest between trials has it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The session 2 run is said to be the same as the session 1 run, with the new pictures from the localizer; the trial timing apart from the intertrial interval (planning period, picture durations, deadlines) is in the SI Appendix, which was not read. Whether the eight test trials after each block in session 2 used the same lures as in session 1 is not stated. Payment for memory is said for all sessions, but the exact amount per phase is not given. Dataset files that differ from the paper: task-struct_events.json lines 17-61 name columns episode, stimcue, stimprobe, categorycue, categoryprobe, episodeprobe, positioncue, positionprobe and afterbefore, all described as 'temp', and the file is byte-identical to task-rew_events.json and task-post_events.json; the paper's structure learning task has worlds, start states, shapes, paths and side presses, none of which these columns name, and has no reward or stakes, unlike the reward learning task whose sidecar is identical."
+    },
+    {
+      "task_label": "Two-world reward learning task (dataset label rew)",
+      "experiment": "The primary task, in session 2 (MEG): 6 blocks of 24 trials after the structure learning task, with path memory tests after each block. A short version (mean 50 trials) with other pictures ended session 1.",
+      "summary": "Each trial shows a pair of shapes from one of two worlds, with 1x or 5x above them for the stakes. After a delay the participant chooses a shape, sees the three pictures of its path one after another, pressing a button for the side of the screen each picture is on, and then the reward points (0 to 9) at the end of that path. Each world has two pairs of shapes that lead to the same two paths, and the points at the end of each path drift over trials, so the participant must track which path pays more and choose the shape that leads to it from whichever pair is shown.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+            "quote": "Their goal was to choose the shape that led down the path to the currently greater number of reward points to earn more bonus money in the experiment."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+            "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+          }
+        ],
+        "reasoning": "The player picks one of two shapes, sees what its path pays, and picks again; no option is correct by instruction."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "per_trial_cue",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "All trials proceeded in the same way as trials in the preceding structure learning phase, with the addition of reward feedback at the end of each path as well as cued stakes information during planning and choice"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 2",
+              "quote": "Participants then engaged in the primary reward learning phase. The design of this phase was the same as the reward phase in session 1 (Fig. 1B and SI Appendix, Fig. S1A). Participants aimed to earn as many points as possible in the two different worlds. This phase was composed of 6 blocks of 24 trials for MEG data collection, yielding 144 total reward learning trials. See SI Appendix, Methods for full details."
+            }
+          ],
+          "reasoning": "On each trial 1x or 5x above the shapes says whether the points of this trial are multiplied by 1 or 5. The cue scales the payoff of both shapes alike: it does not say which shape or path pays more, so it is a stakes cue rather than a cue to which payoffs are in force. Per-trial cue is the nearest value; the gap is named in not_in_vocabulary. This is stated for session 1, whose reward phase the session 2 phase is said to repeat."
+        },
+        "contingency_stability": {
+          "value": "drifting",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "In a given world, each path led to a separate stream of reward feedback which drifted over time"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "An additional condition is that potential reward points drift across trials at a sufficient rate that allows for model-free and model-based expectations to often differ."
+            }
+          ],
+          "reasoning": ""
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Each world contained two path options, where a top-level shape led deterministically to one of the sequential paths comprising 3 unique stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Importantly, participants were instructed that the rewards at the end of the paths would be reached by either of the potential starting shapes (e.g., 1a and 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "the current task omitted choice at the terminal state"
+            }
+          ],
+          "reasoning": "The options are two shapes whose payoffs are learned by trying them, which k_hidden_outcome says. What it does not say is that each shape leads through a fixed path of states to the payoff, and that the two shape pairs of a world converge on the same two paths, so that what was learned from one pair applies to the other; this transition structure is what the task is about. There is no second choice (the terminal choice was omitted), so the candidate two_stage value does not fit either. The gap is named in not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Importantly, participants were instructed that the rewards at the end of the paths would be reached by either of the potential starting shapes (e.g., 1a and 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In general, participants' goal was to keep track of what paths led to the highest rewards at a given time and to choose the shape that led to those paths, while at the same time maintaining their memory for the paths in each world."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": "The points are learned by choosing and seeing them, but the structure that links shapes to paths and the equivalence of the start states are told in the instructions and learned in the structure learning phase before any reward. Experienced is the nearest value; the gap is named in not_in_vocabulary."
+        },
+        "tradeoff": {
+          "value": "explore_vs_exploit",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In general, participants' goal was to keep track of what paths led to the highest rewards at a given time and to choose the shape that led to those paths, while at the same time maintaining their memory for the paths in each world."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "An additional condition is that potential reward points drift across trials at a sufficient rate that allows for model-free and model-based expectations to often differ."
+            }
+          ],
+          "reasoning": "The points of each path drift, so the player must keep tracking them and weigh trying the other path against staying with the better known one."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Their goal was to choose the shape that led down the path to the currently greater number of reward points to earn more bonus money in the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            }
+          ],
+          "reasoning": "Rewards range from 0 to 9 points; nothing is taken away."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Their goal was to choose the shape that led down the path to the currently greater number of reward points to earn more bonus money in the experiment."
+            }
+          ],
+          "reasoning": "The points depend on which shape, and so which path, is chosen."
+        },
+        "what": {
+          "value": [
+            "points",
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Their goal was to choose the shape that led down the path to the currently greater number of reward points to earn more bonus money in the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": "Points are earned in the game and converted into bonus money."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "Participants were paid for their time, for their performance in the reward learning task as well as memory for the state-to-state sequences (up to £10 based on percent correct performance above chance), and a bonus for performance in the localizer phase target detection task (up to £2)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The reward learning task is one run of trials of the same kind; the structure learning that precedes it is modeled as its own task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "pictures",
+            "value_amounts",
+            "numbers"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            }
+          ],
+          "reasoning": "Shapes are the options, pictures are the path states, the reward is shown as points, and the stakes cue is a multiplier (1x or 5x) shown above the shapes."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "All trials proceeded in the same way as trials in the preceding structure learning phase, with the addition of reward feedback at the end of each path as well as cued stakes information during planning and choice"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Each path stimulus was randomly presented on the left or right side of the screen and participants needed to press the corresponding 1 or 2 button to indicate the stimulus location on the screen."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README",
+              "quote": "The delay between the trigger and the visual onset of an on-screen event sent by the projector is approximately 20 ms"
+            }
+          ],
+          "reasoning": "The trials proceed as in the structure learning phase, where buttons are pressed; the screen is projected in the MEG session by the dataset README."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "even though the delayed choice limits reaction time variance"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG Preprocessing",
+              "quote": "For planning analyses, we used the 2.5-s pre-choice planning period after excluding the first 160 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG Preprocessing",
+              "quote": "we focused on the time period following initial reward processing (the latter 3.5 s of the 5 s period)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            }
+          ],
+          "reasoning": "The choice is delayed until a central cross disappears and the post-feedback period lasts 5 s, so the program sets the pace; trials of the two worlds and of the two start states of each world are mixed at random within blocks. Whether there is a response deadline is in the supplement, which was not read."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            }
+          ],
+          "reasoning": "The points of the chosen path are shown on every trial."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, participants",
+              "quote": "This resulted in the inclusion of data from 24 participants for behavioral and MEG analyses (14 females; mean age 23.8 y; range 18 to 34)."
+            }
+          ],
+          "reasoning": "The ages run from 18 to 34, so the participants fall in the young-adult band with a few in the adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "144 in session 2 (6 blocks of 24); session 1 mean 50 (range 29-105), later capped at 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 2",
+              "quote": "Participants then engaged in the primary reward learning phase. The design of this phase was the same as the reward phase in session 1 (Fig. 1B and SI Appendix, Fig. S1A). Participants aimed to earn as many points as possible in the two different worlds. This phase was composed of 6 blocks of 24 trials for MEG data collection, yielding 144 total reward learning trials. See SI Appendix, Methods for full details."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "The reward learning phase length in session 1 was initially based on the free time remaining in the scheduled session but was then set to be a maximum of 40 trials, resulting in a mean of 50 trials across participants (range, 29 to 105 trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "0-9, multiplied by 1 or 5 by the stakes cue",
+          "unit": "points",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "shapes per choice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "list_length",
+          "value": "3",
+          "unit": "pictures per path",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Each world contained two path options, where a top-level shape led deterministically to one of the sequential paths comprising 3 unique stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "8 start shapes and 12 path pictures (2 worlds x 2 start pairs, 2 worlds x 2 paths x 3 pictures)",
+          "unit": "items",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2 MEG Procedure, Localizer",
+              "quote": "The purpose of the functional localizer was to derive participant-specific sensor patterns that discriminated each of the 12 stimuli that made up the world paths by presenting each stimulus many times."
+            }
+          ],
+          "reasoning": "Counted from the eight start shapes of the memory test and the 12 path pictures of the localizer."
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "2",
+          "unit": "s (interval before reward feedback, session 1)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
+            }
+          ],
+          "reasoning": "Session 2 timing is in the supplement; session 1 differed slightly."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1.5 (reward points flicker, session 1)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "3-5 (session 1)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
+            }
+          ],
+          "reasoning": "The session 2 interval is not given in the main text."
+        }
+      ],
+      "material": "Two independent worlds, each with two pairs of start shapes that lead deterministically to the same two paths of three pictures; each path ends in 0-9 reward points that drift over trials; stakes 1x or 5x shown with the shapes.",
+      "combined_with": [
+        {
+          "game_type": "study_then_test",
+          "task": "",
+          "how": "inserted",
+          "note": "Path memory test trials (a shape cues a forced choice of each of its three pictures, as in the structure learning task) after each scanning block in session 2; in session 1 they were interleaved with the reward trials and their lures came from any stage and path. Correct answers were paid."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A trial starts with a pair of shapes from one of the two worlds, chosen at random, with 1x or 5x above them for the stakes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "All trials proceeded in the same way as trials in the preceding structure learning phase, with the addition of reward feedback at the end of each path as well as cued stakes information during planning and choice"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "During a planning period the participant waits; when the central cross disappears, they choose a shape with a button.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG Preprocessing",
+              "quote": "For planning analyses, we used the 2.5-s pre-choice planning period after excluding the first 160 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The three pictures of the chosen path appear one after another, each on the left or right; the participant presses button 1 or 2 for its side.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "All trials proceeded in the same way as trials in the preceding structure learning phase, with the addition of reward feedback at the end of each path as well as cued stakes information during planning and choice"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "Each path stimulus was randomly presented on the left or right side of the screen and participants needed to press the corresponding 1 or 2 button to indicate the stimulus location on the screen."
+            }
+          ],
+          "reasoning": "The side presses are described for the structure learning trials; the reward trials are said to proceed in the same way, with feedback and stakes added."
+        },
+        {
+          "text": "After a delay the reward points of that path (0 to 9) are shown and fade, followed by a rest before the next trial (in session 1, a 2-s interval, 1.5 s of points and a 3-5 s blank).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Sequenceness Identification",
+              "quote": "We then examined replay following outcome feedback, a period when the displayed reward points faded from the screen toward a brief intertrial interval (ITI) rest"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block of 24 trials, the paths of both worlds are tested with memory probe trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Knowledge of these paths was tested after each scanning block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 2",
+              "quote": "Participants then engaged in the primary reward learning phase. The design of this phase was the same as the reward phase in session 1 (Fig. 1B and SI Appendix, Fig. S1A). Participants aimed to earn as many points as possible in the two different worlds. This phase was composed of 6 blocks of 24 trials for MEG data collection, yielding 144 total reward learning trials. See SI Appendix, Methods for full details."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Start state relative to the previous trial in the same world: same, different (model-based generalization neutral or beneficial)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "trials are divided between those in which model-based behavior is beneficial (different start state) versus neutral (same start state)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            }
+          ],
+          "reasoning": "The start state is drawn at random on each trial; the paper analyses trials by whether it matches the previous trial in the same world."
+        },
+        {
+          "text": "World relative to the previous trial: same, changed; rarity of recent experience with the other world",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Backward Replay Prioritization at Feedback and Memory Preservation",
+              "quote": "In the primary reward learning phase, we operationalized rarity as an exponentially weighted average of past exposures to each environment."
+            }
+          ],
+          "reasoning": "The world is drawn at random; rarity is computed from the trial sequence, not set by the design."
+        },
+        {
+          "text": "Stakes: 1x, 5x",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reward points of each path drifting over trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "In a given world, each path led to a separate stream of reward feedback which drifted over time"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Stay probability as a function of previous reward and same versus different start state (logistic regression)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Using logistic regression, we quantified the effect of reward and start state on choice (51), finding a robust overall effect of previous reward on stay choices"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time on start-state change trials versus same trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "we found that reaction times were overall slower for choices on start state change trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Fits of model-based, model-free and hybrid reinforcement learning models",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Next, we compared fully model-based and model-free reinforcement learning models to a hybrid model commonly used to assess the relative strength of model-based and model-free learning (51, 52)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral Analysis",
+              "quote": "We then used Q-learning reinforcement learning models, which use a structured set of assumptions to capture longer-term coupling between events and choices and can capture model-free and model-based contributions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Path memory test accuracy across blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "was maintained at this level across the reward learning phase (mean 95.0% [91.3 98.7], with all blocks above 92%; effect of block, P > 0.64)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "MEG sequenceness (forward and backward replay of the paths) in the pre-choice planning period and the post-feedback period, related to start-state change and to rarity of the other world",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Replay during Planning and Model-Based Generalization",
+              "quote": "sequenceness for current world paths was significantly stronger when the start state changed versus remained the same"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Backward Replay Prioritization at Feedback and Memory Preservation",
+              "quote": "We found that backward replay of other world paths was greater when they had been experienced less frequently over recent trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Source power and time-frequency power at replay onsets (beamforming)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Replay Onset Beamforming and Time-Frequency Analyses",
+              "quote": "we conducted supplemental beamforming source localization analyses to test whether replay onset is associated with increased power in the hippocampus"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Representational similarity of path pictures by position and path",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Generalized Position Representations across Worlds",
+              "quote": "We used representational similarity analysis to index representation changes from the pre-task localizer to reward learning path navigation"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_two_stage_decision",
+        "hedvar_id": "",
+        "note": "The paper calls it an adaptation of the two-step task. It differs from the standard form in that transitions are deterministic, there is no second-stage choice, two equivalent start states per world replace common and rare transitions as the test of model-based control, two independent worlds alternate at random, a stakes cue is shown, and the structure is taught and tested before reward learning. The variant Two-Stage with Instructed Knowledge shares the taught structure but keeps probabilistic transitions and a second choice, so it is not claimed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_model_based_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Here, we test the hypothesis that distinct signatures of replay in the same task are related to model-based decision-making"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "indicating that participants' behavior was strongly model-based"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_planning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "We refer to the decision process as “planning.”"
+            }
+          ],
+          "reasoning": "The authors call the model-based decision process planning."
+        },
+        {
+          "process_id": "hed_model_free_learning",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Next, we compared fully model-based and model-free reinforcement learning models to a hybrid model commonly used to assess the relative strength of model-based and model-free learning (51, 52)."
+            }
+          ],
+          "reasoning": "Linked to the Two-Stage Decision Task; the paper tests for it and finds little."
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral Analysis",
+              "quote": "We then used Q-learning reinforcement learning models, which use a structured set of assumptions to capture longer-term coupling between events and choices and can capture model-free and model-based contributions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Two-Stage Decision Task."
+        },
+        {
+          "process_id": "hed_value_based_decision_making",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Two-Stage Decision Task."
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "we speculate that such a preservation mechanism may also operate offline for memory consolidation"
+            }
+          ],
+          "reasoning": "The authors relate post-feedback replay to memory preservation and speculate about consolidation."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "Twenty-seven healthy volunteers took part; 24 were analysed (14 female; mean age 23.8 years, range 18 to 34). The MEG session was not run for three: one scheduling conflict, one scanner problem, one excluded for poor memory in the behavioural training session."
+      },
+      "recording": [
+        "MEG (session 2 only; session 1 is behavioural)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule contingency_cue",
+          "proposed": "stakes_cue",
+          "description": "A cue on each trial says how much the outcome of this trial is worth, scaling every option alike, without saying which option pays more. A class of incentive cues in choice tasks: any choose-for-payoff task with high- and low-stakes trials signalled in advance. Respond under a rule has the same idea as cue incentive_cue.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule option_set",
+          "proposed": "options_through_state_transitions",
+          "description": "Options that lead, through a known structure of intermediate states, to the states where payoffs are found, so that what is learned about a state's payoff applies to every option that reaches it. The class covers the two-step task (probabilistic transitions to a second choice; candidates cand_choose_for_payoff__option_set__two_stage and cand_choose_for_payoff__option_set__multi_stage) and deterministic forms like this one, where two pairs of shapes in each world converge on the same paths and no second choice is made.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Each world contained two path options, where a top-level shape led deterministically to one of the sequential paths comprising 3 unique stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Importantly, participants were instructed that the rewards at the end of the paths would be reached by either of the potential starting shapes (e.g., 1a and 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Task",
+              "quote": "the current task omitted choice at the terminal state"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule outcome_knowledge",
+          "proposed": "structure_told_payoffs_experienced",
+          "description": "The player is told, or taught before play, how options lead to outcomes, and learns what the outcomes pay by choosing. Same idea as candidate cand_choose_for_payoff__outcome_knowledge__mixed (raised for the Two-Stage with Instructed Knowledge variant).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "Importantly, participants were instructed that the rewards at the end of the paths would be reached by either of the potential starting shapes (e.g., 1a and 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting intertrial_interval",
+          "proposed": "intertrial_interval",
+          "description": "Time from the end of one trial to the start of the next. Candidate cand_setting__intertrial_interval; interstimulus_interval is the blank between two stimuli within a trial.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Reward Learning Session 1",
+              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The full timing of the session 2 phase (planning period length, path picture durations, response deadline, intertrial interval), the reward drift schedule, how start states and worlds were sequenced, and the form of the session 2 memory probes are in the SI Appendix, which was not read; the main text gives the session 1 timing and says session 2 differed slightly. For session 2 the Methods speak of a 5 s post-feedback period, of which the replay analyses use the latter 3.5 s; the points fade during it toward the intertrial rest, so it is not a display duration of the points. The paper's figures for session 1 length do not agree with each other: the phase was set to a maximum of 40 trials, yet the mean is given as 50 and the range as 29 to 105, so the cap presumably applied only to later participants, or one number is a typo. That session 2 shows the stakes cue is inferred from the statement that its design was the same as the session 1 reward phase; the Results never mention stakes. Dataset files that differ from the paper: task-rew_events.json lines 17-61 name columns episode, stimcue, stimprobe, categorycue, categoryprobe, episodeprobe, positioncue, positionprobe and afterbefore, all described as 'temp', and the file is byte-identical to task-struct_events.json; the paper's reward task has worlds, start states, stakes and 0-9 point rewards, none of which a column names. participants.tsv line 2 lists one participant (sub-231) with age and sex n/a; the paper analyses 24 (14 female, 18 to 34 years). task-post_events.json (identical to this sidecar) implies a task labelled post; the paper describes no part of session 2 after the reward learning phase, only memory tests after each block. .nemar/metadata.json line 5 gives the paper's title as 'Distinct replay signatures for planning and memory maintenance'; the published title ends 'for prospective decision-making and memory preservation'. dataset_description.json line 20 gives the code repository as multistep-replay; the paper gives multistep_replay."
+    }
+  ]
+}

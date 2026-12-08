@@ -123,6 +123,10 @@ variant is `hedvar_<task>__<variant>`.
   - A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.
 ```
 
+## Studies compared with this task
+
+- [Hoy et al. (2024)](../papers/hoy_2024_beta_theta_oscillations.md), Effort-based decision making task (apple trees, grip-force effort): new variant of the variant "Grip-Force Effort Task"; 5 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

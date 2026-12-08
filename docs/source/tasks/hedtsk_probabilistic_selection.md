@@ -95,6 +95,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
+- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

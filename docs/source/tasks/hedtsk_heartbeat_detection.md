@@ -98,6 +98,10 @@ variant is `hedvar_<task>__<variant>`.
   - The participant breathes through a mouthpiece and reports on each breath whether an added resistance made it harder, the smallest detectable load being the measure.
 ```
 
+## Studies compared with this task
+
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the standard form; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

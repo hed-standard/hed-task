@@ -1,0 +1,3010 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Isbell, E., Peters, A. N., Richardson, D. M., & Rodas De León, N. E. (2025). Cognitive Electrophysiology in Socioeconomic Context in Adulthood. Scientific Data, 12(1), 841.",
+    "doi": "10.1038/s41597-025-05209-z",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-05209-z",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006018",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006018"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006018",
+        "url": "https://openneuro.org/datasets/ds006018"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor (Scientific Data); full text extracted from the PDF. There is no supplement; the paper points to the ERP CORE experiment control files on OSF for the tasks, which were not read.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "Dataset on006018 (OpenNeuro ds006018), README.md: data description, EEG recording, notes, references. It does not describe the tasks.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "Dataset on006018, participants.tsv: one row per participant with task availability, missingness reasons, the task list, the data collection log (EEG_Issues), noisy channels and questionnaire answers. Read by script for counts and the log entries.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants_json",
+      "kind": "dataset_file",
+      "description": "Dataset on006018, participants.json: the description of each column of participants.tsv.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One session per participant in a sound-attenuated booth: the EEG tasks the participant's project included (any of the passive auditory oddball, the active visual oddball, the simple visual search and the flanker task), each recorded in its own file, with a break offered between tasks; then the questionnaires on socioeconomic status. Participants came from several projects, so not everyone did every task: 117 had the chance to do the auditory oddball, 100 the visual oddball, and 73 the visual search and flanker tasks.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "some participants had the opportunity to complete certain tasks but not others due to the design of the ongoing projects."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "For auditory oddball, 117 participants had the opportunity to complete the task. EEG data were missing for 3 participants due to equipment error (trigger code or headphone malfunction)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "For visual oddball, 100 participants had the opportunity to complete the task. EEG data were missing for 1 participant due to a participant-related issue (early departure)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "For flanker and visual search, 73 participants had the opportunity to complete the tasks. Across these participants, no EEG data were missing in the flanker task"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "The participants completed each EEG task only once"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG tasks",
+          "quote": "Participants were seated on a comfortable chair in a sound-attenuated recording booth and were offered to take a break in between tasks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG recording",
+          "quote": "EEG files were recorded for each task separately."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Sociodemographic and individual indicators",
+          "quote": "To prevent participants from considering their childhood and adulthood socioeconomic conditions before or during the tasks, we administered the SES questionnaires only after the EEG tasks were completed."
+        },
+        {
+          "source": "paper",
+          "where": "Technical Validation",
+          "quote": "trained researchers constantly monitored EEG waves on a separate monitor during the entire session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Sociodemographic and individual indicators",
+          "quote": "The dataset includes participant age, gender (open-ended), handedness, and highest level of education."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Objective childhood family SES",
+          "quote": "we asked participants to think back to when they were 10 years old and answer questions about their parents/legal guardians."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Subjective social status in childhood",
+          "quote": "Subjective social status in childhood was measured with an adapted version of the MacArthur Scale of Subjective Social Status"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Food security",
+          "quote": "We used the six-item short form of the United States Department of Agriculture Household Food Security Survey Module"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Home and neighborhood characteristics",
+          "quote": "This survey included 8 items selected from the Adult Wellbeing subsection of the SIPP administered by the United States Census Bureau"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Language background",
+          "quote": "A subset of participants completed the Language and Social Background Questionnaire (LSBQ)"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Attention-Deficit/Hyperactivity Disorder (ADHD) symptoms",
+          "quote": "was used to assess symptoms consistent with ADHD in adults. This scale consists of 18 DSM-IV-TR criteria."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv lines 118-121 (sub-117 to sub-120), EEG_Issues",
+          "quote": "Practice trials for VO not included in recording."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "To provide the largest sample size, we included all participants who completed the childhood and adulthood SES surveys and at least one of the EEG tasks of interest."
+        },
+        {
+          "source": "dataset_participants_json",
+          "where": "participants.json line 25, PassiveAuditoryOddballEEG_missingness_reason",
+          "quote": "categories include: task not administered, experimenter error, participant-related issue"
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 13 (sub-012), PassiveAuditoryOddballEEG_missingness_reason and EEG_Issues",
+          "quote": "Experimenter error"
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 20 (sub-019), EEG_Issues",
+          "quote": "Did not complete TONE (due to headphone error). Researcher fixed the headphone error for future data collection after the session."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 56 (sub-055), EEG_Issues",
+          "quote": "TONE data was not collected due to a headphone error that could not be resolved during the session (sounds were not playing)."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 85 (sub-084), EEG_Issues",
+          "quote": "Videos and sounds stopped playing in the middle of the TONE task. Task was restarted and data was overwritten with the non-interupted version. At this point, the E-prime software is and will be used to run TONE moving forward."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 127 (sub-126), EEG_Issues",
+          "quote": "VO not collected due to lack of time during session."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 13 (sub-012), EEG_Issues",
+          "quote": "1) EOEC part of FL (starts around 10 secs and ends around 2:15)."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.tsv line 74 (sub-073), EEG_Issues",
+          "quote": "FL was ended early due to researcher error (around the 9 minute mark)."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md line 6, Data Description",
+          "quote": "as well as SES indicators in adulthood, such as educational attainment, individual and household income, food security, and home and neighborhood characteristics."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md line 15, Notes",
+          "quote": "Date of birth and date of session were used to compute age in years, which is included in the dataset."
+        },
+        {
+          "source": "dataset_participants_json",
+          "where": "participants.json lines 69-79, NumBadChannels_Flanker and NumBadChannels_VisualSearch",
+          "quote": "Total number of bad channels identified for the Visual Search task"
+        }
+      ],
+      "reasoning": "The paper says the SES questionnaires came only after the EEG tasks, but gives no order for the EEG tasks themselves, and does not say when the ADHD and language questionnaires were given. The task list in participants.tsv (EEG_Tasks) always names the tasks in the same order, but it is a list of what was done, not a record of the order. The dataset files are cited for what they add or say differently: the data collection log in participants.tsv mentions practice trials for the visual oddball, an eyes-open and eyes-closed segment in one flanker file, a switch to E-prime for the auditory task, and missingness reasons worded differently from the paper; the README says income and age in years are included, which the paper says were removed or binned; participants.json swaps the descriptions of the flanker and visual search noisy-channel columns. These are listed in the notes of the tasks concerned.",
+      "parts": [
+        {
+          "what": "passive auditory oddball with a silent cartoon",
+          "task_label": "Passive auditory oddball",
+          "catalog_task": "",
+          "note": "About 3.5 minutes; in the projects that included it (117 participants)."
+        },
+        {
+          "what": "active visual oddball with letters",
+          "task_label": "Active visual oddball",
+          "catalog_task": "",
+          "note": "200 trials in 5 blocks; in the projects that included it (100 participants). participants.tsv lines 118-121 mention practice trials, which the paper does not."
+        },
+        {
+          "what": "simple visual search for the gap in a colored square",
+          "task_label": "Simple visual search",
+          "catalog_task": "",
+          "note": "320 trials in 8 blocks; in the projects that included it (73 participants)."
+        },
+        {
+          "what": "arrow flanker task",
+          "task_label": "Flanker",
+          "catalog_task": "",
+          "note": "400 trials in 10 blocks; in the projects that included it (73 participants)."
+        },
+        {
+          "what": "sociodemographic survey (age, gender, handedness, education, employment, income)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the EEG tasks."
+        },
+        {
+          "what": "retrospective childhood family SES (education of parents or guardians at age 10) and the MacArthur ladder of subjective social status in childhood",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the EEG tasks."
+        },
+        {
+          "what": "six-item USDA household food security short form",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the EEG tasks."
+        },
+        {
+          "what": "home and neighborhood characteristics (8 SIPP items)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the EEG tasks."
+        },
+        {
+          "what": "Language and Social Background Questionnaire (LSBQ)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "A subset of participants (82); when it was given is not stated."
+        },
+        {
+          "what": "WHO Adult ADHD Self-Report Scale (ASRS-V1.1), 18 items",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "When it was given is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Passive auditory oddball",
+      "experiment": "One of up to four EEG tasks in one session; 117 of the 127 participants had the chance to do it. See `sessions`.",
+      "summary": "The participant watches a silent cartoon (Pingu) on the monitor and is told to ignore the tones played over headphones. Most tones are louder standards; one in five is a quieter deviant. Nothing is asked about the tones.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG tasks, Passive auditory oddball",
+            "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+          }
+        ],
+        "reasoning": "The participant is told to disregard the tones and no response is collected, so nothing is judged or chosen; the EEG reaction to the tones is the measure."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            }
+          ],
+          "reasoning": "The participant is told to disregard the sounds; the vocabulary's `none` covers material the player is told to ignore."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no question about the tones or the cartoon after the task."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper says nothing about pay or any reward for performance, and nothing is won or lost in the task as described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG tasks, Passive auditory oddball",
+            "quote": "the task began with 15 frequent tones."
+          }
+        ],
+        "reasoning": "An opening run of 15 standard tones lets the auditory system habituate; it is part of the stream, not a phase with its own job."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            }
+          ],
+          "reasoning": "Auditory for the tones; visual for the silent cartoon that runs throughout."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones",
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Therefore, we shortened the task duration (approximately 3.5 minutes long) and replaced the video with a child-friendly cartoon, “Pingu” the penguin."
+            }
+          ],
+          "reasoning": "The tones are the measured stream; the cartoon is a video that plays for the whole task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "The auditory stimuli were presented via Bose over-ear noise-canceling headphones."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "Visual stimuli were displayed on a Dell LCD monitor with a 1280 × 1024 resolution, a 60 Hz refresh rate, and a viewing distance of 65 cm."
+            }
+          ],
+          "reasoning": "Tones through over-ear headphones; the cartoon on the computer monitor. No response device is used."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
+            }
+          ],
+          "reasoning": "With no response the pace is set by the program: 100 ms tones separated by jittered intervals. Standards and deviants are mixed in one stream, which is one condition stream rather than intermixed task conditions."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "we recruited participants between the ages of 18 and 30 years."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final dataset included 127 participants (Mean age: 21.37 years, SD = 2.60 years)"
+            }
+          ],
+          "reasoning": "Adults aged 18 to 30, the age range of the original ERP CORE study. Self-reported ADHD symptoms were collected but no participant group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": ".2",
+          "unit": "proportion of trials that are deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "80",
+          "unit": "dB (standard tone)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "70",
+          "unit": "dB (deviant tone)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "deviant 10 dB quieter than the standard; otherwise the same tone",
+          "unit": "dB",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "we avoided any other changes to the original ERP CORE1 task (i.e., the ratio of frequent to rare tones and the tones themselves were kept constant)."
+            }
+          ],
+          "reasoning": "Both tones last 100 ms and the paper gives only loudness as their difference, so the deviant differs by intensity alone. The paper does not give the tone frequency."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "450-550",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "350",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were presented with a total of 350 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "the task began with 15 frequent tones."
+            }
+          ],
+          "reasoning": "The paper gives 350 trials in total. The task opens with 15 standards; whether they are among the 350 is not stated."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 3.5",
+          "unit": "minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Therefore, we shortened the task duration (approximately 3.5 minutes long) and replaced the video with a child-friendly cartoon, “Pingu” the penguin."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Standard tones at 80 dB and rare deviant tones at 70 dB, each 100 ms, through headphones, while a silent Pingu cartoon plays on the monitor.",
+      "combined_with": [
+        {
+          "game_type": "experience_passively",
+          "task": "",
+          "how": "throughout",
+          "note": "The participant watches a silent cartoon for the whole run; the tones, which are measured, are the stream to be ignored."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told aloud, then in writing on the screen, that sounds will play through the headphones and that they are to be disregarded while watching a silent video.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A silent Pingu cartoon plays on the monitor for the whole task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Therefore, we shortened the task duration (approximately 3.5 minutes long) and replaced the video with a child-friendly cartoon, “Pingu” the penguin."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The task opens with 15 standard tones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "the task began with 15 frequent tones."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Tones of 100 ms follow one another with a jittered interval of 450 to 550 ms: 80% standard tones at 80 dB and 20% deviant tones at 70 dB, 350 trials in about 3.5 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were presented with a total of 350 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Therefore, we shortened the task duration (approximately 3.5 minutes long) and replaced the video with a child-friendly cartoon, “Pingu” the penguin."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Participants were informed that they would hear sounds through the headphones and were instructed to disregard them while watching a silent video presented on the computer monitor."
+            }
+          ],
+          "reasoning": "The participant is told to disregard the sounds and no response is described."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Tone: standard (80 dB, p = .8), deviant (70 dB, p = .2)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Mismatch negativity (MMN) to the deviant tones",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "The ERP CORE passive auditory oddball task was originally designed to elicit the MMN ERP component"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Similar to the ERP CORE task, the modified version used in our dataset also successfully elicited a robust MMN component"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Continuous EEG for analyses beyond ERPs, such as spectral analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "The dataset provides full continuous EEG recordings for each task, providing opportunities for analyses beyond ERPs, such as spectral analyses and spectral parameterization approaches."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_mismatch_negativity",
+        "hedvar_id": "",
+        "note": "A passive auditory oddball with an intensity (loudness) deviant, as in the catalog's standard form, but run while the participant watches a silent cartoon: all four computed differences (visual, video, computer_screen, and the second job under combined_with) come from it. The catalog has no variant with a concurrent video, though watching a silent film is a common way to run the MMN. Shortening to 350 trials (about 3.5 minutes) is a setting, not a variant."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_acoustic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 114,
+        "description": "117 of the 127 young adults (18-30 years; recruited on a university campus and in the community of Merced County, California) had the chance to do the task; data are missing for 3 because of equipment error (trigger code or headphone malfunction). participants.tsv gives 'Experimenter error' as the reason for those 3."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: the tone frequency (the paper says the tones were those of ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv lines 13, 20 and 56 (sub-012, sub-019, sub-055) give the reason for the 3 missing recordings as 'Experimenter error', and participants.json line 25 lists 'experimenter error' as a category, where the paper says equipment error (trigger code or headphone malfunction); the log for sub-019 and sub-055 names a headphone error. participants.tsv line 85 (sub-084) says that after a playback failure 'the E-prime software is and will be used to run TONE moving forward', where the paper says the tasks were run with Presentation."
+    },
+    {
+      "task_label": "Active visual oddball",
+      "experiment": "One of up to four EEG tasks in one session; 100 of the 127 participants had the chance to do it. See `sessions`.",
+      "summary": "Letters A to E appear one at a time in the center of the screen. In each block one letter is the target; the participant presses 'up' on a game controller for the target and 'down' for any other letter.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG tasks, Active visual oddball",
+            "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+          }
+        ],
+        "reasoning": "Each letter calls for a response under an instructed rule (target or non-target), and the answer depends only on the letter shown and the block's target."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            }
+          ],
+          "reasoning": "A single letter is shown; nothing else competes with it."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before each letter is described; the target letter is set for a whole block (see manipulations)."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            }
+          ],
+          "reasoning": "The answer depends on the letter shown and the block's target, which is part of the rule; no earlier item is compared."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": "One button for targets and another for non-targets, so every letter is answered."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": "The question asked of each letter is whether it is the target; with two buttons it is close to `classify`, but `detect` is kept, as in the catalog."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter functioned as a target in one experimental block and as a non-target in the remaining 4 blocks."
+            }
+          ],
+          "reasoning": "The rule is the same throughout; which letter is the target changes from block to block, which is a change of target under the same rule and is recorded under manipulations."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter was presented for 200 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_rate": {
+          "value": "rare_target",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper says nothing about pay or any reward for performance, and nothing is won or lost in the task as described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the blocks of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The letters were presented in the Geneva font and covered a visual angle of 2.5 × 2.5°."
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "Visual stimuli were displayed on a Dell LCD monitor with a 1280 × 1024 resolution, a 60 Hz refresh rate, and a viewing distance of 65 cm."
+            }
+          ],
+          "reasoning": "The paper names a Logitech game controller, a hand-held gamepad, for the responses and a Dell LCD monitor for the visual stimuli."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter was presented for 200 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The task consisted of 200 trials, divided into 5 blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter functioned as a target in one experimental block and as a non-target in the remaining 4 blocks."
+            }
+          ],
+          "reasoning": "The letter and the interval have set durations; the paper does not say that the program moves on whether or not the participant responds, so the pace is inferred. The target letter is blocked (stated). Target and non-target letters are mixed within a block, but as in the auditory oddball that is the oddball's stimulus class in one stream, not intermixed task conditions, so `interleaved_trials` is not given."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "we recruited participants between the ages of 18 and 30 years."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final dataset included 127 participants (Mean age: 21.37 years, SD = 2.60 years)"
+            }
+          ],
+          "reasoning": "Adults aged 18 to 30, the age range of the original ERP CORE study. Self-reported ADHD symptoms were collected but no participant group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": ".2",
+          "unit": "proportion of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter was presented for 200 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1200-1400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "200, in 5 blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The task consisted of 200 trials, divided into 5 blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "5",
+          "unit": "letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "buttons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "2.5 x 2.5",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The letters were presented in the Geneva font and covered a visual angle of 2.5 × 2.5°."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Single capital letters A to E in Geneva font on a medium gray background, one of which is the target in a given block.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task the participant is told the task aloud, then in writing on the screen, and is asked to keep looking at a white fixation point at the center of the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "In each visual task, there was a white fixation point (0.15° visual angle) at the center of the screen. Participants were asked to keep looking at this point throughout the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block has one target letter; each of the five letters is the target in one block, and the block order is randomized for each participant.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter functioned as a target in one experimental block and as a non-target in the remaining 4 blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Block order was randomized for each participant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A letter (A, B, C, D or E) appears for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter was presented for 200 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses 'up' on the game controller if it is the target and 'down' if it is not.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next letter comes 1200 to 1400 ms later; 200 trials in 5 blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "The task consisted of 200 trials, divided into 5 blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Letter category: target (p = .2), non-target (p = .8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "One letter was the target for a given block (20% of trials, i.e., rare/oddball stimuli), and the other 4 letters were non-targets (80% of trials, i.e., frequent/standard stimuli)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target letter: A, B, C, D, E, one per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Each letter functioned as a target in one experimental block and as a non-target in the remaining 4 blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "A well-established ERP index captured by the task (the component is not named in the paper)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "two well-established ERP indices of brain functioning in adulthood, captured in the passive auditory oddball and active visual oddball tasks"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "The active visual oddball, flanker, and visual search tasks were directly adopted from the ERP CORE task battery"
+            }
+          ],
+          "reasoning": "The paper calls the response of this task a well-established ERP index and says the task was taken from ERP CORE, but it does not name the component. From outside knowledge of ERP CORE (not a listed source), the component this task was built for is the P3."
+        },
+        {
+          "text": "Button responses (target or non-target)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Active visual oddball",
+              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Continuous EEG for analyses beyond ERPs, such as spectral analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "The dataset provides full continuous EEG recordings for each task, providing opportunities for analyses beyond ERPs, such as spectral analyses and spectral parameterization approaches."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__visual_oddball",
+        "note": "The Visual Oddball variant with letters, but every letter is answered (one button for targets, another for non-targets) where the standard form withholds on non-targets, the target letter changes by block, and responses are on a gamepad."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 99,
+        "description": "100 of the 127 young adults (18-30 years) had the chance to do the task; data are missing for 1 because of a participant-related issue (early departure)."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: how the target letter is announced at the start of a block, the response deadline, any instruction about speed or accuracy, feedback, and practice. The paper does not name the P3; it calls the measures of this task and the auditory one well-established ERP indices. Dataset: participants.tsv lines 118-121 (sub-117 to sub-120) note 'Practice trials for VO not included in recording', so there were practice trials, which the paper does not mention. participants.tsv line 127 (sub-126) gives the reason for the one missing recording as 'VO not collected due to lack of time during session', where the paper says early departure."
+    },
+    {
+      "task_label": "Simple visual search",
+      "experiment": "One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.",
+      "summary": "Each display has 24 small outlined squares, 12 on each side of the screen; one square on each side is colored, blue on one side and pink on the other. The participant presses 'up' if the square of the block's target color has its gap at the top and 'down' if at the bottom.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG tasks, Simple visual search",
+            "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+          }
+        ],
+        "reasoning": "Each display calls for a response under an instructed rule about the square of the target color; nothing has to be kept from earlier displays."
+      },
+      "rules": {
+        "competitor": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In each visual field, there were 11 black squares with a gap opening to the left or right side, determined randomly and independently."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            }
+          ],
+          "reasoning": "The black squares have left or right gaps, which call for no response since the buttons are for a top or a bottom gap. What competes is the square of the other color: as salient as the target, always in the opposite visual field, and with its own top or bottom gap, so on some trials it calls for the other button. `neighbouring_items` is for items next to the target; no value fits. See not_in_vocabulary."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "At the beginning of each block, participants were given a target color (pink or blue)."
+            }
+          ],
+          "reasoning": "No cue comes before each display; the target color is given at the start of each block (see manipulations)."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on the display and the block's target color, which is part of the rule."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": "Every display holds a target square, and one of two buttons is pressed for its gap."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": "The participant says which gap (top or bottom) the target square has: a feature of the target, not whether it is there (it always is) or where it is."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "At the beginning of each block, participants were given a target color (pink or blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The target was either the blue or the pink square (0.50 probability) and the order of the targets was counterbalanced across participants."
+            }
+          ],
+          "reasoning": "The rule is the same throughout; the target color is given per block, which is a change of target under the same rule and is recorded under manipulations."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Each stimuli array was presented for 500 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The interstimulus interval was 900–1100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_rate": {
+          "value": "every_trial",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            }
+          ],
+          "reasoning": "A blue and a pink square appear in every display, so the square of the target color is always there to be judged."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper says nothing about pay or any reward for performance, and nothing is won or lost in the task as described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the blocks of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            }
+          ],
+          "reasoning": "Outlined squares with a gap on one side."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "Visual stimuli were displayed on a Dell LCD monitor with a 1280 × 1024 resolution, a 60 Hz refresh rate, and a viewing distance of 65 cm."
+            }
+          ],
+          "reasoning": "The paper names a Logitech game controller, a hand-held gamepad, for the responses and a Dell LCD monitor for the visual stimuli."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Each stimuli array was presented for 500 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The interstimulus interval was 900–1100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "At the beginning of each block, participants were given a target color (pink or blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            }
+          ],
+          "reasoning": "The display and the interval have set durations; the paper does not say that the program moves on whether or not the participant responds, so the pace is inferred. The target color is set per block (stated); the side of the target and its gap vary from trial to trial within a block (stated)."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "we recruited participants between the ages of 18 and 30 years."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final dataset included 127 participants (Mean age: 21.37 years, SD = 2.60 years)"
+            }
+          ],
+          "reasoning": "Adults aged 18 to 30, the age range of the original ERP CORE study. Self-reported ADHD symptoms were collected but no participant group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "24, 12 per visual field",
+          "unit": "squares",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "23",
+          "unit": "squares",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In each visual field, there were 11 black squares with a gap opening to the left or right side, determined randomly and independently."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            }
+          ],
+          "reasoning": "Counted: 22 black squares and the square of the color that is not the target."
+        },
+        {
+          "setting": "target_size",
+          "value": "0.45 x 0.45, gap 0.3",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Each stimuli array was presented for 500 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "900-1100",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The interstimulus interval was 900–1100 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "320, in 8 blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The task consisted of 320 trials, divided into 8 blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "buttons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Displays of 24 outlined squares, 11 black squares with a left or right gap and one blue or pink square with a top or bottom gap in each visual field.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task the participant is told the task aloud, then in writing on the screen, and is asked to keep looking at a white fixation point at the center of the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "In each visual task, there was a white fixation point (0.15° visual angle) at the center of the screen. Participants were asked to keep looking at this point throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "each participant was instructed at the beginning of the task to maintain fixation to the fixation point and the fixation point was visible throughout the task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the start of each block the participant is given the target color, pink or blue; the order of the target colors is counterbalanced across participants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "At the beginning of each block, participants were given a target color (pink or blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The target was either the blue or the pink square (0.50 probability) and the order of the targets was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A display of 24 squares, 12 in each visual field, appears for 500 ms: in each field 11 black squares with a left or right gap and one colored square with a top or bottom gap, the blue and the pink square on opposite sides.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In each visual field, there were 11 black squares with a gap opening to the left or right side, determined randomly and independently."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Each stimuli array was presented for 500 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses 'up' on the game controller if the square of the target color has its gap at the top and 'down' if at the bottom.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next display comes 900 to 1100 ms later; 320 trials in 8 blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The interstimulus interval was 900–1100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The task consisted of 320 trials, divided into 8 blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target color: blue, pink (by block, order counterbalanced across participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "At the beginning of each block, participants were given a target color (pink or blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The target was either the blue or the pink square (0.50 probability) and the order of the targets was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Visual field of the target: left, right (randomized across trials)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Gap of the target: top, bottom",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "The ERP component of interest of the ERP CORE task (the component is not named in the paper)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Code availability",
+              "quote": "The EEG tasks were originally optimized to capture ERP components of interest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "The active visual oddball, flanker, and visual search tasks were directly adopted from the ERP CORE task battery"
+            }
+          ],
+          "reasoning": "The paper says the tasks were optimized to capture ERP components of interest and that this one was taken from ERP CORE, but does not name the component. From outside knowledge of ERP CORE (not a listed source), the component this task was built for is the N2pc."
+        },
+        {
+          "text": "Button responses (top or bottom gap)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Continuous EEG for analyses beyond ERPs, such as spectral analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "The dataset provides full continuous EEG recordings for each task, providing opportunities for analyses beyond ERPs, such as spectral analyses and spectral parameterization approaches."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_visual_search",
+        "hedvar_id": "",
+        "note": "The target is always present, defined by a color given per block, and the participant reports a feature (gap position) instead of present or absent; set size is fixed. The paired square of the other color puts an equally salient competitor in the opposite field on every trial. The Guided Search variant is the nearest (target feature known before the display), but there the feature comes before each display, not for a block."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_feature_based_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_object_based_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 72,
+        "description": "73 of the 127 young adults (18-30 years) had the chance to do the task; data are missing for 1, who disclosed color-blindness after the session started."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule competitor",
+          "proposed": "salient_distractor",
+          "description": "A distractor elsewhere in the display, as conspicuous as the target and carrying the response feature, that calls for a different response on some trials; here the square of the other pop-out color in the opposite visual field. The class is defined by a competitor that is not adjacent to the target and is singled out by salience rather than by position; another member is a search display with two color singletons in which the participant reports the one of the instructed color (the ERP CORE N2pc task, Kappenman 2021). `neighbouring_items` is for items next to the target, as in a flanker display. No candidate in data/vocabulary_candidates.json is the same idea; the same gap was named for the ERP CORE paper model.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Simple visual search",
+              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The paper warns that the experimenter did not regularly remind participants who moved their eyes toward the target, so saccades are present for some participants. Dataset: participants.json lines 69-79 swap the descriptions of the noisy-channel columns: NumBadChannels_Flanker and BadChannels_Flanker are described as the Visual Search task and NumBadChannels_VisualSearch and BadChannels_VisualSearch as the Flanker task. The values follow the column names: the counts in participants.tsv reproduce the paper's Table 1 for each task."
+    },
+    {
+      "task_label": "Flanker",
+      "experiment": "One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.",
+      "summary": "A row of five arrowheads appears; the participant presses the left-hand or right-hand button for the direction of the central one, while the four flanking arrowheads point the same way or the opposite way. After each block a message asks for more speed or more accuracy if the error rate is too low or too high.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG tasks, Flanker",
+            "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+          }
+        ],
+        "reasoning": "Each array calls for a response under an instructed rule, which depends only on the central arrowhead."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "In half of the trials, the flanking arrowheads matched the target’s direction (congruent), while in the other half, they pointed in the opposite direction (incongruent)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before the array is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            }
+          ],
+          "reasoning": "The response depends on the central arrowhead alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+            }
+          ],
+          "reasoning": "The participant says which direction the central arrowhead points."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each array was presented for 200 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_rate": {
+          "value": "every_trial",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            }
+          ],
+          "reasoning": "Every array has a central arrowhead to answer."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Therefore, to ensure a reasonable amount of error rate, participants received feedback at the end of each block as follows: If the error rate fell below 10%, participants were shown the message: “Try to respond a bit faster.” If the error rate exceeded 20%, participants were shown the message: “Try to respond more accurately.”"
+            }
+          ],
+          "reasoning": "The paper says nothing about pay or rewards. The message after a block asks for more speed or more accuracy only to keep the error rate between 10 and 20%; it does not put one of the two first for the task, and nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the blocks of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            }
+          ],
+          "reasoning": "Arrowheads."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "Visual stimuli were displayed on a Dell LCD monitor with a 1280 × 1024 resolution, a 60 Hz refresh rate, and a viewing distance of 65 cm."
+            }
+          ],
+          "reasoning": "The paper names a Logitech game controller, a hand-held gamepad, for the responses and a Dell LCD monitor for the visual stimuli. The flanker section says only that a button is pressed with the left or right hand; the general methods give the game controller for all tasks."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each array was presented for 200 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The combinations of target direction (left vs. right) and flanker type (congruent vs. incongruent) were randomized."
+            }
+          ],
+          "reasoning": "The array and the interval have set durations; the paper does not say that the program moves on whether or not the participant responds, so the pace is inferred. The four combinations of direction and congruency are randomized within the run (stated)."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Therefore, to ensure a reasonable amount of error rate, participants received feedback at the end of each block as follows: If the error rate fell below 10%, participants were shown the message: “Try to respond a bit faster.” If the error rate exceeded 20%, participants were shown the message: “Try to respond more accurately.”"
+            }
+          ],
+          "reasoning": "At the end of each block a message reports, in effect, whether the block's error rate was too low or too high."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "we recruited participants between the ages of 18 and 30 years."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final dataset included 127 participants (Mean age: 21.37 years, SD = 2.60 years)"
+            }
+          ],
+          "reasoning": "Adults aged 18 to 30, the age range of the original ERP CORE study. Self-reported ADHD symptoms were collected but no participant group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "proportion_congruent",
+          "value": ".5",
+          "unit": "proportion of congruent trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "In half of the trials, the flanking arrowheads matched the target’s direction (congruent), while in the other half, they pointed in the opposite direction (incongruent)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "arrowheads",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            }
+          ],
+          "reasoning": "Five arrowheads, the central one the target, leave four flankers."
+        },
+        {
+          "setting": "target_size",
+          "value": "1 x 1",
+          "unit": "degrees of visual angle (each arrowhead)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each array was presented for 200 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1200-1400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "400, in 10 blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The task consisted of 400 trials, divided into 10 blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "error rate below 10% or above 20% in a block",
+          "unit": "percent errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Therefore, to ensure a reasonable amount of error rate, participants received feedback at the end of each block as follows: If the error rate fell below 10%, participants were shown the message: “Try to respond a bit faster.” If the error rate exceeded 20%, participants were shown the message: “Try to respond more accurately.”"
+            }
+          ],
+          "reasoning": "The feedback message after a block depends on the block's error rate crossing these levels."
+        }
+      ],
+      "material": "A horizontal row of five arrowheads pointing left or right, the central one the target, centered on a fixation point.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task the participant is told the task aloud, then in writing on the screen, and is asked to keep looking at a white fixation point at the center of the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "In each visual task, there was a white fixation point (0.15° visual angle) at the center of the screen. Participants were asked to keep looking at this point throughout the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An array of five arrowheads appears for 200 ms, centered on the fixation point; the flankers point the same way as the central arrowhead on half the trials and the opposite way on the other half.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each array was presented for 200 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "In half of the trials, the flanking arrowheads matched the target’s direction (congruent), while in the other half, they pointed in the opposite direction (incongruent)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button with the left or the right hand to match the direction of the central arrowhead.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next array comes 1200 to 1400 ms later; 400 trials in 10 blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The interstimulus interval was 1200–1400 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The task consisted of 400 trials, divided into 10 blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of each block the message 'Try to respond a bit faster.' appears if the block's error rate was below 10%, and 'Try to respond more accurately.' if it was above 20%.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Therefore, to ensure a reasonable amount of error rate, participants received feedback at the end of each block as follows: If the error rate fell below 10%, participants were shown the message: “Try to respond a bit faster.” If the error rate exceeded 20%, participants were shown the message: “Try to respond more accurately.”"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent, incongruent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "In half of the trials, the flanking arrowheads matched the target’s direction (congruent), while in the other half, they pointed in the opposite direction (incongruent)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The combinations of target direction (left vs. right) and flanker type (congruent vs. incongruent) were randomized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Direction of the central arrowhead: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Each arrowhead (1 × 1° visual angle) pointed either left or right, with the central arrowhead always serving as the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The combinations of target direction (left vs. right) and flanker type (congruent vs. incongruent) were randomized."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Error-related neural responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The task was optimized to elicit error-related neural responses"
+            }
+          ],
+          "reasoning": "The paper does not name the component. From outside knowledge of ERP CORE (not a listed source), it is the ERN."
+        },
+        {
+          "text": "Button responses and their accuracy (error rate per block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks",
+              "quote": "A Logitech game controller was used to collect behavioral responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "Therefore, to ensure a reasonable amount of error rate, participants received feedback at the end of each block as follows: If the error rate fell below 10%, participants were shown the message: “Try to respond a bit faster.” If the error rate exceeded 20%, participants were shown the message: “Try to respond more accurately.”"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Continuous EEG for analyses beyond ERPs, such as spectral analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "The dataset provides full continuous EEG recordings for each task, providing opportunities for analyses beyond ERPs, such as spectral analyses and spectral parameterization approaches."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The arrow form with no neutral flankers. The computed differences are the gamepad, the randomly intermixed trial types and the block feedback on error rate, none of which changes the job."
+      },
+      "processes": [
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Flanker",
+              "quote": "The task was optimized to elicit error-related neural responses"
+            }
+          ],
+          "reasoning": "The paper says the task was optimized to elicit error-related neural responses; error detection is the process those responses are usually taken to reflect."
+        }
+      ],
+      "participants": {
+        "n": 73,
+        "description": "73 of the 127 young adults (18-30 years) had the chance to do the task; no data are missing."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: the response deadline, which buttons of the controller were used, any instruction about speed or accuracy, the message when the error rate is between 10 and 20%, and practice. Dataset: participants.json lines 69-79 swap the descriptions of the Flanker and Visual Search noisy-channel columns (the values follow the column names and match the paper's Table 1). participants.tsv line 13 (sub-012) notes 'EOEC part of FL (starts around 10 secs and ends around 2:15)', which suggests an eyes-open and eyes-closed recording at the start of that participant's flanker file; the paper mentions no such recording. participants.tsv line 74 (sub-073) notes that the flanker task was ended early by researcher error."
+    }
+  ]
+}

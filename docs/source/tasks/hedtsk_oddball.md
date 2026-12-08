@@ -129,8 +129,10 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Cavanagh and Castellanos (2016)](../papers/cavanagh_2016_identification_canonical_neural.md), Oddball task (exemplar task): new variant of the variant "Visual Oddball"; 3 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Active visual oddball: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), P3: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 8 differences (draft model)
+- [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Count task (deviants counted, in Lab, Field and Campus): new variant of the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
 
 ## Cognitive processes
 

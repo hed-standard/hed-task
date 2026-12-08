@@ -98,6 +98,10 @@ variant is `hedvar_<task>__<variant>`.
   - Both hands trace at once, each with mirror-reversed feedback.
 ```
 
+## Studies compared with this task
+
+- [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

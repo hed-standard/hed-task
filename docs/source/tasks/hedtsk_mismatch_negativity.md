@@ -106,7 +106,9 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: new variant; 4 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: standard form; 4 differences (draft model)
+- [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 4 differences (draft model)
 
 ## Cognitive processes
 

@@ -126,6 +126,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Simple visual search: new variant; 5 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 5 differences (draft model)
 - [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 5 differences (draft model)
 

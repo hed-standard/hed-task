@@ -1,0 +1,953 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain, M., Starr, P. A., & Little, S. (2024). Beta and theta oscillations track effort and previous reward in the human basal ganglia and prefrontal cortex during decision making. Proceedings of the National Academy of Sciences, 121(31), e2322869121.",
+    "doi": "10.1073/pnas.2322869121",
+    "pmid": "",
+    "url": "https://doi.org/10.1073/pnas.2322869121",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000476",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000476"
+      },
+      {
+        "repository": "OSF",
+        "id": "jq6z4",
+        "url": "https://doi.org/10.17605/OSF.IO/JQ6Z4"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "SI Appendix of the paper: Table S1 (demographics and recording details), Fig. S1 and S2, Tables S2 and S3, Supplementary Analyses 1-3. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000476 (a BIDS repackaging of the OSF release jq6z4).",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000476.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json and .nemar/metadata.json of NEMAR dataset nm000476 (title and description of the dataset).",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "task session (all four participants, twice)",
+      "description": "Done in the laboratory, with the devices chronically implanted, outside the perioperative period, on the patient's usual medication and clinical DBS. The participant first squeezes the dynamometer as hard as possible three times to set the maximum force, then makes 75 accept-or-reject choices in three blocks of 25, then carries out the squeezes of a random draw of the offers in point-collection trials. Each participant did the task twice, 150 choices in all.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Individualized maximum force was measured at the beginning of each session by asking participants to squeeze the dynamometer as strongly as possible on three trials."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "participants performed actual force squeeze of a dynamometer during \"point collection\" trials at the end of the decision-making blocks from a random draw of previously completed trials."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Participants completed three blocks of 25 decision trials per session and performed the task twice, yielding 150 total choice trials per participant."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "These data were collected in the laboratory while patients were on their regular dopaminergic medications and while subcortical DBS was delivered using their clinical settings."
+        },
+        {
+          "source": "paper",
+          "where": "Introduction",
+          "quote": "people with PD outside the perioperative period"
+        }
+      ],
+      "reasoning": "The order of the parts within a session follows from the paper: maximum force at the beginning, choice blocks, point collection at the end. Whether the two runs were on the same day is not stated.",
+      "parts": [
+        {
+          "what": "maximum voluntary contraction: three squeezes of the dynamometer as hard as possible",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Sets the 100% against which the effort levels are scaled. No catalog task."
+        },
+        {
+          "what": "effort-based decision task, three blocks of 25 choices",
+          "task_label": "Effort-based decision making task (apple trees, grip-force effort)",
+          "catalog_task": "",
+          "note": "With a rest break between blocks (length not stated). The first trial of each block is left out of the analyses."
+        },
+        {
+          "what": "point-collection trials: real squeezes for a random draw of the offers",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Part of the modeled task as its deferred effort; see combined_with. Number of trials not stated."
+        }
+      ]
+    },
+    {
+      "label": "PFC stimulation sessions (participant PD5 only)",
+      "description": "Three more sessions of the same task for one participant, with stimulation of the prefrontal cortex turned on in some blocks and off in others: 4 blocks (100 trials) on and 4 blocks (100 trials) off over the three sessions, in a single-blinded, randomized order counterbalanced across the runs. Pallidal DBS stayed on throughout. No neural recordings were usable from these sessions.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "One participant (PD5; GPi) performed an additional three task sessions while receiving stimulation to the PFC."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "PFC stimulation was turned ON (4 blocks, 100 trials; 4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact; see Fig. 4A) or OFF (4 blocks, 100 trials) across blocks within each session in a single-blinded, randomized, and counterbalanced (across the three task runs) order."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Neural recordings are not available from these sessions due to stimulation-related artifacts."
+        }
+      ],
+      "reasoning": "The paper does not say whether the maximum force measure and the point-collection trials were repeated in these sessions; the same task is described, so they probably were.",
+      "parts": [
+        {
+          "what": "effort-based decision task with PFC stimulation on or off by block",
+          "task_label": "Effort-based decision making task (apple trees, grip-force effort)",
+          "catalog_task": "",
+          "note": "8 blocks of 25 over three sessions; 4 on, 4 off."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Effort-based decision making task (apple trees, grip-force effort)",
+      "experiment": "The only task of the study, done by four patients with Parkinson's disease who had chronically implanted sensing DBS devices; one of them (PD5) also did it in three sessions with prefrontal stimulation on or off by block.",
+      "summary": "A picture of an apple tree appears: the number of apples is the points on offer, and a yellow mark on the trunk shows how hard a hand grip must be squeezed to get them. After 1.5 s the screen shows which arrow key means accept and which reject, and the participant presses one. The squeezes themselves are done only at the end of the session, for a random draw of the offers.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results",
+            "quote": "We utilized a validated decision-making paradigm which explicitly requires accept/reject choices that trade off reward versus effort, with levels of physical effort required to obtain different levels of reward parametrically manipulated across trials (Fig. 1A)."
+          }
+        ],
+        "reasoning": "No choice is correct by instruction; the participant decides whether an offer of points is worth its effort."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The offer itself states the payoff and the effort; no separate cue says which payoffs are in force."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Although the rewards on consecutive trials were independent in our laboratory paradigm"
+            }
+          ],
+          "reasoning": "Each offer is described on the screen and pays what it shows; nothing changes in what an option pays over the run."
+        },
+        "option_set": {
+          "value": "two_described",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "a single trial where an offer is made of a certain number of points (apples) for a particular level of physical effort (yellow marker height) required to obtain this reward."
+            }
+          ],
+          "reasoning": "There is one described offer per trial, which the participant accepts or turns down; what rejecting yields is not stated, presumably nothing for no effort. two_described is the closest value but means two options whose payoffs are both stated; the proposed value is in not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "described",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "presentation of an apple tree stimulus, where the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13). A yellow mark on the trunk of the tree indicated the amount of physical effort required (16, 32, 48, 64, or 80% of maximum force) to receive the reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        "tradeoff": {
+          "value": "amount_vs_effort",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "accept/reject choices that trade off reward versus effort"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13)."
+            }
+          ],
+          "reasoning": "Points are offered and effort is spent."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Points can only be gained; the cost of an offer is effort, recorded under what as effort_cost. No loss of points is described."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "participants performed actual force squeeze of a dynamometer during \"point collection\" trials at the end of the decision-making blocks from a random draw of previously completed trials."
+            }
+          ],
+          "reasoning": "What is won and what must be squeezed follow from the offers the participant accepts. Whether points in the collection trials are lost if the required force is not reached is not stated."
+        },
+        "what": {
+          "value": [
+            "points",
+            "effort_cost"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "an offer is made of a certain number of points (apples) for a particular level of physical effort"
+            }
+          ],
+          "reasoning": "The paper speaks only of points; it does not say they were turned into money."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "participants performed actual force squeeze of a dynamometer during \"point collection\" trials at the end of the decision-making blocks from a random draw of previously completed trials."
+            }
+          ],
+          "reasoning": "The effort of a random draw of offers is really spent and the points collected; the other offers are not carried out."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No learning phases. The maximum-force measure at the start and the point collection at the end are recorded under sessions and combined_with, not as phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "presentation of an apple tree stimulus"
+            },
+            {
+              "source": "paper",
+              "where": "Results, PFC Stimulation Increases Accepted Work Offers",
+              "quote": "Stimulation was delivered at an amplitude below a threshold of detectability and without motor effects (Methods)."
+            }
+          ],
+          "reasoning": "The offer is a picture. The prefrontal stimulation was below the threshold of detection, so it adds no sense. No sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "value_amounts",
+            "neuromodulation"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "presentation of an apple tree stimulus, where the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13). A yellow mark on the trunk of the tree indicated the amount of physical effort required"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "One participant (PD5; GPi) performed an additional three task sessions while receiving stimulation to the PFC."
+            }
+          ],
+          "reasoning": "The tree is a picture; its apples count the points on offer (value_amounts), and the effort mark is drawn on the trunk. The cue that says which key is accept is not described. In PD5's extra sessions current is delivered to prefrontal cortex through the implanted strip (neuromodulation). The ongoing clinical DBS of all participants is their treatment, not part of the task, and is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, PFC Stimulation Increases Accepted Work Offers",
+              "quote": "high-frequency stimulation was delivered to the PFC in a single-blinded, randomized, counterbalanced block-wise design (Fig. 4A)."
+            }
+          ],
+          "reasoning": "The participant is not misled about a result, a partner or the purpose. Keeping PD5 blind to whether stimulation was on is blinding of a manipulation from outside the game, not deception."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons",
+            "grip_force_device",
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "pressing the left or right arrow keys on a keyboard, with their right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "asking participants to squeeze the dynamometer as strongly as possible on three trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Surgery",
+              "quote": "This investigational, bidirectional device allows both delivery of therapeutic stimulation and chronic recording of field potentials."
+            }
+          ],
+          "reasoning": "The keyboard and the dynamometer are stated; the screen is inferred from the picture offers. The implanted pulse generator and cortical strip deliver the prefrontal stimulation of PD5's sessions (stimulator)."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Participants were given 6 s to respond. The next offer appeared after an inter-trial interval with a uniform distribution between 1.6 and 1.8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "with levels of physical effort required to obtain different levels of reward parametrically manipulated across trials"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "PFC stimulation was turned ON (4 blocks, 100 trials"
+            }
+          ],
+          "reasoning": "There is a 6 s limit to respond (a setting). The paper does not say whether the next offer follows the response or the end of the 6 s window, so self_paced_trials is an assumption; fixed_time_trials is equally defensible. Trials with RTs over 6 s were excluded, so the 6 s may not have ended the trial. Reward and effort levels change from trial to trial within a block. In PD5's sessions stimulation on and off are run in separate blocks."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback after a choice or after a block is described; whether the points collected are shown is not stated."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "These data were collected in the laboratory"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in freely moving, unconstrained people with PD outside the perioperative period"
+            }
+          ],
+          "reasoning": "An ordinary laboratory, after the implant had been in place for some time; not the operating room."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Human subjects approval",
+              "quote": "the four participants were diagnosed with idiopathic PD and mild to moderate depression and/or anxiety symptoms"
+            }
+          ],
+          "reasoning": "Patients with Parkinson's disease and depression or anxiety. Their ages are in SI Appendix Table S1, which was not read, so no age group is listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_magnitude",
+          "value": "1, 4, 7, 10 or 13",
+          "unit": "points (apples)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "effort_level",
+          "value": "16, 32, 48, 64 or 80",
+          "unit": "% of maximum grip force",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "A yellow mark on the trunk of the tree indicated the amount of physical effort required (16, 32, 48, 64, or 80% of maximum force) to receive the reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (accept, reject)",
+          "unit": "responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "participants made binary choices to accept or reject the decision"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1.5",
+          "unit": "s (offer onset to display of the key mapping)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Motor mappings for the left and right choice were revealed 1.5 s after the initial offer stimulus onset and randomized across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "6",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Participants were given 6 s to respond."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral and electrophysiology preprocessing",
+              "quote": "Trials were excluded for invalid or missing responses, RTs longer than 6 s"
+            }
+          ],
+          "reasoning": "The paper does not say whether the 6 s run from the offer or from the key mapping. Trials with RTs longer than 6 s were excluded, so the 6 s may not have ended the trial."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1.6-1.8, uniform",
+          "unit": "s (inter-trial interval)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The next offer appeared after an inter-trial interval with a uniform distribution between 1.6 and 1.8 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "3 blocks of 25 per session, two sessions, 150 in all; PD5's stimulation sessions 8 blocks, 100 trials on and 100 off",
+          "unit": "choice trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Participants completed three blocks of 25 decision trials per session and performed the task twice, yielding 150 total choice trials per participant."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "PFC stimulation was turned ON (4 blocks, 100 trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "4",
+          "unit": "V (PFC stimulation, PD5 only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "130",
+          "unit": "Hz (PFC stimulation, PD5 only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "pulse_duration",
+          "value": "70",
+          "unit": "microseconds (pulse width of the PFC stimulation, PD5 only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
+            }
+          ],
+          "reasoning": "The duration of each pulse of the 130 Hz train, a property of the waveform; the stimulation itself was on for whole blocks. No setting in the vocabulary is this (presentation_duration is how long a stimulus is shown); the proposed setting is in not_in_vocabulary."
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "most lateral contact of the ECoG strip over right prefrontal cortex (aimed at orbitofrontal cortex)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Surgery",
+              "quote": "patients were implanted with a flexible 4-contact electrocorticography (ECoG) lead (Medtronic 5387A) in the subdural space over the right PFC (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A picture of an apple tree whose number of apples (1 to 13) gives the points on offer and whose yellow mark on the trunk gives the grip force required (16 to 80% of maximum), followed by a display of which arrow key is accept.",
+      "combined_with": [
+        {
+          "game_type": "produce_movement",
+          "task": "",
+          "how": "chained",
+          "note": "The grip squeezes of a random draw of the offers are carried out at the end of the session in point-collection trials, not after each choice. chained is the nearest form; see not_in_vocabulary."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "At the start of the session the participant squeezes the dynamometer as hard as possible three times; the strongest squeeze is the maximum force.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Individualized maximum force was measured at the beginning of each session by asking participants to squeeze the dynamometer as strongly as possible on three trials. The maximum force exerted across those three trials was taken as the participant's maximal voluntary contraction."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On each trial an apple tree appears: the number of apples is the points on offer and a yellow mark on the trunk the force required.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "presentation of an apple tree stimulus, where the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13). A yellow mark on the trunk of the tree indicated the amount of physical effort required (16, 32, 48, 64, or 80% of maximum force) to receive the reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "1.5 s after the offer appears, the screen shows which arrow key means accept and which reject; the mapping is random from trial to trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Motor mappings for the left and right choice were revealed 1.5 s after the initial offer stimulus onset and randomized across trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or right arrow key with the right hand to accept or reject the offer, within 6 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Participants were given 6 s to respond."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 1.6 to 1.8 s the next offer appears; there are three blocks of 25 offers.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The next offer appeared after an inter-trial interval with a uniform distribution between 1.6 and 1.8 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the choice blocks, the participant squeezes the dynamometer for a random draw of the offers already made, to collect the points.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "To avoid fatigue influencing decisions or confounding effects of force grip preparation, participants performed actual force squeeze of a dynamometer during \"point collection\" trials at the end of the decision-making blocks from a random draw of previously completed trials."
+            }
+          ],
+          "reasoning": "The paper does not say whether rejected offers can be drawn or what happens if the force is not reached."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Reward: 1, 4, 7, 10 or 13 points",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "the number of apples corresponded to potential point rewards (1, 4, 7, 10, or 13)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Effort: 16, 32, 48, 64 or 80% of maximum grip force",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "the amount of physical effort required (16, 32, 48, 64, or 80% of maximum force)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Key mapping of accept and reject: left or right, random by trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Motor mappings for the left and right choice were revealed 1.5 s after the initial offer stimulus onset and randomized across trials."
+            }
+          ],
+          "reasoning": "A counterbalancing device to keep motor preparation out of the decision window, not a factor of interest."
+        },
+        {
+          "text": "PFC stimulation (PD5 only): on, off, by block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "PFC stimulation was turned ON (4 blocks, 100 trials; 4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact; see Fig. 4A) or OFF (4 blocks, 100 trials) across blocks within each session in a single-blinded, randomized, and counterbalanced (across the three task runs) order."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Choice: accept or reject, and the percentage of offers accepted by reward and effort level",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Group-averaged behavior showing the percentage of accepted offers at different levels of reward and effort"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time of the choice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Performance",
+              "quote": "Group-level mean reaction times (RTs) were 2.86"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Model parameters per participant: effort weight k of the subjective value R - k E^2 and the softmax temperature; subjective value, p(Accept) and decision ease of each offer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral analyses",
+              "quote": "Acceptance of offers was modeled on a per-participant basis to determine individual SV using a parabolic function"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral analyses",
+              "quote": "decision ease was operationalized as abs(p(Accept) − 0.5)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Single-trial theta (4-7 Hz) and low beta (peak-centered within 12-20 Hz) power of prefrontal and basal ganglia LFP, 0.5 to 1.5 s after the offer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Time-frequency representations",
+              "quote": "Single-trial power was then computed as the average of power values within a priori determined theta (4 to 7 Hz) and low beta ranges (participant and electrode-specific peak) from 0.5 to 1.5 s."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_effort_based_decision_making",
+        "hedvar_id": "hedvar_effort_based_decision_making__grip_force_effort",
+        "note": "Closest to the Grip-Force Effort Task variant: one offer of points for a share of maximum grip force, accepted or rejected (the apple-tree task the paper cites as previously validated). It differs from that variant in that the squeezes are not made after each choice but at the end of the session for a random draw of offers, the reward is points shown as apples rather than money, and the key for accept or reject is shown only 1.5 s after the offer and changes from trial to trial. PD5's prefrontal stimulation blocks are a manipulation applied to the same task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_value_based_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Neural Signatures of Effort and Previous Reward",
+              "quote": "To investigate how these regions process reward and effort information during value-based decision making"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_valuation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Computational modeling of these choice patterns can quantify how participants weigh and combine reward and effort into subjective value (SV)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_effort_allocation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_anticipation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 4,
+        "description": "Four people with idiopathic Parkinson's disease and mild to moderate depression and/or anxiety, implanted for motor symptoms with a unilateral DBS lead (two STN, two GP) and an ECoG strip over right prefrontal cortex on a sensing pulse generator; tested on their usual medication and clinical DBS. Ages and sex are in SI Appendix Table S1 (not read). The dataset lists a fifth subject (PMC10) with raw runs only."
+      },
+      "recording": [
+        "Bipolar LFP from a subdural ECoG strip over right prefrontal cortex (orbitofrontal or frontopolar), 422 Hz (500 Hz for PD1)",
+        "Bipolar LFP from the DBS lead in the subthalamic nucleus or globus pallidus",
+        "Dynamometer force and stimulus timing on a Biopac system, with surface EMG over the extension wires for synchronization"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule option_set",
+          "proposed": "one_offer_accept_or_reject",
+          "description": "Each trial presents one option with its payoff and cost stated, and the player accepts it or turns it down for a fixed default that is the same on every trial (usually nothing). It differs from two_described, where two options are both described and compared. Another task in this class: a mixed-gamble task where each 50/50 gamble is accepted or rejected (as in Tom et al. 2007). No candidate in data/vocabulary_candidates.json is the same idea; cand_interact_with_agent__second_mover_options__accept_reject is an accept-or-reject move in a game against another player, a different game type.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "combined_with",
+          "proposed": "deferred_on_sample",
+          "description": "The second game is played after all trials of the main game are over, on a random draw of the main game's trials: the options chosen then are carried out or settled. chained says the outcome of each trial starts the next game at once. Another task in this class: a cognitive effort discounting task in which the n-back level chosen on some randomly drawn trials is done at the end (an example from general knowledge of that literature, not checked against a paper). No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Force exertion was completed at the end of the session to avoid fatigue and movement confounds"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "at the end of the decision-making blocks from a random draw of previously completed trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting pulse_duration",
+          "proposed": "pulse_duration",
+          "description": "The duration of each pulse of a pulsed stimulus: the pulse width of electrical stimulation (DBS, cortical, peripheral nerve), of a magnetic pulse, of a light or sound pulse. Here 70 microseconds per pulse of 130 Hz prefrontal stimulation. Not presentation_duration, which is how long a stimulus is shown, nor stimulus_frequency, which is the rate of the pulses. A median-nerve somatosensory evoked potential task with a set pulse width would also use it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The brief for this model described the task as done during DBS surgery; the paper says it was done in the laboratory with chronically implanted devices, outside the perioperative period, and the model follows the paper. The SI Appendix was not read: it holds the demographics and recording details (Table S1, so ages and sex are unknown here), RT figures, full model tables and the supplementary analyses; the main text gives the task methods in full. Not stated in the main text: what rejecting an offer yields; whether points were turned into money or any payment; how many point-collection trials there were, whether rejected offers could be drawn, and what happened if the required force was not reached; whether points or any feedback were shown; what the key-mapping display looked like; whether each block held each of the 25 reward-effort pairs once; practice and instructions; whether the two runs were on the same day; whether maximum force and point collection were repeated in PD5's stimulation sessions. Dataset files that disagree with the paper: (1) README.md:3 calls the recordings 'intraoperative DBS recordings'; the paper says they were made in the laboratory with chronic implants, outside the perioperative period. (2) README.md:5 says '5 subjects', and participants.tsv:6 lists a fifth subject sub-PMC10 (raw runs only per participants.json:9); the paper reports four participants (PD1, PD3, PD4, PD5). (3) dataset_description.json:2 names the dataset '... (DBS surgery)'. (4) .nemar/metadata.json:4 has the same '(DBS surgery)' title, .nemar/metadata.json:5 describes 'Intraoperative local field potential recordings ... in five patients undergoing deep brain stimulation surgery', and .nemar/metadata.json:6 says 'Intraoperative bipolar LFP'; the paper gives four patients recorded chronically after surgery."
+    }
+  ]
+}

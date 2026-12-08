@@ -99,6 +99,10 @@ variant is `hedvar_<task>__<variant>`.
   - The transition probabilities are taught before the task, while the second-stage reward probabilities are still learned by experience.
 ```
 
+## Studies compared with this task
+
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 5 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

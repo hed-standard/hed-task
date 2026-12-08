@@ -109,6 +109,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): standard form; 0 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

@@ -107,6 +107,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Flanker task: standard form; 3 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Flanker: standard form; 3 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), flankers: standard form; 3 differences (draft model)
 
 ## Cognitive processes

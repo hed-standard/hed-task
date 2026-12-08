@@ -121,6 +121,10 @@ variant is `hedvar_<task>__<variant>`.
   - The go response is an eye movement to the target and no-go means holding fixation; only the effector and recording device change.
 ```
 
+## Studies compared with this task
+
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: standard form; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

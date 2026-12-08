@@ -539,7 +539,7 @@ The equipment the task is delivered on and the response is collected through: th
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-task-io-device-keys-or-buttons"></span>`keys_or_buttons` | Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`. | `Keyboard`, `Keypad`, `Push-button` The tag is the one for the device that was used. |
-| <span id="facet-task-io-device-mouse"></span>`mouse` | A pointer moved by the hand: a computer mouse, a trackball, a trackpad. | `Computer-mouse` Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag. |
+| <span id="facet-task-io-device-mouse"></span>`mouse` | A computer mouse, a trackball or a trackpad: a pointer moved by the hand, and the buttons on the device. It is the value also when the device is used only for its buttons, as when a left or right click is the response. | `Computer-mouse` Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag. |
 | <span id="facet-task-io-device-touchscreen"></span>`touchscreen` | A touch-sensitive screen, including phones and tablets. | `Touchscreen` Exact tag. |
 | <span id="facet-task-io-device-joystick"></span>`joystick` | A joystick or similar handle. | `Joystick` Exact tag. |
 | <span id="facet-task-io-device-vehicle-controls"></span>`vehicle_controls` | The controls of a driver's or pilot's station in a real or simulated vehicle: a steering wheel and pedals, handlebars, a flight yoke and throttle, a gear lever. The value covers whichever of them the task uses. | No standard tag; catalog only. |
@@ -659,7 +659,7 @@ the task in one paper gives their values.
 | <span id="setting-reward-probability"></span>`reward_probability` | Chance an option pays off. |
 | <span id="setting-stimulus-intensity"></span>`stimulus_intensity` | Contrast, loudness, coherence, signal-to-noise, noise density. |
 | <span id="setting-presentation-rate"></span>`presentation_rate` | Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up. |
-| <span id="setting-proportion-congruent"></span>`proportion_congruent` | Share of congruent or valid or related trials (cue validity, relatedness proportion). |
+| <span id="setting-proportion-congruent"></span>`proportion_congruent` | Share of the trials in a block that are of one type: congruent, valid or related trials (cue validity, relatedness proportion), or another trial type whose share the design sets (the share of cues that can be learned). How often a target or rare item appears is `target_probability`. |
 | <span id="setting-feedback-reliability"></span>`feedback_reliability` | Share of feedback that is correct. |
 | <span id="setting-delay-to-outcome"></span>`delay_to_outcome` | Time until a reward or outcome is delivered. |
 | <span id="setting-eccentricity"></span>`eccentricity` | Distance from fixation. |
