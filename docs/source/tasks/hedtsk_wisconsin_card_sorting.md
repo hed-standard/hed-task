@@ -97,7 +97,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Intra-/Extra-Dimensional Set Shifting (IED)
 
     `hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
   - -
   - A named CANTAB instrument in which the participant learns by feedback which of two shapes is correct and the rule shifts in stages, first within the same feature and then to a different feature.
 * - Reversal-Only WCST

@@ -31,7 +31,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-interstimulus-interval">interstimulus interval</a>, <a href="vocabulary.html#setting-response-deadline">response deadline</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+- **Settings:** <a href="vocabulary.html#setting-intertrial-interval">intertrial interval</a>, <a href="vocabulary.html#setting-response-deadline">response deadline</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
 - **Material:** A series of single stimuli, typically letters, of which 70-80% are go items and the rest no-go items.
 
 ## Inclusion test

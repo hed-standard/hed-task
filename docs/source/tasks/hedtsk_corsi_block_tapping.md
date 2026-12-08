@@ -75,7 +75,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Computerized (eCorsi)
 
     `hedvar_corsi_block_tapping__computerized_ecorsi`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
   - -
   - Squares on a screen light up in sequence and are touched or clicked in order, with each touch timed.
 * - Supra-Span Corsi

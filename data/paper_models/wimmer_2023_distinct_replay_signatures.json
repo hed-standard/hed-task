@@ -1493,19 +1493,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting intertrial_interval",
-          "proposed": "intertrial_interval",
-          "description": "Time from the end of one trial to the start of the next. Candidate cand_setting__intertrial_interval; interstimulus_interval is the blank between two stimuli within a trial. Any trial-based task with a timed rest between trials has it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "notes": "The session 2 run is said to be the same as the session 1 run, with the new pictures from the localizer; the trial timing apart from the intertrial interval (planning period, picture durations, deadlines) is in the SI Appendix, which was not read. Whether the eight test trials after each block in session 2 used the same lures as in session 1 is not stated. Payment for memory is said for all sessions, but the exact amount per phase is not given. Dataset files that differ from the paper: task-struct_events.json lines 17-61 name columns episode, stimcue, stimprobe, categorycue, categoryprobe, episodeprobe, positioncue, positionprobe and afterbefore, all described as 'temp', and the file is byte-identical to task-rew_events.json and task-post_events.json; the paper's structure learning task has worlds, start states, shapes, paths and side presses, none of which these columns name, and has no reward or stakes, unlike the reward learning task whose sidecar is identical."
@@ -2442,19 +2429,6 @@
               "source": "paper",
               "where": "Methods, Structure Learning Session 1",
               "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting intertrial_interval",
-          "proposed": "intertrial_interval",
-          "description": "Time from the end of one trial to the start of the next. Candidate cand_setting__intertrial_interval; interstimulus_interval is the blank between two stimuli within a trial.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Reward Learning Session 1",
-              "quote": "Reward feedback was presented after a 2-s interstimulus interval. Reward points flickered in brightness for a period of 1.5 s and then a 3- to 5-s blank ITI followed, a slight difference in the procedure from the subsequent MEG session."
             }
           ],
           "reasoning": ""

@@ -471,6 +471,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-points-of-light"></span>`points_of_light` | Dots placed on a moving body to show motion without form. | `Point-light-visualization`, `Dots` Point-light-visualization is exact for biological motion; Dots otherwise. |
 | <span id="facet-stimulus-type-random-dots"></span>`random_dots` | Fields of many dots, often moving. | `Dots` Exact tag. |
 | <span id="facet-stimulus-type-flickering-pattern"></span>`flickering_pattern` | A patch, shape or pattern whose brightness or color alternates at a set rate, usually to drive a steady-state response: a flashing checkerboard, a flickering square or light. | `Pattern` Nearest tag. |
+| <span id="facet-stimulus-type-lights"></span>`lights` | A light with no form or pattern of its own that comes on, goes off or flashes: a lamp, an LED, a flash of the whole visual field. A light or pattern that flickers at a set rate is `flickering_pattern`. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-game-objects"></span>`game_objects` | Cards, dice, tokens, pegs, blocks, discs or boards used to play a game or puzzle, real or on a screen. Covers Wisconsin Card Sorting, Iowa Gambling, Wason Selection, Weather Prediction cards, Tower of London and Hanoi, Corsi blocks. | `Game-object` Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add). |
 | <span id="facet-stimulus-type-value-amounts"></span>`value_amounts` | An amount of money, points, tokens or other worth, shown as a number, a score, coins or bills; offered, won or lost. | `Quantity/# dollar`, `Quantity/# euro`, `Quantity/# point` Quantity takes any unit, and the worth units are dollar, euro and point. The role is Reward or Penalty. No new tag needed. |
 | <span id="facet-stimulus-type-food"></span>`food` | Something to eat or drink. | `Ingestible-object` Exact tag. |
@@ -540,7 +541,7 @@ The equipment the task is delivered on and the response is collected through: th
 |---|---|---|
 | <span id="facet-task-io-device-keys-or-buttons"></span>`keys_or_buttons` | Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`. | `Keyboard`, `Keypad`, `Push-button` The tag is the one for the device that was used. |
 | <span id="facet-task-io-device-mouse"></span>`mouse` | A computer mouse, a trackball or a trackpad: a pointer moved by the hand, and the buttons on the device. It is the value also when the device is used only for its buttons, as when a left or right click is the response. | `Computer-mouse` Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag. |
-| <span id="facet-task-io-device-touchscreen"></span>`touchscreen` | A touch-sensitive screen, including phones and tablets. | `Touchscreen` Exact tag. |
+| <span id="facet-task-io-device-touch-surface"></span>`touch_surface` | A surface or a set of targets that registers where it is touched: a touch-sensitive screen, including phones and tablets, or a panel of touch-sensitive targets set out within reach. A trackpad that moves a pointer is `mouse`. | `Touchscreen` Exact tag for a touchscreen; nearest tag for touch-sensitive targets that are not a screen, for which HED has no tag. |
 | <span id="facet-task-io-device-joystick"></span>`joystick` | A joystick or similar handle. | `Joystick` Exact tag. |
 | <span id="facet-task-io-device-vehicle-controls"></span>`vehicle_controls` | The controls of a driver's or pilot's station in a real or simulated vehicle: a steering wheel and pedals, handlebars, a flight yoke and throttle, a gear lever. The value covers whichever of them the task uses. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-pedal"></span>`pedal` | A foot pedal or foot switch used to respond; the pedals of a vehicle are `vehicle_controls`. | `Pedal` Proposed for HED 8.6.0 under Input-device. |
@@ -549,7 +550,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-microphone"></span>`microphone` | Records spoken answers. | `Microphone` Exact tag. |
 | <span id="facet-task-io-device-eye-tracker"></span>`eye_tracker` | Records gaze position. | `Eye-tracker` Proposed for HED 8.6.0 under Recording-device. |
 | <span id="facet-task-io-device-motion-capture"></span>`motion_capture` | Records limb or body movement. | `Motion-capture` Exact tag. |
-| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | A flat screen showing the computer's image: a monitor, a laptop screen, or a projector and screen, seen directly or through a mirror. | `Computer-screen` Exact tag for a monitor; nearest tag for a projected image, for which HED has no tag. |
+| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | The computer's flat image, however it reaches the eyes: a monitor, a laptop screen, a projector and screen seen directly or through a mirror, or goggles that show the same flat image and do not follow the head. | `Computer-screen` Exact tag for a monitor; nearest tag for a projected image or for goggles, for which HED has no tag. |
 | <span id="facet-task-io-device-immersive-display"></span>`immersive_display` | A display that puts the scene all around the participant, so that turning the head changes what is seen: a virtual-reality headset, a CAVE, a dome, the wrap-around screens of a vehicle simulator. | `Head-mounted-display` Exact tag for a headset; nearest tag for a room or simulator display, for which HED has no tag. |
 | <span id="facet-task-io-device-headphones"></span>`headphones` | Sound through headphones. | `Headphones` Exact tag. |
 | <span id="facet-task-io-device-loudspeaker"></span>`loudspeaker` | Sound through a speaker. | `Loudspeaker` Exact tag. |
@@ -643,7 +644,7 @@ the task in one paper gives their values.
 |---|---|
 | <span id="setting-retention-interval"></span>`retention_interval` | Time between study and test, or sample and probe. |
 | <span id="setting-stimulus-onset-asynchrony"></span>`stimulus_onset_asynchrony` | Time from one stimulus onset to the next (prime to target, cue to target, task 1 to task 2). |
-| <span id="setting-presentation-duration"></span>`presentation_duration` | How long a stimulus is shown. |
+| <span id="setting-presentation-duration"></span>`presentation_duration` | How long a stimulus is shown, played or applied; for a train of pulses, the length of one pulse. |
 | <span id="setting-reward-magnitude"></span>`reward_magnitude` | Size of a reward, loss, endowment or stake. |
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. |
@@ -654,7 +655,7 @@ the task in one paper gives their values.
 | <span id="setting-stimulus-similarity"></span>`stimulus_similarity` | Target-distractor or lure-target similarity. |
 | <span id="setting-response-deadline"></span>`response_deadline` | Time allowed to respond. |
 | <span id="setting-number-of-repetitions"></span>`number_of_repetitions` | How many times a list or sequence is presented. |
-| <span id="setting-interstimulus-interval"></span>`interstimulus_interval` | Blank time between two stimuli. |
+| <span id="setting-interstimulus-interval"></span>`interstimulus_interval` | Blank time between two stimuli within a trial (prime and target, cue and feedback), or between the items of a stream that is not answered item by item (the tones of a passive oddball, a rapid sequence). Time between trials is `intertrial_interval`. |
 | <span id="setting-number-of-targets"></span>`number_of_targets` | Targets per display or stream. |
 | <span id="setting-reward-probability"></span>`reward_probability` | Chance an option pays off. |
 | <span id="setting-stimulus-intensity"></span>`stimulus_intensity` | Contrast, loudness, coherence, signal-to-noise, noise density. |
@@ -684,6 +685,9 @@ the task in one paper gives their values.
 | <span id="setting-stimulus-speed"></span>`stimulus_speed` | Speed of a moving stimulus or target. |
 | <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
+| <span id="setting-intertrial-interval"></span>`intertrial_interval` | Time from the end of one trial to the start of the next, including a response-to-stimulus interval and a fixation mark that opens the trial. When each stimulus is answered or scored on its own (flanker, go/no-go, n-back), the time between stimuli is this, whatever the paper calls it. The gap between two stimuli of one trial is `interstimulus_interval`. |
+| <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
+| <span id="setting-response-delay"></span>`response_delay` | How long the response must be held back after a stimulus or cue: an instructed delay before a go signal, a minimum wait before a self-paced movement. The most time allowed is `response_deadline`. |
 
 ## Ways of combining games
 

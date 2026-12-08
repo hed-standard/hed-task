@@ -108,7 +108,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Developmental / Child IAT
 
     `hedvar_implicit_association__developmental_child_iat`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
   - -
   - All categories are pictures, instructions are spoken, there are fewer trials, and children sort on large buttons or a touch screen.
 ```

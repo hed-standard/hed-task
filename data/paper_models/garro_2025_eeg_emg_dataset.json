@@ -197,9 +197,11 @@
           "reasoning": "The go signal is the target's light, which is seen. The exoskeleton's support of the arm in the two assisted conditions is not coded as a stimulus: it changes how much effort the reach takes, and is recorded as the setting effort_level and the device body_moving_device. The touch of the target cover is the feel of making the response and is not listed."
         },
         "stimulus_type": {
-          "value": [],
-          "basis": "inferred",
-          "fit": "none",
+          "value": [
+            "lights"
+          ],
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -207,7 +209,7 @@
               "quote": "Each target has a LED indicator and a touch-sensitive cover, connected to a dedicated Data Acquisition (DAQ) and LED driving system."
             }
           ],
-          "reasoning": "The one thing delivered has no value. The cue is an LED on the target lighting up: it is not a shape, a pattern or a flickering stimulus, and the targets are not real_objects, which are objects to hold or handle. It is named under not_in_vocabulary. The exoskeleton's support of the arm is not a stimulus type; it is the setting effort_level, delivered by a body_moving_device."
+          "reasoning": "The cue is an LED on the target lighting up, a light with no form of its own: lights. The targets are not real_objects, which are objects to hold or handle. The exoskeleton's support of the arm is not a stimulus type; it is the setting effort_level, delivered by a body_moving_device."
         },
         "emotional_aspect": {
           "value": [],
@@ -232,11 +234,11 @@
         },
         "task_io_device": {
           "value": [
-            "keys_or_buttons",
+            "touch_surface",
             "body_moving_device"
           ],
-          "basis": "inferred",
-          "fit": "nearest",
+          "basis": "stated",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -259,7 +261,7 @@
               "quote": "The device can record the position of the endpoint"
             }
           ],
-          "reasoning": "The response is registered by the touch-sensitive cover of the target, which works as a button pressed by the hand, so keys_or_buttons is the nearest value; but the device is a panel of physical targets set out in reach space, each lit to show where to go, which no value says (see not_in_vocabulary). The Float exoskeleton, worn in the low and high assistance conditions, pushes the arm up against gravity: body_moving_device. The exoskeleton records the elbow position and joint angles, and the paper implies these were recorded and synchronized in the assisted conditions (see recording), but they are not part of the released dataset, which holds only EEG and EMG, and they are not analysed; motion_capture is therefore not given. The push button that starts each trial is the experimenter's, not the participant's."
+          "reasoning": "The device is a panel of nine physical targets set out in reach space, each lit to show where to go and each registering the touch through its touch-sensitive cover: touch_surface. The Float exoskeleton, worn in the low and high assistance conditions, pushes the arm up against gravity: body_moving_device. The exoskeleton records the elbow position and joint angles, and the paper implies these were recorded and synchronized in the assisted conditions (see recording), but they are not part of the released dataset, which holds only EEG and EMG, and they are not analysed; motion_capture is therefore not given. The push button that starts each trial is the experimenter's, not the participant's."
         },
         "trial_structure": {
           "value": [
@@ -670,32 +672,6 @@
               "source": "paper",
               "where": "Fig. 8 caption",
               "quote": "A target on the touch panel illuminates, prompting the participant to reach for it."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet stimulus_type",
-          "proposed": "light_signal",
-          "description": "A lamp or LED that comes on or goes off as a signal, with no shape or pattern of its own: a go light, a target light. Not flickering_pattern, which flickers at a set rate to drive a steady-state response, and not shapes. A simple reaction time task to a light, or a light-board reaction trainer, would fall in it. No candidate in the register.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental setup",
-              "quote": "Each target has a LED indicator and a touch-sensitive cover, connected to a dedicated Data Acquisition (DAQ) and LED driving system."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "facet task_io_device",
-          "proposed": "target_panel",
-          "description": "An apparatus of physical targets set out in the space around the participant, each of which lights or otherwise signals that it is the target and registers when it is touched. keys_or_buttons, the nearest value, covers registering the touch but not targets placed in reach space to move to. Light-board reaction trainers and pegboard-style reaching boards with sensors would fall in it. No candidate in the register.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental setup",
-              "quote": "we designed an interface with nine targets, each offering three variations in height and lateral positioning."
             }
           ],
           "reasoning": ""

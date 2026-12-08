@@ -397,7 +397,7 @@
               "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively, while trying to match the speed of the movement to the speed of the cue."
             }
           ],
-          "reasoning": "No setting of the vocabulary is the size of the movement to make; the gap is named under not_in_vocabulary. The executed distances averaged 8.7 and 15.6 cm."
+          "reasoning": "The executed distances averaged 8.7 and 15.6 cm."
         },
         {
           "setting": "number_of_alternatives",
@@ -428,7 +428,7 @@
           "reasoning": ""
         },
         {
-          "setting": "minimum_response_delay",
+          "setting": "response_delay",
           "value": "1 (trials started earlier than 0.5 s were rejected)",
           "unit": "s after the cue stops",
           "basis": "stated",
@@ -444,7 +444,7 @@
               "quote": "Despite the imposed 1 s waiting time between when the cue stopped and the movement initiation, the participants did not strictly adhere to it and tended to move earlier than 1 s in several trials."
             }
           ],
-          "reasoning": "No setting of the vocabulary is a least wait before responding; the gap is named under not_in_vocabulary."
+          "reasoning": ""
         },
         {
           "setting": "response_deadline",
@@ -475,7 +475,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "2",
           "unit": "s of blank screen between trials",
           "basis": "stated",
@@ -486,7 +486,7 @@
               "quote": "Consequently, the screen turned blank for 2 s, indicating a trial break period (figure 1(c))."
             }
           ],
-          "reasoning": "This is the time between trials; the register's candidate cand_setting__intertrial_interval would name it more exactly."
+          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -969,32 +969,6 @@
               "source": "paper",
               "where": "Methods 2.1.4, Experimental design",
               "quote": "The actual hand position was visualized on screen only during the tutorial block to aid the training."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting movement_amplitude",
-          "proposed": "movement_amplitude",
-          "description": "The size of the movement the participant is told to make: a reach distance, a joint angle, a step length, a saccade amplitude. Here near (about 5 cm) and far (about 10 cm). Not target_size, which is the size of a target zone, nor eccentricity, which is distance from fixation; a saccade task with targets at several amplitudes would also use it. No register candidate.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.1.4, Experimental design",
-              "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting minimum_response_delay",
-          "proposed": "minimum_response_delay",
-          "description": "The least time the participant must wait after a cue before responding or moving, as against response_deadline, the most time allowed. Here at least 1 s after the cue stops. A self-paced movement task that asks for a wait of a few seconds after a start signal before each movement would also use it. No register candidate.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.2, Processing pipeline",
-              "quote": "Despite the imposed 1 s waiting time between when the cue stopped and the movement initiation, the participants did not strictly adhere to it and tended to move earlier than 1 s in several trials."
             }
           ],
           "reasoning": ""

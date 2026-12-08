@@ -1008,7 +1008,7 @@
     },
     {
       "setting": "presentation_duration",
-      "definition": "How long a stimulus is shown."
+      "definition": "How long a stimulus is shown, played or applied; for a train of pulses, the length of one pulse."
     },
     {
       "setting": "reward_magnitude",
@@ -1052,7 +1052,7 @@
     },
     {
       "setting": "interstimulus_interval",
-      "definition": "Blank time between two stimuli."
+      "definition": "Blank time between two stimuli within a trial (prime and target, cue and feedback), or between the items of a stream that is not answered item by item (the tones of a passive oddball, a rapid sequence). Time between trials is `intertrial_interval`."
     },
     {
       "setting": "number_of_targets",
@@ -1169,6 +1169,18 @@
     {
       "setting": "information_completeness",
       "definition": "How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot)."
+    },
+    {
+      "setting": "intertrial_interval",
+      "definition": "Time from the end of one trial to the start of the next, including a response-to-stimulus interval and a fixation mark that opens the trial. When each stimulus is answered or scored on its own (flanker, go/no-go, n-back), the time between stimuli is this, whatever the paper calls it. The gap between two stimuli of one trial is `interstimulus_interval`."
+    },
+    {
+      "setting": "movement_amplitude",
+      "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
+    },
+    {
+      "setting": "response_delay",
+      "definition": "How long the response must be held back after a stimulus or cue: an instructed delay before a go signal, a minimum wait before a self-paced movement. The most time allowed is `response_deadline`."
     }
   ]
 }

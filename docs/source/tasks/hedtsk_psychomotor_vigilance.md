@@ -32,7 +32,7 @@ parts. A variant states only what it changes.
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>, <a href="vocabulary.html#setting-interstimulus-interval">interstimulus interval</a>
+- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>, <a href="vocabulary.html#setting-intertrial-interval">intertrial interval</a>
 - **Material:** A millisecond counter (or a light) that appears at random intervals of 2-10 seconds.
 
 ## Inclusion test
@@ -83,7 +83,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Palm PVT / Mobile PVT
 
     `hedvar_psychomotor_vigilance__palm_pvt_mobile_pvt`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>
   - -
   - The same task on a handheld device with a screen tap as the response, usable outside the laboratory.
 * - Auditory PVT

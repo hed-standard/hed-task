@@ -89,7 +89,7 @@ variant is `hedvar_<task>__<variant>`.
 * - CANTAB PAL
 
     `hedvar_paired_associates_learning__cantab_pal`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
   - -
   - A named touchscreen instrument of the object-location form with the number of patterns rising across stages.
 * - Cross-Modal Paired Associates

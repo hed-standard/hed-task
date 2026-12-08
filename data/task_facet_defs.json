@@ -238,6 +238,12 @@
           "hed_note": "Nearest tag."
         },
         {
+          "value": "lights",
+          "definition": "A light with no form or pattern of its own that comes on, goes off or flashes: a lamp, an LED, a flash of the whole visual field. A light or pattern that flickers at a set rate is `flickering_pattern`.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        },
+        {
           "value": "game_objects",
           "definition": "Cards, dice, tokens, pegs, blocks, discs or boards used to play a game or puzzle, real or on a screen. Covers Wisconsin Card Sorting, Iowa Gambling, Wason Selection, Weather Prediction cards, Tower of London and Hanoi, Corsi blocks.",
           "hed_tags": [
@@ -508,12 +514,12 @@
           "hed_note": "Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag."
         },
         {
-          "value": "touchscreen",
-          "definition": "A touch-sensitive screen, including phones and tablets.",
+          "value": "touch_surface",
+          "definition": "A surface or a set of targets that registers where it is touched: a touch-sensitive screen, including phones and tablets, or a panel of touch-sensitive targets set out within reach. A trackpad that moves a pointer is `mouse`.",
           "hed_tags": [
             "Touchscreen"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "Exact tag for a touchscreen; nearest tag for touch-sensitive targets that are not a screen, for which HED has no tag."
         },
         {
           "value": "joystick",
@@ -579,11 +585,11 @@
         },
         {
           "value": "computer_screen",
-          "definition": "A flat screen showing the computer's image: a monitor, a laptop screen, or a projector and screen, seen directly or through a mirror.",
+          "definition": "The computer's flat image, however it reaches the eyes: a monitor, a laptop screen, a projector and screen seen directly or through a mirror, or goggles that show the same flat image and do not follow the head.",
           "hed_tags": [
             "Computer-screen"
           ],
-          "hed_note": "Exact tag for a monitor; nearest tag for a projected image, for which HED has no tag."
+          "hed_note": "Exact tag for a monitor; nearest tag for a projected image or for goggles, for which HED has no tag."
         },
         {
           "value": "immersive_display",

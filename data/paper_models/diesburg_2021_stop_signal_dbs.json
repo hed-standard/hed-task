@@ -502,10 +502,10 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
-          "value": "3.9",
-          "unit": "s (go tone offset to the next go tone onset: a go tone every 4 s, 100 ms long; the 4 s is a 2 s response window then a 2 s inter-trial interval)",
-          "basis": "inferred",
+          "setting": "intertrial_interval",
+          "value": "2",
+          "unit": "s (after the 2 s response window; a go tone every 4 s)",
+          "basis": "stated",
           "evidence": [
             {
               "source": "paper",
@@ -518,7 +518,7 @@
               "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
             }
           ],
-          "reasoning": "The paper gives a 100 ms go tone every 4 s; 3.9 s is the 4 s minus the 100 ms tone, computed here."
+          "reasoning": ""
         },
         {
           "setting": "presentation_duration",

@@ -555,9 +555,9 @@
           "reasoning": "The paper does not say whether the 6 s run from the offer or from the key mapping. Trials with RTs longer than 6 s were excluded, so the 6 s may not have ended the trial."
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "1.6-1.8, uniform",
-          "unit": "s (inter-trial interval)",
+          "unit": "s",
           "basis": "stated",
           "evidence": [
             {
@@ -616,7 +616,7 @@
           "reasoning": ""
         },
         {
-          "setting": "pulse_duration",
+          "setting": "presentation_duration",
           "value": "70",
           "unit": "microseconds (pulse width of the PFC stimulation, PD5 only)",
           "basis": "stated",
@@ -627,7 +627,7 @@
               "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
             }
           ],
-          "reasoning": "The duration of each pulse of the 130 Hz train, a property of the waveform; the stimulation itself was on for whole blocks. No setting in the vocabulary is this (presentation_duration is how long a stimulus is shown); the proposed setting is in not_in_vocabulary."
+          "reasoning": "The length of each pulse of the 130 Hz train, a property of the waveform; the stimulation itself was on for whole blocks."
         },
         {
           "setting": "stimulation_site",
@@ -929,19 +929,6 @@
               "source": "paper",
               "where": "Methods, Experimental design",
               "quote": "at the end of the decision-making blocks from a random draw of previously completed trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "setting pulse_duration",
-          "proposed": "pulse_duration",
-          "description": "The duration of each pulse of a pulsed stimulus: the pulse width of electrical stimulation (DBS, cortical, peripheral nerve), of a magnetic pulse, of a light or sound pulse. Here 70 microseconds per pulse of 130 Hz prefrontal stimulation. Not presentation_duration, which is how long a stimulus is shown, nor stimulus_frequency, which is the rate of the pulses. A median-nerve somatosensory evoked potential task with a set pulse width would also use it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "4 V amplitude, 130 Hz frequency, 70 µs pulse width, most lateral contact"
             }
           ],
           "reasoning": ""

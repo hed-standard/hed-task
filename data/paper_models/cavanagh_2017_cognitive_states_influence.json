@@ -846,7 +846,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "1000",
           "unit": "ms",
           "basis": "stated",
@@ -1820,8 +1820,8 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
-          "value": "inter-trial interval 1000; crosshair 800-1000, jittered",
+          "setting": "intertrial_interval",
+          "value": "1000",
           "unit": "ms",
           "basis": "stated",
           "evidence": [
@@ -1829,7 +1829,16 @@
               "source": "paper",
               "where": "Materials and methods, 2.3 Value of volition task",
               "quote": "All training trials began with an inter-trial-interval of 1000 msec."
-            },
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "800-1000, jittered",
+          "unit": "ms (crosshair between the instruction screen and the stimulus pair)",
+          "basis": "stated",
+          "evidence": [
             {
               "source": "paper",
               "where": "Materials and methods, 2.3 Value of volition task",

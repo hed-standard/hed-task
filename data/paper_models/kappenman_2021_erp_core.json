@@ -611,7 +611,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "1200-1400",
           "unit": "ms",
           "basis": "stated",
@@ -637,7 +637,7 @@
               "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_distractors",
@@ -1492,7 +1492,7 @@
           "reasoning": "Not in the paper's main text; in the supplement and the sidecar."
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "1200-1400",
           "unit": "ms",
           "basis": "stated",
@@ -1513,7 +1513,7 @@
               "quote": "with an ISI of 1200-1400 ms."
             }
           ],
-          "reasoning": "Not in the paper's main text; in the supplement and the sidecar."
+          "reasoning": "Not in the paper's main text; in the supplement and the sidecar. The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_trials",
@@ -2914,7 +2914,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "1100-1300",
           "unit": "ms",
           "basis": "stated",
@@ -2935,7 +2935,7 @@
               "quote": "followed by the interstimulus image for 1100-1300 ms."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_trials",
@@ -3743,7 +3743,7 @@
           "reasoning": ""
         },
         {
-          "setting": "interstimulus_interval",
+          "setting": "intertrial_interval",
           "value": "900-1100",
           "unit": "ms",
           "basis": "stated",
@@ -3764,7 +3764,7 @@
               "quote": "separated by the interstimulus image of 900-1100 ms."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_trials",
@@ -4608,7 +4608,7 @@
         },
         {
           "setting": "interstimulus_interval",
-          "value": "900-1100 (prime to target); intertrial interval 1400-1600",
+          "value": "900-1100 (prime to target)",
           "unit": "ms",
           "basis": "stated",
           "evidence": [
@@ -4619,11 +4619,6 @@
             },
             {
               "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "supplement",
               "where": "Stimuli and Tasks, general methods",
               "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
             },
@@ -4631,6 +4626,20 @@
               "source": "dataset_readme",
               "where": "README, Word pair judgement",
               "quote": "followed by an ISI of 900-1100 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1400-1600",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, Word pair judgment N400",
+              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
             },
             {
               "source": "dataset_readme",
