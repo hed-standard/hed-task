@@ -1,16 +1,18 @@
 """Start and check the task models of papers kept in data/paper_models/.
 
-A paper is modeled by filling in one JSON file: the paper, who coded it, and one entry
-for each task the paper runs. An entry describes the task as a game in the terms of
-data/task_game_defs.json and data/task_facet_defs.json, with every answer written out
-and its basis (`stated` in the paper, `inferred` from it, or `assumed`), and says how
-the game relates to a task of the catalog. docs/source/modeling_process.md describes the
+A paper is modeled by filling in one JSON file: the paper, who coded it, the sessions a
+participant goes through (the tasks in order, with what comes between them), and one
+entry for each task the paper runs. An entry describes the task as a game in the terms of
+data/task_game_defs.json and data/task_facet_defs.json, with every answer written out,
+its basis (`stated` by a source, `inferred` from the sources, or `assumed`), how well the
+vocabulary fits it (`exact`, `nearest`, `none`) and the passages it rests on, each naming
+one of the file's `sources`. It also says how the game relates to a task of the catalog. docs/source/modeling_process.md describes the
 steps; data/paper_models/README.md says how to fill the file in.
 
 Two commands:
 
     python src/paper_models.py new [GAME_TYPE] [--from HEDTSK_ID] [--out FILE]
-    python src/paper_models.py check PATH [PATH ...]
+    python src/paper_models.py check PATH [PATH ...] [--texts FOLDER]
 
 `new` prints a blank file with one task entry. With GAME_TYPE the entry lists every rule
 question of that game type, answered with its default. With `--from` the answers are
@@ -22,7 +24,10 @@ left blank. Without either argument the result is data/paper_models/template.jso
 `check` validates each file (a directory means its *.json files, template.json
 excepted) against data/schemas/paper_task_model.schema.json and against the vocabulary,
 and reports how each task differs from the form of the catalog task or variant it
-names. Exit status is 1 if any file has a problem, otherwise 0.
+names. With `--texts FOLDER` it also looks up every quotation whose source is the paper
+or its supplement in FOLDER/<file stem>.md or FOLDER/<file stem>_supplement.md, the text
+extracted from the PDF, and notes the ones it does not find. Exit status is 1 if any
+file has a problem, otherwise 0.
 
 Usage is from the repository root, with the venv active.
 """
@@ -31,6 +36,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -41,12 +47,19 @@ if str(_HERE) not in sys.path:
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
-TEMPLATE_VERSION = "0.1"
+TEMPLATE_VERSION = "0.5"
 BASES = ("stated", "inferred", "assumed")
+FITS = ("exact", "nearest", "none")
+# Source kinds whose quotations `check --texts` looks up, with the suffix of the text file.
+TEXT_SUFFIX = {"paper": "", "supplement": "_supplement"}
+STATEMENT_LISTS = ("procedure", "manipulations", "measurements")
 RELATIONS = ("standard_form", "variant", "new_variant", "new_task", "unclear")
 PROCESS_SOURCES = ("authors", "catalog", "coder")
 # Motivator questions whose answer is a single value; the others take a list.
 SINGLE_MOTIVATORS = ("sign", "earned_by")
+# Facets left out of the comparison with the catalog. In a paper model `population` says who
+# was tested; in the catalog it says which versions of the task exist.
+NOT_COMPARED_FACETS = frozenset({"population"})
 
 
 class Vocabulary:
@@ -106,8 +119,16 @@ class Vocabulary:
 
 
 def _answer(value, basis: str = "") -> dict:
-    """Return one answer of a paper model: a value, its basis and its evidence."""
-    return {"value": value, "basis": basis, "evidence": ""}
+    """Return one answer of a paper model: a value, its basis, its fit and its evidence.
+
+    An answer that `new` fills in is given the fit `exact`, to confirm or change.
+    """
+    return {"value": value, "basis": basis, "fit": "exact" if basis else "", "evidence": [], "reasoning": ""}
+
+
+def _statement() -> dict:
+    """Return a blank item of procedure, manipulations or measurements."""
+    return {"text": "", "basis": "", "evidence": [], "reasoning": ""}
 
 
 def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> dict:
@@ -140,25 +161,39 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         },
         "phases": _answer(list(form["phases"]) if form else [], "assumed" if form else ""),
         "task_facets": {f: _answer(list(facets.get(f, [])), "assumed" if f in facets else "") for f in vocab.facets},
-        "settings": [{"setting": s, "value": "", "unit": "", "evidence": ""} for s in (form["settings"] if form else [])]
-        or [{"setting": "", "value": "", "unit": "", "evidence": ""}],
+        "settings": [
+            {"setting": s, "value": "", "unit": "", "basis": "", "evidence": [], "reasoning": ""}
+            for s in ((form["settings"] if form else []) or [""])
+        ],
         "material": "",
         "combined_with": [dict(c) for c in (form["combined_with"] if form else [])]
         or [{"game_type": "", "task": "", "how": "", "note": ""}],
-        "procedure": [],
-        "manipulations": [],
-        "measurements": [],
+        "procedure": [_statement()],
+        "manipulations": [_statement()],
+        "measurements": [_statement()],
         "catalog_match": {"relation": "", "hedtsk_id": hedtsk_id, "hedvar_id": "", "note": ""},
-        "processes": [{"process_id": "", "source": "", "evidence": ""}],
+        "processes": [{"process_id": "", "source": "", "evidence": [], "reasoning": ""}],
         "participants": {"n": None, "description": ""},
         "recording": [],
-        "not_in_vocabulary": [{"part": "", "proposed": "", "description": "", "evidence": ""}],
+        "not_in_vocabulary": [{"part": "", "proposed": "", "description": "", "evidence": [], "reasoning": ""}],
+        "game_model_limits": "",
         "notes": "",
     }
     return {
         "template_version": TEMPLATE_VERSION,
         "paper": {"citation": "", "doi": "", "pmid": "", "url": "", "datasets": [{"repository": "", "id": "", "url": ""}]},
-        "coding": {"coded_by": "", "coded_on": "", "sources_read": [], "status": "draft"},
+        "coding": {"coded_by": "", "coded_on": "", "status": "draft"},
+        "sources": [{"id": "paper", "kind": "paper", "description": "", "read": "", "read_on": ""}],
+        "sessions": [
+            {
+                "label": "",
+                "description": "",
+                "order": "",
+                "evidence": [],
+                "reasoning": "",
+                "parts": [{"what": "", "task_label": "", "catalog_task": "", "note": ""}],
+            }
+        ],
         "tasks": [entry],
     }
 
@@ -170,18 +205,86 @@ def _as_set(value) -> set[str]:
     return {value} if value else set()
 
 
-def _check_answer(label: str, answer: dict, allowed: set[str], problems: list[str], notes: list[str]) -> None:
-    """Check one answer's values against the vocabulary, and its basis and evidence."""
+def _blank(row: dict) -> bool:
+    """Say whether a row of a list is one left blank from the template."""
+    return not any(v.strip() if isinstance(v, str) else v for v in row.values())
+
+
+def _evidence(item: dict) -> list[dict]:
+    """Return the evidence entries of an item, blank rows left out."""
+    return [e for e in item["evidence"] if not _blank(e)]
+
+
+def _check_evidence(label: str, item: dict, sources: dict[str, str], problems: list[str]) -> None:
+    """Check that each evidence entry of an item names a listed source and a passage.
+
+    Parameters:
+        label: What to call the item in messages.
+        item: Anything with an `evidence` list.
+        sources: Source id -> kind, from the file's `sources`.
+        problems: The list problems are added to.
+    """
+    for e in _evidence(item):
+        if e["source"] not in sources:
+            problems.append(f"{label}: evidence names the source {e['source']!r}, which is not listed under sources")
+        if not (e["where"].strip() or e["quote"].strip()):
+            problems.append(f"{label}: an evidence entry has neither `where` nor `quote`")
+
+
+def _gap_named(entry: dict, key: str) -> bool:
+    """Say whether a not_in_vocabulary row of an entry names a part of the model.
+
+    Parameters:
+        entry: One task entry of a paper model.
+        key: The rule, facet or motivator question, or `game_type` or `phases`.
+    """
+    return any(
+        key in re.findall(r"[a-z0-9_]+", row["part"]) and (row["proposed"].strip() or row["description"].strip())
+        for row in entry["not_in_vocabulary"]
+    )
+
+
+def _check_answer(
+    label: str,
+    key: str,
+    answer: dict,
+    allowed: set[str],
+    entry: dict,
+    sources: dict[str, str],
+    problems: list[str],
+    notes: list[str],
+) -> None:
+    """Check one answer: its values, its basis, its fit and its evidence.
+
+    Parameters:
+        label: What to call the answer in messages.
+        key: The part of the model it answers, as a not_in_vocabulary row would name it.
+        answer: The answer.
+        allowed: The vocabulary values the answer may take.
+        entry: The task entry, for its not_in_vocabulary rows.
+        sources: Source id -> kind, from the file's `sources`.
+        problems: The list problems are added to.
+        notes: The list notes are added to.
+    """
     for v in sorted(_as_set(answer["value"]) - allowed):
         problems.append(f"{label}: {v!r} is not in the vocabulary")
     if _as_set(answer["value"]) and not answer["basis"]:
         problems.append(f"{label}: an answer is given without a basis")
-    if answer["basis"] == "stated" and not answer["evidence"].strip():
+    if answer["basis"] and not answer["fit"]:
+        problems.append(f"{label}: an answer with a basis needs a fit (`exact`, `nearest` or `none`)")
+    if answer["fit"] == "none" and _as_set(answer["value"]):
+        problems.append(f"{label}: fit is `none` but a value is given; empty the value or use `nearest`")
+    if answer["fit"] in ("nearest", "none") and not _gap_named(entry, key):
+        problems.append(f"{label}: fit is {answer['fit']!r}; name the gap under not_in_vocabulary with {key!r} in its part")
+    _check_evidence(label, answer, sources, problems)
+    if answer["basis"] == "stated" and not _evidence(answer):
         notes.append(f"{label}: basis is `stated` but no evidence is given")
 
 
 def _differences(entry: dict, form: dict) -> list[str]:
     """Return the parts on which a paper's task differs from a catalog form.
+
+    The facets in `NOT_COMPARED_FACETS` are skipped.
 
     Parameters:
         entry: One task entry of a paper model.
@@ -200,6 +303,8 @@ def _differences(entry: dict, form: dict) -> list[str]:
     if entry["phases"]["value"] != list(form["phases"]):
         out.append(f"phases: {entry['phases']['value']}, catalog {list(form['phases'])}")
     for facet, answer in entry["task_facets"].items():
+        if facet in NOT_COMPARED_FACETS:
+            continue
         ours, theirs = _as_set(answer["value"]), _as_set(form["task_facets"].get(facet))
         if ours != theirs:
             out.append(f"facet {facet}: {sorted(ours)}, catalog {sorted(theirs)}")
@@ -210,13 +315,50 @@ def _differences(entry: dict, form: dict) -> list[str]:
     return out
 
 
-def check_entry(vocab: Vocabulary, entry: dict, label: str) -> tuple[list[str], list[str]]:
+def catalog_differences(vocab: Vocabulary, entry: dict) -> list[str] | None:
+    """Return the differences of a task entry from the catalog form it names.
+
+    Parameters:
+        vocab: The vocabulary and the catalog.
+        entry: One task entry of a paper model.
+
+    Returns:
+        The lines of `_differences`, or None when there is nothing to compare with:
+        no catalog task is named, it is unknown, or the entry has no game type.
+    """
+    match = entry["catalog_match"]
+    task = vocab.tasks.get(match["hedtsk_id"])
+    if task is None or not entry["game_type"]["value"]:
+        return None
+    if match["hedvar_id"] and match["hedvar_id"] not in {v["variant_id"] for v in task.get("variants", [])}:
+        return None
+    return _differences(entry, vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]))
+
+
+def _proposed_game_type(entry: dict) -> str:
+    """Return the game type an entry proposes under not_in_vocabulary, or "".
+
+    An entry may leave `game_type` empty when no game type fits, provided it names the
+    gap: a not_in_vocabulary row whose part is `game_type`, with a proposed name and a
+    description.
+
+    Parameters:
+        entry: One task entry of a paper model.
+    """
+    for row in entry["not_in_vocabulary"]:
+        if row["part"].strip() == "game_type" and row["proposed"].strip() and row["description"].strip():
+            return row["proposed"].strip()
+    return ""
+
+
+def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, str]) -> tuple[list[str], list[str]]:
     """Check one task entry of a paper model.
 
     Parameters:
         vocab: The vocabulary and catalog.
         entry: The task entry.
         label: What to call the entry in messages.
+        sources: Source id -> kind, from the file's `sources`.
 
     Returns:
         (problems, notes). A problem makes the file invalid; a note is for the coder.
@@ -224,39 +366,69 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str) -> tuple[list[str], 
     problems: list[str] = []
     notes: list[str] = []
     game_type = entry["game_type"]["value"]
-    if game_type not in vocab.game_types:
+    if game_type and game_type not in vocab.game_types:
         return [f"{label}: game_type {game_type!r} is not in the vocabulary"], notes
-    _check_answer(f"{label}: game_type", entry["game_type"], set(vocab.game_types), problems, notes)
-
-    rules = vocab.rules[game_type]
-    for rule in sorted(set(rules) - set(entry["rules"])):
-        problems.append(f"{label}: rule {rule} of {game_type} is not answered")
-    for rule, answer in entry["rules"].items():
-        if rule not in rules:
-            problems.append(f"{label}: {rule!r} is not a rule of {game_type}")
-            continue
-        if not answer["value"]:
-            problems.append(f"{label}: rule {rule} has no answer")
-        _check_answer(f"{label}: rule {rule}", answer, rules[rule][1], problems, notes)
+    if not game_type:
+        # No game type fits. That is an answer, but only when the gap is named.
+        proposed = _proposed_game_type(entry)
+        if not proposed:
+            return [
+                f"{label}: game_type is empty; give one, or name the gap under not_in_vocabulary "
+                "(part `game_type`, with a proposed name and a description)"
+            ], notes
+        notes.append(f"{label}: no game type fits; proposed {proposed!r}")
+        if entry["rules"]:
+            problems.append(f"{label}: rules are answered but there is no game type to ask them")
+        if entry["catalog_match"]["relation"] in ("standard_form", "variant", "new_variant"):
+            relation = entry["catalog_match"]["relation"]
+            problems.append(f"{label}: relation {relation!r} needs a game type; use `new_task` or `unclear`")
+    else:
+        _check_answer(
+            f"{label}: game_type", "game_type", entry["game_type"], set(vocab.game_types), entry, sources, problems, notes
+        )
+        rules = vocab.rules[game_type]
+        for rule in sorted(set(rules) - set(entry["rules"])):
+            problems.append(f"{label}: rule {rule} of {game_type} is not answered")
+        for rule, answer in entry["rules"].items():
+            if rule not in rules:
+                problems.append(f"{label}: {rule!r} is not a rule of {game_type}")
+                continue
+            if not answer["value"] and answer["fit"] != "none":
+                problems.append(
+                    f"{label}: rule {rule} has no answer; give one, or set its fit to `none` and name the gap "
+                    "under not_in_vocabulary"
+                )
+            _check_answer(f"{label}: rule {rule}", rule, answer, rules[rule][1], entry, sources, problems, notes)
 
     for key, answer in entry["motivators"].items():
         if key not in vocab.motivators:
             problems.append(f"{label}: {key!r} is not a motivator question")
             continue
-        _check_answer(f"{label}: motivator {key}", answer, vocab.motivators[key], problems, notes)
-    if not _as_set(entry["motivators"].get("drive", {}).get("value")):
-        problems.append(f"{label}: motivator drive is not answered")
+        _check_answer(f"{label}: motivator {key}", key, answer, vocab.motivators[key], entry, sources, problems, notes)
+    if not _as_set(entry["motivators"].get("incentive", {}).get("value")):
+        problems.append(f"{label}: motivator incentive is not answered")
 
-    _check_answer(f"{label}: phases", entry["phases"], vocab.phases, problems, notes)
+    _check_answer(f"{label}: phases", "phases", entry["phases"], vocab.phases, entry, sources, problems, notes)
     for facet, answer in entry["task_facets"].items():
         if facet not in vocab.facets:
             problems.append(f"{label}: {facet!r} is not a facet")
             continue
-        _check_answer(f"{label}: facet {facet}", answer, vocab.facets[facet], problems, notes)
+        _check_answer(f"{label}: facet {facet}", facet, answer, vocab.facets[facet], entry, sources, problems, notes)
 
+    no_basis = 0
     for s in entry["settings"]:
-        if s["setting"] and s["setting"] not in vocab.settings:
+        if s["setting"] and s["setting"] not in vocab.settings and not _gap_named(entry, s["setting"]):
             notes.append(f"{label}: setting {s['setting']!r} is not in the vocabulary; list it under not_in_vocabulary")
+        _check_evidence(f"{label}: setting {s['setting']}", s, sources, problems)
+        no_basis += bool(s["setting"] and not s["basis"])
+    for name in STATEMENT_LISTS:
+        for n, item in enumerate(entry[name], 1):
+            _check_evidence(f"{label}: {name} {n}", item, sources, problems)
+            no_basis += bool(item["text"].strip() and not item["basis"])
+    if no_basis:
+        notes.append(f"{label}: {no_basis} settings, steps, manipulations or measurements have no basis")
+    for row in (*entry["processes"], *entry["not_in_vocabulary"]):
+        _check_evidence(f"{label}: {row.get('process_id') or row.get('part') or 'row'}", row, sources, problems)
     for c in entry["combined_with"]:
         if not any(c.values()):
             continue  # a blank row left from the template
@@ -275,6 +447,25 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str) -> tuple[list[str], 
     assumed = sum(1 for a in answers if a["basis"] == "assumed")
     if assumed:
         notes.append(f"{label}: {assumed} answers are still `assumed`")
+    for fit, phrase in (("nearest", "use the nearest value"), ("none", "have no value that fits")):
+        count = sum(1 for a in answers if a["fit"] == fit)
+        if count:
+            notes.append(f"{label}: {count} answers {phrase}")
+    dataset_only = sum(
+        1
+        for a in answers
+        if a["basis"] == "stated" and _evidence(a) and all(sources.get(e["source"]) == "dataset_file" for e in _evidence(a))
+    )
+    if dataset_only:
+        notes.append(f"{label}: {dataset_only} answers are `stated` only by a dataset file, not by the paper")
+
+    if entry["game_type"]["value"] and not entry["game_type"]["reasoning"].strip():
+        notes.append(f"{label}: game_type has no reasoning; say why this game type fits")
+    falls_short = any(a["fit"] in ("nearest", "none") for a in answers) or any(
+        g["proposed"] for g in entry["not_in_vocabulary"]
+    )
+    if falls_short and not entry.get("game_model_limits", "").strip():
+        notes.append(f"{label}: game_model_limits is empty although an answer does not fit or a value is proposed")
 
     match = entry["catalog_match"]
     if not match["relation"]:
@@ -285,7 +476,7 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str) -> tuple[list[str], 
             problems.append(f"{label}: catalog task {match['hedtsk_id']!r} is not in the catalog")
         elif match["hedvar_id"] and match["hedvar_id"] not in {v["variant_id"] for v in task.get("variants", [])}:
             problems.append(f"{label}: {match['hedvar_id']!r} is not a variant of {match['hedtsk_id']}")
-        else:
+        elif game_type:
             diffs = _differences(entry, vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]))
             against = match["hedvar_id"] or f"the standard form of {match['hedtsk_id']}"
             notes.append(f"{label}: {len(diffs)} differences from {against}")
@@ -297,8 +488,79 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str) -> tuple[list[str], 
     return problems, notes
 
 
-def check_file(vocab: Vocabulary, path: Path, schema: dict) -> tuple[list[str], list[str]]:
-    """Check one paper model file against the schema and the vocabulary."""
+def _squash(text: str) -> str:
+    """Reduce text to lowercase letters and digits, so that line breaks and hyphens do not matter."""
+    for old, new in (("\ufb00", "ff"), ("\ufb01", "fi"), ("\ufb02", "fl")):
+        text = text.replace(old, new)
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def _walk_evidence(node, path: str = ""):
+    """Yield (path, evidence entry) for every evidence entry in a model."""
+    if isinstance(node, dict):
+        for key, value in node.items():
+            here = f"{path}.{key}" if path else key
+            if key == "evidence" and isinstance(value, list):
+                for entry in value:
+                    yield path, entry
+            else:
+                yield from _walk_evidence(value, here)
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from _walk_evidence(value, f"{path}[{index}]")
+
+
+def check_quotations(model: dict, stem: str, texts: Path) -> list[str]:
+    """Look up the quotations of a model in the text extracted from its sources.
+
+    A quotation is found when it occurs in the text after both are reduced to letters
+    and digits. A quotation with `...` or a bracketed insertion is found when each of
+    its pieces occurs.
+
+    Parameters:
+        model: The content of one paper model file.
+        stem: The file name of the model without `.json`.
+        texts: The folder holding `<stem>.md` and `<stem>_supplement.md`.
+
+    Returns:
+        Notes: one for each quotation not found, and a count.
+    """
+    notes: list[str] = []
+    kinds = {s["id"]: s["kind"] for s in model["sources"]}
+    loaded: dict[str, str | None] = {}
+    checked = missing = 0
+    for path, e in _walk_evidence(model):
+        kind = kinds.get(e["source"])
+        if kind not in TEXT_SUFFIX or not e["quote"].strip():
+            continue
+        name = f"{stem}{TEXT_SUFFIX[kind]}.md"
+        if name not in loaded:
+            file = texts / name
+            loaded[name] = _squash(file.read_text(encoding="utf-8")) if file.exists() else None
+            if loaded[name] is None:
+                notes.append(f"quotations from {e['source']!r} were not checked: {name} is not in {texts}")
+        text = loaded[name]
+        if text is None:
+            continue
+        checked += 1
+        pieces = [_squash(p) for p in re.split(r"\.\.\.|\[[^\]]*\]", e["quote"])]
+        if not all(p in text for p in pieces if p):
+            missing += 1
+            notes.append(f"quotation not found in {name}: {path}: {e['quote'][:90]!r}")
+    if checked:
+        notes.append(f"{checked} quotations looked up in the extracted text, {missing} not found")
+    return notes
+
+
+def check_file(vocab: Vocabulary, path: Path, schema: dict, texts: Path | None = None) -> tuple[list[str], list[str]]:
+    """Check one paper model file against the schema and the vocabulary.
+
+    Parameters:
+        vocab: The vocabulary and catalog.
+        path: The model file.
+        schema: The loaded JSON Schema of a model file.
+        texts: A folder of extracted source texts to look quotations up in, or None.
+    """
     import jsonschema
 
     try:
@@ -310,10 +572,64 @@ def check_file(vocab: Vocabulary, path: Path, schema: dict) -> tuple[list[str], 
         return [f"schema, at {'/'.join(str(p) for p in e.path) or '(root)'}: {e.message[:200]}" for e in errors], []
     problems: list[str] = []
     notes: list[str] = []
+    listed = [s for s in model["sources"] if not _blank(s)]
+    sources = {s["id"]: s["kind"] for s in listed}
+    if len(sources) != len(listed):
+        problems.append("sources: two entries have the same id")
+    for s in listed:
+        if not s["id"] or not s["kind"]:
+            problems.append(f"sources: the entry {s['id'] or s['description'][:40]!r} needs an id and a kind")
+        elif not s["read"]:
+            notes.append(f"sources: {s['id']!r} does not say how it was read")
     for n, entry in enumerate(model["tasks"], 1):
-        p, m = check_entry(vocab, entry, entry["task_label"] or f"task {n}")
+        p, m = check_entry(vocab, entry, entry["task_label"] or f"task {n}", sources)
         problems += p
         notes += m
+    for n, session in enumerate(model["sessions"], 1):
+        _check_evidence(f"session {session['label'] or n}", session, sources, problems)
+    p, m = check_sessions(vocab, model)
+    if texts is not None:
+        m = m + check_quotations(model, path.stem, texts)
+    return problems + p, notes + m
+
+
+def check_sessions(vocab: Vocabulary, model: dict) -> tuple[list[str], list[str]]:
+    """Check the session level of a paper model against its task entries.
+
+    Parameters:
+        vocab: The vocabulary and catalog.
+        model: The content of one paper model file.
+
+    Returns:
+        (problems, notes). A part that names a task entry or a catalog task that does
+        not exist is a problem; a task entry that no session places is a note.
+    """
+    problems: list[str] = []
+    notes: list[str] = []
+    labels = {entry["task_label"] for entry in model["tasks"]}
+    placed: set[str] = set()
+    sessions = [s for s in model["sessions"] if s["label"] or s["description"] or any(any(p.values()) for p in s["parts"])]
+    for n, session in enumerate(sessions, 1):
+        name = f"session {session['label'] or n}"
+        parts = [p for p in session["parts"] if any(p.values())]
+        if not parts:
+            problems.append(f"{name}: no parts are listed")
+        if not session["order"]:
+            notes.append(f"{name}: order is not filled in")
+        for part in parts:
+            if part["task_label"]:
+                if part["task_label"] not in labels:
+                    problems.append(f"{name}: part {part['task_label']!r} is not the task_label of an entry under tasks")
+                placed.add(part["task_label"])
+            if part["catalog_task"] and part["catalog_task"] not in vocab.tasks:
+                problems.append(f"{name}: catalog task {part['catalog_task']!r} is not in the catalog")
+            if not part["what"]:
+                problems.append(f"{name}: a part has no `what`")
+    if not sessions:
+        notes.append("no session is described")
+    else:
+        for label in sorted(labels - placed):
+            notes.append(f"{label}: no session places this task")
     return problems, notes
 
 
@@ -326,6 +642,7 @@ def main() -> None:
     new.add_argument("--out", type=Path, help="write to this file instead of standard output")
     check = sub.add_parser("check", help="check paper model files")
     check.add_argument("paths", nargs="+", type=Path, help="files, or directories of *.json files")
+    check.add_argument("--texts", type=Path, help="folder of extracted source texts to look quotations up in")
     args = parser.parse_args()
     vocab = Vocabulary(DATA_DIR)
 
@@ -347,7 +664,7 @@ def main() -> None:
         files += sorted(p for p in path.glob("*.json") if p.name != "template.json") if path.is_dir() else [path]
     failed = 0
     for path in files:
-        problems, notes = check_file(vocab, path, schema)
+        problems, notes = check_file(vocab, path, schema, args.texts)
         failed += bool(problems)
         print(f"{path}: {len(problems)} problems, {len(notes)} notes")
         for line in problems:

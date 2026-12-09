@@ -1,0 +1,495 @@
+{
+  "about": "The origin papers of the #EEGManyLabs replication project, for the page docs/source/papers/eeg_many_labs.md: the order of the page, a description of each experiment, and where the paper stands in the project. Hand-maintained. The game models themselves are read from data/paper_models/.",
+  "title": "The #EEGManyLabs origin papers",
+  "intro": [
+    "#EEGManyLabs (Pavlov et al., 2021) is a project in which many laboratories each repeat the same influential EEG experiment. It chose 27 papers. This page takes them one by one: what the experiment was, where its replication stands, and how its tasks are modeled as games.",
+    "The papers are grouped by the kind of task, so that like experiments sit together; within a group the closest designs are next to each other. Each paper's own page has the full model with its evidence. For a paper with several tasks the first is given in full and the others by what differs from it."
+  ],
+  "source": {
+    "project_paper": "Pavlov, Y. G., et al. (2021). #EEGManyLabs: Investigating the replicability of influential EEG experiments. Cortex, 144, 213-229.",
+    "project_site": "https://eegmanylabs.org/replications/",
+    "status_read_on": "2026-12-08"
+  },
+  "groups": [
+    {
+      "title": "Go/No-Go tasks",
+      "lead": "Press for one kind of item, do nothing for the other. Four papers; all are about the brain's response to the no-go item (N2) or to errors (ERN).",
+      "papers": [
+        "amodio_2007_neurocognitive_correlates_liberalism",
+        "amodio_2008_neurocognitive_components_behavioral",
+        "eimer_1993_effects_attention_stimulus",
+        "donkers_2004_n2_go_nogo"
+      ]
+    },
+    {
+      "title": "Conflict tasks: Stroop, flanker and Simon",
+      "lead": "Answer one feature of an item while another feature, or its neighbours, call for the other answer. Six papers; all are about the brain's response to errors.",
+      "papers": [
+        "hajcak_2003_anxiety_error_related",
+        "inzlicht_2009_neural_markers_religious",
+        "vidal_2000_error_negativity_specific",
+        "hajcak_2005_ern_significance_errors",
+        "hajcak_2008_errors_aversive_defensive",
+        "boksem_2006_mental_fatigue_motivation"
+      ]
+    },
+    {
+      "title": "Guessing, gambling and learning from feedback",
+      "lead": "Choose among options and see what the choice pays. Four papers; all are about the brain's response to the feedback.",
+      "papers": [
+        "hajcak_2005_brain_potentials_associated",
+        "hajcak_2006_feedback_related_negativity",
+        "yeung_2004_independent_coding_reward",
+        "frank_2005_error_related_negativity"
+      ]
+    },
+    {
+      "title": "Attention to a place or an item",
+      "lead": "Attend one place or one item and ignore the rest. Six papers on how attention changes the brain's response to what is shown.",
+      "papers": [
+        "clark_1996_spatial_selective_attention",
+        "muller_2003_sustained_division_attentional",
+        "busch_2010_spontaneous_eeg_oscillations",
+        "eimer_1996_n2pc_component_indicator",
+        "eimer_2003_role_spatial_attention",
+        "carretie_2004_automatic_attention_emotional"
+      ]
+    },
+    {
+      "title": "Seeing a masked or briefly shown target",
+      "lead": "A target is shown so briefly, or followed so closely by something else, that it is seen on some trials only. Four papers on what in the brain goes with seeing it.",
+      "papers": [
+        "mathewson_2009_prestimulus_alpha_phase",
+        "del_cul_2007_brain_dynamics_underlying",
+        "luck_1996_word_meanings_accessed",
+        "sergent_2005_timing_brain_events"
+      ]
+    },
+    {
+      "title": "Working memory",
+      "lead": "Hold a few items for some seconds and answer a question about them. Two papers.",
+      "papers": [
+        "vogel_2004_neural_activity_predicts",
+        "onton_2005_frontal_midline_theta"
+      ]
+    },
+    {
+      "title": "Conditioning",
+      "lead": "No response is asked for: one signal is followed by a shock and another is not. One paper.",
+      "papers": [
+        "miltner_1999_coherence_gamma_band"
+      ]
+    }
+  ],
+  "papers": {
+    "amodio_2007_neurocognitive_correlates_liberalism": {
+      "heading": "Amodio, Jost, Master and Yee (2007)",
+      "description": "Forty-three adults rated their political orientation on one item, from extremely liberal to extremely conservative, and then did a letter Go/No-Go task with EEG: press a key when the frequent go letter appears (80 percent of 500 trials), do nothing for the other letter, with 500 ms to respond. The study correlates the rating with the brain's response to errors (ERN), the No-Go N2 and accuracy on no-go trials. More liberal participants had a larger ERN and N2 and made fewer false presses.",
+      "replication": {
+        "on_project_list": true,
+        "label": "AmodioJost2007",
+        "stage": "Data collected. Stage 2 RR in preparation",
+        "replicated": "The paper's single study: a Go/No-Go task (letters M and W, 80 percent Go) with EEG, and a one-item liberal-conservative self-rating; ERN, N2 and No-Go accuracy against the rating. Adds six ideology questionnaires and a second EEG pipeline. Same sample, session and Go/No-Go recording as AmodioMaster2008.",
+        "lead": "Aleya Marzuki",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/39vqj"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "amodio_2008_neurocognitive_components_behavioral": {
+      "heading": "Amodio, Master, Yee and Taylor (2008)",
+      "description": "Forty-eight students had eight one-minute resting EEG recordings (four with eyes open, four with eyes closed), did the same letter Go/No-Go task as in Amodio et al. (2007) (80 percent go, 500 trials, 500 ms to respond), and filled in the BIS/BAS questionnaire. Higher behavioral inhibition (BIS) scores went with a larger N2 on no-go trials; higher behavioral activation (BAS) scores went with more left-sided frontal activity at rest.",
+      "replication": {
+        "on_project_list": true,
+        "label": "AmodioMaster2008",
+        "stage": "Data collected. Stage 2 RR in preparation",
+        "replicated": "The paper's single study: the same Go/No-Go task, with the BIS/BAS questionnaire and resting EEG (frontal asymmetry); No-Go N2 and ERN against BIS, resting left frontal asymmetry against BAS. The dipole source analysis is left out. Adds a second BIS/BAS questionnaire (SPSRQ).",
+        "lead": "Kilian Gloy",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/hrtgc"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "eimer_1993_effects_attention_stimulus": {
+      "heading": "Eimer (1993)",
+      "description": "Two experiments with six participants each. A central arrow pointed to the side where a letter would probably appear (correct on 75 percent of trials). For the go letter (M or W) the participant pressed the button on the letter's side; for the other letter they did nothing. No-go letters came on a quarter of the trials in experiment I and on half of them in experiment II. No-go letters gave a larger N2 and a more frontal P3 than go letters in both experiments, and the N2 effect depended on whether the arrow had pointed to the letter's side.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Eimer1993",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "Experiment 2 only: a Go/Nogo letter task with equal Go and Nogo trials and a spatial cue that is valid on 75 percent of trials; N2 and P3. Experiment 1 (75/25 Go/Nogo) is not replicated. Adds a lateralized readiness potential hypothesis ('a replication and new analyses').",
+        "lead": "Giorgio Ganis",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/nyj3f"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "donkers_2004_n2_go_nogo": {
+      "heading": "Donkers and van Boxtel (2004)",
+      "description": "Thirteen adults answered arrows with the index finger of the hand the arrow pointed to, pressing on force sensors. In the go/no-go task a white arrow asked for a press of moderate force and a red arrow for no press; in the go/GO task a green arrow asked for a press of maximal force in place of the no-go. Ordinary go arrows made up 80 or 50 percent of a block. The N2 was present for both the no-go and the GO arrows and was larger when go arrows were frequent, so the paper reads it as conflict monitoring and not as response inhibition.",
+      "replication": {
+        "on_project_list": false
+      }
+    },
+    "hajcak_2003_anxiety_error_related": {
+      "heading": "Hajcak, McDonald and Simons (2003)",
+      "description": "From 393 students screened by questionnaire, three groups were chosen: high worry (24), snake or spider phobic (20) and non-anxious (23). They did a colour-word Stroop task with mouse buttons: the words red, green and blue in red or green font, answered by the font colour, 1,152 trials. The worry group had a larger brain response to errors (ERN) than the phobic and the non-anxious groups, with similar performance.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Hajcak2003",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "The paper's single study: a color-word Stroop task with EEG in three groups selected by questionnaire (high worry, phobic, control); ERN by group.",
+        "lead": "Edelyn Verona",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/8q4ks"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "inzlicht_2009_neural_markers_religious": {
+      "heading": "Inzlicht, McGregor, Hirsh and Nash (2009)",
+      "description": "Two studies (28 and 22 undergraduates) used a colour-word Stroop task with coloured response buttons and EEG: each word was shown for 200 ms, the answer had to come within 800 ms, and two thirds of the trials were congruent. Participants also filled in a religious zeal scale (study 1) or rated their belief in God (study 2). Stronger religious conviction went with a smaller ERN after errors and with fewer errors.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Inzlicht2009",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "Study 1 only: a color-naming Stroop task with EEG, and the religious zeal scale; ERN against zeal. Study 2 is not replicated.",
+        "lead": "Annmarie MacNamara",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/2vkfu"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "vidal_2000_error_negativity_specific": {
+      "heading": "Vidal, Hasbroucq, Grapperon and Bonnet (2000)",
+      "description": "Two experiments with twelve participants each, with muscle recordings from both thumbs to catch responses that started wrongly and were corrected. In experiment I a French colour word appeared in red, blue or green ink; the participant pressed with the right thumb for one ink colour, with the left thumb for another and did nothing for the third. In experiment II the words meant right, left or both and were answered with the thumbs they named; a simple reaction task with catch trials was the control. An error negativity was found not only on errors but, smaller, on partial errors and on correct responses.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Vidal2000",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Cameron Hassall",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "hajcak_2005_ern_significance_errors": {
+      "heading": "Hajcak, Moser, Yeung and Simons (2005)",
+      "description": "Two experiments with an arrowhead flanker task: click the mouse button for the direction of the middle arrowhead. In experiment 1 a 5 or a 100 before each trial said how many points the trial was worth, and the points were said to be turned into money. In experiment 2 the task was done once with an evaluator sitting beside the participant, said to be judging their performance, and once without. The ERN after errors was larger on 100-point trials and under evaluation; behavior did not differ.",
+      "replication": {
+        "on_project_list": true,
+        "label": "HajcakMoser2005",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "Both experiments, on two separate samples: Experiment 1, a flanker task in which a cue gives each trial a value of 5 or 100 points; Experiment 2, a flanker task with and without evaluation by an experimenter. Both use deception, removed at debriefing.",
+        "lead": "Magdalena Senderecka",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/2d4mf_v1"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "hajcak_2008_errors_aversive_defensive": {
+      "heading": "Hajcak and Foti (2008)",
+      "description": "Thirty-one students did an arrow flanker task with mouse buttons. On some trials a loud burst of noise came 300 ms after the response, most often after errors and on the trial after an error, and the eye-blink startle it caused was measured along with the EEG. Startle was larger after errors than after correct responses, and participants with a larger ERN showed more of this increase, which the paper reads as errors being aversive.",
+      "replication": {
+        "on_project_list": true,
+        "label": "HajcakFoti2008",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "The paper's single study: an arrow flanker task with acoustic startle probes after errors and after correct trials (EEG and startle EMG). Adds second EEG and EMG pipelines.",
+        "lead": "Amy Bland",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/pzuw4_v1"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "boksem_2006_mental_fatigue_motivation": {
+      "heading": "Boksem, Meijman and Lorist (2006)",
+      "description": "Nineteen young adults did a cued Simon task for two hours without a break, to make them mentally tired: an arrow said which hand would probably be needed (right on 80 percent of trials), then the letter H or S appeared left or right of fixation and was answered with the left or right hand whatever its side. They then went on for 20 minutes after being told that the best performers would get 25 euro extra. With time on task performance got worse and the ERN, N2 and CNV got smaller. After the reward message, participants who became more accurate showed a larger ERN and those who became faster a larger CNV.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Boksem2006",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Zhong Xu Liu",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "hajcak_2005_brain_potentials_associated": {
+      "heading": "Hajcak, Holroyd, Moser and Simons (2005)",
+      "description": "Two guessing experiments on the brain's response to feedback. In experiment 1 a digit said how many of four doors hid a 10-cent prize (1, 2 or 3); the participant picked a door and was told whether it was right. In experiment 2 the participant picked one of four balloons said to hold 3 cents, and a reward came on 25, 50 or 75 percent of the trials of a block; counting rare feedback symbols was a control task. The feedback was set in advance in both. The P300 was larger for unexpected feedback, but the feedback negativity was as large for expected as for unexpected negative feedback.",
+      "replication": {
+        "on_project_list": true,
+        "label": "HajcakHolroyd2005",
+        "stage": "Completed",
+        "replicated": "Experiment 1 only: a guessing (doors) task in which a cue announces the probability of reward (25, 50 or 75 percent) on each trial; feedback negativity and P300. Experiment 2 (expectancy varied by block) is not replicated.",
+        "lead": "Gilles Pourtois",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/4uy2c"
+          },
+          {
+            "kind": "journal",
+            "doi": "10.1016/j.cortex.2024.12.017"
+          }
+        ],
+        "outcome": "Paul et al. (2025), 13 labs, 370 participants tested. Partly replicated: unlike in the original, both components depended on both factors - the feedback negativity (no reward minus reward) was largest for unexpected outcomes, and the P300 was largest for rewards."
+      }
+    },
+    "hajcak_2006_feedback_related_negativity": {
+      "heading": "Hajcak, Moser, Holroyd and Simons (2006)",
+      "description": "Two gambling experiments. The participant chose one of four doors (five in experiment 2) and saw whether they had won or lost 5 or 25 cents or, in experiment 2, broken even, starting from a bonus of 5 dollars; the outcomes were set in advance and equally frequent. The feedback negativity was larger for losses than for gains but did not differ between small and large losses, and breaking even looked like a loss.",
+      "replication": {
+        "on_project_list": false
+      }
+    },
+    "yeung_2004_independent_coding_reward": {
+      "heading": "Yeung and Sanfey (2004)",
+      "description": "Sixteen students played a card game for real money: on each trial they chose one of two coloured cards, saw how many cents it won or lost, and were then shown what the other card would have paid. Two of the four colours always paid large amounts and two small ones; whether a card won or lost was random. The feedback negativity followed whether the outcome was a win or a loss and not its size; the P300 followed its size and not whether it was a win or a loss.",
+      "replication": {
+        "on_project_list": true,
+        "label": "YeungSanfey2004",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Faisal Mushtaq",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "frank_2005_error_related_negativity": {
+      "heading": "Frank, Woroch and Curran (2005)",
+      "description": "Forty-nine young adults learned by trial and error which of two Japanese characters to choose in each of three pairs; the better one was followed by positive feedback on 80, 70 or 60 percent of its trials. After reaching a criterion they chose among all pairings of the six characters without feedback, which shows whether a person learned more to choose the best character or to avoid the worst. Participants who learned more from negative feedback had a larger ERN than those who learned more from positive feedback.",
+      "replication": {
+        "on_project_list": false
+      }
+    },
+    "clark_1996_spatial_selective_attention": {
+      "heading": "Clark and Hillyard (1996)",
+      "description": "Seventeen adults kept their eyes on a central point while small checkerboards were flashed in random order at a place in the upper left and a place in the upper right, a few per second. Before each 40-second run they were told which side to attend, and they pressed a button when a slightly smaller checkerboard appeared there, ignoring the other side. The same flashes are compared when attended and when not: the earliest evoked component (C1, from primary visual cortex) did not change with attention, the later P1 and N1 were larger for attended flashes.",
+      "replication": {
+        "on_project_list": true,
+        "label": "ClarkHillyard1996",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "The ERP part of the paper: sustained attention to the left or right upper visual field while checkerboards flash on both sides, detecting smaller targets on the attended side; C1, P1 and N1. Dipole modelling and MRI are left out.",
+        "lead": "Andreas Keil",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/twb6n_v1"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "muller_2003_sustained_division_attentional": {
+      "heading": "Mueller, Malinowski, Gruber and Hillyard (2003)",
+      "description": "Fourteen adults fixated a cross while four white rectangles in a row flickered, each at its own rate (8.7 to 20.3 Hz) and each carrying a red symbol that changed about five times a second. In each block they attended two of the four positions, next to each other or with an ignored position between them, and pressed a button when the target symbol appeared at both attended positions at once. The steady-state potential driven by a rectangle was larger when its position was attended, and it was not raised at an ignored position lying between two attended ones: attention can be split between two places for seconds.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Muller2003",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Richard Naar",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "busch_2010_spontaneous_eeg_oscillations": {
+      "heading": "Busch and VanRullen (2010)",
+      "description": "Thirteen adults watched for a tiny, very faint point of light flashed for 6 ms to the left or right of fixation and pressed a key whenever they saw one. An arrow at the start of each run of nine trials told them which side to attend; the light came equally often on either side, and its brightness was adjusted so that about half of the flashes were seen. Whether an attended flash was seen depended on the phase of the ongoing EEG rhythm at about 7 Hz just before it; for unattended flashes it did not.",
+      "replication": {
+        "on_project_list": true,
+        "label": "BuschVanRullen2010",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Narayanan Srinivasan",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "eimer_1996_n2pc_component_indicator": {
+      "heading": "Eimer (1996)",
+      "description": "Three experiments. Arrays of four items (experiment 1) or two items (experiments 2 and 3) were flashed for 150 ms around fixation, one of them the target: a letter M or W among bar patterns, a blue or green square among yellow ones, or, in experiment 3, a word meaning left or right beside a colour word. The participant pressed the left or right button to report which target it was or, in one condition, on which side it was. A negativity over the back of the head opposite the target at about 200 to 300 ms (the N2pc) appeared in all of them, also with a single other item, and is read as the selection of the target.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Eimer1996",
+        "stage": "Completed",
+        "replicated": "Experiment 2 only: one target and one other item, left and right of fixation; discriminate the form (M or W) in one half and the color (blue or green) in the other; N2pc. Experiments 1 and 3 are not replicated.",
+        "lead": "Heinrich Liesefeld",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/3472y"
+          },
+          {
+            "kind": "journal",
+            "doi": "10.1016/j.cortex.2025.05.014"
+          }
+        ],
+        "outcome": "Constant et al. (2025), 22 labs, 779 datasets. The N2pc to form targets replicated robustly; the N2pc to colour targets did not replicate in the original analysis window."
+      }
+    },
+    "eimer_2003_role_spatial_attention": {
+      "heading": "Eimer, Holmes and McGlone (2003)",
+      "description": "Fourteen adults saw, for 300 ms, two identical faces left and right of fixation together with two short lines near fixation. In half of the blocks they judged whether the faces were emotional or neutral (one of six basic emotions per block); in the other half they ignored the faces and judged whether the two lines had the same length. Emotional faces changed the ERP when the faces were judged and not at all when attention was on the lines, so the processing of facial expression needs attention.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Eimer2003",
+        "stage": "Stage 1 Registered report under review",
+        "replicated": "The paper's single study, which has two tasks on the same displays (face pairs with a pair of lines at fixation): an emotion task (emotional or neutral faces) and a line task (same or different line length); ERP emotion effects with and without attention to the faces.",
+        "lead": "Xun He",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/27atx_v3"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "carretie_2004_automatic_attention_emotional": {
+      "heading": "Carretie, Hinojosa, Martin-Loeches, Mercado and Tapia (2004)",
+      "description": "Thirty-seven students watched 378 pictures flashed one at a time: a wristwatch on four of five, and now and then an opposite-sex nude, the open mouth of a snarling wolf, or a wheel. They were asked nothing about the pictures; their job was to count silently how often the colour of the picture frame changed and to say the count after each block. The rare pictures are compared: the negative one changed the earliest response (P1), the negative and the positive one the P2, and the positive and the neutral one the N2.",
+      "replication": {
+        "on_project_list": false
+      }
+    },
+    "mathewson_2009_prestimulus_alpha_phase": {
+      "heading": "Mathewson, Gratton, Fabiani, Beck and Ro (2009)",
+      "description": "Eleven adults (of 18 tested) saw a small disk flashed for 12 ms and, 47 ms later, a ring around its place, which often makes the disk invisible (metacontrast masking); on some trials only the disk or only the ring came. They pressed one of two buttons to say whether they had seen the disk. The phase of the 10-Hz alpha rhythm at the moment the disk appeared predicted whether it was seen.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Mathewson2009",
+        "stage": "Data collected. Stage 2 RR in preparation",
+        "replicated": "The original masked-detection task (a target followed by a metacontrast mask; detected or not) as Study 1; prestimulus alpha phase against detection. Adds a new Study 2 with a variable interval, run only if Study 1 is positive or inconclusive ('a replication and new evidence').",
+        "lead": "Manuela Ruzzoli",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/3dhpx"
+          }
+        ],
+        "outcome": ""
+      }
+    },
+    "del_cul_2007_brain_dynamics_underlying": {
+      "heading": "Del Cul, Baillet and Dehaene (2007)",
+      "description": "Twelve adults saw a digit (1, 4, 6 or 9) flashed for 16 ms near fixation, followed 16 to 100 ms later by a mask of letters around its place; on some trials only the mask appeared. On every trial they said whether the digit was smaller or larger than 5 and then rated on a sliding scale how visible it had been. Visibility rises abruptly as the delay to the mask grows; of the brain responses only the late one (P3, after about 270 ms) rises in the same abrupt way.",
+      "replication": {
+        "on_project_list": true,
+        "label": "DelCul2007",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Manuel Rausch",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "luck_1996_word_meanings_accessed": {
+      "heading": "Luck, Vogel and Shapiro (1996)",
+      "description": "Fourteen young adults saw a context word and then a rapid stream of 20 character strings, one every 83 ms. A digit string in the stream was the first target and a red word, 1, 3 or 7 items later, the second. At the end they reported whether the digit was odd or even and whether the red word was related in meaning to the context word; in a control condition they ignored the digit. Three items after the digit the word could often not be reported (the attentional blink), but the N400 difference between unrelated and related words was as large as at the other positions, so the word's meaning had been reached.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Luck1996",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Guiomar Niso",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "sergent_2005_timing_brain_events": {
+      "heading": "Sergent, Baillet and Dehaene (2005)",
+      "description": "Sixteen adults saw two briefly flashed, masked letter strings in quick succession: first XOOX or OXXO, then, on most trials, a number word. In one session they only rated on a sliding scale how visible the number word was; in the other they also reported the first string. With 258 ms between the two strings the word was often not seen (the attentional blink), and the ratings were all-or-none. Early brain responses were the same for seen and unseen words; they diverged from about 270 ms on.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Sergent2005",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Damian Cruse",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "vogel_2004_neural_activity_predicts": {
+      "heading": "Vogel and Machizawa (2004)",
+      "description": "In four experiments with twelve students each, an arrow pointed left or right, coloured squares appeared briefly on both sides of fixation, and the participant remembered only those on the side the arrow pointed to. A second later a test display appeared and they said whether it was identical or one colour had changed; there were 1 to 10 squares per side. A sustained negativity over the side of the head opposite the remembered squares grew with their number and levelled off at about the person's memory capacity, and its growth from two to four items predicted that capacity.",
+      "replication": {
+        "on_project_list": true,
+        "label": "VogelMachizawa2004",
+        "stage": "Completed",
+        "replicated": "Experiment 3 only: lateralized color change detection with set sizes 2, 4 and 6 per side; contralateral delay activity and its relation to capacity (K). The other experiments and set sizes are not replicated.",
+        "lead": "Nicolas Langer",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.31234/osf.io/shdea"
+          },
+          {
+            "kind": "journal",
+            "doi": "10.1016/j.cortex.2026.04.006"
+          }
+        ],
+        "outcome": "Strzelczyk et al. (2026), 10 labs, 304 participants. The contralateral delay activity and its increase from set size 2 to 4 and from 2 to 6 replicated; the correlation between the increase from 2 to 4 and a person's memory capacity did not (meta-analytic r = 0.15, against 0.78 in the original)."
+      }
+    },
+    "onton_2005_frontal_midline_theta": {
+      "heading": "Onton, Delorme and Makeig (2005)",
+      "description": "Twenty-three adults did a letter memory task: eight letters appeared one at a time, the black ones to be remembered and the green ones ignored; after a few seconds a red letter appeared and they pressed one of two buttons to say whether it had been among the black letters, and a beep or a buzz told them whether they were right. Theta power from a frontal midline source rose a little as more letters were held in memory, and the rise came from stronger theta on a small share of the trials.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Onton2005",
+        "stage": "Stage 1 Registered report in preparation",
+        "replicated": "",
+        "lead": "Samantha Gregory",
+        "reports": [],
+        "outcome": ""
+      }
+    },
+    "miltner_1999_coherence_gamma_band": {
+      "heading": "Miltner, Braun, Arnold, Witte and Taub (1999)",
+      "description": "Sixteen adults sat in a chamber that was lit for 3 s at a time in red or in green. In the learning phase one colour always ended with a painful electric shock to a fingertip, set 40 percent above the person's pain threshold (measured first), and the other colour never did; in the extinction phase neither did. Gamma-band EEG coherence between the visual cortex and the hand area of the somatosensory cortex rose for the shock colour during learning and fell again in extinction.",
+      "replication": {
+        "on_project_list": true,
+        "label": "Miltner1999",
+        "stage": "IPA acquired. Data collection ongoing",
+        "replicated": "The paper's single procedure: differential threat conditioning with an acquisition and an extinction phase (visual CS+ and CS-, electrical US); gamma coherence and power. Changes the CS (shapes for room lighting) and the US site; adds an alpha hypothesis and ratings.",
+        "lead": "Matthias Gamer",
+        "reports": [
+          {
+            "kind": "stage_1",
+            "doi": "10.6084/m9.figshare.29447501.v1"
+          }
+        ],
+        "outcome": ""
+      }
+    }
+  }
+}

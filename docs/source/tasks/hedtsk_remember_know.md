@@ -23,12 +23,12 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-old-new-remember-know">old new remember know</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Material:** Studied items, typically words (or faces or scenes), mixed at test with new ones.

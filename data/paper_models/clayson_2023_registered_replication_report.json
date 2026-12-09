@@ -1,0 +1,2717 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel, A., & Larson, M. J. (2025). Registered replication report of the construct validity of the error-related negativity (ERN): A multi-site study of task-specific ERN correlations with internalizing and externalizing symptoms. Psychophysiology, 62(1), e14496. (First published online 2023.)",
+    "doi": "10.1111/psyp.14496",
+    "pmid": "",
+    "url": "https://doi.org/10.1111/psyp.14496",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004602",
+        "url": "https://nemar.org/dataset/on004602"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004602",
+        "url": "https://openneuro.org/datasets/ds004602"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published registered replication report; full text extracted from the PDF (31 pages).",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material on OSF (osf.io/8cbua): a comparison of the recording and processing pipelines with those of Riesel et al. (2013) and the changes to the pipeline; the E-Prime task programs are also posted there. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "holbrook_2025",
+      "kind": "other",
+      "description": "A second paper on the same data and the same three tasks: Holbrook, A., Park, B., Baldwin, S. A., Riesel, A., Larson, M. J., & Clayson, P. (2025). Psychometric Reliability of ERN and Pe Across Flanker, Stroop, and Go/No-Go Tasks: A Direct and Conceptual Replication. Psychophysiology, 62(4), e70042. https://doi.org/10.1111/psyp.70042. Full text extracted from the PDF; it refers to this paper for the tasks.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004602 (OpenNeuro ds004602).",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "dataset_sidecar_flanker",
+      "kind": "dataset_file",
+      "description": "task-flanker_events.json of dataset on004602: trial_type levels and TaskDescription.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "dataset_sidecar_stroop",
+      "kind": "dataset_file",
+      "description": "task-stroop_events.json of dataset on004602: trial_type levels and TaskDescription.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "dataset_sidecar_gonogo",
+      "kind": "dataset_file",
+      "description": "task-gonogo_events.json of dataset on004602: trial_type levels and TaskDescription.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on004602 (182 rows: sex, gender, age, race, ethnicity, study site).",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "study session",
+      "description": "Each participant did the flanker, Stroop and go/no-go tasks, each of 20 practice trials and seven blocks of 60 trials, about 60 minutes for the three together, in an order counterbalanced across participants and sites with a fully crossed Latin square. Participants also completed the Achenbach Adult Self Report; when is not stated.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, 8.3 Experimental tasks",
+          "quote": "Participants completed a flanker task, Stroop task, and Go/no-g­ o task, consistent with the original study (Riesel et al., 2013)."
+        },
+        {
+          "source": "paper",
+          "where": "Method, 8.3 Experimental tasks",
+          "quote": "The order of task presentation was counterbalanced (using a fully crossed Latin-s­quare) across participants and recording sites."
+        },
+        {
+          "source": "paper",
+          "where": "Method, 8.3 Experimental tasks",
+          "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+        },
+        {
+          "source": "paper",
+          "where": "Method, 8.3 Experimental tasks",
+          "quote": "The total duration of all three tasks combined was approximately 60 min."
+        },
+        {
+          "source": "paper",
+          "where": "Method, 8.2 Self-report measures",
+          "quote": "The Achenbach Adult Self Report (ASR; Achenbach & Rescorla, 2003) was used to assess internalizing and externalizing symptoms and is normed for adult men and women ages 18–59 years of age."
+        }
+      ],
+      "reasoning": "The order of the three tasks is counterbalanced. The paper does not say whether the questionnaire came before or after the tasks, or in the same visit.",
+      "parts": [
+        {
+          "what": "flanker task (20 practice trials, then 7 blocks of 60)",
+          "task_label": "Flanker task",
+          "catalog_task": "",
+          "note": "Position in the order counterbalanced."
+        },
+        {
+          "what": "Stroop task (20 practice trials, then 7 blocks of 60)",
+          "task_label": "Stroop task",
+          "catalog_task": "",
+          "note": "Position in the order counterbalanced."
+        },
+        {
+          "what": "go/no-go task (20 practice trials, then 7 blocks of 60)",
+          "task_label": "Go/no-go task",
+          "catalog_task": "",
+          "note": "Position in the order counterbalanced."
+        },
+        {
+          "what": "Achenbach Adult Self Report (ASR): internalizing, externalizing, attention problems and thought problems scales",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "When it was completed is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Flanker task",
+      "experiment": "One of three tasks done by every participant in one study, in counterbalanced order (Latin square).",
+      "summary": "A row of five white arrowheads flashes on a black screen; the participant clicks the left or right mouse button for the direction of the middle arrowhead, whose neighbours point the same way on half the trials and the other way on the other half. After each block a message asks for more accuracy or more speed, or says the participant is doing well.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3.1 Flanker task",
+            "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+          }
+        ],
+        "reasoning": "Each display calls for one response under an instructed rule, and the answer depends only on the display in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            },
+            {
+              "source": "holbrook_2025",
+              "where": "Discussion, 4.3 Moving Forward",
+              "quote": "Similarly, the modified version of the flanker task used in the present study has an overlap between stimulus and response dimensions, unlike the original letter version of the task (Eriksen and Eriksen 1974)."
+            }
+          ],
+          "reasoning": "On incongruent trials the flanking arrowheads point the other way and so call for the other button."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "No cue or warning signal before the stimulus is described; each trial is the stimulus followed by the inter-trial interval."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the stimulus on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": "Every display calls for a left or right click."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the central arrowhead, its direction."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": "The stimulus-response mapping is given in the instructions."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Trial blocks consisted of 50% congruent and 50% incongruent trials."
+            }
+          ],
+          "reasoning": "Every trial calls for the main response; there are no rare targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task. The end-of-block messages are feedback on accuracy, not an outcome; they push toward accuracy or toward speed depending on the block's accuracy, so the instruction as a whole does not put one of them first."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3 Experimental tasks",
+            "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+          }
+        ],
+        "reasoning": "The 20 practice trials before each task are not a phase in the sense of the vocabulary (nothing learned is later tested); they are listed in the procedure."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The stimuli are shown on a black background and their size is given in degrees of visual angle; nothing auditory is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            }
+          ],
+          "reasoning": "The stimuli are arrowheads."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant about a result, a partner or its purpose; the block feedback reports the participant's own accuracy."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Responses are clicks of the mouse buttons; the definition of keys_or_buttons assigns the buttons of a mouse to the mouse. The screen is inferred from the black background and the viewing distance; the monitor is not described."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": "Each stimulus is shown for 200 ms and followed by a jittered 600-1000 ms interval, so the program sets the pace; the paper does not say whether a trial waits for a late response. Trial types are mixed in random order within each of the seven blocks, which are all of the same kind."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": "A message after each block depends on the block's accuracy."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 9 Results",
+              "quote": "Final sample size was 182 participants (115 women, 65 men, 2 other) with an average age of 20 years (SD: 2, range: 18–32)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20; the range reaches 32, so at most a few participants were past the approximate upper bound of young_adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials per block (50% incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Trial blocks consisted of 50% congruent and 50% incongruent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "flanking arrowheads",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            }
+          ],
+          "reasoning": "Five arrowheads in a row, of which the central one is the target."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "420, in 7 blocks of 60, after 20 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "600-1000, jittered",
+          "unit": "ms (after the stimulus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The paper calls it an inter-trial interval following the 200-ms stimulus; whether it runs from stimulus offset or from the response is not stated."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "mouse buttons (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "at or below 75: 'Please try to be more accurate'; above 90: 'Please try to respond faster'; otherwise 'You're doing a great job'",
+          "unit": "percent correct per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": "The accuracy band of the block decides which message is shown."
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 60",
+          "unit": "min for all three tasks together",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The total duration of all three tasks combined was approximately 60 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A horizontal row of five white arrowheads on a black background, the flankers pointing the same way as the central arrowhead or the opposite way; the whole array is 2 degrees of visual angle high and 10 degrees wide at 65 cm (the size of the central arrowhead alone is not given).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The task starts with 20 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Five white arrowheads in a row appear for 200 ms on a black background; the flankers point the same way as the central arrowhead (congruent) or the opposite way (incongruent). The whole array is 2 degrees high and 10 degrees wide at 65 cm.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "At a viewing distance of 65 cm, the arrow array occupied 2° of visual angle vertically and 10° horizontally."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the left mouse button if the central arrowhead points left and the right button if it points right.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            },
+            {
+              "source": "dataset_sidecar_flanker",
+              "where": "task-flanker_events.json, TaskDescription",
+              "quote": "Participants responded to the direction of a central target arrow in congruent and incongruent arrow arrays."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next array follows a jittered interval of 600 to 1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Seven blocks of 60 trials, half congruent and half incongruent, in random order within each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Trial blocks consisted of 50% congruent and 50% incongruent trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block a message is shown: 'Please try to be more accurate' if accuracy was 75% or less, 'Please try to respond faster' if above 90%, and 'You're doing a great job' otherwise.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent, incongruent (50% each, mixed within blocks)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Trial blocks consisted of 50% congruent and 50% incongruent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Direction of the central arrowhead: left, right",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "On each trial, five horizontally aligned white arrowheads were presented, with arrows in the array either all pointed the same direction (i.e., congruent trial: >>>>> or <<<<<) or with the central arrow pointed in the opposite direction of other arrows"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.1 Flanker task",
+              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+            }
+          ],
+          "reasoning": "Both directions are needed for the two responses; the paper does not give their proportion."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Error-related negativity (ERN) on error trials and its correct-trial counterpart (CRN): mean amplitude 0-100 ms after the response at FCz, baseline -400 to -200 ms; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "ERN was quantified using a time-w­ indow mean amplitude as the average activity from 0 to 100 ms following participant response at single electrode site: 6 [FCz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error positivity (Pe) on error and correct trials: mean amplitude 200-400 ms after the response at Pz; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Pe was also quantified using a time-­window mean amplitude as the average activity from 200 to 400 ms at a single electrode site: 62 [Pz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked N2 at FCz (240-300 ms) on incongruent and congruent trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "N2 waveforms reflect activity from 240 to 300 ms (shaded) at electrode FCz."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked visual N1 at FCz on incongruent and congruent trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "The shaded region represents 90–130 ms for the flanker task, 90–120 ms for the Stroop task, 100–130 ms for the Go/no-g­ o task,"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response correctness (correct, error), which sorts the response-locked epochs, sets the block feedback and excludes participants with fewer than six usable error trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Participants were excluded if fewer than six error trials were retained for averaging from any task (see Riesel et al., 2013)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time, used only to drop epochs with a response faster than 100 ms or slower than 700 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Any epoch associated with a trial with a response time below 100 ms or above 700 ms was excluded."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The arrow form without neutral flankers. The differences from the catalog record (mouse buttons, trial types mixed within blocks, a message after each block) do not change the job."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "An electrophysiological index of error detection is the error-r­elated negativity (ERN),"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of error detection."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Present study, 7.1 Aim 1",
+              "quote": "represents a stimulus-­locked instantiation of conflict processing, separate from response-l­ocked, error-­ related activity"
+            }
+          ],
+          "reasoning": "The N2 is treated as a stimulus-locked instance of conflict processing."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 182,
+        "description": "Undergraduates at Brigham Young University and the University of South Florida, 18 to 65 years eligible, for course credit; 205 recorded and 182 analysed after excluding 23 with fewer than six trials in any condition of any task: 115 women, 65 men, 2 other, mean age 20 (SD 2, range 18-32). The same participants did all three tasks."
+      },
+      "recording": [
+        "EEG (128 scalp channels, EGI 129-channel HydroCel Geodesic Sensor Net, 500 Hz; 250 Hz for 15 participants)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: whether a fixation mark is shown between arrays, whether a trial waits for a late response or has a deadline, which hand or fingers click, whether the button mapping was counterbalanced, the proportion of left and right targets, any instruction on speed or accuracy apart from the block feedback, how long the feedback message stays up, and breaks between blocks or tasks. The paper says the tasks were adapted in E-Prime from those of Riesel et al. (2013), provided by Riesel; Holbrook et al. (2025), a second paper on these data, says they were identical to those of Meyer et al. (2013). The task programs and a pipeline comparison are on OSF and were not read. Dataset files that differ from the paper: the three events sidecars give one and the same list of trial_type levels (task-flanker_events.json, task-stroop_events.json and task-gonogo_events.json, lines 12-19: cor, err, con, inc, neu, go, ng, boundary), so each lists levels its task does not have; .nemar/metadata.json line 30 gives the MeSH keyword 'Event-Related Potentials, P300', while the paper scores ERN, Pe, N2 and N1 and no P300; participants.tsv (lines 2-183) lists 182 participants, the final analysed sample, while the paper says 205 were recorded and that all raw EEG data are posted; dataset_description.json lines 17-20 name two authors (Clayson, Larson) where the paper has seven. participants.tsv agrees with the paper on 115 women, 65 men and 2 other, ages 18-32, and the race and ethnicity counts; its site split (118 BYU, 64 USF) is not in this paper but matches Holbrook et al. (2025)."
+    },
+    {
+      "task_label": "Stroop task",
+      "experiment": "One of three tasks done by every participant in one study, in counterbalanced order (Latin square).",
+      "summary": "The word 'red', 'green' or 'blue' flashes in red or green letters on a black screen; the participant clicks the left mouse button for red letters and the right button for green letters, whatever the word says. A third of the words match their color, a third name the other response color, and a third are 'blue', a color with no response. After each block a message asks for more accuracy or more speed, or says the participant is doing well.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3.2 Stroop task",
+            "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+          }
+        ],
+        "reasoning": "Each word calls for one response under an instructed rule, and the answer depends only on the word in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Trial blocks consisted of 1/3 congruent trials (e.g., the color word and font color require the same response), 1/3 incongruent trials (e.g., the color word and font color require different responses), and 1/3 neutral trials (e.g., the word ‘blue’ in red or green font)."
+            },
+            {
+              "source": "holbrook_2025",
+              "where": "Discussion, 4.3 Moving Forward",
+              "quote": "In contrast, the current version of the Stroop task eliminated the one-­to-o­ ne mapping between the irrelevant dimension (i.e., word) and participant response by only presenting words (red, green, blue) in red or green font."
+            }
+          ],
+          "reasoning": "On incongruent trials the word, which is to be ignored, names the color of the other response. On neutral trials the word 'blue' names a color with no response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "No cue or warning signal before the stimulus is described; each trial is the stimulus followed by the inter-trial interval."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the stimulus on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": "Every word calls for a left or right click."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the word, its font color, as one of two classes."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": "The stimulus-response mapping is given in the instructions."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Trial blocks consisted of 1/3 congruent trials (e.g., the color word and font color require the same response), 1/3 incongruent trials (e.g., the color word and font color require different responses), and 1/3 neutral trials (e.g., the word ‘blue’ in red or green font)."
+            }
+          ],
+          "reasoning": "Every trial calls for the main response; there are no rare targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task. The end-of-block messages are feedback on accuracy, not an outcome; they push toward accuracy or toward speed depending on the block's accuracy, so the instruction as a whole does not put one of them first."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3 Experimental tasks",
+            "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+          }
+        ],
+        "reasoning": "The 20 practice trials before each task are not a phase in the sense of the vocabulary (nothing learned is later tested); they are listed in the procedure."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The stimuli are shown on a black background and their size is given in degrees of visual angle; nothing auditory is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "On each trial, one of three color words was shown (‘red’, ‘green’, or ‘blue’), presented in either red or green font."
+            }
+          ],
+          "reasoning": "The stimuli are color words."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant about a result, a partner or its purpose; the block feedback reports the participant's own accuracy."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Responses are clicks of the mouse buttons; the definition of keys_or_buttons assigns the buttons of a mouse to the mouse. The screen is inferred from the black background and the viewing distance; the monitor is not described."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": "Each stimulus is shown for 200 ms and followed by a jittered 600-1000 ms interval, so the program sets the pace; the paper does not say whether a trial waits for a late response. Trial types are mixed in random order within each of the seven blocks, which are all of the same kind."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": "A message after each block depends on the block's accuracy."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 9 Results",
+              "quote": "Final sample size was 182 participants (115 women, 65 men, 2 other) with an average age of 20 years (SD: 2, range: 18–32)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20; the range reaches 32, so at most a few participants were past the approximate upper bound of young_adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "proportion_congruent",
+          "value": "1/3 congruent, 1/3 incongruent, 1/3 neutral",
+          "unit": "proportion of trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Trial blocks consisted of 1/3 congruent trials (e.g., the color word and font color require the same response), 1/3 incongruent trials (e.g., the color word and font color require different responses), and 1/3 neutral trials (e.g., the word ‘blue’ in red or green font)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "3 words ('red', 'green', 'blue') x 2 font colors (red, green)",
+          "unit": "words and colors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "On each trial, one of three color words was shown (‘red’, ‘green’, or ‘blue’), presented in either red or green font."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "2-3",
+          "unit": "degrees of visual angle per word at 65 cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "At a viewing distance of 65 cm, each word occupied between 2° and 3° of visual angle."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "420, in 7 blocks of 60, after 20 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "600-1000, jittered",
+          "unit": "ms (after the stimulus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The paper calls it an inter-trial interval following the 200-ms stimulus; whether it runs from stimulus offset or from the response is not stated."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "mouse buttons (left for red, right for green)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "at or below 75: 'Please try to be more accurate'; above 90: 'Please try to respond faster'; otherwise 'You're doing a great job'",
+          "unit": "percent correct per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": "The accuracy band of the block decides which message is shown."
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 60",
+          "unit": "min for all three tasks together",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The total duration of all three tasks combined was approximately 60 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The words 'red', 'green' and 'blue' printed in red or green on a black background.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The task starts with 20 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One of the words 'red', 'green' or 'blue' appears for 200 ms in red or green letters on a black background.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "On each trial, one of three color words was shown (‘red’, ‘green’, or ‘blue’), presented in either red or green font."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the left mouse button if the letters are red and the right button if they are green, ignoring what the word says.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            },
+            {
+              "source": "dataset_sidecar_stroop",
+              "where": "task-stroop_events.json, TaskDescription",
+              "quote": "Participants responded based on stimulus color while ignoring word meaning, with congruent, incongruent, and neutral trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next word follows a jittered interval of 600 to 1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Seven blocks of 60 trials, a third congruent, a third incongruent and a third neutral ('blue'), in random order within each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Trial blocks consisted of 1/3 congruent trials (e.g., the color word and font color require the same response), 1/3 incongruent trials (e.g., the color word and font color require different responses), and 1/3 neutral trials (e.g., the word ‘blue’ in red or green font)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block a message is shown: 'Please try to be more accurate' if accuracy was 75% or less, 'Please try to respond faster' if above 90%, and 'You're doing a great job' otherwise.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Word-color congruency: congruent (word names its own font color), incongruent (word names the other response color), neutral ('blue' in red or green); a third each, mixed within blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Trial blocks consisted of 1/3 congruent trials (e.g., the color word and font color require the same response), 1/3 incongruent trials (e.g., the color word and font color require different responses), and 1/3 neutral trials (e.g., the word ‘blue’ in red or green font)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Font color: red (left button), green (right button)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "On each trial, one of three color words was shown (‘red’, ‘green’, or ‘blue’), presented in either red or green font."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.2 Stroop task",
+              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Error-related negativity (ERN) on error trials and its correct-trial counterpart (CRN): mean amplitude 0-100 ms after the response at FCz, baseline -400 to -200 ms; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "ERN was quantified using a time-w­ indow mean amplitude as the average activity from 0 to 100 ms following participant response at single electrode site: 6 [FCz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error positivity (Pe) on error and correct trials: mean amplitude 200-400 ms after the response at Pz; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Pe was also quantified using a time-­window mean amplitude as the average activity from 200 to 400 ms at a single electrode site: 62 [Pz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked N2 at FCz (240-300 ms) on incongruent and congruent trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "N2 waveforms reflect activity from 240 to 300 ms (shaded) at electrode FCz."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked visual N1 at FCz on incongruent and congruent trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "The shaded region represents 90–130 ms for the flanker task, 90–120 ms for the Stroop task, 100–130 ms for the Go/no-g­ o task,"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response correctness (correct, error), which sorts the response-locked epochs, sets the block feedback and excludes participants with fewer than six usable error trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Participants were excluded if fewer than six error trials were retained for averaging from any task (see Riesel et al., 2013)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time, used only to drop epochs with a response faster than 100 ms or slower than 700 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Any epoch associated with a trial with a response time below 100 ms or above 700 ms was excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Neutral trials are recorded but left out of the analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, 10.4 Limitations",
+              "quote": "the present study excluded neutral Stroop trials from analysis because there was no analogous trial type in the flanker or Go/no-g­ o tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_stroop_color_word",
+        "hedvar_id": "hedvar_stroop_color_word__manual_button_press_stroop",
+        "note": "A manual Stroop (hedvar_stroop_color_word__manual_button_press_stroop) with only two print colors, each mapped to a mouse button, and a third color word ('blue') that names no response color as the neutral condition. Holbrook et al. (2025) point out that, unlike the classic form, the word is not mapped one to one onto the responses. No catalog variant restricts the response set to two of the named colors. The authors themselves call it distinct from the traditional Stroop (paper, Discussion, 10.1 Convergent validity): 'The present study's Stroop required participants to focus on two of three colors and did not employ color-­key mapping for each color, thereby deemphasizing word reading.'"
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "An electrophysiological index of error detection is the error-r­elated negativity (ERN),"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of error detection."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Divergent validity, 5",
+              "quote": "NoGo N2, flanker N2, and Stroop N450 are stimulus-­related ERPs that are functionally similar and represent indices of conflict detection or response inhibition"
+            }
+          ],
+          "reasoning": "The Stroop N450 and the N2 are described as indices of conflict detection."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, 10.1 Convergent validity",
+              "quote": "The present study's Stroop required participants to focus on two of three colors and did not employ color-­key mapping for each color, thereby deemphasizing word reading."
+            }
+          ],
+          "reasoning": "Kept from the catalog: the word is still read, since on incongruent trials it names the other response color. The authors say their design de-emphasizes word reading compared with the traditional Stroop, so its weight here may be smaller than in the standard form."
+        }
+      ],
+      "participants": {
+        "n": 182,
+        "description": "The same 182 analysed participants as the flanker task (205 recorded): undergraduates, 115 women, 65 men, 2 other, mean age 20 (SD 2, range 18-32)."
+      },
+      "recording": [
+        "EEG (128 scalp channels, EGI 129-channel HydroCel Geodesic Sensor Net, 500 Hz; 250 Hz for 15 participants)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the font and letter case, whether a fixation mark is shown between words, whether a trial waits for a late response or has a deadline, whether the color-to-button mapping was counterbalanced, how often each word appears in each color within a condition, any instruction on speed or accuracy apart from the block feedback, and breaks. The paper's examples define congruent and incongruent by whether word and font color call for the same response; with only red and green fonts, congruent trials are 'red' in red and 'green' in green, and incongruent ones 'red' in green and 'green' in red. The paper says the tasks were adapted from those of Riesel et al. (2013); Holbrook et al. (2025), a second paper on these data, says they were identical to those of Meyer et al. (2013) and is cited here for its comment on how this Stroop differs from the classic one. Dataset files that differ from the paper: the three events sidecars give one and the same list of trial_type levels (task-flanker_events.json, task-stroop_events.json and task-gonogo_events.json, lines 12-19: cor, err, con, inc, neu, go, ng, boundary), so each lists levels its task does not have; .nemar/metadata.json line 30 gives the MeSH keyword 'Event-Related Potentials, P300', while the paper scores ERN, Pe, N2 and N1 and no P300; participants.tsv (lines 2-183) lists 182 participants, the final analysed sample, while the paper says 205 were recorded and that all raw EEG data are posted; dataset_description.json lines 17-20 name two authors (Clayson, Larson) where the paper has seven. participants.tsv agrees with the paper on 115 women, 65 men and 2 other, ages 18-32, and the race and ethnicity counts; its site split (118 BYU, 64 USF) is not in this paper but matches Holbrook et al. (2025)."
+    },
+    {
+      "task_label": "Go/no-go task",
+      "experiment": "One of three tasks done by every participant in one study, in counterbalanced order (Latin square).",
+      "summary": "A green triangle flashes on a black screen; the participant clicks the right mouse button when it is upright (80% of trials) and does nothing when it is tilted by 10 degrees (20%). After each block a message based on accuracy on the tilted triangles asks for more accuracy or more speed, or says the participant is doing well.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3.3 Go/no-go task",
+            "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+          }
+        ],
+        "reasoning": "Each triangle calls for a response or for none under an instructed rule, and the answer depends only on the triangle in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "On each trial, a green triangle was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": "A single triangle is shown with nothing beside it and no irrelevant feature; the pull toward responding comes from the frequent go trials, which response_demand and target_stimulus_rate already say."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "No cue or warning signal before the stimulus is described; each trial is the stimulus followed by the inter-trial interval."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the stimulus on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": "No response is made to the tilted (no-go) triangles."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            }
+          ],
+          "reasoning": "The participant decides which of two classes the triangle belongs to, upright or tilted, and answers by clicking or not."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            }
+          ],
+          "reasoning": "The stimulus-response mapping is given in the instructions."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            }
+          ],
+          "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": "Go triangles, which call for the main response, are 80% of trials; by the vocabulary's note Go/No-Go is frequent with withhold_on_some."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task. The end-of-block messages are feedback on accuracy, not an outcome; they push toward accuracy or toward speed depending on the block's accuracy, so the instruction as a whole does not put one of them first."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 8.3 Experimental tasks",
+            "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+          }
+        ],
+        "reasoning": "The 20 practice trials before each task are not a phase in the sense of the vocabulary (nothing learned is later tested); they are listed in the procedure."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The stimuli are shown on a black background and their size is given in degrees of visual angle; nothing auditory is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "On each trial, a green triangle was presented."
+            }
+          ],
+          "reasoning": "The stimulus is a triangle."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant about a result, a partner or its purpose; the block feedback reports the participant's own accuracy."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "Responses are clicks of the mouse buttons; the definition of keys_or_buttons assigns the buttons of a mouse to the mouse. The screen is inferred from the black background and the viewing distance; the monitor is not described."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": "Each stimulus is shown for 200 ms and followed by a jittered 600-1000 ms interval, so the program sets the pace; the paper does not say whether a trial waits for a late response. No-go trials must move on without any response, which is possible only if the program, not the response, ends the trial. Trial types are mixed in random order within each of the seven blocks, which are all of the same kind."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "For the Go/no-g­ o task, feedback was based on accuracy calculated for NoGo trials only (i.e., errors of commission), consistent with the original study."
+            }
+          ],
+          "reasoning": "A message after each block depends on accuracy on the no-go trials of the block."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 9 Results",
+              "quote": "Final sample size was 182 participants (115 women, 65 men, 2 other) with an average age of 20 years (SD: 2, range: 18–32)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.1 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20; the range reaches 32, so at most a few participants were past the approximate upper bound of young_adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "80 go, 20 no-go",
+          "unit": "% of trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "no-go triangle tilted 10 from the upright go triangle",
+          "unit": "degrees",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": "Go and no-go stimuli are the same green triangle and differ only by the slight tilt."
+        },
+        {
+          "setting": "target_size",
+          "value": "3 x 3",
+          "unit": "degrees of visual angle at 65 cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "At a viewing distance of 65 cm, the triangle occupied 3° × 3° of the visual angle."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "420, in 7 blocks of 60, after 20 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "600-1000, jittered",
+          "unit": "ms (after the stimulus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": "The paper calls it an inter-trial interval following the 200-ms stimulus; whether it runs from stimulus offset or from the response is not stated."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "1",
+          "unit": "mouse button (right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            }
+          ],
+          "reasoning": "One button is clicked on go trials; no-go trials have no response."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "no-go accuracy at or below 75: 'Please try to be more accurate'; above 90: 'Please try to respond faster'; otherwise 'You're doing a great job'",
+          "unit": "percent correct per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "For the Go/no-g­ o task, feedback was based on accuracy calculated for NoGo trials only (i.e., errors of commission), consistent with the original study."
+            }
+          ],
+          "reasoning": "For this task the block feedback is computed on no-go trials only (errors of commission)."
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 60",
+          "unit": "min for all three tasks together",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The total duration of all three tasks combined was approximately 60 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A green triangle on a black background, upright (go) or tilted by 10 degrees (no-go).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The task starts with 20 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A green triangle appears for 200 ms on a black background, upright on 80% of trials and tilted by 10 degrees on 20%.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "On each trial, a green triangle was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the right mouse button if the triangle is upright and makes no response if it is tilted.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+            },
+            {
+              "source": "dataset_sidecar_gonogo",
+              "where": "task-gonogo_events.json, TaskDescription",
+              "quote": "Participants responded to go stimuli and withheld responses to no-go stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next triangle follows a jittered interval of 600 to 1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Seven blocks of 60 trials, go and no-go in random order within each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "The order of trials within each task was randomly determined within each block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block a message based on accuracy on no-go trials is shown: 'Please try to be more accurate' if it was 75% or less, 'Please try to respond faster' if above 90%, and 'You're doing a great job' otherwise.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Performance-­based feedback was presented at the end of each block to encourage fast and accurate behavior."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If performance accuracy was below or equal to 75%, the feedback “Please try to be more accurate” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "If accuracy was above 90%, the feedback “Please try to respond faster” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "Otherwise, if accuracy was above 75% and less than or equal to 90%, the feedback “You're doing a great job” was shown."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "For the Go/no-g­ o task, feedback was based on accuracy calculated for NoGo trials only (i.e., errors of commission), consistent with the original study."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: go (upright triangle, 80%), no-go (triangle tilted 10 degrees, 20%), mixed within blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3.3 Go/no-go task",
+              "quote": "Trial blocks consisted of 80% Go (i.e., upright triangles) and 20% NoGo (i.e., 10° titled triangles) trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Error-related negativity (ERN) on error trials and its correct-trial counterpart (CRN): mean amplitude 0-100 ms after the response at FCz, baseline -400 to -200 ms; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "ERN was quantified using a time-w­ indow mean amplitude as the average activity from 0 to 100 ms following participant response at single electrode site: 6 [FCz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error positivity (Pe) on error and correct trials: mean amplitude 200-400 ms after the response at Pz; also the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Pe was also quantified using a time-­window mean amplitude as the average activity from 200 to 400 ms at a single electrode site: 62 [Pz]."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked N2 at FCz (240-300 ms) on no-go and go trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 caption",
+              "quote": "N2 waveforms reflect activity from 240 to 300 ms (shaded) at electrode FCz."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked visual N1 at FCz on no-go and go trials, and their difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "A collapsed localizer approach was used to identify the temporal windows for scoring N1 and N2 (Luck & Gaspelin, 2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "The shaded region represents 90–130 ms for the flanker task, 90–120 ms for the Stroop task, 100–130 ms for the Go/no-g­ o task,"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response correctness (correct, error; errors are presumably clicks on no-go trials), which sorts the response-locked epochs, sets the block feedback and excludes participants with fewer than six usable error trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Response-­locked and stimulus-l­ocked epochs were separately averaged for each participant, task, and event type (correct, error; congruent, incongruent; go, nogo)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Participants were excluded if fewer than six error trials were retained for averaging from any task (see Riesel et al., 2013)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time, used only to drop epochs with a response faster than 100 ms or slower than 700 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.4 Electrophysiological data recording and reduction",
+              "quote": "Any epoch associated with a trial with a response time below 100 ms or above 700 ms was excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Commission errors (clicks on no-go trials), the basis of the block feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 8.3 Experimental tasks",
+              "quote": "For the Go/no-g­ o task, feedback was based on accuracy calculated for NoGo trials only (i.e., errors of commission), consistent with the original study."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "The standard 80:20 go/no-go with a shape (a triangle upright or slightly tilted) in place of letters; stimulus type is a manipulation the catalog lists, not a variant. The other differences from the catalog record (mouse button, trial types mixed within blocks, a message after each block) do not change the job."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Divergent validity, 5",
+              "quote": "NoGo N2, flanker N2, and Stroop N450 are stimulus-­related ERPs that are functionally similar and represent indices of conflict detection or response inhibition"
+            }
+          ],
+          "reasoning": "The NoGo N2 is described as an index of conflict detection or response inhibition."
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "An electrophysiological index of error detection is the error-r­elated negativity (ERN),"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of error detection."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Divergent validity, 5",
+              "quote": "NoGo N2, flanker N2, and Stroop N450 are stimulus-­related ERPs that are functionally similar and represent indices of conflict detection or response inhibition"
+            }
+          ],
+          "reasoning": "The NoGo N2 is described as an index of conflict detection or response inhibition."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 182,
+        "description": "The same 182 analysed participants as the flanker task (205 recorded): undergraduates, 115 women, 65 men, 2 other, mean age 20 (SD 2, range 18-32)."
+      },
+      "recording": [
+        "EEG (128 scalp channels, EGI 129-channel HydroCel Geodesic Sensor Net, 500 Hz; 250 Hz for 15 participants)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the direction of the tilt, whether a fixation mark is shown between triangles, the response window for go trials, whether misses on go trials count as errors in the ERN averages (only clicks give response-locked epochs, so the error ERN is presumably on no-go commissions), the hand used, any instruction on speed or accuracy apart from the block feedback, and breaks. The paper writes 'titled' for 'tilted' in the trial-type sentence. Stimulus-locked epochs are described for congruent and incongruent trials; for this task the go and no-go trials are meant. The paper says the tasks were adapted from those of Riesel et al. (2013); Holbrook et al. (2025), a second paper on these data, says they were identical to those of Meyer et al. (2013). Dataset files that differ from the paper: the three events sidecars give one and the same list of trial_type levels (task-flanker_events.json, task-stroop_events.json and task-gonogo_events.json, lines 12-19: cor, err, con, inc, neu, go, ng, boundary), so each lists levels its task does not have; .nemar/metadata.json line 30 gives the MeSH keyword 'Event-Related Potentials, P300', while the paper scores ERN, Pe, N2 and N1 and no P300; participants.tsv (lines 2-183) lists 182 participants, the final analysed sample, while the paper says 205 were recorded and that all raw EEG data are posted; dataset_description.json lines 17-20 name two authors (Clayson, Larson) where the paper has seven. participants.tsv agrees with the paper on 115 women, 65 men and 2 other, ages 18-32, and the race and ethnicity counts; its site split (118 BYU, 64 USF) is not in this paper but matches Holbrook et al. (2025)."
+    }
+  ]
+}

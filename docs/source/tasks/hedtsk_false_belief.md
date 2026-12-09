@@ -22,7 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
@@ -83,13 +83,13 @@ variant is `hedvar_<task>__<variant>`.
 * - Anticipatory Looking
 
     `hedvar_false_belief__anticipatory_looking`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-film-clips">film clips</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>
   - -
   - The answer is where the participant looks just before the character acts, recorded by an eye tracker, instead of a spoken answer.
 * - Animated Triangles (Heider-Simmel)
 
     `hedvar_false_belief__animated_triangles_heider_simmel`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-film-clips">film clips</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
   - -
   - The participant watches shapes move as if with intentions and describes what happened, scored for mental-state language; there is no false belief and no correct answer.
 * - Cartoon/Story Vignette Tasks
@@ -101,13 +101,13 @@ variant is `hedvar_<task>__<variant>`.
 * - Adult False Belief with Reaction Time
 
     `hedvar_false_belief__adult_false_belief_with_reaction_time`
-  - population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-film-clips">film clips</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+  - population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - -
   - Adults answer many short scenarios by speeded key press, so the answer is a choice among keys and response time is the measure.
 * - Competitive False Belief (Deception)
 
     `hedvar_false_belief__competitive_false_belief_deception`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; drive: <a href="vocabulary.html#motivator-drive-reward-goal">reward goal</a>; sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>; earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>; combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
+  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>; sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>; earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>; combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
   - [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
   - The participant plays against a real opponent and wins by planting a false belief, for example by pointing to the wrong hiding place, so the answer becomes a move in a game rather than a report.
 ```

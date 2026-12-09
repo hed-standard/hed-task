@@ -24,12 +24,12 @@ parts. A variant states only what it changes.
   - *How long is it held?* <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
   - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-retention-interval">retention interval</a>, <a href="vocabulary.html#setting-set-size">set size</a>
@@ -91,6 +91,11 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.
 ```
+
+## Studies compared with this task
+
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 7 differences (draft model)
+- [Vogel and Machizawa (2004)](../papers/vogel_2004_neural_activity_predicts.md), Lateralized visual change detection (cued hemifield): new variant; 3 differences (draft model)
 
 ## Cognitive processes
 

@@ -26,11 +26,11 @@ parts. A variant states only what it changes.
   - *What fills the interval?* <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
   - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -91,7 +91,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Counting Span
 
     `hedvar_operation_span__counting_span`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
   - -
   - The participant counts target shapes in each display and says the total, then recalls the totals in order, so the memoranda are the answers produced by the processing task rather than items presented separately.
 * - Shortened OSPAN

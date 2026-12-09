@@ -1,4 +1,4 @@
-### Experimental paradigms not in the Catalog (460)
+### Experimental paradigms not in the Catalog (456)
 
 | Atlas entry | Definition chars | Concepts |
 |---|---|---|
@@ -82,7 +82,6 @@
 | [Corpus analysis](https://www.cognitiveatlas.org/task/id/trm_5521752956bb2) | 51 | 1 |
 | [correlated bandits](https://www.cognitiveatlas.org/task/id/tsk_r8koF3we48jcA) | 502 | - |
 | [counterconditioning](https://www.cognitiveatlas.org/task/id/trm_50240427b4c1b) | 116 | 1 |
-| [Counting/Calculation](https://www.cognitiveatlas.org/task/id/trm_4c898b02722d2) | 94 | - |
 | [Couples Conflict Task](https://www.cognitiveatlas.org/task/id/tsk_zj7EaCdOZ1dae) | 618 | 1 |
 | [covert naming task](https://www.cognitiveatlas.org/task/id/trm_4f240d346320c) | 49 | - |
 | [criteria task](https://www.cognitiveatlas.org/task/id/trm_512e7621189ad) | 724 | - |
@@ -173,7 +172,6 @@
 | [Hungry Donkey Task](https://www.cognitiveatlas.org/task/id/trm_50b40bca8cf83) | 500 | 3 |
 | [ideational praxis task](https://www.cognitiveatlas.org/task/id/trm_5798d0fbe2bd1) | 592 | 2 |
 | [image monitoring](https://www.cognitiveatlas.org/task/id/trm_5667436296862) | 181 | - |
-| [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | 75 | 3 |
 | [imagined objects/scenes](https://www.cognitiveatlas.org/task/id/trm_4c89903149aeb) | 128 | 2 |
 | [immediate memory task](https://www.cognitiveatlas.org/task/id/trm_4fba857ad04ac) | 194 | 2 |
 | [incentive modulated antisaccade task](https://www.cognitiveatlas.org/task/id/trm_565a2e79b22f2) | 2526 | 2 |
@@ -219,10 +217,8 @@
 | [Maze](https://www.cognitiveatlas.org/task/id/tsk_uh2RnLbc0PU3v) | 610 | 1 |
 | [McGurk effect](https://www.cognitiveatlas.org/task/id/trm_51a637dfeffd5) | 152 | 2 |
 | [Measured Emotion Differentiation Test](https://www.cognitiveatlas.org/task/id/trm_56a2a74ab3ef6) | 1084 | - |
-| [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | 159 | 3 |
 | [Memory encoding task](https://www.cognitiveatlas.org/task/id/tsk_mFS3uwUMAhXxe) | 91 | - |
 | [memory span test](https://www.cognitiveatlas.org/task/id/trm_4da869e68b5c4) | 28 | - |
-| [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | 112 | - |
 | [mental imagery task](https://www.cognitiveatlas.org/task/id/trm_4f240edf92865) | 45 | - |
 | [Mental time travel task](https://www.cognitiveatlas.org/task/id/tsk_xxVr20Bf4zyme) | 164 | - |
 | [mentalizing task](https://www.cognitiveatlas.org/task/id/trm_4f241ab50513b) | 224 | - |

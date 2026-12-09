@@ -23,12 +23,12 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
@@ -89,13 +89,13 @@ variant is `hedvar_<task>__<variant>`.
 * - CANTAB PAL
 
     `hedvar_paired_associates_learning__cantab_pal`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
   - -
   - A named touchscreen instrument of the object-location form with the number of patterns rising across stages.
 * - Cross-Modal Paired Associates
 
     `hedvar_paired_associates_learning__cross_modal_paired_associates`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The two members of a pair arrive through different senses or formats, such as a sound with a picture.
 * - Multi-Trial Learning Curves
@@ -119,6 +119,12 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
 ```
+
+## Studies compared with this task
+
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 7 differences (draft model)
+- [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr): new variant; 11 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Structure learning with path memory tests (dataset label struct): new variant; 10 differences (draft model)
 
 ## Cognitive processes
 

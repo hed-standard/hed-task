@@ -1,0 +1,2230 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Pereira, M., Faivre, N., Iturrate, I., Wirthlin, M., Serafini, L., Martin, S., Desvachez, A., Blanke, O., Van De Ville, D., & Millán, J. d. R. (2020). Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging. Proceedings of the National Academy of Sciences, 117(15), 8382-8390.",
+    "doi": "10.1073/pnas.1918335117",
+    "pmid": "",
+    "url": "https://doi.org/10.1073/pnas.1918335117",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on002158",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002158"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds002158",
+        "url": "https://openneuro.org/datasets/ds002158"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "SI Appendix of the paper (PNAS supporting information): the methods of the two follow-up behavioral experiments and further analyses. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on002158 (OpenNeuro ds002158): abstract, EEG and fMRI preprocessing.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-main_events.json of dataset on002158: dots_difference, stim_side, choice_accuracy, confidence, response_time2.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on002158: age and sex of 20 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "main experiment (EEG-fMRI)",
+      "description": "Outside the scanner, 96 trials of the active condition without confidence ratings tune the dot difference to the participant. In the scanner, six runs of four blocks of 12 trials; each run starts with an active block, and each observation block replays the preceding active block in shuffled order.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental paradigm",
+          "quote": "The perceptual difficulty was pretuned to individual perceptual abilities by performing 96 trials of the active condition without confidence ratings prior to entering the scanner."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental paradigm",
+          "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental paradigm",
+          "quote": "Each run started with an active block, and first-order responses in that block were shuffled and replayed in the following observation block."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental paradigm",
+          "quote": "The experiment comprised six experimental runs, totaling 144 trials per condition."
+        }
+      ],
+      "reasoning": "Active and observation blocks alternate in a fixed order, active first, because each observation block replays the one before it.",
+      "parts": [
+        {
+          "what": "pre-scanner tuning: 96 active trials without confidence ratings",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Sets the starting dot difference; no catalog task fits a practice block of this kind."
+        },
+        {
+          "what": "active blocks",
+          "task_label": "Active condition: numerosity judgment followed by a confidence rating (dataset task label main)",
+          "catalog_task": "",
+          "note": "Blocks 1 and 3 of each of 6 runs; 12 trials each, 144 in all."
+        },
+        {
+          "what": "observation blocks",
+          "task_label": "Observation condition: confidence rating for an observed decision (dataset task label main)",
+          "catalog_task": "",
+          "note": "Blocks 2 and 4 of each run, each replaying the active block before it."
+        }
+      ]
+    },
+    {
+      "label": "follow-up experiment 1 (behavioral)",
+      "description": "Twelve participants did one speeded session (responses under 500 ms) and one accuracy session (1500 ms), each with the active, observation and simultaneous conditions; simultaneous trials were randomly mixed with observation trials.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Results, follow-up experiments",
+          "quote": "we ran a first follow-up behavioral experiment comprising one session with speeded responses (under 500 ms) as in the main experiment and one session during which participants (n = 12) were given more time to provide their first-order response (1,500 ms; accuracy session)."
+        },
+        {
+          "source": "paper",
+          "where": "Results, follow-up experiments",
+          "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+        },
+        {
+          "source": "paper",
+          "where": "Results, follow-up experiments",
+          "quote": "Moreover, this condition was randomly interleaved with the observation condition so that participants did not know whether they should only observe and not respond until they saw the hand (SI Appendix)."
+        }
+      ],
+      "reasoning": "The order of the sessions and of the active blocks is given in the supplement, which was not read.",
+      "parts": [
+        {
+          "what": "active condition",
+          "task_label": "Active condition: numerosity judgment followed by a confidence rating (dataset task label main)",
+          "catalog_task": "",
+          "note": "Both sessions; 1500-ms deadline in the accuracy session."
+        },
+        {
+          "what": "observation condition",
+          "task_label": "Observation condition: confidence rating for an observed decision (dataset task label main)",
+          "catalog_task": "",
+          "note": "Both sessions; mixed with simultaneous trials."
+        },
+        {
+          "what": "simultaneous condition",
+          "task_label": "Simultaneous choice and confidence condition (follow-up experiment 1)",
+          "catalog_task": "",
+          "note": "Both sessions."
+        }
+      ]
+    },
+    {
+      "label": "follow-up experiment 2 (behavioral)",
+      "description": "Fourteen participants did the active and observation conditions with a visual cue added on 25% of trials, which they were to detect, as a check that attention was equal in the two conditions.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Results, follow-up experiments",
+          "quote": "For this, we added a visual cue in 25% of the trials in both active and observation condition (SI Appendix)."
+        },
+        {
+          "source": "paper",
+          "where": "Results, follow-up experiments",
+          "quote": "Again, participants (n = 14) had higher metacognitive performance in the active condition"
+        },
+        {
+          "source": "paper",
+          "where": "Discussion",
+          "quote": "as they performed similarly to detect a visual cue in a dual-task control experiment (SI Appendix)."
+        }
+      ],
+      "reasoning": "The cue, its detection response and the block order are described in the supplement, which was not read; the cue detection is a second game combined with both conditions here and is not modeled.",
+      "parts": [
+        {
+          "what": "active condition with cue detection",
+          "task_label": "Active condition: numerosity judgment followed by a confidence rating (dataset task label main)",
+          "catalog_task": "",
+          "note": "A visual cue on 25% of trials."
+        },
+        {
+          "what": "observation condition with cue detection",
+          "task_label": "Observation condition: confidence rating for an observed decision (dataset task label main)",
+          "catalog_task": "",
+          "note": "A visual cue on 25% of trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Active condition: numerosity judgment followed by a confidence rating (dataset task label main)",
+      "experiment": "Main experiment, simultaneous EEG-fMRI: the active blocks of each run, alternating with observation blocks.",
+      "summary": "Two boxes of dots flash for 60 ms on either side of a fixation cross and the participant presses a left or right button within 500 ms to say which box held more dots; a loud alarm sounds if the press is too slow. A mask of dots replaces the boxes, and 2 s after the flash a scale appears on which the participant stops a moving cursor, with a button, at how sure they are that their choice was right.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental paradigm",
+            "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction (first page)",
+            "quote": "In the active condition, 20 participants were presented with two arrays of dots for 60 ms and were asked to indicate which of the two arrays contained more dots by pressing a button with the left or right hand (numerosity first-order task)."
+          }
+        ],
+        "reasoning": "Each display is answered by applying an instructed rule (press on the side with more dots), and the answer can be checked against the display, so the first-order job is Respond under a rule. The confidence rating that follows has no correct answer and is modeled as a second game, Report on yourself, under combined_with."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After the first-order response (button press or visual hand onset), a mask composed of two boxes filled with 100 dots each appeared in order to interrupt perceptual processing and ensure that the two conditions were similar in terms of visual input."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            }
+          ],
+          "reasoning": "The mask appears only after the first-order response, so it cannot degrade the target for the choice this rule is about; it cuts off processing after the choice, which bears on the confidence rating. Nothing competes with the correct response. The difficulty comes from the 60-ms flash and the small difference in dot number, recorded as settings."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": "Only a fixation cross precedes the dot arrays; it says nothing about the coming display."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": "The two boxes are compared with each other on the screen; nothing held in memory is needed."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": "A choice is required on every active trial."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": "The participant says which of two sides holds more dots, which classifies each display as left-more or right-more. compare is for a match against a reference or an earlier item, and count would need the number of dots to be reported."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The perceptual difficulty (defined as the difference in the number of dots between the two boxes) was decreased by one after one incorrect response and increased by one after two consecutive correct responses."
+            }
+          ],
+          "reasoning": "The rule never changes; only the difference in dot number changes with the staircase, which is a difficulty setting, not a rule change."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": "Every display calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis",
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "The instruction sets a 500-ms deadline, which puts speed first. A loud alarm is played after any response slower than 500 ms in order to discourage slow responses, so an unpleasant outcome depends on the response. The payment of 20 Swiss francs per hour is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "loss",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "The only outcome is the alarm; nothing can be gained."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "As the task is presented, the alarm follows a response that is too slow."
+        },
+        "what": {
+          "value": [
+            "aversive"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "A loud alarm sound is an unpleasant stimulus, the example the definition of aversive gives."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral analysis",
+              "quote": "Trials with RT smaller than 200 ms or higher than 500 ms (due to the loud sound) were also excluded from further analysis (13.1%)."
+            }
+          ],
+          "reasoning": "The alarm is actually played."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental paradigm",
+            "quote": "The perceptual difficulty was pretuned to individual perceptual abilities by performing 96 trials of the active condition without confidence ratings prior to entering the scanner."
+          }
+        ],
+        "reasoning": "The 96 pre-scanner trials without confidence ratings are a separate practice and calibration part, placed under sessions; the scanned task has no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "The dots are seen; the alarm for slow responses is heard."
+        },
+        "stimulus_type": {
+          "value": [
+            "random_dots",
+            "tones"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "The material is two fields of scattered dots, which random_dots covers though they do not move. The alarm is a signal sound with no meaning of its own, which tones covers; its form is not described. The confidence scale is the response display and is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental model and subject details",
+              "quote": "They were naive to the purpose of the study and gave informed consent."
+            }
+          ],
+          "reasoning": "Nothing about the active condition is misrepresented; not telling participants the purpose of the study is not deception."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction (first page)",
+              "quote": "In the active condition, 20 participants were presented with two arrays of dots for 60 ms and were asked to indicate which of the two arrays contained more dots by pressing a button with the left or right hand (numerosity first-order task)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "A participant lying in the fMRI bore equipped with an EEG cap performs (active condition in red) or observes (observation condition in blue) the first-order task and subsequently reports confidence in the committed or observed decision using a visual analog scale."
+            }
+          ],
+          "reasoning": "Responses are button presses. The display is not described; a screen seen from inside the scanner is inferred from the visual stimuli and the scanner setting. How the alarm was played is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "During the active condition, the task difficulty was adjusted by an automatic one-up/two-down staircase procedure to make the first-order performance rate converge to 71%."
+            }
+          ],
+          "reasoning": "The confidence scale comes at a fixed 2 s after the dots and stays 6.5 s, so the program sets the pace; active and observation trials come in separate blocks of 12; the dot difference follows a staircase."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            }
+          ],
+          "reasoning": "The participant is never told whether a choice was right, which the confidence measure depends on. The alarm for slow responses is recorded as an aversive outcome under motivators."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental model and subject details",
+              "quote": "Twenty-five healthy volunteers (12 females, mean age = 24.6 ± 1.43 y) from the student population at the École Polytechnique Fédérale de Lausanne took part in this study in exchange for monetary compensation (20 Swiss francs per hour)."
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv",
+              "quote": "sub-12\t31\tM"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv",
+              "quote": "sub-24\t32\tM"
+            }
+          ],
+          "reasoning": "The paper gives a student sample with a mean age of 24.6 and no range. The dataset participants file, which says what the paper does not, lists ages 20 to 32: two analyzed participants are 31 and 32, so adults is listed beside young_adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "60",
+          "unit": "ms (dot arrays)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "500 (1500 in the accuracy session of follow-up experiment 1)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "we ran a first follow-up behavioral experiment comprising one session with speeded responses (under 500 ms) as in the main experiment and one session during which participants (n = 12) were given more time to provide their first-order response (1,500 ms; accuracy session)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "100",
+          "unit": "dots in the two boxes together",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "difference in dot number between the boxes, set by a 1-up/2-down staircase; 13.1 +- 1.7 on average",
+          "unit": "dots",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The perceptual difficulty (defined as the difference in the number of dots between the two boxes) was decreased by one after one incorrect response and increased by one after two consecutive correct responses."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "the amount of first-order perceptual evidence (difference of 13.1 ± 1.7 dots between the two arrays)"
+            }
+          ],
+          "reasoning": "The difference in dot number is the strength of the evidence, the quantity the staircase moves."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "71",
+          "unit": "% correct (staircase target)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "During the active condition, the task difficulty was adjusted by an automatic one-up/two-down staircase procedure to make the first-order performance rate converge to 71%."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "boxes (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "8",
+          "unit": "deg (fixation center to each box center)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500-1500 (uniform random)",
+          "unit": "ms (fixation before the dots)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "2",
+          "unit": "s (dot onset to confidence scale onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "6.5",
+          "unit": "s (confidence scale)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_speed",
+          "value": "3",
+          "unit": "deg/s (cursor on the confidence scale)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "144 active trials: 6 runs of 2 active blocks of 12, alternating with observation blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The experiment comprised six experimental runs, totaling 144 trials per condition."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two square boxes on either side of fixation holding 100 white dots in all, unequally split, on a black background; a mask of two boxes of 100 dots each; a horizontal confidence scale from 0 (sure error) through 0.5 (unsure) to 1 (sure correct) with a moving cursor.",
+      "combined_with": [
+        {
+          "game_type": "report_on_self",
+          "task": "",
+          "how": "inserted",
+          "note": "In every trial, after the choice, the participant reports confidence that the choice was right on a visual analog scale, stopping a moving cursor with the left button. The rating has no correct answer; the paper calls it the second-order task. A mask of dots appears at the first-order response to interrupt further perceptual processing, which bears on the rating rather than on the choice."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation cross is shown for 500 to 1500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two boxes holding 100 dots in all, split unequally, flash for 60 ms on either side of the cross.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Within 500 ms the participant presses a left or right button to say which box held more dots; a loud alarm sounds if the press is slower.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the active condition, participants were asked to indicate which box contained most dots by pressing a key in less than 500 ms (first-order task)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses slower than 500 ms were discouraged by playing a loud alarm sound."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction (first page)",
+              "quote": "In the active condition, 20 participants were presented with two arrays of dots for 60 ms and were asked to indicate which of the two arrays contained more dots by pressing a button with the left or right hand (numerosity first-order task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the button press a mask of two boxes full of dots appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After the first-order response (button press or visual hand onset), a mask composed of two boxes filled with 100 dots each appeared in order to interrupt perceptual processing and ensure that the two conditions were similar in terms of visual input."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two seconds after the dots appeared, a confidence scale replaces the mask for 6.5 s; a cursor moves back and forth along it, and the participant presses the left button when it is at their confidence that the choice was right.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The initial position and direction of the cursor was randomized and always passed through each position of the scale at least twice so that participants had one more chance were they to miss the first pass of the cursor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each response the difference in dot number is adjusted by a 1-up/2-down staircase.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "During the active condition, the task difficulty was adjusted by an automatic one-up/two-down staircase procedure to make the first-order performance rate converge to 71%."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The perceptual difficulty (defined as the difference in the number of dots between the two boxes) was decreased by one after one incorrect response and increased by one after two consecutive correct responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Perceptual evidence: the difference in dot number between the boxes, varied by the staircase and used as a covariate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The perceptual difficulty (defined as the difference in the number of dots between the two boxes) was decreased by one after one incorrect response and increased by one after two consecutive correct responses."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Common and distinct BOLD correlates",
+              "quote": "We then used the resulting single-trial predictions as a parametric regressor to model the BOLD signal, along with first-order RT and perceptual evidence as covariates of no interest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correct side: left box more, right box more",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-main_events.json",
+              "quote": "\"stim_side\""
+            }
+          ],
+          "reasoning": "The side with more dots must vary for the judgment to be a two-way choice; the paper does not say how it was chosen, and the dataset sidecar has a column for it."
+        },
+        {
+          "text": "Condition: active (this task) versus observation, in alternating blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response deadline: 500 ms (speeded) versus 1500 ms (accuracy session, follow-up experiment 1 only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "we ran a first follow-up behavioral experiment comprising one session with speeded responses (under 500 ms) as in the main experiment and one session during which participants (n = 12) were given more time to provide their first-order response (1,500 ms; accuracy session)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Choice accuracy and response time",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral analysis",
+              "quote": "RT were defined as the time elapsed between stimulus onset and response button press (active condition) or onset of the visual hand (observation condition)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Confidence rating, 0 to 1",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Confidence was measured on a continuous scale quantifying the probability of being correct or incorrect"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Metacognitive performance: the slope of a mixed-effects logistic regression of accuracy on confidence, and the area under the type II ROC",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral analysis",
+              "quote": "Metacognitive performance was modeled using mixed-effects logistic regression between first-order accuracy and confidence, with random intercept for participants and random slope for confidence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response-locked EEG amplitude as a function of confidence, including an error-related negativity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "We first modeled the EEG amplitude time-locked to the first-order response as a function of confidence using mixed-effects linear regression, with first-order RT and perceptual evidence as covariates of no interest (Materials and Methods)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "Another correlate of confidence was found 88 ms postresponse over frontoparietal electrodes, akin to an error-related negativity (ERN; Fig. 3 A, bottom left and refs. 21 and 22)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Confidence decoded from EEG components over time after the response",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "Confidence predictions at each time point were derived from a linear regressor taking the EEG-independent components activation profiles as low-dimensional variables"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD activity parametrically modulated by EEG-decoded confidence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Common and distinct BOLD correlates",
+              "quote": "We then used the resulting single-trial predictions as a parametric regressor to model the BOLD signal, along with first-order RT and perceptual evidence as covariates of no interest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Parameters of a bounded evidence-accumulation model fitted to accuracy and response time",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral modeling",
+              "quote": "We first fitted five parameters (i.e., drift, bound, nondecision time, nondecision time variability, and starting point variability; see Materials and Methods) to first-order choice accuracy and RT recorded for each participant during the active condition (SI Appendix, Fig. S2)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_random_dot_kinematogram",
+        "hedvar_id": "",
+        "note": "No catalog task judges which of two arrays holds more dots, and none adds a confidence rating to a perceptual choice. The nearest is the Random Dot Kinematogram Task: a speeded two-choice perceptual decision about a dot field, analyzed with an evidence-accumulation model. Its inclusion test needs moving dots with a coherence level, which this static numerosity display does not have, so the relation is new_task. The Visual Masking Task was also considered; there the mask is placed to reduce the visibility of the target, while here it follows the response."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging"
+            }
+          ],
+          "reasoning": "The title names speeded perceptual judgments."
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "This crucial aspect of decision making relies on the capacity to monitor and report one's own mental states, which is commonly referred to as metacognitive monitoring (1–3)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "One promising venue to unravel the neural and cognitive mechanisms of metacognitive monitoring involves investigating how, and to what extent, humans become aware of their own errors (4)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "Another correlate of confidence was found 88 ms postresponse over frontoparietal electrodes, akin to an error-related negativity (ERN; Fig. 3 A, bottom left and refs. 21 and 22)."
+            }
+          ],
+          "reasoning": "The authors relate low confidence to the awareness of one's own errors and report an error-related negativity."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Random Dot Kinematogram Task."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Random Dot Kinematogram Task."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "Twenty-five healthy right-handed volunteers from a university student population (12 females, mean age 24.6 +- 1.43 years) took part; five were excluded (three for technical problems during recording, two who could not respond fast enough), leaving 20 in the analysis. The dataset participants file lists the 20 analyzed participants: 9 female, 11 male, ages 20 to 32."
+      },
+      "recording": [
+        "EEG (63 channels, 5000 Hz) recorded simultaneously with fMRI",
+        "fMRI (3T, multiband echo-planar imaging, TR 1.28 s)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers describe only the choice of the box with more dots. The confidence rating is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is given by stopping a moving cursor on a scale 2 s after the flash.",
+      "notes": "Not stated in the paper: the display device and its distance, how the alarm was played, which hand pressed which button for the first-order choice (the introduction says the left or right hand; the confidence press is with the left hand), the exact wording of the instructions, and the inter-trial interval after the scale. The SI appendix, not read, holds the follow-up experiments and further analyses. The confidence rating is modeled as a second game (Report on yourself, inserted) because it is a separate response, at a fixed later time, with no correct answer; the paper itself calls it the second-order task. Follow-up experiment 2 (n = 14) added a visual cue on 25% of active and observation trials, to be detected as a check on attention; its procedure is in the SI appendix and is recorded only under sessions. Dataset files against the paper: (1) participants.tsv lines 2-21 list 20 participants, 9 female and 11 male, aged 20-32 (mean 24.9); the paper gives 25 volunteers, 12 female, mean age 24.6 +- 1.43, before 5 exclusions. The counts differ because the file holds only the 20 analyzed, and an SD of 1.43 is too small for ages 20-32, so the +- is presumably a confidence interval (a guess). (2) task-main_events.json line 22 gives the unit of confidence as '%' while saying 0 is sure error and 1 is sure correct; the paper's scale runs from 0 to 1. (3) README.md line 21 describes the fMRI model as stick functions at stimulus onset modulated by confidence ratings, response time and numerosity difference, with collinearity 0.26 and 0.25; the paper's main model is modulated by EEG-decoded confidence at two latencies, response time and numerosity difference, with collinearity 0.31 and 0.27. The README describes the standard analysis the paper puts in its supplement. (4) README.md line 18 cites reference (66) for dipole fitting; the paper cites it as 69. The sidecar has no column for the condition (active or observation)."
+    },
+    {
+      "task_label": "Observation condition: confidence rating for an observed decision (dataset task label main)",
+      "experiment": "Main experiment, simultaneous EEG-fMRI: the observation blocks of each run, each replaying the preceding active block in shuffled order.",
+      "summary": "The same dot boxes flash for 60 ms, but the participant does not respond: the picture of a hand appears over one box, said to be the choice of a computer. A mask follows, and 2 s after the flash the participant stops a moving cursor on a scale at how sure they are that the hand's choice was right.",
+      "game_type": {
+        "value": "report_on_self",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction (first page)",
+            "quote": "The observation condition followed the exact same procedure, except that confidence was conditional to a decision performed automatically: Participants saw the image of a hand over the right or left array of dots with identical yet shuffled timings and choice accuracy"
+          },
+          {
+            "source": "paper",
+            "where": "Introduction (first page)",
+            "quote": "They were then asked to report their confidence in the observed decision."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental paradigm",
+            "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+          }
+        ],
+        "reasoning": "The only response asked for is the confidence rating, a report of the participant's own sense of certainty, and no rating can be checked against a correct one. Watching the dots and the hand is the material the report is about, not a job of its own: no choice is made, and a button press during the display is an error. Experience passively with a rating afterwards was considered; it was not chosen because the rating is the point of the task, the same second-order report as in the active condition, and the paper treats it so. The authors assume a covert decision behind the rating; it is not a response and is recorded under processes."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is said to be won or lost in the observation condition; there is no response that the alarm could follow."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the repeated trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the observation condition, participants were instructed to observe the image of a hand (6° by 6°) performing the first-order task by appearing on the side of the screen corresponding to one of the two boxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "random_dots",
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the observation condition, participants were instructed to observe the image of a hand (6° by 6°) performing the first-order task by appearing on the side of the screen corresponding to one of the two boxes."
+            }
+          ],
+          "reasoning": "The dot fields, and the picture of a hand that marks the observed choice."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "They were told that the hand was controlled by a computer performing at about the same level as them to discriminate the box containing most dots."
+            }
+          ],
+          "reasoning": "The choices are presented as a computer's, not a person's, and the participant's job is about the dots, not about the agent; the hand is a marker of the choice."
+        },
+        "deception": {
+          "value": [
+            "partner"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "They were told that the hand was controlled by a computer performing at about the same level as them to discriminate the box containing most dots."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses in the observed condition corresponded to those in the active condition in a shuffled order, so that accuracy and RT were kept constant across conditions (discussed below)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each run started with an active block, and first-order responses in that block were shuffled and replayed in the following observation block."
+            }
+          ],
+          "reasoning": "The participant is told that a computer judges the displays at about their own level. In fact the hand replays the participant's own choices and response times from the preceding active block, so the other party is not what the participant is told. The paper does not say whether participants were told afterwards."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "A participant lying in the fMRI bore equipped with an EEG cap performs (active condition in red) or observes (observation condition in blue) the first-order task and subsequently reports confidence in the committed or observed decision using a visual analog scale."
+            }
+          ],
+          "reasoning": "The rating is given with a button; the screen is inferred as in the active condition."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            }
+          ],
+          "reasoning": "The scale comes at a fixed time and observation trials come in their own blocks. The displays follow the staircase of the active block but do not adapt to anything done in this condition."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is not told whether the observed choice was right."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental model and subject details",
+              "quote": "Twenty-five healthy volunteers (12 females, mean age = 24.6 ± 1.43 y) from the student population at the École Polytechnique Fédérale de Lausanne took part in this study in exchange for monetary compensation (20 Swiss francs per hour)."
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv",
+              "quote": "sub-12\t31\tM"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv",
+              "quote": "sub-24\t32\tM"
+            }
+          ],
+          "reasoning": "The paper gives a student sample with a mean age of 24.6 and no range. The dataset participants file, which says what the paper does not, lists ages 20 to 32: two analyzed participants are 31 and 32, so adults is listed beside young_adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "60",
+          "unit": "ms (dot arrays)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "the response times of the preceding active block, shuffled (mean 385 ms)",
+          "unit": "ms (dot onset to hand onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses in the observed condition corresponded to those in the active condition in a shuffled order, so that accuracy and RT were kept constant across conditions (discussed below)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Importantly, the relation between RT, choice, and perceptual evidence was kept, as we shuffled trial order only."
+            }
+          ],
+          "reasoning": "The hand appears at the time the participant had responded to the same display in the active block."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "the dot differences of the preceding active block, replayed with their displays",
+          "unit": "dots",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Importantly, the relation between RT, choice, and perceptual evidence was kept, as we shuffled trial order only."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "the amount of first-order perceptual evidence (difference of 13.1 ± 1.7 dots between the two arrays)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "100",
+          "unit": "dots in the two boxes together",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In total, the two boxes contained 100 dots (diameter 0.4°) distributed unequally among them."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "2",
+          "unit": "s (dot onset to confidence scale onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "6.5",
+          "unit": "s (confidence scale)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_speed",
+          "value": "3",
+          "unit": "deg/s (cursor on the confidence scale)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500-1500 (uniform random)",
+          "unit": "ms (fixation before the dots)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "144 observation trials: 6 runs of 2 observation blocks of 12",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The experiment comprised six experimental runs, totaling 144 trials per condition."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The dot boxes and mask of the active condition, a picture of a hand (6 by 6 deg) appearing over the left or right box, and the confidence scale with its moving cursor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation cross is shown for 500 to 1500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each trial started with the display of a 4° by 4° fixation cross presented for 500 to 1,500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two boxes holding 100 dots in all flash for 60 ms; the displays are those of the preceding active block, in shuffled order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Then two square boxes (size 4° by 4°) situated on each side of the fixation cross (center-to-center eccentricity of 8°) were flashed for 60 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each run started with an active block, and first-order responses in that block were shuffled and replayed in the following observation block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Importantly, the relation between RT, choice, and perceptual evidence was kept, as we shuffled trial order only."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The picture of a hand appears over the box the participant chose for that display in the active block, at the time they had responded; the participant only watches and does not press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "In the observation condition, participants were instructed to observe the image of a hand (6° by 6°) performing the first-order task by appearing on the side of the screen corresponding to one of the two boxes."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses in the observed condition corresponded to those in the active condition in a shuffled order, so that accuracy and RT were kept constant across conditions (discussed below)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral analysis",
+              "quote": "Finally, trials from the observation condition during which the participant mistakenly pressed the response button were also excluded (12.6%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A mask of two boxes full of dots replaces the display when the hand appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After the first-order response (button press or visual hand onset), a mask composed of two boxes filled with 100 dots each appeared in order to interrupt perceptual processing and ensure that the two conditions were similar in terms of visual input."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two seconds after the dots appeared, the confidence scale is shown for 6.5 s and the participant presses the left button when the moving cursor is at their confidence that the hand's choice was right.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "A cursor moved back and forth along the scale at slow speed (3°/s), and participants had to press the left button at any moment when the cursor was at their chosen confidence level."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Accuracy of the observed choice: correct, error (about 71% correct, replayed from the active block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Responses in the observed condition corresponded to those in the active condition in a shuffled order, so that accuracy and RT were kept constant across conditions (discussed below)."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "first-order accuracy (71.2% ± 1.0%, 95% CI, according to a one-up/two-down adaptive procedure) were identical in the two conditions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Perceptual evidence: the replayed difference in dot number",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Importantly, the relation between RT, choice, and perceptual evidence was kept, as we shuffled trial order only."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: observation (this task) versus active, in alternating blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "Each experimental run was divided into four blocks of 12 trials, alternating between active and observation blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Confidence rating, 0 to 1",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental paradigm",
+              "quote": "The scale was shown for 6.5 s, with marks at 0 (certainty that the first-order response was erroneous), 0.5 (unsure about the first-order response), and 1.0 (certainty that the first-order response was correct)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Metacognitive performance for observed choices, compared with the active condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral analysis",
+              "quote": "Metacognitive performance was modeled using mixed-effects logistic regression between first-order accuracy and confidence, with random intercept for participants and random slope for confidence."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Healthy volunteers reported their confidence in the accuracy of decisions they made or decisions they observed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG locked to the hand onset as a function of confidence, and confidence decoded from EEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "We first modeled the EEG amplitude time-locked to the first-order response as a function of confidence using mixed-effects linear regression, with first-order RT and perceptual evidence as covariates of no interest (Materials and Methods)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, EEG correlates of confidence",
+              "quote": "Confidence predictions at each time point were derived from a linear regressor taking the EEG-independent components activation profiles as low-dimensional variables"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD activity parametrically modulated by EEG-decoded confidence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Common and distinct BOLD correlates",
+              "quote": "We then used the resulting single-trial predictions as a parametric regressor to model the BOLD signal, along with first-order RT and perceptual evidence as covariates of no interest."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_heartbeat_detection",
+        "hedvar_id": "",
+        "note": "No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Heartbeat Detection Task, named here only so that the differences are computed; the two share the game type and nothing of the procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Healthy volunteers reported their confidence in the accuracy of decisions they made or decisions they observed."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "This crucial aspect of decision making relies on the capacity to monitor and report one's own mental states, which is commonly referred to as metacognitive monitoring (1–3)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "In contrast, in the observation condition, confidence is still based on a (covert) decisional process but is conditioned on the observed decisions (thus requiring an additional step whereby the covert and observed decisions are compared)."
+            }
+          ],
+          "reasoning": "The authors hold that confidence in the observed choice rests on a covert decision of the participant's own."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The rating depends on seeing the dot arrays."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "Twenty-five healthy right-handed volunteers from a university student population (12 females, mean age 24.6 +- 1.43 years) took part; five were excluded (three for technical problems during recording, two who could not respond fast enough), leaving 20 in the analysis. The dataset participants file lists the 20 analyzed participants: 9 female, 11 male, ages 20 to 32."
+      },
+      "recording": [
+        "EEG (63 channels, 5000 Hz) recorded simultaneously with fMRI",
+        "fMRI (3T, multiband echo-planar imaging, TR 1.28 s)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The only game is Report on yourself, which has no rule answers, so the model does not say that the participant does not choose but watches the same dot boxes with the picture of a hand over one of them, said to be the choice of a computer, and rates how sure the hand's choice was right; that is only in the procedure and the settings. In fact the hand shows the participant's own earlier choices, which the model records only in the facet deception (partner).",
+      "notes": "Not stated in the paper: whether participants were told afterwards that the hand replayed their own choices, and what they were told to do with their hands during observation (pressing was an error, excluded on 12.6% of trials). Choices and response times of the hand are the participant's own from the preceding active block, with the same displays, in shuffled order. Dataset files against the paper: (1) participants.tsv lines 2-21 list 20 participants, 9 female and 11 male, aged 20-32 (mean 24.9); the paper gives 25 volunteers, 12 female, mean age 24.6 +- 1.43, before 5 exclusions. The counts differ because the file holds only the 20 analyzed, and an SD of 1.43 is too small for ages 20-32, so the +- is presumably a confidence interval (a guess). (2) task-main_events.json line 22 gives the unit of confidence as '%' while saying 0 is sure error and 1 is sure correct; the paper's scale runs from 0 to 1. (3) README.md line 21 describes the fMRI model as stick functions at stimulus onset modulated by confidence ratings, response time and numerosity difference, with collinearity 0.26 and 0.25; the paper's main model is modulated by EEG-decoded confidence at two latencies, response time and numerosity difference, with collinearity 0.31 and 0.27. The README describes the standard analysis the paper puts in its supplement. (4) README.md line 18 cites reference (66) for dipole fitting; the paper cites it as 69. The sidecar has no column for the condition (active or observation)."
+    },
+    {
+      "task_label": "Simultaneous choice and confidence condition (follow-up experiment 1)",
+      "experiment": "Follow-up behavioral experiment 1 (n = 12), in a speeded session and an accuracy session, beside the active and observation conditions; trials of this condition were randomly interleaved with observation trials.",
+      "summary": "The dot boxes flash as in the main task, but no choice is made at once: when a scale appears the participant gives, with one response on it, both which box held more dots and how sure they are. Because these trials are mixed with observation trials, on which a hand shows the choice, the participant cannot commit to a choice until the scale appears, since only then is it clear that no hand will show it.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results, follow-up experiments",
+            "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+          },
+          {
+            "source": "paper",
+            "where": "Results, follow-up experiments",
+            "quote": "This allowed us to have an active condition (i.e., with a firstorder response), but without requiring a commitment to a decision until the onset of the simultaneous response/confidence scale."
+          }
+        ],
+        "reasoning": "The paper calls this an active condition with a first-order response: the side chosen can be checked against the display, so it is Respond under a rule. Confidence is given in the same response, not as a second game; see not_in_vocabulary for combined_with."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Assumed as in the main task, where the mask comes only after the first-order response and so does not degrade the target; the follow-up methods are in the supplement, which was not read."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            }
+          ],
+          "reasoning": "The two boxes are compared with each other."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "Moreover, this condition was randomly interleaved with the observation condition so that participants did not know whether they should only observe and not respond until they saw the hand (SI Appendix)."
+            }
+          ],
+          "reasoning": "A response is given on the scale on every trial of this condition. The interleaved observation trials also end in a confidence rating on the scale, so no trial is one on which the participant holds back altogether; what the mixing withholds is only whether the trial will ask for the participant's own choice, which keeps the participant from committing before the scale appears."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            }
+          ],
+          "reasoning": "As in the active condition: which side holds more dots."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Assumed from the main task; the rule is the same throughout."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Assumed from the main task."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every trial of this condition calls for the response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is said about an alarm or other outcome in this condition; the supplement was not read."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phases are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "Moreover, this condition was randomly interleaved with the observation condition so that participants did not know whether they should only observe and not respond until they saw the hand (SI Appendix)."
+            }
+          ],
+          "reasoning": "The dots and the scale are seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "random_dots"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Assumed to be the dot boxes of the main task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing about this condition is misrepresented, as far as the paper says."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Assumed from the main task; the response device for the simultaneous scale is not described in the paper."
+        },
+        "trial_structure": {
+          "value": [
+            "interleaved_trials",
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "Moreover, this condition was randomly interleaved with the observation condition so that participants did not know whether they should only observe and not respond until they saw the hand (SI Appendix)."
+            }
+          ],
+          "reasoning": "Trials of this condition were randomly mixed with observation trials. A fixed trial pace is assumed from the main task."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The ages of the follow-up participants are not given; a student sample like the main one is assumed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "response_deadline",
+          "value": "500 (speeded session), 1500 (accuracy session)",
+          "unit": "ms",
+          "basis": "assumed",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "we ran a first follow-up behavioral experiment comprising one session with speeded responses (under 500 ms) as in the main experiment and one session during which participants (n = 12) were given more time to provide their first-order response (1,500 ms; accuracy session)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            }
+          ],
+          "reasoning": "The deadlines are given for the two sessions, and this condition ran in both; how a deadline applies to a response given on the scale is not stated."
+        }
+      ],
+      "material": "The dot boxes of the main task and a single response scale that gives both the chosen side and the confidence; its layout is in the supplement, not read.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Two boxes of dots flash, as in the main task.",
+          "basis": "assumed",
+          "evidence": [],
+          "reasoning": "The follow-up procedure is in the supplement; the main-task display is assumed."
+        },
+        {
+          "text": "No hand appears; a single scale appears on which the participant reports in one response which box held more dots and how confident they are.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            },
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "This allowed us to have an active condition (i.e., with a firstorder response), but without requiring a commitment to a decision until the onset of the simultaneous response/confidence scale."
+            },
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "Moreover, this condition was randomly interleaved with the observation condition so that participants did not know whether they should only observe and not respond until they saw the hand (SI Appendix)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: speeded (responses under 500 ms) versus accuracy (1500 ms)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "we ran a first follow-up behavioral experiment comprising one session with speeded responses (under 500 ms) as in the main experiment and one session during which participants (n = 12) were given more time to provide their first-order response (1,500 ms; accuracy session)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: simultaneous (this task), active, observation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            },
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "and found that metacognitive performance in the active condition was also better than when first- and second-order responses were provided simultaneously (z = −2.44, P = 0.015)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Metacognitive performance (slope of accuracy on confidence), compared with the active condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "and found that metacognitive performance in the active condition was also better than when first- and second-order responses were provided simultaneously (z = −2.44, P = 0.015)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_random_dot_kinematogram",
+        "hedvar_id": "",
+        "note": "Compared with the Random Dot Kinematogram Task for the same reason as the active condition; the catalog has no numerosity judgment and no choice given on a confidence scale."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "This allowed us to have an active condition (i.e., with a firstorder response), but without requiring a commitment to a decision until the onset of the simultaneous response/confidence scale."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In addition, we found that metacognitive performance in the active condition was better than another condition involving simultaneous first- and second-order responses, in which by definition confidence could not be informed by a previous committed decision."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "Twelve participants; the paper does not say who they were or whether any took part in the main experiment."
+      },
+      "recording": [],
+      "not_in_vocabulary": [
+        {
+          "part": "combined_with",
+          "proposed": "how: same_response",
+          "description": "A second game whose answer is given in the same response as the main game's, so the two cannot be separated in time: one position on a scale gives both the choice and the confidence in it. The same class covers an old/new recognition answer given on a sure-new to sure-old scale (Keles 2024 in this folder). Differs from inserted, where the second report is a separate response.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, follow-up experiments",
+              "quote": "included a third condition in both sessions, in which the first- and second-order responses were reported simultaneously on a unique scale."
+            }
+          ],
+          "reasoning": "combined_with is left empty because no value of how says this."
+        }
+      ],
+      "game_model_limits": "The choice of the box with more dots and the confidence in it are given in one response, as one position on a scale, so the confidence is not a second game with its own answer. The model can only say a second game that is inserted, or combined throughout (proposed value of combined_with: how: same_response).",
+      "notes": "The paper gives this condition in two sentences and sends the reader to the SI appendix, which was not read: the display, the scale, the device, the number of trials and the deadlines as applied to it are not known, and many answers are assumed from the main task. How the interleaving with observation trials was run, and what participants were told about it, is also in the SI appendix; the paper says only that it kept participants from knowing, until the hand did or did not appear, whether the trial asked for their own choice. Whether the follow-up participants were new is not stated. No dataset file covers the follow-up experiments."
+    }
+  ]
+}

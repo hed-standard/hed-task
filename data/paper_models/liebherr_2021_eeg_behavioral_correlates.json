@@ -1,0 +1,1728 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., & Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.",
+    "doi": "10.1038/s41598-021-01772-8",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41598-021-01772-8",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003620",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003620"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003620",
+        "url": "https://openneuro.org/datasets/ds003620"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary information of the paper (further ERP plots and models with channel location as a fixed effect); not downloaded. The methods are in the paper.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003620 (OpenNeuro ds003620), section Details about the experiment.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on003620: demographics, inclusion, order of the Count and Ignore conditions and of the environments, and the count reported for each of the 15 Count blocks.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "testing session",
+      "description": "One session of 2.5 to 3 hours: consent, a demographic questionnaire and the Edinburgh Handedness Inventory, EEG setup, familiarization with the two tones, then the Count task and the Ignore task, each in all three environments (Lab, Field, Campus), with breaks between conditions.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "After providing written, informed consent, participants completed a demographic questionnaire and the Edinburgh Handedness"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "followed by the EEG setup."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "Before starting the task, the two tones were presented to familiarize participants with the stimuli."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "The order of the task manipulation was randomized, as was the order of environmental conditions nested within either task condition."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "The entire testing session lasted between 2.5 and 3 h, with sufficient breaks between conditions to avoid fatigue."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.json, condition",
+          "quote": "count condition before do not count condition"
+        }
+      ],
+      "reasoning": "The preparation comes first in a fixed order. Which of Count and Ignore came first was randomized, and so was the order of the environments within each; the dataset's participants.tsv shows the environment orders as rotations of one sequence, which would be counterbalancing (see the notes).",
+      "parts": [
+        {
+          "what": "consent and demographic questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Edinburgh Handedness Inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "EEG setup",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "familiarization with the two tones",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The two tones are played before the task; how often is not stated."
+        },
+        {
+          "what": "Count task",
+          "task_label": "Auditory oddball, Count task (deviants counted, in Lab, Field and Campus)",
+          "catalog_task": "",
+          "note": "15 blocks of 150 tones: 5 in each environment, environments in random order. First or second at random."
+        },
+        {
+          "what": "Ignore task",
+          "task_label": "Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus)",
+          "catalog_task": "",
+          "note": "15 blocks of 150 tones: 5 in each environment, environments in random order. First or second at random."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Auditory oddball, Count task (deviants counted, in Lab, Field and Campus)",
+      "experiment": "The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.",
+      "summary": "The participant hears a run of two instrument notes through earphones, one frequent and one rare, and silently counts the rare notes, giving the count after each block. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
+          }
+        ],
+        "reasoning": "A rule given to the participant (count the deviants) is applied to each tone as it comes; the answer depends only on the tones heard and the rule, and the count is checked against the number of deviants presented."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The auditory oddball task comprised two distinct tones, one presented frequently (standard) and the other infrequently (deviant)."
+            }
+          ],
+          "reasoning": "Nothing in the tone stream calls for a different response; the walking and the surroundings are a second game and distraction from outside the oddball, not a competitor built into the stimulus."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before a tone is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The auditory oddball task comprised two distinct tones, one presented frequently (standard) and the other infrequently (deviant)."
+            }
+          ],
+          "reasoning": "Each tone is judged as standard or deviant by what it is; the running count is a tally, not a reference the tone is compared with."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
+            }
+          ],
+          "reasoning": "No overt response is made to any tone: the participant counts silently and the only response is one count per block, which is what rule_asks count says. withhold_on_some is the nearest value, as in the catalog's counting variant of the oddball: only deviants are added to the tally and standards call for nothing. But withhold_on_some describes a per-trial response that is made on some trials and not others, and here no trial has an overt response, so the fit is only nearest; the gap is named under not_in_vocabulary."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In each condition, participants were instructed to either count or ignore oddball stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": "Within this entry the rule is always to count the deviants. The change to ignoring the tones comes between the two halves of the session and is modeled as a separate entry."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "Separate tones of 150 ms with 350 ms of silence between, two per second; nothing is said to the participant about each tone, but each tone is its own event."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or emphasis on speed or accuracy is mentioned. The participants were students of a course who took part as a class project; that is not a motivator inside the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The tone familiarization before the task is not a phase of the game; no other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "The tones are heard through headphones. The map of the Campus condition belongs to the navigation game named under combined_with, not to the oddball."
+        },
+        "stimulus_type": {
+          "value": [
+            "music"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "We used complex tones because they constitute more naturalistic stimuli than pure"
+            }
+          ],
+          "reasoning": "The two sounds are single notes of instruments, a French horn C6 and a piano C5. The paper calls them complex tones, and the vocabulary's tones names complex tones, so tones is also defensible. music is kept because its definition names a single note from an instrument, and the paper chose instrument notes for being more naturalistic than pure tones; the instrument timbre is what sets these stimuli apart from synthesized tones. The paper does not say whether the notes were recorded or synthesized, and the choice between the two values is the coder's."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Stimulus presentation was driven by OpenSesame v3.0.733 running on a commercial compact laptop in conjunction with BrainVision StimTrak"
+            }
+          ],
+          "reasoning": "The tones come through in-ear headphones. The laptop that runs the program is carried in a harness and shows nothing the participant must look at. No device is used to respond to the tones; how the count of a block was given is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": "Each tone lasts 150 ms and the next follows after 350 ms whatever the participant does. The environments are run in separate blocks: five blocks in each environment."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "outdoors",
+            "real_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Field condition involved walking around a grass sports field at the Magill campus of the University of South Australia, Adelaide."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Campus condition involved navigating a pre-defined route through the university campus adjacent to the sports field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The route included both outdoor and indoor sections. Participants had to use stairs, open doors, and interact with other people on the campus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "In the Lab condition, participants performed the oddball task while sitting alone in an interview room."
+            }
+          ],
+          "reasoning": "The environment is the manipulated factor. Lab is the ordinary lab setting, which has no value. Field is outdoors, on a grass sports field. Campus is a route through the working university campus, outdoors and indoors, with stairs, doors and other people: daily life under realistic conditions, which real_world says."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The remaining sample consisted of 26 females and 15 males aged 18–39 years (M = 23.1 years, SD = 4.8)."
+            }
+          ],
+          "reasoning": "Ages 18 to 39, mean 23.1: mostly young adults, a few above 30."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "150",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "350",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "150 tones per block; 5 blocks in each of the three environments (15 blocks per task)",
+          "unit": "tones",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "13-30 per block (mean 20)",
+          "unit": "% deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "French horn C6 (1046.502 Hz) against piano C5 (523.251 Hz): one octave and a different instrument",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "approximately 60, the same for all participants and conditions",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The volume of the oddball stimuli was kept the same for all participants and conditions (approximately 60 dB)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 75",
+          "unit": "s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "150 tones, each 150 ms long and followed by 350 ms, take 75 s; the paper does not give the length of a block or the pause between blocks."
+        },
+        {
+          "setting": "travel_speed",
+          "value": "comfortable, self-determined walking pace (Field and Campus)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were permitted to walk at a comfortable, self-determined pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "2.5-3 (the whole testing session, with breaks between conditions)",
+          "unit": "h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The entire testing session lasted between 2.5 and 3 h, with sufficient breaks between conditions to avoid fatigue."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
+      "combined_with": [
+        {
+          "game_type": "produce_movement",
+          "task": "",
+          "how": "throughout",
+          "note": "Field condition (and the walking of the Campus condition): walk around a grass sports field at a comfortable, self-chosen pace for the whole run of blocks, carrying the laptop in a harness. Step time and its variability, from the amplifier's accelerometer, are analysed. In the Lab condition the participant sits still, so there is no second game there."
+        },
+        {
+          "game_type": "navigate",
+          "task": "",
+          "how": "throughout",
+          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find the way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task, the participant hears the two tones to become familiar with them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Before starting the task, the two tones were presented to familiarize participants with the stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the Lab condition the participant sits alone on a chair in a sparsely furnished interview room, facing a white wall, with the laptop in a harness in front of them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "In the Lab condition, participants performed the oddball task while sitting alone in an interview room."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants sat on a chair with armrests, with the laptop in front of them (supported by a harness strapped to their torso)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the Field condition the participant walks around a grass sports field; in the Campus condition the participant follows a route on a map across the campus, through waypoints to a destination, using stairs and doors and interacting with other people on the campus. In both they walk at their own comfortable pace, carrying the laptop in a harness.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Field condition involved walking around a grass sports field at the Magill campus of the University of South Australia, Adelaide."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Campus condition involved navigating a pre-defined route through the university campus adjacent to the sports field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were provided a map with a cross-marked destination (red dot; Fig. 1b) to which they should navigate via several waypoints (yellow dots; Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The route included both outdoor and indoor sections. Participants had to use stairs, open doors, and interact with other people on the campus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During both walking conditions, participants carried the laptop in front of them (supported by the harness) while carrying the StimTrak in a plastic pocket (attached with a lanyard) over one shoulder as they made their way along the route."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were permitted to walk at a comfortable, self-determined pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Through in-ear headphones the participant hears a run of 150 tones, each 150 ms long with 350 ms between them: a frequent standard and a rare deviant (a French horn note and a piano note an octave lower, which one is the deviant assigned at random).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were randomly assigned as the standard/deviant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant silently counts the deviant tones and reports the number at the end of the block.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral data",
+              "quote": "Due to a programming error, count estimates from the final block of trials were missing for 21 participants."
+            }
+          ],
+          "reasoning": "The paper says the deviants were counted and analyses one count per block, but never says when or how the count was reported. A count for each block implies a report after each block."
+        },
+        {
+          "text": "Five such blocks are run in each of the three environments.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Environment: Lab (seated in a quiet room), Field (walking around a sports field), Campus (navigating a route across the campus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "(1) sitting in a quiet room inside the lab, (2) walking around a sports field, and (3) wayfinding across a university campus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus: standard (frequent), deviant (rare)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The auditory oddball task comprised two distinct tones, one presented frequently (standard) and the other infrequently (deviant)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Which tone is the deviant: French horn or piano, assigned at random",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were randomly assigned as the standard/deviant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of deviants in a block: 13-30% of 150 tones",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task instruction: Count, Ignore (this entry is Count; the other is modeled as its own entry)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In each condition, participants were instructed to either count or ignore oddball stimuli."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Count of deviants reported for each block, against the number presented (count accuracy)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral data",
+              "quote": "Post-hoc contrasts revealed that count estimates were significantly reduced during the Campus condition compared to both the Lab (padj = 0.005) and Field (padj = 0.014) conditions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean voltage in the MMN window (100-250 ms) to standards and deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Separate EEG models were fitted for the MMN and P3 time-windows, with single-trial mean voltage estimates serving as the dependent variable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Environmental condition, stimulus type, and task manipulation were entered as independent variables and permitted to interact with one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean voltage in the P3 window (250-500 ms) to standards and deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Separate EEG models were fitted for the MMN and P3 time-windows, with single-trial mean voltage estimates serving as the dependent variable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Environmental condition, stimulus type, and task manipulation were entered as independent variables and permitted to interact with one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean step time and step-time variability while walking (Field and Campus), from heel strikes found in the accelerometer signal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Finally, mean step-time and step-time variability estimates were derived from the heel-strike timeseries and modelled as a function of task manipulation, environmental condition, and their interaction."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Accelerometry preprocessing",
+              "quote": "we used data obtained from the vertical acceleration axis to estimate the timing of successive heel-strikes during the Field and Campus conditions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__active_counting_vs_button_press_response",
+        "note": "The counting form of the auditory oddball (the variant named), done while seated, while walking around a sports field, and while navigating a campus route. No variant of the Oddball Task has the participant walking or outdoors, so this is a new variant of the counting form. The tones are instrument notes rather than synthesized tones."
+      },
+      "processes": [
+        {
+          "process_id": "hed_divided_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "When occurring in parallel with a cognitive task, motor demands (e.g., during walking) can thus be viewed as inducing a dual-task setting that calls for appropriate allocation of attention between cognitive and motor"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we hypothesized a decrease in P3 and MMN amplitude, as well as task-performance, as environmental and motor complexity increased, due to the reduction in attentional resources available for cognitive task performance."
+            }
+          ],
+          "reasoning": "The authors treat walking with a cognitive task as a dual-task setting in which attention is shared between the two."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "The running count must be kept and updated."
+        }
+      ],
+      "participants": {
+        "n": 41,
+        "description": "44 recruited from healthy, right-handed, native English-speaking adults aged 18-40 (the eligibility criteria); one excluded for left-handedness and two for missing EEG, leaving 41 (26 female, 15 male, aged 18-39, mean 23.1). 39 entered the count analysis and 36 the ERP analysis."
+      },
+      "recording": [
+        "EEG (32 channels, mobile amplifier)",
+        "accelerometer (3-axis, in the EEG amplifier; heel strikes in Field and Campus)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule response_demand",
+          "proposed": "report_after_sequence",
+          "description": "No overt response is made to any single item of a stream; the player gives one report after the whole stream or block (for example a count of the targets). Covers silent counting in oddball and similar tasks. The first half of the idea, no overt response to single items, is the vocabulary candidate cand_respond_to_rule__response_demand__no_overt_response in data/vocabulary_candidates.json (seen in RSVP Image Triage, BCI); this proposal adds the single report after the stream.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable"
+            }
+          ],
+          "reasoning": "The participant counts the deviants instead of pressing a button, so no tone gets an overt response, and the analysis uses one count per block. withhold_on_some, the value used, is about responding on some trials and not on others, which does not describe this."
+        }
+      ],
+      "game_model_limits": "No overt response is made to any tone; the participant counts silently and gives one count after each block. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: report_after_sequence). Walking around the field and following a map across the campus are only combined games with no rule answers, so how they are done is left to the procedure and the settings; one entry covers all three places.",
+      "notes": "The paper calls Count and Ignore the task manipulation; they are modeled as two entries because the participant's job differs (count the deviants, or ignore the tones), which changes the game type. The three environments are one manipulation within each entry, because the oddball job is the same in all three. The Lab condition is seated, not standing. Not stated: whether participants were told which tone was the deviant (the tones were familiarized beforehand and the assignment of standard and deviant was random, but whether per participant or per block is not said); how and to whom the count was reported; the instructions' wording; the length of a block and of the pauses; whether there was practice; the order of the 5 blocks within an environment; how long a walk or route took and whether a route was repeated across blocks; and any payment. The walking and navigating are modeled under combined_with; the vocabulary has no facet for the participant's posture or locomotion, and none is needed while combined_with says it. The Campus route is modeled as a navigate game although the paper does not measure the path. The Campus route required interacting with other people on the campus, but that interaction was not controlled or measured and passers-by are not a partner, so social_aspect has no value. Count estimates of the final block were lost for 21 participants (programming error); that a programming error could lose them suggests the counts were entered into the OpenSesame program, by the participant or an experimenter, which is a guess and the only clue to how the count was given. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11."
+    },
+    {
+      "task_label": "Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus)",
+      "experiment": "The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.",
+      "summary": "The participant hears the same run of frequent and rare instrument notes through earphones but is told to ignore them. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Details about the experiment",
+            "quote": "Participants performed each environmental condition twice: once while attending to oddball stimuli (i.e. counting the number of presented deviant tones; COUNT), and once while disregarding or ignoring the tone stimuli (IGNORE)."
+          }
+        ],
+        "reasoning": "The tones are played while the participant makes no judgment about them and reports nothing; the measure is the brain's reaction to them. In the Field and Campus conditions walking or navigating is done at the same time, which the boundary of the game type counts as a combined game."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Details about the experiment",
+              "quote": "Participants performed each environmental condition twice: once while attending to oddball stimuli (i.e. counting the number of presented deviant tones; COUNT), and once while disregarding or ignoring the tone stimuli (IGNORE)."
+            }
+          ],
+          "reasoning": "The participant is told to ignore the tones."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+            }
+          ],
+          "reasoning": "Counts were analysed for the Count task only, and nothing is said to be asked after an Ignore block."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "The tones are heard through headphones. The map of the Campus condition belongs to the navigation game named under combined_with, not to the oddball."
+        },
+        "stimulus_type": {
+          "value": [
+            "music"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "We used complex tones because they constitute more naturalistic stimuli than pure"
+            }
+          ],
+          "reasoning": "The two sounds are single notes of instruments, a French horn C6 and a piano C5. The paper calls them complex tones, and the vocabulary's tones names complex tones, so tones is also defensible. music is kept because its definition names a single note from an instrument, and the paper chose instrument notes for being more naturalistic than pure tones; the instrument timbre is what sets these stimuli apart from synthesized tones. The paper does not say whether the notes were recorded or synthesized, and the choice between the two values is the coder's."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Stimulus presentation was driven by OpenSesame v3.0.733 running on a commercial compact laptop in conjunction with BrainVision StimTrak"
+            }
+          ],
+          "reasoning": "The tones come through in-ear headphones. The laptop that runs the program is carried in a harness and shows nothing the participant must look at. No device is used to respond to the tones; how the count of a block was given is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": "Each tone lasts 150 ms and the next follows after 350 ms whatever the participant does. The environments are run in separate blocks: five blocks in each environment."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "outdoors",
+            "real_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Field condition involved walking around a grass sports field at the Magill campus of the University of South Australia, Adelaide."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Campus condition involved navigating a pre-defined route through the university campus adjacent to the sports field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The route included both outdoor and indoor sections. Participants had to use stairs, open doors, and interact with other people on the campus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "In the Lab condition, participants performed the oddball task while sitting alone in an interview room."
+            }
+          ],
+          "reasoning": "The environment is the manipulated factor. Lab is the ordinary lab setting, which has no value. Field is outdoors, on a grass sports field. Campus is a route through the working university campus, outdoors and indoors, with stairs, doors and other people: daily life under realistic conditions, which real_world says."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The remaining sample consisted of 26 females and 15 males aged 18–39 years (M = 23.1 years, SD = 4.8)."
+            }
+          ],
+          "reasoning": "Ages 18 to 39, mean 23.1: mostly young adults, a few above 30."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "150",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "350",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "150 tones per block; 5 blocks in each of the three environments (15 blocks per task)",
+          "unit": "tones",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "13-30 per block (mean 20)",
+          "unit": "% deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "French horn C6 (1046.502 Hz) against piano C5 (523.251 Hz): one octave and a different instrument",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "approximately 60, the same for all participants and conditions",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The volume of the oddball stimuli was kept the same for all participants and conditions (approximately 60 dB)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 75",
+          "unit": "s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "150 tones, each 150 ms long and followed by 350 ms, take 75 s; the paper does not give the length of a block or the pause between blocks."
+        },
+        {
+          "setting": "travel_speed",
+          "value": "comfortable, self-determined walking pace (Field and Campus)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were permitted to walk at a comfortable, self-determined pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "2.5-3 (the whole testing session, with breaks between conditions)",
+          "unit": "h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The entire testing session lasted between 2.5 and 3 h, with sufficient breaks between conditions to avoid fatigue."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
+      "combined_with": [
+        {
+          "game_type": "produce_movement",
+          "task": "",
+          "how": "throughout",
+          "note": "Field condition (and the walking of the Campus condition): walk around a grass sports field at a comfortable, self-chosen pace for the whole run of blocks, carrying the laptop in a harness. Step time and its variability, from the amplifier's accelerometer, are analysed. In the Lab condition the participant sits still, so there is no second game there."
+        },
+        {
+          "game_type": "navigate",
+          "task": "",
+          "how": "throughout",
+          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find the way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task, the participant hears the two tones to become familiar with them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Before starting the task, the two tones were presented to familiarize participants with the stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the Lab condition the participant sits alone on a chair in a sparsely furnished interview room, facing a white wall, with the laptop in a harness in front of them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "In the Lab condition, participants performed the oddball task while sitting alone in an interview room."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants sat on a chair with armrests, with the laptop in front of them (supported by a harness strapped to their torso)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the Field condition the participant walks around a grass sports field; in the Campus condition the participant follows a route on a map across the campus, through waypoints to a destination, using stairs and doors and interacting with other people on the campus. In both they walk at their own comfortable pace, carrying the laptop in a harness.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Field condition involved walking around a grass sports field at the Magill campus of the University of South Australia, Adelaide."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The Campus condition involved navigating a pre-defined route through the university campus adjacent to the sports field."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were provided a map with a cross-marked destination (red dot; Fig. 1b) to which they should navigate via several waypoints (yellow dots; Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The route included both outdoor and indoor sections. Participants had to use stairs, open doors, and interact with other people on the campus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During both walking conditions, participants carried the laptop in front of them (supported by the harness) while carrying the StimTrak in a plastic pocket (attached with a lanyard) over one shoulder as they made their way along the route."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were permitted to walk at a comfortable, self-determined pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Through in-ear headphones the participant hears a run of 150 tones, each 150 ms long with 350 ms between them: a frequent standard and a rare deviant (a French horn note and a piano note an octave lower, which one is the deviant assigned at random).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "One-hundred and fifty stimuli were presented per block, of which 13–30% were deviants (M = 20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "These stimuli were a French horn tone (Dominant frequency of 1046.502 Hz, High C or C6) and a piano tone (Dominant frequency of 523.251 Hz, Middle C or C5)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were randomly assigned as the standard/deviant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant ignores the tones and gives no response.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Details about the experiment",
+              "quote": "Participants performed each environmental condition twice: once while attending to oddball stimuli (i.e. counting the number of presented deviant tones; COUNT), and once while disregarding or ignoring the tone stimuli (IGNORE)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Five such blocks are run in each of the three environments.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Environment: Lab (seated in a quiet room), Field (walking around a sports field), Campus (navigating a route across the campus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "(1) sitting in a quiet room inside the lab, (2) walking around a sports field, and (3) wayfinding across a university campus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus: standard (frequent), deviant (rare)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "The auditory oddball task comprised two distinct tones, one presented frequently (standard) and the other infrequently (deviant)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Which tone is the deviant: French horn or piano, assigned at random",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were randomly assigned as the standard/deviant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task instruction: Count, Ignore (this entry is Ignore; the other is modeled as its own entry)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In each condition, participants were instructed to either count or ignore oddball stimuli."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Mean voltage in the MMN window (100-250 ms) to standards and deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Separate EEG models were fitted for the MMN and P3 time-windows, with single-trial mean voltage estimates serving as the dependent variable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Environmental condition, stimulus type, and task manipulation were entered as independent variables and permitted to interact with one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean voltage in the P3 window (250-500 ms) to standards and deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Separate EEG models were fitted for the MMN and P3 time-windows, with single-trial mean voltage estimates serving as the dependent variable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Environmental condition, stimulus type, and task manipulation were entered as independent variables and permitted to interact with one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean step time and step-time variability while walking (Field and Campus), from heel strikes found in the accelerometer signal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data analysis",
+              "quote": "Finally, mean step-time and step-time variability estimates were derived from the heel-strike timeseries and modelled as a function of task manipulation, environmental condition, and their interaction."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Accelerometry preprocessing",
+              "quote": "we used data obtained from the vertical acceleration axis to estimate the timing of successive heel-strikes during the Field and Campus conditions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_mismatch_negativity",
+        "hedvar_id": "",
+        "note": "The passive form of the auditory oddball. As a game it is the standard form of the Mismatch Negativity Task (experience_passively, instruction none, report_after none), which the catalog's Passive Oddball variant of the Oddball Task (hedvar_oddball__passive_oddball) also describes. Instead of reading or watching a silent video, the participant sits facing a wall, walks around a sports field or navigates a campus route; no variant has the walking or outdoor forms, so it is a new variant. The deviant differs in both pitch and instrument, and the notes are instrument sounds."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "the mismatch negativity (MMN), which constitutes an index of early sensory"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "the MMN can also be detected when the individual is not actively attending to the tone"
+            }
+          ],
+          "reasoning": "The authors use the MMN as an index of early sensory processing that does not need attention to the tones."
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_pitch_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_acoustic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_divided_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "When occurring in parallel with a cognitive task, motor demands (e.g., during walking) can thus be viewed as inducing a dual-task setting that calls for appropriate allocation of attention between cognitive and motor"
+            }
+          ],
+          "reasoning": "In the Field and Campus conditions walking and navigating are done while the tones play; the authors frame this as a dual-task setting."
+        }
+      ],
+      "participants": {
+        "n": 41,
+        "description": "44 recruited from healthy, right-handed, native English-speaking adults aged 18-40 (the eligibility criteria); one excluded for left-handedness and two for missing EEG, leaving 41 (26 female, 15 male, aged 18-39, mean 23.1). 39 entered the count analysis and 36 the ERP analysis."
+      },
+      "recording": [
+        "EEG (32 channels, mobile amplifier)",
+        "accelerometer (3-axis, in the EEG amplifier; heel strikes in Field and Campus)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the notes form an oddball series, with frequent and rare ones; that is only in the settings and the manipulations. Walking around the field and following a map across the campus are combined games with no rule answers, so how they are done is left to the procedure; one entry covers all three places.",
+      "notes": "Modeled apart from the Count task because the job differs; see the notes of that entry. Not stated: the instructions' wording, whether anything was done to keep the tones ignored, the length of a block and of the pauses, and any payment. In the Lab condition the participant sits facing a wall with no other job, unlike the reading or silent video of the usual Mismatch Negativity Task. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11."
+    }
+  ]
+}

@@ -23,15 +23,15 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
   - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
-  - *How often is there a target?* <a href="vocabulary.html#rule-respond-to-rule-target-rate-rare-target">rare target</a>
+  - *How often does the target stimulus, the stimulus that calls for the main response, occur?* <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
   - *How do the stimuli arrive?* <a href="vocabulary.html#rule-respond-to-rule-stream-rapid-stream">rapid stream</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
@@ -122,7 +122,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Cross-Modal Attentional Blink
 
     `hedvar_rapid_serial_visual_presentation__cross_modal_attentional_blink`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The first target is in one sense and the second in another, for example spoken then visual.
 * - Emotional Attentional Blink
@@ -132,6 +132,15 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - The targets themselves are emotional words or faces to be reported.
 ```
+
+## Studies compared with this task
+
+- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, experimental condition (report both targets): new variant; 4 differences (draft model)
+- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 4 differences (draft model)
+- [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 4 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 6 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 1 difference (draft model)
+- [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 4 differences (draft model)
 
 ## Cognitive processes
 

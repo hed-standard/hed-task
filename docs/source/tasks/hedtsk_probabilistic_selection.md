@@ -24,15 +24,15 @@ parts. A variant states only what it changes.
   - *What are the options?* <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
   - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-reward-goal">reward goal</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
 - **Game phases:** <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -91,6 +91,12 @@ variant is `hedvar_<task>__<variant>`.
   - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
   - The probabilities attached to the symbols change partway through training.
 ```
+
+## Studies compared with this task
+
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
+- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 7 differences (draft model)
+- [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): standard form; 2 differences (draft model)
 
 ## Cognitive processes
 

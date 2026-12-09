@@ -168,10 +168,15 @@
           "rule": "rule_stability",
           "question": "Does the rule change during play?",
           "default": "fixed",
+          "note": "A rule change is a change in what the player does with the stimuli: which dimension is judged, or which response goes with which class. A change of which item is the target, or of difficulty or load, under the same rule is not a rule change; record it under manipulations or settings. `switches_on_cue` is for a cue within a block; `changes_by_block` is for an instruction between blocks.",
           "values": [
             {
               "value": "fixed",
               "definition": "The rule stays the same throughout."
+            },
+            {
+              "value": "changes_by_block",
+              "definition": "The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies."
             },
             {
               "value": "shifts_unsignalled",
@@ -204,18 +209,22 @@
           ]
         },
         {
-          "rule": "target_rate",
-          "question": "How often is there a target?",
-          "default": "every_trial",
-          "note": "`every_trial` means the main response is called for on most or all trials; `rare_target` means the stimulus that calls for it is rare (Oddball, Continuous Performance). Go/No-Go is `every_trial` with `response_demand: withhold_on_some`.",
+          "rule": "target_stimulus_rate",
+          "question": "How often does the target stimulus, the stimulus that calls for the main response, occur?",
+          "default": "frequent",
+          "note": "The target stimulus is the one the main response is for: the go stimulus in Go/No-Go (also when a paper calls the no-go stimulus the target), the target item in an Oddball, and every stimulus in a task where each one is answered by its category (Stroop, flanker). Go/No-Go is `frequent` or `balanced` with `response_demand: withhold_on_some`. The exact share is the setting `target_probability`.",
           "values": [
             {
-              "value": "every_trial",
-              "definition": "The main response is called for on most or all trials."
+              "value": "frequent",
+              "definition": "The target stimulus occurs on most or all trials, or makes up most of a stream."
             },
             {
-              "value": "rare_target",
-              "definition": "The stimulus that calls for the main response appears on a minority of trials."
+              "value": "balanced",
+              "definition": "The target stimulus occurs on roughly half of the trials or events: neither the usual case nor the exception."
+            },
+            {
+              "value": "rare",
+              "definition": "The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance)."
             }
           ]
         }
@@ -282,6 +291,10 @@
             {
               "value": "interference_list",
               "definition": "Another list to learn fills the interval."
+            },
+            {
+              "value": "sleep",
+              "definition": "The participant sleeps during the interval between study and test."
             }
           ]
         },
@@ -642,8 +655,35 @@
       "game_type": "produce_movement",
       "name": "Make a movement",
       "what_the_player_does": "The player carries out or learns a movement pattern.",
-      "boundary": "The movement itself is measured, not a choice it expresses.",
+      "boundary": "The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured.",
       "rules": []
+    },
+    {
+      "game_type": "imagine_action",
+      "name": "Imagine performing an action",
+      "what_the_player_does": "On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly.",
+      "boundary": "Nothing outward is produced: imagining is not a motor action. The measure is the recording made while the action is imagined, whatever a decoder then moves on a screen. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state.",
+      "rules": [
+        {
+          "rule": "imagined_action",
+          "question": "What kind of action does the player imagine?",
+          "default": "moving",
+          "values": [
+            {
+              "value": "moving",
+              "definition": "The player imagines making a movement, such as grasping with one hand."
+            },
+            {
+              "value": "speaking",
+              "definition": "The player imagines saying a sound, a word or a sentence."
+            },
+            {
+              "value": "thinking",
+              "definition": "The player imagines something other than a movement or speech: a picture, a scene, or a mental task such as silent counting whose answer is not reported."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "experience_passively",
@@ -704,6 +744,84 @@
       "rules": []
     },
     {
+      "game_type": "keep_control",
+      "name": "Keep control",
+      "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change.",
+      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action.",
+      "rules": [
+        {
+          "rule": "controlled_thing",
+          "question": "What does the player keep under control?",
+          "default": "vehicle",
+          "values": [
+            {
+              "value": "own_body",
+              "definition": "The player's own posture or gait, as in standing or walking on a narrow beam."
+            },
+            {
+              "value": "vehicle",
+              "definition": "A real or simulated vehicle that the player drives, flies or operates remotely, whether or not the seat moves."
+            },
+            {
+              "value": "cursor",
+              "definition": "A cursor or other mark on a display that the player moves with a control."
+            },
+            {
+              "value": "game_character",
+              "definition": "A character or craft in a video game."
+            }
+          ]
+        },
+        {
+          "rule": "controlled_dimensions",
+          "question": "How many things, or quantities of one thing, does the player control at once?",
+          "default": "one",
+          "values": [
+            {
+              "value": "one",
+              "definition": "The player controls one quantity of one thing: the steering of a car whose speed the simulator holds, a cursor that moves along one line, balance on a beam."
+            },
+            {
+              "value": "several",
+              "definition": "The player controls several things, or several quantities of one thing, at once: steering and speed, a cursor moved in two directions, several objects kept in the air."
+            }
+          ]
+        },
+        {
+          "rule": "challenge",
+          "question": "What makes keeping control hard?",
+          "default": "hold_steady",
+          "note": "The rule takes one value. When a task has more than one challenge, give the one whose effect the study measures and describe the others in the procedure.",
+          "values": [
+            {
+              "value": "hold_steady",
+              "definition": "The player keeps a set course or value, such as a lane or a speed, with nothing arranged to push it off."
+            },
+            {
+              "value": "disturbances",
+              "definition": "Something pushes the controlled thing off course at times the player cannot predict, and the player corrects."
+            },
+            {
+              "value": "sustained_disturbance",
+              "definition": "Something pushes the controlled thing off its usual course and stays on for a long period, such as treadmill belts set to different speeds; the player adapts to it, and after-effects show when it is removed."
+            },
+            {
+              "value": "moving_target",
+              "definition": "The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor."
+            },
+            {
+              "value": "hazards_and_goals",
+              "definition": "The scene holds things to avoid and things to collect or hit, and the player deals with them as they come."
+            },
+            {
+              "value": "reach_target",
+              "definition": "The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "game_type": "report_on_self",
       "name": "Report on yourself",
       "what_the_player_does": "The player reports an internal state, a timing, or a memory of their own.",
@@ -720,25 +838,17 @@
   ],
   "motivators": [
     {
-      "key": "drive",
-      "question": "Why does the player try?",
+      "key": "incentive",
+      "question": "Is there an incentive or motivating factor beyond being asked?",
       "required": true,
       "values": [
         {
           "value": "instructions_only",
-          "definition": "The player tries because they were asked to; nothing is won or lost."
+          "definition": "The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for."
         },
         {
-          "value": "reward_goal",
-          "definition": "Obtaining a reward or avoiding a loss is what the game is about."
-        },
-        {
-          "value": "reward_stake",
-          "definition": "A reward or loss is attached to performing well at a game that is about something else."
-        },
-        {
-          "value": "unearned_outcome",
-          "definition": "Something pleasant or unpleasant is delivered whatever the player does."
+          "value": "outcome",
+          "definition": "Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real."
         },
         {
           "value": "instructed_emphasis",
@@ -767,7 +877,7 @@
     },
     {
       "key": "earned_by",
-      "question": "What earns the outcome?",
+      "question": "What earns the outcome, as the task is presented to the player?",
       "required": false,
       "values": [
         {
@@ -776,7 +886,7 @@
         },
         {
           "value": "performance",
-          "definition": "How fast or how accurately the player responds."
+          "definition": "How fast, how accurately or how well the player performs."
         },
         {
           "value": "joint_moves",
@@ -784,7 +894,7 @@
         },
         {
           "value": "nothing",
-          "definition": "Nothing the player does; the outcome is delivered regardless."
+          "definition": "Nothing the player does: the outcome is set by a schedule or by which stimulus appears. A response may be needed before it is shown."
         }
       ]
     },
@@ -799,7 +909,7 @@
         },
         {
           "value": "points",
-          "definition": "Points with no stated money value."
+          "definition": "A tally the game keeps, with no stated value outside it: points, credits, lives, health, ammunition."
         },
         {
           "value": "food",
@@ -859,6 +969,14 @@
     {
       "phase": "test",
       "definition": "A later phase that measures what was learned, with no further learning intended."
+    },
+    {
+      "phase": "calibration",
+      "definition": "A phase played without the system acting on the player's recorded signals; the recording is used to set up a decoder or other system for the phase that follows."
+    },
+    {
+      "phase": "closed_loop_use",
+      "definition": "A phase in which a system acts on the player's recorded signals as they are produced and shows the player the result."
     }
   ],
   "combinations": [
@@ -894,7 +1012,7 @@
     },
     {
       "setting": "presentation_duration",
-      "definition": "How long a stimulus is shown."
+      "definition": "How long a stimulus is shown, played or applied; for a train of pulses, the length of one pulse."
     },
     {
       "setting": "reward_magnitude",
@@ -938,7 +1056,7 @@
     },
     {
       "setting": "interstimulus_interval",
-      "definition": "Blank time between two stimuli."
+      "definition": "Blank time between two stimuli within a trial (prime and target, cue and feedback), or between the items of a stream that is not answered item by item (the tones of a passive oddball, a rapid sequence). Time between trials is `intertrial_interval`."
     },
     {
       "setting": "number_of_targets",
@@ -954,11 +1072,11 @@
     },
     {
       "setting": "presentation_rate",
-      "definition": "Items per second in a stream."
+      "definition": "Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up."
     },
     {
       "setting": "proportion_congruent",
-      "definition": "Share of congruent or valid or related trials (cue validity, relatedness proportion)."
+      "definition": "Share of the trials in a block that are of one type: congruent, valid or related trials (cue validity, relatedness proportion), or another trial type whose share the design sets (the share of cues that can be learned). How often a target or rare item appears is `target_probability`."
     },
     {
       "setting": "feedback_reliability",
@@ -991,6 +1109,82 @@
     {
       "setting": "number_of_rules",
       "definition": "Number of relational rules to integrate."
+    },
+    {
+      "setting": "travel_speed",
+      "definition": "Speed of the vehicle, the walker or the surface walked on, set by the program or instructed."
+    },
+    {
+      "setting": "disturbance_interval",
+      "definition": "Time between disturbances, or the least time back on course before the next one."
+    },
+    {
+      "setting": "disturbance_size",
+      "definition": "How large or how sudden a disturbance is: a drift, a pull, a drop in the speed of what is followed, a ratio of belt speeds, the acceleration with which a change comes on."
+    },
+    {
+      "setting": "display_update_interval",
+      "definition": "How often a display driven by the participant's recorded signal is updated."
+    },
+    {
+      "setting": "stimulus_frequency",
+      "definition": "The frequency of a periodic stimulus: a flicker, a train of pulses, a vibration."
+    },
+    {
+      "setting": "movement_rate",
+      "definition": "The rate of a repeated movement the participant makes, instructed or paced by a signal: taps, clenches, steps."
+    },
+    {
+      "setting": "lag",
+      "definition": "How many items or trials lie between two related events: an item and its repeat, an item and the one it is compared with (the n of n-back), two changes of the option set."
+    },
+    {
+      "setting": "problem_size",
+      "definition": "How large the problem is: the digits of the operands, the step of a serial subtraction, the minimum number of moves of a puzzle."
+    },
+    {
+      "setting": "performance_criterion",
+      "definition": "A level of performance the design acts on: learning runs until it is reached, a rule shifts after it, a participant is kept only above it."
+    },
+    {
+      "setting": "number_of_changes",
+      "definition": "How many times something changes during a run: reversals of a contingency, rule shifts, new options brought in."
+    },
+    {
+      "setting": "number_of_distinct_items",
+      "definition": "How many different items the stimuli are drawn from, as against how many trials or repetitions there are."
+    },
+    {
+      "setting": "effort_level",
+      "definition": "How much physical effort the task demands: a force to produce, a slope to walk, the share of the movement a machine does."
+    },
+    {
+      "setting": "stimulation_site",
+      "definition": "Where on the body or the head a stimulus is applied: a finger, a hand, a site on the scalp."
+    },
+    {
+      "setting": "stimulus_speed",
+      "definition": "Speed of a moving stimulus or target."
+    },
+    {
+      "setting": "target_size",
+      "definition": "The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep."
+    },
+    {
+      "setting": "information_completeness",
+      "definition": "How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot)."
+    },
+    {
+      "setting": "intertrial_interval",
+      "definition": "Time from the end of one trial to the start of the next, including a response-to-stimulus interval and a fixation mark that opens the trial. When each stimulus is answered or scored on its own (flanker, go/no-go, n-back), the time between stimuli is this, whatever the paper calls it. The gap between two stimuli of one trial is `interstimulus_interval`."
+    },
+    {
+      "setting": "movement_amplitude",
+      "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
+    },
+    {
+      "setting": "response_delay",
+      "definition": "How long the response must be held back after a stimulus or cue: an instructed delay before a go signal, a minimum wait before a self-paced movement. The most time allowed is `response_deadline`."
     }
   ]
 }

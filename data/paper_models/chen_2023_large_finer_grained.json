@@ -1,0 +1,1088 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
+    "doi": "10.1038/s41597-023-02650-w",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-023-02650-w",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000112",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000112"
+      },
+      {
+        "repository": "Synapse",
+        "id": "syn50614194",
+        "url": "https://doi.org/10.7303/syn50614194"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Data Descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary information: Table S1 (details of each video clip), Tables S2-S3 (electrodes), Table S4 and Figs. S1-S2 (ratings and EEG correlations). Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000112 (BIDS conversion of FACED): overview of the experiment, video stimulus information and event markers.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session: an explanation of the 12 rating items and one practice trial, then seven blocks of four film clips (three positive, three negative, one neutral), with 20 arithmetic problems between each two blocks.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and experiment procedure",
+          "quote": "Before the experiment, subjects performed one practice trial to become familiar with the procedure."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and experiment procedure",
+          "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and experiment procedure",
+          "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and experiment procedure",
+          "quote": "The order of the video clips within each block and the seven blocks was randomized across subjects."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Data acquisition",
+          "quote": "The data in both cohorts was collected with the same experimental procedure."
+        }
+      ],
+      "reasoning": "The practice comes first and the arithmetic always falls between blocks, while the order of the seven blocks and of the clips within each block is random for each participant, so the order is mixed.",
+      "parts": [
+        {
+          "what": "explanation of the rating items and one practice trial",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the experiment; the practice trial has the form of a film-clip trial."
+        },
+        {
+          "what": "film-clip blocks",
+          "task_label": "Emotion elicitation by film clips with ratings",
+          "catalog_task": "",
+          "note": "Seven blocks of four trials, 28 clips; block order and clip order within blocks random."
+        },
+        {
+          "what": "arithmetic problems",
+          "task_label": "Inter-block arithmetic problems",
+          "catalog_task": "",
+          "note": "20 problems between each two blocks (six sets inferred)."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Emotion elicitation by film clips with ratings",
+      "experiment": "The only experiment: 28 film clips in seven blocks of four, with arithmetic problems between blocks. Two cohorts of subjects went through the same procedure.",
+      "summary": "The participant looks at a fixation cross for 5 s, then watches a film clip of about a minute, with sound, chosen to bring on one emotion. After the clip they rate how much they felt each of eight emotions, and valence, arousal, liking and familiarity, on a 0 to 7 scale, then rest for at least 30 s.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment procedure",
+            "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment procedure",
+            "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+          }
+        ],
+        "reasoning": "The participant only watches the clip; no judgment or choice is asked while it runs, and the report comes after it. Nothing is scored against a correct answer."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            }
+          ],
+          "reasoning": "The paper describes the job as watching the clip and gives no other instruction for the viewing; nothing says the participant was told to change or suppress the emotion."
+        },
+        "report_after": {
+          "value": "rating",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Self-reporting ratings (continuous scale of 0–7) 12 items"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward, payment or score; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The trials are all of one kind; the practice trial is placed under sessions, not as a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "subjects were seated approximately 60 cm away from a 22-inch LCD monitor (Dell, USA)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The sound of video clips was played through stereo speakers (Dell, USA)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "During the experiment, subjects watched 28 emotion-elicitation video clips covering nine emotion categories"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "On average, these video clips lasted about 66 seconds, with duration ranging from 34 to 129 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotional_stimuli",
+            "emotion_induction",
+            "explicit_emotion_task"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Twenty-eight video clips were used to elicit nine categories of emo"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The emotion-evoking video clips were selected from various databases"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "Two of the three values are stated and one is inferred. The paper says outright that the clips were chosen for their emotional content (emotional_stimuli) and used to bring on a target emotion (emotion_induction). The report after each clip is about the emotions the participant felt, so the job is about the emotion (explicit_emotion_task), as in the catalog's picture-viewing task with ratings."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The clips came from film databases and probably show people, but the paper does not describe their content (it is in Supplementary Table S1, not read), and no other person takes part."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "loudspeaker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "subjects were seated approximately 60 cm away from a 22-inch LCD monitor (Dell, USA)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The sound of video clips was played through stereo speakers (Dell, USA)."
+            }
+          ],
+          "reasoning": "The device used to give the ratings on the continuous scale is not stated, so no input device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "To minimize the possible influence of alternating valence, video clips with the same valence (e.g., positive) were presented successively as a block of four trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+            }
+          ],
+          "reasoning": "Clips of one valence are run in their own block. Whether trials run at a fixed pace is not clear: the rest is 'at least' 30 s and the rating time is not given, so neither fixed_time_trials nor self_paced_trials is given."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "There is no correct answer to the ratings, so there is nothing to feed back."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data pre-processing",
+              "quote": "The dataset was collected in a regular office environment resembling possible practical application scenarios"
+            }
+          ],
+          "reasoning": "The participant sits at a monitor in an ordinary office room rather than a shielded lab; for the task this is the ordinary setting, which gets no value. real_world is meant for tasks carried out in daily life."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "A total of 123 subjects (75 females, mean age = 23.2 years, ranging from 17 to 38 years; all native Chinese) were recruited for the experiment."
+            }
+          ],
+          "reasoning": "The facet says who was tested. The sample is 17 to 38 years, mean 23.2, so mostly college-age young adults; the range includes a few participants just below and above the young-adult band of about 18 to 30, but the paper does not say how many, so only young_adults is listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "34-129 (mean about 66)",
+          "unit": "s per clip",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "On average, these video clips lasted about 66 seconds, with duration ranging from 34 to 129 seconds."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Overview of the experiment, Video stimulus information",
+              "quote": "Inspiration (Videos 20-22): Durations 76-129 seconds, positive valence"
+            }
+          ],
+          "reasoning": "The dataset README gives the range for each emotion category; the longest clips are the inspiration clips."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "28 clips in 7 blocks of 4 (3 clips for each of the 8 emotions, 4 neutral)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each negative/positive emotion category had three video clips, while the neutral emotion category had four clips."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "To minimize the possible influence of alternating valence, video clips with the same valence (e.g., positive) were presented successively as a block of four trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "between two clips: the 12 ratings (duration not stated), at least 30 s of rest, and a 5 s fixation cross",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "for each item and then had at least 30 seconds of rest before starting the subsequent trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            }
+          ],
+          "reasoning": "The time between two clips is not blank: it holds the ratings, whose duration is not given, the rest, and the fixation cross, which is itself shown on the screen."
+        }
+      ],
+      "material": "28 film clips with sound, 34 to 129 s long, taken from published emotional film databases: three each for anger, disgust, fear, sadness, amusement, inspiration, joy and tenderness, and four neutral.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the experiment the meaning of the 12 rating items is explained, and the participant does one practice trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Before the experiment, subjects performed one practice trial to become familiar with the procedure."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown for 5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A film clip of 34 to 129 s plays on the monitor, with sound from speakers; the participant watches it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The sound of video clips was played through stereo speakers (Dell, USA)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "On average, these video clips lasted about 66 seconds, with duration ranging from 34 to 129 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates what they felt during the clip on 12 items - anger, fear, disgust, sadness, amusement, inspiration, joy, tenderness, valence, arousal, liking and familiarity - each on a continuous scale from 0 to 7 (valence from very negative to very positive; the others from not at all to very much).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Self-reporting ratings (continuous scale of 0–7) 12 items"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "For the other items, 0 indicated"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests for at least 30 s before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "for each item and then had at least 30 seconds of rest before starting the subsequent trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four clips of the same valence make a block (three positive, three negative, one neutral block); the order of the blocks and of the clips within each block is random for each participant, and 20 arithmetic problems come between blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "To minimize the possible influence of alternating valence, video clips with the same valence (e.g., positive) were presented successively as a block of four trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The order of the video clips within each block and the seven blocks was randomized across subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target emotion of the clip: anger, disgust, fear, sadness, amusement, inspiration, joy, tenderness, neutral",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "tion (four negative emotions: anger, disgust, fear, and sadness; four positive emotions: amusement, inspiration, joy, and tenderness; and the neutral emotion)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each negative/positive emotion category had three video clips, while the neutral emotion category had four clips."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Valence of the block: positive, negative, neutral",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Ratings on 12 items (eight emotions, valence, arousal, liking, familiarity) for each clip, 0 to 7",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "For each subject, the behavioural data includes self-report ratings on 12 items for each video."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Behavioural data validation",
+              "quote": "the category of video clips that was expected to elicit one specific emotion indeed yielded the highest self-report ratings for the target emotion"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Relative EEG spectral power in five bands over the last 30 s of each clip, correlated with the ratings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data pre-processing",
+              "quote": "Then, the last 30 seconds of each video clip were selected to capture the maximal emotional responses"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG data validation",
+              "quote": "correlations between the relative EEG spectral powers and self-reported emotional ratings were computed to identify the neural correlates of emotional experiences."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Classification of the emotion category (positive vs negative, and nine classes) from 1-s EEG features, within and across subjects",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Classification analysis",
+              "quote": "The classification of emotional states was conducted on a 1-second time scale."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_affective_picture_viewing",
+        "hedvar_id": "",
+        "note": "The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog."
+      },
+      "processes": [
+        {
+          "process_id": "hed_emotion_recognition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the catalog task. The paper's 'emotion recognition' means decoding emotion from EEG by machine, not a process of the participant."
+        },
+        {
+          "process_id": "hed_emotion_regulation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The sound of video clips was played through stereo speakers (Dell, USA)."
+            }
+          ],
+          "reasoning": "The clips have a soundtrack."
+        }
+      ],
+      "participants": {
+        "n": 123,
+        "description": "123 subjects (75 female), mean age 23.2 years, range 17 to 38, all native Chinese, with no reported neurological or psychiatric disorder; two non-overlapping cohorts (sub000-sub060 and sub061-sub122) run with the same procedure."
+      },
+      "recording": [
+        "EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the wording of the instructions for watching, how the ratings were given (mouse, keyboard or other device), how long the rating took, whether the participant started the next trial after the 30-s minimum rest, and any payment. The list of clips, their sources and durations is in Supplementary Table S1, which was not read; the dataset README gives per-category durations. The relation to the catalog is a judgment: film-clip emotion induction could also be argued as a new task, since the catalog task is defined on still pictures. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202."
+    },
+    {
+      "task_label": "Inter-block arithmetic problems",
+      "experiment": "Run between each two blocks of film clips, to clear the emotional state of the previous block.",
+      "summary": "Between blocks of film clips the participant solves 20 arithmetic problems, one after another; a problem not finished within 4 s is skipped and the next one appears.",
+      "game_type": {
+        "value": "solve_problem",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment procedure",
+            "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment procedure",
+            "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+          }
+        ],
+        "reasoning": "The participant completes arithmetic problems and accuracy is recorded, so an answer is worked out and checked. What the problems were and how the answer was given are not stated."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or score is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Each set of 20 problems is of one kind; no phases are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The experimental procedure was programmed with Psychophysics Toolbox 3.0 extensions"
+            }
+          ],
+          "reasoning": "The procedure ran on a monitor under Psychophysics Toolbox, and the problems were presented by the program, so they were probably shown on the screen; the paper does not say."
+        },
+        "stimulus_type": {
+          "value": [
+            "math_expressions"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": "The stimuli are arithmetic problems. Their form (the operation, the size of the numbers) is not described."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": "The problems are neutral; their purpose is to wash out the emotion of the previous block, which is not an emotional aspect of the arithmetic itself."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No other person is involved."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say how the problems were shown or answered."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "A problem that is not completed in 4 s is skipped and the next one is shown, so the run does not wait for the participant; within that limit a completed answer brings the next problem sooner. The limit is the setting response_deadline. The catalog record of mental arithmetic is self_paced_trials, which is problems with no time limit."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the answers is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data pre-processing",
+              "quote": "The dataset was collected in a regular office environment resembling possible practical application scenarios"
+            }
+          ],
+          "reasoning": "An ordinary office room; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "A total of 123 subjects (75 females, mean age = 23.2 years, ranging from 17 to 38 years; all native Chinese) were recruited for the experiment."
+            }
+          ],
+          "reasoning": "The facet says who was tested. The sample is 17 to 38 years, mean 23.2, so mostly college-age young adults; the range includes a few participants just below and above the young-adult band of about 18 to 30, but the paper does not say how many, so only young_adults is listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "20 per inter-block interval (6 intervals between 7 blocks, 120 in all)",
+          "unit": "problems",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Consequently, there were three positive blocks, three negative blocks, and one neutral block."
+            }
+          ],
+          "reasoning": "20 problems between two blocks is stated; seven blocks give six intervals, so 120 problems in all, if a set was given between every pair of blocks."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "4",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Arithmetic problems of a form the paper does not describe, one at a time.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Between two blocks of four film clips, 20 arithmetic problems are given one at a time.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant solves each problem; if it is not completed within 4 s it is skipped and the next problem appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy, averaged over the 20 problems of each inter-block interval",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "Additionally, task performances, including accuracy and response time, for the arithmetic problem-solving task during each inter-block interval are also provided."
+            },
+            {
+              "source": "paper",
+              "where": "Table 4",
+              "quote": "Averaged accuracy of the arithmetic task during each inter-block interval"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time for each problem, in seconds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "Additionally, task performances, including accuracy and response time, for the arithmetic problem-solving task during each inter-block interval are also provided."
+            },
+            {
+              "source": "paper",
+              "where": "Table 4",
+              "quote": "Response times of the 20 arithmetic problems during each inter-block interval"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_mental_arithmetic",
+        "hedvar_id": "",
+        "note": "Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_mathematical_reasoning",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Solving arithmetic problems is numerical manipulation."
+        },
+        {
+          "process_id": "hed_emotion_regulation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": "The authors give the arithmetic the role of reducing the previous emotional state, citing a working-memory model of distraction from negative feelings. It is regulation by distraction imposed by the design, not an instruction to regulate."
+        }
+      ],
+      "participants": {
+        "n": 123,
+        "description": "The same 123 subjects as the film-clip task."
+      },
+      "recording": [
+        "EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.",
+      "notes": "Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202."
+    }
+  ]
+}

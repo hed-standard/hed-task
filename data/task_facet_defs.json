@@ -3,7 +3,7 @@
     {
       "facet": "stimulus_modality",
       "question": "Which sense does the stimulus reach?",
-      "description": "Which sense the stimulus reaches. One value per sense. A task that presents in two senses at once (a sound and a picture) lists both. The values are the seven children of the HED Sensory-presentation tag.",
+      "description": "Which sense the stimulus reaches. One value per sense. A task that presents in two senses at once (a sound and a picture) lists both. What the participant feels from their own movement is listed only when the design makes it information to be used, as when turning the body is how a heading is learned; the feel of making a response is not listed. The values are the seven children of the HED Sensory-presentation tag, plus `proprioceptive`, which HED does not have yet.",
       "values": [
         {
           "value": "visual",
@@ -46,6 +46,12 @@
           "hed_note": "Exact tag."
         },
         {
+          "value": "proprioceptive",
+          "definition": "Felt as the position and movement of one's own limbs and body, through muscles and joints: a limb moved by a machine, a pull or push on the body, a surface that moves underfoot.",
+          "hed_tags": [],
+          "hed_note": "No standard tag yet; Proprioceptive-presentation is to be proposed for HED under Sensory-presentation."
+        },
+        {
           "value": "olfactory",
           "definition": "Smelled.",
           "hed_tags": [
@@ -85,12 +91,18 @@
           "hed_note": "Nearest tag; HED's Letter means a piece of correspondence."
         },
         {
-          "value": "digits",
-          "definition": "Single digits 0 to 9.",
+          "value": "numbers",
+          "definition": "Digits and numbers, written or spoken: a single digit, a number of several digits, a count on a display.",
           "hed_tags": [
             "Character"
           ],
-          "hed_note": "Nearest tag; HED has no digit item."
+          "hed_note": "Nearest tag; HED has no item for a number."
+        },
+        {
+          "value": "math_expressions",
+          "definition": "Numbers, letters that stand for quantities, and operation signs set out as an expression, an equation or a problem: 47 - 18, (2 x 3) + 1 = 8, 3x + 2 = 11.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "syllables",
@@ -144,15 +156,15 @@
         },
         {
           "value": "shapes",
-          "definition": "Simple outlines: circles, squares, triangles.",
+          "definition": "Simple geometric forms, drawn or rendered: circles, squares, triangles, spheres, cylinders.",
           "hed_tags": [
             "2D-shape"
           ],
-          "hed_note": "Exact tag; its children name the shapes."
+          "hed_note": "Exact tag for a flat shape, and its children name the shapes; a rendered solid is HED's 3D-shape."
         },
         {
           "value": "abstract_patterns",
-          "definition": "Complex geometric patterns with no meaning.",
+          "definition": "Patterns with no meaning, simple or complex: gratings, Gabor patches, textures, fractals, kaleidoscope figures, images scrambled so that nothing can be recognized.",
           "hed_tags": [
             "Pattern"
           ],
@@ -160,7 +172,7 @@
         },
         {
           "value": "pictures",
-          "definition": "Drawings, paintings or photographs of things.",
+          "definition": "Drawings, paintings, photographs or renderings of things.",
           "hed_tags": [
             "Image"
           ],
@@ -183,12 +195,14 @@
           "hed_note": "Exact tag."
         },
         {
-          "value": "film_clips",
-          "definition": "Short videos.",
+          "value": "video",
+          "definition": "Moving images of any length, recorded, animated or live from a camera: a video clip, a film, an animation. The changing view of a computer-generated world is said by `scenes` or `game_objects` and the environment value `virtual_world`.",
           "hed_tags": [
-            "Video-clip"
+            "Video-clip",
+            "Movie",
+            "Animation"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "The tag is the one for what was shown."
         },
         {
           "value": "real_objects",
@@ -216,20 +230,18 @@
           "hed_note": "Exact tag."
         },
         {
-          "value": "fractals",
-          "definition": "Self-similar patterns.",
+          "value": "flickering_pattern",
+          "definition": "A patch, shape or pattern whose brightness or color alternates at a set rate, usually to drive a steady-state response: a flashing checkerboard, a flickering square or light.",
           "hed_tags": [
             "Pattern"
           ],
           "hed_note": "Nearest tag."
         },
         {
-          "value": "flashing_checkerboard",
-          "definition": "A checkerboard whose squares swap color at a set rate.",
-          "hed_tags": [
-            "Pattern"
-          ],
-          "hed_note": "Nearest tag."
+          "value": "lights",
+          "definition": "A light with no form or pattern of its own that comes on, goes off or flashes: a lamp, an LED, a flash of the whole visual field. A light or pattern that flickers at a set rate is `flickering_pattern`.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "game_objects",
@@ -259,11 +271,13 @@
         },
         {
           "value": "tones",
-          "definition": "Pure tones of one frequency.",
+          "definition": "Simple synthesized sounds with no meaning of their own: a pure tone, a complex tone, a beep, a buzz.",
           "hed_tags": [
-            "Tone"
+            "Tone",
+            "Beep",
+            "Buzz"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "The tag is the one for the sound that was used."
         },
         {
           "value": "clicks",
@@ -274,16 +288,8 @@
           "hed_note": "Exact tag."
         },
         {
-          "value": "chord_sequences",
-          "definition": "Musical chords.",
-          "hed_tags": [
-            "Musical-sound"
-          ],
-          "hed_note": "Nearest tag."
-        },
-        {
           "value": "music",
-          "definition": "Music.",
+          "definition": "Musical sound of any length: a single note or chord from an instrument, a chord sequence, a melody, a piece.",
           "hed_tags": [
             "Musical-sound"
           ],
@@ -382,6 +388,18 @@
             "Pain"
           ],
           "hed_note": "Exact tag, under Somatic-attribute."
+        },
+        {
+          "value": "imposed_movement",
+          "definition": "Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "neuromodulation",
+          "definition": "Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         }
       ]
     },
@@ -429,13 +447,13 @@
         },
         {
           "value": "social_interaction",
-          "definition": "A real or simulated other person takes part: a partner or opponent, a confederate, a computer agent presented as a person.",
+          "definition": "A real or simulated other person takes part: a partner or opponent, a confederate, a computer agent presented as a person. When the participant is not told that the other is simulated or a confederate, the facet `deception` says so.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "being_observed",
-          "definition": "The participant is watched or judged while doing the task: an audience, an observer, being recorded.",
+          "definition": "The participant is watched or judged as part of the design: an audience, an observer, or a recording the participant is told will be evaluated.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -448,49 +466,60 @@
       ]
     },
     {
-      "facet": "task_io_device",
-      "question": "What equipment delivers the task and collects the response?",
-      "description": "The equipment the task is delivered on and the response is collected through: the screen and keyboard of a computer task, a button box, a touchscreen tablet, a microphone for spoken answers, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.",
+      "facet": "deception",
+      "question": "Is the participant misled about the task?",
+      "description": "Whether the design depends on the participant believing something about the task that is not so, and what the false belief is about. A task without deception has no value here. Not telling the participant the hypothesis is not deception; neither is feedback that is right only some of the time when the participant is told so, a perceptual illusion, or a memory test that was not announced. A sham or placebo version of something applied to the participant from outside the game - a drug, a brain stimulation - is blinding, a property of the study and not of the task, and is not a value; a sham version of something inside the game is, as when the feedback shown is not the participant's own.",
       "values": [
         {
-          "value": "keyboard",
-          "definition": "A full computer keyboard.",
-          "hed_tags": [
-            "Keyboard"
-          ],
-          "hed_note": "Exact tag."
+          "value": "result",
+          "definition": "What the participant is shown or given as the result of what they do is arranged, and presented as their own: a game rigged to be won or lost, false feedback about performance, a replay of another person's signal shown as neurofeedback.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
-          "value": "keypad",
-          "definition": "A small block of keys.",
-          "hed_tags": [
-            "Keypad"
-          ],
-          "hed_note": "Exact tag."
+          "value": "partner",
+          "definition": "The other party is not who or what the participant is told: a computer or a recording presented as a person, a confederate presented as another participant.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         },
         {
-          "value": "button_box",
-          "definition": "A response box with one or more buttons.",
+          "value": "purpose",
+          "definition": "The participant is given a purpose for the task other than the real one: a cover story, a test presented as something else.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        }
+      ]
+    },
+    {
+      "facet": "task_io_device",
+      "question": "What equipment delivers the task and collects the response?",
+      "description": "The equipment the task is delivered on and the response is collected through: the screen and keys of a computer task, a touchscreen tablet, a microphone for spoken answers, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.",
+      "values": [
+        {
+          "value": "keys_or_buttons",
+          "definition": "Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`.",
           "hed_tags": [
+            "Keyboard",
+            "Keypad",
             "Push-button"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "The tag is the one for the device that was used."
         },
         {
           "value": "mouse",
-          "definition": "A computer mouse.",
+          "definition": "A computer mouse, a trackball or a trackpad: a pointer moved by the hand, and the buttons on the device. It is the value also when the device is used only for its buttons, as when a left or right click is the response.",
           "hed_tags": [
             "Computer-mouse"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag."
         },
         {
-          "value": "touchscreen",
-          "definition": "A touch-sensitive screen, including phones and tablets.",
+          "value": "touch_surface",
+          "definition": "A surface or a set of targets that registers where it is touched: a touch-sensitive screen, including phones and tablets, or a panel of touch-sensitive targets set out within reach. A trackpad that moves a pointer is `mouse`.",
           "hed_tags": [
             "Touchscreen"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "Exact tag for a touchscreen; nearest tag for touch-sensitive targets that are not a screen, for which HED has no tag."
         },
         {
           "value": "joystick",
@@ -501,8 +530,14 @@
           "hed_note": "Exact tag."
         },
         {
+          "value": "vehicle_controls",
+          "definition": "The controls of a driver's or pilot's station in a real or simulated vehicle: a steering wheel and pedals, handlebars, a flight yoke and throttle, a gear lever. The value covers whichever of them the task uses.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        },
+        {
           "value": "pedal",
-          "definition": "A foot pedal or foot switch.",
+          "definition": "A foot pedal or foot switch used to respond; the pedals of a vehicle are `vehicle_controls`.",
           "hed_tags": [
             "Pedal"
           ],
@@ -550,19 +585,19 @@
         },
         {
           "value": "computer_screen",
-          "definition": "A monitor or laptop screen.",
+          "definition": "The computer's flat image, however it reaches the eyes: a monitor, a laptop screen, a projector and screen seen directly or through a mirror, or goggles that show the same flat image and do not follow the head.",
           "hed_tags": [
             "Computer-screen"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "Exact tag for a monitor; nearest tag for a projected image or for goggles, for which HED has no tag."
         },
         {
-          "value": "head_mounted_display",
-          "definition": "A headset display, as in virtual reality.",
+          "value": "immersive_display",
+          "definition": "A display that puts the scene all around the participant, so that turning the head changes what is seen: a virtual-reality headset, a CAVE, a dome, the wrap-around screens of a vehicle simulator.",
           "hed_tags": [
             "Head-mounted-display"
           ],
-          "hed_note": "Exact tag."
+          "hed_note": "Exact tag for a headset; nearest tag for a room or simulator display, for which HED has no tag."
         },
         {
           "value": "headphones",
@@ -588,13 +623,13 @@
         },
         {
           "value": "handheld_controller",
-          "definition": "A hand-held game or virtual-reality controller.",
+          "definition": "A hand-held controller with sticks or buttons: a gamepad, a virtual-reality controller, the remote of a drone or a model car.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
-          "value": "brain_stimulator",
-          "definition": "A device that stimulates the brain directly, such as a transcranial magnetic stimulation coil.",
+          "value": "stimulator",
+          "definition": "A device that applies stimulation directly to the body or the brain: a magnetic coil, electrodes on the scalp or the skin, a thermode, a vibrator, an air puff. What it applies is named by stimulus_type.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -609,13 +644,31 @@
           "definition": "A hand grip that measures how hard the participant squeezes.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "brain_computer_interface",
+          "definition": "The player's recorded brain signal is the input to the task: it is turned into a choice, a movement or a display the player tries to change.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "stationary_movement_device",
+          "definition": "A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort.",
+          "hed_tags": [],
+          "hed_note": "No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one."
+        },
+        {
+          "value": "body_moving_device",
+          "definition": "A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`.",
+          "hed_tags": [],
+          "hed_note": "No standard tag for the class; a motion platform has HED's Motion-platform."
         }
       ]
     },
     {
       "facet": "trial_structure",
       "question": "How is the run of trials delivered?",
-      "description": "How the run of trials is delivered to the participant: one trial after another at a set pace, or when the participant is ready, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.",
+      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.",
       "values": [
         {
           "value": "continuous_recording",
@@ -627,7 +680,7 @@
         },
         {
           "value": "fixed_time_trials",
-          "definition": "Trials come at a set pace with fixed timing, whatever the participant does.",
+          "definition": "The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds.",
           "hed_tags": [
             "Discrete"
           ],
@@ -635,7 +688,7 @@
         },
         {
           "value": "self_paced_trials",
-          "definition": "The participant starts each trial when ready.",
+          "definition": "The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -662,21 +715,29 @@
     {
       "facet": "feedback",
       "question": "Does the participant learn how they did, and when?",
-      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some say right or wrong after every trial; some show a score at the end of a block.",
+      "description": "Whether the participant finds out how they did, and when. A task that gives no feedback has no value here. Some show after every trial how it came out; some show a score at the end of a block; some show a running display while the participant acts.",
       "values": [
         {
           "value": "trial_feedback",
-          "definition": "Right or wrong after each trial.",
+          "definition": "After each trial the participant is shown how it came out: right or wrong, what was won or lost, or what the system took their response to be.",
           "hed_tags": [
             "Feedback",
             "Correct-action",
             "Incorrect-action"
           ],
-          "hed_note": "Exact tags: Feedback with Correct-action or Incorrect-action."
+          "hed_note": "Feedback is the exact tag; Correct-action or Incorrect-action is added when the feedback says right or wrong."
         },
         {
           "value": "block_feedback",
           "definition": "A score or summary at the end of a run.",
+          "hed_tags": [
+            "Feedback"
+          ],
+          "hed_note": "Exact tag; HED has no tag for the timing."
+        },
+        {
+          "value": "continuous_feedback",
+          "definition": "A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score.",
           "hed_tags": [
             "Feedback"
           ],
@@ -687,11 +748,11 @@
     {
       "facet": "experimental_environment",
       "question": "Where is the participant while doing the task?",
-      "description": "Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list.",
+      "description": "Where the participant is while doing the task. The ordinary lab setting is the default and gets no value. The values come from HED's Environmental-property list, except `clinical_setting`, which HED does not have yet.",
       "values": [
         {
           "value": "virtual_world",
-          "definition": "An immersive computer-generated scene, usually through a headset.",
+          "definition": "A computer-generated world the participant moves through or acts in, on a screen, a projection or a headset.",
           "hed_tags": [
             "Virtual-world"
           ],
@@ -720,6 +781,59 @@
             "Outdoors"
           ],
           "hed_note": "Exact tag."
+        },
+        {
+          "value": "clinical_setting",
+          "definition": "At the bedside on a hospital ward or in an operating room, where the participant is a patient under care.",
+          "hed_tags": [],
+          "hed_note": "No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (Kay, 2026-12-07)."
+        }
+      ]
+    },
+    {
+      "facet": "participant_state",
+      "question": "What state is the participant in while doing the task?",
+      "description": "The participant's state of consciousness while the task runs. Awake is the default and gets no value. A value is listed when it holds for any part of the task. The value asleep says only that the participant sleeps; a sleep stage is listed beside it when the design places the task, or a part of it, in that stage.",
+      "values": [
+        {
+          "value": "asleep",
+          "definition": "The participant is asleep while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Asleep"
+          ],
+          "hed_note": "Exact tag."
+        },
+        {
+          "value": "sleep_stage_n1",
+          "definition": "The participant is in stage N1 of sleep, the light sleep at the transition from waking, while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Sleep-stage-N1"
+          ],
+          "hed_note": "Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema."
+        },
+        {
+          "value": "sleep_stage_n2",
+          "definition": "The participant is in stage N2 of sleep, the non-REM stage with sleep spindles and K-complexes, while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Sleep-stage-N2"
+          ],
+          "hed_note": "Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema."
+        },
+        {
+          "value": "sleep_stage_n3",
+          "definition": "The participant is in stage N3 of sleep, the deep non-REM stage (slow-wave sleep), while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Sleep-stage-N3"
+          ],
+          "hed_note": "Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema."
+        },
+        {
+          "value": "sleep_stage_rem",
+          "definition": "The participant is in REM (rapid eye movement) sleep, while the task, or a part of it, runs.",
+          "hed_tags": [
+            "Sleep-stage-REM"
+          ],
+          "hed_note": "Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema."
         }
       ]
     },

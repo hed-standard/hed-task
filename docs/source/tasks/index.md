@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 110 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 113 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the standard form of the task (its game
@@ -13,9 +13,9 @@ Tasks are filed under 20 **task families** by what the participant does,
 not by which process the task is thought to measure. The list of cognitive processes covers that
 other axis, and the two cross-link. Families are organizational, not a hierarchy. Every
 task has one **primary** family, where its page is filed, and may be cross-listed under
-others as a **secondary** member; 15 tasks are cross-listed at present. The
+others as a **secondary** member; 17 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-15 memberships are marked `review`. The
+17 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -46,19 +46,19 @@ Ways in:
 | [Visual search and tracking tasks](families/visual_search_and_tracking.md) | 4 | 2 |
 | [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md) | 6 | 1 |
 | [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md) | 5 | 3 |
-| [Short-term and working memory tasks](families/working_memory_span.md) | 8 | - |
+| [Short-term and working memory tasks](families/working_memory_span.md) | 8 | 1 |
 | [Recall and recognition memory tests](families/recall_and_recognition.md) | 9 | - |
 | [Memory control and prospective memory tasks](families/memory_control.md) | 4 | - |
-| [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 5 | - |
+| [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 5 | 1 |
 | [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) | 10 | 1 |
-| [Motor performance and speeded response tasks](families/motor_performance.md) | 5 | 2 |
-| [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 8 | - |
+| [Motor performance and speeded response tasks](families/motor_performance.md) | 6 | 2 |
+| [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
 | [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
 | [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 1 |
 | [Emotion elicitation and regulation tasks](families/emotion.md) | 4 | - |
 | [Language comprehension and production tasks](families/language.md) | 9 | 1 |
 | [Spatial cognition and navigation tasks](families/spatial_navigation.md) | 3 | - |
-| [Spontaneous thought tasks](families/spontaneous_thought.md) | 1 | 1 |
+| [Spontaneous thought tasks](families/spontaneous_thought.md) | 2 | 1 |
 | [Self-report tasks](families/self_report.md) | 1 | 2 |
 
 ```{toctree}

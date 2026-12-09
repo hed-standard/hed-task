@@ -38,7 +38,7 @@ are curated lists rather than open contributions.
 
 |  | The Catalog | CogPO |
 |---|---|---|
-| Experimental paradigms | 106 tasks | 83 classes (84 on the wiki) |
+| Experimental paradigms | 113 tasks | 83 classes (84 on the wiki) |
 | Cognitive processes | 172 | not modelled |
 | Variants | {{ n_variants }} | not modelled |
 | Stimulus, response and instruction vocabularies | facets, anchored on HED tags | 6 vocabularies, about 100 values |
@@ -94,9 +94,9 @@ have no counterpart, and nothing in CogPO says that the Stroop task engages sele
 attention and interference control. This is the largest difference and it is by design:
 CogPO left "what is measured" to BrainMap's separate behavioral-domain taxonomy.
 
-**Scope.** 36 CogPO classes have no counterpart in the Catalog. Fifteen are paradigms the
-Catalog could list and does not: Braille reading, deception, counting or calculation,
-divided auditory attention, film viewing, motor imagery, visual imagery, music
+**Scope.** 34 CogPO classes have no counterpart in the Catalog. Thirteen are paradigms the
+Catalog could list and does not: Braille reading, deception,
+divided auditory attention, film viewing, visual imagery, music
 comprehension or production, olfactory discrimination, overt reading, covert and overt
 recitation, video games, and covert and overt word stem completion. Eleven are
 physiological procedures or interventions (acupuncture, breath holding, chewing, eating,
@@ -105,7 +105,7 @@ are motor acts (grasping, pointing, drawing, writing, whistling, flexion or exte
 three are broad perceptual classes and one is the flashing checkerboard. The Catalog's
 task criteria exclude the last four groups deliberately.
 
-In the other direction, 34 of the Catalog's 106 tasks have no CogPO class at all and 26
+In the other direction, 39 of the Catalog's 113 tasks have no CogPO class at all and 26
 more fall only under a broad class such as Reward Task or Visual Attention. CogPO has no
 economic games, no metacognition, no priming, no spatial navigation, no implicit
 learning, no complex span, no stop-signal and no questionnaire.
@@ -136,7 +136,7 @@ vocabularies meet value by value, and what each has that the other lacks.
 
 ## What the comparison changes
 
-For the Catalog, CogPO is a source of vocabulary more than of paradigms. The fifteen
+For the Catalog, CogPO is a source of vocabulary more than of paradigms. The fourteen
 task-shaped classes the Catalog lacks are candidates for the issue tracker, not
 omissions: most describe imaging-era block designs (film viewing, overt reading,
 recitation) whose event structure is thin.

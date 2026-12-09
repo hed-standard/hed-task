@@ -1,0 +1,242 @@
+"""Tests of src/paper_models.py: the template, the checker and the quotation lookup."""
+
+import copy
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+
+import jsonschema  # noqa: E402
+
+import paper_models  # noqa: E402
+
+DATA_DIR = ROOT / "data"
+MODELS_DIR = DATA_DIR / "paper_models"
+
+
+def _filled_entry(vocab):
+    """Return a model whose one task is the standard form of a catalog task, with a gap row."""
+    model = paper_models.new_model(vocab, hedtsk_id="hedtsk_eriksen_flanker")
+    entry = model["tasks"][0]
+    entry["task_label"] = "flankers"
+    entry["catalog_match"]["relation"] = "standard_form"
+    model["sessions"][0].update({"label": "session", "order": "fixed"})
+    model["sessions"][0]["parts"] = [{"what": "flanker task", "task_label": "flankers", "catalog_task": "", "note": ""}]
+    return model
+
+
+class PaperModelTestCase(unittest.TestCase):
+    """Shared setup: the vocabulary and the schema, loaded once."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.vocab = paper_models.Vocabulary(DATA_DIR)
+        cls.schema = json.loads((DATA_DIR / "schemas" / "paper_task_model.schema.json").read_text(encoding="utf-8"))
+
+    def check(self, model, texts=None, stem="model"):
+        """Write a model to a temporary file and return the checker's (problems, notes)."""
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / f"{stem}.json"
+            path.write_text(json.dumps(model), encoding="utf-8")
+            return paper_models.check_file(self.vocab, path, self.schema, texts)
+
+
+class TestTemplate(PaperModelTestCase):
+    """What `new` writes."""
+
+    def test_blank_template_matches_the_schema(self):
+        model = paper_models.new_model(self.vocab)
+        jsonschema.Draft7Validator(self.schema).validate(model)
+        self.assertEqual(model["template_version"], paper_models.TEMPLATE_VERSION)
+
+    def test_template_file_is_what_new_writes(self):
+        on_disk = json.loads((MODELS_DIR / "template.json").read_text(encoding="utf-8"))
+        self.assertEqual(on_disk, paper_models.new_model(self.vocab))
+
+    def test_every_game_type_gives_a_valid_entry_with_all_its_rules(self):
+        for game_type, rules in self.vocab.rules.items():
+            with self.subTest(game_type=game_type):
+                model = paper_models.new_model(self.vocab, game_type)
+                jsonschema.Draft7Validator(self.schema).validate(model)
+                self.assertEqual(set(model["tasks"][0]["rules"]), set(rules))
+
+    def test_entry_from_a_catalog_task_does_not_differ_from_it(self):
+        model = _filled_entry(self.vocab)
+        self.assertEqual(paper_models.catalog_differences(self.vocab, model["tasks"][0]), [])
+        problems, _notes = self.check(model)
+        self.assertEqual(problems, [])
+
+    def test_population_is_not_compared_with_the_catalog(self):
+        model = _filled_entry(self.vocab)
+        entry = model["tasks"][0]
+        entry["task_facets"]["population"]["value"] = ["older_adults", "patients"]
+        self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
+        entry["task_facets"]["feedback"]["value"] = ["block_feedback"]
+        differences = paper_models.catalog_differences(self.vocab, entry)
+        self.assertEqual(len(differences), 1)
+        self.assertIn("facet feedback", differences[0])
+
+
+class TestChecker(PaperModelTestCase):
+    """What the checker accepts and rejects."""
+
+    def setUp(self):
+        self.model = _filled_entry(self.vocab)
+        self.entry = self.model["tasks"][0]
+        self.rule = next(iter(self.entry["rules"]))
+
+    def test_value_outside_the_vocabulary_is_a_problem(self):
+        self.entry["rules"][self.rule]["value"] = "not_a_value"
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("not in the vocabulary" in p for p in problems))
+
+    def test_evidence_must_name_a_listed_source(self):
+        self.entry["game_type"]["evidence"] = [{"source": "lab_notebook", "where": "page 3", "quote": ""}]
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("lab_notebook" in p for p in problems))
+
+    def test_evidence_from_a_listed_source_is_accepted(self):
+        self.entry["game_type"]["evidence"] = [{"source": "paper", "where": "Methods", "quote": "a quotation"}]
+        problems, _notes = self.check(self.model)
+        self.assertEqual(problems, [])
+
+    def test_answer_with_a_basis_needs_a_fit(self):
+        self.entry["rules"][self.rule]["fit"] = ""
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("needs a fit" in p for p in problems))
+
+    def test_nearest_needs_a_named_gap(self):
+        self.entry["rules"][self.rule]["fit"] = "nearest"
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("name the gap" in p for p in problems))
+        self.entry["not_in_vocabulary"] = [
+            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        problems, notes = self.check(self.model)
+        self.assertEqual(problems, [])
+        self.assertTrue(any("1 answers use the nearest value" in n for n in notes))
+
+    def test_game_type_without_reasoning_is_noted(self):
+        self.entry["game_type"]["reasoning"] = ""
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("game_type has no reasoning" in n for n in notes))
+        self.entry["game_type"]["reasoning"] = "The answer depends only on the stimulus just shown."
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_type has no reasoning" in n for n in notes))
+
+    def test_empty_game_model_limits_is_noted_when_an_answer_does_not_fit(self):
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_model_limits" in n for n in notes))
+        self.entry["rules"][self.rule]["fit"] = "nearest"
+        self.entry["not_in_vocabulary"] = [
+            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("game_model_limits is empty" in n for n in notes))
+        self.entry["game_model_limits"] = "The rule has no value for what this task asks."
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_model_limits" in n for n in notes))
+
+    def test_empty_rule_is_a_problem_unless_its_fit_is_none(self):
+        self.entry["rules"][self.rule]["value"] = ""
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("has no answer" in p for p in problems))
+        self.entry["rules"][self.rule]["fit"] = "none"
+        self.entry["not_in_vocabulary"] = [
+            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        problems, _notes = self.check(self.model)
+        self.assertEqual(problems, [])
+
+    def test_fit_none_with_a_value_is_a_problem(self):
+        self.entry["rules"][self.rule]["fit"] = "none"
+        self.entry["not_in_vocabulary"] = [
+            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("fit is `none` but a value is given" in p for p in problems))
+
+    def test_empty_game_type_needs_the_gap_named(self):
+        model = paper_models.new_model(self.vocab)
+        model["tasks"][0]["motivators"]["incentive"].update(
+            {"value": ["instructions_only"], "basis": "assumed", "fit": "exact"}
+        )
+        problems, _notes = self.check(model)
+        self.assertTrue(any("game_type is empty" in p for p in problems))
+        model["tasks"][0]["not_in_vocabulary"] = [
+            {"part": "game_type", "proposed": "imagine_action", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        problems, _notes = self.check(model)
+        self.assertEqual(problems, [])
+
+    def test_stated_only_by_a_dataset_file_is_noted(self):
+        self.model["sources"].append(
+            {"id": "dataset_readme", "kind": "dataset_file", "description": "README", "read": "full_text", "read_on": ""}
+        )
+        answer = self.entry["rules"][self.rule]
+        answer["basis"] = "stated"
+        answer["evidence"] = [{"source": "dataset_readme", "where": "Tasks", "quote": "a quotation"}]
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("only by a dataset file" in n for n in notes))
+
+    def test_session_part_must_name_an_existing_task(self):
+        self.model["sessions"][0]["parts"][0]["task_label"] = "no such task"
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("is not the task_label" in p for p in problems))
+
+    def test_duplicate_source_ids_are_a_problem(self):
+        self.model["sources"].append(copy.deepcopy(self.model["sources"][0]))
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("same id" in p for p in problems))
+
+
+class TestQuotations(PaperModelTestCase):
+    """The lookup of quotations in extracted source text."""
+
+    TEXT = "Participants pressed a but-\nton with the left or right hand. The array was shown for 200 ms."
+
+    def lookup(self, quote, source="paper"):
+        model = _filled_entry(self.vocab)
+        model["sources"].append({"id": "supplement", "kind": "supplement", "description": "", "read": "", "read_on": ""})
+        model["tasks"][0]["game_type"]["evidence"] = [{"source": source, "where": "Methods", "quote": quote}]
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "model.md").write_text(self.TEXT, encoding="utf-8")
+            return paper_models.check_quotations(model, "model", Path(folder))
+
+    def test_quotation_is_found_across_a_line_break_and_a_hyphen(self):
+        notes = self.lookup("Participants pressed a button with the left or right hand.")
+        self.assertEqual(notes, ["1 quotations looked up in the extracted text, 0 not found"])
+
+    def test_quotation_with_words_left_out_is_found_by_its_pieces(self):
+        notes = self.lookup("Participants pressed a button ... The array was shown for 200 ms.")
+        self.assertIn("0 not found", notes[-1])
+
+    def test_changed_wording_is_not_found(self):
+        notes = self.lookup("Participants pressed a key with the left or right hand.")
+        self.assertIn("1 not found", notes[-1])
+        self.assertTrue(notes[0].startswith("quotation not found in model.md"))
+
+    def test_missing_text_file_is_reported_once(self):
+        notes = self.lookup("Anything at all, quoted from it.", source="supplement")
+        self.assertEqual(len(notes), 1)
+        self.assertIn("model_supplement.md", notes[0])
+
+
+class TestModelsInTheRepository(PaperModelTestCase):
+    """Every model file under data/paper_models/ passes the checker."""
+
+    def test_every_model_has_no_problems(self):
+        files = sorted(p for p in MODELS_DIR.glob("*.json") if p.name != "template.json")
+        self.assertTrue(files)
+        for path in files:
+            with self.subTest(model=path.name):
+                problems, _notes = paper_models.check_file(self.vocab, path, self.schema)
+                self.assertEqual(problems, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

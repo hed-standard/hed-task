@@ -24,7 +24,7 @@ parts. A variant states only what it changes.
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
   - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -93,7 +93,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Blocked Pro/Anti-Saccade
 
     `hedvar_anti_saccade__blocked_pro_anti_saccade`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
   - -
   - Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the standard form and the prosaccade control.
 * - Emotional Anti-Saccade

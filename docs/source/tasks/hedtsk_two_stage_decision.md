@@ -24,16 +24,16 @@ parts. A variant states only what it changes.
   - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
   - *Does what pays change?* <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-reward-goal">reward goal</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
   - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -98,6 +98,10 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - The transition probabilities are taught before the task, while the second-stage reward probabilities are still learned by experience.
 ```
+
+## Studies compared with this task
+
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

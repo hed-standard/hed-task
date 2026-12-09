@@ -1,0 +1,981 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Srisrisawang, N., & Müller-Putz, G. R. (2024). Simultaneous encoding of speed, distance, and direction in discrete reaching: an EEG study. Journal of Neural Engineering, 21(6), 066042.",
+    "doi": "10.1088/1741-2552/ada0ea",
+    "pmid": "",
+    "url": "https://doi.org/10.1088/1741-2552/ada0ea",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000162",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000162"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material of the paper: by the paper's account a table of rejected EEG channels and figures of further behavioural, MRCP and classification results. It is not cited for the methods of the task. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000162 (BNCI 2025-001), a MOABB re-release of the data of this paper.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000162.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants_sidecar",
+      "kind": "dataset_file",
+      "description": "participants.json of NEMAR dataset nm000162.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of NEMAR dataset nm000162.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "experiment day",
+      "description": "One session of about 4 to 5 hours. After the task is explained and the EEG cap is fitted, the participant does an eye block (cued saccades, blinks and rest), a short tutorial of the reaching movement without EEG, the trial blocks of the reaching task (ten sub-blocks of three runs, with self-paced pauses between runs), and a second eye block.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods 2.1.4, Experimental design",
+          "quote": "The experiment consisted of four parts: eye block 1, tutorial, trial blocks, and eye block 2 (figure 1(c))."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.1.4, Experimental design",
+          "quote": "The eye blocks were separated into two blocks at the beginning and end of the experiment to ensure the data captured any non-stationary signal changes over time."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.1.4, Experimental design",
+          "quote": "The trial blocks consisted of ten sub-blocks, each lasting around 15–20 min. A sub-block was further divided into three runs, each lasting 4–5 min. The participants had a self-paced pause in between the runs."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.1.4, Experimental design",
+          "quote": "The whole experiment lasted around 4–5 h."
+        }
+      ],
+      "reasoning": "The paper lists the four parts in this order and places the eye blocks at the beginning and the end, so the order is fixed. The paper does not say that the experiment was spread over more than one day.",
+      "parts": [
+        {
+          "what": "explanation of the task, EEG cap fitting and measurement of electrode positions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task; the task was explained verbally and in writing."
+        },
+        {
+          "what": "eye block 1: horizontal and vertical saccades, blinking and rest, each on a visual cue",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Recorded to train the eye-artifact correction model; not modeled here because the paper describes it in one sentence (no durations, trial counts or cue form). Its rest part alone would be hedtsk_rest."
+        },
+        {
+          "what": "tutorial of the reaching movement",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Practice. The hand position was shown on the screen only here, and the experimenter corrected the movement; no EEG was recorded."
+        },
+        {
+          "what": "trial blocks of the reaching task",
+          "task_label": "Four-direction center-out reaching with quick or slow speed and near or far distance",
+          "catalog_task": "",
+          "note": "Ten sub-blocks of about 15-20 min, each of three runs of about 4-5 min, with self-paced pauses between runs; 960 trials in all."
+        },
+        {
+          "what": "eye block 2: the same eye movements as eye block 1",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "At the end of the experiment."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Four-direction center-out reaching with quick or slow speed and near or far distance",
+      "experiment": "The only task of the study analysed with EEG, run between two eye blocks that serve the artifact correction.",
+      "summary": "A white cue at the center of a 5 x 5 grid of dots glides up, down, left or right, quickly or slowly, to a near or far dot while the participant follows it with the eyes. When it stops the participant waits at least a second and then, with the right hand hidden from view and the eyes still on the cue, makes one smooth whole-arm movement that copies it: the same direction, about 5 or 10 cm, at the cue's speed. The cue turns green or red for a second to say whether the direction was right, and then the same is done back toward the center.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "we designed an experimental paradigm based on the four-direction COT, where the participant performed discrete reaching in different directions, speeds, and distances on a self-paced basis."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 2.1.4, Experimental design",
+            "quote": "When the cue stopped, they should wait for at least 1 s before mimicking the same type of movement while keeping their eyes fixated on the cue."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 2.1.3, Hand movement recording",
+            "quote": "A blanket was placed over the box to cover the front side of the box and obstruct participants from looking at their right hand."
+          },
+          {
+            "source": "paper",
+            "where": "Results 3.1, Behavioral analysis",
+            "quote": "We extracted movement duration (from movement onset to movement offset), response time (from cue stop to movement onset), maximum speed, and movement distance from each trial for each participant."
+          }
+        ],
+        "reasoning": "The participant makes a real arm movement whose direction, speed and extent are set by the demonstration, and what is measured is the movement's kinematics and the EEG that goes with its preparation and execution, which is Make a movement. It is not Keep control: the hand and any cursor are hidden during the trials (the hand position is shown only in the tutorial), the cue has stopped before the hand moves, and nothing is steered while the participant watches it; the only visual result comes after the movement. It is not Respond under a rule: the movement is not a way to report a classification of the cue (only its direction is scored as right or wrong, and the speed and distance are graded quantities that the analysis even re-labels by what was actually done), and the study's question is how the movement parameters are encoded. It is not Imagine performing an action, since the movement is made. The game type has no rule questions; what they would need to say is named under not_in_vocabulary."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The participants were compensated with a monetary reward of 10 euro per hour."
+            }
+          ],
+          "reasoning": "The payment is per hour of taking part, not tied to performance, so it is not a motivator. The green or red cue is feedback, recorded under the feedback facet. No speed or accuracy emphasis beyond matching the cue is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The trial blocks are one phase of the same task throughout. The tutorial is practice before the recording and is placed in the session, not as a phase; no decoder is calibrated or used online."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "A trial (see figure 1(c)) began with the appearance of a 5 × 5 grid of dots and a white cue at the center of the screen."
+            }
+          ],
+          "reasoning": "The cue, the grid and the feedback color are all on the screen. The feel of the participant's own movement is the response, not information the design provides, so proprioceptive is not listed."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "A trial (see figure 1(c)) began with the appearance of a 5 × 5 grid of dots and a white cue at the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "After 1 s, the cue started to move in one direction (up, down, left, or right) with one of the speeds (quick or slow) toward one of the grid dots"
+            }
+          ],
+          "reasoning": "The material is a grid of dots and a single moving cue, simple geometric marks. The paper does not give the cue's shape or size; a dot or disc is assumed from the figure description, so shapes is the value. The moving cue is a demonstration of the movement, not a video or point-light display."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is told what to do and the feedback is computed from the real hand movement; nothing in the paper suggests the participant is misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "motion_capture",
+            "mouse"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "Participants were seated in a comfortable chair in front of a computer monitor with a motion capture box on their right side (figure 1(a))."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "The camera tracked the position of the hand via a pink marker placed on the right index finger."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.1, Participants",
+              "quote": "All the participants used their right hand to hold a computer mouse."
+            }
+          ],
+          "reasoning": "The cue is shown on a monitor and the hand position, from which the movement and the feedback are computed, is recorded by a camera tracking a marker, which is motion capture. The paper also says each participant held a computer mouse in the right hand; the device is named by what it physically is, so mouse is listed, although the paper does not say whether the mouse's own signal was recorded or used. The camera-based tracking is what the analysis uses."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "where the participant performed discrete reaching in different directions, speeds, and distances on a self-paced basis."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "If no movement was detected within 10 s, the trial ended immediately."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Summary of conditions that were randomized for each trial: direction (up, down, left, or right), distance (near or far), and speed (slow or fast)."
+            }
+          ],
+          "reasoning": "After the cue stops the trial waits for the participant's movement (up to 10 s), so the trials are self-paced; direction, distance and speed are drawn at random for each trial, so the conditions are mixed within blocks."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The actual direction of the movement was determined and used to visualize feedback in the form of the cue color for 1 s (green for correct or red for incorrect direction)."
+            }
+          ],
+          "reasoning": "Feedback follows each movement, outward and inward, and says only whether the direction was right; there is no feedback on speed or distance in the trial blocks."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.1, Participants",
+              "quote": "Twenty participants were recruited (12 male, 8 female), with a mean age of 26.1 ± 4.1 year."
+            }
+          ],
+          "reasoning": "A mean of 26 years with a standard deviation of 4 places the group in the young-adult range; the age range is not given, so a few participants may have been just over 30. Nothing says they were patients."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_speed",
+          "value": "slow or quick: the cue moves for 1.2 s (slow) or 0.4 s (quick) in the near condition and 2.4 s or 0.8 s in the far condition",
+          "unit": "s per cue movement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "In the near condition, the cue took 1.2 s for slow and 0.4 s for quick to move, respectively. In the far condition, the duration of the movement was doubled (2.4 s and 0.8 s for slow and quick) (figure 1(b))."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "The hand position was mapped onto the screen such that 5 cm in physical space equals the distance between each dot shown during the trial (figure 1(b))."
+            }
+          ],
+          "reasoning": "The durations are stated. Worked out by the coder, not stated: with the instructed 5 and 10 cm, the speeds in hand space are about 4.2 cm/s (slow) and 12.5 cm/s (quick), the same for near and far at each speed level. The paper gives the cue's speed on the screen in neither unit, and does not say that near is one grid step."
+        },
+        {
+          "setting": "movement_amplitude",
+          "value": "near about 5, far about 10",
+          "unit": "cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively, while trying to match the speed of the movement to the speed of the cue."
+            }
+          ],
+          "reasoning": "The executed distances averaged 8.7 and 15.6 cm."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "directions (up, down, left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "After 1 s, the cue started to move in one direction (up, down, left, or right)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1",
+          "unit": "s from the appearance of grid and cue to the start of the cue's movement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "After 1 s, the cue started to move"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_delay",
+          "value": "1 (trials started earlier than 0.5 s were rejected)",
+          "unit": "s after the cue stops",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "When the cue stopped, they should wait for at least 1 s before mimicking the same type of movement"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Processing pipeline",
+              "quote": "Despite the imposed 1 s waiting time between when the cue stopped and the movement initiation, the participants did not strictly adhere to it and tended to move earlier than 1 s in several trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "10",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "If no movement was detected within 10 s, the trial ended immediately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s of feedback color",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "visualize feedback in the form of the cue color for 1 s (green for correct or red for incorrect direction)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2",
+          "unit": "s of blank screen between trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "Consequently, the screen turned blank for 2 s, indicating a trial break period (figure 1(c))."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "960 movements per participant (480 outward-inward sequences): 30 movements for each of 32 conditions (2 speeds x 2 distances x 4 directions x outward or inward); 60 per condition when outward and inward are pooled",
+          "unit": "movements",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "There were 32 conditions (2 speed × 2 distance × 4 direction × 2 inward/outward), each with 30 trials per class (TPCs), equivalent to 960 trials per participant."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "conditions were combined later, leading to 60 TPC for 16 conditions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Classification",
+              "quote": "The models were fitted to classify in the following conditions: Slow vs Quick, Near vs. Far, Inward vs. Outward, and four directions (Up, Down, Left, and Right)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Classification",
+              "quote": "The chance levels of 2-, 4-, 8-, and 16-class problems were determined with the total number of trials of 853 trials"
+            },
+            {
+              "source": "paper",
+              "where": "Results 3.2, MRCP",
+              "quote": "Note that a trial began with the outward movement in one direction followed by the inward movement in the opposite direction."
+            }
+          ],
+          "reasoning": "The design paragraph calls the outward-plus-inward sequence a trial, but every count and analysis treats each movement as a trial: outward and inward are separate conditions of 30 trials each, they are pooled into 16 movement conditions of 60, and the classifiers separate inward from outward trials in a pool of about 853. So the 960 are single movements, 480 outward-inward sequences."
+        },
+        {
+          "setting": "block_duration",
+          "value": "15-20 min per sub-block of three runs",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The trial blocks consisted of ten sub-blocks, each lasting around 15–20 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "4-5 min per run",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "A sub-block was further divided into three runs, each lasting 4–5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "4-5",
+          "unit": "h for the whole experiment",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The whole experiment lasted around 4–5 h."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A 5 x 5 grid of dots on a monitor with a white cue that moves from the center to a near or far dot (and back) and turns green or red as feedback; the right hand, holding a computer mouse with a marker on the index finger, moves inside a covered box where a camera tracks it; a stripe of fabric tape on the desk in front of the box is the resting place for the base of the hand and the tracking boundary.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_fixate",
+          "how": "throughout",
+          "note": "The participant follows the moving cue with the eyes and then keeps the eyes on the stopped cue while the hand moves, to keep eye and hand movements apart and limit saccades during the reach. Following the moving cue is smooth pursuit rather than fixation; the vocabulary has no separate task for it."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A 5 x 5 grid of dots and a white cue at its center appear on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "A trial (see figure 1(c)) began with the appearance of a 5 × 5 grid of dots and a white cue at the center of the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 1 s the cue glides up, down, left or right, slowly or quickly, to a near or far dot, and the participant follows it with the eyes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "After 1 s, the cue started to move in one direction (up, down, left, or right) with one of the speeds (quick or slow) toward one of the grid dots (outward movement) with one kind of distance (near or far). During this period, they were instructed to follow the cue with their eyes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "When the cue stops, the participant waits at least 1 s and then, with the right hand hidden in the box and the eyes on the cue, makes one smooth whole-arm movement in the same direction, about 5 cm (near) or 10 cm (far), at the cue's speed. If no movement starts within 10 s the trial ends. After a movement is detected, a 1 s refractory period follows.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "When the cue stopped, they should wait for at least 1 s before mimicking the same type of movement while keeping their eyes fixated on the cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively, while trying to match the speed of the movement to the speed of the cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "Additionally, they should move their hand with the whole arm to avoid wrist rotation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "If no movement was detected within 10 s, the trial ended immediately."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "Additionally, a 1 s refractory period was imposed after each movement was detected."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The cue turns green (correct direction) or red (wrong direction) for 1 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The actual direction of the movement was determined and used to visualize feedback in the form of the cue color for 1 s (green for correct or red for incorrect direction)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The cue turns white again and the same sequence runs back toward the center: the cue moves back, the participant waits, copies the movement back to the start and gets the color feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "At the end of the feedback, the cue turned back to white, and the same sequences were repeated, although the cue moved toward the center (inward movement)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The screen goes blank for 2 s before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "Consequently, the screen turned blank for 2 s, indicating a trial break period (figure 1(c))."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Direction: up, down, left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Summary of conditions that were randomized for each trial: direction (up, down, left, or right), distance (near or far), and speed (slow or fast)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Speed: slow, quick (cue movement 1.2 or 0.4 s near, 2.4 or 0.8 s far)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "In the near condition, the cue took 1.2 s for slow and 0.4 s for quick to move, respectively. In the far condition, the duration of the movement was doubled (2.4 s and 0.8 s for slow and quick) (figure 1(b))."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Distance: near (about 5 cm), far (about 10 cm)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Movement leg: outward (center to dot), inward (dot back to center); every trial has both",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "At the end of the feedback, the cue turned back to white, and the same sequences were repeated, although the cue moved toward the center (inward movement)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Movement duration (movement onset to offset) from the tracked hand position",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Behavioral analysis",
+              "quote": "We extracted movement duration (from movement onset to movement offset), response time (from cue stop to movement onset), maximum speed, and movement distance from each trial for each participant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time (cue stop to movement onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Behavioral analysis",
+              "quote": "response time (from cue stop to movement onset)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Maximum speed of the movement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Behavioral analysis",
+              "quote": "maximum speed, and movement distance from each trial for each participant."
+            }
+          ],
+          "reasoning": "The median maximum speed of each participant was also used to re-label trials as slow or quick by what was actually done."
+        },
+        {
+          "text": "Movement distance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Behavioral analysis",
+              "quote": "We extracted movement duration (from movement onset to movement offset), response time (from cue stop to movement onset), maximum speed, and movement distance from each trial for each participant."
+            }
+          ],
+          "reasoning": "The processing pipeline (Methods 2.2) also uses the median movement distance of each participant as a cutoff to re-label trials near or far by what was actually done."
+        },
+        {
+          "text": "Direction correct or not (used for the feedback and to reject trials)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "The hand position was used to estimate the direction of movement (up, down, left, and right) in real time to provide feedback to the participants at the end of each movement."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Movement-related cortical potentials (low-frequency EEG, channel C1) by condition, aligned to cue stop and to movement onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, MRCP analysis",
+              "quote": "The processed signals were averaged over trials according to the corresponding conditions, first at the participant level."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time-resolved classification accuracy (shrinkage LDA on low-frequency EEG, sensor and source space) for speed, distance, direction and outward vs inward",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Classification",
+              "quote": "The models were fitted to classify in the following conditions: Slow vs Quick, Near vs. Far, Inward vs. Outward, and four directions (Up, Down, Left, and Right)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical sources of the encoding of direction, maximum speed, distance and outward vs inward (general linear model projected with sLORETA)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Encoding model",
+              "quote": "A general linear model (GLM) was utilized to unravel the encoding of the brain with respect to different factors in the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_mirror_tracing",
+        "hedvar_id": "hedvar_mirror_tracing__prism_adaptation_analog",
+        "note": "No catalog task is a cued reach: the catalog's Make a movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_produce_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reaching",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Simultaneous encoding of speed, distance, and direction in discrete reaching: an EEG study"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_planning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "In this study, we would like to examine how speed, distance, and direction are simultaneously planned in the brain and how they relate to movement preparation and initiation networks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Conclusion",
+              "quote": "Secondly, the direction of the movement is well represented in a network involving movement preparation, and nondirectional information (speed and distance) is well represented in a separate network involving movement initiation."
+            }
+          ],
+          "reasoning": "The authors also analyse the readiness potential (Bereitschaftspotential) before movement onset."
+        },
+        {
+          "process_id": "hed_action_initiation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Conclusion",
+              "quote": "nondirectional information (speed and distance) is well represented in a separate network involving movement initiation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_imitation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "they should wait for at least 1 s before mimicking the same type of movement"
+            }
+          ],
+          "reasoning": "The participant reproduces the direction, extent and speed of a movement demonstrated by the cue; the authors do not name imitation as a process of interest."
+        },
+        {
+          "process_id": "hed_proprioception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "A blanket was placed over the box to cover the front side of the box and obstruct participants from looking at their right hand."
+            }
+          ],
+          "reasoning": "With the hand hidden and its position not shown, the extent and speed of the reach can only be judged from the felt position of the arm."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "Twenty participants (12 male, 8 female), mean age 26.1 +/- 4.1 years; 17 right-handed and 3 left-handed by the Edinburgh Handedness Inventory, all of whom used the right hand. Health status and exclusion criteria are not stated."
+      },
+      "recording": [
+        "EEG (60 channels, BrainAmp, 500 Hz)",
+        "EOG (4 channels)",
+        "Hand position (camera tracking a marker on the right index finger, 30 frames per second)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule movement",
+          "proposed": "reach_to_target",
+          "description": "What movement is made: one discrete arm movement from a start position to a target location and stop, as in a center-out task (here one of four directions, with an outward and a return reach). Register candidate cand_produce_movement__movement__reach_to_target, now seen in the Prism Adaptation Analog variant of Mirror Tracing. The class is the single point-to-point reach, as against repeated taps, a sequence of presses or a traced path; pointing at targets in a prism adaptation task is another member. Here the target is not in the hand's workspace: it is a dot on the screen, mapped to the hand at 5 cm per dot.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we designed an experimental paradigm based on the four-direction COT, where the participant performed discrete reaching in different directions, speeds, and distances on a self-paced basis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule movement_specification",
+          "proposed": "copy_demonstrated_movement",
+          "description": "How the movement to make is set: a moving cue demonstrates the movement (its direction, extent and speed) and, after the demonstration ends, the player reproduces it; nothing is chosen by the player. The class covers any task where the player copies a shown movement rather than following a symbolic instruction or choosing freely (the other values would be instructed_fixed, symbolic_cue and free_choice, the last proposed by another paper model as free_choice_of_target under rule target_choice); reproducing a rhythm heard first, as in the Complex Rhythmic Patterns variant of Finger Tapping (candidate cand_produce_movement__movement__rhythm_pattern), is another member. No register candidate is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "When the cue stopped, they should wait for at least 1 s before mimicking the same type of movement while keeping their eyes fixated on the cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The participants were instructed to move roughly 5 or 10 cm for near and far, respectively, while trying to match the speed of the movement to the speed of the cue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule pacing",
+          "proposed": "self_paced_within_window",
+          "description": "What paces the movement: the player chooses when to start, but only inside a window a cue opens (here no earlier than 1 s after the cue stops and no later than 10 s), while the movement's tempo is set by the cue (the speed to match). The same proposed value was named by another paper model for a reach started at will within a timed trial. Register candidate cand_produce_movement__pacing__self_paced ('The player') says who starts the movement but not the window; cand_produce_movement__pacing__externally_paced ('A metronome or other signal') fits the tempo of each movement here but not its onset.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "When the cue stopped, they should wait for at least 1 s before mimicking the same type of movement"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "If no movement was detected within 10 s, the trial ended immediately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule guidance",
+          "proposed": "no_view_of_limb",
+          "description": "What the player sees of the moving limb: nothing - neither the limb nor a cursor standing for it is visible while it moves, so the movement is guided by the felt position of the limb and only a result is shown afterwards. A sibling of the register candidates cand_produce_movement__guidance__direct_view, __mirror_reversed, __prism_shifted and __rotated, none of which is this idea. Pointing to remembered targets in the dark, or a hidden-hand reach in a proprioception study, would also fall in it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.3, Hand movement recording",
+              "quote": "A blanket was placed over the box to cover the front side of the box and obstruct participants from looking at their right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "The actual hand position was visualized on screen only during the tutorial block to aid the training."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game type Make a movement has no rule answers, so the model does not say that the participant copies a movement shown by a moving cue, in its direction, speed and extent, with the hidden hand, and does so only after waiting at least a second and within a window of 10 s; nor that this is a reach out and back from the center. That is only in the procedure and the settings (proposed values of the rule movement, movement_specification, pacing and guidance). The cue stays in view of the eyes throughout, which the model gives as a combined game of fixating.",
+      "notes": "Not stated in the paper: the cue's shape and size, the screen size and viewing distance, how far the cue travels on the screen, whether near is one grid step and far two (inferred from 5 cm per dot and 5 or 10 cm), whether each sub-block or run is balanced (the conditions are randomized per trial and, by the authors' account, distributed evenly across the measurement), the length and content of the tutorial, the exact instruction wording, whether the computer mouse held in the right hand was itself recorded or only served as a handle, the age range, and any health or exclusion criteria. The eye blocks are described in one sentence and are not modeled. The paper calls each outward-plus-inward sequence a trial, but its counts and analyses treat each movement as a trial, so the 960 trials are 960 movements (480 sequences).The participants often moved earlier than the 1-s wait and missed the instructed speed or distance; the analysis re-labelled trials by the executed speed and distance. The supplement was not read; by the paper's account it holds results, not methods. Places where a dataset file disagrees with the paper: (1) README.md lines 11, 48, 198 and 200 call the paradigm 'imagery', 'motor_imagery' and 'right_hand_reaching' imagery; the paper's movements were really made (README line 301 itself says so). (2) README.md lines 22-23 give 67 EEG channels; the paper has 60 EEG and 4 EOG channels (the extra names on line 24 are hand-position and target channels). (3) README.md lines 32-33 give the cap as 'Zebris Medical GmbH' 'ELPOS'; in the paper ELPOS is the ultrasonic device that measured the electrode positions, and the cap maker is not given. (4) README.md line 31 lists a 50 Hz notch as an online filter; the paper applies it offline in processing. (5) README.md line 39 and participants.json line 32 call the participants 'patients' (README line 40 says 'Healthy'); the paper does not describe them as patients. (6) README.md line 58 gives 'Synchronicity: cue-paced'; the paper says the reaching was done on a self-paced basis after the cue. (7) README.md line 15 gives a trial interval of [0, 4] s; the paper's epochs are -3 to 4 s from cue stop and -3 to 3 s from movement onset (a loader default, not the design). (8) README.md line 207 gives a block duration of 1200 s; the paper gives sub-blocks of 15-20 min and runs of 4-5 min. (9) README.md lines 277-278 and dataset_description.json lines 21 and 34 point to a GitHub repository for the data; the paper says the data are not public and are available on request, and that repository is the eye-artifact correction code of reference 47. (10) README.md line 280 and dataset_description.json line 14 list BioTechMed Graz as a funder; in the paper BioTechMed Graz is an affiliation and the only funding named is the Royal Thai Government scholarship. (11) participants.tsv lines 2-21 give every participant the age 26.1 and no sex or handedness; 26.1 is the paper's group mean (SD 4.1), and the paper gives 12 male and 8 female, 17 right- and 3 left-handed."
+    }
+  ]
+}

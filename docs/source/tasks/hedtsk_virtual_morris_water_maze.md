@@ -22,12 +22,12 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-navigate">Find the way</a> (`navigate`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -88,6 +88,11 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - The environment provides the enclosure's shape, separate landmark objects, or both, and the two are moved independently at test to see which guides the participant.
 ```
+
+## Studies compared with this task
+
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze game: new variant; 10 differences (draft model)
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze start-point memory test: new variant; 3 differences (draft model)
 
 ## Cognitive processes
 

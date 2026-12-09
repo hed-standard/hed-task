@@ -3,7 +3,7 @@
 
 The participant reports on their own cognition, action or body: confidence in future recall, the perceived time of an action, the sense that a limb or heartbeat is theirs; the correspondence between report and fact is the measure.
 
-This family contains 5 tasks.
+This family contains 5 tasks and cross-lists 1 more.
 
 ## [Body Ownership Illusion](../hedtsk_body_ownership_illusion.md)
 
@@ -24,6 +24,26 @@ Participants judge the perceived time of a voluntary action and/or its sensory e
 ## [Judgment-of-Learning](../hedtsk_judgment_of_learning.md)
 
 After studying each item, participants predict the likelihood they will recall it on a later test; calibration and resolution of these predictions index metacognitive monitoring of encoding. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-judgment-of-learning">Judgment of learning</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-metacognitive-monitoring">Metacognitive monitoring</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-metacognitive-control">Metacognitive control</a></span><span><a href="../../processes/long_term_memory.html#hed-encoding">Encoding</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>JOL Task</span><span>Judgment-of-Learning Paradigm</span><span>Metacognitive Prediction Task</span></span></span>, <span class="pop" tabindex="0">2 variants<span class="pop-card"><span><a href="../hedtsk_judgment_of_learning.html#variants">Aggregate vs. Item-by-Item Judgments</a></span><span><a href="../hedtsk_judgment_of_learning.html#variants">Self-Regulated Study Paradigm</a></span></span></span>.
+
+## Also filed here
+
+These tasks are filed under another family and cross-listed here; the note says why.
+
+| Task | Filed under | Note |
+|---|---|---|
+| [Meditation](../hedtsk_meditation.md) | [Spontaneous thought tasks](spontaneous_thought.md) | Attention is kept on the sensations of breathing and lapses are noticed |
+
+## Marked for review
+
+A `review` mark means the assignment is a judgement call the curator has flagged for a
+second opinion. On the family an entry is filed under it means "not sure this is the right
+home"; on a cross-listing it means "not sure this belongs here at all". The note names
+the alternative or the doubt. Comments go to the
+[issue tracker](https://github.com/hed-standard/hed-task/issues).
+
+| Task | Membership | Note |
+|---|---|---|
+| [Meditation](../hedtsk_meditation.md) | cross-listed | Attention is kept on the sensations of breathing and lapses are noticed |
 
 ```{toctree}
 :hidden:

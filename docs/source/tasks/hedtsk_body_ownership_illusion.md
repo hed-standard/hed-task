@@ -23,7 +23,7 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What is the player told to do while it runs?* <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
@@ -80,19 +80,19 @@ variant is `hedvar_<task>__<variant>`.
 * - Full Body Illusion (Body Swap)
 
     `hedvar_body_ownership_illusion__full_body_illusion_body_swap`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-head-mounted-display">head mounted display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
   - -
   - The whole body replaces the hand, seen through a head-mounted display fed by cameras on a mannequin.
 * - Virtual Hand / Virtual Body Illusion
 
     `hedvar_body_ownership_illusion__virtual_hand_virtual_body_illusion`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-head-mounted-display">head mounted display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
   - -
   - A virtual hand or body in virtual reality moves with the participant or is touched in time with the real body.
 * - Enfacement Illusion
 
     `hedvar_body_ownership_illusion__enfacement_illusion`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-film-clips">film clips</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a>
   - [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction)
   - The participant's face is stroked in time with a video of another person's face being stroked, and afterwards they judge morphed faces as self or other, a judgment replacing the questionnaire rating.
 * - Somatosensory Rubber Hand Illusion

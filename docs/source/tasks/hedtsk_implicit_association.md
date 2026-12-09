@@ -20,16 +20,17 @@ of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) expl
 parts. A variant states only what it changes.
 
 - **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** every rule takes the default of the game type
+- **Game rules:** the answers that differ from the defaults of the game type
+  - *Does the rule change during play?* <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
   - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
   - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
@@ -107,7 +108,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Developmental / Child IAT
 
     `hedvar_implicit_association__developmental_child_iat`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-button-box">button box</a>, <a href="vocabulary.html#facet-task-io-device-touchscreen">touchscreen</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
   - -
   - All categories are pictures, instructions are spoken, there are fewer trials, and children sort on large buttons or a touch screen.
 ```

@@ -23,9 +23,9 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What is the player told to do while it runs?* <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-unearned-outcome">unearned outcome</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-loss">loss</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-aversive">aversive</a>
   - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
 - **Game phases:** <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
@@ -33,7 +33,7 @@ parts. A variant states only what it changes.
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
   - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-reward-probability">reward probability</a>, <a href="vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a>
@@ -130,10 +130,14 @@ variant is `hedvar_<task>__<variant>`.
 * - Compound CS Conditioning
 
     `hedvar_pavlovian_fear_conditioning__compound_cs_conditioning`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
   - Two cues (a light and a tone) are presented together before the US and later tested as elements and as a compound.
 ```
+
+## Studies compared with this task
+
+- [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: standard form; 3 differences (draft model)
 
 ## Cognitive processes
 

@@ -1,0 +1,2376 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentials associated with expected and unexpected good and bad outcomes. Psychophysiology, 42(2), 161-170.",
+    "doi": "10.1111/j.1469-8986.2005.00278.x",
+    "pmid": "",
+    "url": "https://doi.org/10.1111/j.1469-8986.2005.00278.x",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Experiment 1 session",
+      "description": "One EEG session at the University of Delaware: instructions, a practice block, six blocks of the door guessing task with the experimenter reporting earnings every 80 trials, then a brief questionnaire.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "After a brief description of the experiment, EEG sensors were attached and the participant was given detailed task instructions."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "To become familiar with the task, participants were given a practice block consisting of 40 trials, and were instructed to guess which door hid a prize."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "Upon completion of the task, participants were asked to fill out a brief questionnaire."
+        }
+      ],
+      "reasoning": "The procedure is given in this order for every participant.",
+      "parts": [
+        {
+          "what": "practice block of the door guessing task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "40 trials; the paper does not say whether it had cues or predetermined feedback."
+        },
+        {
+          "what": "door guessing task",
+          "task_label": "Door guessing task with reward-probability cues (Experiment 1)",
+          "catalog_task": "",
+          "note": "Six participant-started blocks of 40 trials."
+        },
+        {
+          "what": "post-task questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Attention to cue and feedback (1-7) and on which trials participants believed they did best."
+        }
+      ]
+    },
+    {
+      "label": "Experiment 2 session",
+      "description": "One EEG session at Princeton University in a shielded room: the balloon guessing task (three blocks) and the oddball task (two blocks), in counterbalanced order, then a short questionnaire and debriefing.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, footnote 2",
+          "quote": "The order of tasks was counterbalanced across participants, such that half of the participants performed the oddball task before the reward expectancy task."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Task",
+          "quote": "The order of the blocks was systematically varied across participants for counterbalancing."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Data Acquisition",
+          "quote": "Participants answered a short questionnaire upon completion of the experiment."
+        }
+      ],
+      "reasoning": "Half the participants did the oddball task first; the order of the three reward blocks was also counterbalanced. The questionnaire came at the end.",
+      "parts": [
+        {
+          "what": "balloon guessing task",
+          "task_label": "Balloon guessing task with block-wise reward frequency (Experiment 2)",
+          "catalog_task": "",
+          "note": "Three blocks of 160 trials (25%, 50%, 75% reward), order counterbalanced."
+        },
+        {
+          "what": "oddball counting task",
+          "task_label": "Visual oddball counting task (Experiment 2 control, footnote 2)",
+          "catalog_task": "",
+          "note": "Two blocks of 200 trials; before the balloon task for half the participants."
+        },
+        {
+          "what": "questionnaire and debriefing",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Includes the rating of interest in the feedback (1-5)."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Door guessing task with reward-probability cues (Experiment 1)",
+      "experiment": "Experiment 1 (University of Delaware): the only task of the experiment, after a 40-trial practice block.",
+      "summary": "Each trial starts with a white digit (1, 2 or 3) saying how many of four doors hide a prize. The four doors then appear and the participant presses one of four keys to guess a door; half a second later a green symbol says whether the guess was right (worth 10 cents) or wrong. Unknown to the participant, the feedback is set in advance: wrong on 75%, 50% and 25% of trials after the cues 1, 2 and 3.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Task",
+            "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Procedure",
+            "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Task",
+            "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+          }
+        ],
+        "reasoning": "The participant picks one of four doors for a prize and sees the outcome; no door is correct by instruction. The game type is answered as the task is presented to the player: one or more doors hide the prize on a trial and the others do not, so the options differ in what they pay and the game is choosing for a payoff. That the outcome was in fact set in advance whatever door was picked is recorded under the facet deception, not here. Nothing can be learned about the doors, which makes the choice a pure guess; the rules option_set and tradeoff say that (see not_in_vocabulary), and it does not change the game type."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "per_trial_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "Participants were instructed to guess which of four doors hid a prize; however, unlike the Holroyd et al. study, at the start of each trial participants received a cue indicating how many of the doors (1, 2, or 3) hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "cue appeared on the screen to inform the subjects how many doors contained prizes."
+            }
+          ],
+          "reasoning": "A cue before each trial says how many doors hold a prize, which is the chance of winning in force on that trial (1, 2 or 3 in 4). It scales all four doors alike and does not say which door pays."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": "The chance of positive feedback that goes with each cue is the same throughout the six blocks."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": "Four doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays, because the outcome is set in advance for the trial whatever door is chosen. See not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "described",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "cue appeared on the screen to inform the subjects how many doors contained prizes."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": "The participant is told before choosing what a correct guess pays (10 cents) and, through the cue, how many of the four doors hold a prize, so the chance of winning on the trial is described, not learned."
+        },
+        "tradeoff": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "The feedback was presented in a pseudorandom order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Participants",
+              "quote": "Additionally, participants were told that they could earn between $0.00 and $24.00 in bonus money based on their performance."
+            }
+          ],
+          "reasoning": "Each correct guess is worth money. Extra credit for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": "A correct guess earns 10 cents and a wrong one earns nothing; nothing is taken away."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": "As presented, the prize goes with the door chosen; in fact the outcome was set in advance (recorded under deception)."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Participants",
+              "quote": "All participants were paid $12.00."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Participants",
+              "quote": "Additionally, participants were told that they could earn between $0.00 and $24.00 in bonus money based on their performance."
+            }
+          ],
+          "reasoning": "The participants were told the bonus depended on performance; every participant was paid $12.00, which is 10 cents times the 120 correct trials that the 50% feedback schedule gives."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Procedure",
+            "quote": "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."
+          }
+        ],
+        "reasoning": "Six blocks of the same task; the practice block is a session part, not a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "All stimuli were presented against a black background, and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "All stimuli are on the screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers",
+            "pictures",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "cue appeared on the screen to inform the subjects how many doors contained prizes."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A green ‘‘1’’ feedback indicated a correct guess, and a green ‘‘o’’ feedback indicated an incorrect guess."
+            }
+          ],
+          "reasoning": "The cue is a white digit (1, 2 or 3) giving a count of doors; the doors are a graphic; the feedback is a green symbol. The extracted text renders the positive feedback symbol as the digit 1, probably a plus sign lost in extraction; either way it is a symbol, not a count."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "The feedback was presented in a pseudorandom order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The feedback is presented as the result of the participant's guess but was set in advance in a pseudorandom order, without the participant knowing."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Participants were instructed to press the left and right"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "keys to select a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, a feedback stimulus appeared on the screen that informed subjects about the accuracy of their guess."
+            }
+          ],
+          "reasoning": "The left and right ctrl and alt keys of a keyboard select the door; the stimuli are on a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": "The doors stay up until the participant responds, and each block is started by the participant. The three cue types are mixed within blocks, trial by trial."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback",
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, a feedback stimulus appeared on the screen that informed subjects about the accuracy of their guess."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The experimenter entered the room every 80 trials to inform the participant how much money he or she had earned."
+            }
+          ],
+          "reasoning": "Feedback after each guess; every 80 trials the experimenter tells the participant how much money has been earned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Participants",
+              "quote": "Eighteen undergraduate students (5 men) in an upper level psychology class at the University of Delaware participated in the current experiment for extra credit."
+            }
+          ],
+          "reasoning": "Undergraduate students; ages are not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "doors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.25, 0.50, 0.75 (cues 1, 2, 3)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": "The paper gives the share of negative feedback for each cue (75%, 50%, 25%); the chance of a reward is the remainder."
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "0.10",
+          "unit": "US dollars per correct guess",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "240 in six blocks of 40, after a practice block of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "To become familiar with the task, participants were given a practice block consisting of 40 trials, and were instructed to guess which door hid a prize."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (cue)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "500 (response to feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000 (feedback offset to next cue)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the following cue was 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A white digit cue (1, 2 or 3), a graphic of four doors in a row, and a green feedback symbol for a correct or an incorrect guess, all centred on a black background and about 2 degrees across (the extracted text garbles the degree sign).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is given task instructions and a practice block of 40 trials, then is told that each correct guess will earn 10 cents.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "After a brief description of the experiment, EEG sensors were attached and the participant was given detailed task instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "To become familiar with the task, participants were given a practice block consisting of 40 trials, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, participants were told that they would earn $0.10 for each correct guess."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white digit (1, 2 or 3) appears in the centre of the screen for 1000 ms, saying how many of the four doors hide a prize.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "cue appeared on the screen to inform the subjects how many doors contained prizes."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four doors in a row appear at once and stay until the participant presses one of four keys (left and right ctrl and alt) to guess a door.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Participants were instructed to press the left and right"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "keys to select a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms after the key press a green symbol appears for 1000 ms: one symbol for a correct guess, another for an incorrect guess. The outcome was set in advance: incorrect on 75%, 50% and 25% of trials after the cues 1, 2 and 3.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A green ‘‘1’’ feedback indicated a correct guess, and a green ‘‘o’’ feedback indicated an incorrect guess."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "1000 ms after the feedback goes off, the next cue appears. A fixation mark is shown just before each stimulus.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the following cue was 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A fixation mark (1) was presented just prior to the onset of each stimulus."
+            }
+          ],
+          "reasoning": "The paper does not say how long the fixation mark lasts or how it fits with doors that appear immediately after the cue."
+        },
+        {
+          "text": "The participant starts each of six blocks of 40 trials; every 80 trials the experimenter comes in and says how much money has been earned.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The experimenter entered the room every 80 trials to inform the participant how much money he or she had earned."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the task the participant fills out a questionnaire rating attention to the cues and to the feedback (1 to 7) and saying on which trials they believed they did best.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Upon completion of the task, participants were asked to fill out a brief questionnaire."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "participants were asked to complete a post-task questionnaire in which they rated how much attention they paid to both the cue and the feedback stimuli on a scale from 1 (the stimuli were ignored) to 7 (paid close attention)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "All participants reported that they believed they performed better on the three-cue trials than on the one-cue trials"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Cue (number of doors said to hide a prize): 1, 2, 3, giving negative feedback on 75%, 50%, 25% of trials; labelled expected, neutral and unexpected outcomes in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "cue appeared on the screen to inform the subjects how many doors contained prizes."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback valence: positive (correct guess), negative (incorrect guess), set in advance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A green ‘‘1’’ feedback indicated a correct guess, and a green ‘‘o’’ feedback indicated an incorrect guess."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Feedback ERN: the most negative point, 200-500 ms after feedback, of the negative-minus-positive difference wave at Fz, Cz and Pz, for each level of expectancy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "Next, a difference wave was created by subtracting the ERP observed for positive feedback from the ERP observed for negative feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "ERNs for each level of expectancy were then defined as the maximum negative amplitude of these difference waves within a window between 0.2 and 0.5 s following feedback."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P300 at Pz: the most positive point 200-600 ms after feedback, for each cue and outcome",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "The P300 was defined as the most positive point in the ERP 200 to 600 ms following feedback onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Self-rated attention to the cue and to the feedback (1-7) and the trials on which participants believed they performed best",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "participants were asked to complete a post-task questionnaire in which they rated how much attention they paid to both the cue and the feedback stimuli on a scale from 1 (the stimuli were ignored) to 7 (paid close attention)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "All participants reported that they believed they performed better on the three-cue trials than on the one-cue trials"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_multi_armed_bandit",
+        "hedvar_id": "",
+        "note": "A cued door-guessing task with predetermined feedback; the catalog has no guessing or gambling-feedback task. The Multi-Armed Bandit Task is the nearest by game type (repeated choice among options with hidden payoffs), but its procedure needs options with different payoffs to explore and exploit, and here every door pays alike."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "In the present study we tested a core prediction of the theory: that the amplitude of the ERN is positively related to the size of the outcome prediction error, and thus depends on the difference between expected and actual outcomes."
+            }
+          ],
+          "reasoning": "The study tests whether the feedback ERN scales with the outcome prediction error."
+        },
+        {
+          "process_id": "hed_reward_anticipation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "We predicted that the cues would induce expectancies of future rewards"
+            }
+          ],
+          "reasoning": "The cues are meant to set up an expectation of reward on each trial."
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "More recently, Holroyd and Coles (2002) argued that both the response ERN and feedback ERN reflect the activity of a reinforcement learning system that continually evaluates ongoing events against expected outcomes."
+            }
+          ],
+          "reasoning": "The reinforcement learning theory of the ERN is what the study tests."
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These results are discussed in terms of the potential role of expectations in processing errors and negative feedback."
+            }
+          ],
+          "reasoning": "The feedback ERN is read as the processing of errors and negative feedback."
+        },
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Positive and negative outcomes are received and evaluated on every trial; the paper does not use this term."
+        }
+      ],
+      "participants": {
+        "n": 18,
+        "description": "Eighteen undergraduate students (5 men) in an upper-level psychology class at the University of Delaware, for extra credit; data from 1 were dropped for a technical malfunction. The F tests have 32 error df (17 participants), but the t tests report t(17)."
+      },
+      "recording": [
+        "EEG (Fz, Cz, Pz, mastoids; 200 Hz)",
+        "VEOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule option_set",
+          "proposed": "equivalent_options",
+          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule tradeoff",
+          "proposed": "none_outcome_random",
+          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Results",
+              "quote": "The feedback was presented in a pseudorandom order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The outcome is set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random). The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.",
+      "notes": "Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12."
+    },
+    {
+      "task_label": "Balloon guessing task with block-wise reward frequency (Experiment 2)",
+      "experiment": "Experiment 2 (Princeton University): the reward expectancy task, three blocks; done before or after the oddball task, counterbalanced.",
+      "summary": "Four blue circles, to be imagined as balloons, appear in a row; one is said to hold 3 cents. The participant presses one of four buttons to pick a balloon, an asterisk marks the choice for 1 s, and then a red symbol says whether the balloon held 3 cents or nothing. Unknown to the participant, the feedback is random, with 3 cents on 25%, 50% or 75% of the trials depending on the block.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task",
+            "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task",
+            "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task",
+            "quote": "Unbeknownst to the participants, the feedback was random."
+          }
+        ],
+        "reasoning": "The participant picks one of four balloons for money and sees the outcome; no balloon is correct by instruction. The game type is answered as the task is presented to the player: one balloon holds the money on a trial and the others do not, so the options differ in what they pay and the game is choosing for a payoff. That the outcome was in fact random whatever balloon was picked is recorded under the facet deception, not here. Nothing can be learned about the balloons, which makes the choice a pure guess; the rules option_set and tradeoff say that (see not_in_vocabulary), and it does not change the game type."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "experiment the expectancies were induced by exposure to sequences of positive and negative feedback throughout each block of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+            }
+          ],
+          "reasoning": "Nothing on a trial says which reward frequency is in force; the paper sets this against the predictive cues of Experiment 1."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The order of the blocks was systematically varied across participants for counterbalancing."
+            }
+          ],
+          "reasoning": "The chance of a reward is fixed within each block of 160 trials and changes, unannounced, between blocks (25%, 50%, 75% in counterbalanced order). fixed holds only within a block; drifting and reversal do not describe a step change of the rate at block boundaries. See not_in_vocabulary."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            }
+          ],
+          "reasoning": "Four balloons whose content is hidden until one is chosen. Nothing can be learned about which balloon pays, because the feedback is random whatever is chosen. See not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "experiment the expectancies were induced by exposure to sequences of positive and negative feedback throughout each block of trials."
+            }
+          ],
+          "reasoning": "The participant is told the amount (3 cents) and that one balloon of four holds it, which describes a 1-in-4 chance; the reward frequency that the design varies (25%, 50%, 75%) is learned only by experiencing the outcomes. Neither experienced nor described alone fits. See not_in_vocabulary."
+        },
+        "tradeoff": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "Because the feedback in this experiment was delivered randomly, the experiment did not provide a meaningful behavioral measure."
+            }
+          ],
+          "reasoning": "The outcome does not depend on the balloon chosen, so nothing is traded; no value applies. See not_in_vocabulary."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were told that they should try to maximize the total amount of money earned, and that they would receive that money at the end of the experiment."
+            }
+          ],
+          "reasoning": "The participant plays for money. The $20.00 or class credit for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            }
+          ],
+          "reasoning": "A balloon holds 3 cents or nothing."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            }
+          ],
+          "reasoning": "As presented, the money is in the balloon chosen; in fact the feedback was random (recorded under deception)."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were told that they should try to maximize the total amount of money earned, and that they would receive that money at the end of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were told that they should try to maximize the total amount of money earned, and that they would receive that money at the end of the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the end of each block, participants were informed the total amount of money they earned during that block; across the experiment, participants earned a total of about $7.00 in bonus money."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task",
+            "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+          }
+        ],
+        "reasoning": "Three blocks of the same task; no learning or test phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants sat comfortably about 1.5 m in front of a computer screen in an electromagnetically shielded room."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The feedback stimuli were the symbols ‘‘1’’ and ‘‘o.’’"
+            }
+          ],
+          "reasoning": "Four circles (imagined as balloons), an asterisk in place of the chosen circle, and a red feedback symbol. The extracted text renders the positive symbol as the digit 1 and the asterisk as the letter n."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            }
+          ],
+          "reasoning": "The feedback is presented as what the chosen balloon held, but it was random. The statement that one balloon of four holds 3 cents is also untrue in the 50% and 75% blocks."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants sat comfortably about 1.5 m in front of a computer screen in an electromagnetically shielded room."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            }
+          ],
+          "reasoning": "The balloons stay up until a button is pressed; each reward frequency has its own block."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback",
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the end of each block, participants were informed the total amount of money they earned during that block; across the experiment, participants earned a total of about $7.00 in bonus money."
+            }
+          ],
+          "reasoning": "Feedback after each choice, and the money earned at the end of each block."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Participants",
+              "quote": "Twelve undergraduate students (3 men) at Princeton University participated for pay ($20.00) or class credit."
+            }
+          ],
+          "reasoning": "Undergraduate students; ages are not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "balloons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.25, 0.50, 0.75 (one per block)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "3",
+          "unit": "cents",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "480 in three blocks of 160",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1 (display with the asterisk at the chosen balloon)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1 (feedback)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "1 (response to feedback, filled by the asterisk display)",
+          "unit": "s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."
+            }
+          ],
+          "reasoning": "The asterisk display replaces the balloons at the response and lasts 1 s; the feedback follows its offset."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "0.5 (feedback offset to the next balloons)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."
+            }
+          ],
+          "reasoning": "The paper calls it the interstimulus interval; it runs from the end of one trial to the start of the next."
+        }
+      ],
+      "material": "Four blue circles in a row (0.6 by 5.0 degrees) on a black background, imagined as balloons; the same row with an asterisk at the chosen place; and a red feedback symbol above it for 3 cents or 0 cents.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to imagine the four circles as balloons, that one holds 3 cents and the others are empty, and to earn as much money as possible, to be paid at the end.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were told that they should try to maximize the total amount of money earned, and that they would receive that money at the end of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four blue circles appear in a row and stay until the participant presses one of four buttons on a response pad to choose a balloon.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the press, the row is replaced for 1 s by the same row with an asterisk in place of the chosen balloon.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The purpose of the asterisk was to indicate to the participant which balloon they had selected."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A red symbol then appears above the row for 1 s: one symbol for 3 cents, another for 0 cents. The outcome is random, with 3 cents on 25%, 50% or 75% of the trials of the block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The feedback stimuli were the symbols ‘‘1’’ and ‘‘o.’’"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "0.5 s later the next row of balloons appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three blocks of 160 trials, one per reward frequency, in an order counterbalanced across participants; after each block the participant is told the money earned in it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The order of the blocks was systematically varied across participants for counterbalancing."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "At the end of each block, participants were informed the total amount of money they earned during that block; across the experiment, participants earned a total of about $7.00 in bonus money."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of the experiment the participant answers a short questionnaire, including a rating of interest in the feedback (1 to 5), and is debriefed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Data Acquisition",
+              "quote": "Participants answered a short questionnaire upon completion of the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "On a scale from 1 (the feedback stimuli were generally ignored) to 5 (the feedback stimuli were evaluated closely; participants were interested whether or not they won or lost money on each trial)"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "In addition, debriefing revealed that many subjects believed that they exercised some degree of control over the feedback"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Reward frequency (by block): 25%, 50%, 75% positive feedback; labelled frequent, neutral and infrequent outcomes in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback valence: positive (3 cents), negative (0 cents), at random",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Feedback ERN: the peak of the negative-minus-positive difference wave at Fz, Cz and Pz for each reward frequency, also for the second half of each block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Data Analysis",
+              "quote": "The ERN was evaluated in the same manner as described in Experiment 1 at Fz, Cz, and Pz as the peak of the difference waves for all levels of feedback frequency"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, footnote 3",
+              "quote": "we analyzed ERNs from the second half of each block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P300 at Pz for each feedback type and frequency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Data Analysis",
+              "quote": "The P300 amplitude was quantified at channel Pz, where it was maximal, and was evaluated in the same manner described in Experiment 1."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Self-rated interest in the feedback (1-5) and beliefs about control reported at debriefing",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "On a scale from 1 (the feedback stimuli were generally ignored) to 5 (the feedback stimuli were evaluated closely; participants were interested whether or not they won or lost money on each trial)"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "In addition, debriefing revealed that many subjects believed that they exercised some degree of control over the feedback"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_multi_armed_bandit",
+        "hedvar_id": "",
+        "note": "A balloon-guessing task with random feedback whose rate changes by block; the catalog has no guessing or gambling-feedback task. The Multi-Armed Bandit Task is the nearest by game type, but its procedure needs options with different payoffs, and here every balloon pays alike."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "In the present study we tested a core prediction of the theory: that the amplitude of the ERN is positively related to the size of the outcome prediction error, and thus depends on the difference between expected and actual outcomes."
+            }
+          ],
+          "reasoning": "The study tests whether the feedback ERN scales with the outcome prediction error."
+        },
+        {
+          "process_id": "hed_reward_anticipation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "We predicted that the participants would develop expectancies of future reward based on the frequency of reward delivered in each condition"
+            }
+          ],
+          "reasoning": "The reward frequency of the block is meant to set up an expectation of reward."
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "More recently, Holroyd and Coles (2002) argued that both the response ERN and feedback ERN reflect the activity of a reinforcement learning system that continually evaluates ongoing events against expected outcomes."
+            }
+          ],
+          "reasoning": "The reinforcement learning theory of the ERN is what the study tests."
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These results are discussed in terms of the potential role of expectations in processing errors and negative feedback."
+            }
+          ],
+          "reasoning": "The feedback ERN is read as the processing of errors and negative feedback."
+        },
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Outcomes are received and evaluated on every trial; the paper does not use this term."
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "Twelve undergraduate students (3 men) at Princeton University, paid $20.00 or given class credit, plus a bonus of about $7.00 earned in the task."
+      },
+      "recording": [
+        "EEG (10 midline channels FPz to Iz, mastoids; 250 Hz)",
+        "VEOG and HEOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule option_set",
+          "proposed": "equivalent_options",
+          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule tradeoff",
+          "proposed": "none_outcome_random",
+          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Unbeknownst to the participants, the feedback was random."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavior",
+              "quote": "Because the feedback in this experiment was delivered randomly, the experiment did not provide a meaningful behavioral measure."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule contingency_stability",
+          "proposed": "changes_between_blocks",
+          "description": "The class: what the options pay (here the reward rate) is fixed within a block and set to a new level at block boundaries, without the player being told; the levels are the conditions of the design. Another member: the high- and low-reward blocks of the gambling task of Holroyd et al. (2003), or stable and volatile blocks of a bandit. Different from reversal (options swap) and drifting (gradual change). No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The order of the blocks was systematically varied across participants for counterbalancing."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule outcome_knowledge",
+          "proposed": "mixed",
+          "description": "The player is told part of what the options pay (the amount, and a story of one prize in four) and learns the rest (the actual reward rate of the block) by choosing. This is candidate cand_choose_for_payoff__outcome_knowledge__mixed, seen there in the Two-Stage with Instructed Knowledge variant.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "experiment the expectancies were induced by exposure to sequences of positive and negative feedback throughout each block of trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The feedback is random whatever balloon is picked, so nothing can be learned about the balloons, which the model cannot say (proposed values, equivalent_options and none_outcome_random). The chance of a reward is fixed within a block of 160 trials and changes without notice between blocks (a proposed value, changes_between_blocks). The participant is told the amount and that one balloon in four holds it, and learns the real rate only from the outcomes (a proposed value, mixed).",
+      "notes": "Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block."
+    },
+    {
+      "task_label": "Visual oddball counting task (Experiment 2 control, footnote 2)",
+      "experiment": "Experiment 2 (Princeton University): a control task, two blocks, done before or after the balloon task (counterbalanced); described only in footnote 2.",
+      "summary": "The two feedback symbols of the balloon task are shown one at a time for 1 s each, half a second apart. One of them is the target and appears on 10% of the trials; the participant counts the targets.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, footnote 2",
+            "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+          }
+        ],
+        "reasoning": "Each symbol is judged against an instructed rule (is it the target?) from the symbol alone, so it is a game of responding under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in a symbol calls for another response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": "Nothing precedes a symbol to say what it will be."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Whether a symbol is the target can be read off the symbol; the running count is not a reference it is compared with."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": "The count goes up on targets only; nothing is done to the standards. This follows the catalog's counting variant of the oddball task, which keeps withhold_on_some. The paper describes no overt response."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": "Counting a named target implies the participant was told which symbol it was."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "The oddball task consisted of two blocks of 200 trials each."
+            }
+          ],
+          "reasoning": "The target type was counterbalanced within subject, so the symbol that is the target probably differs between the two blocks; a change of which item is the target under the same rule is not a rule change."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": "Each symbol is shown for 1 s with 0.5 s between symbols; the paper calls them trials."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is said about any reward in the oddball task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, footnote 2",
+            "quote": "The oddball task consisted of two blocks of 200 trials each."
+          }
+        ],
+        "reasoning": "Two blocks of the same task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": "The stimuli are the visual feedback symbols of the balloon task."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The feedback stimuli were the symbols ‘‘1’’ and ‘‘o.’’"
+            }
+          ],
+          "reasoning": "The two feedback symbols of the balloon task (the extracted text renders one as the digit 1). Their colour and size are not given."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "Participants sat comfortably about 1.5 m in front of a computer screen in an electromagnetically shielded room."
+            }
+          ],
+          "reasoning": "Run in the same session and room as the balloon task; no response device is named, since targets are counted."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "The oddball task consisted of two blocks of 200 trials each."
+            }
+          ],
+          "reasoning": "Symbols come at a fixed rate whatever the participant does. With the target type counterbalanced within subject over two blocks, each target type probably has its own block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Participants",
+              "quote": "Twelve undergraduate students (3 men) at Princeton University participated for pay ($20.00) or class credit."
+            }
+          ],
+          "reasoning": "The same undergraduates as the balloon task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "0.10",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "0.5",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": "The paper calls it the intertrial stimulus interval; the symbols are counted, not answered one by one, so it is the interstimulus interval."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "400 in two blocks of 200",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "The oddball task consisted of two blocks of 200 trials each."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The two feedback symbols of the balloon task, one the target on 10% of trials and the other the standard.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told which symbol is the target and to count how often it appears.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": "Counting a target implies the instruction; its wording is not given."
+        },
+        {
+          "text": "Symbols appear one at a time for 1 s with 0.5 s between them; the target appears on 10% of trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two blocks of 200 trials, with the target type counterbalanced within subject.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "The oddball task consisted of two blocks of 200 trials each."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulus: target (10%), standard (90%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Which symbol is the target: counterbalanced within subject",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG to the symbols, as a control for the feedback ERN (no oddball result is reported)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, footnote 2",
+              "quote": "As a control (see Holroyd, 2004), participants also engaged in an"
+            }
+          ],
+          "reasoning": "The footnote calls it a control and cites Holroyd (2004); the paper reports no oddball data or count accuracy."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__active_counting_vs_button_press_response",
+        "note": "The counting form of the oddball (the variant named) with visual symbols as in the Visual Oddball variant; the stimuli are the feedback symbols of the reward task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "The twelve participants of Experiment 2."
+      },
+      "recording": [
+        "EEG (as in Experiment 2)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Described only in footnote 2. Not stated: the instructions, whether and when the count was reported, the symbols' colour, size and place, the order of trials, what was analysed, and any result. Half the participants did the oddball task first."
+    }
+  ]
+}

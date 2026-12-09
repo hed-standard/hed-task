@@ -2,7 +2,7 @@
 
 One JSON file per paper. Each file models the tasks the paper runs as games, in the same terms as the task catalog, and says how each relates to a catalog task. The site page [The modeling process](https://www.hedtags.org/hed-task/modeling_process.html) explains the steps; this file says how to fill the template in.
 
-This is a first version of the template (`template_version` 0.1). No paper has been modeled with it yet, and it is expected to change.
+This is an early version of the template (`template_version` 0.5; 0.2 added `sessions`, 0.3 added `sources`, structured `evidence`, `fit`, and a basis for the procedure, manipulations, measurements and settings, 0.4 renamed the motivator question `drive` to `incentive`, and 0.5 added the facet `deception`), and it is expected to change. The papers modeled with it so far are drafts that nobody has reviewed; the site lists them under [Task models of papers](https://www.hedtags.org/hed-task/papers/index.html).
 
 | File                                      | What it is                                                        |
 | ----------------------------------------- | ----------------------------------------------------------------- |
@@ -27,26 +27,35 @@ A paper with several tasks has one entry per task in `tasks`; copy the entry, or
 
 ## Filling it in
 
-Work through the entry in the order of the steps on the site.
+First list the `sources`: what the model is made from. Each has an `id` that evidence entries use (`paper`, `supplement`, `dataset_readme`), a `kind` (`paper`, `supplement`, `dataset_file`, `task_code` or `other`), a `description`, how it was `read` (`full_text`, `fragments` or `not_read`) and when. List a supplement that holds the methods even if it was not read.
+
+Then work through the entry in the order of the steps on the site.
 
 01. `task_label`, `experiment`, `summary` - the name the paper gives the task, which experiment or session it belongs to, and one or two plain sentences on what the participant did.
-02. `game_type` - one of the ten game types of `data/task_game_defs.json`.
-03. `rules` - one answer for every rule question of that game type, defaults included. A game type with no rule questions has `{}`.
-04. `motivators` - `drive` always; `sign`, `earned_by`, `what` and `real` only when something is won, lost or delivered. Payment for taking part in the study is not a motivator.
+02. `game_type` - one of the twelve game types of `data/task_game_defs.json`. When none fits, leave `value` empty and name the gap under `not_in_vocabulary` with the `part` `game_type`; `rules` is then `{}` and the relation to the catalog is `new_task` or `unclear`. The game type is answered as the task is presented to the player: a guessing game whose result is fixed in advance is still `choose_for_payoff`, and that the player is misled is said under the facet `deception`.
+03. `rules` - one answer for every rule question of that game type, defaults included. A game type with no rule questions has `{}`. When no value of a rule means what the study did, leave its `value` empty, set its `fit` to `none` and name the gap under `not_in_vocabulary`.
+04. `motivators` - `incentive` always; `sign`, `earned_by`, `what` and `real` only when something is won, lost or delivered. Payment for taking part in the study is not a motivator.
 05. `phases` - phase names in order, or an empty list.
-06. `task_facets` - for each of the nine facets, the values that are present. An empty list means the facet has nothing to say.
-07. `settings` - each quantity the study chose, with its `value` and `unit` as the paper gives them. `material` - one sentence. `combined_with` - a second job, as a `game_type` or a catalog `task`, with `how` it is combined.
-08. `procedure`, `manipulations`, `measurements` - in the form of a catalog inclusion test: ordered steps; one variable per item with its levels; one measure per item.
+06. `task_facets` - for each of the eleven facets, the values that are present. An empty list means the facet has nothing to say. `population` is read differently here than in the catalog: in a paper model it says who was tested (the age groups, and `patients` when the participants are patients - a group defined by a diagnosis counts, whether or not it is in treatment), where a catalog record says which versions of the task exist. `stimulus_type` lists the material of the task and any cue that says what to do on a trial; fixation marks and general instructions are left out.
+07. `settings` - each quantity the study chose, with its `value` and `unit` as the paper gives them, and its `basis` and `evidence`. `material` - one sentence. `combined_with` - a second job, as a `game_type` or a catalog `task`, with `how` it is combined. An instruction to keep the eyes on a fixation mark during a task is not a second job: it is said in the procedure and not coded as a combined `hold_state` game.
+08. `procedure`, `manipulations`, `measurements` - in the form of a catalog inclusion test: ordered steps; one variable per item with its levels; one measure per item. Each item has its `text`, a `basis`, its `evidence` and, when it is inferred, the `reasoning`.
 09. `catalog_match` - `hedtsk_id` of the catalog task whose procedure this matches, `hedvar_id` if it is one of its variants, and the `relation`: `standard_form`, `variant`, `new_variant`, `new_task` or `unclear`.
 10. `processes` - a process id of `data/process_details.json` and its `source`: `authors` (the paper says so), `catalog` (linked to the matched catalog task) or `coder` (your inference).
 11. `participants`, `recording` - in the paper's own words.
-12. `not_in_vocabulary` - anything the vocabulary could not say: the `part` it belongs to, a `proposed` name, a `description` and the passage. Do not force the nearest value.
+12. `not_in_vocabulary` - anything the vocabulary could not say: the `part` it belongs to (`game_type`, `rule <name>`, `motivator <question>`, `phases`, `facet <name>`, `setting`, `combined_with`), a `proposed` name, a `description` and the passage. Do not force the nearest value.
+13. `game_model_limits` - two to four plain sentences on what the game model does not say about this task, or says only roughly: an answer whose fit is `nearest` or `none`, a row of `not_in_vocabulary`, a game type with no rule answers that leaves the structure of the task unsaid, a `catalog_match` whose game type differs from the catalog's. Leave it empty when there is nothing to report. What the paper leaves unstated goes under `notes`, not here.
 
-Every answer under `game_type`, `rules`, `motivators`, `phases` and `task_facets` has three keys:
+Then, once for the file, `sessions` - what a participant goes through, in order. One entry per kind of session, with a `label`, a `description`, how the `order` of its parts is set (`fixed`, `randomized`, `counterbalanced`, `mixed` or `not_stated`), the `evidence` and the `reasoning`. Each of its `parts` says `what` it is; a part that is modeled in this file gives the `task_label` of its entry under `tasks`, and a part that is not (rest, practice, a questionnaire) gives the `catalog_task` it is, if there is one, such as `hedtsk_rest` or `hedtsk_take_questionnaire`. A `note` holds the duration, the repeats, or where the part falls when the order varies. A study with a single task still has one session with one part.
+
+Every answer under `game_type`, `rules`, `motivators`, `phases` and `task_facets` has five keys:
 
 - `value` - a value, or a list of values, from the vocabulary.
-- `basis` - `stated` (the paper says it), `inferred` (it follows from what the paper says) or `assumed` (the paper is silent, and the default or the usual form was taken). `new` writes `assumed` on everything it fills in.
-- `evidence` - a short quotation, or where the passage is: "Methods, Procedure, paragraph 2".
+- `basis` - `stated` (a source says it), `inferred` (it follows from what the sources say) or `assumed` (the sources are silent, and the default or the usual form was taken). `new` writes `assumed` on everything it fills in.
+- `fit` - how well the vocabulary says it: `exact` (the value means what the study did), `nearest` (the closest value, which does not quite fit) or `none` (no value fits, and the value is left empty). For a facet, `fit` is about the facet as a whole: when the listed values fit but something the study used has no value, the fit is `nearest`. `nearest` and `none` need a `not_in_vocabulary` row that names the part. `new` writes `exact` on everything it fills in.
+- `evidence` - the passages the answer rests on. Each is a `source` (the `id` of an entry under `sources`), `where` in that source ("Methods, Procedure", "Table 2", "Fig. 1 caption") and the `quote`, copied exactly, with `...` for words left out. The `quote` is empty only when `where` points to a table or a figure.
+- `reasoning` - your own argument, in sentences: why the passages give this answer, or why none is needed. No quotations here.
+
+Settings, the items of the procedure, manipulations and measurements, the sessions, the processes and the `not_in_vocabulary` rows carry `evidence` and `reasoning` in the same form.
 
 A list of objects starts with one blank row that shows its keys. Fill it in or leave it blank; the checker skips a blank row.
 
@@ -56,10 +65,19 @@ A list of objects starts with one blank row that shows its keys. Fill it in or l
 python src/paper_models.py check data/paper_models/
 ```
 
+With the text of the sources at hand, the checker also looks the quotations up:
+
+```bash
+python src/paper_models.py check data/paper_models/ --texts <folder>
+```
+
+`<folder>` holds the text extracted from each PDF as `<model file stem>.md`, and from a supplement as `<model file stem>_supplement.md`. A quotation is found when it is in the text once both are reduced to letters and digits, so line breaks and hyphens do not matter. Quotations from other kinds of source are not looked up. The texts are not kept in this repository.
+
 The checker validates each file against the schema and the vocabulary, and reports for each task:
 
-- **problems**, which make the file invalid: a value that is not in the vocabulary, a rule question left out, an unknown task or process id;
-- **notes**: how many answers are still `assumed`, a `stated` answer with no evidence, a setting that is not in the vocabulary;
-- **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged.
+- **problems**, which make the file invalid: a value that is not in the vocabulary, a rule question left out, an unknown task or process id, an evidence entry naming a source that is not listed, an answer with a basis and no `fit`, a `nearest` or `none` whose gap is not named;
+- **notes**: a game type with no reasoning, an empty `game_model_limits` although an answer does not fit or a value is proposed, how many answers are still `assumed`, how many use the nearest value or have none, how many are `stated` only by a dataset file, a `stated` answer with no evidence, a setting that is not in the vocabulary, a quotation not found in the text;
+- **the sessions**: a part that names a task entry or a catalog task that does not exist is a problem; a task entry that no session places is a note;
+- **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged. `population` is not compared, because here it says who was tested.
 
 The differences are computed, so they are never typed into the file.

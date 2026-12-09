@@ -1,0 +1,986 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see or not to see: Prestimulus alpha phase predicts visual awareness. The Journal of Neuroscience, 29(9), 2725-2732.",
+    "doi": "10.1523/JNEUROSCI.3963-08.2009",
+    "pmid": "",
+    "url": "https://doi.org/10.1523/JNEUROSCI.3963-08.2009",
+    "datasets": []
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. The paper has no supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session: visual and verbal instructions, a practice block of 40 trials, then 16 blocks of 72 trials of the masking task with short rest breaks between blocks whose length the participant controls.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and procedures",
+          "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and procedures",
+          "quote": "Each subject completed 16 blocks, each con-"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and procedures",
+          "quote": "Short rest breaks, the dura-"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimuli and procedures",
+          "quote": "were given between blocks."
+        }
+      ],
+      "reasoning": "The practice block comes before the experimental blocks; the rest breaks fall between blocks. There is one task, so no order of tasks is set.",
+      "parts": [
+        {
+          "what": "instructions and practice block",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "40 practice trials of the same task, after visual and verbal instructions."
+        },
+        {
+          "what": "metacontrast masking task",
+          "task_label": "Metacontrast masking target detection",
+          "catalog_task": "",
+          "note": "16 blocks of 72 trials (1152 trials)."
+        },
+        {
+          "what": "rest breaks between blocks",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Short breaks between the 16 blocks; the participant decides how long. No EEG analysis of them is reported."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Metacontrast masking target detection",
+      "experiment": "The only experiment and the only task of the paper.",
+      "summary": "A fixation cross appears, then a blank screen, then a brief dark gray disk followed by a dark gray ring around where the disk was; on some trials the disk or the ring is left out. The participant presses one of two buttons to say whether they saw the disk; there is no feedback.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and procedures",
+            "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+          }
+        ],
+        "reasoning": "On each trial the participant applies the instructed rule (report whether the target was seen) to the stimulus in front of them; nothing studied earlier is needed."
+      },
+      "rules": {
+        "competitor": {
+          "value": "noise_or_mask",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "in a metacontrast masking paradigm"
+            }
+          ],
+          "reasoning": "A metacontrast annulus mask follows the target disk and reduces its visibility. On a quarter of the trials (target-only) the mask is left out; the value describes the main target-plus-mask trials."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "the ERPs elicited by a fixation cross signaling the beginning of each trial"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "there is no reason to expect that increased processing of the fixation cross itself, which is not predictive of target presence"
+            }
+          ],
+          "reasoning": "The fixation cross opens every trial at a fixed time before the target and carries no information about whether a target will come; a fixation mark that opens a trial counts as part of the trial, so no cue is coded. Its fixed lead time is recorded as a setting."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            }
+          ],
+          "reasoning": "The report depends only on the current display."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "On average, subjects failed to respond on 1% of trials, which were excluded from further analysis."
+            }
+          ],
+          "reasoning": "A seen or not-seen button press is made on every trial, including trials with no target; the 1% of trials with no response were discarded."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            }
+          ],
+          "reasoning": "The participant says whether the target was seen; on mask-only trials there is no target, so the report is a yes-no detection."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+            }
+          ],
+          "reasoning": "The participant was told what to report."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            }
+          ],
+          "reasoning": "The same report is asked on every trial of every block."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
+            }
+          ],
+          "reasoning": "Each trial starts with its own fixation cross and ends with the response window."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            }
+          ],
+          "reasoning": "The target appears on three quarters of the trials (target-plus-mask and target-only) and a response is called for on all of them, so the target is not rare."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "subjects received no feedback regarding their accuracy."
+            }
+          ],
+          "reasoning": "The paper mentions no reward, payment or instructed emphasis on speed or accuracy, and there was no feedback; the participant reports because asked to."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and procedures",
+            "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+          }
+        ],
+        "reasoning": "The practice block is the same task before the experimental blocks and is recorded in the session, not as a phase; nothing is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            }
+          ],
+          "reasoning": "The target is a disk and the mask an annulus, simple geometric forms. The fixation cross is left out as a fixation mark."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": "Nothing is misrepresented: the participant reports whether a target was seen, and the mask-only trials have no target, which is not a false statement about a result, partner or purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "fortably seated 57 cm away from and at eye level with a 20-inch Sony Trinitron CRT monitor, with a refresh rate of 85 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+            }
+          ],
+          "reasoning": "A CRT monitor shows the stimuli and a response box takes the button presses."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Trial types were ran-"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            }
+          ],
+          "reasoning": "The next trial begins 1500 ms after the mask whether or not a response was made, so the program sets the pace. The three trial types are mixed at random within blocks."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "subjects received no feedback regarding their accuracy."
+            }
+          ],
+          "reasoning": "No feedback was given."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Eighteen subjects (13 females; age range 18 –30) gave informed consent"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Thus the behavioral and electrophysiological (EEG and ERP) data from 11 subjects (8 females; age range 18 –29) were considered."
+            }
+          ],
+          "reasoning": "Ages 18 to 30 (18 to 29 in the analyzed sample)."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "11.7 (target disk); 23.4 (annulus mask); 247 (fixation cross)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "these timings represent multiples of 11.7 ms, which is the duration of one frame at an 85Hz refresh rate"
+            }
+          ],
+          "reasoning": "The target and mask durations are one and two frames of the 85 Hz display."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "47.0 (target offset to mask onset); 400 (fixation offset to target onset)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The fixation cross was followed by a blank screen lasting 400 ms."
+            }
+          ],
+          "reasoning": "Both are blank times between two stimuli within a trial."
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "58.7 (target to mask); 647 (fixation onset to target onset)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The fixation cross was followed by a blank screen lasting 400 ms."
+            }
+          ],
+          "reasoning": "Target to mask is 11.7 ms target plus 47.0 ms blank; fixation to target is 247 ms plus 400 ms. The paper does not state either sum."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1500",
+          "unit": "ms after the mask",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "On average, subjects failed to respond on 1% of trials, which were excluded from further analysis."
+            }
+          ],
+          "reasoning": "The response had to be made in the 1500 ms before the next trial; trials with no response in that time were counted as misses of response and dropped. Whether the 1500 ms runs from mask onset or offset is not stated."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1500",
+          "unit": "ms (response window from the mask to the next fixation cross)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            }
+          ],
+          "reasoning": "The next fixation cross comes at a fixed time after the mask, independent of the response, so the response window is the time between trials."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50% target-plus-mask, 25% mask-only, 25% target-only",
+          "unit": "share of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Note that on 25% of the trials the target was replaced with a blank screen to ... create a mask-only condition and on 25% of the trials the mask was replaced by a blank screen to create a target-only condition."
+            }
+          ],
+          "reasoning": "The design sets the share of each of the three trial types."
+        },
+        {
+          "setting": "target_probability",
+          "value": "0.75",
+          "unit": "share of trials with a target",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            }
+          ],
+          "reasoning": "The target is shown on the target-plus-mask and the target-only trials."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "72 per block, 16 blocks (1152); practice block of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each subject completed 16 blocks, each con-"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "sisting of 72 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+            }
+          ],
+          "reasoning": "The block length of 72 is broken by the figure caption in the extracted text; 16 x 72 = 1152 agrees with the 576 + 288 + 288 trials given."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (detected, undetected)",
+          "unit": "buttons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "detection rate between 10% and 90%; a false alarm rate of 85% excluded one subject",
+          "unit": "inclusion in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Six subjects were not included in the analysis because their target detection rate was"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "and thus did not have enough trials in one of the two critical conditions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "A seventh subject was excluded because of an extremely high false alarm rate (85%)."
+            }
+          ],
+          "reasoning": "Participants were kept for analysis only when their detection rate left enough detected and undetected trials; the criterion was applied after testing, not during it."
+        }
+      ],
+      "material": "A small dark gray disk shown at the center for one frame, followed after a blank by a dark gray annulus that surrounds the disk's location (metacontrast mask), on a light gray background, after a black fixation cross.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits 57 cm from a CRT monitor at eye level and is given visual and verbal instructions, then does a practice block of 40 trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "fortably seated 57 cm away from and at eye level with a 20-inch Sony Trinitron CRT monitor, with a refresh rate of 85 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A black fixation cross is shown at the center for 247 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The screen is blank for 400 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The fixation cross was followed by a blank screen lasting 400 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A dark gray disk is flashed at the center for 11.7 ms; 47 ms later a dark gray ring appears around its location for 23.4 ms. On a quarter of the trials the disk is replaced by a blank screen (mask only), and on another quarter the ring is (target only).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Note that on 25% of the trials the target was replaced with a blank screen to ... create a mask-only condition and on 25% of the trials the mask was replaced by a blank screen to create a target-only condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Within 1500 ms, before the next trial begins, the participant presses button 1 if they saw the disk and button 5 if they did not. No feedback is given.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "subjects received no feedback regarding their accuracy."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sixteen blocks of 72 trials are run, with short rest breaks of the participant's choosing between blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each subject completed 16 blocks, each con-"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Short rest breaks, the dura-"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "were given between blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: target plus mask (50%), mask only (25%), target only (25%), randomly intermixed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "domly intermixed with the restriction that half of the trials (576) contained both the target and mask, whereas on one quarter of the trials (288) the masks appeared with a blank screen in place of the target and on the remaining quarter (288 trials) the target appeared with a blank screen in place of the mask."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Report on target-plus-mask trials: detected, undetected (sorted after the fact; stimuli are identical)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Using constant stimulus parameters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG and ERP recording and analysis",
+              "quote": "Separate grand average waveforms were computed for detected and undetected target trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Prestimulus alpha (10 Hz at Pz) power and phase at target onset: quartiles or a median split of power, two opposite phase bins (sorted after the fact, not manipulated)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, alpha power and phase analysis",
+              "quote": "A discrete Fourier Transform with no taper was applied to the raw EEG data from the 200 ms period preceding target onset for the detected and undetected trials at electrode Pz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, alpha power and phase analysis",
+              "quote": "Both the power and the phase (in degrees) at a frequency of 10 Hz were extracted from the transformed data for each trial, condition, and subject."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Detection (hit) rate on target-plus-mask trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "The 11 subjects had an average detection rate of 70% on the target-plus-mask trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "False alarm rate on mask-only trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "On the mask-only trials, the average false alarm rate was 14%"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Signal detection d' and criterion",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Signal detection analyses yielded an average criterion of 0.51"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Change of detection within a block and dependence on the previous target-plus-mask trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "However, there was evidence of changes in performance within a block"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "We also analyzed the effect of previous trial type and accuracy on the target detection on subsequent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERPs to the fixation cross (P1, N1, P2) and to the target with the mask-only ERP subtracted (P1, N1, P2, P3), detected versus undetected",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG and ERP recording and analysis",
+              "quote": "Separate grand average waveforms were computed for detected and undetected target trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG and ERP recording and analysis",
+              "quote": "the mask-only average"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG and ERP recording and analysis",
+              "quote": "was subtracted from each target-plus-mask average"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Power and phase of 10 Hz EEG at Pz in the 200 ms before target onset, related to detection",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, alpha power and phase analysis",
+              "quote": "A discrete Fourier Transform with no taper was applied to the raw EEG data from the 200 ms period preceding target onset for the detected and undetected trials at electrode Pz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, alpha power and phase analysis",
+              "quote": "Both the power and the phase (in degrees) at a frequency of 10 Hz were extracted from the transformed data for each trial, condition, and subject."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_visual_masking",
+        "hedvar_id": "",
+        "note": "The procedure is the catalog's standard form (metacontrast detection with prestimulus alpha analysis; this paper is among its references). The one computed difference is that mask-only and target-only trials are mixed at random with the masked trials, which the model lists as interleaved_trials and the catalog's standard form does not. Mask presence is one of the catalog task's manipulations, so no variant is proposed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "which directly influences the probability that an environmental stimulus will reach conscious awareness."
+            }
+          ],
+          "reasoning": "The paper's question is whether a masked target reaches visual awareness."
+        },
+        {
+          "process_id": "hed_masking",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "in a metacontrast masking paradigm"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_awareness",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Several studies have shown that both top-down (Ramachandran and Cobb, 1995; Tata, 2002; Boyer and Ro, 2007) and stimulus-driven (Shelley-Tremblay and Mack, 1999) attention play an important role in the effectiveness of visual masking."
+            }
+          ],
+          "reasoning": "The introduction ties masking effectiveness to attention; the catalog links the task to it."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "presumably reflecting variations in brain states related to priming, vigilance, preparation, or levels of fatigue"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "However, there was evidence of changes in performance within a block"
+            }
+          ],
+          "reasoning": "Detection fell over the course of each block and the authors name vigilance and fatigue among the states that may explain it; the link is the coder's."
+        }
+      ],
+      "participants": {
+        "n": 11,
+        "description": "Eighteen subjects tested (13 females; age range 18-30); six excluded for a detection rate above 90% or below 10% and one for an 85% false alarm rate, leaving 11 analyzed (8 females; age range 18-29)."
+      },
+      "recording": [
+        "EEG (21 channels, 10/20 layout, average mastoid reference)",
+        "EOG (vertical and horizontal)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not state payment, the wording of the instructions, any emphasis on speed or accuracy, the hand used to respond, the size and luminance of the disk and annulus (given only in Figure 1, which is not in the extracted text), or the length of the session. Stimulus parameters were the same for every participant: there was no staircase and no per-participant setting of contrast or SOA; instead participants whose detection was too high or too low were dropped after testing. The key comparisons are within participants, between trials on which the identical masked target was or was not seen. The 1500 ms response window is taken as the response deadline because the next trial began after it."
+    }
+  ]
+}

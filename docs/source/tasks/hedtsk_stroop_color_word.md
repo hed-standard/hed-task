@@ -23,7 +23,7 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -79,7 +79,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Manual (Button-Press) Stroop
 
     `hedvar_stroop_color_word__manual_button_press_stroop`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - -
   - The ink color is reported by key press, one key per color, instead of aloud.
 * - Counting Stroop
@@ -99,13 +99,13 @@ variant is `hedvar_<task>__<variant>`.
 * - Numerical Stroop
 
     `hedvar_stroop_color_word__numerical_stroop`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
   - -
   - Two digits of different physical sizes are shown and the participant picks the numerically larger (ignoring size) or physically larger (ignoring value), a comparison between two simultaneous items.
 * - Face-Word Stroop
 
     `hedvar_stroop_color_word__face_word_stroop`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
   - An emotion word is written across an expressive face and the participant names the expression while ignoring the word.
 * - Color-Shape Stroop
@@ -121,6 +121,16 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - Each item is preceded by a prime that is neutral, matches or conflicts with it, giving advance feature information that may be valid or invalid.
 ```
+
+## Studies compared with this task
+
+- [Anderson et al. (2025)](../papers/anderson_2025_high_density_multidistance.md), Word-color Stroop (WCS) task: new variant of the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Stroop task: new variant of the variant "Manual (Button-Press) Stroop"; 3 differences (draft model)
+- [Hajcak et al. (2003)](../papers/hajcak_2003_anxiety_error_related.md), Modified Stroop task (Gehring et al., 2000 version): the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 1: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 2: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Colour-word go/no-go choice reaction time task (Experiment I): new variant of the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Three-choice word-meaning reaction time task (Experiment II, choice RT task): new task, compared with the standard form; 3 differences (draft model)
 
 ## Cognitive processes
 

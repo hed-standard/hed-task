@@ -1,0 +1,2512 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the \u2018error negativity\u2019 specific to errors? Biological Psychology, 51(2-3), 109-128.",
+    "doi": "10.1016/S0301-0511(99)00032-0",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/S0301-0511(99)00032-0",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF by an older OCR, with some wrong letters.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Experiment I session",
+      "description": "Screening for handedness and colour vision, then one EEG session: a practice block and 12 blocks of the colour-word go/no-go task, each followed by an imposed rest.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment I, 2.1.1 Subjects",
+          "quote": "They were all right handed as assessed by the Edinburgh inventory (Oldfield, 1971), they had normal or corrected to normal vision, and the absence of dyschromatopsia was verified with Ishihara\u2019s test for colour blindness (one subject was discarded for this reason before the experiment)."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment I, 2.1.4.2 No go trials",
+          "quote": "Each subject was run for 12 blocks of 72 trials. A 72 trials practice block was given before the subjects perform the 12 experimental blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment I, 2.1.4.2 No go trials",
+          "quote": "An imposed rest of 3\u201310 min was given between each block. This increased the likelihood that the subjects would not blink, swallow, or move their heads during a block."
+        }
+      ],
+      "reasoning": "The practice block comes first and the rests come between blocks; whether the screening tests were done on the same day is not stated.",
+      "parts": [
+        {
+          "what": "Edinburgh handedness inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Screening; all participants right-handed."
+        },
+        {
+          "what": "Ishihara test for colour blindness",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Screening before the experiment; one candidate excluded."
+        },
+        {
+          "what": "practice block",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "72 trials of the task."
+        },
+        {
+          "what": "colour-word go/no-go task",
+          "task_label": "Colour-word go/no-go choice reaction time task (Experiment I)",
+          "catalog_task": "",
+          "note": "12 blocks of 72 trials, about 70 s each."
+        },
+        {
+          "what": "imposed rest between blocks",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "3 to 10 min after each block, to reduce blinks and movements during blocks; not described as recorded."
+        }
+      ]
+    },
+    {
+      "label": "Experiment II session",
+      "description": "Screening for handedness, then the choice RT task (6 blocks of 72) and the simple RT task (3 pairs of blocks of 80) with the same participants.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment II, 3.1.1 Subjects",
+          "quote": "They were all right handed as assessed by the Edinburgh inventory (Oldfield, 1971), they had normal or corrected to normal vision. One subject had to be replaced by another because his data contained too many artefacts."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment II, 3.1.4.1 Choice RT task",
+          "quote": "Subjects performed six blocks of 72 trials each."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment II, 3.1.4.2 Simple RT task",
+          "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment II, 3.1.4.2 Simple RT task",
+          "quote": "The order of pairs of blocks was counterbalanced across subjects."
+        }
+      ],
+      "reasoning": "The order of the pairs of simple-task blocks was counterbalanced, but the paper does not say whether the choice or the simple task came first, or whether they were interleaved.",
+      "parts": [
+        {
+          "what": "Edinburgh handedness inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Screening."
+        },
+        {
+          "what": "choice RT task",
+          "task_label": "Three-choice word-meaning reaction time task (Experiment II, choice RT task)",
+          "catalog_task": "",
+          "note": "6 blocks of 72 trials."
+        },
+        {
+          "what": "simple RT task with catch trials",
+          "task_label": "Simple reaction time task with 10% catch trials (Experiment II, simple RT task)",
+          "catalog_task": "",
+          "note": "3 pairs of blocks of 80 trials; order of pairs counterbalanced."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Colour-word go/no-go choice reaction time task (Experiment I)",
+      "experiment": "Experiment I, the only task of the experiment.",
+      "summary": "A French colour word (red, blue or green) printed in red, blue or green appears in the centre of the screen. The participant presses the right-thumb button for one ink colour, the left-thumb button for another, and makes no response to the third, ignoring what the word says; the press clears the word and the next word comes half a second later.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "1. Introduction, last paragraph",
+            "quote": "We used a variant of a go/no go task with Stroop-like stimuli with a high stimulus presentation rate in order to make the task more complex, i.e. more difficult to automate."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment I, 2.1.3 Experimental design",
+            "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+          }
+        ],
+        "reasoning": "Each word calls for one response chosen by a rule given in advance (ink colour to thumb, or no response); nothing studied earlier is needed."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "Each word could be written in red, blue or green, defining S \u2013 S congruent (for instance \u2018red\u2019 written in red), or S\u2013S incongruent stimuli (for instance \u2018red\u2019 written in blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            }
+          ],
+          "reasoning": "The response goes with the ink colour; the colour named by the word, which the participant must ignore, is a second feature of the same item and on incongruent trials names another colour."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            }
+          ],
+          "reasoning": "The trial events are the response signal and the response; no warning or cue before the word is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            }
+          ],
+          "reasoning": "The response depends on the colour of the present word alone."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
+            }
+          ],
+          "reasoning": "One of the three ink colours means no response."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            }
+          ],
+          "reasoning": "The participant says which ink colour the word has, by the hand that goes with it."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            }
+          ],
+          "reasoning": "The colour-to-hand mapping is assigned by the experimenters and the participants are told it; the instruction text is not given."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "The colour for the response hand was counterbalanced across subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.1 Subjects",
+              "quote": "Two subjects had to be replaced by two other subjects because their data contained too many artefacts (eye blinks or head movements at the moment of the response). The same colour to response mapping was attributed to the subjects who replaced them."
+            }
+          ],
+          "reasoning": "The mapping of colours to hands differs between participants but stays the same for each participant throughout."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            }
+          ],
+          "reasoning": "One word per trial, each ended by the response or the deadline."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "The three possibilities: right press, left press and no go trials were equiprobable."
+            }
+          ],
+          "reasoning": "Two thirds of the trials call for a press; with withhold_on_some this is the go/no-go coding."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "The subjects were asked to respond as fast as possible and to minimise errors."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "The subjects were also informed that no correction was possible in the case of errors."
+            }
+          ],
+          "reasoning": "Participants are asked to respond fast and to minimise errors, the ordinary instruction; no payment, points or other outcome is mentioned. The statement that errors cannot be corrected is part of the instructions, not an outcome."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment I, 2.1.4.2 No go trials",
+            "quote": "Each subject was run for 12 blocks of 72 trials. A 72 trials practice block was given before the subjects perform the 12 experimental blocks."
+          }
+        ],
+        "reasoning": "One practice block and then 12 experimental blocks of the same task; the practice block is not a phase in the vocabulary's sense."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan\u00a9; total visual angle: 0.7\u00b0)."
+            }
+          ],
+          "reasoning": "Printed words on a video monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli consisted of the coloured words: \u2018rouge\u2019, \u2018bleu\u2019 and \u2018vert\u2019 (red, blue and green in French, respectively)."
+            }
+          ],
+          "reasoning": "Colour words in French; the ink colour is a feature of the word, not a separate stimulus."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan\u00a9; total visual angle: 0.7\u00b0)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Responses consisted of right or left button presses on a response pad (Stim system of Neuroscan\u00a9), and had to be given as soon as possible after the response signal."
+            }
+          ],
+          "reasoning": "A video monitor and the two buttons of a response pad pressed with the thumbs."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Each block contained an equal number of congruent and incongruent trials mixed in pseudo random order."
+            }
+          ],
+          "reasoning": "The program sets the pace: a word that gets no response is taken off at the 800 ms deadline, a no-go word moves on at a set 1300 ms, and after a press the next word follows 500 ms later. The run never waits for the participant, which is the test for fixed_time_trials; that a press ends the trial before the deadline is carried by the setting response_deadline. Congruent and incongruent, go and no-go trials are mixed in each block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.1 Subjects",
+              "quote": "There were 12 subjects (10 men, and two women, ranging in age from 23 to 48 years)."
+            }
+          ],
+          "reasoning": "Ages 23 to 48."
+        }
+      },
+      "settings": [
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials per block (50% incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "S\u2013S congruent and incongruent stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Each block contained an equal number of congruent and incongruent trials mixed in pseudo random order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "1/3 right press, 1/3 left press, 1/3 no-go",
+          "unit": "share of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "The three possibilities: right press, left press and no go trials were equiprobable."
+            }
+          ],
+          "reasoning": "The share of no-go trials is the go/no-go ratio of the catalog's Go/No-Go Task."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "3 (right thumb, left thumb, no response)",
+          "unit": "responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "3 words x 3 ink colours (9 items)",
+          "unit": "items",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli consisted of the coloured words: \u2018rouge\u2019, \u2018bleu\u2019 and \u2018vert\u2019 (red, blue and green in French, respectively)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "Each word could be written in red, blue or green, defining S \u2013 S congruent (for instance \u2018red\u2019 written in red), or S\u2013S incongruent stimuli (for instance \u2018red\u2019 written in blue)."
+            }
+          ],
+          "reasoning": "Each of the three words could be written in each of the three colours."
+        },
+        {
+          "setting": "target_size",
+          "value": "0.7",
+          "unit": "degrees of visual angle (whole word)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan\u00a9; total visual angle: 0.7\u00b0)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "800",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500 after a response; 1300 from the onset of a no-go word or an unanswered word",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
+            }
+          ],
+          "reasoning": "The paper calls each word a response signal (RS) and gives the time from the response, or from the RS, to the next RS."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "864, in 12 blocks of 72, after one practice block of 72",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Each subject was run for 12 blocks of 72 trials. A 72 trials practice block was given before the subjects perform the 12 experimental blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 70",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "On the average a block lasted about 1 min and 10 s."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The French colour words 'rouge', 'bleu' and 'vert' printed in red, blue or green, one at a time, at the centre of a video monitor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in an armchair in a Faraday cage in a sound-attenuated room, a thumb of each hand on a button of a response pad.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.1 Subjects",
+              "quote": "They were comfortably seated in an armchair placed in a Faraday cage, situated in a sound attenuated room."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, last paragraph",
+              "quote": "In addition to key presses made with the left and right thumbs, we also recorded electromyographic (EMG) activity of the flexores pollicis brevis."
+            }
+          ],
+          "reasoning": "The thumbs are named as the responding fingers; how the pad was held is not stated."
+        },
+        {
+          "text": "The participant is told to respond as fast as possible while keeping errors low, and that an error cannot be corrected.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "The subjects were asked to respond as fast as possible and to minimise errors."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "The subjects were also informed that no correction was possible in the case of errors."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A colour word appears at the centre of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan\u00a9; total visual angle: 0.7\u00b0)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If its ink colour is one of the two go colours, the participant presses the button of the thumb that goes with that colour; the press clears the word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If its ink colour is the no-go colour, the participant waits without responding.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If no press comes within 800 ms the word is cleared.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next word appears 500 ms after the press, or 1300 ms after a no-go word or an unanswered word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One practice block of 72 trials, then 12 blocks of 72 trials of about 70 s each, with an imposed rest of 3 to 10 min between blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "Each subject was run for 12 blocks of 72 trials. A 72 trials practice block was given before the subjects perform the 12 experimental blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "On the average a block lasted about 1 min and 10 s."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "An imposed rest of 3\u201310 min was given between each block. This increased the likelihood that the subjects would not blink, swallow, or move their heads during a block."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Congruency of word and ink colour: congruent, incongruent (within blocks, equiprobable)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "Each word could be written in red, blue or green, defining S \u2013 S congruent (for instance \u2018red\u2019 written in red), or S\u2013S incongruent stimuli (for instance \u2018red\u2019 written in blue)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.2 Stimuli",
+              "quote": "S\u2013S congruent and incongruent stimuli were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response called for by the ink colour: right thumb, left thumb, no response (within blocks, equiprobable)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "The three possibilities: right press, left press and no go trials were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Colour-to-hand mapping: counterbalanced across participants (between participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "The colour for the response hand was counterbalanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response outcome, classified after the fact: correct response, incorrect response, incorrect EMG (subthreshold EMG on the wrong side followed by a correct press)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.2 No go trials",
+              "quote": "The trials were classified as follow: correct response trials, incorrect response trials and incorrect EMG trials (i.e. when a subthreshold EMG activity appeared on the wrong side and was followed by an appropriate overt response)."
+            }
+          ],
+          "reasoning": "Not set by the experimenter; it is the classification by which the EEG is averaged and compared."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time of the button press, by congruency and hand (responses under 130 ms or over 800 ms rejected)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.3 Experimental design",
+              "quote": "Reaction time was recorded to within 1 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "RTs less than 130 ms or greater than 800 ms were"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "considered as anticipations or omissions, respectively, and were rejected."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.1 Behavioural data",
+              "quote": "Mean RT for congruent stimuli (471 ms) was significantly faster than for incongruent stimuli (481 ms)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.1 Behavioural data",
+              "quote": "The error rate was low (2.4%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rate of incorrect EMG activations and the latency of the correct press that follows one",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.1 Behavioural data",
+              "quote": "The incorrect EMG rate was 6.1%."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.1 Behavioural data",
+              "quote": "The latency of the proper mechanical response following an incorrect EMG activity was 605 ms, which was larger than the latency for correct responses"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EMG onset of the thumb flexors (flexor pollicis brevis), found by visual inspection of each trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.5 Electrophysiological recordings",
+              "quote": "EMG was recorded from the flexores pollicis brevis of each hand, by paired surface Ag/AgCl electrodes (6 mm diameter)"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.7.1 Recording periods and baseline",
+              "quote": "The onset of EMG activities was detected by visual inspection of each trial"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error negativity (NE/ERN) on correct, incorrect and incorrect-EMG trials: monopolar and surface-Laplacian (source derivation) averages at FCz, Cz and CPz, time-locked to EMG onset, amplitude in windows around the peaks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.7.1 Recording periods and baseline",
+              "quote": "Response-related activities were averaged time-locked to EMG onset."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.2 EEG data",
+              "quote": "Laplacians for incorrect responses showed a large negative wave at the frontal electrodes, peaking at around 120 ms after EMG onset."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.2 EEG data",
+              "quote": "An identifiable negative wave with the same topographical distribution was also obtained for correct response trials (Fig. 2) at around 110 ms after EMG onset."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.2 EEG data",
+              "quote": "We measured the surfaces between the curves and the baseline for the 12 subjects during these time windows."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N300 and error positivity (PE) after the response",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.2 EEG data",
+              "quote": "For the incorrect responses, this N300 was replaced by a large positive dip which, in all likelihood, corresponds to the error positivity (PE) described by Falkenstein et al. (1991)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Laplacian (current source density) maps at the peak of the negative wave, by trial type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.2.2.1 Laplacian maps",
+              "quote": "Fig. 3 shows an orthogonal projection of Laplacian maps computed at wave peak for each response type."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_stroop_color_word",
+        "hedvar_id": "hedvar_stroop_color_word__manual_button_press_stroop",
+        "note": "A manual colour-word Stroop (hedvar_stroop_color_word__manual_button_press_stroop) in which one of the three ink colours means no response; no catalog variant adds a no-go colour. The authors call it a variant of a go/no-go task with Stroop-like stimuli, but hedtsk_go_no_go has frequent go and rare no-go items, whereas here no-go is one equiprobable third, and the word's irrelevant colour name is the Stroop competitor."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "This led several authors to view it as an index of an error detection and/or error compensation mechanism"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Rather than an error detection process per se, we propose that the NE/ERN reflects either a comparison process leading secondarily to error detection, or an emotional reaction."
+            }
+          ],
+          "reasoning": "The paper tests whether the NE reflects error detection and concludes that it is not specific to errors; the process is what the study is about, though the authors argue against equating the NE with it."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4.2. Function",
+              "quote": "The NE might represent a \u2018response evaluation process\u2019 (for instance a comparison), which would, secondarily, lead to error detection, the detection process itself being revealed by the PE."
+            }
+          ],
+          "reasoning": "The authors' first proposal, a response evaluation or comparison process, is ongoing evaluation of one's own performance."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "12 subjects (10 men, two women), aged 23 to 48, all right-handed by the Edinburgh inventory, normal or corrected vision, colour vision checked with Ishihara's test (one candidate excluded for this before the experiment); two subjects with too many artefacts were replaced by subjects given the same colour-to-response mapping. Nine subjects had enough errors and ten enough incorrect EMGs for those averages."
+      },
+      "recording": [
+        "EEG (21 scalp electrodes in a hexagonal array for source-derivation Laplacians at 13 nodal electrodes)",
+        "EOG (bipolar, right eye)",
+        "EMG (flexor pollicis brevis of each hand)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: the stimulus duration on no-go trials (the next word comes 1300 ms after it), whether the word stays on until the response, feedback, payment, the wording of the instructions, and the order of trial types beyond 'pseudo random'. The paper reports congruent and incongruent RTs but not no-go errors (commission errors on no-go trials). The 0.7 degree visual angle is given for the whole word."
+    },
+    {
+      "task_label": "Three-choice word-meaning reaction time task (Experiment II, choice RT task)",
+      "experiment": "Experiment II, the choice RT task; the same participants also did the simple RT task.",
+      "summary": "A French word meaning right, left or all appears in white at the centre of the screen. The participant presses the right-thumb button, the left-thumb button, or both buttons at once, as the word says; the press clears the word and the next word comes half a second later.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment II, introduction",
+            "quote": "Here, the subjects\u2019 task was to respond to the meaning of a centrally presented word."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment II, 3.1.3 Task",
+            "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+          }
+        ],
+        "reasoning": "Each word calls for the response the rule gives it; nothing studied earlier is needed."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            }
+          ],
+          "reasoning": "The words are in white, so there is no second feature that calls for another response; the authors chose this simpler task to remove the Stroop-like conflict."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": "The trial events are as in the go trials of Experiment I: the word and the response, with no cue before the word."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            }
+          ],
+          "reasoning": "The response depends on the present word alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            }
+          ],
+          "reasoning": "There are no no-go trials in the choice task."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, introduction",
+              "quote": "Here, the subjects\u2019 task was to respond to the meaning of a centrally presented word."
+            }
+          ],
+          "reasoning": "The participant says which of three words is shown by the response that goes with its meaning."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            }
+          ],
+          "reasoning": "The compatible mapping (right, left, both) is given by the task; the instruction text is not given."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            }
+          ],
+          "reasoning": "The word-to-response mapping is the same throughout."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": "One word per trial."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            }
+          ],
+          "reasoning": "Every word calls for a press."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "As in experiment I, the subjects were asked to respond as fast as possible, and to minimise errors; they also were informed that in the case of errors, no correction was possible."
+            }
+          ],
+          "reasoning": "Participants are asked to respond fast and to minimise errors, the ordinary instruction, and told that errors cannot be corrected; no outcome is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment II, 3.1.4.1 Choice RT task",
+            "quote": "Subjects performed six blocks of 72 trials each."
+          }
+        ],
+        "reasoning": "Six blocks of the same task; no practice is mentioned for Experiment II."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            }
+          ],
+          "reasoning": "Words on a video monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Stimuli consisted of the words: \u2018droite\u2019, \u2018gauche\u2019 and \u2018toutes\u2019 (right, left and all in French, respectively)."
+            }
+          ],
+          "reasoning": "French words for right, left and all."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Responses consisted of button presses on a response pad (Stim System of Neuroscan\u00a9), and had to be made as quickly as possible after the presentation of the words on the screen. The responses were equiprobable."
+            }
+          ],
+          "reasoning": "A video monitor and the buttons of a response pad."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            }
+          ],
+          "reasoning": "The event sequence is that of the go trials of Experiment I: the press clears the word and the next follows 500 ms later, and a word that gets no response is taken off at the 800 ms deadline. The run never waits for the participant, so the value is fixed_time_trials; the deadline is the setting response_deadline. The three words are mixed in each block (inferred: equiprobable, and no blocking by word is described)."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.1 Subjects",
+              "quote": "There were 12 subjects (10 men, two women, from 24 to 50 years old), four had participated in experiment I."
+            }
+          ],
+          "reasoning": "Ages 24 to 50."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "3 (right thumb, left thumb, both thumbs)",
+          "unit": "responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "3",
+          "unit": "words",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Stimuli consisted of the words: \u2018droite\u2019, \u2018gauche\u2019 and \u2018toutes\u2019 (right, left and all in French, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "1.5",
+          "unit": "degrees of visual angle (whole word)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "800",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": "The choice trials follow the event sequence of the go trials of Experiment I, which had an 800 ms limit."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500 after a response; 1300 from the onset of an unanswered word",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": "Carried over from the go trials of Experiment I, to which the paper says the choice trials are identical."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "432, in 6 blocks of 72",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "Subjects performed six blocks of 72 trials each."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The French words 'droite', 'gauche' and 'toutes' (right, left, all) in white, one at a time, at the centre of a video monitor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to respond as fast as possible while keeping errors low, and that an error cannot be corrected.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "As in experiment I, the subjects were asked to respond as fast as possible, and to minimise errors; they also were informed that in the case of errors, no correction was possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A word meaning right, left or all appears at the centre of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Stimuli consisted of the words: \u2018droite\u2019, \u2018gauche\u2019 and \u2018toutes\u2019 (right, left and all in French, respectively)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the right-thumb button for 'right', the left-thumb button for 'left', or both buttons for 'all'; the press clears the word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If no press comes within 800 ms the word is cleared; the next word appears 500 ms after the press or the deadline.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment I, 2.1.4.1 Go trials",
+              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
+            }
+          ],
+          "reasoning": "From the go trials of Experiment I, to which the choice trials are said to be identical."
+        },
+        {
+          "text": "Six blocks of 72 trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "Subjects performed six blocks of 72 trials each."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Word and response: right, left, both (within blocks, equiprobable)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Responses consisted of button presses on a response pad (Stim System of Neuroscan\u00a9), and had to be made as quickly as possible after the presentation of the words on the screen. The responses were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task, across the two tasks of Experiment II: choice RT (this task), simple RT with catch trials (within participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, introduction",
+              "quote": "The main purpose of this experiment was to verify whether the NE would be observed in a simple RT task where, presumably, errors would be extremely unlikely, and to attempt to replicate the results of experiment I in a different choice RT task."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "Task (simple versus choice) had a strong, and highly significant effect (choice RT =460 ms, simple RT= 329 ms;"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response outcome, classified after the fact: correct response, incorrect response, incorrect EMG",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.2 EEG data",
+              "quote": "Fig. 4 shows the presence of negative waves, at FCz, for error response, Incorrect EMG, as well as for correct response trials."
+            }
+          ],
+          "reasoning": "The trial classes of Experiment I are used again; the paper does not restate the definition."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time by hand (right, left, both), compared with the simple RT task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "Task (simple versus choice) had a strong, and highly significant effect (choice RT =460 ms, simple RT= 329 ms;"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "The error rate in the choice task was 3.22%, on average, and the errors were more evenly distributed across the subjects than in experiment I."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rate of incorrect EMG activations and the latency of the correct press that follows one",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "Incorrect EMGs were present in 8.2% of the trials, on average, and the latency of the proper mechanical response following an incorrect EMG was 524 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error negativity at FCz (monopolar and source-derivation Laplacian, time-locked to EMG onset) on correct, incorrect and incorrect-EMG trials; NE peak-to-peak amplitude compared between correct and incorrect responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.2 EEG data",
+              "quote": "Fig. 4 shows the presence of negative waves, at FCz, for error response, Incorrect EMG, as well as for correct response trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.2 EEG data",
+              "quote": "The NE was larger in incorrect than correct responses (F(1,11) = 6.65, P = 0.026)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.5 Electrophysiological recordings",
+              "quote": "Laplacians were estimated by the source derivation method at three nodal positions only: FCz, C3% and C4%."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error positivity (PE) on incorrect trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.3 Discussion",
+              "quote": "found an NE for correct trials, and a PE for incorrect trials only."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_stroop_color_word",
+        "hedvar_id": "",
+        "note": "A plain three-choice reaction time task with spatially compatible word-to-hand mapping, no competitor and a two-hand response; the catalog has no choice reaction time task. It is compared with the Stroop task because it replaces the Stroop-like task of Experiment I, but without an irrelevant dimension it is not a Stroop variant."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.3 Discussion",
+              "quote": "Because an NE was also found on correct trials in simple RT, the likelihood of the NE being attributable to either response or accuracy uncertainty, is greatly reduced."
+            }
+          ],
+          "reasoning": "The study asks whether the NE indexes error detection."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4.2. Function",
+              "quote": "The NE might represent a \u2018response evaluation process\u2019 (for instance a comparison), which would, secondarily, lead to error detection, the detection process itself being revealed by the PE."
+            }
+          ],
+          "reasoning": "The authors' response evaluation or comparison account."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Choosing among three responses by the meaning of the word."
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, introduction",
+              "quote": "Here, the subjects\u2019 task was to respond to the meaning of a centrally presented word."
+            }
+          ],
+          "reasoning": "The response depends on reading the word."
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "12 subjects (10 men, two women), aged 24 to 50, four of whom had taken part in Experiment I; all right-handed by the Edinburgh inventory, normal or corrected vision; one subject with too many artefacts was replaced. All were included in the error and incorrect-EMG averages."
+      },
+      "recording": [
+        "EEG (10 scalp electrodes; source-derivation Laplacians at FCz, C3' and C4')",
+        "EOG",
+        "EMG (flexor pollicis brevis of each hand)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: practice before Experiment II, the order of the choice and simple tasks, rests between blocks, the trial timing of the choice task beyond 'identical to that of the go trials in experiment I' (so the 800 ms deadline and 500 ms interval are inferred), feedback, payment and the wording of the instructions. The paper also recorded over the sensorimotor cortices (C3', C4') 'for other purposes' that it does not report."
+    },
+    {
+      "task_label": "Simple reaction time task with 10% catch trials (Experiment II, simple RT task)",
+      "experiment": "Experiment II, the simple RT task; the same participants also did the choice RT task.",
+      "summary": "In each pair of blocks the participant always makes the same response - right thumb, left thumb or both thumbs - as soon as a word appears. The word is the one that names that response; on one trial in ten the word 'trap' appears instead and the participant must not respond.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment II, 3.1.4.2 Simple RT task",
+            "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment II, introduction",
+            "quote": "However, in order to make necessary that, as is the case in the choice task, a stimulus identification process takes place before the response is given in the simple task, a few (10%) \u2018catch\u2019 trials, to which the subjects had not to respond, were introduced into this task."
+          }
+        ],
+        "reasoning": "Each word calls for the block's response or, for the catch word, none; the rule is given in advance."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "However, there was no uncertainty on the response to be given if required and the uncertainty on the requirement (response or no response) was still low: 10%."
+            }
+          ],
+          "reasoning": "Only one response is possible in a block, and nothing in the display favours another."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            }
+          ],
+          "reasoning": "No cue before the word is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            }
+          ],
+          "reasoning": "The response depends on the present word alone."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            }
+          ],
+          "reasoning": "No response is given to the catch word."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, introduction",
+              "quote": "However, in order to make necessary that, as is the case in the choice task, a stimulus identification process takes place before the response is given in the simple task, a few (10%) \u2018catch\u2019 trials, to which the subjects had not to respond, were introduced into this task."
+            }
+          ],
+          "reasoning": "The participant must tell a response word from the catch word before responding; the authors put the catch trials in so that the stimulus is identified, so the job is a go/no-go classification rather than bare detection of an onset."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            }
+          ],
+          "reasoning": "The response of each pair of blocks is assigned; the instruction text is not given."
+        },
+        "rule_stability": {
+          "value": "changes_by_block",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The order of pairs of blocks was counterbalanced across subjects."
+            }
+          ],
+          "reasoning": "The response that goes with the go words changes between pairs of blocks (right thumb, left thumb, both); within a pair it is fixed. That the change is announced before the pair is inferred: no uncertainty about the response is the point of the task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.1 Choice RT task",
+              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
+            }
+          ],
+          "reasoning": "One word per trial."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            }
+          ],
+          "reasoning": "Ninety percent of trials call for the response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "As in experiment I, the subjects were asked to respond as fast as possible, and to minimise errors; they also were informed that in the case of errors, no correction was possible."
+            }
+          ],
+          "reasoning": "The instructions given for Experiment II (fast, few errors, no correction possible) are the ordinary ones; no outcome is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment II, 3.1.4.2 Simple RT task",
+            "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+          }
+        ],
+        "reasoning": "Three pairs of blocks of the same task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            }
+          ],
+          "reasoning": "Words on a video monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The stimuli calling for a response were the same as those of the choice RT task and were compatible stimuli."
+            }
+          ],
+          "reasoning": "The response words of the choice task and the catch word 'piege'."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Responses consisted of button presses on a response pad (Stim System of Neuroscan\u00a9), and had to be made as quickly as possible after the presentation of the words on the screen. The responses were equiprobable."
+            }
+          ],
+          "reasoning": "A video monitor and the buttons of a response pad."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
+            }
+          ],
+          "reasoning": "The response condition is blocked (pairs of blocks) and the catch trials are mixed into each block. A catch trial moves on at a set 1300 ms; for response trials the paper gives no timing, and they are taken to follow the go trials of Experiment I, where the press clears the word and an unanswered word is taken off at a deadline. In neither case does the run wait for the participant, so the value is fixed_time_trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.1 Subjects",
+              "quote": "There were 12 subjects (10 men, two women, from 24 to 50 years old), four had participated in experiment I."
+            }
+          ],
+          "reasoning": "Ages 24 to 50."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "90 response trials, 10 catch (no-go) trials",
+          "unit": "% of trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "However, there was no uncertainty on the response to be given if required and the uncertainty on the requirement (response or no response) was still low: 10%."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "1 response per block (right thumb, left thumb or both thumbs by pair of blocks), or no response",
+          "unit": "responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "1.5",
+          "unit": "degrees of visual angle (whole word)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.2 Stimuli",
+              "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The stimuli calling for a response were the same as those of the choice RT task and were compatible stimuli."
+            }
+          ],
+          "reasoning": "Given for the stimuli of Experiment II; the catch word's size is not given separately."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1300 from the onset of a catch word; after a response not stated (500 in the choice task)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
+            }
+          ],
+          "reasoning": "Only the catch-trial timing is given for this task."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "480, in 3 pairs of blocks of 80",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The response words of the choice task ('droite', 'gauche', 'toutes', each in the blocks of its own response) and the catch word 'piege' (trap), in white at the centre of a video monitor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before each pair of blocks the participant learns which response to make: right thumb, left thumb or both thumbs.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "However, there was no uncertainty on the response to be given if required and the uncertainty on the requirement (response or no response) was still low: 10%."
+            }
+          ],
+          "reasoning": "The paper says there was no uncertainty on the response to be given, which requires that the participant know it in advance."
+        },
+        {
+          "text": "A word appears at the centre of the screen; for a response word the participant makes the block's response as fast as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.3 Task",
+              "quote": "Responses consisted of button presses on a response pad (Stim System of Neuroscan\u00a9), and had to be made as quickly as possible after the presentation of the words on the screen. The responses were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The stimuli calling for a response were the same as those of the choice RT task and were compatible stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On 10% of trials the word 'piege' (trap) appears and the participant makes no response; the next word comes 1300 ms after it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three pairs of blocks of 80 trials, the order of the pairs counterbalanced across participants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The order of pairs of blocks was counterbalanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Response of the block: right thumb, left thumb, both thumbs (pairs of blocks, order counterbalanced)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "The order of pairs of blocks was counterbalanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Trial type: response word (90%), catch word (10%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.1.4.2 Simple RT task",
+              "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task, across the two tasks of Experiment II: simple RT (this task), choice RT (within participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, introduction",
+              "quote": "The main purpose of this experiment was to verify whether the NE would be observed in a simple RT task where, presumably, errors would be extremely unlikely, and to attempt to replicate the results of experiment I in a different choice RT task."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "Task (simple versus choice) had a strong, and highly significant effect (choice RT =460 ms, simple RT= 329 ms;"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time by hand, compared with the choice task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.1 Behavioural data",
+              "quote": "Task (simple versus choice) had a strong, and highly significant effect (choice RT =460 ms, simple RT= 329 ms;"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Negative wave at FCz on correct trials (monopolar and source-derivation Laplacian, time-locked to EMG onset), compared with correct trials of the choice task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.2.2 Simple task",
+              "quote": "There was a latency effect on the amplitudes for correct responses on the Laplacian data (F(2,22)= 15.76, P= 0.00006)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "Top row: comparison between correct response trials in simple and choice tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "Procedurally a go/no-go task with 90% go and 10% no-go (catch) words, which is the catalog's procedure; what is new is that the single go response changes by pair of blocks (right, left, both thumbs) and that the go word names the response. The authors call it a simple RT task with catch trials; its role is a control condition in which errors are nearly impossible."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment II, 3.2.3 Discussion",
+              "quote": "Because an NE was also found on correct trials in simple RT, the likelihood of the NE being attributable to either response or accuracy uncertainty, is greatly reduced."
+            }
+          ],
+          "reasoning": "The task is the control for whether the NE depends on error or response uncertainty."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4.2. Function",
+              "quote": "The NE might represent a \u2018response evaluation process\u2019 (for instance a comparison), which would, secondarily, lead to error detection, the detection process itself being revealed by the PE."
+            }
+          ],
+          "reasoning": "The authors' response evaluation or comparison account."
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "The same 12 subjects as the choice RT task of Experiment II."
+      },
+      "recording": [
+        "EEG (10 scalp electrodes; source-derivation Laplacians at FCz, C3' and C4')",
+        "EOG",
+        "EMG (flexor pollicis brevis of each hand)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: the timing of response trials (deadline, interval after the response, word duration), whether in each pair of blocks only the word compatible with the response appears (inferred from 'compatible stimuli'), how the participant was told the block's response, error and commission rates (no behavioural accuracy is reported for this task), and the order of the simple and choice tasks."
+    }
+  ]
+}

@@ -1,0 +1,3396 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
+    "doi": "10.1038/sdata.2017.40",
+    "pmid": "28398357",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5387929/",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005505",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005505"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005505",
+        "url": "https://openneuro.org/datasets/ds005505"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-02",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of the dataset on005505 (OpenNeuro ds005505, HBN-EEG Release 1), read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of the dataset on005505: the header and the row count only.",
+      "read": "fragments",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_metadata",
+      "kind": "dataset_file",
+      "description": ".nemar/metadata.json of the dataset on005505: the title and the description only.",
+      "read": "fragments",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_sidecar_restingstate",
+      "kind": "dataset_file",
+      "description": "task-RestingState_events.json of the dataset on005505, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_sidecar_despicableme",
+      "kind": "dataset_file",
+      "description": "task-DespicableMe_events.json of the dataset on005505, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_sidecars_other",
+      "kind": "dataset_file",
+      "description": "The other eight task-*_events.json sidecars of the dataset on005505 (surroundSupp, DiaryOfAWimpyKid, FunwithFractals, ThePresent, contrastChangeDetection, seqLearning6target, seqLearning8target, symbolSearch), read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG and eye-tracking session",
+      "description": "One session of about 3 hours in a dark, sound-attenuated room with a chin rest; the eye tracker is calibrated before each paradigm and there are two breaks. Instructions are on the screen; a research assistant answers questions over an intercom from the control room and checks compliance through a live video feed, and participants of about 12 or younger have a research assistant in the room as a proctor. Parts are listed in the paper's numbering of the paradigms, which the dataset README repeats; the paper says the order was the same for everyone but does not say that the numbering is that order.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Data acquisition overview",
+          "quote": "The order of the EEG and eye tracking paradigms was the same for all participants."
+        }
+      ],
+      "reasoning": "",
+      "parts": [
+        {
+          "what": "eye-tracker calibration (5-point grid), before each paradigm",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Repeated before every paradigm."
+        },
+        {
+          "what": "resting state",
+          "task_label": "Resting-state (dataset label RestingState)",
+          "catalog_task": "",
+          "note": "Paradigm #1."
+        },
+        {
+          "what": "surround suppression",
+          "task_label": "Surround suppression (dataset label surroundSupp)",
+          "catalog_task": "",
+          "note": "Paradigm #2; two blocks."
+        },
+        {
+          "what": "video clips",
+          "task_label": "Naturalistic stimuli (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
+          "catalog_task": "",
+          "note": "Paradigm #3; four clips, four dataset labels."
+        },
+        {
+          "what": "contrast change detection",
+          "task_label": "Contrast change detection (dataset label contrastChangeDetection)",
+          "catalog_task": "",
+          "note": "Paradigm #4; three blocks."
+        },
+        {
+          "what": "sequence learning",
+          "task_label": "Sequence learning (dataset labels seqLearning6target, seqLearning8target)",
+          "catalog_task": "",
+          "note": "Paradigm #5; one version by age; training block first."
+        },
+        {
+          "what": "symbol search",
+          "task_label": "Symbol search (dataset label symbolSearch)",
+          "catalog_task": "",
+          "note": "Paradigm #6; training block first."
+        },
+        {
+          "what": "two breaks, with snacks and juice",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The paper does not say where in the order the breaks fell."
+        }
+      ]
+    },
+    {
+      "label": "cognitive and questionnaire session",
+      "description": "About 2 hours of cognitive tests and parent and self-report questionnaires, on the same day after the EEG session or on another day. Cognitive tests are given by trained research assistants in a sound-shielded room; the Implicit Association Test is done at a computer in a room separate from the EEG laboratory. Not modeled.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Participants and experiment overview",
+          "quote": "participants were permitted to split their visit into two shorter sessions, lasting 3 h (EEG recording and eye tracking portion) and 2 h (cognitive and behavioral assessment portion) respectively."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants and experiment overview",
+          "quote": "For those who elected to participate in the single, full-length session, the EEG and eye tracking tasks always preceded the cognitive and behavioral testing."
+        }
+      ],
+      "reasoning": "",
+      "parts": [
+        {
+          "what": "Implicit Association Test (self-worth), 5 blocks in fixed order",
+          "task_label": "",
+          "catalog_task": "hedtsk_implicit_association",
+          "note": "Table 3: computerized 'categorization game', E or I keys; 'The five blocks were presented in the same order for all participants.' About 5 min; all participants."
+        },
+        {
+          "what": "Digit Span forward and backward (WISC-R)",
+          "task_label": "",
+          "catalog_task": "hedtsk_digit_span",
+          "note": "Table 3: the examiner reads the sequences aloud; 'All participants completed this measure, regardless of age.'"
+        },
+        {
+          "what": "WASI-II (Vocabulary, Similarities, Block Design, Matrix Reasoning) and WIAT-IIA (reading, math calculation, spelling)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Table 3: only participants not recently assessed at the Child Mind Medical Practice; about 30 and 45 min."
+        },
+        {
+          "what": "questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Self- and parent-report questionnaires of Table 3. Methods: 'Behavioral self-report measures were acquired via the online Self-Assessment Portal of the Collaborative Informatics and Neuroimaging Suite (COINS)', so they may not belong to the in-lab session at all."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state (dataset label RestingState)",
+      "experiment": "Paradigm #1 (Passive) of the EEG session.",
+      "summary": "The participant sits with the head on a chin rest and looks at a cross in the middle of the screen. A recorded voice says when to open the eyes (20 s) and when to close them (40 s); this alternates five times.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #1, Participant Instructions",
+            "quote": "Fixate on the central cross. Open or close your eyes when you hear the request for it."
+          }
+        ],
+        "reasoning": "Nothing calls for a response."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were also offered snacks and juice during the breaks"
+            }
+          ],
+          "reasoning": "The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’ (rest with eyes closed for 40 s)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’"
+            }
+          ],
+          "reasoning": "The spoken phrases that say when to open and close the eyes (text, spoken) are cues. The fixation cross is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "loudspeaker",
+            "eye_tracker"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were seated in a sound-attenuated and dark experiment room at a distance of 70 cm from a 17-inch CRT monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            },
+            {
+              "source": "dataset_sidecar_restingstate",
+              "where": "HED annotation",
+              "quote": "Auditory-presentation, Loudspeaker"
+            }
+          ],
+          "reasoning": "The loudspeaker comes from the HED annotation of the later dataset release; the paper does not say how the voice was played (speaker or headphones)."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times"
+            }
+          ],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            }
+          ],
+          "reasoning": "The paper's sample; the dataset release has 136 participants aged 5-21."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (eyes open), 40 (eyes closed)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5",
+          "unit": "open-closed cycles",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times, alternating between eyes opened and eyes closed"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A fixation cross at the center of the screen and a recorded voice asking the participant to open or close the eyes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dark room with the head on a chin rest and looks at a central cross.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were seated in a sound-attenuated and dark experiment room"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "A stable head position was ensured via the chin rest."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Participant Instructions",
+              "quote": "Fixate on the central cross."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A voice asks the participant to open the eyes; they rest with eyes open for 20 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A voice asks the participant to close the eyes; they rest with eyes closed for 40 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "‘now close your eyes’ (rest with eyes closed for 40 s)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The open-closed cycle is repeated five times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times, alternating between eyes opened and eyes closed"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open (20 s), closed (40 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’ (rest with eyes closed for 40 s)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Resting EEG spectra (the paper's main interest is eyes closed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Output Measures",
+              "quote": "One can examine the data in the frequency domain using classical power spectral analysis"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "For purposes of analysis, we were mainly interested in the eyes-closed condition, due to the lower frequency of eye blinks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Eye position and pupil size (eyes open)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            }
+          ],
+          "reasoning": "The eye tracker ran during every paradigm; with the eyes closed it records no gaze, so the usable record is from the eyes-open blocks. The paper names no eye measure for this paradigm."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Rest with eye state alternated on a spoken request, in short blocks (20 s and 40 s) instead of one block of minutes. During eyes open the instruction is to fixate the cross, which the catalog would call the Fixate Task; eyes closed is two thirds of the time."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken request, in short blocks of 20 s and 40 s, five times over; that is only in the procedure and the settings.",
+      "notes": "The paper's Table 1 gives the aim as 'Measures endogenous brain activity during rest.' Not stated: whether gaze was required during eyes open beyond the instruction."
+    },
+    {
+      "task_label": "Surround suppression (dataset label surroundSupp)",
+      "experiment": "Paradigm #2 (Passive) of the EEG session.",
+      "summary": "The participant keeps the eyes on a central spot while four small grating disks around it flicker on and off for a few seconds at a time, sometimes with a grating background around them. Nothing is asked about the disks.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #2, Participant Instructions",
+            "quote": "Just maintain fixation on the central spot at all times."
+          }
+        ],
+        "reasoning": "The flickering disks are shown and the EEG response to them is the measure; no judgment about them is asked."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Participant Instructions",
+              "quote": "Just maintain fixation on the central spot at all times."
+            }
+          ],
+          "reasoning": "The only instruction is about fixation. Nothing is said about the disks."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No question or rating after the blocks is described in Paradigm #2."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were also offered snacks and juice during the breaks"
+            }
+          ],
+          "reasoning": "The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "four circular ‘foreground’ stimuli (vertical grating, radius 2°) were flickered on-and-off at 25 Hz"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "four circular ‘foreground’ stimuli (vertical grating, radius 2°)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "at a distance of 70 cm from a 17-inch CRT monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Eye gaze was monitored continually using the eye tracker."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Across trials, we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            }
+          ],
+          "reasoning": "The paper's sample; the dataset release has 136 participants aged 5-21."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "2400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "25",
+          "unit": "Hz flicker",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "flickered on-and-off at 25 Hz"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "0, 30, 60 or 100",
+          "unit": "% foreground contrast",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            }
+          ],
+          "reasoning": "The value is the paper's. The dataset sidecar gives 0, 1/3, 2/3 and 1."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "2 blocks of 64",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "The entire task was recorded in two blocks, each consisting of 64 trials and lasting ~3.6 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "5",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "at polar angles of 20° above (upper) and 45° below (lower) the horizontal meridian at an eccentricity of 5°"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_fixate",
+          "how": "throughout",
+          "note": "The only instruction is to keep fixation on the central spot."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation spot is shown at the center of the screen; the participant keeps the eyes on it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Participant Instructions",
+              "quote": "Just maintain fixation on the central spot at all times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial starts with the fixation spot alone for 500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four grating disks around it flicker at 25 Hz for 2.4 s, at one of four contrasts, with no surround or with a parallel or orthogonal grating surround.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "four circular ‘foreground’ stimuli (vertical grating, radius 2°) were flickered on-and-off at 25 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "after which the foreground and surround stimuli were simultaneously presented for 2,400 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Across trials, we randomly varied foreground contrast (0%, 30%, 60% or 100%), surround contrast (0% or 100%) and surround orientation (parallel or orthogonal to the foreground, i.e., vertical or horizontal)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms pass before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Trials follow one another in two blocks of 64.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "The entire task was recorded in two blocks, each consisting of 64 trials"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Foreground contrast: 0, 30, 60, 100 %",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Across trials, we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Surround contrast: 0, 100 %",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "surround contrast (0% or 100%)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Surround orientation: parallel, orthogonal to the foreground",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "surround orientation (parallel or orthogonal to the foreground, i.e., vertical or horizontal)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Steady-state visual evoked potential (SSVEP) amplitude at 25 Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Output Measures",
+              "quote": "The flickering foreground elicits a steady-state visual evoked potential (SSVEP) in the EEG over the posterior scalp at the fundamental frequency of stimulation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Surround suppression of the SSVEP",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Output Measures",
+              "quote": "Surround suppression is measured as a relative reduction in amplitude of the SSVEP due to surround contrast."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task presents flickering gratings for a steady-state response with only a fixation instruction."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Task Overview",
+              "quote": "thereby providing insight into relative levels of excitability and inhibition in the human cortex."
+            }
+          ],
+          "reasoning": "The paradigm measures how strongly visual cortex responds to the flicker and how much the surround suppresses that response."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "From the combined Fixate Task."
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The foreground contrasts in the paper (0, 30, 60, 100 %) and in the dataset sidecar (0, 1/3, 2/3, 1) differ slightly. The dataset sidecar distinguishes three stimulus conditions (parallel opposite-phase, parallel in-phase, orthogonal surround); the paper varies surround contrast and orientation, and gives opposite temporal phase for the upper versus lower disks as a fixed property of every trial ('we flickered the upper disks with opposite temporal phase relative to the lower disks in the foreground'), so the sidecar's in-phase condition is not in the paper."
+    },
+    {
+      "task_label": "Naturalistic stimuli (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
+      "experiment": "Paradigm #3 (Passive) of the EEG session; four short clips, one game.",
+      "summary": "The participant watches four short video clips with sound, from television and film, after being told: 'Now you can watch video clips. Enjoy!'",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #3, Participant Instructions",
+            "quote": "Now you can watch video clips. Enjoy!"
+          },
+          {
+            "source": "paper",
+            "where": "Table 1",
+            "quote": "Measures neurophysiological activity during higher-level audio-visual stimulation (movies)."
+          }
+        ],
+        "reasoning": "The participant watches the video clips and nothing is asked about them, which is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Participant Instructions",
+              "quote": "Now you can watch video clips. Enjoy!"
+            }
+          ],
+          "reasoning": ""
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No question or rating after the clips is described in Paradigm #3."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were also offered snacks and juice during the breaks"
+            }
+          ],
+          "reasoning": "The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design",
+              "quote": "Participants viewed 4 short, age-appropriate video clips taken from television and movies."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "Diary of a Wimpy Kid Trailer"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "MIT K-12: ‘Fun with Fractals’"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "loudspeaker",
+            "eye_tracker"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "at a distance of 70 cm from a 17-inch CRT monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            },
+            {
+              "source": "dataset_sidecar_despicableme",
+              "where": "HED annotation",
+              "quote": "Auditory-presentation, Loudspeaker"
+            }
+          ],
+          "reasoning": "The loudspeaker comes from the HED annotation of the later dataset release; the paper does not say how the sound was played (speaker or headphones)."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Each clip plays through; there are no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            }
+          ],
+          "reasoning": "The paper's sample; the dataset release has 136 participants aged 5-21."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "1:40, 4:40, 2:00, 2:50 (stated total 12:50)",
+          "unit": "min:s per clip",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design",
+              "quote": "Each clip was between 2 and 6 min in length, for a total of 12:50 min."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "Length: 1:40"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "Length: 4:40"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "Length: 2:00"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design, list of clips",
+              "quote": "Length: 2:50"
+            }
+          ],
+          "reasoning": "The four lengths given for the clips add to 11:10, not to the stated total of 12:50."
+        }
+      ],
+      "material": "Four age-appropriate clips with sound: in the paper an educational math clip, 'Fun with Fractals', the Diary of a Wimpy Kid trailer and a Despicable Me excerpt; in the dataset 'The Present' replaces the math clip.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A screen says: 'Now you can watch video clips. Enjoy!'",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Participant Instructions",
+              "quote": "Now you can watch video clips. Enjoy!"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Instructions for the tasks were presented on the computer screen"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four clips play one after another.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design",
+              "quote": "Participants viewed 4 short, age-appropriate video clips taken from television and movies. Each clip was between 2 and 6 min in length, for a total of 12:50 min."
+            }
+          ],
+          "reasoning": "The paper says four clips were viewed in this paradigm and gives a total length; it does not say how they followed one another or in what order."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Clip: four clips (the dataset gives each its own task label)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Stimuli & Experimental Design",
+              "quote": "The following are a description of clips that we included in the Naturalistic Stimuli Paradigm."
+            }
+          ],
+          "reasoning": "The four task labels are the names of the dataset's tasks (DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Inter-subject correlation of the EEG (correlated component analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #3, Output Measures",
+              "quote": "Here, the EEG data were analyzed using Correlated Component Analysis (CCA) in order to parse relative inter-subject correlations (ISC)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Gaze position (eye tracking)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            }
+          ],
+          "reasoning": "The eye tracker ran during every paradigm; the paper names no gaze measure for this one."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is free viewing of film clips with no judgment and no report. The four dataset labels are one game; the clip is material, not a rule."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The clips contain speech; inferred, not said by the authors."
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The clip sets differ: the paper lists 'How to Improve at Simple Arithmetic: Lessons in Math', 'Fun with Fractals', 'Diary of a Wimpy Kid Trailer' and 'Despicable Me'; the dataset has DespicableMe, DiaryOfAWimpyKid, FunwithFractals and ThePresent. The paper's clip lengths (1:40, 4:40, 2:00, 2:50) do not add to its stated total of 12:50, and its statement that 'Each clip was between 2 and 6 min in length' contradicts the 1:40 given for the arithmetic clip. The paper does not say whether the clip order was fixed. Parents could exclude clips beforehand; none did."
+    },
+    {
+      "task_label": "Contrast change detection (dataset label contrastChangeDetection)",
+      "experiment": "Paradigm #4 (Active) of the EEG session.",
+      "summary": "Two striped patterns, one tilted left and one tilted right, are laid over each other in a ring around a central dot and flicker continuously. Every few seconds one of them slowly gets stronger while the other fades; the participant clicks the left button when the left-tilted one gets stronger and the right button for the right-tilted one. A smiley or sad face follows each change, and a voice warns after three misses in a row.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #4, Participant Instructions",
+            "quote": "Fixate on the central dot. Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."
+          }
+        ],
+        "reasoning": "Each change of contrast calls for the button on the side of the pattern that got stronger, under an instructed rule, and the answer depends only on what the display is doing now, which is Respond under a rule. That the display runs without a break is said by the rule stream."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "one grating gradually increased to 100% and the other simultaneously decreased to 0%"
+            }
+          ],
+          "reasoning": "The other grating is overlaid and fades as the target grating strengthens. It does not call for the other response; nothing else competes."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
+            }
+          ],
+          "reasoning": "No cue before a contrast change is described, and the inter-target interval varies."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on which grating is getting stronger now."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "feedback was presented in the form of a smiley (correct click) or sad face (incorrect click or no click)"
+            }
+          ],
+          "reasoning": "Every change calls for a click; a missed change is scored like a wrong click."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "They were asked to make a left-hand button click for targets in which the left-tilted grating increased in contrast, and to make a right-hand click for right-tilted increases."
+            }
+          ],
+          "reasoning": "The response says which grating got stronger (left or right tilt). The change must first be noticed in a continuous display, so the job is detect and classify together; see not_in_vocabulary."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The same left-right rule holds for all three blocks."
+        },
+        "stream": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Beginning immediately at the end of each target, the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s. Also, immediately following target end, feedback was presented"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "The flickering pattern is shown without a break and nothing marks the start of a trial; the contrast changes are events inside the stream, each with its own response and feedback, and are cut into epochs only in the analysis. The catalog codes the same shape as continuous (the gradual-onset continuous performance variant and the clock variant of sustained attention)."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "The authors call the target onsets infrequent and unpredictable. A change lasts 2.4 s and the next begins 2.8, 4.4 or 6 s after it ends, with 24 changes in a block of about 3.1 min, so a change is under way about a third of the time. Every change calls for a response; there are no non-target changes."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were also offered snacks and juice during the breaks"
+            }
+          ],
+          "reasoning": "The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance. The smiley and sad faces are feedback, recorded under the feedback facet."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern (inner radius: 1°; outer radius 6°) composed of two overlaid gratings"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
+            }
+          ],
+          "reasoning": "Gratings on the screen and a recorded voice."
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns",
+            "pictures",
+            "text"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "two overlaid gratings tilted 45° to the left and 45° to the right of vertical, which continuously phase-reversed at distinct rates of 20 and 25 Hz, respectively"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "in the form of a smiley (correct click) or sad face"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "You just missed three targets in a row. Please focus again."
+            }
+          ],
+          "reasoning": "Gratings, drawn smiley and sad faces as feedback, and a spoken sentence. A drawn smiley is taken as pictures; it is not a human face."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Press the mouse button to begin."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "a 17-inch CRT monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            }
+          ],
+          "reasoning": "The left and right buttons are taken to be those of the mouse named in the instructions. The device that played the voice is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Twelve of each of these two target types were presented in each 3.1-minute block, in random order."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
+            }
+          ],
+          "reasoning": "One unbroken stream in each block, with responses recorded throughout. The two kinds of change (left-tilted or right-tilted pattern getting stronger) come in mixed order within the stream."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "feedback was presented in the form of a smiley (correct click) or sad face (incorrect click or no click)"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played, saying, ‘You just missed three targets in a row. Please focus again.’"
+            }
+          ],
+          "reasoning": "trial_feedback covers the smiley and sad faces. The voice after three misses is a further, streak-keyed warning that no feedback value names; see not_in_vocabulary."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            }
+          ],
+          "reasoning": "The paper's sample; the dataset release has 136 participants aged 5-21."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "3 blocks of 24 (12 per target type)",
+          "unit": "targets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Twelve of each of these two target types were presented in each 3.1-minute block"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "each subject completed 3 blocks of this task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "3.1",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "each 3.1-minute block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2.8, 4.4 or 6",
+          "unit": "s (inter-target interval)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
+            }
+          ],
+          "reasoning": "The paper gives an inter-target interval; each contrast change is answered on its own."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2400 (1600 ramp + 800 return)",
+          "unit": "ms (contrast change)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
+            }
+          ],
+          "reasoning": "The total of 2400 ms is the sum of the two stated parts."
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "20 and 25",
+          "unit": "Hz phase reversal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "continuously phase-reversed at distinct rates of 20 and 25 Hz, respectively"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "50 to 100 (target), 50 to 0 (other)",
+          "unit": "% contrast",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "At baseline (in between targets), both gratings had an equal contrast of 50%."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "one grating gradually increased to 100% and the other simultaneously decreased to 0%"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two overlaid gratings tilted left and right in an annulus around a central fixation dot, flickering at 20 and 25 Hz from a 50% contrast baseline; smiley and sad faces as feedback; a recorded warning voice.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_fixate",
+          "how": "throughout",
+          "note": "Participant Instructions: 'Fixate on the central dot.'"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant looks at a central dot surrounded by two overlaid flickering gratings at 50% contrast.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern (inner radius: 1°; outer radius 6°) composed of two overlaid gratings tilted 45° to the left and 45° to the right of vertical, which continuously phase-reversed at distinct rates of 20 and 25 Hz, respectively. At baseline (in between targets), both gratings had an equal contrast of 50%."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Fixate on the central dot."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 2.8, 4.4 or 6 s one grating rises to 100% contrast over 1.6 s while the other falls to 0%, then both return to 50% over 0.8 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "contrast-change targets, where one grating gradually increased to 100% and the other simultaneously decreased to 0%"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%. Beginning immediately at the end of each target, the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the left button with the left hand if the left-tilted grating got stronger, the right button with the right hand if the right-tilted one did.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger. Press the RIGHT button with RIGHT hand when the RIGHT-tilted pattern gets stronger."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A smiley (correct click) or sad face (wrong click or no click) is shown for 400 ms at the start of the next interval.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "immediately following target end, feedback was presented in the form of a smiley (correct click) or sad face (incorrect click or no click) for the first 400 ms of the inter-target interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After three missed targets in a row a voice says: 'You just missed three targets in a row. Please focus again.'",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played, saying, ‘You just missed three targets in a row. Please focus again.’"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target: left-tilted grating increases, right-tilted grating increases",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Twelve of each of these two target types were presented in each 3.1-minute block, in random order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Inter-target interval: 2.8, 4.4, 6 s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy (hits, wrong-side clicks, misses)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Output Measures",
+              "quote": "Each of these signals has been shown to bear a systematic relationship with the timing and accuracy of the participant’s detection responses."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "a smiley (correct click) or sad face (incorrect click or no click)"
+            }
+          ],
+          "reasoning": "The paper names no behavioral score for this paradigm. Accuracy is what the EEG signals are related to, and the three outcomes are those the feedback tells apart."
+        },
+        {
+          "text": "Response time",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Output Measures",
+              "quote": "Each of these signals has been shown to bear a systematic relationship with the timing and accuracy of the participant’s detection responses."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Work as quickly as you can without making mistakes."
+            }
+          ],
+          "reasoning": "The paper names no behavioral score for this paradigm; the timing of the responses is what the EEG signals are related to, and speed is asked for."
+        },
+        {
+          "text": "SSVEP at 20 and 25 Hz and the build-up of decision signals in the EEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Output Measures",
+              "quote": "By design, the principal components of activity on this task are the SSVEP over occipital scalp sites, the event-related potential over centro-parietal scalp sites, and decreases in Mu (8–13 Hz) and Beta (16–30 Hz) spectral amplitude over left/right motor cortical areas (C3/C4), which reflect sensory evidence encoding, evidence accumulation and motor preparation, respectively"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "Not hedtsk_change_detection: that is a study-then-test memory game (sample array, delay, same-or-changed test array), while here a gradual change happens in a display the participant is watching and is reported at once, with no memory component. The nearest catalog procedure would be a continuous-display perceptual decision; none matches."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Probes basic elements of sensorimotor translations"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "domain-general cognitive processes related to attention, working memory, perception, and decision-making"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Unpredictable targets in a continuous display over 3.1-minute blocks."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Left or right click by the side of the change."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_asks",
+          "proposed": "detect_and_classify",
+          "description": "The player must notice when a change happens in a continuous display and say which of two changes it was, in one response; neither detect nor classify alone says both.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet feedback",
+          "proposed": "streak_warning",
+          "description": "A message given only after a run of errors or misses (here three misses in a row), separate from feedback on each trial.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger, in one response; the model can only say this as classify, the nearest value (proposed value of the rule rule_asks: detect_and_classify). After three misses in a row a voice gives a warning, which no feedback value names; the model gives only the smiley and sad faces after each change (proposed value of the facet feedback: streak_warning).",
+      "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.'"
+    },
+    {
+      "task_label": "Sequence learning (dataset labels seqLearning6target, seqLearning8target)",
+      "experiment": "Paradigm #5 (Active) of the EEG session; two versions by age, one game.",
+      "summary": "Circles at eight places around a central dot (six places for children aged 8 or under) flash one at a time in a sequence. After each showing the participant clicks the places in the same order with the mouse. The same sequence is shown and reproduced five times, with no feedback.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #5, Participant Instructions",
+            "quote": "Fixate on the yellow dot. Try to remember the sequence of the flashing dots."
+          },
+          {
+            "source": "paper",
+            "where": "Paradigm #5, Stimuli & Experimental Design",
+            "quote": "after viewing each presentation, the participant attempted to reproduce the sequence"
+          }
+        ],
+        "reasoning": "A sequence of places is shown and then reproduced from memory, five times over, which is Study, then be tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "repeated_lists",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "The same sequence was presented a total of 5 times"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "after viewing each presentation, the participant attempted to reproduce the sequence"
+            }
+          ],
+          "reasoning": ""
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper is silent on what comes between the end of the sequence and the response; nothing is described."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "after viewing each presentation, the participant attempted to reproduce the sequence"
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Reproduction follows each presentation directly."
+        },
+        "studied_material": {
+          "value": "sequence_order",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Participant Instructions",
+              "quote": "Try to remember the sequence of the flashing dots."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Participant Instructions",
+              "quote": "Try to remember the sequence of the flashing dots."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The sequence is watched while fixating the yellow dot; nothing else is done."
+        },
+        "test_form": {
+          "value": "serial_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition overview",
+              "quote": "Participants were also offered snacks and juice during the breaks"
+            }
+          ],
+          "reasoning": "The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "view a sequence of 10 flashed-circle stimuli"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Visual stimuli consisted of filled white circles with a diameter of 1 cm"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "by sequentially clicking the different locations using a computer mouse."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            }
+          ],
+          "reasoning": "The screen is the one of the EEG session."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "self_paced_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "There was no restriction on the time provided to report the recalled sequence, and no feedback was provided throughout the task."
+            }
+          ],
+          "reasoning": "Presentation is timed; reproduction is at the participant's pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "no feedback was provided throughout the task"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "provided for the training task only."
+            }
+          ],
+          "reasoning": "Feedback was given in the training block only, which is not part of the modeled game."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
+            }
+          ],
+          "reasoning": "The paper's sample, with a shorter version for the youngest children."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "10 (8 for age 8 and under)",
+          "unit": "flashes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "view a sequence of 10 flashed-circle stimuli"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "8 (6 for age 8 and under)",
+          "unit": "locations",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "eight different equidistant spatial locations on a radius of 5 cm eccentricity"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1300",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "with an inter-stimulus interval of 1,300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5",
+          "unit": "presentations of the same sequence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "The same sequence was presented a total of 5 times"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "5",
+          "unit": "cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "on a radius of 5 cm eccentricity"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Circles at 8 (or 6) equidistant places on a ring around a yellow fixation dot, flashed one at a time in a fixed sequence of 10 (or 8); the possible places are marked by static circular outlines throughout.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A training block of 5 flashes on the same 8 places is given, with feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Before the main task recording, a training block was administered, consisting of 5 stimuli on the same 8 locations, in order to familiarize the subjects with the tasks and to confirm their comprehension of them."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "provided for the training task only."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant looks at a central yellow dot while circles flash one at a time at 8 places (6 for age 8 and under), 10 flashes (8), each 200 ms with 1.3 s between.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Participants were asked to view a sequence of 10 flashed-circle stimuli, which appeared among 8 possible, marked locations on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms. Throughout the task, subjects were asked to hold eye fixation on a central fixation point (yellow dot)."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the sequence ends the participant clicks the places in the same order with the mouse, guessing any location not remembered, with no time limit.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "after viewing each presentation, the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Participant Instructions",
+              "quote": "If you do not know all the locations guess the others."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "There was no restriction on the time provided to report the recalled sequence"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The same sequence is shown and reproduced five times in all, with no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "The same sequence was presented a total of 5 times"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "no feedback was provided throughout the task"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Repetition of the same sequence: 1 to 5",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "The same sequence was presented a total of 5 times"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Output Measures",
+              "quote": "we analyzed behavioral recall performance as well as these neural correlates over the successive blocks of sequence observation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Version by age: 10 flashes over 8 places, 8 flashes over 6 places (age 8 and under)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "In pilot testing, we observed a floor effect on this 10-item sequence version in children younger than 9 years old; therefore, in the present study, participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of positions reproduced correctly on each repetition (the learning curve)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Output Measures",
+              "quote": "we analyzed behavioral recall performance as well as these neural correlates over the successive blocks of sequence observation"
+            }
+          ],
+          "reasoning": "The paper analyzes recall performance block by block but does not define the score; the number of positions reproduced correctly is taken to be it."
+        },
+        {
+          "text": "EEG during sequence presentation across repetitions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Output Measures",
+              "quote": "we analyzed behavioral recall performance as well as these neural correlates over the successive blocks of sequence observation"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Output Measures",
+              "quote": "In the sequence learning paradigm, as learning progresses, the location of the stimuli becomes increasingly less surprising, and therefore P300 amplitude decreases systematically."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_corsi_block_tapping",
+        "hedvar_id": "",
+        "note": "A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the standard form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Assesses successive visuo-spatial sequence learning"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Serial reproduction after each presentation."
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The dataset labels (seqLearning6target, seqLearning8target) count places on the ring (the sidecars define 6 or 8 dot positions), although their target_count description says 'The number of target circles in the sequence'; the paper's sequence lengths are 8 and 10. The sidecar note that 'correct sequence is the same for all blocks' agrees with the paper. Not stated in the paper: the delay between the end of the sequence and the response, and whether a response could be corrected."
+    },
+    {
+      "task_label": "Symbol search (dataset label symbolSearch)",
+      "experiment": "Paradigm #6 (Active) of the EEG session; a computerized WISC-IV subtest.",
+      "summary": "Each row on the screen has two target symbols and five search symbols. For each row the participant decides whether either target appears among the search symbols and clicks a yes or no box with the mouse, doing as many rows as possible in two minutes.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Paradigm #6, Participant Instructions",
+            "quote": "The task is to figure out if either one of the two first symbols are presented again in the same line."
+          }
+        ],
+        "reasoning": "For each row the participant says whether a target symbol is among the search symbols, under an instructed rule, and the answer depends only on the row in front of them, which is Respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The search symbols resemble the targets but do not call for a different response; nothing else competes."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The targets are in the same row; no cue precedes them."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "which involves multiple perceptual decisions, short-term memory and motor response"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Task Overview",
+              "quote": "(b) hold this information in short-term and/or working memory;"
+            }
+          ],
+          "reasoning": "The two targets stay on the screen in the same row, so the reference is visible. The authors describe holding them in short-term memory while scanning."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox)"
+            }
+          ],
+          "reasoning": "Every row is answered."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+            }
+          ],
+          "reasoning": "Say whether a target is there; compare (a match to a reference) also fits."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "The task is to figure out if either one of the two first symbols are presented again in the same line."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One rule throughout."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "15 trials were presented at a time on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to indicate for each row"
+            }
+          ],
+          "reasoning": "The rows of a page are on the screen together, but each is answered on its own, one at a time."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+            }
+          ],
+          "reasoning": "Every row calls for a yes or no click."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
+            }
+          ],
+          "reasoning": "Speed is put first. No reward is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "The visual geometric stimuli consisted of black symbols with a size of 1 cm width and 1 cm height"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Each row contained two target symbols and five search symbols"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "by mouse-click (mark either the yes or no checkbox)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"
+            }
+          ],
+          "reasoning": "The screen is the one of the EEG session."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "15 trials were presented at a time on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "You have 2 min to solve as many trials as possible."
+            }
+          ],
+          "reasoning": "The participant moves from row to row at their own pace within the two minutes."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "participants performed a training block with 4 trials, for which they received feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "No feedback was provided throughout the actual task."
+            }
+          ],
+          "reasoning": "Feedback was given in the training block only, which is not part of the modeled game."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and experiment overview",
+              "quote": "126 individuals between the ages of 6 and 44 were invited to participate"
+            }
+          ],
+          "reasoning": "The paper's sample; the dataset release has 136 participants aged 5-21."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min (time limit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "search symbols per row",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Each row contained two target symbols and five search symbols"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "2",
+          "unit": "target symbols per row",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Each row contained two target symbols and five search symbols"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "up to 60 (4 pages of 15)",
+          "unit": "rows",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "There were 4 pages (a maximum of 60 trials) in total."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "No participant ever reached the end of the 60 trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Pages of 15 rows, each with two target symbols and five search symbols and a yes and a no checkbox, from the WISC-IV Symbol Search subtest.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A training block of 4 rows is done, with feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "participants performed a training block with 4 trials, for which they received feedback, to ensure their comprehension of the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A page of 15 rows appears; each row has two target symbols and five search symbols.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "As on each page of the paper version, 15 trials were presented at a time on the screen. Each row contained two target symbols and five search symbols, arranged horizontally across the row."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For each row the participant clicks yes if either target symbol is among the search symbols, otherwise no.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A response can be changed by clicking the other box.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "If you accidently press the wrong button you can make a correction by simply clicking on the other response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks a 'next page' button to go on to a new page, up to 4 pages; the task stops after two minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Once a participant finished all 15 trials, they pressed the ‘next page’ button to advance onward. There were 4 pages (a maximum of 60 trials) in total."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "You have 2 min to solve as many trials as possible."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target present in the row, target absent",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "whether either of the target symbols matched with any of the five search symbols"
+            }
+          ],
+          "reasoning": "A yes or no answer on every row implies rows with and without a match; the paper does not give the proportion."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of rows answered correctly in two minutes",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Task Overview",
+              "quote": "the standard application of the task provides only one overall behavioral score (number relatively correct)"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
+            }
+          ],
+          "reasoning": "The paper names the standard score of the subtest but does not say it was computed for this version; it is taken to be the behavioral score here."
+        },
+        {
+          "text": "Errors",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Task Overview",
+              "quote": "the standard application of the task provides only one overall behavioral score (number relatively correct)"
+            }
+          ],
+          "reasoning": "The paper does not name errors as a measure; they follow from scoring the yes and no answers against the rows."
+        },
+        {
+          "text": "Gaze dwell time per symbol and per region of the screen",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Output Measures",
+              "quote": "time spent looking at each symbol, the number of saccade steps, number of repetitions, pupil size, and the protracted gaze dwell times for each sub-region of the screen"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of saccade steps",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Output Measures",
+              "quote": "the number of saccade steps"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pupil size",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #6, Output Measures",
+              "quote": "These included, but were not limited to: time spent looking at each symbol, the number of saccade steps, number of repetitions, pupil size"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_visual_search",
+        "hedvar_id": "",
+        "note": "The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_digit_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "measuring processing speed capacity in a visual search task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_pattern_recognition",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Matching abstract symbols."
+        }
+      ],
+      "participants": {
+        "n": 126,
+        "description": "The paper's sample: 126 individuals aged 6 to 44, recruited from the Child Mind Medical Practice and the wider New York City-area community; 80.2% typically developing, '19.8% were diagnosed with one or more clinical disorders'; 54.8% male. This model describes the paper's sample. The dataset (HBN-EEG Release 1, on005505) is a different and later group: 136 participants aged 5-21 (README and participants.tsv)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Hydrocel, 500 Hz)",
+        "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The processing-speed construct (Table 1) has no process id; the nearest are listed. The proportion of target-present rows was not stated; in the WISC-IV form about half are. The dataset sidecar defines a page as 15 items of 7 symbols each, which agrees with the paper."
+    }
+  ]
+}

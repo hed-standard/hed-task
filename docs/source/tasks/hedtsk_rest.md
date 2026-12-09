@@ -22,7 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-hold-state">Hold a state</a> (`hold_state`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
@@ -51,6 +51,13 @@ least one of the listed variables, and it records at least one of the listed mea
     - Heart rate and respiration
     - Self-reported drowsiness or thought content after the block
 ```
+
+## Studies compared with this task
+
+- [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Baseline EEG assessment (resting EEG, eyes open and closed): new variant; 4 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 0 differences (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Resting-state (dataset label RestingState): new variant; 4 differences (draft model)
+- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Rest with eyes closed (dataset label rest): standard form; 0 differences (draft model)
 
 ## Cognitive processes
 

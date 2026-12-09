@@ -23,15 +23,15 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
   - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - *How often is there a target?* <a href="vocabulary.html#rule-respond-to-rule-target-rate-rare-target">rare target</a>
+  - *How often does the target stimulus, the stimulus that calls for the main response, occur?* <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
   - *Is something held in mind to compare against?* <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Material:** A stream of letters (or numbers or spatial locations), some of which match the item n back.
@@ -93,7 +93,7 @@ variant is `hedvar_<task>__<variant>`.
     `hedvar_n_back__fractal_object_n_back`
 
     Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-fractals">fractals</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
   - [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
   - The items are unnameable patterns so they cannot be rehearsed verbally.
 * - Adaptive N-Back
@@ -107,10 +107,15 @@ variant is `hedvar_<task>__<variant>`.
 * - Auditory N-Back
 
     `hedvar_n_back__auditory_n_back`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The items are heard (tones or spoken letters) rather than seen.
 ```
+
+## Studies compared with this task
+
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): standard form; 1 difference (draft model)
+- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

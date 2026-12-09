@@ -110,9 +110,10 @@ The player makes a move whose payoff depends on what another player does. Game t
 
 ## Solve a puzzle
 
-The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 7 tasks.
+The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 8 tasks.
 
 - [False Belief Task](hedtsk_false_belief.md)
+- [Mental Arithmetic Task](hedtsk_mental_arithmetic.md)
 - [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md)
 - [Remote Associates Task](hedtsk_remote_associates.md)
 - [Tower of Hanoi Task](hedtsk_tower_of_hanoi.md)
@@ -127,6 +128,12 @@ The player carries out or learns a movement pattern. Game type <a href="vocabula
 - [Finger Tapping Task](hedtsk_finger_tapping.md)
 - [Mirror Tracing Task](hedtsk_mirror_tracing.md)
 - [Motor Sequence Learning Task](hedtsk_motor_sequence_learning.md)
+
+## Imagine performing an action
+
+On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. Game type <a href="vocabulary.html#game-imagine-action">imagine action</a>; 1 task.
+
+- [Motor Imagery Task](hedtsk_motor_imagery.md)
 
 ## Experience passively
 
@@ -148,6 +155,11 @@ The player moves through a space to reach a goal. Game type <a href="vocabulary.
 - [Virtual Morris Water Maze Task](hedtsk_virtual_morris_water_maze.md)
 - [Virtual Radial Arm Maze Task](hedtsk_virtual_radial_arm_maze.md)
 
+## Keep control
+
+The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
+
+
 ## Report on yourself
 
 The player reports an internal state, a timing, or a memory of their own. Game type <a href="vocabulary.html#game-report-on-self">report on self</a>; 4 tasks.
@@ -159,7 +171,8 @@ The player reports an internal state, a timing, or a memory of their own. Game t
 
 ## Hold a state
 
-The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 2 tasks.
+The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 3 tasks.
 
 - [Fixate Task](hedtsk_fixate.md)
+- [Meditation Task](hedtsk_meditation.md)
 - [Rest Task](hedtsk_rest.md)

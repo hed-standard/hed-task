@@ -1,0 +1,2236 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., & Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.",
+    "doi": "10.1016/j.cortex.2017.02.021",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.cortex.2017.02.021",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003506",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003506"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003506",
+        "url": "https://openneuro.org/datasets/ds003506"
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on003509",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003509"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003509",
+        "url": "https://openneuro.org/datasets/ds003509"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-06",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-06"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary data of the paper (Tables S1-S2, Figs. S1-S4), cited in the Results; it holds analyses rather than task methods, and was not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_on003506",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003506 (OpenNeuro ds003506), the reinforcement learning task with volitional and instructed choices, by the first author.",
+      "read": "full_text",
+      "read_on": "2026-12-06"
+    },
+    {
+      "id": "dataset_readme_on003509",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003509 (OpenNeuro ds003509), the Simon conflict task with the cost of conflict reinforcement manipulation, by the first author.",
+      "read": "full_text",
+      "read_on": "2026-12-06"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of datasets on003506 and on003509 (the two participants.tsv files are identical): group, medication state in session 1 and session 2, sex and age.",
+      "read": "full_text",
+      "read_on": "2026-12-06"
+    },
+    {
+      "id": "cockburn_2014_supplement",
+      "kind": "other",
+      "description": "Supplemental Experimental Procedures of Cockburn, Collins and Frank (2014), Neuron 83, doi:10.1016/j.neuron.2014.06.035, the study whose task the value of volition task adapts; read only for the participant instructions and the feedback display.",
+      "read": "fragments",
+      "read_on": "2026-12-06"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "patient visit ON medication",
+      "description": "A Parkinson's patient comes to the lab at 9 AM on their usual dopaminergic medication and does the cost of conflict task (about 38 min) and the value of volition task (about 24 min); the UPDRS motor examination is videotaped. The neuropsychological tests and questionnaires are done in the ON state. This visit and the OFF visit are seven days apart; half of the patients had the ON visit first. Each visit uses a different set of pictures.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Parkinson's patients visited the lab twice, seven days apart: once on medication and once after a 15-h overnight withdrawal from their individual prescriptions of dopaminergic medication used to treat PD."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All patient and control sessions were run at 9 AM."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Patients were counterbalanced across sessions based on a pre-defined randomized template; there were an equal number of Parkinson's patients ON versus OFF medication in their first session."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Parkinson's patients completed neuropsychological and questionnaire assessments in their ON state."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "United Parkinson's Disease Rating Scale (UPDRS) motor scores were videotaped in each patient session and were scored by a neurologist."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All tasks used different visual stimuli between the two sessions."
+        },
+        {
+          "source": "paper",
+          "where": "Fig. 1 caption",
+          "quote": "The two tasks used in this experiment."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.json, sess1_Med and sess2_Med",
+          "quote": "Meds in session 1"
+        }
+      ],
+      "reasoning": "Within a visit the paper does not say in which order the two tasks were run, or where the UPDRS and the neuropsychological assessments fell, so the order of the parts is not_stated. The order of the two patient visits (ON first or OFF first) was counterbalanced across patients: the paper says so, and the participants file lists 14 patients ON first and 14 OFF first. The template has no place for an order of visits, so it is said here and in the notes.",
+      "parts": [
+        {
+          "what": "cost of conflict task (practice, then four train-test blocks)",
+          "task_label": "Cost of conflict task",
+          "catalog_task": "",
+          "note": "About 38 min. Position relative to the other task not stated. Practice is stated, but not in which visit."
+        },
+        {
+          "what": "value of volition task (three to five training blocks, then a test phase)",
+          "task_label": "Value of volition task",
+          "catalog_task": "",
+          "note": "About 24 min. Position relative to the other task not stated."
+        },
+        {
+          "what": "UPDRS motor examination, videotaped and scored later by a neurologist",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "In every patient visit; position not stated."
+        },
+        {
+          "what": "neuropsychological tests and questionnaires (MMSE, NAART, BDI)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Done in the ON state only; position not stated. The measures are those of Table 1."
+        }
+      ]
+    },
+    {
+      "label": "patient visit OFF medication",
+      "description": "The same patient comes to the lab at 9 AM after a 15-hour overnight withdrawal from their dopaminergic medication and does the same two tasks with new pictures; the UPDRS motor examination is videotaped. Seven days from the ON visit; half of the patients had the OFF visit first.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Parkinson's patients visited the lab twice, seven days apart: once on medication and once after a 15-h overnight withdrawal from their individual prescriptions of dopaminergic medication used to treat PD."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All patient and control sessions were run at 9 AM."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Patients were counterbalanced across sessions based on a pre-defined randomized template; there were an equal number of Parkinson's patients ON versus OFF medication in their first session."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "United Parkinson's Disease Rating Scale (UPDRS) motor scores were videotaped in each patient session and were scored by a neurologist."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All tasks used different visual stimuli between the two sessions."
+        },
+        {
+          "source": "dataset_participants",
+          "where": "participants.json, sess1_Med and sess2_Med",
+          "quote": "Meds in session 1"
+        }
+      ],
+      "reasoning": "Within a visit the paper does not say in which order the two tasks were run, or where the UPDRS and the neuropsychological assessments fell, so the order of the parts is not_stated. The order of the two patient visits (ON first or OFF first) was counterbalanced across patients: the paper says so, and the participants file lists 14 patients ON first and 14 OFF first. The template has no place for an order of visits, so it is said here and in the notes.",
+      "parts": [
+        {
+          "what": "cost of conflict task (four train-test blocks)",
+          "task_label": "Cost of conflict task",
+          "catalog_task": "",
+          "note": "Same response deadline as in the ON visit. Position relative to the other task not stated. Practice is stated, but not in which visit."
+        },
+        {
+          "what": "value of volition task (three to five training blocks, then a test phase)",
+          "task_label": "Value of volition task",
+          "catalog_task": "",
+          "note": "Position relative to the other task not stated."
+        },
+        {
+          "what": "UPDRS motor examination, videotaped and scored later by a neurologist",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "In every patient visit; position not stated."
+        }
+      ]
+    },
+    {
+      "label": "control visit",
+      "description": "An age- and sex-matched control participant comes to the lab at 9 AM and does the two tasks; the control group also has the MMSE, NAART and BDI scores of Table 1. The dataset READMEs say controls came once.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All patient and control sessions were run at 9 AM."
+        },
+        {
+          "source": "paper",
+          "where": "Table 1 caption",
+          "quote": "All controls were age and sex matched to a patient."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "All participants had Mini Mental State Exam (MMSE) scores above 26."
+        },
+        {
+          "source": "dataset_readme_on003506",
+          "where": "README.md (on003506)",
+          "quote": "CTL only came in once."
+        },
+        {
+          "source": "dataset_readme_on003509",
+          "where": "README.md (on003509)",
+          "quote": "CTL only came in once."
+        }
+      ],
+      "reasoning": "The paper does not say how many times controls came; the READMEs of both datasets say once. The order of the parts is not stated.",
+      "parts": [
+        {
+          "what": "cost of conflict task",
+          "task_label": "Cost of conflict task",
+          "catalog_task": "",
+          "note": "One control used the doubled response deadline, set after practice."
+        },
+        {
+          "what": "value of volition task",
+          "task_label": "Value of volition task",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "neuropsychological tests and questionnaires (MMSE, NAART, BDI)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Inferred from Table 1, which gives control scores; when they were done is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Cost of conflict task",
+      "experiment": "One of the two tasks of each visit; four train-test blocks. Done ON and OFF medication by each patient and once by each control.",
+      "summary": "A colored shape appears on the left or right of the screen and the participant presses the left gamepad button for yellow and the right for blue, whatever the side. After a correct press a green +1 or a red 0 appears; which one depends on the shape, and for two of the shapes on whether its side matched the button. After each training block the participant sees pairs of the shapes and picks the one that was more rewarding, with no feedback stated.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "In each training phase, a modified Simon task was utilized to elicit response conflict during the presentation of four unique stimuli (Fig. 1a)."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "as in a standard Simon task."
+          }
+        ],
+        "reasoning": "In training, each response is set by an instructed color rule and the stimulus in front of the participant, which is Respond under a rule. The learning of stimulus values and the choices of the test phase are recorded under combined_with and phases."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Each stimulus was presented to the left or right side of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "These presentations were thus either spatially congruent"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "as in a standard Simon task."
+            }
+          ],
+          "reasoning": "The side of the screen, which the participant must ignore, calls for the button on that side; on incongruent trials it conflicts with the color rule, as in a Simon task."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
+            }
+          ],
+          "reasoning": "Only a fixation cross precedes the stimulus; nothing says where it will appear or what it will pay."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            }
+          ],
+          "reasoning": "The color rule needs only the present stimulus."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            }
+          ],
+          "reasoning": "A missed response is fed back as No Response and the trial is repeated, so every trial calls for a response."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            }
+          ],
+          "reasoning": "The participant reports the color of the stimulus by button."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Although these points were not relevant for learning the Simon rule contingencies (which again were instructed), participants were informed that some stimuli would be more often rewarding than others and that they should learn which ones were better so they could identify them after the training block (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            }
+          ],
+          "reasoning": "Nothing says the color mapping changed."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
+            }
+          ],
+          "reasoning": "Trials separated by a 1000 ms fixation cross."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            }
+          ],
+          "reasoning": "Every stimulus calls for one of the two responses."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "or not (punishing trial; red 0) according to a probabilistic schedule described below."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Although these points were not relevant for learning the Simon rule contingencies (which again were instructed), participants were informed that some stimuli would be more often rewarding than others and that they should learn which ones were better so they could identify them after the training block (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "participants always experienced the exact reinforcement schedule regardless of errors or delays."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
+            }
+          ],
+          "reasoning": "After a correct response the participant gets a +1 or a 0 set by which stimulus appeared (and, for B and C, by congruency), not by a choice and not by how fast or how well the participant responded; errors and misses only repeat the trial, and the schedule is delivered exactly. Points are gained or not, so there is an outcome; how it comes about is said by the answer to earned_by."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "or not (punishing trial; red 0) according to a probabilistic schedule described below."
+            }
+          ],
+          "reasoning": "Points are gained or not; nothing is lost. The paper calls the 0 a punishing trial."
+        },
+        "earned_by": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "participants always experienced the exact reinforcement schedule regardless of errors or delays."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
+            }
+          ],
+          "reasoning": "The outcome follows from which stimulus appeared (and, for B and C, from congruency), and the schedule is delivered exactly whatever the participant does; errors and misses only repeat the trial. A correct response comes before the outcome is shown, which the definition of nothing allows."
+        },
+        "what": {
+          "value": [
+            "points"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            }
+          ],
+          "reasoning": "The paper does not say the points were worth money; payment was $20 an hour for taking part."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "transfer"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "Following each training phase, participants entered a forced-choice testing phase where they were instructed to select"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "stimulus from each unique pair of stimuli (each pair occurred 4 times"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.2 Cost of conflict task",
+            "quote": "Participants took four train-test blocks and the results were averaged together."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "In a subsequent testing phase, participants chose the"
+          }
+        ],
+        "reasoning": "Each block has a training phase in which the stimulus values are learned and a test phase in which the stimuli, seen singly in training, are paired with each other for choice; the pairs are new, so the test is transfer, as in the catalog's probabilistic selection task. The pair of phases is repeated four times."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Each stimulus was presented to the left or right side of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Stimuli consisted of four randomly assigned unique shapes"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "value_amounts"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Stimuli consisted of four randomly assigned unique shapes"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            }
+          ],
+          "reasoning": "Colored shapes; the outcome is shown as green +1 or red 0 points. Error messages are short text and not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Participants used left and right index finger trigger buttons on a Logitech F310"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "gamepad for two alternative forced choice selections."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Each stimulus was presented to the left or right side of the screen."
+            }
+          ],
+          "reasoning": "The responses are the left and right trigger buttons of a Logitech gamepad; the stimuli are shown on the left or right of the screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were 20 occurrences of each stimulus per training block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
+            }
+          ],
+          "reasoning": "Trials follow a fixed 1000 ms interval under a response deadline. Congruent and incongruent trials of the four stimuli occur within each training block, so the conditions are mixed; the paper does not describe the order within a block."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            }
+          ],
+          "reasoning": "Error and no-response messages after a failed trial; points after a correct one."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "older_adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's disease patients recruited from the Albuquerque, New Mexico community and an equal number of sex and age matched controls."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "17 M, 11 F 69.75 (8.59)"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "17 M, 11 F 69.21 (9.23)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "This task was highly similar to the seminal study (Cavanagh et al., 2014), with minor changes to make it faster and easier (more discriminating probabilities, fewer blocks) for our patient population."
+            }
+          ],
+          "reasoning": "The participants were Parkinson's patients with a mean age of about 70 and age-matched controls, so older_adults and patients. The paper also says the task was made easier and faster for the patient population."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "20 per stimulus (80) per training block, plus repeats of error and missed trials; 48 per test phase; 4 train-test blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were 20 occurrences of each stimulus per training block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "and the same trial was added to the end of the block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "48 trials total, 3000 msec response deadline"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants took four train-test blocks and the results were averaged together."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "4",
+          "unit": "stimuli",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "In each training phase, a modified Simon task was utilized to elicit response conflict during the presentation of four unique stimuli (Fig. 1a)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "A 100; B 100 on congruent, 0 on incongruent (50 overall); C 0 on congruent, 100 on incongruent (50 overall); D 0",
+          "unit": "percent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "750 in training (1500 for 4 patients and 1 control); 3000 in the test",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "We anticipated that the 750 msec response deadline may be too fast for some patients, so following practice we allowed it to double (1500 msec) if needed."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were four Parkinson's and one control participant who used the doubled RT deadline; Parkinson's patients all had the same RT deadline for their ON and OFF sessions."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "48 trials total, 3000 msec response deadline"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
+            }
+          ],
+          "reasoning": "The inter-trial interval is a fixation cross, not a blank screen."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "buttons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "gamepad for two alternative forced choice selections."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "38 (SD 7.3), mean",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The cost of conflict task took an average of 38 min"
+            }
+          ],
+          "reasoning": "Duration of this task, not of the whole visit."
+        }
+      ],
+      "material": "Four shapes (A, B, C, D, randomly assigned) shown in yellow or blue on the left or right of the screen, with points feedback (green +1, red 0); a different set of shapes in each visit.",
+      "combined_with": [
+        {
+          "game_type": "choose_for_payoff",
+          "task": "hedtsk_probabilistic_selection",
+          "how": "inserted",
+          "note": "After each training block, a test phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to press left for yellow and right for blue, and that some shapes will be rewarding more often than others and should be learned.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Although these points were not relevant for learning the Simon rule contingencies (which again were instructed), participants were informed that some stimuli would be more often rewarding than others and that they should learn which ones were better so they could identify them after the training block (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After practice (its content not stated), a participant too slow for the 750 ms deadline gets 1500 ms for the rest of the task, in both visits.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "We anticipated that the 750 msec response deadline may be too fast for some patients, so following practice we allowed it to double (1500 msec) if needed."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were four Parkinson's and one control participant who used the doubled RT deadline; Parkinson's patients all had the same RT deadline for their ON and OFF sessions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training: after a fixation cross for 1000 ms, one of four shapes appears in yellow or blue on the left or right of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Each stimulus was presented to the left or right side of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Stimuli consisted of four randomly assigned unique shapes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or right gamepad trigger by the color, within 750 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a correct response, a green +1 (points) or a red 0 appears, by a schedule fixed for each shape: A always pays, D never, B pays only when its side matches the button, C only when it does not.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following an accurate response, participants could gain points"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "or not (punishing trial; red 0) according to a probabilistic schedule described below."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After an error or a miss, ERROR! or No Response is shown and the trial is added to the end of the block; each shape appears 20 times per block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "If participants did not respond by the response time (RT) deadline (750 msec) or if they made an error, they received informative feedback"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "and the same trial was added to the end of the block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "There were 20 occurrences of each stimulus per training block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test: pairs of the four shapes are shown and the participant picks the most rewarding, within 3000 ms (48 trials).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Following each training phase, participants entered a forced-choice testing phase where they were instructed to select"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "stimulus from each unique pair of stimuli (each pair occurred 4 times"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "48 trials total, 3000 msec response deadline"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training and test are repeated for four blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Participants took four train-test blocks and the results were averaged together."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulus reward schedule: A (100%), B (rewarded only when congruent), C (rewarded only when incongruent), D (0%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "the 'A' stimulus was 100% rewarding and the 'D' stimulus was 0% rewarding"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Spatial congruency: congruent, incongruent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "These presentations were thus either spatially congruent"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "as in a standard Simon task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Medication state (patients, within subject, separate visits seven days apart, order counterbalanced): ON, OFF after 15-h withdrawal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's patients visited the lab twice, seven days apart: once on medication and once after a 15-h overnight withdrawal from their individual prescriptions of dopaminergic medication used to treat PD."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Patients were counterbalanced across sessions based on a pre-defined randomized template; there were an equal number of Parkinson's patients ON versus OFF medication in their first session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group: Parkinson's patients, age- and sex-matched controls (qualitative comparison only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's disease patients recruited from the Albuquerque, New Mexico community and an equal number of sex and age matched controls."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test pair: the unique pairs of A, B, C and D",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "stimulus from each unique pair of stimuli (each pair occurred 4 times"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Years since diagnosis (patients split at the median): earlier stage, later stage; a moderator chosen in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Years diagnosed was thus used as a moderator of performance, with groups split into median and >median."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Training error rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Error rate did not differ due to medication status."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training response time, and its conflict effect (incongruent minus congruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.1 Cost of conflict results",
+              "quote": "RTs were longer OFF meds, but there was no main effect of medication"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test choice of A over D (learning check; blocks below 75% excluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "First, it was expected that participants should be able to reliably select A > D."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.4 Statistical analyses",
+              "quote": "analyses of learning effects were limited to blocks where the A > D test phase choice was correct at least 75% of the time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test choice of B over C (cost of conflict effect)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "Conflict could diminish the value of reward (on 'C' specifically, leading to a B > C bias) or boost the impact of punishment (on 'B' specifically, leading to a C > B bias)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The B versus C contrast provides a test of the cost of conflict on value learning."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_simon",
+        "hedvar_id": "",
+        "note": "The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_selection, recorded under combined_with. The paper names its source as Cavanagh et al. (2014), Nature Communications, which is not a catalog task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "In each training phase, a modified Simon task was utilized to elicit response conflict during the presentation of four unique stimuli (Fig. 1a)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "In each training phase, a modified Simon task was utilized to elicit response conflict during the presentation of four unique stimuli (Fig. 1a)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.2 Cost of conflict task",
+              "quote": "This testing phase provided the critical assessment of biased reinforcement learning."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The B versus C contrast provides a test of the cost of conflict on value learning."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_effort_allocation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction, 1.2 Cost of conflict",
+              "quote": "It was recently shown that cognitive conflict can act as an implicit cost during learning, similar to an effort cost"
+            }
+          ],
+          "reasoning": "The authors treat conflict as an implicit cost like an effort cost; the catalog has no cost-of-control process, so effort allocation is the nearest."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        }
+      ],
+      "participants": {
+        "n": 56,
+        "description": "28 Parkinson's patients (17 M, 11 F, mean age 69.75), each tested ON and OFF dopaminergic medication, and 28 age- and sex-matched controls (mean age 69.21), all with MMSE above 26. Four patients and one control used the doubled response deadline."
+      },
+      "recording": [
+        "Behavior: responses, response times and test choices",
+        "UPDRS motor examination, videotaped in each patient visit",
+        "EEG and a hand accelerometer, according to the dataset README (not reported in this paper)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers describe only the press for the color of the shape. They do not say that each shape is rewarded on its own schedule, and for two shapes only when its side does or does not match the button, so that reward is tied to conflict; that is only in the manipulations. The choices between shapes after each block are a second, inserted game, and that they test what was learned during the first is only in its note.",
+      "notes": "Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made faster and easier for the patients (more discriminating probabilities, fewer blocks). Dataset on003509 holds this task (its README: Simon conflict task with cost of conflict reinforcement manipulation). Not stated in the paper: whether the test phase gave feedback (Fig. 1c and the methods do not mention any; assumed none); the stimulus duration and screen positions; how the four stimuli and congruency were ordered within a block; what the practice consisted of; the order of the two tasks within a visit. The test has 48 trials with each pair 4 times; four stimuli make 6 unordered pairs (24 trials), so the 48 presumably counts each pair in both left-right orders (12 ordered pairs); the paper does not say. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files give 28 patients and 28 controls, 17 men and 11 women in each group, mean ages 69.75 and 69.21, and 14 patients ON first and 14 OFF first, all matching the paper. The READMEs add EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read."
+    },
+    {
+      "task_label": "Value of volition task",
+      "experiment": "One of the two tasks of each visit; three to five training blocks, then one test phase. Done ON and OFF medication by each patient and once by each control.",
+      "summary": "Each trial starts with the word Choose or Match. On Choose trials the participant picks one of two colored shapes and sees a green 1 or a red 0, with the better shape paying 90% or 70% of the time; on Match trials a box marks the shape to pick, and the outcomes copy those of earlier free choices. Afterwards all shapes are paired with each other and the participant picks the better one, with no feedback.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Value of volition task",
+            "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Value of volition task",
+            "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+          }
+        ],
+        "reasoning": "On free-choice trials the participant picks one of two shapes whose reward probabilities differ and must be learned from feedback, which is Choose for a payoff. The instructed Match trials are recorded under combined_with."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "First, an instruction screen informed the participants if they would"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            }
+          ],
+          "reasoning": "The Choose or Match screen says whether the choice is free or instructed, not which payoffs are in force; the payoffs belong to the shapes."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            }
+          ],
+          "reasoning": "Each shape has one stated reward probability; no change is described."
+        },
+        "option_set": {
+          "value": "stimulus_pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed between three and five training blocks depending on accuracy"
+            }
+          ],
+          "reasoning": "The paper does not say whether the participants were told the probabilities; that they are learned from the feedback follows from the training phase, the accuracy criterion for moving on, and the trial feedback."
+        },
+        "tradeoff": {
+          "value": "probability_learning",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            }
+          ],
+          "reasoning": "The shapes of a pair differ only in how often they pay."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            }
+          ],
+          "reasoning": "Getting the reinforcing feedback is what the choice is about. No money is attached; payment was by the hour."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            }
+          ],
+          "reasoning": "The feedback is 1 or 0; nothing is taken away, though the paper calls the 0 punishing."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "No-choice trials were yoked to free choice selections to ensure identical reinforcement and behavioral selection."
+            }
+          ],
+          "reasoning": "On free-choice trials the chosen shape determines the outcome; on Match trials the outcome follows the instructed selection, yoked to a free choice."
+        },
+        "what": {
+          "value": [
+            "points"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "This task was highly similar to the seminal study (Cockburn et al., 2014)"
+            },
+            {
+              "source": "paper",
+              "where": "Acknowledgements",
+              "quote": "Jeff Cockburn for use of his task"
+            },
+            {
+              "source": "cockburn_2014_supplement",
+              "where": "Supplemental Experimental Procedures, instructions before the training phase",
+              "quote": "Some symbols will award points more reliably than others, but you'll have to learn which ones those are."
+            },
+            {
+              "source": "cockburn_2014_supplement",
+              "where": "Supplemental Experimental Procedures, instructions before the training phase",
+              "quote": "The symbol you select will either award (+1) or lose a point (-1)."
+            }
+          ],
+          "reasoning": "The paper calls the feedback reinforcing (green 1) or punishing (red 0) and does not say what the 1 is. The task is Cockburn's, adapted, and in the source task the instructions call the feedback points, awarded (+1) or lost (-1); here the losing outcome is 0. The paper also calls the like display of its cost of conflict task points. It does not say the points were worth money; payment was by the hour."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "transfer"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Value of volition task",
+            "quote": "Participants completed between three and five training blocks depending on accuracy"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Value of volition task",
+            "quote": "During the testing phase all possible stimulus pairs were presented, with eight pairings of each yoked free-choice/nochoice set (i.e., Afc vs Anc) and four repetitions of all other pairings (i.e., Anc vs Bfc), leading to 128 test trials total (Fig. 1f)."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Value of volition task",
+            "quote": "No feedback was provided in the testing phase."
+          }
+        ],
+        "reasoning": "A training phase of three to five blocks, then one test phase without feedback in which every pair of the eight shapes is shown, most of them new pairings; the catalog's probabilistic selection task names the same structure acquisition and transfer."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "words",
+            "value_amounts"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "First, an instruction screen informed the participants if they would"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "trials had a square outline around the stimulus that participants were required to select; selection of the other option failed to register"
+            }
+          ],
+          "reasoning": "Colored shapes, the instruction words Choose and Match before each trial, a square outline on Match trials, and the feedback digits 1 and 0, taken as value amounts."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Participants used left and right index finger trigger buttons on a Logitech F310"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "gamepad for two alternative forced choice selections."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Following a valid button press, the unselected stimulus disappeared from the screen while feedback was presented centrally for 1250 msec."
+            }
+          ],
+          "reasoning": "The choices are made with the left and right trigger buttons of a Logitech gamepad; the stimuli and the feedback are shown on the screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "All training trials began with an inter-trial-interval of 1000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "First, an instruction screen informed the participants if they would"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "(500 msec duration) then a crosshair appeared for 800e1000 msec (jittered)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed an equal number of free-choice (fc) trials and no-choice (nc) trials."
+            }
+          ],
+          "reasoning": "Each trial starts on a fixed schedule (1000 ms interval, 500 ms instruction, 800-1000 ms jittered crosshair); the pair stays up to 4000 ms but ends at the choice, and feedback then lasts 1250 ms, so trial length depends somewhat on the response time. The trials run on the program's schedule rather than at the participant's pace. An instruction screen before each trial says Choose or Match, so the two kinds of trial are taken to be mixed within a block; the paper does not say so outright."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Following a valid button press, the unselected stimulus disappeared from the screen while feedback was presented centrally for 1250 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "No feedback was provided in the testing phase."
+            }
+          ],
+          "reasoning": "Feedback after each training trial; none in the test."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "older_adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's disease patients recruited from the Albuquerque, New Mexico community and an equal number of sex and age matched controls."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "17 M, 11 F 69.75 (8.59)"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "17 M, 11 F 69.21 (9.23)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "This task was highly similar to the seminal study (Cockburn et al., 2014), with minor changes to make it easier and faster (fewer stimulus pairs, more discriminating probabilities, fewer blocks, easier threshold to move on from training)."
+            }
+          ],
+          "reasoning": "The participants were Parkinson's patients with a mean age of about 70 and age-matched controls, so older_adults and patients. The paper also says the task was made easier and faster for the patient population."
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_probability",
+          "value": "A 90 / B 10; C 70 / D 30 (same for the free-choice and no-choice sets)",
+          "unit": "percent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The value of volition task used four different pairs of stimuli with easy (90%/10%) or harder (70%/30%) reinforcement rates and a free choice versus no choice dimension."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "8 shapes in 4 pairs (Afc/Bfc, Cfc/Dfc, Anc/Bnc, Cnc/Dnc)",
+          "unit": "stimuli",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "20 per pair (80) per training block, 3 to 5 blocks; 128 test trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Each training block had 20 presentations of each stimulus pair."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed between three and five training blocks depending on accuracy"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the testing phase all possible stimulus pairs were presented, with eight pairings of each yoked free-choice/nochoice set (i.e., Afc vs Anc) and four repetitions of all other pairings (i.e., Anc vs Bfc), leading to 128 test trials total (Fig. 1f)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "instruction screen 500; feedback 1250; stimulus pair until the choice, up to 4000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "(500 msec duration) then a crosshair appeared for 800e1000 msec (jittered)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Following a valid button press, the unselected stimulus disappeared from the screen while feedback was presented centrally for 1250 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "4000 in training and test",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Timing and RT deadlines were the same as the training phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "All training trials began with an inter-trial-interval of 1000 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "800-1000, jittered",
+          "unit": "ms (crosshair between the instruction screen and the stimulus pair)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "(500 msec duration) then a crosshair appeared for 800e1000 msec (jittered)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "stimuli",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "gamepad for two alternative forced choice selections."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "24 (SD 3.57), mean",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "The value of volition task took an average of 24 min"
+            }
+          ],
+          "reasoning": "Duration of this task, not of the whole visit."
+        }
+      ],
+      "material": "Eight colored shapes in four pairs, a Choose or Match instruction screen, a square outline marking the shape to select on Match trials, and green 1 or red 0 feedback; a different set of shapes in each visit.",
+      "combined_with": [
+        {
+          "game_type": "respond_to_rule",
+          "task": "",
+          "how": "interleaved",
+          "note": "No-choice (Match) trials: a box marks the shape to select and the other does not register; their pairs (Anc/Bnc, Cnc/Dnc) and outcomes are yoked to the free choices, in equal number."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Training: after a 1000 ms interval, the word Choose or Match is shown for 500 ms, then a crosshair for 800-1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "All training trials began with an inter-trial-interval of 1000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "First, an instruction screen informed the participants if they would"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "(500 msec duration) then a crosshair appeared for 800e1000 msec (jittered)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A pair of colored shapes appears for up to 4000 ms. On Choose trials the participant picks either one with a gamepad trigger; on Match trials the participant must pick the shape with a square around it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "trials had a square outline around the stimulus that participants were required to select; selection of the other option failed to register"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Participants used left and right index finger trigger buttons on a Logitech F310"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The unchosen shape disappears and a green 1 or a red 0 is shown in the center for 1250 ms; if no choice was made, No Response Detected is shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Following a valid button press, the unselected stimulus disappeared from the screen while feedback was presented centrally for 1250 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "If the participant failed to make a choice within the 4000 msec"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The better shape of a pair pays 90% (easy pair) or 70% (hard pair) of the time; Match trials repeat the shapes' outcomes and selections of the free choices they are yoked to.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "No-choice trials were yoked to free choice selections to ensure identical reinforcement and behavioral selection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each training block has 20 trials of each pair; training ends after three to five blocks, once both free-choice pairs are chosen correctly more than 60% of the time.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Each training block had 20 presentations of each stimulus pair."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed between three and five training blocks depending on accuracy"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "were accurately selected >60% of the time"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test: every pair of the eight shapes is shown (each free-choice shape against its yoked no-choice twin 8 times, other pairs 4 times; 128 trials) with the same timing and no feedback, and the participant picks one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the testing phase all possible stimulus pairs were presented, with eight pairings of each yoked free-choice/nochoice set (i.e., Afc vs Anc) and four repetitions of all other pairings (i.e., Anc vs Bfc), leading to 128 test trials total (Fig. 1f)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Timing and RT deadlines were the same as the training phase."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "No feedback was provided in the testing phase."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Choice: free choice (Choose), no choice (Match, yoked to free choices)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Participants completed an equal number of free-choice (fc) trials and no-choice (nc) trials."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "No-choice trials were yoked to free choice selections to ensure identical reinforcement and behavioral selection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pair difficulty: easy (90%/10%), hard (70%/30%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The value of volition task used four different pairs of stimuli with easy (90%/10%) or harder (70%/30%) reinforcement rates and a free choice versus no choice dimension."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Medication state (patients, within subject, separate visits seven days apart, order counterbalanced): ON, OFF after 15-h withdrawal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's patients visited the lab twice, seven days apart: once on medication and once after a 15-h overnight withdrawal from their individual prescriptions of dopaminergic medication used to treat PD."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Patients were counterbalanced across sessions based on a pre-defined randomized template; there were an equal number of Parkinson's patients ON versus OFF medication in their first session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group: Parkinson's patients, age- and sex-matched controls (qualitative comparison only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Parkinson's disease patients recruited from the Albuquerque, New Mexico community and an equal number of sex and age matched controls."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test pair: trained pairs, yoked free-choice versus no-choice pairs, other novel pairs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "During the testing phase all possible stimulus pairs were presented, with eight pairings of each yoked free-choice/nochoice set (i.e., Afc vs Anc) and four repetitions of all other pairings (i.e., Anc vs Bfc), leading to 128 test trials total (Fig. 1f)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Years since diagnosis (patients split at the median): earlier stage, later stage; a moderator chosen in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Years diagnosed was thus used as a moderator of performance, with groups split into median and >median."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Training accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Value of volition results",
+              "quote": "There was no difference in aggregate training accuracy due to medication"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test accuracy on the trained pairs by choice and difficulty (Afc/Bfc, Cfc/Dfc, Anc/Bnc, Cnc/Dnc)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Value of volition results",
+              "quote": "We next tested the specific effects of medication status (ON vs OFF) on volitional learning (fc vs nc) with an additional split for trial difficulty (A/B vs C/D) on the training phase pairs."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Value of volition: choice of a free-choice shape over its yoked no-choice twin",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "A value of volition effect is expressed by reliable selection of a freechoice > no-choice option in the context of equal rewards"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Valenced learning in the free-choice shapes: choosing A and C against avoiding D and B",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Value of volition results",
+              "quote": "tested the free choice trials in a valence (A/C vs D/B) * medication (ON vs OFF) ANOVA."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedvar_id": "",
+        "note": "Training on stimulus pairs with probabilistic feedback (90/10, 70/30), then a no-feedback test on all recombined pairs, as in the probabilistic selection task. It adds instructed no-choice (Match) trials yoked to the free choices, which no catalog variant has; training ends at a 60% criterion after three to five blocks. The paper names its source as Cockburn, Collins and Frank (2014), Neuron, which is not a catalog task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Individual differences in dopaminergic tone underlie tendencies to learn from reward versus punishment."
+            }
+          ],
+          "reasoning": "The task is the authors' reinforcement learning measure of volitional and instructed choice."
+        },
+        {
+          "process_id": "hed_sense_of_agency",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1 Aberrant learning in Parkinson's disease",
+              "quote": "Agentic decisions similarly require higher-order decision making, yet this has a different influence on learning."
+            }
+          ],
+          "reasoning": "The free versus instructed choice contrast is about agency in choice; the catalog has no value-of-choice process, so sense of agency is the nearest."
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "A value of volition effect is expressed by reliable selection of a freechoice > no-choice option in the context of equal rewards"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 56,
+        "description": "28 Parkinson's patients (17 M, 11 F, mean age 69.75), each tested ON and OFF dopaminergic medication, and 28 age- and sex-matched controls (mean age 69.21), all with MMSE above 26."
+      },
+      "recording": [
+        "Behavior: choices and response times",
+        "UPDRS motor examination, videotaped in each patient visit",
+        "EEG and a hand accelerometer, according to the dataset README (not reported in this paper)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "On half of the trials the participant does not choose: a box marks the shape to select, and what it pays is copied from a free choice. The rules of a choice game cannot say that some choices are instructed and their outcomes tied to the free ones, so these trials are given as a second, interleaved game and the link between the two is only in its note.",
+      "notes": "Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made easier and faster than the original (fewer pairs, more discriminating probabilities, fewer blocks, an easier training criterion), in a study of patients. Dataset on003506 holds this task (its README: reinforcement learning task with volitional and instructed choices, adapted from Cockburn et al. 2014). The instructed Match trials are given as an interleaved respond_to_rule game; the rules of choose_for_payoff cannot say that some choices are instructed and their outcomes yoked to free choices. Not stated in the paper: whether Choose and Match trials were mixed within a block or how they were ordered (inferred mixed from the per-trial instruction screen); how a Match trial is matched to a free choice in time; stimulus colors and shapes; whether there was practice; the order of the two tasks within a visit. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files agree with the paper on group sizes, sex, mean ages and the ON-first/OFF-first balance (14 and 14). The README says 28 patients and 28 controls, as the paper does, and adds EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read."
+    }
+  ]
+}

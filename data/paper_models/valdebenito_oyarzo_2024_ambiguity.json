@@ -1,0 +1,1014 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., & Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.",
+    "doi": "10.1371/journal.pbio.3002452",
+    "pmid": "",
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3002452",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004917",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004917"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004917",
+        "url": "https://openneuro.org/datasets/ds004917"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-02",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004917 (ds004917): summary and abstract; no procedure.",
+      "read": "fragments",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-pdm_events.json of dataset on004917 (ds004917): descriptions of the event columns.",
+      "read": "fragments",
+      "read_on": "2026-12-02"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "fMRI session",
+      "description": "The task in the MRI scanner: 40 trials, 20 without and 20 with ambiguity, in blocks of 5 trials of one condition. The anatomical scans were taken in this session or separately.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "In the fMRI experimental session, participants completed 40 trials:"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."
+        }
+      ],
+      "reasoning": "The order of the blocks is not stated.",
+      "parts": [
+        {
+          "what": "probabilistic decision-making task, 40 trials",
+          "task_label": "Probabilistic decision-making task under risk and ambiguity (dataset label pdm)",
+          "catalog_task": "",
+          "note": "Thirty-nine participants did this session; 9 of them also did the TMS-EEG session. The fMRI study came first: Abstract: 'we conducted consecutive fMRI and TMS-EEG studies.' Methods, Task: 'The TMS target regions were calculated based on group analyses of the fMRI session.' So the 9 participants who did both did the fMRI session first (inferred). The interval between them is not stated."
+        }
+      ]
+    },
+    {
+      "label": "TMS-EEG session",
+      "description": "A resting-state EEG recording, then six runs of 40 trials of the task with a double TMS pulse before each feedback (two runs each over the right PPC, the right IPS and the vertex, in a random order), then a second resting-state recording. About 180 min in all.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, EEG-TMS protocol",
+          "quote": "Two 5-min EEG resting-state recordings were performed before and after the 6 blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "The order of these 6 runs was randomly selected for each participant."
+        }
+      ],
+      "reasoning": "The rests are fixed at the ends; the runs are randomized.",
+      "parts": [
+        {
+          "what": "resting-state EEG, 5 min",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Methods, TMS protocol: 'Participants were instructed to maintain central fixation and minimize eye blinks and other movements during the recording blocks.' The paragraph is about TMS during the task, so the instruction certainly covers the task runs; that it covers the rest recordings, and so that the rest is eyes open with central fixation, is inferred."
+        },
+        {
+          "what": "probabilistic decision-making task, 6 runs of 40 trials with TMS",
+          "task_label": "Probabilistic decision-making task under risk and ambiguity (dataset label pdm)",
+          "catalog_task": "",
+          "note": "Methods: '2 runs of 40 trials with TMS interference on the PPC', '2 runs of 40 trials with TMS interference at the IPS', '2 runs of 40 trials with TMS interference at the vertex, as an active control condition.' Methods, TMS protocol: 'over a block duration of about 11 min. Pauses for a minimum of 5 min duration separated each run.'"
+        },
+        {
+          "what": "resting-state EEG, 5 min",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "After the six runs."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Probabilistic decision-making task under risk and ambiguity (dataset label pdm)",
+      "experiment": "The only task of the study, run in an fMRI session (40 trials) and in a TMS-EEG session (240 trials, with TMS over the right IPS, the right PPC or the vertex). A behavioral replication sample of 20 people did a changed version that is not in the dataset (see notes).",
+      "summary": "Two options, left and right, each shown as a colored bar whose length gives its chance of paying and a number above it that gives the money it pays; the likelier option always pays less. On ambiguity trials a gray mask hides part of both bars. The participant picks one, waits, and a circle appears at the option that was rewarded: green if it was the one chosen, red otherwise; a win is paid in real money.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Fig 1 caption",
+            "quote": "Participants were asked to decide between 2 options (left or right option)."
+          },
+          {
+            "source": "paper",
+            "where": "Fig 1 caption",
+            "quote": "Each option had an associated reward indicated by a number."
+          }
+        ],
+        "reasoning": "No option is correct by instruction; the options differ in what they pay."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue separate from the options is described; each trial's own display states its probabilities and rewards."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "random, complementary probabilities and rewards"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Since there is no learning in our experimental task"
+            }
+          ],
+          "reasoning": "Each trial is a new pair whose payoffs are shown; there is no hidden contingency to drift or reverse."
+        },
+        "option_set": {
+          "value": "two_described",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "Participants were asked to decide between 2 options (left or right option)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "represented by the length of a colored bar placed in the center of the screen,"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "a reward, represented by a number placed above each colored bar."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "described",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the former condition, participants saw the full extension of the color bar"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the latter condition, a gray mask partially hid part of the extension of both bars."
+            }
+          ],
+          "reasoning": "The reward is always shown; on ambiguity trials the probability is only partly shown. `described` is honest for the no-ambiguity trials and for the reward; see not_in_vocabulary."
+        },
+        "tradeoff": {
+          "value": "amount_vs_risk",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The options had random, complementary probabilities and rewards, with the option having the highest visible bar (highest probability) having the lowest reward and vice versa."
+            }
+          ],
+          "reasoning": "The risk is of winning nothing, not of losing money."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "These numbers represent real monetary incentives (see below)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "If the participant chose the rewarded option, they received the associated reward, otherwise, they received no money."
+            }
+          ],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "If the participant chose the rewarded option, they received the associated reward, otherwise, they received no money."
+            }
+          ],
+          "reasoning": "Which option is rewarded is decided by chance; the choice decides whether the player has it."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "These numbers represent real monetary incentives (see below)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "If the participant chose the rewarded option, they received the associated reward, otherwise, they received no money."
+            }
+          ],
+          "reasoning": "How the winnings were totalled and paid is not stated anywhere in the paper; the pointer to a later explanation of the incentives is never followed up."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Discussion",
+            "quote": "Since there is no learning in our experimental task"
+          }
+        ],
+        "reasoning": "No phase beyond the run of choice trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "A green circle indicates that the participant won, whereas a red circle signals that he/she did not."
+            }
+          ],
+          "reasoning": "Bars, numbers and colored circles on the screen. No sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "value_amounts",
+            "shapes",
+            "neuromodulation"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "a reward, represented by a number placed above each colored bar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Stimulation was applied 200 and 300 ms before the Feedback epoch with a double inhibitory pulse separated by 100 ms."
+            }
+          ],
+          "reasoning": "Colored bars, a gray mask and green or red circles are the shapes. In the TMS-EEG session a double magnetic pulse is delivered to the brain before each feedback: neuromodulation."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons",
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Each option was represented by a bar color (on each side of the screen)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The task was programmed and presented using Presentation Software (Neurobehavioral Systems TM)."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "We focused on the time interval preceding participants’ button presses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "with a double inhibitory pulse separated by 100 ms."
+            }
+          ],
+          "reasoning": "The screen is stated; its kind (a monitor or a projection in the scanner) is not. The response device is not named; the button presses give keys_or_buttons. The coil is a stimulator."
+        },
+        "trial_structure": {
+          "value": [
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "participants completed 240 trials in 10-trial blocks"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "per condition (no-ambiguity and ambiguity)."
+            }
+          ],
+          "reasoning": "Whether trials are response-terminated or fixed in time is not stated."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Feedback presentation (red or green circle) lasted for 3 s."
+            }
+          ],
+          "reasoning": "After each trial the circle reports the outcome of the gamble, won or not, which is what was won or lost on the trial."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Seventy-four healthy participants between the ages of 18 and 45 participated in the experimental protocol"
+            }
+          ],
+          "reasoning": "The quotation is the opening of a longer sentence. The dataset README gives 53 volunteers aged 18 to 31."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "options",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "Participants were asked to decide between 2 options (left or right option)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "random, complementary between the two options (p and 1 - p)",
+          "unit": "proportion",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "random, complementary probabilities and rewards"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-pdm_events.json, column p",
+              "quote": "Actual probability [0, 1] of the left option, with the right option taking the value of (1 - p)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "not stated; random, the larger amount going with the lower probability",
+          "unit": "money (currency not stated)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "These numbers represent real monetary incentives (see below)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "with the option having the highest visible bar (highest probability) having the lowest reward and vice versa."
+            }
+          ],
+          "reasoning": "No amounts or currency are given anywhere in the paper; only the rule that the larger amount goes with the lower probability and that the amounts are random."
+        },
+        {
+          "setting": "information_completeness",
+          "value": "0 (no ambiguity) or 40, 50, 60, 70, 80",
+          "unit": "percent of the bar hidden by the mask",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "ranging from 40% to 80% occlusion Pa = {0,0.4,0.5,0.6,0.7,0.8}."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The size of this mask could vary from 40% to 80%."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-pdm_events.json, column a",
+              "quote": "Ambiguity area as a proportion of the bar [0, 0.8]."
+            }
+          ],
+          "reasoning": "The paper gives the share of the bars that is hidden (its ambiguity level); the share of the odds the player is shown is the rest. With nothing hidden the choice is one under risk."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "fMRI: 40 (20 per condition, blocks of 5); TMS-EEG: 240 (6 runs of 40, blocks of 10 per condition)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "participants completed 240 trials in 10-trial blocks"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "3",
+          "unit": "s (feedback circle)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Feedback presentation (red or green circle) lasted for 3 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "variable; length not stated",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "After a decision was made with a variable waiting time, feedback was provided."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "TMS double pulse at -300 and -200 before feedback",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Stimulation was applied 200 and 300 ms before the Feedback epoch with a double inhibitory pulse separated by 100 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG-TMS protocol",
+              "quote": "2 consecutive single TMS pulses were delivered before the feedback presentation (−300 and −200 ms pre-stimulus onset)"
+            },
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "a double TMS pulse is delivered −300 and −200 ms before feedback presentation"
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "200 ms before the feedback onset"
+            }
+          ],
+          "reasoning": "The stimulus is the feedback; the Fig 1 caption agrees. Results gives only the 200 ms point."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 11",
+          "unit": "min (one TMS-EEG run of 40 trials)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG-TMS protocol",
+              "quote": "In each run, 40 twopulse TMS bursts were delivered trial by trial, leading to 80 pulses per run over a block duration of about 11 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "right IPS, right PPC, vertex (2 runs each)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "2 runs of 40 trials with TMS interference on the PPC"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "2 runs of 40 trials with TMS interference at the IPS"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the vertex, as an active control condition."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two colored bars in the center of the screen whose lengths show the two options' probabilities, a number above each bar for its money reward, a gray mask over part of both bars on ambiguity trials, and a green or red circle as the outcome.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Two options appear, one on each side: a colored bar in the center of the screen whose length shows each option's probability, and a number above each bar for its reward. The likelier option always pays less.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "associated with a probability of being selected, represented by the length of a colored bar placed in the center of the screen, and a reward, represented by a number placed above each colored bar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "with the option having the highest visible bar (highest probability) having the lowest reward and vice versa."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On ambiguity trials a gray mask hides 40, 50, 60, 70 or 80 percent of both bars, so the probabilities are only partly visible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "a gray mask partially hid part of the extension of both bars."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "ranging from 40% to 80% occlusion Pa = {0,0.4,0.5,0.6,0.7,0.8}."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant chooses the left or the right option (the choice took about 2 to 6 s).",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "Participants were asked to decide between 2 options (left or right option)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "After the participant had made a selection (approximately 2 to 6 s),"
+            }
+          ],
+          "reasoning": "The paper puts 'approximately 2 to 6 s' in parentheses after 'made a selection'; it is read here as the time the choice took, but it could also be a wait after the selection."
+        },
+        {
+          "text": "A variable wait follows. In the TMS-EEG session a double TMS pulse is given during it, 300 and 200 ms before the feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "After a decision was made with a variable waiting time, feedback was provided."
+            },
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "During the TMS-EEG session, a double TMS pulse is delivered −300 and −200 ms before feedback presentation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A circle is shown at the rewarded option for 3 s: green if the participant chose it, red otherwise; on ambiguity trials the true division of the masked bar is revealed (inferred from the replication sample, where it was not). A win earns the stated money, otherwise nothing.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "the rewarded option was indicated with either a green circle if participants chose the rewarded option or with a red circle otherwise."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Feedback presentation (red or green circle) lasted for 3 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "the actual division of the mask was not revealed"
+            }
+          ],
+          "reasoning": "The circle and its 3 s are stated. That the masked division is revealed in the fMRI and TMS-EEG sessions is inferred: the replication sample, in which it was not revealed, is described as a modified version."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Ambiguity: none (full bars), ambiguity (40, 50, 60, 70 or 80 percent of the bars masked); in blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants completed this task under 2 conditions: no-ambiguity and ambiguity."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The size of this mask could vary from 40% to 80%."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probability of the left option: random, the right option having 1 - p",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "random, complementary probabilities and rewards"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task-pdm_events.json, column p",
+              "quote": "Actual probability [0, 1] of the left option, with the right option taking the value of (1 - p)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reward of each option: random, larger for the less likely option",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "with the option having the highest visible bar (highest probability) having the lowest reward and vice versa."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "TMS site (TMS-EEG session only): right posterior parietal cortex, right intraparietal sulcus, vertex (control); 2 runs each",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "2 runs of 40 trials with TMS interference on the PPC"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "2 runs of 40 trials with TMS interference at the IPS"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the vertex, as an active control condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording session: fMRI, TMS-EEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the fMRI experimental session, participants completed 40 trials:"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the TMS-EEG experimental session, participants completed 240 trials in 10-trial blocks per condition (no-ambiguity and ambiguity)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Choice: the higher-probability or the higher-reward option",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "This feature enabled us to calculate the rate at which participants chose the option with the highest probability despite offering a lower reward."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "fMRI-Model 1: Rw, Pall, Pa, reaction time, and ambiguity condition;"
+            }
+          ],
+          "reasoning": "Reaction time is named as a regressor of the fMRI model; that it is also reported as a behavioral measure is not quoted."
+        },
+        {
+          "text": "Model parameters of the probability assigned to the hidden part of the bar (Fig 1B: objective and assigned probabilities)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "representation of the objective probabilities (Pobj) and assigned probabilities (Pas), and the relationship among the ambiguity probability (Pa) and the model parameters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD activity (fMRI session)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "We used fMRI to measure brain activity during the decision phase and modeled the BOLD signal with various regressors"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG activity in the decision period and after feedback (TMS-EEG session)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Thus, we investigated the modulation of oscillatory features during the decision period induced by TMS stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "after feedback, an oscillatory activity in the delta range"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_delay_discounting",
+        "hedvar_id": "hedvar_delay_discounting__probabilistic_discounting",
+        "note": "The catalog has no task of choosing between two described lotteries. The nearest described risky choice is the Probabilistic Discounting variant of Delay Discounting, named here only so that the checker shows the differences: it offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability. Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice. A lottery-choice task under risk and ambiguity (Ellsberg-type) would be a new catalog task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_value_based_decision_making",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant chooses between options that differ in reward and probability."
+        },
+        {
+          "process_id": "hed_risk_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README, abstract",
+              "quote": "a comprehensive dataset detailing human decision-making under conditions of risk and ambiguity."
+            }
+          ],
+          "reasoning": "The authors' abstract in the dataset README names risk and ambiguity."
+        },
+        {
+          "process_id": "hed_probability_judgment",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "representation of the objective probabilities (Pobj) and assigned probabilities (Pas)"
+            }
+          ],
+          "reasoning": "The authors model the probability the participant assigns to the hidden part of the bar."
+        },
+        {
+          "process_id": "hed_valuation",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Reward and probability must be combined into a value for each option."
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Feedback-related activity",
+              "quote": "the reward prediction error (uPE-Rw, see Methods)"
+            }
+          ],
+          "reasoning": "The authors analyse a regressor for the reward prediction error at feedback."
+        }
+      ],
+      "participants": {
+        "n": 74,
+        "description": "Seventy-four healthy participants aged 18 to 45: 39 in the fMRI session, 24 in the TMS-EEG session (9 of whom also did the fMRI session), and 20 in a behavioral replication sample. Inclusion required normal or corrected vision, no color-vision impairment, no neurological disease and no current psychiatric diagnosis or psychotropic medication. The dataset README gives 53 volunteers aged 18 to 31, consistent with 39 + 24 - 9 = 54 in the imaging samples."
+      },
+      "recording": [
+        "fMRI (EPI, 3 mm voxels; the 3T Siemens Skyra is stated for the anatomical scan, its use for the functional runs is inferred)",
+        "EEG (64 channels, BrainAmp DC, 5000 Hz) during TMS",
+        "TMS (figure-of-eight coil, 120 percent of resting motor threshold, double pulse 100 ms apart, neuronavigated)",
+        "Structural MRI (T1w MPRAGE, T2w; 3T Siemens Skyra)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule outcome_knowledge",
+          "proposed": "partly_described",
+          "description": "The payoffs are stated, but part of the probability information is hidden (ambiguity, second-order uncertainty); neither `described` nor `experienced`.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the latter condition, a gray mask partially hid part of the extension of both bars."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In these cases, participants had incomplete information about the probability distribution"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "about the probability distribution of possible outcomes (i.e., ambiguity or second-order uncertainty)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "On the ambiguity trials a gray mask hides part of both bars, so the chance of winning is only partly shown, and the model can only say that the payoffs are described, which is true only of the trials without ambiguity (proposed value of the rule outcome_knowledge: partly_described). The model also does not say that the likelier option always pays less, or that exactly one of the two options is rewarded on each trial.",
+      "notes": "Not stated anywhere in the paper (full text read): the response device (responses were 'button presses'), any response deadline (selections took 'approximately 2 to 6 s'), practice trials, the instructions, the reward amounts and currency, how winnings were totalled and paid, any show-up fee, the length of the wait before feedback, and the interval between the fMRI and TMS-EEG sessions. Each option is 'associated with a probability of being selected' and at feedback 'the rewarded option was indicated' (Methods, Task), so exactly one option is rewarded on each trial, drawn by its probability. Whether the masked part of the bar was revealed at feedback in the fMRI and TMS-EEG sessions is not stated directly; the replication sample is said not to reveal it ('the areas behind the mask were not revealed in order to explore for possible bias'), so the main sessions did (inferred). The fMRI study came before the TMS-EEG study, whose targets came from the fMRI group analysis. The dataset sidecar codes payoff (9) and probability (10) presentations as separate events, which suggests they appear in sequence; the paper's Fig 1 was not seen as an image. The TMS timing is the same in the Fig 1 caption and the Methods (before the feedback; the 'stimulus' of 'pre-stimulus onset' is the feedback); Results gives only '200 ms before the feedback onset'. The TMS protocol says 'For each trial and for both tasks'; no second task is described, and it most likely means the two conditions. The behavioral replication sample (20 people, 150 trials, blocks of 5 per condition) presented the options 'as 2 independent lotteries' and did not reveal the masked area; it is a different version, not in the dataset, and is not modeled. The catalog has no process for ambiguity (second-order uncertainty); hed_risk_processing and hed_probability_judgment are the nearest. Quotations come through a fetch tool that limits each to 125 characters; long sentences are quoted only in part or paraphrased and marked so. The full text, read from the PDF on 2026-12-03, was used to check them and to add the quotations of that date."
+    }
+  ]
+}

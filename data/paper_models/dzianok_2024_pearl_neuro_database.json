@@ -1,0 +1,1742 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Dzianok, P., & Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health and lifestyle data of middle-aged people at risk of dementia. Scientific Data, 11(1), 276.",
+    "doi": "10.1038/s41597-024-03106-5",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-024-03106-5",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004796",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004796"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004796",
+        "url": "https://openneuro.org/datasets/ds004796"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF. Supplementary Table 1 (impedances) was not obtained; it holds no task methods.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004796 (OpenNeuro ds004796): description of the database and release history with the resting-state marker corrections.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_msit",
+      "kind": "dataset_file",
+      "description": "task-msit_events.json of dataset on004796: event_type and trial_type levels.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_sidecar_sternberg",
+      "kind": "dataset_file",
+      "description": "task-sternberg_events.json of dataset on004796: event_type and trial_type levels.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "first phase: psychometric session",
+      "description": "One individual meeting in a quiet room with all 192 participants: information and consent, the demographic and health questionnaire, a battery of psychometric tests done on their own except the CVLT, and then a buccal swab for genotyping. Only the 79 invited to the second phase did the EEG and fMRI sessions.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Environment, First phase",
+          "quote": "Then, a session of psychometric testing was conducted; all tests were completed by the subjects on their own, except for the CVLT test, which required researcher involvement. After the testing session, a buccal swab sample was taken for genetic testing"
+        }
+      ],
+      "reasoning": "The paper lists the tests but not the order in which they were given.",
+      "parts": [
+        {
+          "what": "demographic and health questionnaire (with AUDIT)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Beck Depression Inventory, Rosenberg Self-Esteem Scale, Mini-COPE, NEO-FFI, handedness inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Polish adaptations."
+        },
+        {
+          "what": "Raven's Progressive Matrices, standard version",
+          "task_label": "",
+          "catalog_task": "hedtsk_ravens_progressive_matrices",
+          "note": "Time limited to 30 minutes."
+        },
+        {
+          "what": "California Verbal Learning Test",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Given by the researcher. Not in the catalog; hedtsk_rey_auditory_verbal_learning is the nearest list-learning task."
+        },
+        {
+          "what": "buccal swab for APOE and PICALM genotyping",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "After the tests."
+        }
+      ]
+    },
+    {
+      "label": "second phase: EEG session",
+      "description": "Done in a quiet room, the participant alone in front of a monitor. About half the participants had this session before the fMRI session and half after (31 EEG first, 39 fMRI first), on separate days; blood was taken on yet another day.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Table 3",
+          "quote": "Experimental procedure details: EEG session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Environment, Second phase",
+          "quote": "The tables include the order of each procedure and task and the estimated time."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, General information",
+          "quote": "An approximately equal number of subjects underwent an EEG session, followed by an fMRI session, and vice versa to avoid a task learning bias in either design"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Environment, Second phase",
+          "quote": "During the EEG session, the participant was sitting alone in a quiet room on a comfortable chair in front of a monitor."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Resting-state session",
+          "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 42",
+          "quote": "the S1 marker indicates the end of the instruction phase—when the participant presses \"Enter\" to begin a condition (either eyes-open or eyes-closed)."
+        }
+      ],
+      "reasoning": "Table 3 gives the order of the parts within the session; the order of the EEG and fMRI sessions was balanced across participants.",
+      "parts": [
+        {
+          "what": "laboratory documents",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-15 minutes."
+        },
+        {
+          "what": "EEG cap preparation",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 60-80 minutes."
+        },
+        {
+          "what": "resting state, eyes open then eyes closed, in one file",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "4 minutes eyes open, then 6 minutes eyes closed; each condition started by pressing Enter after its instruction, and a sound marks the end."
+        },
+        {
+          "what": "MSIT instruction and training",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-8 minutes; repeated until understood."
+        },
+        {
+          "what": "MSIT",
+          "task_label": "Multi-source interference task (dataset label msit)",
+          "catalog_task": "",
+          "note": "About 10 minutes, numeric keypad."
+        },
+        {
+          "what": "Sternberg instruction and training",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-8 minutes."
+        },
+        {
+          "what": "Sternberg memory task",
+          "task_label": "Sternberg memory task (dataset label sternberg)",
+          "catalog_task": "",
+          "note": "About 13 minutes, arrow keys."
+        },
+        {
+          "what": "CapTrak electrode localization",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 30 minutes."
+        }
+      ]
+    },
+    {
+      "label": "second phase: fMRI session",
+      "description": "Done in a 3 T scanner with goggles for display and a response grip. About half the participants had this session before the EEG session and half after. Dataset disagreement: README.md lines 32-33 list the resting-state protocol with two conditions, eyes open and eyes closed, under both EEG and fMRI, and .nemar/metadata.json says the same; the paper says the fMRI rest was eyes closed only, for 12 minutes.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Table 4",
+          "quote": "Experimental procedure details: fMRI session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Environment, Second phase",
+          "quote": "The tables include the order of each procedure and task and the estimated time."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, General information",
+          "quote": "An approximately equal number of subjects underwent an EEG session, followed by an fMRI session, and vice versa to avoid a task learning bias in either design"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Resting-state session",
+          "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+        }
+      ],
+      "reasoning": "Table 4 gives the order of the parts within the session.",
+      "parts": [
+        {
+          "what": "laboratory documents and MRI consent",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-15 minutes."
+        },
+        {
+          "what": "preparation in the scanner",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-8 minutes."
+        },
+        {
+          "what": "MSIT instruction and training",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-8 minutes."
+        },
+        {
+          "what": "Sternberg instruction and training",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 5-8 minutes."
+        },
+        {
+          "what": "resting state, eyes closed",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Instruction about 2-4 minutes, then 12 minutes of eyes-closed rest (Methods, Resting-state session); Table 4 gives about 15 minutes for the recording, which probably includes scanner setup (a guess; the paper does not explain the difference)."
+        },
+        {
+          "what": "MSIT",
+          "task_label": "Multi-source interference task (dataset label msit)",
+          "catalog_task": "",
+          "note": "About 10 minutes, two runs."
+        },
+        {
+          "what": "Sternberg memory task",
+          "task_label": "Sternberg memory task (dataset label sternberg)",
+          "catalog_task": "",
+          "note": "About 13 minutes."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Multi-source interference task (dataset label msit)",
+      "experiment": "Second phase of the study: run in the EEG session and again in the fMRI session, on separate days, after the resting-state recording in EEG and after it in fMRI as well.",
+      "summary": "Three digits appear in a row, two the same and one different. The participant presses the key whose number is the odd digit, not the key at its position; in congruent trials the other two digits are zeros and the odd digit sits at its own key position, in incongruent trials the other two are digits that name another key and the odd digit is out of place.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Multi-source interference task (MSIT)",
+            "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+          }
+        ],
+        "reasoning": "Each display calls for one response under a fixed instructed rule (press the value of the unique digit); nothing studied earlier is needed."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "i.e., the target digit location and the response button location are not the same, which prolong reaction times"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "High-demanding condition, incongruent: contingency-equalized design presenting each unique stimulus"
+            }
+          ],
+          "reasoning": "Two sources compete with the correct key on incongruent trials: the two distractor digits next to the target name another key (neighbouring_items), and the target's position in the row favours the key at that position (the Simon-type conflict, which irrelevant_dimension describes). The rule takes one value; neighbouring_items is given, as in the catalog's Hybrid Simon-Flanker variant, and fit is nearest because the positional conflict is left unsaid. The proposed class is in not_in_vocabulary."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "A dark, blank screen was displayed during the interstimulus interval."
+            }
+          ],
+          "reasoning": "A blank screen comes before each display; no cue is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": "The answer depends on the digits on the screen alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": "Every display has a target digit to report; no trials without a response are described."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": "The participant reports which digit is the odd one by pressing the key of its value, which names the item rather than sorting it into a category."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+            }
+          ],
+          "reasoning": "The participant is told the rule and practises it until the instructions are understood."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": "The same rule applies throughout; only congruency varies."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "A dark, blank screen was displayed during the interstimulus interval."
+            }
+          ],
+          "reasoning": "Each display is shown for 1 s and separated from the next by a blank interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": "Every display calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, points or speed-accuracy emphasis is mentioned for the MSIT. The cash payment for the second phase is payment for taking part, not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Training precedes the task but is practice, not a phase of the game; no other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            }
+          ],
+          "reasoning": "Digits are shown on a screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "Low-demanding condition, congruent: 100, 020, 003."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "High-demanding condition, incongruent: contingency-equalized design presenting each unique stimulus"
+            }
+          ],
+          "reasoning": "The displays are rows of the digits 0 to 3."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests that participants were misled about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "Participants responded using a keyboard (Sternberg memory task) and numeric keypad (MSIT) during the EEG session and with a response grip (Smitlab response grip) during the fMRI session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "The stimuli were displayed on a monitor during the EEG session and on goggles (VisualSystem HD, NNL, nordicneurolabs inc.) during the fMRI session"
+            }
+          ],
+          "reasoning": "In EEG the participant used a numeric keypad and watched a monitor; in fMRI a hand-held response grip with buttons and goggles. The keypad and the grip are keys_or_buttons. The monitor is computer_screen, and so are the MR goggles, which show the same flat image and do not follow the head."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "Maximally 4 trials of the same condition were displayed in a row, and maximally 2 identical stimuli were displayed in a row."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "Sixteen sets of predefined stimuli sequences were prepared with the use of the OptimizeX genetic algorithm"
+            }
+          ],
+          "reasoning": "Each display lasts 1 s and the program sets a jittered interval from predefined sequences, so the program sets the pace; the paper does not say that a trial moves on whether or not the participant responds, so fixed_time_trials is inferred. Congruent and incongruent trials are mixed in optimized sequences with at most 4 of one condition in a row."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+            }
+          ],
+          "reasoning": "The paper says nothing about feedback in the recorded task. During training, incorrect answers led to the training being repeated, which implies the experimenter or program knew of errors, but whether the participant was shown right or wrong on each trial is not stated."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "we invited participants between the age of 50 and 63"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "79 participants continued the experiment through its second phase"
+            }
+          ],
+          "reasoning": "Participants were 50 to 63 years old, which spans the adults (31-59) and older_adults (60 and over) values. They are healthy carriers or non-carriers of risk alleles, not a diagnosed group, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "about 1000-8140, mean about 1804",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "(on average: ~1,804 ms from all sets)"
+            }
+          ],
+          "reasoning": "The upper and lower limits are in the same sentence as the 1000 ms display time, joined by a dash character in the extracted text, so only its first part is quoted. The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "166 (two runs of 83), balanced between congruent and incongruent",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The task was prepared in two runs, 83 stimuli per each run which lasted for ~4.2 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "therefore the number of trials per condition was also balanced; 166 trials in total; task lasted for ~8.5 minutes in total"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 4.2 per run, about 8.5 in all",
+          "unit": "minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The task was prepared in two runs, 83 stimuli per each run which lasted for ~4.2 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "therefore the number of trials per condition was also balanced; 166 trials in total; task lasted for ~8.5 minutes in total"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "0.5",
+          "unit": "proportion of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "therefore the number of trials per condition was also balanced; 166 trials in total; task lasted for ~8.5 minutes in total"
+            }
+          ],
+          "reasoning": "The number of trials per condition was balanced, so half the trials are congruent."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "3",
+          "unit": "response keys (digits 1, 2, 3)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "Low-demanding condition, congruent: 100, 020, 003."
+            }
+          ],
+          "reasoning": "The target digit is 1, 2 or 3, each with its own key; the dataset sidecar lists responses 1, 2 and 3."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "6 per run of the task: 3 congruent displays and one of 4 sets of 3 incongruent displays, drawn for each individual experiment (per participant or per session, not stated)",
+          "unit": "displays",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "Low-demanding condition, congruent: 100, 020, 003."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "High-demanding condition, incongruent: contingency-equalized design presenting each unique stimulus"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "For each individual experiment, a set of incongruent stimuli was randomly drawn to avoid a possible contingency learning bias"
+            }
+          ],
+          "reasoning": "Three congruent displays are listed, and one of four sets of three incongruent displays was drawn for each individual experiment; the paper does not say whether that means each participant or each session (EEG and fMRI separately)."
+        }
+      ],
+      "material": "Rows of three digits in gray on a dark background: congruent rows 100, 020, 003 and incongruent rows such as 221, 233, 131 in which the odd digit is not at its own key position and the two equal digits name another key.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the recorded run the participant is instructed and practises; practice is repeated until the instructions are understood.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "MSIT instruction and training"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A row of three digits appears for 1 s: two are the same and one differs.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the key (1, 2 or 3) that matches the value of the odd digit, whatever its position.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "Participants responded using a keyboard (Sternberg memory task) and numeric keypad (MSIT) during the EEG session and with a response grip (Smitlab response grip) during the fMRI session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A blank dark screen follows for about 1 to 8 s before the next row.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "A dark, blank screen was displayed during the interstimulus interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each of the two runs of 83 rows has a 10 s break marked by a plus sign in its middle.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "In each run, a 10-second break, marked with ... was included in the middle of the run."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The task was prepared in two runs, 83 stimuli per each run which lasted for ~4.2 minutes"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Congruency: congruent (low-demanding; distractors are zeros and the target is at its own key position), incongruent (high-demanding; distractors are other response digits and the target is away from its key position)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The digits can be displayed in a congruent way (congruent, low-demanding condition; i.e., the target digit value and its position are the same, which fastens the reaction time towards congruent trials"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "i.e., the target digit location and the response button location are not the same, which prolong reaction times"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "Low-demanding condition, congruent: 100, 020, 003."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task, list of possible trials",
+              "quote": "High-demanding condition, incongruent: contingency-equalized design presenting each unique stimulus"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording: EEG session, fMRI session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "EEG recordings and fMRI scans were performed on separate days."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time by congruency (congruent vs incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Tasks reliability",
+              "quote": "Participants were significantly slower to respond to the high-demanding incongruent MSIT condition versus the low-demanding congruent condition in EEG"
+            },
+            {
+              "source": "paper",
+              "where": "Table 10",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG (128 channels) during the task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording software and devices",
+              "quote": "EEG data was recorded with the use of the Brain Products systems"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "fMRI BOLD during the task, in an event-related design",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "Sixteen sets of predefined stimuli sequences were prepared with the use of the OptimizeX genetic algorithm"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "to reduce the collinearity in the event-related task design, especially for fMRI purposes"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_simon",
+        "hedvar_id": "",
+        "note": "The MSIT (Bush and colleagues) is not in the catalog by name. Its incongruent trials combine the two conflicts of the Hybrid Simon-Flanker variant of the Simon task: the odd digit's position conflicts with the position of its key, and the flanking digits name another key. The Simon inclusion test fits: a non-spatial attribute (the digit's value) decides the key, keys are spatially mapped, and on incongruent trials the stimulus position conflicts with the response position. The nearest alternative, hedtsk_eriksen_flanker, holds only the flanker conflict. The congruent trials use zeros as neutral flankers, so congruent and incongruent differ in both sources at once. It is closest to the Hybrid Simon-Flanker variant (hedvar_simon__hybrid_simon_flanker) but differs from it in the digits, the three keys whose numbers the digits name (identify rather than classify), the neutral zeros of the congruent trials and the mixed trial order, so it is proposed as a new variant of the Simon task named Multi-Source Interference Task. If the MSIT is wanted as a task of its own, it would be a new task in the conflict and interference family."
+      },
+      "processes": [
+        {
+          "process_id": "hed_interference_control",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The task measures the ability to ignore distracting information and focus on the task-relevant information."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "this manipulation creates cognitive interference."
+            }
+          ],
+          "reasoning": "The authors say the task measures the ability to ignore distracting information."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "The task measures the ability to ignore distracting information and focus on the task-relevant information."
+            }
+          ],
+          "reasoning": "Focusing on task-relevant information is selective attention."
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Simon task."
+        }
+      ],
+      "participants": {
+        "n": 79,
+        "description": "Second-phase subgroup of 79 healthy right-handed adults aged 50-63 (39 men, 40 women), APOE/PICALM risk-allele carriers and a matched group with neutral alleles. Not all did both sessions: fMRI data are missing for 9 participants, fMRI behavioral files are also missing for sub-58 and sub-77, and sub-60's fMRI data were excluded; sub-09 and sub-24 lack some MSIT trials in the fMRI images (28 and 4 trials)."
+      },
+      "recording": [
+        "EEG (128 channels, actiCHamp, 1000 Hz)",
+        "fMRI (3 T Siemens Prisma FIT, TR 0.8 s)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule competitor",
+          "proposed": "several_competitors",
+          "description": "Two or more of the listed kinds of competitor act on the same trial, so the correct response is opposed from more than one source at once: here the flanking items (neighbouring_items) and the target's own position (the Simon-type irrelevant_dimension). Another task in the class: the catalog's Hybrid Simon-Flanker variant, and a Stroop display placed at a response-incompatible location. No candidate in data/vocabulary_candidates.json is the same idea; cand_respond_to_rule__competitor__contrasted is about a competitor present in some conditions and absent in others.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "i.e., the target digit location and the response button location are not the same, which prolong reaction times"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "On incongruent trials two things oppose the correct key at once: the two flanking digits name another key, and the odd digit sits at a position that favours a different key. The model can give only one competitor, the flanking digits, so the conflict from position is left unsaid (a proposed value, several_competitors).",
+      "notes": "Not stated in the paper: the instruction on speed and accuracy for the MSIT, whether feedback was given in the recorded runs, the response deadline, the key layout of the numeric keypad and of the response grip, and the exact ISI distribution. The paper's text gives 122 as an example of a congruent trial while its list of trials gives 100, 020 and 003; the list is taken here. The paper's own note says the fMRI version for five participants (sub_01, sub_20, sub_33, sub_60, sub_78) was built without the limit of 4 same-condition trials in a row. In the fMRI session the MSIT came after the resting-state recording; the paper lists MSIT and Sternberg training together before the rest recording there. The dataset sidecar task-msit_events.json agrees with Table 5 of the paper (S 1-3 responses, S 4 FS (incongruent), S 5 00 (congruent), S 10 break); no disagreement with the paper was found in it."
+    },
+    {
+      "task_label": "Sternberg memory task (dataset label sternberg)",
+      "experiment": "Second phase of the study: run in the EEG session and again in the fMRI session, on separate days, after the MSIT in each.",
+      "summary": "A string of 4 or 8 consonants is shown, then a plus sign during a short wait. Three single letters then appear one after another, and for each the participant presses one key if it was in the string and another if it was not.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Sternberg memory task",
+            "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+          }
+        ],
+        "reasoning": "A set of letters is studied, held over a retention period and then tested with probes."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
+            }
+          ],
+          "reasoning": "Each memory set is studied once and followed by its three probes; the next trial has a new set. The three probes are one test of that set, so this stays one study-test round per set."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "During the retention period, a ... sign was presented on the screen."
+            }
+          ],
+          "reasoning": "Only a plus sign is shown during the retention period."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "During the retention period, a ... sign was presented on the screen."
+            }
+          ],
+          "reasoning": "The string is shown first; probes follow after the retention period."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "During the retention period, a ... sign was presented on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
+            }
+          ],
+          "reasoning": "The length of the retention period is not given in the text; a trial of set, retention and three probes inside a 13-minute run of 48 sets lasts seconds."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            }
+          ],
+          "reasoning": "Single consonant letters; order is not tested."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            }
+          ],
+          "reasoning": "Every letter of the string is to be remembered; no letters are marked to ignore."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            }
+          ],
+          "reasoning": "The string is viewed; nothing else is done with it."
+        },
+        "test_form": {
+          "value": "old_new",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            }
+          ],
+          "reasoning": "For each probe the participant says whether it was in the string."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Participants are required to respond as quickly as possible and as accurately as possible (without sacrificing accuracy for speed response)."
+            }
+          ],
+          "reasoning": "Participants are to respond as fast and as accurately as possible but without sacrificing accuracy for speed, which puts accuracy first. The sentence is in the paper's general description of the paradigm, in the present tense, before the description of the study's own procedure begins; it is taken as this study's instruction, so the answer is inferred rather than stated. If it is read as the ordinary fast-and-accurate instruction the value would be instructions_only."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Training precedes the task but is practice; no other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "During the retention period, a ... sign was presented on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "The stimuli were displayed on a monitor during the EEG session and on goggles (VisualSystem HD, NNL, nordicneurolabs inc.) during the fMRI session"
+            }
+          ],
+          "reasoning": "Letters and the plus sign are shown on the display; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
+            }
+          ],
+          "reasoning": "Memory sets and probes are consonant letters."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests that participants were misled about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "Participants responded using a keyboard (Sternberg memory task) and numeric keypad (MSIT) during the EEG session and with a response grip (Smitlab response grip) during the fMRI session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "The stimuli were displayed on a monitor during the EEG session and on goggles (VisualSystem HD, NNL, nordicneurolabs inc.) during the fMRI session"
+            }
+          ],
+          "reasoning": "In EEG the participant pressed the left and right arrow keys of a keyboard and watched a monitor; in fMRI two buttons of a response grip and goggles. The keyboard and the grip are keys_or_buttons. The monitor is computer_screen, and so are the MR goggles, which show the same flat image and do not follow the head."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The interval between the probe presentations was set to the range of 800–1800 ms (in increments of 200 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
+            }
+          ],
+          "reasoning": "The program sets the intervals between probes and between trials, so the pace is set by the program. Whether a probe stays on until the response is not stated, nor whether the 4-letter and 8-letter sets were blocked or mixed, so neither blocked_trials nor interleaved_trials is listed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+            }
+          ],
+          "reasoning": "The paper says nothing about feedback in the recorded task. During training, incorrect answers led to the training being repeated, which implies the experimenter or program knew of errors, but whether the participant was shown right or wrong on each trial is not stated."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "we invited participants between the age of 50 and 63"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "79 participants continued the experiment through its second phase"
+            }
+          ],
+          "reasoning": "Participants were 50 to 63 years old, which spans the adults (31-59) and older_adults (60 and over) values. They are healthy carriers or non-carriers of risk alleles, not a diagnosed group, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "4 (low-demanding) or 8 (high-demanding)",
+          "unit": "consonants per memory set",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "and 24 highly-demanding memory sets including 8 letters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "48 memory sets (24 of each size), each followed by 3 probes (144 probes)",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "and 24 highly-demanding memory sets including 8 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
+            }
+          ],
+          "reasoning": "24 sets of each size are listed; 144 probes is 48 sets times 3 probes."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "800-1800 in 200 ms steps",
+          "unit": "ms between probes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The interval between the probe presentations was set to the range of 800–1800 ms (in increments of 200 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1300-2800 in 100 ms steps",
+          "unit": "ms between trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "balanced (about 0.5)",
+          "unit": "share of probes in the set",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The number of target (letter included in the memory set) and non-target (letter not included in the memory set) probes was balanced across the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "response keys (in the set, not in the set)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "16",
+          "unit": "consonants (B C D F G H J K L N P R S T W Z)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set (B, C, D, F, G, H, J, K, L N, P, R, S, T, W, Z)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 13",
+          "unit": "minutes (recording, Table 3)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Sternberg memory task recording"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Strings of 4 or 8 consonants drawn from 16, shown in gray on a dark background with a plus sign in the middle of the string, followed by single-consonant probes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the recorded run the participant is instructed and practises; practice is repeated until the instructions are understood.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A string of 4 or 8 consonants is shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "and 24 highly-demanding memory sets including 8 letters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A plus sign is shown during the retention period.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "During the retention period, a ... sign was presented on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three single-letter probes follow one after another, 800 to 1800 ms apart; for each the participant presses the right arrow key (or first grip button) if it was in the string and the left arrow key (or middle grip button) if not.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The interval between the probe presentations was set to the range of 800–1800 ms (in increments of 200 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next trial starts 1300 to 2800 ms later; three 8 s breaks, marked by a black square, are spread through the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three breaks lasting for 8 seconds were introduced in the task and were signed by a black square"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Memory load: 4 letters (low-demanding), 8 letters (high-demanding)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Predefined letter combinations, containing only consonants, were used: 24 low-demanding memory sets including 4 letters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "and 24 highly-demanding memory sets including 8 letters"
+            },
+            {
+              "source": "dataset_sidecar_sternberg",
+              "where": "task-sternberg_events.json, event_type levels S 3 and S 4",
+              "quote": "Low-demanding condition trial ... High-demanding condition trial"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probe: in the memory set (target), not in the set (non-target)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The number of target (letter included in the memory set) and non-target (letter not included in the memory set) probes was balanced across the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording: EEG session, fMRI session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "EEG recordings and fMRI scans were performed on separate days."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time by memory load",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Tasks reliability",
+              "quote": "participants were significantly slower to respond to a highly-demanding Sternberg condition versus a low-demanding condition in EEG"
+            },
+            {
+              "source": "paper",
+              "where": "Table 10",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response to each probe (true, not true)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Sternberg Not true True Low-demanding condition High-demanding condition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG (128 channels) and fMRI BOLD during the task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "During both sessions, we used a resting-state protocol, as well as two cognitive tasks"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_sternberg_item_recognition",
+        "hedvar_id": "",
+        "note": "The task meets the inclusion test (a memory set of letters, then probes judged in or out of the set) but three probes follow each memory set instead of one, so later probes are answered after earlier ones have been seen and answered; no variant of the catalog task has this. The high-load set of 8 letters is also beyond the 1-6 items of the inclusion test. Proposed variant: Sternberg with several probes per set. The paper does not report accuracy, which the catalog lists as a measure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "The Sternberg Memory Task is a widely used psychological paradigm designed to investigate short-term or working memory processes."
+            }
+          ],
+          "reasoning": "The authors describe the paradigm as a probe of short-term or working memory."
+        },
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 79,
+        "description": "Second-phase subgroup of 79 healthy right-handed adults aged 50-63 (39 men, 40 women), APOE/PICALM risk-allele carriers and a matched group with neutral alleles. EEG Sternberg data are missing for one participant (sub-51) and fMRI data for 9; fMRI behavioral files are also missing for sub-58 and sub-77, and sub-60's fMRI data were excluded, so the fMRI Sternberg comparison has t(66), 67 participants."
+      },
+      "recording": [
+        "EEG (128 channels, actiCHamp, 1000 Hz)",
+        "fMRI (3 T Siemens Prisma FIT, TR 0.8 s)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the text: how long the memory set, the retention period and each probe are shown (Fig. 5 shows a sample trial but its timings are not in the extracted text), whether a probe waits for the response, whether the 4-letter and 8-letter sets are blocked or mixed, whether a probe can repeat a letter or an earlier probe, whether feedback was given, and accuracy. The memory sets are written with a plus sign in the middle (K W + C F), read here as a string shown at once; this is inferred from the word string. Dataset disagreement: task-sternberg_events.json line 28 describes the trial_type level response as 'Response to the stimulus: 1, 2 or 3', while the paper (Methods, Sternberg memory task, and Table 5) gives two responses, true and not true; the sidecar's event_type levels (lines 14-20) agree with Table 5."
+    }
+  ]
+}

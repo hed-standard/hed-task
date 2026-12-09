@@ -1,0 +1,2305 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
+    "doi": "10.1093/gigascience/giz002",
+    "pmid": "",
+    "url": "https://academic.oup.com/gigascience/article/8/5/giz002/5304369",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000338",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000338"
+      },
+      {
+        "repository": "GigaDB",
+        "id": "100542",
+        "url": "https://doi.org/10.5524/100542"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude Fable 5.2, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-02",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README of NEMAR dataset nm000338, sections Experimental Protocol and HED Event Annotations; read in part. No passage of it is cited in this file.",
+      "read": "fragments",
+      "read_on": "2026-12-03"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "session (run twice, on different days)",
+      "description": "Three BCI paradigms in one sitting of about 205 min, after instructions, questionnaire I, electrode placement (25 min) and artifact runs. Each paradigm has an offline training run and an online test run, one minute of rest before and after each run, and questionnaire II after each run. A 3 min short break separates the two runs of a paradigm, a 10 min break separates paradigms, and a 5 min impedance check comes before the MI and SSVEP paradigms; break times were adjusted to the participant's condition.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experimental procedure",
+          "quote": "was performed last because it is known to induce eye fatigue"
+        },
+        {
+          "source": "paper",
+          "where": "Table 3 note",
+          "quote": "EEG data in ERP, MI, and SSVEP paradigms were sequentially recorded. Break times were flexibly adjusted with regard to the user’s condition."
+        }
+      ],
+      "reasoning": "Table 3 lists the steps and times in order, so the order is taken as fixed; the paper says the SSVEP paradigm came last and why.",
+      "parts": [
+        {
+          "what": "questionnaire I",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Once, at the start, with the instructions; 5 min (Table 3). Personal information and a checklist of physical and mental condition."
+        },
+        {
+          "what": "artifact runs (eye blinking, horizontal and vertical eye movements, teeth clenching, flexing of both arms)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "10 s each, about 3 min, after electrode placement and before the ERP speller (Table 3)."
+        },
+        {
+          "what": "rest",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "One minute, eyes on the center point, before and after each offline and each online run (Table 3)."
+        },
+        {
+          "what": "ERP speller, offline run then online run",
+          "task_label": "ERP speller paradigm",
+          "catalog_task": "",
+          "note": "First paradigm. Offline run 12 min, online run 13 min (Table 3)."
+        },
+        {
+          "what": "questionnaire II",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After each run of each paradigm, 2 min (Table 3): ratings (1-5) of comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition; times dozed off; ease of the task; attempts missed; expected accuracy (%)."
+        },
+        {
+          "what": "motor imagery, offline run then online run",
+          "task_label": "MI paradigm (dataset label imagery)",
+          "catalog_task": "",
+          "note": "Second paradigm, after a 10 min break and a 5 min impedance check. 100 trials and 22 min per run (Table 3)."
+        },
+        {
+          "what": "SSVEP, offline run then online run",
+          "task_label": "SSVEP paradigm",
+          "catalog_task": "",
+          "note": "Third paradigm, after a 10 min break and a 5 min impedance check. Offline run 20 min, online run 20 min (Table 3)."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "MI paradigm (dataset label imagery)",
+      "experiment": "The second of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days.",
+      "summary": "A fixation cross is shown for 3 s, then an arrow pointing left or right. For 4 s the participant imagines grasping with the hand on that side, without moving. In the online run the cross moves left or right according to what a classifier reads from the EEG.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure, MI paradigm",
+            "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+          }
+        ],
+        "reasoning": "On each cue the player imagines a hand movement and makes none; nothing outward is produced and the measure is the EEG during the imagery. That is Imagine performing an action, not Make a movement (no movement) and not Respond under a rule (no response)."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": "What is imagined is a movement of the hand."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned in what was read. In the online run the participant works to move the cross, but nothing is won or lost by it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "Each experimental task was conducted in two phases, a training phase and a test phase."
+          }
+        ],
+        "reasoning": "The paper's training phase is recorded offline and used to build the classifier (calibration); in its test phase the EEG is decoded as it is recorded and the result is shown to the player (closed_loop_use)."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": "A left or right arrow, which is the cue. The fixation cross is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "The subjects were seated comfortably in a chair with armrests at 60 (± 5) cm in front of a 21-inch LCD monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "During the online test phase, the fixation cross appeared at the center of the monitor and moved right or left, according to the real-time classifier output of the EEG signal"
+            }
+          ],
+          "reasoning": "The monitor is the display. There is no response device: in the online run the decoded EEG is the player's input."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            }
+          ],
+          "reasoning": "The durations are stated: 3 s of cross, 4 s of imagery, then a blank screen. That the pace does not depend on the participant follows from them."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "During the online test phase, the fixation cross appeared at the center of the monitor and moved right or left, according to the real-time classifier output of the EEG signal"
+            },
+            {
+              "source": "paper",
+              "where": "Analysis, Motor-imagery, online test phase",
+              "quote": "The LDA outputs were calculated every 0.5 s and transformed into coordinates for the horizontal x-axis of the cross to provide real-time visual feedback."
+            }
+          ],
+          "reasoning": "Online run only. The feedback is continuous within a trial, not right or wrong after each trial."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "Fifty-four healthy subjects (ages 24-35; 25 females) participated in the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "4",
+          "unit": "s (imagery period after the arrow appears; how long the arrow stays on screen is not stated)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "6 +/- 1.5",
+          "unit": "s (blank screen)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "100 per run (50 left, 50 right); offline and online run in each of two sessions",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "each phase had 100 trials with balanced right and left hand imagery tasks"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            }
+          ],
+          "reasoning": "Balanced is read as 50 left and 50 right. The training and test phases are one run each; two sessions on different days follow from the introduction."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "imagined hands",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "3",
+          "unit": "s (fixation cross at the start of each trial)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "22",
+          "unit": "min (each run, offline and online)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, rows Motor-imagery task in offline phase and Motor-imagery task in online phase (22 min each)",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "205 min; two sessions on different days",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, row Total (205 min)",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A black fixation cross and an arrow pointing left or right on a monitor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A black fixation cross is shown for 3 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An arrow pointing left or right appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 4 s the participant imagines grasping with the hand on the side of the arrow, keeping the muscles relaxed and the eyes still.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
+            },
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "subjects were instructed to relax their muscles and minimize their eye and muscle movements."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The screen is blank for 6 s (plus or minus 1.5 s).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Online test run only: during the imagery the cross moves left or right according to the classifier output.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "During the online test phase, the fixation cross appeared at the center of the monitor and moved right or left, according to the real-time classifier output of the EEG signal"
+            },
+            {
+              "source": "paper",
+              "where": "Analysis, Motor-imagery, online test phase",
+              "quote": "The LDA outputs were calculated every 0.5 s and transformed into coordinates for the horizontal x-axis of the cross to provide real-time visual feedback."
+            }
+          ],
+          "reasoning": "The paper says the cross moves while the player performs the imagery; the timing within the 4 s period is read from the 0.5 s update of the classifier output."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Imagined hand: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "each phase had 100 trials with balanced right and left hand imagery tasks"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run: offline training (no feedback), online test (feedback)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "Each experimental task was conducted in two phases, a training phase and a test phase."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "During the online test phase, the fixation cross appeared at the center of the monitor and moved right or left, according to the real-time classifier output of the EEG signal"
+            }
+          ],
+          "reasoning": "The paper gives feedback only for the online test phase; that the offline run has none is inferred from this."
+        },
+        {
+          "text": "Session: first day, second day",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            },
+            {
+              "source": "paper",
+              "where": "Analysis",
+              "quote": "Please note that our database consists of two sessions that had the same experimental protocol and subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG over sensorimotor cortex (mu and beta band power)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Analysis, Motor-imagery, offline training phase",
+              "quote": "The offline EEG data were band-pass filtered between 8 and 30 Hz with a 5th order Butterworth digital filter."
+            },
+            {
+              "source": "paper",
+              "where": "Analysis, Fig. 3 text",
+              "quote": "event-related desynchronization/synchronization (ERD/ERS) for MI"
+            }
+          ],
+          "reasoning": "The paper gives the 8-30 Hz band and ERD/ERS; naming it mu and beta power over sensorimotor cortex is the coder's reading."
+        },
+        {
+          "text": "Classification accuracy, offline and online",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Analysis, Motor-imagery, offline training phase",
+              "quote": "The LDA classifier was then calculated to decode the left- or right-hand imagery task."
+            },
+            {
+              "source": "paper",
+              "where": "Analysis",
+              "quote": "Decoding accuracies in each session were calculated independently to compare their performance difference and variation."
+            }
+          ],
+          "reasoning": "Accuracy per session is stated; the split into offline and online runs follows from the training and test phases."
+        },
+        {
+          "text": "Forearm EMG (flexor digitorum profundus, both arms)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG recording",
+              "quote": "Additionally, an EMG electrode recorded from each flexor digitorum profundus muscle with the olecranon used as reference."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Questionnaire II after each run: ratings (1-5) of comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition; times dozed off; ease of the task; attempts missed; expected accuracy (%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment (see Table 2 for details)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The list of ratings is from Table 2, which is cited rather than quoted."
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The offline run, cued imagery of a hand grasp with no feedback, is its standard form; in the online run a cross moves with the classifier output, which is this variant. The task label imagery is the most frequent in the NEMAR mirror (87 repositories)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "imagined movements"
+            }
+          ],
+          "reasoning": "The catalog has no process for motor imagery; this is the nearest and is a weak fit. The paper describes the mental task as imagined movements."
+        }
+      ],
+      "participants": {
+        "n": 54,
+        "description": "Fifty-four healthy subjects, ages 24-35, 25 female; 38 had no earlier BCI experience."
+      },
+      "recording": [
+        "EEG (62 channels)",
+        "EMG (4 channels, both forearms)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent."
+    },
+    {
+      "task_label": "ERP speller paradigm",
+      "experiment": "The first of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days. The NEMAR dataset nm000338 holds only the motor imagery data; the ERP data are in the GigaDB release.",
+      "summary": "A 6 by 6 grid of letters and digits is on the screen and the participant spells a given sentence one character at a time. For each character the participant looks at it while groups of symbols flash rapidly, with a familiar face shown in the flash, and silently counts how often the target flashes. In the online run the character the computer reads from the EEG is shown after each one.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure, ERP paradigm",
+            "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "because the user only needs to passively gaze at the flashing target stimulus"
+          },
+          {
+            "source": "paper",
+            "where": "Data validation, Event-related potential",
+            "quote": "The linear discriminant analysis (LDA) classifier was calculated based on the feature vectors to classify the target and non-target ERP trials."
+          },
+          {
+            "source": "paper",
+            "where": "Data validation, Event-related potential",
+            "quote": "For performance validation, the classification accuracy and information transfer rates (ITRs) were calculated in each sequence (i.e., one to a maximum of five sequences)."
+          }
+        ],
+        "reasoning": "Each flash is a stimulus to which the player applies an instructed rule: does this flash contain my target character? If so, count it. The answer depends only on the flash in front of the player and the rule, which is the boundary of respond_to_rule. The authors call the task passive, meaning a low workload, but the player does judge every flash, and the main measure (the decoded character, and the target versus non-target classification) is scored against the correct target, so experience_passively does not fit. Nothing is imagined and the content is driven by the display, so the imagine_action type proposed for the motor imagery entry does not fit either. hold_state is out because the flashes call for a judgment."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "two additional settings were incorporated into the original row-column speller design, namely, random-set presentation [45] and face stimuli [39]."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."
+            }
+          ],
+          "reasoning": "Non-target flashes call for no count, not for a different response, so nothing competes with the correct response in the sense of the rule. The authors note adjacency distraction (flashes next to the target drawing attention) and use random-set presentation to reduce it; the design works against a competitor rather than introducing one."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            }
+          ],
+          "reasoning": "The target character is given by the sentence to copy, which the player holds throughout, and the player has 4.5 s to find it before the flashes start. No cue precedes each flash."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            }
+          ],
+          "reasoning": "The player gazes at the target character on the screen while it flashes, so each flash is judged against something in view, not against an item held in memory. Keeping track of the place in the sentence is not the comparison the rule asks for."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "because the user only needs to passively gaze at the flashing target stimulus"
+            }
+          ],
+          "reasoning": "The player counts target flashes silently and does nothing on non-target flashes, which is the nearest value. No overt response is made on any flash and the count is never reported, so the decision is read only from the EEG; see not_in_vocabulary."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            }
+          ],
+          "reasoning": "The player is told to count the flashes of the target. That the count is not said aloud is a matter of the response, recorded under response_demand."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            }
+          ],
+          "reasoning": "The target character changes from one character of the sentence to the next, but the rule (count the flashes of the current target) stays the same throughout."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+            }
+          ],
+          "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is the sense of rapid_stream. They do not come at one place, as the value says, but at different groups of symbols across a fixed 6 by 6 grid; see not_in_vocabulary."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A single iteration of stimulus presentation in all rows and columns was considered a sequence. Therefore, one sequence consisted of 12 stimulus flashes."
+            }
+          ],
+          "reasoning": "One sequence is 12 flashes, one per row and per column of the 6 by 6 grid, so the target is in 2 of the 12 (about 17%). With random-set presentation the flashed groups are not rows and columns; that each symbol still flashes twice per sequence is assumed from the sequence of 12 flashes."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned in the paper. In the online run the player works to spell the given phrase, but nothing is won or lost by it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "Each experimental task was conducted in two phases, a training phase and a test phase."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "In the training phase, EEG data were recorded in an offline condition and subsequently used to construct a classifier. During the test phase, real-time EEG data were acquired and decoded based on this classifier."
+          }
+        ],
+        "reasoning": "The paper's training phase is recorded offline and used to build the classifier (calibration); in its test phase the EEG is decoded as it is recorded and the result is shown to the player (closed_loop_use)."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "numbers",
+            "faces"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The six rows and six columns were configured with 36 symbols (A to Z, 1 to 9, and"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."
+            }
+          ],
+          "reasoning": "The grid holds the letters A to Z, the digits 1 to 9 and one more symbol; a familiar face image is shown in the flashes."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."
+            }
+          ],
+          "reasoning": "A familiar face is shown in each flash. It serves to strengthen the ERP, not as something to judge, but it does depict a person."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "The subjects were seated comfortably in a chair with armrests at 60 (± 5) cm in front of a 21-inch LCD monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
+            }
+          ],
+          "reasoning": "The monitor is the display. There is no response device: in the online run the decoded EEG is the player's input."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."
+            }
+          ],
+          "reasoning": "Flash timing, the five sequences per character and the 4.5 s before the next character are all fixed; the pace does not depend on the player."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The training session was performed in the offline condition, and no feedback was provided to the subject during the EEG recording."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
+            }
+          ],
+          "reasoning": "Online run only. After each character the character the system selected is shown, which is what the system took the response to be; the player can see whether it matches the target."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "Fifty-four healthy subjects (ages 24-35; 25 females) participated in the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "80",
+          "unit": "ms (each flash)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "135",
+          "unit": "ms (between flashes)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "215",
+          "unit": "ms (flash onset to flash onset)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            }
+          ],
+          "reasoning": "The sum of the 80 ms flash and the 135 ms interval."
+        },
+        {
+          "setting": "set_size",
+          "value": "36",
+          "unit": "symbols in a 6 by 6 grid",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The six rows and six columns were configured with 36 symbols (A to Z, 1 to 9, and"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "36",
+          "unit": "characters to select from",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The six rows and six columns were configured with 36 symbols (A to Z, 1 to 9, and"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "2 of 12",
+          "unit": "flashes per sequence contain the target",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A single iteration of stimulus presentation in all rows and columns was considered a sequence. Therefore, one sequence consisted of 12 stimulus flashes."
+            }
+          ],
+          "reasoning": "One flash per row and per column; the target lies in one row and one column."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5",
+          "unit": "sequences of 12 flashes per character (60 flashes)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "Per participant, the collected EEG data for the ERP experiment consisted of 1,980 and 2,160 trials (samples) for training and test phase, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "4.5",
+          "unit": "s between characters, to find and fixate the next target",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "33 characters (1,980 flashes) in the offline run; 36 characters (2,160 flashes) in the online run; in each of two sessions",
+          "unit": "characters (flashes)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the test session, subjects were instructed to copy-spell “PATTERN RECOGNITION MACHINE LEARNING” (36 characters including spaces)"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "Per participant, the collected EEG data for the ERP experiment consisted of 1,980 and 2,160 trials (samples) for training and test phase, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "12 offline, 13 online",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, rows ERP speller in offline phase (12 min) and ERP speller in online phase (13 min)",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "205 min; two sessions on different days",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, row Total (205 min)",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A 6 by 6 grid of the letters A to Z, the digits 1 to 9 and one more symbol on a monitor, flashed in random groups with a familiar face image, and a sentence to copy-spell.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A 6 by 6 grid of 36 symbols (A to Z, 1 to 9 and one more) is shown, and the participant is given a sentence to copy-spell.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The six rows and six columns were configured with 36 symbols (A to Z, 1 to 9, and"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before each character the participant has 4.5 s to find the next character of the sentence and look at it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Groups of symbols flash for 80 ms with 135 ms between flashes, a familiar face shown in each flash; 12 flashes make a sequence covering every row and column, and five sequences (60 flashes) are given for each character.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "two additional settings were incorporated into the original row-column speller design, namely, random-set presentation [45] and face stimuli [39]."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A single iteration of stimulus presentation in all rows and columns was considered a sequence. Therefore, one sequence consisted of 12 stimulus flashes."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps looking at the target character and silently counts the times it flashes; no button is pressed.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "because the user only needs to passively gaze at the flashing target stimulus"
+            }
+          ],
+          "reasoning": "The counting and the gaze are stated; that no button is pressed and the count is not reported follows from the paper describing no response at all."
+        },
+        {
+          "text": "Online test run only: after the five sequences the character the computer decoded from the EEG is shown at the top left of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
+            },
+            {
+              "source": "paper",
+              "where": "Data validation, Event-related potential",
+              "quote": "The estimated target character was displayed on the top left area of the screen as visual feedback."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flash: contains the target character, does not",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data validation, Event-related potential",
+              "quote": "The linear discriminant analysis (LDA) classifier was calculated based on the feature vectors to classify the target and non-target ERP trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run: offline training (no feedback), online test (decoded character shown)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The training session was performed in the offline condition, and no feedback was provided to the subject during the EEG recording."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The selected character from the subject’s current EEG data was displayed in the top left area of the screen at the end of the presentation (i.e., after five sequences)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sentence: NEURAL NETWORKS AND DEEP LEARNING (offline), PATTERN RECOGNITION MACHINE LEARNING (online)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "In the test session, subjects were instructed to copy-spell “PATTERN RECOGNITION MACHINE LEARNING” (36 characters including spaces)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first day, second day",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            },
+            {
+              "source": "paper",
+              "where": "Analysis",
+              "quote": "Please note that our database consists of two sessions that had the same experimental protocol and subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERP to target and non-target flashes (P300 and N200), 32 channels",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data validation",
+              "quote": "A standard 32 channel montage according to International 10-20 system was selected for the ERP paradigm as the important components (e.g., P300 and N200) can be observed in broad areas of the brain."
+            },
+            {
+              "source": "paper",
+              "where": "Visualization",
+              "quote": "The Cz and Oz electrodes were representatively chosen to observe the characteristic ERP response (i.e., P300)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Character selection accuracy and information transfer rate after one to five sequences, offline and online",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data validation, Event-related potential",
+              "quote": "For performance validation, the classification accuracy and information transfer rates (ITRs) were calculated in each sequence (i.e., one to a maximum of five sequences)."
+            }
+          ],
+          "reasoning": "Accuracy and ITR by number of sequences are stated; that both runs are scored follows from the training and test datasets being used to fit and to validate the classifier."
+        },
+        {
+          "text": "Questionnaire II after each run: ratings (1-5) of comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition; times dozed off; ease of the task; attempts missed; expected accuracy (%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment (see Table 2 for details)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The list of ratings is from Table 2, which is cited rather than quoted."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "",
+        "note": "A visual P300 oddball: the target is in 2 of 12 flashes and the player counts it, and the P300 is the measured response. It differs from the catalog's visual oddball and counting variants together: the rare event is a flash of a chosen symbol in a 6 by 6 grid, the target changes with each character of a sentence, a face is flashed to strengthen the ERP, no response is made, and in the online run the decoded character is shown. Rapid Serial Visual Presentation, whose BCI image-triage variant also has no response, was considered and set aside because its items come at one place."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            }
+          ],
+          "reasoning": "Linked to the Oddball Task; the player attends to the target symbol among flashing non-targets."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Visualization",
+              "quote": "The Cz and Oz electrodes were representatively chosen to observe the characteristic ERP response (i.e., P300)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            }
+          ],
+          "reasoning": "Linked to the Oddball Task through the P300; the running count is also updated with each target flash."
+        },
+        {
+          "process_id": "hed_face_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."
+            }
+          ],
+          "reasoning": "A familiar face is flashed to strengthen the ERP; a weak link, as the face is never judged."
+        }
+      ],
+      "participants": {
+        "n": 54,
+        "description": "Fifty-four healthy subjects, ages 24-35, 25 female; 38 had no earlier BCI experience."
+      },
+      "recording": [
+        "EEG (62 channels)",
+        "EMG (4 channels, both forearms)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule response_demand",
+          "proposed": "no_overt_response",
+          "description": "The player makes no overt response on any trial; the decision is read from the recorded brain response, and any count is kept silently and never reported. The catalog already holds this as a candidate under the Rapid Serial Visual Presentation BCI variant.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+            }
+          ],
+          "reasoning": "The player only counts silently; the decoder reads the target from the EEG."
+        },
+        {
+          "part": "rule stream",
+          "proposed": "rapid_flashes_in_array",
+          "description": "Items of a fixed array light up one group at a time, faster than one response per item, at changing places; rapid_stream has the items at one place.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, ERP paradigm",
+              "quote": "A single iteration of stimulus presentation in all rows and columns was considered a sequence. Therefore, one sequence consisted of 12 stimulus flashes."
+            }
+          ],
+          "reasoning": "The flashes come every 215 ms at different groups of a 6 by 6 grid."
+        }
+      ],
+      "game_model_limits": "The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response). The flashes come at changing groups of a fixed grid of symbols and not at one place, so the model's rapid stream is also only the nearest value (proposed value of the rule stream: rapid_flashes_in_array).",
+      "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
+    },
+    {
+      "task_label": "SSVEP paradigm",
+      "experiment": "The third of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days. The NEMAR dataset nm000338 holds only the motor imagery data; the SSVEP data are in the GigaDB release.",
+      "summary": "Four patches flicker at different rates at the top, bottom, left and right of the screen. The participant looks at the center, then at whichever patch is highlighted in a different color, for 4 s. In the online run the patch the computer reads from the EEG is outlined in red at the end of the trial.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure, SSVEP paradigm",
+            "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "The SSVEP paradigm is also a passive task; however, it was performed last because it is known to induce eye fatigue"
+          },
+          {
+            "source": "paper",
+            "where": "Data validation, Steady-state visually evoked potential",
+            "quote": "Given a single trial X, the frequency index that had the highest correlation between EEG data X and reference signals Yi was selected as the target frequency."
+          }
+        ],
+        "reasoning": "On each trial a stimulus appears (one of four patches is highlighted) and the player applies an instructed rule to it (look at the highlighted one); the answer depends only on the display and the rule. The response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also respond_to_rule. The authors call the task passive, meaning a low workload, but the player chooses where to look from the highlight, and the decoded target is scored against the highlighted one as the main measure, so experience_passively does not fit. hold_state is out because the highlight calls for a response. Nothing is imagined: the brain response is driven by the flicker the player looks at, so the imagine_action type proposed for the motor imagery entry does not fit."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            }
+          ],
+          "reasoning": "The text does not say whether all four patches flicker during a trial or only the highlighted one; conventional four-target SSVEP spellers flicker all four at once. Even then the other patches call for no different response, so nothing competes in the sense of the rule."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The highlight marks the target itself; there is no separate cue before it. A fixation at the center precedes it but says nothing about the target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The highlighted patch is in view; nothing is held in memory."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": "Every trial has a target to look at. The gaze shift is an overt response even though it is not recorded with an eye tracker; it is read through the EEG."
+        },
+        "rule_asks": {
+          "value": "localize",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "The designed paradigm followed the conventional types of SSVEP-based BCI systems that require four-direction movements [40]."
+            }
+          ],
+          "reasoning": "The player shows where the highlighted patch is by looking at it, as a prosaccade does in the catalog, where gaze to a location is coded as localize. The four positions stand for four directions of movement in the BCI."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The rule is the same on every trial."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Therefore, the corrected EEG data had 100 trials (4 classes × 25 trials) in the offline training phase and another 100 trials in the online test phase."
+            }
+          ],
+          "reasoning": "4 s of stimulation followed by 6 s without, 100 trials per run."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": "Each trial has a target; the four positions are equally frequent (25 each)."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned in the paper. In the online run the player works to select the intended target, but nothing is won or lost by it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "Each experimental task was conducted in two phases, a training phase and a test phase."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental procedure",
+            "quote": "In the training phase, EEG data were recorded in an offline condition and subsequently used to construct a classifier. During the test phase, real-time EEG data were acquired and decoded based on this classifier."
+          }
+        ],
+        "reasoning": "The paper's training phase is recorded offline and used to build the classifier (calibration); in its test phase the EEG is decoded as it is recorded and the result is shown to the player (closed_loop_use). For SSVEP the authors note that the decoder needs no calibration data, but the offline run is still played first."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The stimuli are four targets that flicker at set frequencies. Their form is shown only in Fig. 2C, which was not available in the extracted text; flickering_pattern does not depend on it."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "The subjects were seated comfortably in a chair with armrests at 60 (± 5) cm in front of a 21-inch LCD monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
+            }
+          ],
+          "reasoning": "The monitor is the display. There is no response device: in the online run the decoded EEG is the player's input."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": "4 s of stimulation and a 6 s interval on every trial; the pace does not depend on the player."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
+            }
+          ],
+          "reasoning": "Online run only. At the end of each trial the target the system selected is outlined in red for 1 s, which is what the system took the response to be; the player can see whether it matches the highlighted one."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Participants",
+              "quote": "Fifty-four healthy subjects (ages 24-35; 25 females) participated in the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "4",
+          "unit": "s (flicker on each trial)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "6",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": "The paper calls it an ISI; each 4 s stimulus is a trial of its own."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "targets (down, right, left, up)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "5.45 (down), 6.67 (right), 8.57 (left), 12 (up)",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "100 per run (25 per target), offline and online run in each of two sessions",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Therefore, the corrected EEG data had 100 trials (4 classes × 25 trials) in the offline training phase and another 100 trials in the online test phase."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s (red border on the decoded target, online run)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "20",
+          "unit": "min (each run, offline and online)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, rows SSVEP task in offline phase and SSVEP task in online phase (20 min each)",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "205 min; two sessions on different days",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3, row Total (205 min)",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Four patches flickering at 5.45, 6.67, 8.57 and 12 Hz at the bottom, right, left and top of a black screen, one highlighted in a different color as the target.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Four patches are shown at the bottom, right, left and top of a black screen, flickering at 5.45, 6.67, 8.57 and 12 Hz.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant looks at the center of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One patch is highlighted in a different color and the participant looks at it while it flickers for 4 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "6 s pass before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Online test run only: at the end of the trial the patch the computer decoded from the EEG is outlined in red for 1 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target: 5.45 Hz down, 6.67 Hz right, 8.57 Hz left, 12 Hz up (25 trials each)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run: offline training (no feedback), online test (decoded target outlined)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "In the training phase, EEG data were recorded in an offline condition and subsequently used to construct a classifier. During the test phase, real-time EEG data were acquired and decoded based on this classifier."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
+            }
+          ],
+          "reasoning": "The paper says feedback was given in the test phase; that the training run had none is inferred."
+        },
+        {
+          "text": "Session: first day, second day",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "in multiple sessions (two sessions on different days)"
+            },
+            {
+              "source": "paper",
+              "where": "Analysis",
+              "quote": "Please note that our database consists of two sessions that had the same experimental protocol and subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG power at the flicker frequencies and their harmonics over occipital cortex (10 channels; PSD at Oz)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data validation, Steady-state visually evoked potential",
+              "quote": "For the performance validation of SSVEP data, 10 electrodes in the occipital region were selected"
+            },
+            {
+              "source": "paper",
+              "where": "Visualization",
+              "quote": "the PSD was calculated in the frequency range of 1 to 25 Hz from SSVEP data at the Oz electrode"
+            },
+            {
+              "source": "paper",
+              "where": "Visualization",
+              "quote": "The grid plots display significantly high amplitudes at the target frequencies corresponding to their classes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target decoding accuracy by canonical correlation analysis, per session over both runs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data validation, Steady-state visually evoked potential",
+              "quote": "Given a single trial X, the frequency index that had the highest correlation between EEG data X and reference signals Yi was selected as the target frequency."
+            },
+            {
+              "source": "paper",
+              "where": "Data validation",
+              "quote": "Since the SSVEP paradigm does not require calibration data due to the characteristic of CCA analysis, the entire dataset was used for performance validation."
+            },
+            {
+              "source": "paper",
+              "where": "Performance validation",
+              "quote": "The decoding accuracies of the SSVEP data were 94.9% (± 0.10) and 95.4% (± 0.08) in the first and second session, respectively, based on the CCA analysis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Questionnaire II after each run: ratings (1-5) of comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition; times dozed off; ease of the task; attempts missed; expected accuracy (%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure",
+              "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment (see Table 2 for details)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The list of ratings is from Table 2, which is cited rather than quoted."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no steady-state evoked potential or frequency-tagging task. The nearest by procedure is the prosaccade control condition of the Anti-Saccade Task (look at a stimulus at a cued place), but there the eye movement is the measure, while here gaze is held for 4 s on a flickering patch and the measure is the brain's response at its frequency. hedtsk_fixate does not fit, as the gaze goes to a target chosen by the highlight."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "exogenous BCI paradigms [38] (i.e., ERP and SSVEP), where external visual stimuli evoke brain responses"
+            }
+          ],
+          "reasoning": "The measured response is the visual cortex following the flicker of the stimulus looked at."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The player selects one of four locations, the highlighted one, and keeps attention there for 4 s."
+        },
+        {
+          "process_id": "hed_saccade",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, SSVEP paradigm",
+              "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+            }
+          ],
+          "reasoning": "The player shifts gaze from the center to the highlighted patch."
+        }
+      ],
+      "participants": {
+        "n": 54,
+        "description": "Fifty-four healthy subjects, ages 24-35, 25 female; 38 had no earlier BCI experience."
+      },
+      "recording": [
+        "EEG (62 channels)",
+        "EMG (4 channels, both forearms)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Whether all four patches flicker on every trial or only the highlighted one is not stated in the text; Fig. 2C, not available in the extracted text, may show it. The form, size, color and eccentricity of the patches are not given, nor how long the highlight precedes or overlaps the flicker. The paper says CCA needs no calibration, so how the online decoder was set up is not stated; the reported accuracies use all data. Gaze was not tracked. The paper mentions no payment. The SSVEP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
+    }
+  ]
+}

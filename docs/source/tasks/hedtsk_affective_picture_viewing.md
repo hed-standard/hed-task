@@ -22,13 +22,13 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
 - **Game rules:** every rule takes the default of the game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
   - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Material:** Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.
@@ -79,6 +79,11 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - Pictures are chosen to evoke one discrete emotion at a time and shown in blocks of a single emotion instead of a mixed valence-by-arousal set.
 ```
+
+## Studies compared with this task
+
+- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: standard form; 3 differences (draft model)
+- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

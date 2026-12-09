@@ -24,7 +24,7 @@ parts. A variant states only what it changes.
   - *What fills the interval?* <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
   - *How many study-test rounds?* <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>

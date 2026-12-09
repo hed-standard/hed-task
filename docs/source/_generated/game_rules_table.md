@@ -6,12 +6,12 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `respond_opposite` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity`, `learned_from_feedback` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `shifts_unsignalled`, `switches_on_cue` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-stream">How do the stimuli arrive?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-rate">How often is there a target?</a> | `every_trial` | `rare_target` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate">How often does the target stimulus, the stimulus that calls for the main response, occur?</a> | `frequent` | `balanced`, `rare` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-cycles">How many study-test rounds?</a> | `one` | `learn_to_criterion`, `repeated_lists` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-inserted-judgment">Is a judgment about one's own memory added?</a> | `none` | `after_failed_recall`, `at_study` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list`, `sleep` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-and-test">Are study and test separate?</a> | `separate` | `merged` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-retention-interval">How long is it held?</a> | `minutes` | `seconds`, `surprise`, `hours_or_days` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context` |
@@ -29,5 +29,9 @@
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-players-acting">Who makes a move?</a> | `both` | `several` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation">Is what is sent changed on the way?</a> | `none` | `multiplied` |
+| Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `none`, `regulate` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment` |
+| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
+| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |
+| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `hazards_and_goals`, `reach_target` |

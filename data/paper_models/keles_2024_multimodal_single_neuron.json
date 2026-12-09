@@ -1,0 +1,1339 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., & Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.",
+    "doi": "10.1038/s41597-024-03029-1",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-024-03029-1",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000357",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000357"
+      },
+      {
+        "repository": "DANDI",
+        "id": "000623",
+        "url": "https://dandiarchive.org/dandiset/000623/0.240227.2023"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004798",
+        "url": "https://openneuro.org/datasets/ds004798"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF. It has no supplement; it points to Figshare for the answers to the movie questions and the annotations, and to GitHub for code.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset nm000357 (an iEEG-BIDS conversion of the macroelectrode recordings of DANDI 000623): task summary, contents, events and known limitations. The mirror holds no events sidecar for this dataset.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset nm000357: age, sex, diagnosis and the number of EMU and fMRI runs of the 16 participants with intracranial recordings.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "naci_questions",
+      "kind": "other",
+      "description": "The set of 14 multiple-choice questions about the movie, from Naci et al. (2014, PNAS 111, 14277-14282), seven of which were asked after each fMRI run. Not available here.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "fMRI session (before implantation)",
+      "description": "A visit to the MRI scanner, typically several weeks before the depth electrodes were implanted, for 15 of the 20 participants. In each of two runs the participant watched the 8-min movie and then answered seven multiple-choice questions about it; structural T1w and T2w scans were also acquired.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "The task consisted of two experimental sessions: one in the MRI scanner (typically several weeks before the implantation) and one in the EMU following depth electrode implantation"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "For the first run, we used the seven odd-numbered questions from the original set. The second run utilized the remaining seven even-numbered questions."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, MRI data acquisition",
+          "quote": "Two runs were acquired of the movie viewing BOLD acquisition for each participant."
+        }
+      ],
+      "reasoning": "Run 1 comes before run 2 (they use the odd and the even questions). Where the structural scans fall relative to the two runs is not stated, so the order of the parts as a whole is not stated.",
+      "parts": [
+        {
+          "what": "movie watching followed by seven multiple-choice questions, run 1 (odd-numbered questions)",
+          "task_label": "Movie watching followed by multiple-choice questions (fMRI runs)",
+          "catalog_task": "",
+          "note": "About 8.5 min of BOLD acquisition (500 volumes at TR 1016 ms) per run."
+        },
+        {
+          "what": "movie watching followed by seven multiple-choice questions, run 2 (even-numbered questions)",
+          "task_label": "Movie watching followed by multiple-choice questions (fMRI runs)",
+          "catalog_task": "",
+          "note": "Same movie as run 1."
+        },
+        {
+          "what": "structural scans (T1w MEMP-RAGE, T2w SPACE)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "What the participant did during these scans is not stated; four T1w and two T2w images per participant, with two exceptions."
+        }
+      ]
+    },
+    {
+      "label": "EMU session (after implantation)",
+      "description": "Recording in the epilepsy monitoring unit while the depth electrodes were in place, for 16 of the 20 participants. In each run the participant watched the same 8-min movie and then did a recognition memory test on 40 frames; 13 participants did two runs and 3 did one.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "In most sessions, participants completed two runs of the experiment"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task",
+          "quote": "While the retrieval frames varied between the two runs for each participant, consisting of different subsets, the movie segment shown remained identical."
+        },
+        {
+          "source": "paper",
+          "where": "Table 1",
+          "quote": "# of EMU runs 2 2 2 1 NA NA 2 2 2 NA 2 2 2 2 2 2 1 NA 1 2 Total SU runs: 29"
+        }
+      ],
+      "reasoning": "Each run is movie then test, in that order; the second run repeats the first with a different subset of test frames.",
+      "parts": [
+        {
+          "what": "movie watching followed by the recognition memory test, run 1",
+          "task_label": "Movie watching followed by a recognition memory test (EMU runs)",
+          "catalog_task": "",
+          "note": "8-min movie, a variable delay with an instruction screen, then 40 test frames."
+        },
+        {
+          "what": "movie watching followed by the recognition memory test, run 2",
+          "task_label": "Movie watching followed by a recognition memory test (EMU runs)",
+          "catalog_task": "",
+          "note": "13 of the 16 participants; same movie, a different set of 40 frames. The interval between the two runs is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Movie watching followed by a recognition memory test (EMU runs)",
+      "experiment": "The runs recorded in the epilepsy monitoring unit with depth electrodes (single neurons, LFP, iEEG) and eye tracking. The dataset nm000357 holds the iEEG of these runs under the task label movie.",
+      "summary": "The participant, told beforehand that a memory test will follow, watches an 8-min black-and-white excerpt of a Hitchcock television drama with sound. Then 40 still frames are shown one by one, half from the excerpt and half from scenes cut from it, and for each the participant gives a rating from 1 (new, sure) to 6 (seen in the movie, sure) by pressing buttons on a response box.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task",
+            "quote": "Each run consisted of two phases: movie watching (both in the EMU and MRI scanner), followed by a recognition memory test in the EMU (Fig. 1b) and an attention test in the scanner."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task",
+            "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+          }
+        ],
+        "reasoning": "The movie is the material taken in and the frames test what was kept, so the run as a whole is one study-then-test game. The paper treats the recognition test as a separate trial-by-trial task, but its items only make sense against the movie, which is its study phase."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "While the retrieval frames varied between the two runs for each participant, consisting of different subsets, the movie segment shown remained identical. This design was intentional to assess the test-retest reliability of the measured neural signals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The task consisted of two experimental sessions: one in the MRI scanner (typically several weeks before the implantation) and one in the EMU following depth electrode implantation"
+            }
+          ],
+          "reasoning": "Within a run the movie is studied once and tested once. The second run repeats the whole game to measure test-retest reliability, not to learn the movie better, so it is recorded as a second run in the session rather than as repeated_lists. The movie is, however, seen a second time before the second test, and 11 of the 16 participants had already watched it twice in the fMRI session weeks before; see notes."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The confidence level is part of the six-point old/new answer itself; no separate judgment about memory (feeling of knowing, judgment of learning) is asked."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "Note that there was a variable delay between the end of the movie and the start of the recognition trials"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Synchronization (electrophysiology)",
+              "quote": "instruction screen for the recognition memory task = 52, key press to pass the instruction screen or to record the recognition task confidence rating = 33"
+            }
+          ],
+          "reasoning": "Between the movie and the first test frame there is a delay of unstated length and an instruction screen; no other job is described."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Each run consisted of two phases: movie watching (both in the EMU and MRI scanner), followed by a recognition memory test in the EMU (Fig. 1b) and an attention test in the scanner."
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+            },
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "Note that there was a variable delay between the end of the movie and the start of the recognition trials"
+            }
+          ],
+          "reasoning": "The test follows an 8-min movie after a variable delay, so the frames are held for up to several minutes or more. The test is announced, so surprise does not apply."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Participants watched an 8-min long excerpt from the video"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "During this task, individual frames extracted from the movie were shown while patients performed a recognition confidence judgment"
+            }
+          ],
+          "reasoning": "What is studied is one continuous audio-visual episode; the test probes single pictures taken from it. items (single words or pictures) is the nearest value: it describes the test probes, not what was studied. See not_in_vocabulary."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+            }
+          ],
+          "reasoning": "The participant is told to watch and that a memory test follows; nothing is cued to be forgotten. The wording of the instruction is not given."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "While movie viewing was passive, participants subsequently performed a recognition memory task (Fig. 1b, right)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "test_form": {
+          "value": "old_new",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
+            }
+          ],
+          "reasoning": "An old/new judgment given with confidence on a single six-point scale; confidence is a manipulation and a measure the catalog task already lists."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or feedback is mentioned; the paper says only that participation was voluntary."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The movie and the test are the study and test of the game type, not extra phases. The paper calls them phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            }
+          ],
+          "reasoning": "The movie has sound; the test frames are visual only."
+        },
+        "stimulus_type": {
+          "value": [
+            "video",
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Movie stimulus",
+              "quote": "a black-and-white drama directed by Alfred Hitchcock and originally aired in the series"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The same set of 80 frame images (consisting of 40 novel and 40 familiar frames) was used in the recognition memory experiment across all participants."
+            }
+          ],
+          "reasoning": "The movie is an 8-min excerpt; the test items are still frames of the episode."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Face areas, emotions, and head pose were provided for each video frame with a face."
+            }
+          ],
+          "reasoning": "The drama shows characters and their faces, annotated by identity and emotion; the participant's job is not about the people."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "They provided their answers by pressing buttons on an external response box (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Eye tracking data quality",
+              "quote": "either missing data points from the eye tracker or gaze out of the stimulus presentation monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking in EMU",
+              "quote": "The EyeLink 1000 (SR Research Inc.) eye tracker was used to record monocular gaze position at a sampling rate of 500 Hz"
+            }
+          ],
+          "reasoning": "How the movie sound was played in the EMU is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "This task was intentionally designed as a classic trial-by-trial design to allow direct comparison of neural responses to continuous versus trial-by-trial protocols."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The sequence of these images was randomized for each run"
+            }
+          ],
+          "reasoning": "The movie runs without trials; the test is a run of trials with novel and familiar frames in random order. How long each frame stays up and whether the next trial waits for the response is not stated; the trigger list has an inter-trial interval that starts at the key press."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "All electrophysiological recordings took place while patients were in the epilepsy monitoring unit (EMU)"
+            }
+          ],
+          "reasoning": "The runs were done in a hospital epilepsy monitoring unit, by in-patients with implanted electrodes."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Age 21 25 42 53 29 41 32 32 24 25 17 60 59 43 48 46 32 34 67 25 Mean (SD): 37.75 (13.86)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "We invited 20 patients with intractable epilepsy to participate in two visits"
+            }
+          ],
+          "reasoning": "The 16 EMU participants are epilepsy patients aged 17 to 67."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "8",
+          "unit": "min (movie)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Participants watched an 8-min long excerpt from the video"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 per run (20 familiar, 20 novel), from a fixed pool of 80",
+          "unit": "test frames",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The sequence of these images was randomized for each run, ensuring that the set of 40 frames (20 novel and 20 familiar) displayed differed between two runs for each participant, thereby maintaining the novelty of the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "0.5",
+          "unit": "proportion of test frames from the movie",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "the set of 40 frames (20 novel and 20 familiar)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "6",
+          "unit": "confidence ratings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "retention_interval",
+          "value": "not given; the test follows the 8-min movie after a variable delay",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "Note that there was a variable delay between the end of the movie and the start of the recognition trials"
+            }
+          ],
+          "reasoning": "No length is given for the delay."
+        }
+      ],
+      "material": "An 8-min edited excerpt, with sound, of the black-and-white Hitchcock television episode 'Bang! You're Dead' (1961), cut down from 30 min; at test, still frames from the excerpt (familiar) and from the parts of the full episode removed in the edit (novel).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the movie the participant is told that a memory test will follow.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant watches the 8-min movie with sound.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a delay of variable length, an instruction screen for the test appears; the participant presses a key to go on.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "Note that there was a variable delay between the end of the movie and the start of the recognition trials"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Synchronization (electrophysiology)",
+              "quote": "instruction screen for the recognition memory task = 52, key press to pass the instruction screen or to record the recognition task confidence rating = 33"
+            }
+          ],
+          "reasoning": "The paper states the variable delay and, separately, lists an instruction-screen trigger and a key press to pass it; that the screen comes after the delay is read from the trigger list, not stated."
+        },
+        {
+          "text": "Forty still frames appear one at a time in random order, 20 from the movie and 20 from scenes cut from it; for each the participant gives a rating from 1 (new, sure) to 6 (seen in the movie, sure) by pressing buttons on a response box.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the recognition task phase, participants were presented with 20 novel, unseen movie frames (drawn from sections of the original, full version of the Hitchcock movie that were removed for the edited version; see Stimuli section below) and 20 familiar, viewed frames (taken from the edited version of the movie actually presented)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "They provided their answers by pressing buttons on an external response box (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An inter-trial interval follows each key press before the next frame.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, Synchronization (electrophysiology)",
+              "quote": "start probe for a recognition memory trial (image presentation onset) = 7, start of inter-trial interval (ITI) between the key press and the next recognition trial = 9."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Test frame: familiar (from the movie shown), novel (from scenes cut from it)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The same set of 80 frame images (consisting of 40 novel and 40 familiar frames) was used in the recognition memory experiment across all participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run: first, second (same movie, a different subset of test frames)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "While the retrieval frames varied between the two runs for each participant, consisting of different subsets, the movie segment shown remained identical."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Scene cut in the movie: continuity cut (80), scene change (13)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Movie annotations",
+              "quote": "Scene cuts were also categorized into two types based on manual annotations: continuity cuts and scene changes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Movie annotations",
+              "quote": "The movie contained 80 continuity cuts and 13 scene changes."
+            }
+          ],
+          "reasoning": "A property of the movie annotated after the fact and compared in the analysis, not a variable the experimenters set."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Confidence rating (1-6) for each frame, pooled into novel (1-3) and familiar (4-6); recognition accuracy as the area under the ROC curve",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, New-old task performance",
+              "quote": "Participants had excellent memory: their average accuracy across all confidence levels was 0.79 ± 0.19 AUC (Fig. 3b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of high- against low-confidence answers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, New-old task performance",
+              "quote": "Furthermore, participants provided accurate confidence judgments, with accuracy significantly higher for high compared to low confidence judgments (Fig. 3c)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Firing rate of single neurons, and high-frequency broadband (70-170 Hz) power of microwire LFP and macroelectrode iEEG, 0.2-1.7 s after frame onset: novel against familiar on correct trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Neuronal responses (recognition memory phase)",
+              "quote": "if their response (average firing rate or HFB power, respectively) in a 1.5 s window starting 200 ms after stimulus onset differed significantly between novel and familiar trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Firing rate and high-frequency broadband power in the 1 s after a scene cut during the movie: scene changes against continuity cuts",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Neuronal responses (movie watching phase)",
+              "quote": "if their response (average firing rate or HFB power, respectively) in a 1.0 s window starting from a scene cut onset differed significantly between scene changes and continuity cuts"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Gaze during the movie: similarity of each participant's gaze heatmap to the group's, and the share of missing gaze data",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Eye tracking data quality",
+              "quote": "We found that the individual participant’s gaze patterns were highly correlated with the reference visual salience"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_old_new_recognition_memory",
+        "hedvar_id": "",
+        "note": "The old/new test with a six-point confidence scale is the standard form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material."
+      },
+      "processes": [
+        {
+          "process_id": "hed_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "While movie viewing was passive, participants subsequently performed a recognition memory task (Fig. 1b, right)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_familiarity",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Neuronal responses (recognition memory phase)",
+              "quote": "To validate the neural data, we examined the neural correlates of novelty/familiarity during the recognition memory task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_declarative_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, New-old task performance",
+              "quote": "Together, this behavioral data indicates that participants attentively watched the movies and that they formed declarative memories59 for the content of the movies."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "The background ties scene changes to the start of a new episodic memory."
+        },
+        {
+          "process_id": "hed_recollection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "The paper notes that it does not analyse signals at encoding."
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "also providing a metric of how well they attended to the movie in the first place"
+            }
+          ],
+          "reasoning": "The test is said to measure how well the movie was attended to over its 8 minutes."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "An audio-visual movie."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "An audio-visual movie."
+        }
+      ],
+      "participants": {
+        "n": 16,
+        "description": "Patients with intractable epilepsy monitored with hybrid depth electrodes at Cedars-Sinai Medical Center: 11 who also did the fMRI session and 5 who did only this one; aged 17-67 (Table 1), 10 female and 6 male (dataset participants.tsv, which matches Table 1). 13 did two runs and 3 did one (29 runs). All had normal or corrected-to-normal vision."
+      },
+      "recording": [
+        "Single neurons and LFP from the microwires of hybrid Behnke-Fried depth electrodes (Neuralynx ATLAS, 32 kHz, 0.1-9000 Hz); 1450 neurons in amygdala, hippocampus, ACC, pre-SMA and vmPFC",
+        "iEEG from the macroelectrode contacts of the same depth electrodes (2 kHz, released at 1000 Hz)",
+        "Eye tracking (EyeLink 1000, monocular, 500 Hz; gaze, fixations, saccades, blinks, pupil size)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule studied_material",
+          "proposed": "continuous_episode",
+          "description": "One continuous audio-visual episode, such as a film or a story, is studied as a whole, and the test probes parts of it (here still frames). items describes the probes, not the studied material.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "During this task, individual frames extracted from the movie were shown while patients performed a recognition confidence judgment"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "What is studied is one continuous audio-visual episode, an 8-minute movie, while the test probes single frames taken from it and from scenes cut from it. The model can only say the studied material as items, the nearest value, which describes the test probes (proposed value of the rule studied_material: continuous_episode). The paper treats the test as a separate task; here the movie is its study phase.",
+      "notes": "Not stated in the paper: the wording of the instructions, how long each test frame stayed on screen, whether a frame stayed up until the response, the length of the inter-trial interval and of the delay between movie and test, how the movie sound was played, practice, and the interval between the two runs. In the second run the participant sees the movie a second time and is tested on new frames; the authors note that familiarity from the first viewing may affect the second run, and found no difference in accuracy between runs. 11 of the 16 participants had also done the fMRI session, typically several weeks before implantation, where they watched the same edited movie in two runs and answered 14 multiple-choice questions about it; for them the first EMU run is the third viewing, for the other 5 it is the first. The novel test frames come from scenes cut from the edit, so they were not seen in the scanner either. The neural analysis of the test excluded runs that failed behavioral criteria (the paper words the first as 'behavioral AUC > 0.6 on all trials', which reads as the opposite of what is meant, and the second as fewer than 10 correct trials per condition): P44CS run 1, P51CS run 2, P56CS run 2, P57CS runs 1 and 2. Dataset differences: the dataset README (README.md line 94) says recording CS53/P53CSR2 has 34 recognition trials instead of 40, as in the source trials table; the paper says every run had 40 test frames. participants.tsv agrees with Table 1 of the paper on age, sex, diagnosis and run counts for all 16 participants."
+    },
+    {
+      "task_label": "Movie watching followed by multiple-choice questions (fMRI runs)",
+      "experiment": "The runs recorded in the MRI scanner before implantation. The BOLD data are on OpenNeuro (ds004798), not in nm000357.",
+      "summary": "The participant lies in the scanner and watches the same 8-min Hitchcock excerpt with sound, projected on a screen seen in a mirror. At the end of the run seven multiple-choice questions about events in the movie appear, each with four answers to choose from.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task",
+            "quote": "The fMRI part of the experiment only contained the movie watching phase (no recognition memory test)."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "While movie viewing was passive"
+          }
+        ],
+        "reasoning": "Nothing is asked while the movie runs and the measure is the brain's response to it; the questions afterwards are a report, which the game type allows."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            }
+          ],
+          "reasoning": ""
+        },
+        "report_after": {
+          "value": "comprehension_question",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Instead, at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "Questions about what happened in the movie, which was seen and heard. The score is reported (mean 5.97 of 7 correct) but not used to exclude anyone or analysed with the BOLD signal."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or feedback is mentioned; the paper says only that participation was voluntary."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A movie and the questions after it; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "video",
+            "text"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Movie stimulus",
+              "quote": "a black-and-white drama directed by Alfred Hitchcock and originally aired in the series"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options"
+            }
+          ],
+          "reasoning": "The questions and their four answers are text; the paper does not say how they were shown, but they were implemented in Psychophysics Toolbox with the movie."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Imaging data quality",
+              "quote": "This suggests that the movie content effectively engaged participants in processing social aspects of the narrative."
+            }
+          ],
+          "reasoning": "The drama shows people interacting; the participant's job is not about them."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The movie was presented during MRI scanning using a back-projection system viewed through a head coil-mounted mirror."
+            }
+          ],
+          "reasoning": "A back-projection screen seen in a mirror, which computer_screen covers. The device used to answer the questions and the sound system are not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The movie plays through with no trials; the seven questions follow it."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Age 21 25 42 53 29 41 32 32 24 25 17 60 59 43 48 46 32 34 67 25 Mean (SD): 37.75 (13.86)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "We invited 20 patients with intractable epilepsy to participate in two visits"
+            }
+          ],
+          "reasoning": "The 15 participants with fMRI runs in Table 1 are epilepsy patients aged 17 to 67."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "8 (BOLD run 8 min 28 s)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Participants watched an 8-min long excerpt from the video"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MRI data acquisition",
+              "quote": "500 acquired volumes, total imaging time 8 min 28 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "7 per run (odd-numbered in run 1, even-numbered in run 2, of a set of 14)",
+          "unit": "questions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "For the first run, we used the seven odd-numbered questions from the original set. The second run utilized the remaining seven even-numbered questions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "answer options per question",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "by selecting one of four answer options"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The same 8-min edited excerpt of 'Bang! You're Dead' with sound, projected at 16.5 x 12.6 degrees of visual angle; then seven of the 14 multiple-choice questions of Naci et al. (2014) about events in the movie.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the movie the participant is told that a test will follow.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The scanner's trigger starts the movie; the participant watches it with sound on a projection screen seen through a mirror on the head coil.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, Synchronization (fMRI)",
+              "quote": "The movie presentation was synchronized to the MRI acquisition using a TTL trigger generated by the pulse sequence for the first slice of the first acquired volume."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The video projection was 29 cm × 22 cm at a viewing distance of 100 cm resulting in an observed angular size of 16.5° × 12.6°."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of the run the participant answers seven multiple-choice questions about events in the movie, choosing one of four answers to each.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Instead, at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Run: first (odd-numbered questions), second (even-numbered questions); same movie",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "For the first run, we used the seven odd-numbered questions from the original set. The second run utilized the remaining seven even-numbered questions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of questions answered correctly",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants answered on average 5.97 ± 0.98 (mean ± s.d., across participants and runs) questions correctly."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD time course; inter-subject correlation across the cortex",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Imaging data quality",
+              "quote": "Finally, we used the Inter-subject Correlation (ISC) metric51 to assess the consistency of brain responses to the movie stimulus across participants (see Fig. 5)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no movie-watching task. The questions could also be read as a forced-choice memory test of the movie (study_then_test), but the paper calls them an attention test and analyses only the BOLD response to the movie."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "An audio-visual movie; the ISC is high in visual areas."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "An audio-visual movie; the ISC is high in auditory areas."
+        },
+        {
+          "process_id": "hed_social_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Imaging data quality",
+              "quote": "This suggests that the movie content effectively engaged participants in processing social aspects of the narrative."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The questions ask about events in the movie."
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The drama has dialogue and the questions are read; inferred, not said by the authors."
+        }
+      ],
+      "participants": {
+        "n": 15,
+        "description": "Patients with intractable epilepsy scanned before implantation: 11 who later also did the EMU session and 4 who did not go on to invasive monitoring; two runs each (30 runs, Table 1). The abstract says fMRI was recorded in 11 participants, which is only those with both sessions."
+      },
+      "recording": [
+        "fMRI BOLD, 3 T Siemens TIM Trio, 32-channel head coil, multiband EPI, TR 1016 ms, 2.5 mm isotropic (TR 700 ms after an upgrade to Prisma Fit, for three participants)",
+        "Structural T1w and T2w MRI"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: how the questions were shown and answered (device, time allowed), how the sound was delivered in the scanner, the wording of the instructions, and the questions themselves (they are in Naci et al. 2014, not read). Eye tracking was not reliable in the scanner and is not released. The abstract's '11 of these participants' for fMRI disagrees with Table 1 and the Methods, which give 15 participants with fMRI runs (11 with both sessions and 4 with fMRI only). Dataset differences: none; nm000357 holds only the EMU iEEG, and its participants.tsv lists n_fmri_runs for its 16 participants in agreement with Table 1."
+    }
+  ]
+}

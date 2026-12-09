@@ -61,7 +61,7 @@ Judgment that information currently not retrievable would be recognized if prese
 
 Conscious perception of internal bodily signals such as heartbeat, respiration, and visceral state; indexed by heartbeat-detection accuracy, heartbeat-evoked potentials, and interoceptive sensibility measures.
 
-**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md)
+**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Meditation Task](../tasks/hedtsk_meditation.md)
 
 **Fundamental references**
 
@@ -107,7 +107,7 @@ Reduction in visibility or detectability of a target stimulus by a temporally or
 
 Regulation of cognition based on metacognitive monitoring - study-time allocation, strategy selection, answer withholding, and restart decisions - linking second-order evaluation to first-order behavior.
 
-**Tasks that engage this process:** [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Meditation Task](../tasks/hedtsk_meditation.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
@@ -220,7 +220,7 @@ The experience of being the cause of one's own actions and their sensory consequ
 
 Thought that arises spontaneously rather than being directed by a task, whether during an ongoing task or when no task is set, as at rest.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Meditation Task](../tasks/hedtsk_meditation.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md)
 
 **Fundamental references**
 

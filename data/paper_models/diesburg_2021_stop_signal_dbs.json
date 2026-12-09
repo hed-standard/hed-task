@@ -1,0 +1,1321 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
+    "doi": "10.7554/eLife.70270",
+    "pmid": "34874267",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8691838/",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000465",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000465"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-02",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-03"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000465 (read whole).",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    },
+    {
+      "id": "dataset_event_sidecars",
+      "kind": "dataset_file",
+      "description": "task-stopsignal_events.json and task-localizer_events.json of NEMAR dataset nm000465 (read whole; they describe only TDT epoc stores, not task events).",
+      "read": "full_text",
+      "read_on": "2026-12-02"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "day of DBS surgery",
+      "description": "Consent was taken earlier, at a clinic visit. On the day of surgery the patient practiced the stop-signal task before surgery began. In the operating room, awake and off sedatives, the patient did a short go-only localizer after the cortical strip electrodes were placed; after the DBS leads were implanted, the patient did the main stop-signal task in four blocks, resting between blocks.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Data collection procedure",
+          "quote": "surgery began, participants practiced the behavioral task."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Data collection procedure",
+          "quote": "During surgery, two recording sessions took place."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Data collection procedure",
+          "quote": "a short recording session (a functional localizer) was used to confirm correct placement of the strip electrodes."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Data collection procedure",
+          "quote": "Following successful target localization and lead placements, a second recording session took place, which contained the main experiment"
+        }
+      ],
+      "reasoning": "",
+      "parts": [
+        {
+          "what": "practice of the stop-signal task before surgery (one block of 30 trials, 10 of them stop trials)",
+          "task_label": "",
+          "catalog_task": "hedtsk_stop_signal",
+          "note": "Not recorded. The same game as the main task, shorter."
+        },
+        {
+          "what": "placement of the subgaleal strip electrodes over sensorimotor cortex",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Surgical step, no task."
+        },
+        {
+          "what": "go-only localizer, 40 trials",
+          "task_label": "Go-only localizer (dataset label localizer)",
+          "catalog_task": "",
+          "note": "Analyzed in the operating room to check the strip placement; the strips were moved if needed."
+        },
+        {
+          "what": "implantation of the DBS leads (STN or thalamus)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Surgical step, no task."
+        },
+        {
+          "what": "main stop-signal task, four blocks of 48 trials",
+          "task_label": "Stop-signal task (dataset label stopsignal)",
+          "catalog_task": "",
+          "note": "Rest as needed and feedback if necessary between blocks."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Stop-signal task (dataset label stopsignal)",
+      "experiment": "The main experiment, run during awake DBS surgery after the leads were implanted; practiced in one 30-trial block before surgery.",
+      "summary": "The patient holds a button in each hand and wears earphones. Every 4 s a short low tone sounds in the left or the right ear, and the patient presses the button on that side as fast as possible. On one trial in three a higher tone sounds in both ears shortly after, and the patient tries to stop the press.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Behavioral paradigm",
+            "quote": "participants were instructed to respond with the button that indicated the side to which the tone was presented."
+          }
+        ],
+        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule. The stop signal on a third of the trials is said by the rule response_demand."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Only the tone's side is relevant; no distractor or irrelevant feature is described."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            }
+          ],
+          "reasoning": "The go tone comes every 4 s; nothing announces it or the chance of a stop signal."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on the present tone only."
+        },
+        "response_demand": {
+          "value": "cancel_on_signal",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal) presented in both ears"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "cuing patients to try to stop their response."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "localize",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "(If the tone was presented in the left ear, the participants pressed the left button, and vice versa.)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "participants were instructed to respond with the button that indicated the side to which the tone was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One mapping of side to button is described for the whole task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal) presented in both ears"
+            }
+          ],
+          "reasoning": "A go tone on every trial; the stop signal is added on one third of them."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "To prevent proactive strategies, participants were instructed that it was equally important to (1) respond as fast as possible"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "try to cancel movements successfully when the stop-signal occurred."
+            },
+            {
+              "source": "paper",
+              "where": "Acknowledgements",
+              "quote": "the patient participants for volunteering their time."
+            }
+          ],
+          "reasoning": "Neither instruction is put first, so this is not instructed_emphasis. No reward or payment is mentioned in the paper."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No learning or test phase; the pre-surgery practice is a shorter run of the same game and is listed under sessions."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Task stimuli were played through in-ear headphones"
+            }
+          ],
+          "reasoning": "No visual stimulus is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "a second, 1500 Hz tone"
+            }
+          ],
+          "reasoning": "The go tone is a 500 Hz sine tone; the stop signal is a second, higher tone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Task stimuli were played through in-ear headphones"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants responded using two USB response buttons held in the hands"
+            }
+          ],
+          "reasoning": "Two buttons held in the hands, which keys_or_buttons covers."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "was adjusted throughout the task to ideally converge on a stopping accuracy of 50%."
+            }
+          ],
+          "reasoning": "Fixed timing (a tone every 4 s) together with a stop-signal delay that adapts to performance."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."
+            }
+          ],
+          "reasoning": "What the feedback was, and how often it was given, is not stated."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "Data collection for this study took place during awake bilateral DBS lead implantation surgery."
+            }
+          ],
+          "reasoning": "The task was done in the operating room during awake surgery to implant stimulation leads."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "older_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "21 participants (nine female, mean age: 67 years, age range: 52–78)"
+            }
+          ],
+          "reasoning": "The ages (adults, older_adults) are stated; patients is inferred: the participants were patients, but the paper does not say the task was adapted for them."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "250 at the start, then adjusted in 50 ms steps per hand (minus 50 after a failed stop, plus 50 after a successful stop)",
+          "unit": "ms (stop-signal delay)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Initial SSD was set to 250ms and adjusted in 50ms increments for each hand"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "subtracting 50ms following failed stops and adding 50ms following successful stops."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "1/3",
+          "unit": "proportion of stop trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "2",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants had 2 s to respond to the tone"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2",
+          "unit": "s (after the 2 s response window; a go tone every 4 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms (go tone)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "a 100ms long, 500 Hz sine wave tone"
+            }
+          ],
+          "reasoning": "The paper does not give the stop tone's duration."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "buttons (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "two USB response buttons held in the hands"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Half of the go signals were presented in each ear (in random order)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "4 blocks of 48 (16 stop each); practice 1 block of 30 (10 stop)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "The main task and recording block following macroelectrode lead placement included four blocks of 48 trials (16 stop)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "The pre-surgical practice with the experiment consisted of one block of 30 trials (10 stop)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two sine tones through in-ear headphones: a 500 Hz go tone in the left or the right ear and a 1500 Hz stop tone in both ears.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Every 4 s a 100 ms, 500 Hz tone sounds in the left or the right ear, in random order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Half of the go signals were presented in each ear (in random order)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient presses the button in the hand on the same side, as fast as possible, within 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "participants were instructed to respond with the button that indicated the side to which the tone was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "participants were instructed that it was equally important to (1) respond as fast as possible"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On one trial in three a 1500 Hz tone sounds in both ears after a delay, and the patient tries to stop the press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal) presented in both ears"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The delay starts at 250 ms and, separately for each hand, shortens by 50 ms after a failed stop and lengthens by 50 ms after a successful stop.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Initial SSD was set to 250ms and adjusted in 50ms increments for each hand – subtracting 50ms following failed stops and adding 50ms following successful stops."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 2 s interval follows the response window; between blocks the patient rests and is given feedback if needed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: go, stop (one third)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal) presented in both ears"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go tone side: left ear, right ear",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Half of the go signals were presented in each ear (in random order)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stop-signal delay: adjusted by staircase, per hand",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "Initial SSD was set to 250ms and adjusted in 50ms increments for each hand – subtracting 50ms following failed stops and adding 50ms following successful stops."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording site (between patients): STN (Parkinson's disease), thalamus (essential tremor)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Stop-signal reaction time (integration method with go omission replacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis, Behavioral analysis",
+              "quote": "SSRT was calculated using the integration method with go omission replacement"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go accuracy (wrong button or no response within 2 s counted as an error)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis, Behavioral analysis",
+              "quote": "Go trials were considered incorrect if participants pressed the wrong button or missed responding before the 2 s deadline."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stop accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis, Behavioral analysis",
+              "quote": "Mean accuracies for stop and go trials were extracted for each subject."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go RT and failed-stop RT",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis, Behavioral analysis",
+              "quote": "Mean RTs for failed stop and successful go trials were extracted for each subject"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Beta bursts in STN or thalamic LFP and in sensorimotor cortex strip recordings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Local field potential recordings",
+              "quote": "Local field potentials (LFPs) were recorded from the thalamus or STN using the four macroelectrode contacts on each DBS lead"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, beta burst quantification",
+              "quote": "β burst detection was performed using the same procedure as in Wessel, 2020 and Shin et al., 2017."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_stop_signal",
+        "hedvar_id": "",
+        "note": "The standard stop-signal procedure with a staircase SSD, run entirely by ear: the go stimulus is a tone whose side (ear) chooses the hand. No listed variant records an auditory, lateralized go stimulus; the listed ones are fixed SSD, stop-change, proactive manipulation, reaching or saccade, and context-dependent. Patients in the operating room are a population and setting, not a different procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "movement cancellation in humans"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Inhibitory commands across these networks are purportedly sent via transient, burst-like signals in the β frequency"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reactive_control",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral paradigm",
+              "quote": "To prevent proactive strategies"
+            }
+          ],
+          "reasoning": "The instruction was given to prevent proactive strategies, so stopping has to be reactive."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The go tone's side selects one of two hands."
+        }
+      ],
+      "participants": {
+        "n": 21,
+        "description": "Twenty-three adults undergoing awake bilateral DBS lead implantation at the University of Iowa Hospitals and Clinics; two excluded because they performed below chance (50%) on go trials or did not perform the main task correctly, leaving 21 (nine female, mean age 67, range 52 to 78): 9 STN patients with idiopathic Parkinson's disease, 11 thalamic patients with essential tremor, and one with both thalamic and STN leads. Dopaminergic medication was withheld for over 8 hr; sedation (dexmedetomidine) was stopped and patients were awake at least 30 min before recording. A block was excluded if go accuracy in it was below 60% or no stop trial was stopped; six of the 21 had one block of four excluded."
+      },
+      "recording": [
+        "LFP from the four contacts of each DBS lead (STN or thalamus)",
+        "Subgaleal strip electrodes over sensorimotor cortex (4 to 8 contacts)",
+        "Tucker-Davis Technologies system"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in what was read: any reward or payment; what the between-block feedback was and how often it was given ('if necessary'); the stop tone's duration and loudness; whether trial order beyond the random go side was constrained. The population facet records patients, but the paper does not say the task was adapted for them beyond being short. Diagnosis and medication state have no place in the facets and are kept in participants. The dataset events files carry only TDT epoc stores; trial-level behavior is in the Dryad sourcedata, which was not read."
+    },
+    {
+      "task_label": "Go-only localizer (dataset label localizer)",
+      "experiment": "Run during surgery after the cortical strips were placed and before the DBS leads were implanted, to confirm the strip placement.",
+      "summary": "The same tones as the main task without any stop signals: a short tone sounds in the left or the right ear and the patient presses the button on that side as fast as possible.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Data collection procedure",
+            "quote": "it was purely a two-alternative forced-choice reaction time task."
+          }
+        ],
+        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Only the tone's side is relevant."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The main task has no cue, and the localizer is identical to it apart from the stop signals."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on the present tone only."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "Participants performed a short, 40-trial version of the SST that did not include any stop-signals"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "localize",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The localizer is identical to the main task, whose rule is to press on the side of the ear the tone was played in."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task, whose rule is instructed."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task: a tone every 4 s, 2 s to respond."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "it was a speeded two-choice response task"
+            }
+          ],
+          "reasoning": "Every trial calls for a press."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals (in other words, it was a speeded two-choice response task)"
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the main task, whose drive is instructions_only; the localizer is identical to it apart from the stop signals."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single short block."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task, played through in-ear headphones."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task: a 500 Hz go tone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "keys_or_buttons"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task: in-ear headphones and two buttons held in the hands."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Identical to the main task: a tone every 4 s. With no stop signals there is no staircase."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned for the localizer."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "During surgery, two recording sessions took place."
+            }
+          ],
+          "reasoning": "Done in the operating room during the same surgery as the stop-signal task."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "older_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "21 participants (nine female, mean age: 67 years, age range: 52–78)"
+            }
+          ],
+          "reasoning": "Patients with Parkinson's disease or essential tremor, as in the main task. The ages are stated; patients is inferred, since the paper does not say the task was adapted for them."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "Participants performed a short, 40-trial version of the SST that did not include any stop-signals"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "buttons (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "a two-alternative forced-choice reaction time task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "2",
+          "unit": "s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The deadline is not stated for the localizer itself; it is taken from the main task, to which the localizer is identical."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms (go tone)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The tone duration is not stated for the localizer itself; it is taken from the main task, to which the localizer is identical."
+        }
+      ],
+      "material": "A 500 Hz sine tone through in-ear headphones, in the left or the right ear.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A short 500 Hz tone sounds in the left or the right ear.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The tone is not described for the localizer itself; it is the main task's go tone."
+        },
+        {
+          "text": "The patient presses the button in the hand on the same side, as fast as possible.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "it was purely a two-alternative forced-choice reaction time task."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "it was a speeded two-choice response task"
+            }
+          ],
+          "reasoning": "The side-to-button rule is that of the main task, to which the localizer is identical."
+        },
+        {
+          "text": "There are no stop signals; 40 trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data collection procedure",
+              "quote": "Participants performed a short, 40-trial version of the SST that did not include any stop-signals"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Go tone side: left ear, right ear",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"
+            }
+          ],
+          "reasoning": "The side of the tone is varied in the main task, to which the localizer is identical."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Sensorimotor cortex strip ERSP time-locked to the go tone (-100 to 1500 ms), checked by eye for beta suppression to confirm the strip placement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "event-related spectral perturbation (ERSP) was quantified from –100 preceding to 1500 ms following the go-signals in a go-only localizer task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Analyzing local field potentials",
+              "quote": "One of the researchers in the OR (DAD) visually checked these ERSP plots for a visible, circumscribed decrease in average β band amplitude"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Event-related spectral perturbation of the strip recordings (Results)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Averaged event-related spectral perturbation (ERSP) analysis",
+              "quote": "To confirm accurate electrode placement over hand-related areas of SMC, event-related spectral perturbation (ERSP) was quantified"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "An auditory two-choice reaction time task (press on the side of the tone). The catalog has no plain choice reaction time task. Not hedtsk_stop_signal: its inclusion test requires stop signals, and the paper calls this 'purely a two-alternative forced-choice reaction time task' (so data/mappings/nemar_task_to_hed.tsv:1823, an automatic title match to the Stop-Signal Task marked for review, is wrong). Not hedtsk_simon: the side is the relevant feature, not an irrelevant one. Not hedtsk_serial_reaction_time: no hidden sequence is described. Not hedtsk_psychomotor_vigilance: two choices, not a single detection response."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Two-choice: the tone's side selects the hand."
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "A speeded button press on every trial."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The side of a tone must be heard."
+        }
+      ],
+      "participants": {
+        "n": 21,
+        "description": "The same patients as the main task. n is inferred: the paper reports the localizer outcome for the 21 analyzed participants (Methods, Analyzing local field potentials: 'Repositioning of one strip electrode was required in two of the 21 participants and repositioning of both was required in one participant.'), but does not say whether the two excluded participants did the localizer. From the dataset, not the paper: nm000465 has localizer recordings for some of the 23 subjects."
+      },
+      "recording": [
+        "Subgaleal strip electrodes over sensorimotor cortex (DBS leads not yet implanted)",
+        "Tucker-Davis Technologies system"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Most of this entry is inferred from 'identical to the main stop-signal task but did not contain stop signals'; the localizer's own instructions, timing, deadline and feedback are not described. Its purpose is technical (checking electrode placement), which no field records. The catalog has no choice reaction time task to match; a catalog entry for a two-choice reaction time task would make this a standard form."
+    }
+  ]
+}

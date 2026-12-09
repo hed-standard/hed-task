@@ -3,14 +3,15 @@
     {
       "candidate_id": "cand_facet__stimulus_type__arithmetic_problems",
       "kind": "facet_value",
-      "definition": "Arithmetic problems or equations to solve or verify; coded as digits and symbols.",
-      "status": "candidate",
+      "definition": "Arithmetic problems or equations to solve or verify.",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
+      "discussion": "Promoted on 2026-12-07 under the name `math_expressions`, a stimulus type that also covers algebra; `digits` was renamed `numbers` the same day. Before that: used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
       "seen_in": [
-        "Operation Span Task"
+        "Operation Span Task",
+        "Mental Arithmetic Task"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_facet__stimulus_type__bodily_signal",
@@ -64,14 +65,14 @@
       "candidate_id": "cand_facet__task_io_device__tactile_stimulator",
       "kind": "facet_value",
       "definition": "A device that delivers touch or vibration.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "duplicates a facet or setting",
-      "discussion": "Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c). The stimulus facets name the touch.",
+      "discussion": "Promoted on 2026-12-07 under the name `stimulator`, a device value for any equipment that applies stimulation directly to the body or the brain; the stimulus type still says what is applied. Before that: used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c). The stimulus facets name the touch.",
       "seen_in": [
         "Posner Spatial Cueing Task :: Cross-Modal Cueing",
         "Contextual Cueing Task :: Cross-Modal Contextual Cueing"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_facet__trial_structure__response_terminated_trials",
@@ -122,22 +123,22 @@
       "promote_when": "Kay or the NEMAR review settles which measure is primary."
     },
     {
-      "candidate_id": "cand_drive__competition",
+      "candidate_id": "cand_what__competition",
       "kind": "motivator_value",
       "definition": "The player competes against others: a leaderboard, a score against other players.",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Unused in the catalog on 2026-11-12 (4a).",
+      "discussion": "Unused in the catalog on 2026-11-12 (4a). Moved on 2026-12-07 from the first motivator question, then called drive, to what: with the reward values of that question merged into outcome, this names what the player plays for.",
       "seen_in": [],
       "promote_when": "A task or dataset uses it."
     },
     {
-      "candidate_id": "cand_drive__information",
+      "candidate_id": "cand_what__information",
       "kind": "motivator_value",
       "definition": "Choices pay off in what the player learns rather than in reward (curiosity).",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Unused in the catalog on 2026-11-12 (4a).",
+      "discussion": "Unused in the catalog on 2026-11-12 (4a). Moved on 2026-12-07 from the first motivator question, then called drive, to what: with the reward values of that question merged into outcome, this names what the player plays for.",
       "seen_in": [],
       "promote_when": "A task or dataset uses it."
     },
@@ -2995,41 +2996,41 @@
       "candidate_id": "cand_setting__criterion_run_length",
       "kind": "setting",
       "definition": "Number of consecutive correct before shift.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `performance_criterion`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__effort_level",
       "kind": "setting",
       "definition": "Force, repetitions or cost required.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `effort_level`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__intertrial_interval",
       "kind": "setting",
       "definition": "Time from one trial's end to the next's start (includes RSI).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 0 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-08 as the setting `intertrial_interval`. Before that: From the manipulation census; studied in 0 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__minimum_moves",
       "kind": "setting",
       "definition": "Problem difficulty (minimum moves: 2-7).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `problem_size`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__multiplier",
@@ -3045,31 +3046,31 @@
       "candidate_id": "cand_setting__n_level",
       "kind": "setting",
       "definition": "How far back, or how many steps, a rule reaches (n-back level, stages).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `lag`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_changes",
       "kind": "setting",
       "definition": "Number of changes.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `number_of_changes`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_reversals",
       "kind": "setting",
       "definition": "Number of reversals.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `number_of_changes`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_setting__number_of_tasks",
@@ -3095,11 +3096,11 @@
       "candidate_id": "cand_setting__stimulus_speed",
       "kind": "setting",
       "definition": "Speed of motion.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "From the manipulation census; studied in 1 task(s) of the catalog.",
+      "discussion": "Promoted on 2026-12-07 as the setting `stimulus_speed`. Before that: From the manipulation census; studied in 1 task(s) of the catalog.",
       "seen_in": [],
-      "promote_when": "Studied in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_uncaptured__anti_saccade_task__double_step_anti_saccade",
@@ -3860,7 +3861,7 @@
     {
       "candidate_id": "cand_uncaptured__rapid_serial_visual_presentation_task__whole_report_rsvp",
       "kind": "uncaptured_difference",
-      "definition": "The job becomes report of everything held from a brief sequence, which is study_then_test (studied_material: items; retention_interval: seconds; test_form: free_recall) rather than respond_to_rule; the nearest rule setting, target_rate every_trial, misstates it.",
+      "definition": "The job becomes report of everything held from a brief sequence, which is study_then_test (studied_material: items; retention_interval: seconds; test_form: free_recall) rather than respond_to_rule; the nearest rule setting, target_stimulus_rate frequent, misstates it.",
       "status": "candidate",
       "issue": "single use",
       "discussion": "A short stream of four to eight items is shown and the participant reports all of them, so there are no designated targets.",
@@ -4204,6 +4205,34 @@
         "Wisconsin Card Sorting Task :: Probabilistic WCST"
       ],
       "promote_when": "The same difference is found in a second task."
+    },
+    {
+      "candidate_id": "cand_facet__feedback__continuous_feedback",
+      "kind": "facet_value",
+      "definition": "A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score.",
+      "status": "promoted",
+      "issue": "unclear boundary",
+      "discussion": "Stated since 2026-12-04 by the `feedback` facet value `continuous_feedback`. Named by the paper models of Lee et al. 2019, Cavanagh and Castellanos 2016 and Lioi et al. 2020, and usual in biofeedback experiments. Whether the feedback facet is divided into when feedback comes and what it says is still open.",
+      "seen_in": [
+        "Lee et al. 2019 (paper model): MI paradigm",
+        "Cavanagh and Castellanos 2016 (paper model): video game",
+        "Lioi et al. 2020 (paper model): neurofeedback, XP1 and XP2",
+        "Stieger et al. 2021 (paper model): LR, UD and 2D cursor control"
+      ],
+      "promote_when": ""
+    },
+    {
+      "candidate_id": "cand_facet__feedback__decoded_choice_feedback",
+      "kind": "facet_value",
+      "definition": "After the trial the player is shown what a decoder took their choice to be, with no statement of right or wrong.",
+      "status": "rejected",
+      "issue": "unclear boundary",
+      "discussion": "One paper so far. The feedback facet says when feedback comes, not what it says. Named by the paper model of Lee et al. 2019 (data/paper_models/lee_2019_openbmi_bci.json). Rejected on 2026-12-07: the feedback facet stays one facet about when feedback comes, and the definition of `trial_feedback` was widened to cover what the system took the response to be, so this is now `trial_feedback`.",
+      "seen_in": [
+        "Lee et al. 2019 (paper model): ERP speller paradigm",
+        "Lee et al. 2019 (paper model): SSVEP paradigm"
+      ],
+      "promote_when": "Seen in a second paper, and the feedback facet question is settled."
     }
   ]
 }

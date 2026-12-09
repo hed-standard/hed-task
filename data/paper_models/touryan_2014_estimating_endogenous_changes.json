@@ -1,0 +1,2009 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
+    "doi": "10.3389/fnins.2014.00155",
+    "pmid": "",
+    "url": "https://doi.org/10.3389/fnins.2014.00155",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004118",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004118"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004118",
+        "url": "https://openneuro.org/datasets/ds004118"
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on004120",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004120"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004120",
+        "url": "https://openneuro.org/datasets/ds004120"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Material, online at the publisher; the paper refers to it for the temporal separation of the cross-validation sets. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_calibration",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004118 (BCIT Calibration Driving, OpenNeuro ds004118); whole file read.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme_baseline",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004120 (BCIT Baseline Driving, OpenNeuro ds004120); whole file read.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_sidecar_calibration",
+      "kind": "dataset_file",
+      "description": "task-Drive_events.json of dataset on004118: event codes and HED definitions; whole file read.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_sidecar_baseline",
+      "kind": "dataset_file",
+      "description": "task-DriveWithSpeedChange_events.json of dataset on004120: event codes and HED definitions; whole file read.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of datasets on004118 and on004120: counts of rows by site only.",
+      "read": "fragments",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "single multi-hour session",
+      "description": "One session: biographical information and cognitive and personality assessments; the 15-minute calibration drive, always first; then the driving task and the RSVP task, in an order that alternated across participants, each in six 10-minute blocks with fatigue questionnaires after every block.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods",
+          "quote": "All individuals participated in a single multi-hour session containing three phases and received compensation of $20 per hour."
+        },
+        {
+          "source": "paper",
+          "where": "Methods",
+          "quote": "The study design involved 3 tasks (Figure 1): calibration, driving, and rapid serial visual presentation (RSVP)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods",
+          "quote": "The calibration session was always performed first but the order of the driving and RSVP alternated for each participant."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Subjective measures",
+          "quote": "In addition to biographical information, various cognitive and personality metrics were obtained, via standard questionnaires or timed assessments at the beginning of the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Subjective measures",
+          "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+        },
+        {
+          "source": "dataset_readme_baseline",
+          "where": "Initial setup",
+          "quote": "This was followed by a practice session, to acclimate the subject to the driving simulator."
+        }
+      ],
+      "reasoning": "Calibration is fixed first; driving and RSVP are counterbalanced, so the order is mixed. The practice drive is given only by the dataset README. The paper is inconsistent on the VAS-F: Methods says it was given after each of the three tasks, Results says at the beginning and after the driving and RSVP tasks.",
+      "parts": [
+        {
+          "what": "biographical information; cognitive and personality questionnaires and timed assessments (not analysed)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "At the beginning of the experiment. The timed assessments are not named."
+        },
+        {
+          "what": "practice drive",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Only in the dataset READMEs: 10-15 min until steering and speed control were stable and no motion sickness was reported; before EEG setup."
+        },
+        {
+          "what": "VAS-F fatigue scale",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Per Results, given at the beginning; per Methods, given after calibration instead."
+        },
+        {
+          "what": "calibration drive",
+          "task_label": "Calibration driving task (dataset BCIT Calibration Driving, label Drive)",
+          "catalog_task": "",
+          "note": "15 minutes, always first."
+        },
+        {
+          "what": "TIFS and KSS fatigue questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After calibration."
+        },
+        {
+          "what": "driving task",
+          "task_label": "Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange)",
+          "catalog_task": "",
+          "note": "Second or third; 6 x 10 min with about 1 min breaks; TIFS and KSS after each block, VAS-F after the task."
+        },
+        {
+          "what": "RSVP task",
+          "task_label": "RSVP image triage task",
+          "catalog_task": "",
+          "note": "Second or third (alternating with driving); familiarization with target exemplars first; 6 x 10 min; TIFS and KSS after each block, VAS-F after the task."
+        },
+        {
+          "what": "TIFS and KSS fatigue questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Once at the end of the experiment."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Calibration driving task (dataset BCIT Calibration Driving, label Drive)",
+      "experiment": "The first task of the single session, always performed first; 15 minutes.",
+      "summary": "The participant sits at a driving simulator with a steering wheel and pedals; the car drives itself at a constant speed along a straight, empty highway in the right-hand lane. At random times the car is pushed to the left or the right, harder and harder until the participant steers against it, and the participant steers it back to the centre of the lane.",
+      "game_type": {
+        "value": "keep_control",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Calibration",
+            "quote": "Participants were asked to maintain the vehicle position within the current cruising lane by correcting for any perturbation or drift."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Calibration",
+            "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+          }
+        ],
+        "reasoning": "The participant steers all the time to keep a simulated car in its lane, and at unpredictable times the car is pushed off course and the participant corrects. The measure is how well the car is kept in the lane. That is Keep control."
+      },
+      "rules": {
+        "controlled_thing": {
+          "value": "vehicle",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "that utilized steering wheel and foot pedal controls"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
+            }
+          ],
+          "reasoning": "A simulated car steered with a wheel."
+        },
+        "controlled_dimensions": {
+          "value": "one",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
+            }
+          ],
+          "reasoning": "The participant only steers; the computer holds the speed."
+        },
+        "challenge": {
+          "value": "disturbances",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
+            }
+          ],
+          "reasoning": "Lateral perturbations at random intervals push the car off course and the participant corrects. There is no traffic or scenery, so nothing else has to be dealt with."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "All individuals participated in a single multi-hour session containing three phases and received compensation of $20 per hour."
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task; the hourly payment is for taking part and is not a motivator. The rumble-strip noise is recorded under feedback."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The paper calls this task calibration, and the session's three tasks 'phases', but it is not the vocabulary's calibration phase: no decoder or system is set up from it for a phase that acts on the recorded signals, and the regression models in the paper are built from the driving task's own blocks. Within the task there is one 15-minute block with no parts."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "(B) Screenshot of driving simulator."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": "The road is seen on a screen; the rumble-strip noise is heard."
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes",
+            "nonvocal_sounds"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": "A rendered highway seen from the driver's seat is a scene; rumble-strip noise is a machine-like sound."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "vehicle_controls",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "that utilized steering wheel and foot pedal controls"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
+            }
+          ],
+          "reasoning": "The driver steers with a steering wheel, which vehicle_controls covers; the pedals were present but the speed was computer controlled, which the rule controlled_dimensions records. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            }
+          ],
+          "reasoning": "One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": "The paper calls the rumble-strip noise feedback, but it comes only when the car drifts far beyond the road edge; it is not trial, block or continuous feedback. See not_in_vocabulary."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
+            }
+          ],
+          "reasoning": "A simulated highway shown on a screen, which the participant is driven along and steers on."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "They ranged in age from 21 to 57"
+            }
+          ],
+          "reasoning": "Ages 21 to 57 span the young-adult and adult ranges; no version for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "15",
+          "unit": "min, one block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "disturbance_interval",
+          "value": "at least 8",
+          "unit": "s back in the lane before the next perturbation can start; the intervals are otherwise random",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A simulated straight highway with no traffic or scenery, seen from the driver's seat of a car that drives itself at a constant speed in the right-hand lane and is pushed left or right at random.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits at a driving simulator with a steering wheel and foot pedals; the car moves down a straight, empty highway at a constant, computer-controlled speed in the right-hand lane.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "that utilized steering wheel and foot pedal controls"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps the car in the lane by correcting any drift or perturbation.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "Participants were asked to maintain the vehicle position within the current cruising lane by correcting for any perturbation or drift."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At a random moment the car is pushed to the left or the right, more and more strongly until the participant steers against it by more than 4 degrees; then the push stops and the participant brings the car back to the centre of the lane.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The strength of the perturbation increased until a corrective steering adjustment ... was made at which point the perturbation ceased, allowing the participant to return the vehicle to the center of the rightmost lane."
+            },
+            {
+              "source": "dataset_sidecar_calibration",
+              "where": "hed_defs, course_correction",
+              "quote": "Course correction has been detected because the vehicle has a heading error of more than 5.1566 degrees from the forward direction or the driver is steering away from the perturbation with a steering angle of more than 4 degrees."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next perturbation can come only after the car has been back in the lane for at least 8 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the car drifts far beyond the edge of the road, the participant hears rumble-strip noise.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The drive lasts one 15-minute block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Perturbation direction: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG recorded as baseline activity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Vehicle state, logged at 100 Hz (stated for the driving simulator task; whether it was analysed for calibration is not said)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            }
+          ],
+          "reasoning": "The sentence speaks of the driving simulator task; the calibration task runs on the same simulator, but the paper reports no behavioural result for it."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Keep control. The task is close to the lane-departure driving task of Cao et al. 2019 (another paper model): car speed held by the simulator, lane perturbations at random intervals, steering corrections."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "These effects can be particularly pronounced for tasks that require sustained levels of attention"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
+            }
+          ],
+          "reasoning": "The environment is kept minimal to induce boredom and fatigue, and the introduction ties such effects to tasks that need sustained attention."
+        },
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Keeping the car in the lane and correcting perturbations with the steering wheel."
+        }
+      ],
+      "participants": {
+        "n": 25,
+        "description": "Twenty-five participants recruited from the general population, aged 21 to 57 (mean 34.6), ten males; 21 right-handed, two left-handed, two ambidextrous; $20 per hour. The same participants did all three tasks."
+      },
+      "recording": [
+        "EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz)",
+        "EOG (outer canthus, above and below the right eye)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet feedback",
+          "proposed": "limit_warning",
+          "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rumble-strip noise comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The rule answers also do not say how strong the pushes are or how often they come, which is only in the settings.",
+      "notes": "Not stated in the paper: the vehicle's speed, the size and rate of the perturbations (only 'random intervals' and the 8 s rule), the instruction wording, the display (one screen, its size), and whether calibration data entered any analysis; the abstract and results report no calibration result. The paper calls the session's three tasks 'phases'; none is the vocabulary's calibration phase. Challenge rule and settings against other driving studies: challenge is disturbances here, in the driving task, in Cao et al. 2019, and would be the same in the BCIT Speed Control and Traffic Complexity studies (on004122, on004123, which the paper does not cover). Steering-only and steering-and-speed control are told apart by the rule controlled_dimensions. The settings disturbance_interval, disturbance_size and travel_speed hold the rate and size of the perturbations and the vehicle speed. There is no setting for visual or traffic complexity, and challenge takes one value, so traffic to avoid on top of perturbations could not be coded as both disturbances and hazards_and_goals. So the challenge rule and the settings are not enough to tell this task from traffic-complexity driving studies; cruise against manual speed control is told by controlled_dimensions. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
+    },
+    {
+      "task_label": "Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange)",
+      "experiment": "The second or third task of the session (order of driving and RSVP alternated across participants); 6 blocks of 10 minutes.",
+      "summary": "The same simulated drive as the calibration task, but the participant now also controls the speed with the accelerator and brake, keeping to speed-limit signs of 25 or 45 mph shown along the road and reading a digital speedometer, while steering the car back into the lane after each random push. Six 10-minute blocks with short breaks.",
+      "game_type": {
+        "value": "keep_control",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Driving",
+            "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Driving",
+            "quote": "Participants were asked to maintain both the vehicle position and speed."
+          }
+        ],
+        "reasoning": "The participant steers and controls speed all the time to keep the car in its lane at the posted speed, and corrects the perturbations as they come. That is Keep control."
+      },
+      "rules": {
+        "controlled_thing": {
+          "value": "vehicle",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            }
+          ],
+          "reasoning": "A simulated car with steering wheel, accelerator and brake."
+        },
+        "controlled_dimensions": {
+          "value": "several",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Participants were asked to maintain both the vehicle position and speed."
+            }
+          ],
+          "reasoning": "The participant steers and also sets the speed with the accelerator and brake, keeping to the posted limit."
+        },
+        "challenge": {
+          "value": "disturbances",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Again, the simulated environment was minimal and included no traffic or scenery."
+            }
+          ],
+          "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is said by the rule controlled_dimensions."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "All individuals participated in a single multi-hour session containing three phases and received compensation of $20 per hour."
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task; the hourly payment is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Six blocks of the same drive, with no parts that differ."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": "The road, signs and speedometer are seen; the rumble-strip noise of the calibration task is taken to apply, since the driving task is described as the calibration task with speed control added."
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes",
+            "numbers",
+            "nonvocal_sounds"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": "A rendered highway (scenes); the digital speedometer and the values on the speed-limit signs (numbers); rumble-strip noise (nonvocal_sounds), inferred from the calibration task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "vehicle_controls",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "that utilized steering wheel and foot pedal controls"
+            }
+          ],
+          "reasoning": "A steering wheel and accelerator and brake pedals are stated, which vehicle_controls covers; the paper says only 'the screen', so computer_screen is inferred."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            }
+          ],
+          "reasoning": "Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            }
+          ],
+          "reasoning": "The rumble-strip noise of the calibration task is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target. See not_in_vocabulary."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Again, the simulated environment was minimal and included no traffic or scenery."
+            }
+          ],
+          "reasoning": "The same simulated highway, shown on a screen, which the participant drives along."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "They ranged in age from 21 to 57"
+            }
+          ],
+          "reasoning": "Ages 21 to 57 span the young-adult and adult ranges; no version for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "10",
+          "unit": "min per block, 6 blocks, about 60 min of driving in all, breaks of about 1 min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "travel_speed",
+          "value": "25 or 45",
+          "unit": "mph, posted speed limits the driver keeps to",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Participants were asked to maintain both the vehicle position and speed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "disturbance_interval",
+          "value": "at least 8",
+          "unit": "s back in the lane before the next perturbation (from the calibration task)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            }
+          ],
+          "reasoning": "Stated for the calibration task; the driving task is described as the same task with speed control added."
+        }
+      ],
+      "material": "The calibration task's empty, straight simulated highway with random left or right perturbations, plus speed-limit signs of 25 or 45 mph at regular intervals and a digital speedometer at the bottom of the screen.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant drives the simulated car along the same straight, empty highway as in the calibration task, now controlling the speed with the accelerator and brake pedals as well as steering.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Again, the simulated environment was minimal and included no traffic or scenery."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps the car in the right-hand lane and at the posted speed: signs of 25 or 45 mph appear at regular intervals and a digital speedometer at the bottom of the screen shows the current speed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Participants were asked to maintain both the vehicle position and speed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At random moments the car is pushed left or right and the participant steers it back to the lane centre; the next push comes only after at least 8 s back in the lane.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The perturbations would only resume once the vehicle was back in the cruising lane for at least 8 s."
+            }
+          ],
+          "reasoning": "The perturbations are described for the calibration task; the driving task is the same task with speed control added."
+        },
+        {
+          "text": "The drive is run in 6 blocks of 10 minutes with breaks of about a minute; the participant knows how many blocks there are, and fills in the fatigue questionnaires after each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Subjective measures",
+              "quote": "In the beginning of the experiment, participants were informed how many blocks would be included in each task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjective measures",
+              "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Perturbation direction: left, right",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
+            }
+          ],
+          "reasoning": "Stated for the calibration task."
+        },
+        {
+          "text": "Posted speed limit: 25 mph, 45 mph",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task: across six 10-minute blocks and within each block (not a designed factor, but what the study measures)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These findings illustrate the potential for modeling time-on-task decrements in performance from concurrent measures of neural activity."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."
+            }
+          ],
+          "reasoning": "Time on task is analysed as the source of fatigue; it is not a condition the experimenters set."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Absolute lane deviation (distance of the car from the lane centre), from the vehicle state logged at 100 Hz, smoothed with a 90 s mean filter",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Since the task objective was to maintain vehicle position within the rightmost lane, lane deviation"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral measures",
+              "quote": "For simplicity we used absolute lane deviation as a general proxy for driver performance and level of alertness"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG log power spectra, used to estimate lane deviation with regression models",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Specifically, we used EEG log power spectra and sequential forward floating selection (SFFS) to estimate endogenous changes in behavior in both a simulated driving task and a perceptual discrimination task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Keep control. It differs from this paper's calibration task only in that the driver also controls speed, which the vocabulary cannot say (see not_in_vocabulary)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "These effects can be particularly pronounced for tasks that require sustained levels of attention"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To accomplish this, we designed a study in which participants engaged in both a monotonous driving task and a prolonged rapid serial visual presentation (RSVP) task."
+            }
+          ],
+          "reasoning": "A monotonous drive chosen to produce time-on-task decrements, which the introduction ties to tasks that need sustained attention."
+        },
+        {
+          "process_id": "hed_alerting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral measures",
+              "quote": "For simplicity we used absolute lane deviation as a general proxy for driver performance and level of alertness"
+            }
+          ],
+          "reasoning": "Lane deviation is used as a proxy for the level of alertness."
+        },
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Steering and pedal control to hold lane and speed."
+        }
+      ],
+      "participants": {
+        "n": 25,
+        "description": "The same 25 participants as the calibration task (general population, aged 21 to 57, ten males). All 25 are included in the analysis; participant S25 has 5 driving blocks (the last was lost to a data acquisition malfunction, Fig. 8 caption)."
+      },
+      "recording": [
+        "EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz; analysed as a 32-channel montage of neighbourhood averages)",
+        "EOG (outer canthus, above and below the right eye)",
+        "Vehicle state from the simulator, 100 Hz"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet feedback",
+          "proposed": "limit_warning",
+          "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rumble-strip noise is taken over from the calibration task and comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The speedometer shows the state that is controlled and not how well the participant does against a target.",
+      "notes": "Inferred from 'similar to the calibration task': the perturbations, the 8 s rule and the rumble-strip noise, which are described only for calibration. Not stated: the instruction wording beyond maintaining position and speed, how the perturbations relate to speed, whether speed-keeping was measured (only lane deviation is analysed), and how the speed-limit changes were scheduled beyond 'regular intervals'. The paper found no significant increase in mean lane deviation across blocks but a steeper rise within later blocks. Challenge rule and settings against other driving studies: the only difference from the calibration task (speed control) is carried by the rule controlled_dimensions and the setting travel_speed. BCIT Speed Control (on004122, cruise vs. manual, stronger and more frequent perturbations) and Traffic Complexity (on004123, pedestrians and traffic, perturbation frequency) would code with the same game type and challenge value; perturbation frequency and strength would go under disturbance_interval and disturbance_size, and visual complexity has no setting. So the challenge rule alone does not tell these driving studies apart; controlled_dimensions and the settings do so in part. The README files of on004121, on004122 and on004123 name this paper but describe other tasks (Mind Wandering with audio, Speed Control A/B of 45 minutes, Traffic Complexity with pedestrians and traffic) that the paper does not cover. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
+    },
+    {
+      "task_label": "RSVP image triage task",
+      "experiment": "The second or third task of the session (order of driving and RSVP alternated across participants); 6 blocks of 10 minutes. Not in datasets on004118 or on004120.",
+      "summary": "Colour photographs of indoor and outdoor scenes flash one after another at the same place, five per second, for 10 minutes at a time. Before each block the participant is told which kind of object to look for (stairs, containers, posters, chairs or doors) and presses a button only on seeing a scene that holds one; every 10 s a blank screen with the word 'blink' gives a chance to blink.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, RSVP",
+            "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+          }
+        ],
+        "reasoning": "Each image is checked against an instructed rule (does it hold an object of the current target class) and a button is pressed when it does. The answer depends only on the image and the rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            }
+          ],
+          "reasoning": "The paper does not treat the images around a target as competing with it, and there is one target at a time; the catalog codes RSVP as neighbouring_items for attentional-blink streams, where a first target competes with a second."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+            }
+          ],
+          "reasoning": "The target class is given once before each block, not before each image; the 'blink' screen is not a cue for a target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+            }
+          ],
+          "reasoning": "Each image is judged against the target class, which is the rule itself, not against an earlier item."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+            }
+          ],
+          "reasoning": "A press is called for on every target; the non-target images are the background stream at five per second, not no-go trials, and there is no signal to stop."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+            }
+          ],
+          "reasoning": "Press when an object of the target class is there."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+            }
+          ],
+          "reasoning": "Within a block the target class stays the same. It changes between blocks with an instruction before each block; that change is recorded as a manipulation, not as switching on cue during play."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            }
+          ],
+          "reasoning": "Five images per second at one place."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "In addition to target class, target probability varied across each block. Six target probability values (0.01, 0.03, 0.05, 0.07, 0.09, and 0.11), one for each block, were randomly assigned at the beginning of the task."
+            }
+          ],
+          "reasoning": "Target probability is 0.01 to 0.11 per block."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "All individuals participated in a single multi-hour session containing three phases and received compensation of $20 per hour."
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task; the hourly payment is for taking part. No emphasis on speed or accuracy is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Familiarization with target exemplars comes before the task and is placed in the session; the six blocks have no parts that differ in kind."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "This task consisted of a rapid presentation of color photographs"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes",
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "of indoor and outdoor scenes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Every 10 s a blank screen with the word"
+            }
+          ],
+          "reasoning": "Photographs of indoor and outdoor scenes; the word 'blink' on a blank screen every 10 s."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+            }
+          ],
+          "reasoning": "The paper says only 'a button'; a button box and a screen are inferred. The device is not named."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "In addition to target class, target probability varied across each block. Six target probability values (0.01, 0.03, 0.05, 0.07, 0.09, and 0.11), one for each block, were randomly assigned at the beginning of the task."
+            }
+          ],
+          "reasoning": "Images come at a fixed 200 ms pace; target class and target probability are each set per block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "They ranged in age from 21 to 57"
+            }
+          ],
+          "reasoning": "Ages 21 to 57 span the young-adult and adult ranges; no version for a clinical group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_rate",
+          "value": "5",
+          "unit": "images per second",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms per image",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "0.01, 0.03, 0.05, 0.07, 0.09 or 0.11",
+          "unit": "one value per block, randomly assigned",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "In addition to target class, target probability varied across each block. Six target probability values (0.01, 0.03, 0.05, 0.07, 0.09, and 0.11), one for each block, were randomly assigned at the beginning of the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "10",
+          "unit": "min per block, 6 blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The RSVP task consisted of 6 blocks of 10 min each (to mirror the driving task)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Colour photographs (512 x 662 pixels, about 9 degrees of visual angle) of indoor and outdoor scenes containing only inanimate objects, some with an object of the target class (stair, container, poster, chair, door); a blank screen with the word 'blink' every 10 s.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task, the participant is shown example images of each target class.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before the task began, participants were familiarized with exemplars from each target class."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before each block, the participant is told which class of object is the target for that block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Scene photographs appear one after another at the same place, each for 200 ms (5 per second), for 10 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "This task consisted of a rapid presentation of color photographs"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The images were presented at 5 Hz (200 ms per image)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The RSVP task consisted of 6 blocks of 10 min each (to mirror the driving task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button only on seeing an object of the current target class.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Every 10 s a blank screen with the word 'blink' gives the participant a chance to blink without missing an image.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Every 10 s a blank screen with the word"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "was presented to give participants a chance to blink without missing stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Six blocks are run, with the fatigue questionnaires after each block; the sixth block repeats the first block's target class.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The RSVP task consisted of 6 blocks of 10 min each (to mirror the driving task)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "however, the last block (block six) always had the same target class as the first block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjective measures",
+              "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target class: stair, container, poster, chair, door (one per block, random order; block 6 repeats block 1)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "The order of the target classes was randomly chosen for each participant"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "however, the last block (block six) always had the same target class as the first block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target probability: 0.01, 0.03, 0.05, 0.07, 0.09, 0.11 (one per block, random)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, RSVP",
+              "quote": "In addition to target class, target probability varied across each block. Six target probability values (0.01, 0.03, 0.05, 0.07, 0.09, and 0.11), one for each block, were randomly assigned at the beginning of the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task: across and within six 10-minute blocks (not a designed factor, but what the study measures)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To accomplish this, we designed a study in which participants engaged in both a monotonous driving task and a prolonged rapid serial visual presentation (RSVP) task."
+            }
+          ],
+          "reasoning": "Time on task is analysed as the source of fatigue; it is not a condition the experimenters set."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy (hit rate), normalized for the perceptual difficulty of each target image (per Methods; Results also says for target probability)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Specifically, average accuracy, RT, and duration were calculated for each target image across all participants (grand average)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral measures",
+              "quote": "To accomplish this we normalized the behavior (accuracy, RT, and duration) for perceptual difficulty and target probability."
+            }
+          ],
+          "reasoning": "The Methods adjust only RT and duration for target probability; the Results sentence says all three measures were normalized for both. The paper is inconsistent."
+        },
+        {
+          "text": "Response time from target onset, normalized for perceptual difficulty and adjusted for target probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Button press duration, normalized for perceptual difficulty and adjusted for target probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the RSVP task, participants pressed a button only when they saw a target object. Accuracy, reaction time (RT) and press duration were determined from this button response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "Using the inverse of these slopes, we adjusted both RT and duration as a function of target probability, on a block-by-block basis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "False alarm rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "this assignment process was only used to determine the false alarm rate."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG log power spectra, used to estimate the three behavioural measures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Specifically, we used EEG log power spectra and sequential forward floating selection (SFFS) to estimate endogenous changes in behavior in both a simulated driving task and a perceptual discrimination task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+        "hedvar_id": "",
+        "note": "The nearest variants are Rapid Scene Categorization (scenes, detect a target category) and RSVP Image Triage (BCI) (no button press). This is image triage with a button press on every target, in long 10-minute blocks with a different target class and target probability in each block, run to produce time-on-task decrements. Not an attentional-blink stream: there is no second target."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "These effects can be particularly pronounced for tasks that require sustained levels of attention"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To accomplish this, we designed a study in which participants engaged in both a monotonous driving task and a prolonged rapid serial visual presentation (RSVP) task."
+            }
+          ],
+          "reasoning": "A prolonged RSVP task chosen to produce time-on-task decrements."
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Deciding whether a scene holds an object of the target class."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Specifically, we used EEG log power spectra and sequential forward floating selection (SFFS) to estimate endogenous changes in behavior in both a simulated driving task and a perceptual discrimination task."
+            }
+          ],
+          "reasoning": "The paper calls it a perceptual discrimination task."
+        }
+      ],
+      "participants": {
+        "n": 25,
+        "description": "The same 25 participants as the driving tasks (general population, aged 21 to 57, ten males)."
+      },
+      "recording": [
+        "EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz; analysed as a 32-channel montage of neighbourhood averages)",
+        "EOG (outer canthus, above and below the right eye)",
+        "Button presses"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: the response device (only 'a button'), any feedback, any emphasis on speed or accuracy (the Discussion mentions a speed-accuracy tradeoff), the number of images per block, whether the 'blink' screen is counted as part of the 10 s, and how many target images each class had. Before the analyses, accuracy, RT and duration were normalized for the perceptual difficulty of each target image, and RT and duration were adjusted for target probability (per Methods; the Results say all three were normalized for both). This task is not in datasets on004118 or on004120; the on004120 README names a Guard Duty task as the task counterbalanced with driving (README.md:58-59), which differs from the paper."
+    }
+  ]
+}

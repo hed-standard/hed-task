@@ -1,0 +1,684 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., & Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.",
+    "doi": "10.1038/s41597-025-05042-4",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-05042-4",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000322",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000322"
+      },
+      {
+        "repository": "Figshare",
+        "id": "10.6084/m9.figshare.27301629",
+        "url": "https://doi.org/10.6084/m9.figshare.27301629"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-07",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Data Descriptor; full text extracted from the PDF. Figures 7 (the three tasks), 8 (trial sequence) and 9 (protocol) are images; only their captions were readable.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Figures S1-S19 of the paper, which by the paper's account show the EEG and EMG technical-validation results of further subjects; they do not hold methods. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000322, a MOABB re-release of the Figshare deposit (EEG only): sections Dataset Overview, Participants, Experimental Protocol and Data Structure.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000322.",
+      "read": "full_text",
+      "read_on": "2026-12-07"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One seated session with EEG and EMG. The participant does the reaching task three times, once in each assistance condition: without the exoskeleton, with the exoskeleton at low assistance, and with it at high assistance. The order of the three conditions is randomized for each participant. Each condition has 10 reaches to each of three targets.",
+      "order": "randomized",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental protocol",
+          "quote": "To mitigate order effects and potential adaptation bias, the sequence of assistance conditions was randomized for each participant."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental protocol",
+          "quote": "Each sequence of tasks was performed under three conditions:"
+        },
+        {
+          "source": "paper",
+          "where": "Data Records",
+          "quote": "is the task or condition name (Free, Low, High) detailed in Table 1"
+        }
+      ],
+      "reasoning": "The three conditions are the same task with a different level of arm support, recorded as three files (task labels Free, Low and High); they are modeled as one task entry and placed here three times. The paper says nothing of practice, rest recordings, questionnaires or the time taken to fit the exoskeleton; the case report form filled in at recruitment is not part of the session.",
+      "parts": [
+        {
+          "what": "reaching task, unassisted (dataset task label Free)",
+          "task_label": "Standardized reaching task, anterior reaching (dataset task labels Free, Low, High)",
+          "catalog_task": "",
+          "note": "Without the exoskeleton; 10 reaches to each of 3 targets. Position among the three conditions randomized."
+        },
+        {
+          "what": "reaching task, low assistance (dataset task label Low)",
+          "task_label": "Standardized reaching task, anterior reaching (dataset task labels Free, Low, High)",
+          "catalog_task": "",
+          "note": "Wearing the Float exoskeleton at a low level of vertical support; 10 reaches to each of 3 targets. Position randomized."
+        },
+        {
+          "what": "reaching task, high assistance (dataset task label High)",
+          "task_label": "Standardized reaching task, anterior reaching (dataset task labels Free, Low, High)",
+          "catalog_task": "",
+          "note": "Wearing the Float exoskeleton at a high level of vertical support; 10 reaches to each of 3 targets. Position randomized."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Standardized reaching task, anterior reaching (dataset task labels Free, Low, High)",
+      "experiment": "The only task of the study, run in three assistance conditions (unassisted, low and high exoskeleton assistance) in a randomized order.",
+      "summary": "The participant sits facing a panel of targets with the right hand resting on the knee. When one of three central targets lights up, the participant reaches out at a normal pace and touches it; the light goes off at contact, and the participant brings the hand back to the knee. The experimenter starts the next trial when the participant is ready. This is done without and with an arm exoskeleton that supports the arm against gravity at a low or a high level.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental protocol",
+            "quote": "The task required participants to reach for a target as soon as it was illuminated; upon successful contact, the target would turn off."
+          },
+          {
+            "source": "paper",
+            "where": "Abstract",
+            "quote": "This work describes a dataset containing high-density EEG (hd-EEG) and surface electromiography (sEMG) to capture neuromechanical responses during a reaching task with and without the assistance of an upper-limb exoskeleton."
+          }
+        ],
+        "reasoning": "The participant really makes an arm movement, and the movement and the EEG and EMG that go with it are what is measured; there is no choice and no rule to apply beyond reaching for the lit target, so it is not Respond under a rule. The target stays in place and is reached once per trial, with no continuing control of something that drifts, so it is not Keep control. Make a movement has no rule questions; what the movement is, what paces it and how the target is chosen are named under not_in_vocabulary."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Subjects were instructed to execute the tasks at their normal pace."
+            }
+          ],
+          "reasoning": "The paper mentions no reward, score or payment. The instruction to move at a normal pace puts neither speed nor accuracy first, so it is not instructed_emphasis."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental protocol",
+            "quote": "To mitigate order effects and potential adaptation bias, the sequence of assistance conditions was randomized for each participant."
+          }
+        ],
+        "reasoning": "The three conditions are counterbalanced levels of one manipulation, not phases of learning and test: the paper randomizes their order precisely to keep adaptation from building across them. No decoder is trained or used online."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "Each target has a LED indicator and a touch-sensitive cover, connected to a dedicated Data Acquisition (DAQ) and LED driving system."
+            }
+          ],
+          "reasoning": "The go signal is the target's light, which is seen. The exoskeleton's support of the arm in the two assisted conditions is not coded as a stimulus: it changes how much effort the reach takes, and is recorded as the setting effort_level and the device body_moving_device. The touch of the target cover is the feel of making the response and is not listed."
+        },
+        "stimulus_type": {
+          "value": [
+            "lights"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "Each target has a LED indicator and a touch-sensitive cover, connected to a dedicated Data Acquisition (DAQ) and LED driving system."
+            }
+          ],
+          "reasoning": "The cue is an LED on the target lighting up, a light with no form of its own: lights. The targets are not real_objects, which are objects to hold or handle. The exoskeleton's support of the arm is not a stimulus type; it is the setting effort_level, delivered by a body_moving_device."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant about a result, a partner or the purpose; the assistance level is real in each condition."
+        },
+        "task_io_device": {
+          "value": [
+            "touch_surface",
+            "body_moving_device"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "we designed an interface with nine targets, each offering three variations in height and lateral positioning."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "Each target has a LED indicator and a touch-sensitive cover, connected to a dedicated Data Acquisition (DAQ) and LED driving system."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording devices",
+              "quote": "The Float exoskeleton, an upper limb exoskeleton developed at the Rehab Technologies lab"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording devices",
+              "quote": "The device can record the position of the endpoint"
+            }
+          ],
+          "reasoning": "The device is a panel of nine physical targets set out in reach space, each lit to show where to go and each registering the touch through its touch-sensitive cover: touch_surface. The Float exoskeleton, worn in the low and high assistance conditions, pushes the arm up against gravity: body_moving_device. The exoskeleton records the elbow position and joint angles, and the paper implies these were recorded and synchronized in the assisted conditions (see recording), but they are not part of the released dataset, which holds only EEG and EMG, and they are not analysed; motion_capture is therefore not given. The push button that starts each trial is the experimenter's, not the participant's."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each trial concluded when the subject returned to the designated rest position, defined as placing their hand on their knee. The next trial was manually triggered by the experimenter once the participant was ready."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each task was repeated 10 times for each target, in a pseudo-randomized order."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each sequence of tasks was performed under three conditions:"
+            }
+          ],
+          "reasoning": "A trial lasts until the participant has touched the target and returned to rest, and the next starts when the participant is ready: self_paced_trials. The assistance conditions are run one after another, each as its own recording: blocked_trials. Interleaved_trials is inferred from the pseudo-randomized order of the 10 repetitions per target within a condition; the sentence could also mean the order of the three target blocks was pseudo-randomized, and Fig. 9, which would settle it, is not readable."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "The task required participants to reach for a target as soon as it was illuminated; upon successful contact, the target would turn off."
+            }
+          ],
+          "reasoning": "The light goes off only on successful contact, so on each trial the participant sees that the system registered the touch, which is what the system took the response to be. The paper does not call this feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data collection",
+              "quote": "The study was conducted at the Italian Institute of Technology, in Genova, Italy."
+            }
+          ],
+          "reasoning": "An ordinary laboratory setting. The platform could be combined with virtual or augmented environments, but the paper does not say this was done for the dataset."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data collection",
+              "quote": "Data collection was segmented into two phases: the first with 20 subjects aged 25 ... and the second with 20 subjects older than 50."
+            },
+            {
+              "source": "paper",
+              "where": "Data collection",
+              "quote": "All participants were required to be healthy right-handed adults with no known neurological or musculoskeletal disorders that could affect upper-limb function."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Participants",
+              "quote": "Age: mean=44.6, std=13.2, min=25.0, max=71.0"
+            }
+          ],
+          "reasoning": "The younger group is 25 to 50 and the older group over 50, within an inclusion range of 25 to 80; the paper does not give the youngest and oldest ages actually tested. That some were 25 to 30 (young_adults) and some 60 or over (older_adults) is inferred from the groups and from the README's range of 25 to 71; that range comes from a summary the participants file does not back, since participants.tsv gives the group mean 44.6 for every subject. All were healthy, so patients is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "effort_level",
+          "value": "unassisted (no exoskeleton), low assistance, high assistance; the levels are not quantified",
+          "unit": "exoskeleton support of the arm in the vertical axis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "1. Unassisted: free movement without robotic support. 2. Low assistance: movement assisted by the exoskeleton at a low level of support. 3. High assistance: movement assisted by the exoskeleton at a high level of support."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording devices",
+              "quote": "calibrated by modeling the weight of a human arm."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "3 (the central targets) of the 9 on the panel",
+          "unit": "target positions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Subjects engaged in 3 distinct reaching tasks, consisting of touching the central targets of the panel, as illustrated in Fig. 7."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "we designed an interface with nine targets, each offering three variations in height and lateral positioning."
+            }
+          ],
+          "reasoning": "Which three targets are central, and how they differ in height and side, is shown only in Fig. 7, which is not readable in the extracted text."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "10 per target per condition; 30 per condition; 90 in all",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each task was repeated 10 times for each target, in a pseudo-randomized order."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 8 caption",
+              "quote": "This sequence is repeated for 10 trials per task under three conditions: unassisted, low assistance, and high assistance."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Data Structure",
+              "quote": "Trials: 90"
+            }
+          ],
+          "reasoning": "The totals are 10 trials times 3 targets times 3 conditions; the README gives the same total."
+        }
+      ],
+      "material": "A vertical panel of nine physical targets (three heights by three lateral positions) within a full arm's reach, each with an LED and a touch-sensitive cover; the three central targets are used. A rest position with the hand on the knee. In two conditions, the Float shoulder exoskeleton supporting the right arm against gravity.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in an adjustable chair facing the target panel, right hand resting on the knee; in the assisted conditions the right arm is in the exoskeleton.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Participants were seated in an adjustable chair facing the touch panel to perform the experimental tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 8 caption",
+              "quote": "Each trial begins with the participant in the rest position (hand on knee)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The experimenter starts the trial when the participant is ready, and one of the three central targets lights up (Go marker).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "The next trial was manually triggered by the experimenter once the participant was ready."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, EMG data records",
+              "quote": "G = Go cue signaling the start of the trial, R = Reach marker, signaling that the subject"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant reaches with the right arm at a normal pace and touches the lit target; at contact the light goes off (Reach marker).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "The task required participants to reach for a target as soon as it was illuminated; upon successful contact, the target would turn off."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Subjects were instructed to execute the tasks at their normal pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant brings the hand back to the knee, which ends the trial (EndTrial marker).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each trial concluded when the subject returned to the designated rest position, defined as placing their hand on their knee."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ten reaches to each target are made in a pseudo-randomized order; the whole sequence is done in each of the three assistance conditions, whose order is randomized.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each task was repeated 10 times for each target, in a pseudo-randomized order."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "To mitigate order effects and potential adaptation bias, the sequence of assistance conditions was randomized for each participant."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target (movement type): Movement 1, Movement 2, Movement 3, the three central targets of the panel",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Subjects engaged in 3 distinct reaching tasks, consisting of touching the central targets of the panel, as illustrated in Fig. 7."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, EMG data records",
+              "quote": "has reached the target. Each code has a number from 1 to 3, indicating the type of task according to Fig. 7"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Assistance: unassisted (no exoskeleton, label Free), low exoskeleton assistance (Low), high exoskeleton assistance (High)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "1. Unassisted: free movement without robotic support. 2. Low assistance: movement assisted by the exoskeleton at a low level of support. 3. High assistance: movement assisted by the exoskeleton at a high level of support."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Times of the go cue and of target contact on each trial, from the panel's event markers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental setup",
+              "quote": "The platform is also designed to record time-related events, capturing both the sequence of movements and the participant"
+            }
+          ],
+          "reasoning": "The paper records the markers but reports no behavioral measure, such as movement time, from them."
+        },
+        {
+          "text": "EEG at C3 (and C4) in epochs from -0.5 to 2 s around the go cue: event-related spectral perturbation, inter-trial coherence, and alpha-band event-related synchronization and desynchronization, by condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG analysis",
+              "quote": "Three subject-level analyses were conducted: (I) Time-frequency analysis using event-related spectral perturbation (ERSP) to examine time-frequency power dynamics, (II) Phase analysis via inter-trial coherence (ITC) to assess phase synchronization across trials, and (III) Time-domain analysis with event-related synchronization and desynchronization (ERS/ERD) to evaluate task-related neural oscillation changes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Surface EMG of 11 right-arm and shoulder muscles: time course and power spectral density, by trial, target and condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EMG analysis",
+              "quote": "PSD was calculated for each trial, task, condition, and muscle, with output expressed in V2/Hz."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no cued reaching task. Its Make a movement tasks are Finger Tapping (hedtsk_finger_tapping), Mirror Tracing (hedtsk_mirror_tracing) and Motor Sequence Learning (hedtsk_motor_sequence_learning). The nearest in the movement is the Prism Adaptation Analog variant of Mirror Tracing (hedvar_mirror_tracing__prism_adaptation_analog), which reaches to targets but under prism-shifted vision and as a learning task; the nearest in pacing is Visually-Paced Tapping (hedvar_finger_tapping__visually_paced_tapping), where a visual signal paces the movement. Neither has a single cued reach and return per trial, nor an assistance device whose level is varied. The nearest in both movement and cueing is the Arm-Reaching/Foot-Stepping SRTT variant of Serial Reaction Time (hedvar_serial_reaction_time__arm_reaching_foot_stepping_srtt), whose responses are reaches to cued targets; but it is a Respond under a rule task about learning a hidden sequence and measures reaction time, with no assistance device, while here the reach itself is what is studied."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reaching",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "An EEG-EMG dataset from a standardized reaching task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "studying neuromechanical modulations during goal-oriented movements"
+            }
+          ],
+          "reasoning": "The EEG and EMG are recorded while the movement is carried out, from the go cue to contact; the paper speaks of motor control in general and does not name a narrower process."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG analysis",
+              "quote": "We present the results of these analyses at electrode C3, as this electrode is positioned over the left primary motor cortex, which is expected to demonstrate strong modulation during tasks involving the right upper limb."
+            }
+          ],
+          "reasoning": "The epochs start at the go cue, so the alpha and beta changes analysed at C3 include the time between the cue and movement onset; the paper does not separate preparation from execution."
+        }
+      ],
+      "participants": {
+        "n": 40,
+        "description": "Forty healthy right-handed adults (20 male, 20 female), mean age 44.6 years (SD 13.2): 20 aged 25 to 50 and 20 older than 50, within an inclusion range of 25 to 80 years, height 160 to 185 cm and weight up to 95 kg because of the exoskeleton."
+      },
+      "recording": [
+        "EEG (127 channels, actiCHamp, extended 128-channel montage; 1000 Hz)",
+        "Surface EMG (11 right upper-limb muscles, Cometa Waveplus; 2000 Hz)",
+        "Touch panel event markers (go cue, target contact, end of trial)",
+        "Float exoskeleton endpoint (elbow) position and joint angles, assisted conditions only; implied recorded and synchronized, not in the released dataset (inferred)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule movement",
+          "proposed": "reach_to_target",
+          "description": "Make a movement has no rule question for what movement is made. The class: the hand moves from a rest position to touch or point at a target that stays in place, and returns, with no object grasped or carried (point-to-point reach and reposition). Same idea as the candidate cand_produce_movement__movement__reach_to_target, seen in the Prism Adaptation Analog of Mirror Tracing; center-out reaching to targets on a table or screen also falls in it. It differs from reach_grasp_and_place, proposed for the Thapa 2025 model, where an object is grasped and moved.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rationale for the design of the standardized reaching task",
+              "quote": "this dataset was collected using the motor skill anterior reaching, composed by two motor primitives, i.e., point-to-point reach and reposition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule pacing",
+          "proposed": "cued_start_own_speed",
+          "description": "Make a movement has no rule question for what paces the movement. The class: a go signal starts each movement, the participant makes it at their own speed with no deadline, and the next signal waits until the participant is ready. Neither candidate fits: cand_produce_movement__pacing__externally_paced is a metronome or signal that sets the rate of a repeated movement, and cand_produce_movement__pacing__self_paced leaves the start to the player. The paper calls the task self-paced, meaning the speed and the time between trials. A cued finger extension made at a light, as in movement-related potential studies, would fall in the class.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "The task required participants to reach for a target as soon as it was illuminated; upon successful contact, the target would turn off."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Subjects were instructed to execute the tasks at their normal pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule target_choice",
+          "proposed": "cued_target",
+          "description": "Make a movement has no rule question for how the target of the movement is chosen. The class: a stimulus at or for the target says on each trial where to move, and the participant has no choice. It is the counterpart of free_choice_of_target, proposed for the Thapa 2025 model. Center-out reaching to a target shown on a screen falls in it. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 8 caption",
+              "quote": "A target on the touch panel illuminates, prompting the participant to reach for it."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The task is Make a movement, which has no rule answers, so the model does not say what the movement is, what starts it or how the target is chosen. The participant reaches from the knee to touch one of three lit targets and returns the hand, with a light as the go signal, at their own speed, and the next trial waits until the participant is ready (proposed rule values reach_to_target, cued_start_own_speed and cued_target). The level of arm support, which differs between the three conditions, is only in the settings and the manipulations.",
+      "notes": "Not stated in the paper: which three targets are the central ones and their positions (Fig. 7 is an image), the distance to the panel, whether the 10 repetitions per target were interleaved with the other targets or run as blocks (the order is only called pseudo-randomized), how low and high assistance differ in force, practice trials, rest between conditions, the time to fit the exoskeleton, the instruction wording beyond 'normal pace', and payment. The paper reports no behavioral measure. The dataset was described as having a demonstration video, which was not seen. Where the NEMAR dataset files disagree with the paper: README.md lines 11, 46 and 77 give the paradigm as 'imagery' and 'motor_imagery' (a MOABB category) while line 47 says motor execution; the paper makes clear the reaches were really made, so imagine_action was not used. README.md lines 13 and 37 give 39 subjects and participants.tsv lists 39 (no sub-28), where the paper has 40; README.md line 40 still gives 20 male and 20 female. participants.tsv lines 2-40 give age 44.6 (the group mean) for every subject and sex n/a, where the paper says the file holds each participant's age, sex, handedness and head circumference (there is no head circumference column). README.md line 17 gives 3 runs per session where the paper's Table 1 gives 1 run per subject and uses Free, Low and High as task labels. README.md line 51 gives feedback type none, where the paper says the target light goes off on contact. README.md line 57 puts the rest position on the right leg, the paper on the knee. README.md line 96 and dataset_description.json lines 8-15 give first names for eight authors that differ from the paper (for example Federica for Florencia Garro, Elisa for Elena Fenoglio). README.md line 15 and the HED annotations (lines 63-73) tag the events reach_1 to reach_3 as sensory events, where the paper's markers G1-G3 (go cue), R1-R3 (contact) and EndTrial distinguish the cue from the reach; which marker the README's events are is not said."
+    }
+  ]
+}

@@ -3,7 +3,11 @@
 
 A rule must be discovered, applied, switched or used to plan a sequence of moves; switch costs, perseverative errors, solution accuracy and planning time are the measures.
 
-This family contains 8 tasks.
+This family contains 9 tasks.
+
+## [Mental Arithmetic](../hedtsk_mental_arithmetic.md)
+
+Participant works out the answer to an arithmetic problem in the head, without paper or a calculator, and gives the result; speed and accuracy are measured as the size and kind of the problem change. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/short_term_and_working_memory.html#hed-working-memory">Working memory</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-verbal-working-memory">Verbal working memory</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-working-memory-updating">Working memory updating</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/cognitive_flexibility_and_higher_order_executive_function.html#hed-strategy-use">Strategy use</a></span></span></span>. <span class="pop" tabindex="0">5 aliases<span class="pop-card"><span>Mental Calculation Task</span><span>Arithmetic Task</span><span>Mental Arithmetic</span><span>Serial Subtraction</span><span>Serial Sevens</span></span></span>, <span class="pop" tabindex="0">4 variants<span class="pop-card"><span><a href="../hedtsk_mental_arithmetic.html#variants">Serial Subtraction</a></span><span><a href="../hedtsk_mental_arithmetic.html#variants">Answer Verification</a></span><span><a href="../hedtsk_mental_arithmetic.html#variants">Arithmetic under Time Pressure and Evaluation</a></span><span><a href="../hedtsk_mental_arithmetic.html#variants">Spoken Problems</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/working_memory_span.html">Short-term and working memory tasks</a></span></span></span>.
 
 ## [Raven's Progressive Matrices](../hedtsk_ravens_progressive_matrices.md)
 
@@ -41,6 +45,7 @@ Sort cards by a hidden rule (color, form, or number) using only correct/incorrec
 :hidden:
 :maxdepth: 1
 
+Mental Arithmetic <../hedtsk_mental_arithmetic>
 Raven's Progressive Matrices <../hedtsk_ravens_progressive_matrices>
 Remote Associates <../hedtsk_remote_associates>
 Task Switching <../hedtsk_task_switching>

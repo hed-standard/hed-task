@@ -24,12 +24,12 @@ parts. A variant states only what it changes.
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
   - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-duration">presentation duration</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
@@ -123,6 +123,18 @@ variant is `hedvar_<task>__<variant>`.
   - [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory), [Recognition](../processes/long_term_memory.md#hed-recognition)
   - The participant first memorizes a set of possible targets (from a few to a hundred) and then searches each display for any of them.
 ```
+
+## Studies compared with this task
+
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 1 (experiment 1a): new variant; 2 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 1 (experiment 1b): new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 2: new variant; 2 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 2: new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target content condition, experiment 3: new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target location condition, experiment 3: new variant; 3 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Simple visual search: new variant; 5 differences (draft model)
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 5 differences (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

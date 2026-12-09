@@ -4,7 +4,7 @@ Purpose: HED task models - every behavioral and neuroimaging task modeled as a g
 
 ## Commands
 
-Test framework: unittest. Never convert the suite to pytest style as a side effect of other work. The `tests/` directory is currently empty; there is no suite to run yet.
+Test framework: unittest. Never convert the suite to pytest style as a side effect of other work. Run the suite with `python -m unittest discover -s tests`.
 
 Always run in the virtual environment - the system interpreter does not have the docs dependencies installed.
 

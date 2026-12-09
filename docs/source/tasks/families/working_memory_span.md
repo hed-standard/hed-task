@@ -3,7 +3,7 @@
 
 A small set of items must be held, and sometimes manipulated, over a delay of seconds before a probe or reproduction; span, capacity or set-size effects are the measures.
 
-This family contains 8 tasks.
+This family contains 8 tasks and cross-lists 1 more.
 
 ## [Change Detection](../hedtsk_change_detection.md)
 
@@ -35,7 +35,15 @@ Alternating arithmetic verification and word/letter memory items; complex-span s
 
 ## [Sternberg Item Recognition](../hedtsk_sternberg_item_recognition.md)
 
-Short memory set followed by a probe; yes/no judgment of set membership. RT typically scales linearly with set size. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/short_term_and_working_memory.html#hed-active-maintenance">Active maintenance</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-working-memory">Working memory</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-verbal-working-memory">Verbal working memory</a></span><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-response-selection">Response selection</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>Sternberg Memory Scanning</span><span>Memory Search Task</span></span></span>, <span class="pop" tabindex="0">4 variants<span class="pop-card"><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Auditory Sternberg</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Cross-Modal Sternberg</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Sternberg with Irrelevant Items</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Recent-Probes Sternberg</a></span></span></span>.
+Short memory set followed by a probe; yes/no judgment of set membership. RT typically scales linearly with set size. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/short_term_and_working_memory.html#hed-active-maintenance">Active maintenance</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-working-memory">Working memory</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-verbal-working-memory">Verbal working memory</a></span><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-response-selection">Response selection</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>Sternberg Memory Scanning</span><span>Memory Search Task</span></span></span>, <span class="pop" tabindex="0">5 variants<span class="pop-card"><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Auditory Sternberg</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Cross-Modal Sternberg</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Sternberg with Ignored Items</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Sternberg with Delay Distractors</a></span><span><a href="../hedtsk_sternberg_item_recognition.html#variants">Recent-Probes Sternberg</a></span></span></span>.
+
+## Also filed here
+
+These tasks are filed under another family and cross-listed here; the note says why.
+
+| Task | Filed under | Note |
+|---|---|---|
+| [Mental Arithmetic](../hedtsk_mental_arithmetic.md) | [Rule use, planning and reasoning tasks](executive_and_reasoning.md) | Intermediate results are held and updated while calculating |
 
 ```{toctree}
 :hidden:

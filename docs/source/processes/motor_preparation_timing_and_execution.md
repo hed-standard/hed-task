@@ -91,7 +91,7 @@ Long-term retention of motor skills and procedures.
 
 Specification of movement parameters before execution.
 
-**Tasks that engage this process:** [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](../tasks/hedtsk_trail_making.md)
+**Tasks that engage this process:** [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](../tasks/hedtsk_trail_making.md)
 
 **Fundamental references**
 
@@ -106,7 +106,7 @@ Specification of movement parameters before execution.
 
 Neural readiness state preceding movement, indexed by the readiness potential and LRP.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
 
 **Fundamental references**
 

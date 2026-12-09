@@ -3,7 +3,11 @@
 
 No external task directs thought, or thought is sampled as it drifts from an ongoing task; the recording during the unoccupied interval, or the participant's reports of what they were thinking, is the measure.
 
-This family contains 1 tasks and cross-lists 1 more.
+This family contains 2 tasks and cross-lists 1 more.
+
+## [Meditation](../hedtsk_meditation.md)
+
+Participant sits still, usually with eyes closed, and keeps attention on the breath for a block of several minutes, bringing it back whenever it wanders; nothing is presented and nothing is reported during the block. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/selective_and_sustained_attention.html#hed-sustained-attention">Sustained attention</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-interoceptive-awareness">Interoceptive awareness</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-mind-wandering">Spontaneous thought</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-metacognitive-control">Metacognitive control</a></span></span></span>. <span class="pop" tabindex="0">4 aliases<span class="pop-card"><span>Focused Attention Meditation</span><span>Breath Awareness Meditation</span><span>Mindfulness Meditation</span><span>Meditation Block</span></span></span>, <span class="pop" tabindex="0">5 variants<span class="pop-card"><span><a href="../hedtsk_meditation.html#variants">Open Monitoring Meditation</a></span><span><a href="../hedtsk_meditation.html#variants">Mantra Meditation</a></span><span><a href="../hedtsk_meditation.html#variants">Loving-Kindness Meditation</a></span><span><a href="../hedtsk_meditation.html#variants">Practitioner&#x27;s Own Practice</a></span><span><a href="../hedtsk_meditation.html#variants">Guided Meditation</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/metacognition_and_interoception.html">Metacognition, agency and interoception tasks</a></span></span></span>.
 
 ## [Rest](../hedtsk_rest.md)
 
@@ -17,9 +21,22 @@ These tasks are filed under another family and cross-listed here; the note says 
 |---|---|---|
 | [Sustained Attention to Response](../hedtsk_sustained_attention_to_response.md) | [Response inhibition and stopping tasks](response_inhibition.md) | Thought probes inserted in the stream sample mind wandering |
 
+## Marked for review
+
+A `review` mark means the assignment is a judgement call the curator has flagged for a
+second opinion. On the family an entry is filed under it means "not sure this is the right
+home"; on a cross-listing it means "not sure this belongs here at all". The note names
+the alternative or the doubt. Comments go to the
+[issue tracker](https://github.com/hed-standard/hed-task/issues).
+
+| Task | Membership | Note |
+|---|---|---|
+| [Meditation](../hedtsk_meditation.md) | filed here | A held mental state with nothing presented, usually compared with rest or mind wandering |
+
 ```{toctree}
 :hidden:
 :maxdepth: 1
 
+Meditation <../hedtsk_meditation>
 Rest <../hedtsk_rest>
 ```

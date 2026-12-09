@@ -234,9 +234,9 @@
     "motivators": {
       "type": "object",
       "additionalProperties": false,
-      "description": "Why the player tries. drive is required on a task (checked in src/generate_docs.py); a variant states only the questions whose answer differs. Values from the motivators section of data/task_game_defs.json.",
+      "description": "Whether the player has an incentive, and what it is. incentive is required on a task (checked in src/generate_docs.py); a variant states only the questions whose answer differs. Values from the motivators section of data/task_game_defs.json.",
       "properties": {
-        "drive": {
+        "incentive": {
           "$ref": "#/definitions/key_list"
         },
         "sign": {

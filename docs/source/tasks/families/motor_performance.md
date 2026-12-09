@@ -3,7 +3,7 @@
 
 Movement itself is the object: timing, sequencing, adaptation or speed of a well-specified response; tapping rate, error, completion time and dual-task cost are the measures.
 
-This family contains 5 tasks and cross-lists 2 more.
+This family contains 6 tasks and cross-lists 2 more.
 
 ## [Digit Symbol Substitution](../hedtsk_digit_symbol_substitution.md)
 
@@ -16,6 +16,10 @@ Repetitive single-finger or sequence tapping at fastest or paced rates; taps-per
 ## [Mirror Tracing](../hedtsk_mirror_tracing.md)
 
 Tracing of a figure viewed only in a mirror; error and completion time across trials index visuomotor adaptation and procedural learning. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-visuomotor-adaptation">Visuomotor adaptation</a></span><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-fine-motor-control">Fine motor control</a></span><span><a href="../../processes/implicit_and_statistical_learning.html#hed-procedural-memory">Procedural memory</a></span><span><a href="../../processes/inhibitory_control_and_conflict_monitoring.html#hed-error-detection">Error detection</a></span><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-motor-planning">Motor planning</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>MTT</span><span>Mirror Drawing</span><span>Mirror Tracing</span></span></span>, <span class="pop" tabindex="0">4 variants<span class="pop-card"><span><a href="../hedtsk_mirror_tracing.html#variants">Computerized Mirror Tracing</a></span><span><a href="../hedtsk_mirror_tracing.html#variants">Rotation (Non-Mirror) Variants</a></span><span><a href="../hedtsk_mirror_tracing.html#variants">Prism Adaptation Analog</a></span><span><a href="../hedtsk_mirror_tracing.html#variants">Dual-Hand Mirror Tracing</a></span></span></span>.
+
+## [Motor Imagery](../hedtsk_motor_imagery.md)
+
+On a cue, the participant imagines making a movement of a part of the body - a hand, a foot, the tongue, the legs in walking - for a few seconds without moving; the measure is the brain activity recorded while the movement is imagined. Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-motor-planning">Motor planning</a></span><span><a href="../../processes/motor_preparation_timing_and_execution.html#hed-motor-preparation">Motor preparation</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Kinesthetic Motor Imagery</span><span>Imagined Movement</span><span>Motor Imagery Paradigm</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_motor_imagery.html#variants">Other Body Parts</a></span><span><a href="../hedtsk_motor_imagery.html#variants">Blocked Imagery</a></span><span><a href="../hedtsk_motor_imagery.html#variants">With Neurofeedback</a></span><span><a href="../hedtsk_motor_imagery.html#variants">Cursor Control</a></span><span><a href="../hedtsk_motor_imagery.html#variants">Imagined Walking with an Exoskeleton</a></span><span><a href="../hedtsk_motor_imagery.html#variants">Visual Imagery Instruction</a></span></span></span>.
 
 ## [Motor Sequence Learning](../hedtsk_motor_sequence_learning.md)
 
@@ -56,6 +60,7 @@ the alternative or the doubt. Comments go to the
 Digit Symbol Substitution <../hedtsk_digit_symbol_substitution>
 Finger Tapping <../hedtsk_finger_tapping>
 Mirror Tracing <../hedtsk_mirror_tracing>
+Motor Imagery <../hedtsk_motor_imagery>
 Motor Sequence Learning <../hedtsk_motor_sequence_learning>
 Psychological Refractory Period <../hedtsk_psychological_refractory_period>
 ```

@@ -1,0 +1,1277 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motivation and action monitoring. Biological Psychology, 72(2), 123-132.",
+    "doi": "10.1016/j.biopsycho.2005.08.007",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.biopsycho.2005.08.007",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "single afternoon session",
+      "description": "One afternoon session: written instructions and 15 min of practice, electrode application, then the task without a pause for 2 h 20 min, starting between 13:30 and 14:30, with the reward instruction shown before the last 20 min.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Procedure",
+          "quote": "Before the start of the experiment, subjects were given written task instructions, where after they were trained in performing the task, for 15 min."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Procedure",
+          "quote": "Following the application of the electrodes, subjects were seated in a dimly lit, sound-attenuated, electrically shielded room at 0.90 m from a 17 in. PC monitor."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Procedure",
+          "quote": "The experiment started between 13:30 and 14:30 h and lasted for 2 h and 20 min."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Procedure",
+          "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+        }
+      ],
+      "reasoning": "Every participant went through the same parts in the same order.",
+      "parts": [
+        {
+          "what": "written instructions and practice of the task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "15 min, before the electrodes were applied."
+        },
+        {
+          "what": "cued Simon task",
+          "task_label": "Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min",
+          "catalog_task": "",
+          "note": "2 h, then the reward message, then 20 min; no rest pauses."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min",
+      "experiment": "The only experiment of the paper: one continuous run of the task, 2 h to induce fatigue, then 20 min after an instruction that the best performers would be paid extra.",
+      "summary": "An arrow above the fixation asterisk points to the hand that will probably be needed; one second later an H or an S appears left or right of fixation, and the participant lifts the left index finger for H and the right for S, whatever the side, and may correct an error within half a second. This goes on without a break for 2 h 20 min; before the last 20 min a message on the screen says that performance will now be compared with other participants' and the best will receive 25 extra.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction, 1.1",
+            "quote": "The task we used was a modified version of the Simon task."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, 2.2 Stimuli",
+            "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+          }
+        ],
+        "reasoning": "Each letter is answered by an instructed mapping from letter to hand; the answer depends only on the letter in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "irrelevant_dimension",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "When stimulus location and response are on opposite sides, the stimulus is called incongruent (for example an H presented on the right side of the screen)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1",
+              "quote": "This kind of task induces response conflict as the presentation of the stimulus automatically activates the spatially corresponding response."
+            }
+          ],
+          "reasoning": "The side of the letter, which is to be ignored, favours the response on that side."
+        },
+        "cue": {
+          "value": "feature_cue",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "The arrow indicated the hand that would have to be used for response for the upcoming stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            }
+          ],
+          "reasoning": "The arrow says which hand the coming letter will call for, and is right on 80% of the trials. Because each letter has its own hand, the arrow also predicts which letter will come, which is why feature_cue is the closest value; but what the cue names is the response, not a feature of the target, and no value is a cue to the response. The gap is named in not_in_vocabulary."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": "The response depends on the letter on the screen alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": "Every letter calls for a response with one hand or the other; there are no no-go trials. The chance to correct an error after the response is not a demand to hold back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": "The participant says which of two letters is shown by the hand used."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the experiment, subjects were given written task instructions, where after they were trained in performing the task, for 15 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": "One mapping is described, and nothing says it changed during the run. The reward instruction changes the stakes, not the rule."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Every trial started with the presentation of an arrow cue (150 ms), 0.68 above the fixation point."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Finally, there was an interval of 400–600 ms before the start of the next trial."
+            }
+          ],
+          "reasoning": "Each trial starts with its cue and ends with an interval before the next."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": "Every trial has a letter to answer."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only",
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Subjects were instructed to lift their finger from the response button as quickly as possible when a target was presented, maintaining a high level of accuracy."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            }
+          ],
+          "reasoning": "For the first 2 h the participant is only asked to respond fast and accurately, the ordinary instruction. For the last 20 min money is promised to the best performers, an outcome to play for. Payment for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            }
+          ],
+          "reasoning": "Only an extra payment can be won; nothing can be lost."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.2",
+              "quote": "We stressed both accuracy and performance speed, so that subjects were free to choose the way in which they could improve their performance."
+            }
+          ],
+          "reasoning": "As presented, the payment goes to those who perform best compared with other subjects, with speed and accuracy both stressed."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.2",
+              "quote": "Here, we chose to motivate our subjects by offering them a monetary reward, as well as stressing that their performance would be compared to that of other participants (social comparison)."
+            }
+          ],
+          "reasoning": "The prize is money, but it goes only to the best performers among the participants, and the comparison with others is stressed as a motivator of its own. No value of what says that the player competes against others; the gap is named in not_in_vocabulary."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            }
+          ],
+          "reasoning": "The paper says the best performers would receive the payment; it does not say whether, or to how many, it was paid. Nothing suggests that it was not."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "none",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Procedure",
+            "quote": "In the first 2 h subjects performed the task to induce fatigue."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Procedure",
+            "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, 2.5.3 Motivation",
+            "quote": "we tested the difference on all the measures described above between the last interval before the motivation manipulation (interval six) and the interval after the motivation manipulation (interval seven)."
+          }
+        ],
+        "reasoning": "The run has two parts with the same rule: 2 h meant to induce fatigue, then 20 min after the reward instruction, and the comparison of the two is a main result. The phase values are about learning and decoders; none names a part in which an outcome is added to the same game. The gap is named in not_in_vocabulary."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "All stimuli were presented white on a black background."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli consisted of an H or an S (0.58 visual angle)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Every trial started with the presentation of an arrow cue (150 ms), 0.68 above the fixation point."
+            }
+          ],
+          "reasoning": "The targets are the letters H and S; the cue is an arrow. The fixation asterisk and the reward message on the screen are left out, as fixation marks and instructions."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "being_observed"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.2",
+              "quote": "Here, we chose to motivate our subjects by offering them a monetary reward, as well as stressing that their performance would be compared to that of other participants (social comparison)."
+            }
+          ],
+          "reasoning": "For the last 20 min the participant is told their performance will be compared with other subjects', a judgment of the participant that is part of the design."
+        },
+        "deception": {
+          "value": [
+            "purpose"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Subjects were told the study was aimed at investigating the neural correlates of cognitive control, they were unaware the study was about mental fatigue and motivation."
+            }
+          ],
+          "reasoning": "The participant is given an aim for the study, cognitive control, that hides its real subject, fatigue and motivation. The given aim is not false, since action monitoring is studied, so this is a mild cover story; it is coded because the participant is told a purpose other than the one the design depends on. Withholding the length of the session is not coded as deception."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Their index fingers rested on touch-sensitive response boxes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Following the application of the electrodes, subjects were seated in a dimly lit, sound-attenuated, electrically shielded room at 0.90 m from a 17 in. PC monitor."
+            }
+          ],
+          "reasoning": "The response boxes are touch-sensitive and the response is lifting the finger off the button, but the equipment is a response box with buttons, which keys_or_buttons covers; it does not register where it is touched, as touch_surface does."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Finally, there was an interval of 400–600 ms before the start of the next trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Congruent and incongruent stimuli were equiprobable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            }
+          ],
+          "reasoning": "A trial moves on at a 1200 ms deadline whether or not the participant responds. Valid and invalid cues and congruent and incongruent letters are not said to be blocked, and with 80% valid cues and equiprobable congruency they must be mixed within the run; the paper does not say how trials were ordered."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on accuracy or speed is described, during the run or at the end of it."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Subjects",
+              "quote": "Nineteen healthy participants (nine males), between 18 and 26 (M = 22) years of age, were recruited from the university population."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "150",
+          "unit": "ms (arrow cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Every trial started with the presentation of an arrow cue (150 ms), 0.68 above the fixation point."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "until the response, at most 1200",
+          "unit": "ms (letter)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1000",
+          "unit": "ms (cue onset to letter onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "One thousand milliseconds after cue onset, the imperative stimulus was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "correction_window",
+          "value": "500",
+          "unit": "ms after the response or the deadline",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "After this, there was a 500 ms interval, in which subjects had the opportunity to correct their erroneous response by giving the correct response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "400-600",
+          "unit": "ms (after the correction interval)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Finally, there was an interval of 400–600 ms before the start of the next trial."
+            }
+          ],
+          "reasoning": "The paper does not say whether the interval varied at random or how."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "80",
+          "unit": "% valid cues",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Congruent and incongruent stimuli were equiprobable."
+            }
+          ],
+          "reasoning": "Equiprobable congruent and incongruent stimuli are 50% each."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "2.2",
+          "unit": "degrees of visual angle, left or right of fixation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli were presented 2.28 left or right of the fixation point."
+            }
+          ],
+          "reasoning": "The extracted text reads 2.28; the 8 is the degree sign."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left or right index finger)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "3500-4000",
+          "unit": "trials in total",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Subjects completed between 3500 and 4000 trials during the entire experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "2 h 20 min without a pause: 2 h, then 20 min after the reward instruction",
+          "unit": "time on task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "The experiment started between 13:30 and 14:30 h and lasted for 2 h and 20 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "In the first 2 h subjects performed the task to induce fatigue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "No rest pauses were given during task performance."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "25",
+          "unit": "euro extra payment, to the best performers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            }
+          ],
+          "reasoning": "The extracted text shows the currency sign as s; the euro is inferred from the Dutch laboratory and the date."
+        }
+      ],
+      "material": "White letters H and S (0.5 degrees) shown left or right of a central asterisk on a black screen, each preceded by a white arrow cue above fixation.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the session the participant abstains from alcohol for 24 h and caffeine for 12 h.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Subjects were instructed to abstain from alcohol 24 h before the experiment and from caffeine containing substances 12 h before the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant arrives around noon, hands over their watch, and is told only that the session will end by 18.00 h.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "After arrival at the laboratory (between 12 and 1 p.m.), the subjects surrendered their watches."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "They had no knowledge of the length of the session other than that it would not last beyond 18.00 h."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant reads written instructions and practises the task for 15 min; electrodes are then applied.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the experiment, subjects were given written task instructions, where after they were trained in performing the task, for 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Following the application of the electrodes, subjects were seated in a dimly lit, sound-attenuated, electrically shielded room at 0.90 m from a 17 in. PC monitor."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits 0.9 m from the monitor in a dim, shielded room, with both index fingers resting on touch-sensitive response buttons.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Following the application of the electrodes, subjects were seated in a dimly lit, sound-attenuated, electrically shielded room at 0.90 m from a 17 in. PC monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Their index fingers rested on touch-sensitive response boxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial: an arrow appears for 150 ms above the fixation asterisk, pointing to the hand that will probably be needed (right on 80% of trials).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Every trial started with the presentation of an arrow cue (150 ms), 0.68 above the fixation point."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "The arrow indicated the hand that would have to be used for response for the upcoming stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "1000 ms after the arrow, an H or an S appears left or right of fixation; the participant lifts the left index finger for H and the right for S as fast as possible while staying accurate, ignoring the side.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "One thousand milliseconds after cue onset, the imperative stimulus was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli were presented 2.28 left or right of the fixation point."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Subjects were instructed to lift their finger from the response button as quickly as possible when a target was presented, maintaining a high level of accuracy."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The letter stays until the response or for 1200 ms; for the next 500 ms the participant may correct an error by giving the right response.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "After this, there was a 500 ms interval, in which subjects had the opportunity to correct their erroneous response by giving the correct response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 400-600 ms the next trial starts; trials follow without a pause for 2 h.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Finally, there was an interval of 400–600 ms before the start of the next trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "In the first 2 h subjects performed the task to induce fatigue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "No rest pauses were given during task performance."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 2 h a message on the screen says that from now on performance will be compared with other subjects' and the best will receive 25 extra; the task continues for 20 min.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Congruency: letter on the side of its response hand, on the other side",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "When stimulus location and response are on opposite sides, the stimulus is called incongruent (for example an H presented on the right side of the screen)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "Congruent and incongruent stimuli were equiprobable."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue validity: arrow points to the hand needed (80%), to the other hand (20%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.1 Performance",
+              "quote": "We tested the factors time on task (TOT, six levels), cue validity (VAL, two levels) and congruency (CON, two levels)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue direction: left, right (for the CNV)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.2 ERPs",
+              "quote": "For the CNV, we tested the factors TOT and CUE (left or right)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task: six successive 20-min intervals of the first 2 h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5 Data analysis",
+              "quote": "To investigate the effects of time on task, the data were divided into six time intervals of 20 min each."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Motivation: before the reward instruction (interval 6), after it (interval 7)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.3 Motivation",
+              "quote": "we tested the difference on all the measures described above between the last interval before the motivation manipulation (interval six) and the interval after the motivation manipulation (interval seven)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time of correct responses (hits: 150-1000 ms after the letter), and its standard deviation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.1 Performance",
+              "quote": "Reactions occurring within a 150–1000 ms interval after stimulus presentation were considered as hits."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.1.1",
+              "quote": "In addition, we found that RT variability increased with time on task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Errors: percentage of incorrect responses, and misses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.1.1",
+              "quote": "Accuracy was determined as percentage incorrect per stimulus category (i.e. false alarms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Post-error slowing: response time after an error compared with after a correct response",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.1.2",
+              "quote": "erroneous response compared to a correct response (458 versus 445 ms, F(1,18) = 5.44, p < 0.05)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Immediate corrections: percentage of errors corrected within the correction interval",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.1.2",
+              "quote": "The percentage of immediately corrected responses decreased from 73% in the first interval, to 39% in the sixth interval"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ne/ERN amplitude and latency at Cz, response-locked to errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2.1",
+              "quote": "Ne/ERN amplitude decreased with time on task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N2 amplitude and latency at Cz, stimulus-locked",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, 3.2.2",
+              "quote": "N2 amplitude was greater for incongruent stimuli compared to congruent stimuli"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "CNV amplitude at Cz, 600-1000 ms after cue onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.2 ERPs",
+              "quote": "For the CNV we tested the amplitude in the 600 ms–1000 ms time window after cue onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3 amplitude and latency at Pz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.2 ERPs",
+              "quote": "In addition to the Ne/ERN, N2 and CNV, we also measured P3 amplitude"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Speed-accuracy trade-off index from standard scores of RT and accuracy after the reward instruction",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.3 Motivation",
+              "quote": "An index of speed-accuracy trade-off was then calculated according to the method of Nietfeld and Bosma (2003)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_simon",
+        "hedvar_id": "",
+        "note": "A Simon task with letters, preceded on every trial by an 80%-valid arrow cue to the response hand, with a window to correct errors, run for 2 h 20 min without a break and with a reward instruction for the last 20 min. No Simon variant has a cue before the target or a time-on-task design."
+      },
+      "processes": [
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Therefore, we had subjects perform a task, which required a high degree of action monitoring, continuously for 2 h."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1",
+              "quote": "the N2 occurs prior to response execution on correct trials and is thought to reflect response conflict"
+            }
+          ],
+          "reasoning": "The task was chosen to demand action monitoring; the N2 is taken to index the detection of response conflict."
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1",
+              "quote": "This kind of task induces response conflict as the presentation of the stimulus automatically activates the spatially corresponding response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1",
+              "quote": "the Ne/ERN was thought to be specifically related to error detection processes"
+            }
+          ],
+          "reasoning": "The Ne/ERN is taken to index error detection."
+        },
+        {
+          "process_id": "hed_error_correction",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction, 1.1",
+              "quote": "These remedial actions can consist of immediate corrections and/or post error slowing (Rabbitt, 1966)."
+            }
+          ],
+          "reasoning": "Immediate corrections and post-error slowing are measured as remedial actions."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "a decrease in CNV amplitude which reflects reduced response preparation with increasing fatigue."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, 4.1",
+              "quote": "Subjects could use the advance information provided by the cue to prepare themselves for the upcoming stimulus."
+            }
+          ],
+          "reasoning": "The CNV between the cue and the letter is taken to index response preparation."
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, 4.1",
+              "quote": "Subjects seemed to have switched from a controlled, effortful strategy, requiring the detection of conflict, to a more passive strategy in which they increased their overall response latency."
+            }
+          ],
+          "reasoning": "The authors read the results as changes of strategy with fatigue and with motivation."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The task is performed without a break for 2 h 20 min to induce fatigue; the paper does not use this term."
+        },
+        {
+          "process_id": "hed_reward_anticipation",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The last 20 min are played for a promised reward; the paper speaks of motivation, not of this process."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 19,
+        "description": "Nineteen healthy participants (nine males), 18 to 26 years (M = 22), from the university population, all self-described right-handed, normal or corrected vision, no night shifts or prescription medication; paid for taking part. Split after the fact by a median split of a speed-accuracy index into a speed group (n = 10) and an accuracy group (n = 9)."
+      },
+      "recording": [
+        "EEG (22 channels, linked earlobes)",
+        "EOG (bipolar, horizontal and vertical)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule cue",
+          "proposed": "response_cue",
+          "description": "A cue before the target says which response (hand, finger, direction of movement) the coming target will probably call for, with a stated validity. It differs from feature_cue, which gives a feature of the target, and from location_cue, which says where the target will be. Another task in the class: the movement precuing task of Rosenbaum, where a precue gives the arm, direction or extent of the coming response. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "The arrow indicated the hand that would have to be used for response for the upcoming stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "This cue was valid in 80% of the trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "motivator what",
+          "proposed": "competition",
+          "description": "The player plays against others' performance: the outcome goes to those who rank best, or the player's score is compared with other players'. Here the money goes only to the best performers and the comparison is stressed. Register candidate cand_what__competition is the same idea; another task in the class is any game with a leaderboard.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction, 1.2",
+              "quote": "Here, we chose to motivate our subjects by offering them a monetary reward, as well as stressing that their performance would be compared to that of other participants (social comparison)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "phases",
+          "proposed": "stakes_change",
+          "description": "A later part of a task in which the same game goes on under a new incentive: an outcome is added, removed or changed partway through, and performance before and after is compared. Here a reward for the best performers is announced after 2 h. Another task in the class: a block design in which unrewarded baseline blocks are followed by rewarded blocks of the same task. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Procedure",
+              "quote": "Before the start of the last 20 min, a text was displayed on screen that informed the subject that from that time on, his performance would be compared to that of other subjects and that the subjects who performed best would receive s 25 extra payment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.5.3 Motivation",
+              "quote": "we tested the difference on all the measures described above between the last interval before the motivation manipulation (interval six) and the interval after the motivation manipulation (interval seven)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting correction_window",
+          "proposed": "correction_window",
+          "description": "Time after a response, or after the deadline, during which a second response is accepted to correct or change the first. Here 500 ms in which an error can be corrected. Another task in the class: a choice reaction task with immediate error correction (Rabbitt 1966), or a perceptual decision task that records changes of mind. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "After this, there was a 500 ms interval, in which subjects had the opportunity to correct their erroneous response by giving the correct response."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The run has two parts with the same rule, 2 h and then 20 min after a reward is announced, and their comparison is a main result; the model has no way to say that an incentive is added partway (a proposed phase value, stakes_change). The arrow before each letter names the hand to be used, with 80% validity, and the model can only call it a cue to a feature of the target (a proposed cue value, response_cue). Money goes only to the best performers, which the model cannot say as competition with others (a proposed motivator value, competition). The 500 ms in which an error may be corrected has no setting (a proposed setting, correction_window).",
+      "notes": "Not stated: whether the 400-600 ms interval was random, how trial types were ordered, what the practice trials were like, whether any feedback was given, the exact wording of the reward message, whether and to how many participants the 25 extra was paid, the currency (the extracted text shows s; euro is assumed), the timing of the response boxes, and the journal issue number (the text gives volume 72, pages 123-132). The response is lifting a finger from a touch-sensitive button, not pressing it. The speed and accuracy groups were formed after the fact, not assigned. The Discussion mentions an unpublished study of the same design in which accuracy was rewarded more than speed; it is not modeled because the paper gives no methods for it."
+    }
+  ]
+}

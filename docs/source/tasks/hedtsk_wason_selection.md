@@ -22,7 +22,7 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -80,7 +80,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Wason 2-4-6 Task (Related)
 
     `hedvar_wason_selection__wason_2_4_6_task_related`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-digits">digits</a>; feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - [Inductive reasoning](../processes/reasoning_and_problem_solving.md#hed-inductive-reasoning)
   - A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.
 ```

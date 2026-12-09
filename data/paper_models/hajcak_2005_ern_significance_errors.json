@@ -1,0 +1,1957 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the significance of errors. Psychophysiology, 42(2), 151-160.",
+    "doi": "10.1111/j.1469-8986.2005.00270.x",
+    "pmid": "",
+    "url": "https://doi.org/10.1111/j.1469-8986.2005.00270.x",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Experiment 1 session",
+      "description": "One EEG session of about 40 min: sensors and instructions, two practice blocks, then 12 blocks of the cued flanker task, each started by the participant.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 1, Methods, Procedure",
+          "quote": "After a brief description of the experiment, EEG sensors were attached and the participants were given detailed task instructions."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Methods, Procedure",
+          "quote": "They were then given two blocks of 48 practice trials during which both speed and accuracy were emphasized."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Methods, Procedure",
+          "quote": "the experiment commenced and consisted of 12 blocks of 48 trials (576 total trials) with each block initiated by the participants at their own pace."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Methods, Procedure",
+          "quote": "The entire procedure lasted approximately 40 min."
+        }
+      ],
+      "reasoning": "The parts follow one another in the order the procedure gives.",
+      "parts": [
+        {
+          "what": "EEG setup and task instructions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "practice of the flanker task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "2 blocks of 48 trials, speed and accuracy emphasized."
+        },
+        {
+          "what": "cued flanker task",
+          "task_label": "Arrowhead flanker task with 5- or 100-point cues",
+          "catalog_task": "",
+          "note": "12 blocks of 48 trials."
+        }
+      ]
+    },
+    {
+      "label": "Experiment 2 session",
+      "description": "One EEG session with other participants: setup and practice as in Experiment 1, then the flanker task in the evaluation and the control condition, about 20 min each with a 5-min break between; order counterbalanced.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Procedures",
+          "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Procedures",
+          "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+        }
+      ],
+      "reasoning": "Half the participants did the control condition first. Setup and practice are taken from Experiment 1, which the paper says the procedure followed.",
+      "parts": [
+        {
+          "what": "EEG setup, instructions and practice",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Inferred from Experiment 1."
+        },
+        {
+          "what": "flanker task, first condition (evaluation or control)",
+          "task_label": "Arrowhead flanker task under evaluation and control conditions",
+          "catalog_task": "",
+          "note": "12 blocks of 48 trials, about 20 min."
+        },
+        {
+          "what": "break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "5 min."
+        },
+        {
+          "what": "flanker task, second condition (the other one)",
+          "task_label": "Arrowhead flanker task under evaluation and control conditions",
+          "catalog_task": "",
+          "note": "12 blocks of 48 trials, about 20 min; if control, told no evaluation will take place."
+        },
+        {
+          "what": "false feedback: told they performed above average",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "At the conclusion of the experiment."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Arrowhead flanker task with 5- or 100-point cues",
+      "experiment": "Experiment 1",
+      "summary": "Before each trial a '5' or a '100' on the screen says how many points the trial is worth. A row of five arrowheads then appears for 200 ms and the participant clicks the left or right mouse button for the direction of the centre arrowhead, ignoring the four around it. The participant is told that points earned by being fast and accurate will be converted to money; in fact pay did not depend on performance.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Methods, Task",
+            "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+          }
+        ],
+        "reasoning": "Each trial is answered by applying an instructed rule (button for the direction of the centre arrowhead) to the display in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The four flanking arrowheads point the same way as the centre one on congruent trials and the other way on incongruent trials, so they call for the other response."
+        },
+        "cue": {
+          "value": "incentive_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "participants performed an arrowhead version of a flanker task in which each trial was preceded by either a"
+            }
+          ],
+          "reasoning": "A 5 or 100 shown before the arrowheads says how many points the coming trial is worth: a cue of what can be won on the trial."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The response depends only on the arrowhead on the screen."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "A left or right button press is asked for on every trial; no trial calls for holding back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The participant says which way the centre arrowhead points."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The same direction-to-button rule holds throughout; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": "Each trial is one display followed by a pause."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "Every trial calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "Participants were instructed to earn as many points as possible and were told that points would be converted to money at the conclusion of the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": "Points, said to be converted to money, are earned on each trial."
+        },
+        "sign": {
+          "value": "gain",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": "Points can only be earned; no loss of points is described."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": "As presented to the participant, points are earned by responding fast and accurately."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Participants were told to earn as many points as possible and that points would be converted to money at the conclusion of the experiment."
+            }
+          ],
+          "reasoning": "The tally is points, but the participant is told the points will be converted to money, so the outcome as presented is money; the value `points` is for a tally with no stated value outside the game."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Participants",
+              "quote": "Participants were told that they could earn bonus money based on their performance, but, in fact, performance was unrelated to subject remuneration."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Participants",
+              "quote": "All participants received $5 for their participation."
+            }
+          ],
+          "reasoning": "The participant is told the points will be paid as money, so the outcome as presented is `paid`; the motivators are answered as the task is presented to the player. That every participant in fact received the same 5 dollars whatever the performance is recorded under the facet deception, not here."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Methods, Procedure",
+            "quote": "They were then given two blocks of 48 practice trials during which both speed and accuracy were emphasized."
+          }
+        ],
+        "reasoning": "Two practice blocks come before the task but are practice of the same game, not a phase with a different job."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Arrowheads were presented in white font against a black background, and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols",
+            "value_amounts"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            }
+          ],
+          "reasoning": "The task material is arrowheads (symbols); the cue is a number giving the point value of the trial (value_amounts). The fixation mark is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Participants",
+              "quote": "Participants were told that they could earn bonus money based on their performance, but, in fact, performance was unrelated to subject remuneration."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Participants were told to earn as many points as possible and that points would be converted to money at the conclusion of the experiment."
+            }
+          ],
+          "reasoning": "The participant is told that points earned by fast and accurate responding will be converted to bonus money, but pay was the same for everyone. This is a false belief about what rides on performance, not about a result shown (`result`), a partner (`partner`) or the purpose of the task (`purpose`), so no value fits. The gap is named in not_in_vocabulary."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Arrowheads were presented in white font against a black background, and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "The responses are the left and right buttons of a mouse; the arrowheads are shown on a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The interval between the offset of the imperative stimulus and the onset of the following cue varied between 1700 and 2300 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The stimuli were presented randomly such that 50% of trials were congruent."
+            }
+          ],
+          "reasoning": "The program sets the timing of cue, arrowheads and interval whatever the participant does; 5- and 100-point trials and congruent and incongruent trials are mixed at random within blocks. Blocks start when the participant is ready, but trials within a block do not wait."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no feedback on trials, points or a running score; the participant does not seem to learn the points earned. This is an assumption from silence."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Participants",
+              "quote": "Twenty-two undergraduate students (21 women) in an upper level psychology class participated in the current experiment for extra credit."
+            }
+          ],
+          "reasoning": "Undergraduate students; no ages are given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_magnitude",
+          "value": "5 or 100",
+          "unit": "points per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2000",
+          "unit": "ms (point cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (arrowheads)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "200-800",
+          "unit": "ms, from cue offset to arrowhead onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": "The blank time between the two stimuli of one trial, cue and target."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1700-2300",
+          "unit": "ms, from arrowhead offset to the next cue",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The interval between the offset of the imperative stimulus and the onset of the following cue varied between 1700 and 2300 ms."
+            }
+          ],
+          "reasoning": "The response falls inside this interval; a fixation mark comes just before the arrowheads."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The stimuli were presented randomly such that 50% of trials were congruent."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "none",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": "No explicit deadline; trials with RTs outside 200-800 ms were left out of the ERP averages, which the participant was not told of."
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "arrowheads per display",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "mouse buttons",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "576 in 12 blocks of 48, after 2 practice blocks of 48",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "the experiment commenced and consisted of 12 blocks of 48 trials (576 total trials) with each block initiated by the participants at their own pace."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "They were then given two blocks of 48 practice trials during which both speed and accuracy were emphasized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 40",
+          "unit": "min (whole procedure)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "The entire procedure lasted approximately 40 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Rows of five white arrowheads on a black background (left- or right-pointing centre arrowhead with flankers pointing the same or the other way), about 1.3 by 9.2 degrees of visual angle, each preceded by a fixation mark and by a '5' or '100' point cue.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "EEG sensors are attached and the participant gets detailed instructions: earn as many points as possible, points come from responding fast and accurately, and points will be converted to money.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "After a brief description of the experiment, EEG sensors were attached and the participants were given detailed task instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Participants were told to earn as many points as possible and that points would be converted to money at the conclusion of the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two practice blocks of 48 trials are run, with speed and accuracy both emphasized.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "They were then given two blocks of 48 practice trials during which both speed and accuracy were emphasized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block of 48 trials starts when the participant is ready.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "the experiment commenced and consisted of 12 blocks of 48 trials (576 total trials) with each block initiated by the participants at their own pace."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A '5' or '100' appears for 2 s, saying how many points the coming trial is worth.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 200 to 800 ms a fixation mark appears and then five arrowheads in the centre of the screen for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "A fixation mark (1) was presented just prior to the onset of each stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the left or right mouse button for the direction of the centre arrowhead.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next cue comes 1700 to 2300 ms after the arrowheads go off; no feedback is described.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The interval between the offset of the imperative stimulus and the onset of the following cue varied between 1700 and 2300 ms."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial value: 5 points, 100 points (cued before each trial, random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In Experiment 1, low and high monetary value errors were compared to evaluate the effect of trial value on the ERN."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Flanker congruency: congruent, incongruent (50% each, random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The stimuli were presented randomly such that 50% of trials were congruent."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time on correct and error trials, and on congruent and incongruent correct trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Measures",
+              "quote": "Table 1 also presents the RTs for both congruent and incongruent correct trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of errors and accuracy (percent correct)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral Measures",
+              "quote": "Because the number of rejected trials could vary between conditions, the number of errors and percentage correct are not redundant behavioral measures, and both are reported."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERN and CRN: mean voltage 0-100 ms after the response at Fz, Cz and Pz, baseline 100 ms before the response",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "Both the ERN and CRN were then defined as the average voltage in the window from 0 to 100 ms post-response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Difference wave of 100-point minus 5-point errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 2 caption",
+              "quote": "Figure 2. Difference waveforms at Fz, Cz, and Pz for 100-point minus 5-point errors (top) and evaluation-control errors (bottom)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked P300: most positive peak 300-600 ms after arrowhead onset, on correct congruent and incongruent trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "The P300 was defined in the averaged ERP of each participant as the most positive peak in a 300–600-ms window following stimulus onset, relative to the first data point as a baseline."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Principal components analysis of the response-locked ERP (footnote 1, not reported in detail)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, footnote 1",
+              "quote": "we performed a principal components analysis (PCA) to further examine this issue."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The arrow flanker of the standard form, with a cue before each trial giving its point value (5 or 100) and points said to be paid as money. No flanker variant has a per-trial incentive cue."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "To examine whether the ERN is sensitive to the value of errors, the motivational significance of errors was manipulated in two experiments."
+            }
+          ],
+          "reasoning": "The ERN is the measure the study is about, and the paper treats it as the signal of error detection and its sensitivity to the value of errors."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "the ERN and CRN are potentially similar medial frontal negativities that are related to evaluative functions during response monitoring."
+            }
+          ],
+          "reasoning": "The paper frames the ERN and CRN as response monitoring of one's own performance."
+        },
+        {
+          "process_id": "hed_reward_anticipation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "cue indicating the point value of the upcoming trial."
+            }
+          ],
+          "reasoning": "The point cue before each trial predicts what can be won; the paper does not analyse the response to the cue."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two undergraduate students (21 women) in an upper level psychology class, for extra credit and 5 dollars; 2 were excluded for near perfect performance, leaving 20. Ages not given."
+      },
+      "recording": [
+        "EEG (Fz, Cz, Pz, mastoids; tin electrodes, referenced to Cz, re-referenced to averaged mastoids, 200 Hz)",
+        "EOG (vertical, above and below the right eye)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet deception",
+          "proposed": "stakes",
+          "description": "The participant is misled about what rides on performance: an outcome or consequence said to follow from how they do that does not follow (a bonus that is not paid, an evaluation that is not carried out, as in Experiment 2 of this paper). Differs from `result`, which is about what the participant is shown as the result. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Participants",
+              "quote": "Participants were told that they could earn bonus money based on their performance, but, in fact, performance was unrelated to subject remuneration."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The participant is told that points become money, and in fact everyone is paid the same. The motivators are answered as the task is presented, so they show a paid, performance-based reward; that it was not paid can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.",
+      "notes": "Not stated: how points were scored (what counted as fast enough), whether points or a score were ever shown, the share of 5- and 100-point trials, the response hand, the participants' ages, and the exact fixation mark (the extracted text shows '(1)'). The arrowhead strings in the extracted text are garbled ('ooooo' for the left-pointing displays). The text says the Experiment 1 difference wave subtracts correct from error averages, while the Figure 2 caption says 100-point minus 5-point errors; the measurement follows the caption. The 2 participants with near perfect performance were dropped because they made too few errors for an ERN average."
+    },
+    {
+      "task_label": "Arrowhead flanker task under evaluation and control conditions",
+      "experiment": "Experiment 2 (different participants)",
+      "summary": "The same arrowhead flanker task with no point cues, done twice, about 20 min each. In the evaluation condition a male research assistant sits half a metre away at a laptop said to receive the participant's speed and accuracy and to compare them with other students; in the control condition he is absent and the participant is only encouraged to be fast and accurate. No evaluation actually took place, and at the end every participant was told they had performed above average.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task",
+            "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 1, Methods, Task",
+            "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+          }
+        ],
+        "reasoning": "The task is the flanker task of Experiment 1: an instructed rule applied to the display."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The four flanking arrowheads point the same way as the centre one on congruent trials and the other way on incongruent trials, so they call for the other response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "In this experiment, participants again performed the arrowhead version of the flanker task; in this case, however, there were no cues indicating points that could be earned."
+            }
+          ],
+          "reasoning": "There were no cues before the arrowheads in this experiment."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The response depends only on the arrowhead on the screen."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "A left or right button press is asked for on every trial; no trial calls for holding back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The participant says which way the centre arrowhead points."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "The same direction-to-button rule holds throughout; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": "Each trial is one display followed by a pause."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": "Every trial calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome",
+            "instructions_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were also told that they would receive feedback about how they compared to others at the completion of the study."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "During the control condition, the evaluator was not present in the room and the participant was simply encouraged to be both fast and accurate."
+            }
+          ],
+          "reasoning": "In the evaluation condition the participant performs for a social outcome: an evaluator compares their speed and accuracy with other students' and they are promised feedback on how they compared. In the control condition nothing rides on performance and the participant is only encouraged to be fast and accurate. Both values are listed because the task is run in both conditions."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            }
+          ],
+          "reasoning": "A comparison with other students can come out better or worse, so the social outcome can be favourable or unfavourable."
+        },
+        "earned_by": {
+          "value": "performance",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            }
+          ],
+          "reasoning": "As presented, the evaluation is of the speed and accuracy of the participant's performance."
+        },
+        "what": {
+          "value": [
+            "social"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "In the evaluation condition, participants performed the flanker task seated approximately 0.5 m from a male research assistant."
+            }
+          ],
+          "reasoning": "Being judged by an observer and compared with peers is a social outcome. The register candidate cand_what__competition (a score against other players) is close but the participant does not compete with anyone present."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average."
+            }
+          ],
+          "reasoning": "The promised feedback was delivered at the end (every participant was told they performed above average); that it was not based on performance is recorded under deception."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Procedures",
+            "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+          }
+        ],
+        "reasoning": "The two conditions are two runs of the same game with different stakes, not phases with different jobs."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Arrowheads were presented in white font against a black background, and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            }
+          ],
+          "reasoning": "Arrowheads; there are no point cues in this experiment. The fixation mark is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "being_observed"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "In the evaluation condition, participants performed the flanker task seated approximately 0.5 m from a male research assistant."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            }
+          ],
+          "reasoning": "In the evaluation condition an evaluator sits near the participant and is said to judge their performance. He does not take part in the task, so `social_interaction` is not listed."
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            }
+          ],
+          "reasoning": "The comparison with others given at the end is arranged (everyone is told they performed above average) and presented as the participant's own result, which is `result`. The main false belief, that an evaluator is receiving and judging the performance online, is about what rides on performance and has no value, so the fit is nearest. `partner` was considered: the research assistant is real and present, but he is not presented as a partner in the task. The gap is named in not_in_vocabulary."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Arrowheads were presented in white font against a black background, and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "The responses are the left and right buttons of a mouse; the arrowheads are shown on a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "cues in this experiment, the interval between offset of the imperative stimulus and the following imperative stimulus varied between 1700 and 2300 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+            }
+          ],
+          "reasoning": "The program sets the timing; the evaluation and control conditions are each run as their own set of 12 blocks; congruent and incongruent trials are mixed within blocks (from Experiment 1)."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were also told that they would receive feedback about how they compared to others at the completion of the study."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average."
+            }
+          ],
+          "reasoning": "A summary of how the participant compared with others is given at the end of the study, the same for everyone. No trial feedback is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Participants",
+              "quote": "Nineteen undergraduate students (12 men) were recruited through the University of Delaware Psychology Department subject pool to participate in the current study."
+            }
+          ],
+          "reasoning": "Undergraduate students; no ages are given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (arrowheads)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
+            }
+          ],
+          "reasoning": "Taken from the task of Experiment 1, which the paper says was used again."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1700-2300",
+          "unit": "ms, from arrowhead offset to the next arrowhead onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "cues in this experiment, the interval between offset of the imperative stimulus and the following imperative stimulus varied between 1700 and 2300 ms."
+            }
+          ],
+          "reasoning": "The paper calls it the interval between offset of the imperative stimulus and the following imperative stimulus; each display is answered on its own."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "The stimuli were presented randomly such that 50% of trials were congruent."
+            }
+          ],
+          "reasoning": "From the task of Experiment 1."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "none",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
+            }
+          ],
+          "reasoning": "Procedures were identical to Experiment 1, which had no explicit deadline."
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "arrowheads per display",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "Throughout the task, participants were shown sets of five arrowheads"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "mouse buttons",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Task",
+              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "576 in 12 blocks of 48 per condition (1152 in all)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+            }
+          ],
+          "reasoning": "Practice is not mentioned for this experiment; if procedures were identical, two practice blocks of 48 came first."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 20",
+          "unit": "min per condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Rows of five white arrowheads on a black background, as in Experiment 1, without point cues.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "EEG sensors are attached and the participant is instructed and practises as in Experiment 1.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "After a brief description of the experiment, EEG sensors were attached and the participants were given detailed task instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "They were then given two blocks of 48 practice trials during which both speed and accuracy were emphasized."
+            }
+          ],
+          "reasoning": "The paper says all procedures were identical to Experiment 1 apart from the trial numbers and the conditions; practice is not mentioned for this experiment."
+        },
+        {
+          "text": "Evaluation condition: a male research assistant sits about 0.5 m away at a desk with a laptop connected to the participant's computer. The participant is told he receives their speed and accuracy throughout and compares them with other University of Delaware students, and that they will hear at the end how they compared.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "In the evaluation condition, participants performed the flanker task seated approximately 0.5 m from a male research assistant."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "The evaluator was seated at a desk with a laptop computer that was connected to the participant’s computer."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were told that the evaluator would receive information about the speed and accuracy of their performance throughout the task, and would compare their performance to that of other University of Delaware students who had completed the task before."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Participants were also told that they would receive feedback about how they compared to others at the completion of the study."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Control condition: the evaluator is out of the room and the participant is encouraged to be fast and accurate; when this condition comes second the participant is told that no formal evaluation will take place.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "During the control condition, the evaluator was not present in the room and the participant was simply encouraged to be both fast and accurate."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "If the control condition was second, the participant was told explicitly that no formal performance evaluation would take place."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In each condition, 12 blocks of 48 trials: a fixation mark and five arrowheads for 200 ms, a left or right mouse click for the centre arrowhead, and 1700 to 2300 ms to the next arrowheads.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "cues in this experiment, the interval between offset of the imperative stimulus and the following imperative stimulus varied between 1700 and 2300 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 5-min break separates the two conditions, whose order is counterbalanced across participants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end every participant is told they performed above average; no evaluation was done.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Condition: evaluation (observer present, performance said to be judged and compared), control (no observer, no evaluation); within participants, in separate halves",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "During the evaluation condition, the participants were told that their performance was being evaluated online by a research assistant, and that the research assistant would compare the participant’s performance to other students who had performed the task."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "During the control condition, the evaluator was not present in the room and the participant was simply encouraged to be both fast and accurate."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition order: control first (9 participants), evaluation first (the others)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+            }
+          ],
+          "reasoning": "A counterbalancing factor, not analysed in the paper."
+        },
+        {
+          "text": "Flanker congruency: congruent, incongruent",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "Table 2 also presents the RTs for both congruent and incongruent correct trials."
+            }
+          ],
+          "reasoning": "Congruency is not restated for this experiment but the task is that of Experiment 1 and the results compare congruent and incongruent trials."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time on correct and error trials, and on congruent and incongruent correct trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavioral Measures",
+              "quote": "Table 2 also presents the RTs for both congruent and incongruent correct trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of errors and error rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Behavioral Measures",
+              "quote": "Subjects did not differ in terms of either the total number of errors, F(1,17) 5 2.94, p>.10, or average error rate between conditions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERN and CRN: mean voltage 0-100 ms after the response at Fz, Cz and Pz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "All psychophysiological recording, data reduction, and data analysis procedures for this study were identical to those utilized in Experiment 1."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "Both the ERN and CRN were then defined as the average voltage in the window from 0 to 100 ms post-response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Difference wave of evaluation minus control errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results, Response-Locked ERPs",
+              "quote": "Difference waves were computed by subtracting ERP averages obtained on error trials in the control condition from ERP averages obtained on error trials in the evaluation condition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked P300 on correct congruent and incongruent trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "All psychophysiological recording, data reduction, and data analysis procedures for this study were identical to those utilized in Experiment 1."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Psychophysiological Recording, Data Reduction, and Analysis",
+              "quote": "The P300 was defined in the averaged ERP of each participant as the most positive peak in a 300–600-ms window following stimulus onset, relative to the first data point as a baseline."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The arrow flanker of the standard form, run once under a staged social evaluation (an observer said to judge and compare performance) and once without. No flanker variant has an evaluation condition."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In Experiment 2, subjects performed a flanker task both while their performance was being evaluated and during a control condition."
+            }
+          ],
+          "reasoning": "The ERN under evaluation is the measure of interest."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "the ERN and CRN are potentially similar medial frontal negativities that are related to evaluative functions during response monitoring."
+            }
+          ],
+          "reasoning": "The paper frames the ERN and CRN as response monitoring."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 19,
+        "description": "Nineteen undergraduate students (12 men) from the University of Delaware Psychology Department subject pool, for course credit; 1 lost to a technical malfunction, leaving 18. Not the participants of Experiment 1. Ages not given."
+      },
+      "recording": [
+        "EEG (Fz, Cz, Pz, mastoids; as in Experiment 1)",
+        "EOG (vertical; as in Experiment 1)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet deception",
+          "proposed": "stakes",
+          "description": "The participant is misled about what rides on performance: here, that an observer receives and judges their speed and accuracy and compares it with other students, when no evaluation is done. The class also takes in a performance bonus that is not paid (Experiment 1 of this paper). No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Procedures",
+              "quote": "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "One entry covers both the evaluation and the control condition, so the incentive lists two values and the model does not say which condition each belongs to. That no evaluation was in fact carried out can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.",
+      "notes": "Not stated for this experiment: practice trials, instructions beyond those for the two conditions, the stimulus timing (taken from Experiment 1), the participants' ages, whether participants believed the evaluation, and how the evaluator behaved during the task. The behavioral results of Experiment 2 speak of 'Trial Value' and F(1,19) for the congruency analysis, apparently carried over from Experiment 1."
+    }
+  ]
+}

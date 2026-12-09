@@ -1,0 +1,2314 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
+    "doi": "10.1037/xlm0001341",
+    "pmid": "",
+    "url": "https://doi.org/10.1037/xlm0001341",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004706",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004706"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004706",
+        "url": "https://openneuro.org/datasets/ds004706"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published journal version (Journal of Experimental Psychology: Learning, Memory, and Cognition, 2024, 50(9), 1404-1420, with the APA copyright notice); full text extracted from the PDF. It refers no methods to a supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004706 (OpenNeuro ds004706): the read-only and closed-loop phases of the experiment. The mirror holds no events sidecar for this dataset.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "first session",
+      "description": "Town learning, then a first block of one practice delivery day and two test delivery days followed by cumulative free recall; a break of about 10 min; then a block of five delivery days and cumulative free recall. Each delivery day is followed by immediate free recall and then cued recall.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, Courier task, Game Play",
+          "quote": "The first session was a special case, in which the first block of trials prior to the break consisted of the town learning phase, one practice delivery day, two test delivery days, and cumulative free recall."
+        },
+        {
+          "source": "paper",
+          "where": "Method, Courier task, Game Play",
+          "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+        }
+      ],
+      "reasoning": "The paper describes one fixed sequence.",
+      "parts": [
+        {
+          "what": "town learning",
+          "task_label": "Town learning task",
+          "catalog_task": "",
+          "note": "Once, before the first delivery day."
+        },
+        {
+          "what": "practice delivery day",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "One practice delivery day; its tests are not described."
+        },
+        {
+          "what": "delivery day with immediate free recall",
+          "task_label": "Courier task delivery day with immediate free recall",
+          "catalog_task": "",
+          "note": "Two test delivery days in the first block, five in the second."
+        },
+        {
+          "what": "cued recall",
+          "task_label": "Cued recall task",
+          "catalog_task": "",
+          "note": "After the free recall of each delivery day."
+        },
+        {
+          "what": "cumulative free recall",
+          "task_label": "Cumulative free recall",
+          "catalog_task": "",
+          "note": "2 min, at the end of each block."
+        },
+        {
+          "what": "break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 10 min between the blocks; electrode gel was reapplied."
+        }
+      ]
+    },
+    {
+      "label": "later sessions",
+      "description": "Two identical blocks, each of five delivery days (each followed by immediate free recall and cued recall) and a 2-min cumulative free recall, separated by a break of about 10 min. About 90 min in all; two to seven such sessions per participant.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, Courier task, Game Play",
+          "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Method, Courier task, Game Play",
+          "quote": "Sessions varied in timing based on the efficiency of navigation, with an average duration of roughly 90 min."
+        }
+      ],
+      "reasoning": "",
+      "parts": [
+        {
+          "what": "delivery day with immediate free recall",
+          "task_label": "Courier task delivery day with immediate free recall",
+          "catalog_task": "",
+          "note": "Five per block."
+        },
+        {
+          "what": "cued recall",
+          "task_label": "Cued recall task",
+          "catalog_task": "",
+          "note": "After the free recall of each delivery day."
+        },
+        {
+          "what": "cumulative free recall",
+          "task_label": "Cumulative free recall",
+          "catalog_task": "",
+          "note": "At the end of each block."
+        },
+        {
+          "what": "break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 10 min between the two blocks."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Town learning task",
+      "experiment": "Done once, at the start of the first session, before the first delivery day.",
+      "summary": "Riding a bicycle through a virtual town with a game controller, the participant goes to each of the 17 businesses in turn as on-screen instructions name them. Nothing is delivered and nothing is to be remembered; an arrow on the street shows the way if the participant takes longer than 12 s.",
+      "game_type": {
+        "value": "navigate",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Courier task, Game Play",
+            "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+          }
+        ],
+        "reasoning": "The job is to travel through the town to each named business; there is no memory test or response other than the travel."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment for performance, points or reward is mentioned. The courier role is a cover story for the job, not something won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single familiarization run with no phases of its own; it serves as a lead-in to the delivery days."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": "Instructions are on screen and the town is seen; no sound is described for this task."
+        },
+        "stimulus_type": {
+          "value": [
+            "scenes"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Virtual Town",
+              "quote": "The virtual town consisted of 17 businesses and 13 nonidentified buildings"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Virtual Town",
+              "quote": "All businesses were visually distinct, with various unique features (including large banners displaying the businesses’ names) identifiable from a distance"
+            }
+          ],
+          "reasoning": "The rendered town, its businesses and street views are computer-rendered places."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects navigated using the joystick and buttons on a video game controller."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."
+            }
+          ],
+          "reasoning": "A video game controller with a joystick and buttons; the town was shown on a desktop display."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": "Each next business is named when the participant reaches the current one, so the run waits for the participant's travel; the paper implies this rather than stating it."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned; the arrow after 12 s is guidance, not feedback."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
+            }
+          ],
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "17",
+          "unit": "businesses to reach",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A virtual town of 17 businesses with name banners, 13 unnamed buildings, a park and props; on-screen instructions naming the next business.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "An on-screen instruction names a business to go to.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rides through the town with the controller's joystick and buttons to reach it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects navigated using the joystick and buttons on a video game controller."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the participant has been travelling for 12 s, an arrow on the street points toward the business.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "In the town learning phase and on each delivery day, an arrow dynamically pointing in the direction of the target location appeared on the street after 12 s of navigating to ensure the experiment ran within a reasonable window of time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On arrival the next business is named, until all 17 have been visited in a pseudorandom order.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Before starting the first delivery day of the first session, subjects participated in a “town learning” task. During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": "The paper gives the order and the on-screen instructions; that each comes on arrival follows from the delivery-day procedure."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "None reported for this task.",
+          "basis": "inferred",
+          "evidence": [],
+          "reasoning": "The paper reports no measure taken from town learning; excess path length is reported for the delivery days."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The navigate tasks of the catalog are the virtual radial arm maze and the virtual Morris water maze; going to named landmarks in a town follows neither procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Virtual Town",
+              "quote": "For a given subject, the locations of businesses remained consistent across all sessions."
+            }
+          ],
+          "reasoning": "The run lets the participant learn where the businesses are, and the layout stays the same in later sessions."
+        }
+      ],
+      "participants": {
+        "n": 30,
+        "description": "Thirty young adults (ages 18-27, 13 female) from the students and staff of the University of Pennsylvania and nearby institutions, each with three to eight sessions; 50 consented, 9 dropped for scheduling and 11 for motion sickness."
+      },
+      "recording": [
+        "EEG (128 channels, BioSemi Active-Two, 2048 Hz)",
+        "Audio of spoken recalls",
+        "Navigation path in the virtual town"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game type Navigate has no rule answers, so the model does not say that the participant rides to each of 17 businesses in turn as they are named, or that an arrow shows the way after 12 s; that is only in the procedure and the settings.",
+      "notes": "The paper does not say whether EEG was analyzed or recorded in usable form during town learning, how long it took, or whether the participant was told the layout would matter later."
+    },
+    {
+      "task_label": "Courier task delivery day with immediate free recall",
+      "experiment": "The main task: 10 delivery days per session (two blocks of five), 8 in the first session (a first block of one practice and two test days); 27 to 77 test delivery days per participant over three to eight sessions. Each delivery day is followed by the cued recall task, and each block of five by cumulative free recall, modeled as separate entries.",
+      "summary": "The participant rides a bicycle through a virtual town to a series of named businesses. On reaching each of the first 15, a word naming the item delivered there is shown and spoken. At the 16th business the screen goes black, a beep sounds, and the participant has 90 s to say aloud as many of the day's 15 items as possible, in any order.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+          }
+        ],
+        "reasoning": "Items are taken in during the route and recalled at its end; the travel between items is a second game, recorded under combined_with."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "These words, aka delivered items, are never repeated within a session."
+            }
+          ],
+          "reasoning": "Each delivery day has its own 15 items, studied once; items are not repeated within a session."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described."
+        },
+        "interval_filler": {
+          "value": "distraction",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."
+            }
+          ],
+          "reasoning": "Between the last item and the recall, the participant rides to a 16th business; travelling is a job unrelated to the items. The same travel comes between items, recorded under combined_with."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivery day consisted of a navigation phase followed by two recall tasks"
+            }
+          ],
+          "reasoning": "All items of a delivery day are delivered before any test."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Spectral Correlates of Successful Memory Encoding and Retrieval",
+              "quote": "subjects must navigate to a business at the beginning of the encoding period prior to the presentation of the first to-be-remembered item, which takes 16 s on average."
+            }
+          ],
+          "reasoning": "A day's 15 items are spread over 15 journeys through the town (about 16 s on average for the first), so the early items are held for minutes before recall; the paper does not give the length of a delivery day."
+        },
+        "studied_material": {
+          "value": "items_with_context",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Upon arrival at each location, subjects learned what item they delivered."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivered item was semantically related to its target business. However, items within a delivery day bore no particular semantic relation to one another."
+            }
+          ],
+          "reasoning": "Each item is learned at a particular business in a place in the town, and the paper analyzes recall by the spatial distance between delivery locations as well as by order; the item comes with where it was delivered."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": "The participant is asked to recall all delivered items; the wording of the study instruction is not given."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "At the moment of study the word is shown and spoken and nothing is asked about it; the travel between items is modeled as a combined game."
+        },
+        "test_form": {
+          "value": "free_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment for performance, points or reward is mentioned. The courier role is a cover story for the job, not something won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Subjects",
+            "quote": "The data collected from this experiment acted as training data for a separate experiment."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README",
+            "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
+          }
+        ],
+        "reasoning": "The sessions of this paper had no classifier acting on the recording; the paper says their data were the training data for a separate experiment, and the dataset README calls them read-only sessions that train the models for later closed-loop sessions. The paper does not describe the phase that follows, which belongs to the separate experiment. The closed-loop sessions are not part of this paper and are not modeled."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "Each word is shown and dictated aloud; the town is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "scenes",
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."
+            }
+          ],
+          "reasoning": "Words for the items and the rendered town. The beep that starts recall is a simple signal sound, which tones covers."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects navigated using the joystick and buttons on a video game controller."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Vocal responses were recorded and"
+            }
+          ],
+          "reasoning": "The controller and screen are stated; a microphone is inferred from the recorded vocal responses. The device that played the spoken words and the beep is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
+            }
+          ],
+          "reasoning": "Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on recall is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
+            }
+          ],
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "15",
+          "unit": "items per delivery day",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1600",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "90",
+          "unit": "s of free recall",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "10 per session in two blocks of five; 8 in the first session (a first block of 1 practice and 2 test days); 27 to 77 test delivery days per participant (the Introduction gives 30 to 80); 1,840 in all",
+          "unit": "delivery days",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "The first session was a special case, in which the first block of trials prior to the break consisted of the town learning phase, one practice delivery day, two test delivery days, and cumulative free recall."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A cumulative final free-recall task followed each five delivery days. Across multiple sessions, subjects completed between 30 and 80 delivery days with the same subject-specific virtual town layout"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "As each subject contributed data from 27 to 77 lists (across 3 to 8 sessions)"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The final data comprised 1,840 lists across 30 subjects"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 90 min; three to eight sessions per participant",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Sessions varied in timing based on the efficiency of navigation, with an average duration of roughly 90 min."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Concrete words naming items, each semantically related to the business it is delivered to and unrelated to the other items of the day, never repeated within a session; a virtual town of 17 businesses whose layout is fixed for each participant across sessions.",
+      "combined_with": [
+        {
+          "game_type": "navigate",
+          "task": "",
+          "how": "inserted",
+          "note": "Before each item and before the recall, the participant rides to the next named business; an arrow shows the way after 12 s. The next business is never visible from the current one. Navigation efficiency (excess path length) is a reported measure."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "An on-screen instruction names a business (for example, please find the Pet Store).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rides there with the game controller; after 12 s an arrow on the street points toward it. The next business cannot be seen from the current one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "In the town learning phase and on each delivery day, an arrow dynamically pointing in the direction of the target location appeared on the street after 12 s of navigating to ensure the experiment ran within a reasonable window of time."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "For the navigation phase of each delivery day, 16 of the 17 total businesses were chosen as target locations in a pseudorandom sequence subject to the constraint that business i + 1 could not be seen from the location of business i."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On arrival, after 1000 ms plus or minus 250 ms, a word naming the delivered item is shown for 1600 ms and spoken aloud.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next business is named at once, and the ride and delivery repeat for 15 businesses.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the 16th business the screen goes black and a beep sounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant has 90 s to say aloud as many of the day's items as possible, in any order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Serial position of the item in the delivery day: 1 to 15 (analyzed, not manipulated)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Figure 3A illustrates the serial position effect in our data."
+            }
+          ],
+          "reasoning": "Serial position is used in the analyses; nothing is varied by design."
+        },
+        {
+          "text": "Delivery location: one of 17 businesses, in a pseudorandom order chosen so that successive businesses are not visible from each other (analyzed through spatial distance)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "For the navigation phase of each delivery day, 16 of the 17 total businesses were chosen as target locations in a pseudorandom sequence subject to the constraint that business i + 1 could not be seen from the location of business i."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Experience with the town: session 1 to 3-8 (analyzed)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "excess path decreased as sessions progressed, indicating increased knowledge of the spatial environment with time"
+            }
+          ],
+          "reasoning": "Session number is used as a measure of experience; it is not a designed condition."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Proportion of items recalled and its serial position curve",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Figure 3A illustrates the serial position effect in our data."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Overall, subjects exhibited high levels of overall recall (M = 71.5%, SD = 12.1%)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Serial position of the first recalled item (recall initiation)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Recall initiation showed a marked effect of Serial Position (Figure 3B)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Temporal clustering: conditional response probability by lag and temporal clustering score",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Subjects exhibited a robust temporal clustering effect, successively recalling items delivered at proximate times during a given delivery day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Spatial clustering: conditional response probability by distance between delivery locations and spatial clustering score",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "Subjects exhibited a strong spatial clustering effect (Figure 3D)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Inter-response times by output position, lag and distance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Recall Dynamics in Immediate Free-Recall Task",
+              "quote": "we also analyzed IRTs as a joint function of output position and the number of items recalled."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Excess path length of each journey (actual minus shortest path)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Excess Path Length Analyses",
+              "quote": "We then calculated the excess path length by subtracting the shortest navigation distance from the actual navigation distance"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG spectral power at encoding, subsequently recalled versus forgotten items",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Spectral Correlates of Successful Memory Encoding and Retrieval",
+              "quote": "comparing spectral estimates for the encoding of subsequently remembered and forgotten items."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG spectral power before correct recalls versus matched silent deliberation periods",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Spectral Correlates of Successful Memory Encoding and Retrieval",
+              "quote": "We compared average power estimates for successful recall versus matched deliberation events"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Classifier accuracy (AUC) for predicting encoding and retrieval success from EEG spectral features",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Multivariate Analysis of Mnemonic Success",
+              "quote": "We trained subject-specific multivariate classifiers to decode successful encoding and retrieval epochs on the basis of spectral features across all electrodes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_free_recall",
+        "hedvar_id": "",
+        "note": "Free recall of a list, with each item delivered at a place in a virtual town after a self-guided journey; no catalog variant has a navigation job between study items. The delayed free recall variant fills only the interval before recall."
+      },
+      "processes": [
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: spatial memory, episodic memory, theta oscillations, theta rhythm, gamma activity"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: spatial memory, episodic memory, theta oscillations, theta rhythm, gamma activity"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We investigated memory encoding and retrieval during a quasinaturalistic spatial-episodic memory task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We investigated memory encoding and retrieval during a quasinaturalistic spatial-episodic memory task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the catalog task; the paper does not analyze semantic clustering."
+        },
+        {
+          "process_id": "hed_rehearsal",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the catalog task; the paper suggests navigation between items may limit rehearsal."
+        }
+      ],
+      "participants": {
+        "n": 30,
+        "description": "Thirty young adults (ages 18-27, 13 female) from the students and staff of the University of Pennsylvania and nearby institutions, each with three to eight sessions; 50 consented, 9 dropped for scheduling and 11 for motion sickness."
+      },
+      "recording": [
+        "EEG (128 channels, BioSemi Active-Two, 2048 Hz)",
+        "Audio of spoken recalls",
+        "Navigation path in the virtual town"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers describe the items and their recall. The ride from one business to the next is a second, inserted game with no rule answers, so the model does not say that each item is met at the place it is delivered to, after a ride whose path is measured; that is only in the note of the combined game and the procedure.",
+      "notes": "Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title."
+    },
+    {
+      "task_label": "Cued recall task",
+      "experiment": "After the immediate free recall of each delivery day.",
+      "summary": "Each business of the day is shown on screen for 6 s, one at a time in random order, and the participant tries to say aloud the item delivered there.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Courier task, Game Play",
+            "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+          }
+        ],
+        "reasoning": "A test of the items delivered during the day, cued by the place of delivery."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "These words, aka delivered items, are never repeated within a session."
+            }
+          ],
+          "reasoning": "The items of the delivery day were studied once; this is a second test of them."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described."
+        },
+        "interval_filler": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": "The interval holds the ride to the 16th business and the 90-s free recall of the same items. An earlier test of the same material is neither an unrelated job nor another list, so no value fits; see not_in_vocabulary."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivery day consisted of a navigation phase followed by two recall tasks"
+            }
+          ],
+          "reasoning": "All items of a delivery day are delivered before any test."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The test follows the delivery day and its 90-s free recall, so items are held for minutes."
+        },
+        "studied_material": {
+          "value": "items_with_context",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Upon arrival at each location, subjects learned what item they delivered."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivered item was semantically related to its target business. However, items within a delivery day bore no particular semantic relation to one another."
+            }
+          ],
+          "reasoning": "Each item is learned at a particular business in a place in the town, and the paper analyzes recall by the spatial distance between delivery locations as well as by order; the item comes with where it was delivered."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": "The participant is asked to recall all delivered items; the wording of the study instruction is not given."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "At the moment of study the word is shown and spoken and nothing is asked about it; the travel between items is modeled as a combined game."
+        },
+        "test_form": {
+          "value": "cued_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "Our experiment, however, also included two supplementary memory tests: A cued recall test for each delivered item (with each business serving as a cue) and a cumulative free recall test following each block of five delivery days."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment for performance, points or reward is mentioned. The courier role is a cover story for the job, not something won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Subjects",
+            "quote": "The data collected from this experiment acted as training data for a separate experiment."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README",
+            "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Cued and Cumulative Recall",
+            "quote": "We restricted our EEG analyses to the initial free recall task performed by subjects upon completion of each delivery day."
+          }
+        ],
+        "reasoning": "The sessions of this paper had no classifier acting on the recording. The paper says their data were training data for a separate experiment but not which recordings; its own EEG analyses and classifiers use only the immediate free recall, and it analyzes no EEG from this test. Only the dataset README, which calls the whole session read-only and its data training data for the models of later closed-loop sessions, places this test in a calibration phase. The paper does not describe the phase that follows. The closed-loop sessions are not part of this paper and are not modeled."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "Each word is shown and dictated aloud; the town is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "scenes"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": "Items studied as words in the town (inferred); the cue is a business shown on screen, assumed to be a rendered view of it (scenes). The paper does not say whether the cue showed the building or only its name; if only the name, the value would be words alone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Vocal responses were recorded and"
+            }
+          ],
+          "reasoning": "The cue is on screen; spoken answers were recorded."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": "Each cue stays 6 s."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on recall is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
+            }
+          ],
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "6",
+          "unit": "s per business cue",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "6",
+          "unit": "s per cue",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "15",
+          "unit": "cues per delivery day",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "Our experiment, however, also included two supplementary memory tests: A cued recall test for each delivered item (with each business serving as a cue) and a cumulative free recall test following each block of five delivery days."
+            }
+          ],
+          "reasoning": "One cue for each delivered item; a delivery day has 15."
+        }
+      ],
+      "material": "The businesses of the just-completed delivery day as cues; the items delivered there as answers.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "After free recall, a business of the day appears on screen for 6 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant tries to say aloud the item delivered there.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Vocal responses were recorded and"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The businesses are cued one at a time in random order until each delivered item has been cued.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Following the free recall, subjects completed a cued recall task, attempting to recall the item delivered at each (randomly) cued business location."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "Our experiment, however, also included two supplementary memory tests: A cued recall test for each delivered item (with each business serving as a cue) and a cumulative free recall test following each block of five delivery days."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whether each item was recalled to its business cue, used to sort cumulative recall",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 9 caption",
+              "quote": "We categorized recall events at cumulative free recall into four conditions: FR (±) indicates whether subjects recalled a given item during immediate free recall, and CR (±) indicates whether subjects recalled a given item during cued recall."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_paired_associates_learning",
+        "hedvar_id": "",
+        "note": "Cued recall of an item from the place where it was learned; nearest to the object-location pairs variant, but the pairs are a delivered word and a business in a navigated town, and the test follows a free recall of the same items."
+      },
+      "processes": [
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: spatial memory, episodic memory, theta oscillations, theta rhythm, gamma activity"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The cue is the place of delivery."
+        },
+        {
+          "process_id": "hed_associative_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 30,
+        "description": "Thirty young adults (ages 18-27, 13 female) from the students and staff of the University of Pennsylvania and nearby institutions, each with three to eight sessions; 50 consented, 9 dropped for scheduling and 11 for motion sickness."
+      },
+      "recording": [
+        "EEG (128 channels, BioSemi Active-Two, 2048 Hz)",
+        "Audio of spoken recalls",
+        "Navigation path in the virtual town"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule interval_filler",
+          "proposed": "earlier_test",
+          "description": "The interval before the test holds an earlier test of the same material (here a free recall), which is neither unrelated distraction nor a new list.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Before the cued test the participant has already recalled the same items freely, in the 90 s at the end of each delivery day. The interval holds an earlier test of the same material, which is neither unrelated distraction nor a new list, so the model has no answer for it (a proposed value, earlier_test).",
+      "notes": "The paper reports cued recall only as a way to sort items in cumulative recall; it gives no cued recall accuracy. It does not say whether the cue showed the building, its name, or both, nor whether the 16th business was cued. EEG from cued recall was not analyzed."
+    },
+    {
+      "task_label": "Cumulative free recall",
+      "experiment": "After each block of five delivery days (after the first three in the first session), twice per session.",
+      "summary": "The participant is asked to recall the items from the previous five delivery days and has 2 minutes to say aloud as many as possible, in any order.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results, Cued and Cumulative Recall",
+            "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+          }
+        ],
+        "reasoning": "A later test of all items of a block."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "These words, aka delivered items, are never repeated within a session."
+            }
+          ],
+          "reasoning": "Each item was studied once; it was tested before, in immediate free and cued recall, but not studied again."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described."
+        },
+        "interval_filler": {
+          "value": "interference_list",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": "Between the delivery of an early item and this test come further delivery days, each with its own list to learn."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivery day consisted of a navigation phase followed by two recall tasks"
+            }
+          ],
+          "reasoning": "All items of a delivery day are delivered before any test."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "A block of five delivery days precedes the test; a session of two blocks lasts about 90 min, so items are held for minutes, up to most of an hour."
+        },
+        "studied_material": {
+          "value": "items_with_context",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Upon arrival at each location, subjects learned what item they delivered."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each delivered item was semantically related to its target business. However, items within a delivery day bore no particular semantic relation to one another."
+            }
+          ],
+          "reasoning": "Each item is learned at a particular business in a place in the town, and the paper analyzes recall by the spatial distance between delivery locations as well as by order; the item comes with where it was delivered."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": "The participant is asked to recall all delivered items; the wording of the study instruction is not given."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "At the moment of study the word is shown and spoken and nothing is asked about it; the travel between items is modeled as a combined game."
+        },
+        "test_form": {
+          "value": "free_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment for performance, points or reward is mentioned. The courier role is a cover story for the job, not something won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Subjects",
+            "quote": "The data collected from this experiment acted as training data for a separate experiment."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README",
+            "quote": "There are two phases - \"read-only\" and \"closed-loop\". In read-only sessions, there is no classifier-based timing manipulation and participants simply perform the task in order to generate training data for the models used in subsequent closed-loop sessions."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Cued and Cumulative Recall",
+            "quote": "We restricted our EEG analyses to the initial free recall task performed by subjects upon completion of each delivery day."
+          }
+        ],
+        "reasoning": "The sessions of this paper had no classifier acting on the recording. The paper says their data were training data for a separate experiment but not which recordings; its own EEG analyses and classifiers use only the immediate free recall, and it analyzes no EEG from this test. Only the dataset README, which calls the whole session read-only and its data training data for the models of later closed-loop sessions, places this test in a calibration phase. The paper does not describe the phase that follows. The closed-loop sessions are not part of this paper and are not modeled."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
+            }
+          ],
+          "reasoning": "Each word is shown and dictated aloud; the town is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+            }
+          ],
+          "reasoning": "Items studied as words; the recall prompt is text on screen."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Vocal responses were recorded and"
+            }
+          ],
+          "reasoning": "The prompt is shown on screen (Figure 1B); spoken answers were recorded."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "A single 2-min recall period; there is no run of trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on recall is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."
+            }
+          ],
+          "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Subjects",
+              "quote": "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "response_deadline",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "list_length",
+          "value": "75 (items of five delivery days of 15)",
+          "unit": "items",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+            }
+          ],
+          "reasoning": "Five delivery days of 15 items; fewer in the first block of the first session, which has two test days and one practice day."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "2 per session",
+          "unit": "recall periods",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "All items delivered in the preceding five delivery days.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "After the fifth delivery day of a block (and its cued recall), the participant is asked to recall the items of the previous five delivery days.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 2 minutes the participant says aloud as many of these items as possible, in any order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Vocal responses were recorded and"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Item history in the immediate tests: recalled or not in free recall, recalled or not in cued recall (analyzed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 9 caption",
+              "quote": "We categorized recall events at cumulative free recall into four conditions: FR (±) indicates whether subjects recalled a given item during immediate free recall, and CR (±) indicates whether subjects recalled a given item during cued recall."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Delivery day within the block: 1 to 5, and serial position within the day (analyzed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "we see a long-term recency effect, with recall rates being highest for the final delivery day and lowest for the first delivery day."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Probability of recall by delivery day and serial position, split by the item's immediate recall history",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 9 caption",
+              "quote": "We categorized recall events at cumulative free recall into four conditions: FR (±) indicates whether subjects recalled a given item during immediate free recall, and CR (±) indicates whether subjects recalled a given item during cued recall."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "we see a long-term recency effect, with recall rates being highest for the final delivery day and lowest for the first delivery day."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Temporal and spatial clustering of recalls",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "subjects exhibited robust temporal (permutation test p < .001, see the Method section) and spatial (permutation test p < .001, see the Method section) clustering in cumulative free recall"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_free_recall",
+        "hedvar_id": "",
+        "note": "Closest to the final free recall variant (hedvar_free_recall__final_free_recall), but the paper does not say the test was unannounced, it comes after each block of five lists rather than once at the end, and the items were not studied again."
+      },
+      "processes": [
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: spatial memory, episodic memory, theta oscillations, theta rhythm, gamma activity"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cued and Cumulative Recall",
+              "quote": "subjects exhibited robust temporal (permutation test p < .001, see the Method section) and spatial (permutation test p < .001, see the Method section) clustering in cumulative free recall"
+            }
+          ],
+          "reasoning": "The paper analyzes spatial clustering across delivery days."
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 30,
+        "description": "Thirty young adults (ages 18-27, 13 female) from the students and staff of the University of Pennsylvania and nearby institutions, each with three to eight sessions; 50 consented, 9 dropped for scheduling and 11 for motion sickness."
+      },
+      "recording": [
+        "EEG (128 channels, BioSemi Active-Two, 2048 Hz)",
+        "Audio of spoken recalls",
+        "Navigation path in the virtual town"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: whether participants expected the cumulative test the first time, and whether the practice delivery day's items were included in the first cumulative recall of the first session. EEG from cumulative recall was not analyzed."
+    }
+  ]
+}

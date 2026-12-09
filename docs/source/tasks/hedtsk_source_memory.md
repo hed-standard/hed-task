@@ -24,12 +24,12 @@ parts. A variant states only what it changes.
   - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
   - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-instructions-only">instructions only</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
@@ -79,7 +79,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Spatial Source Monitoring
 
     `hedvar_source_memory__spatial_source_monitoring`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
   - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
   - Each item is studied at one of several screen positions or places and the participant reports where it was.
 * - Temporal Source Monitoring
@@ -107,6 +107,10 @@ variant is `hedvar_<task>__<variant>`.
   - -
   - Each item is studied under one of two judgments (pleasantness, letter count) and the test asks which judgment was made.
 ```
+
+## Studies compared with this task
+
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 8 differences (draft model)
 
 ## Cognitive processes
 

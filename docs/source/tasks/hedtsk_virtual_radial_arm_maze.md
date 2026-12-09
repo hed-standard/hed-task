@@ -22,16 +22,16 @@ parts. A variant states only what it changes.
 - **Game type:** <a href="vocabulary.html#game-navigate">Find the way</a> (`navigate`)
 - **Game rules:** none are defined for this game type
 - **Game motivators:**
-  - *Why does the player try?* <a href="vocabulary.html#motivator-drive-reward-stake">reward stake</a>
+  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
   - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
   - *What is the outcome?* <a href="vocabulary.html#motivator-what-points">points</a>
   - *Is the outcome real?* <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keyboard">keyboard</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -85,7 +85,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Virtual Reality (Immersive VR)
 
     `hedvar_virtual_radial_arm_maze__virtual_reality_immersive_vr`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-head-mounted-display">head mounted display</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
   - -
   - The maze is shown in a head-mounted display that tracks head and body movement instead of on a monitor steered by joystick.
 * - Maze with Landmarks

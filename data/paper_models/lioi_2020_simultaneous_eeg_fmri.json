@@ -1,0 +1,1936 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
+    "doi": "10.1038/s41597-020-0498-3",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-020-0498-3",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on002336",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002336"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds002336",
+        "url": "https://openneuro.org/datasets/ds002336"
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on002338",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002338"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds002338",
+        "url": "https://openneuro.org/datasets/ds002338"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Files 1 and 2: the CRED-nf checklist of the experimental design and comments on its items. Not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_xp1",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on002336 (OpenNeuro ds002336, XP1): experimental paradigm, EEG and fMRI sections.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme_xp2",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on002338 (OpenNeuro ds002338, XP2): overview, experimental paradigm and group lists, EEG and fMRI sections.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "XP1 session (10 participants)",
+      "description": "One MR session with simultaneous EEG and fMRI: a briefing, then six runs of alternating 20 s rest and task blocks - the motor localizer, motor imagery without feedback, three neurofeedback runs in random order, and motor imagery without feedback again.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP1",
+          "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP1",
+          "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP1",
+          "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP1",
+          "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP1",
+          "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+        },
+        {
+          "source": "dataset_readme_xp1",
+          "where": "EXPERIMENTAL PARADIGM",
+          "quote": "three NF runs with different NF conditions (task-eegNF, task-fmriNF, task-eegfmriNF) occurring in random order- 10 blocks X (20s rest+20 s task)"
+        }
+      ],
+      "reasoning": "The localizer, MIpre and MIpost are in fixed places; the order of the three feedback runs is random across subjects (Table 2 lists each subject's order).",
+      "parts": [
+        {
+          "what": "briefing on the task and the feedback display",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the runs; instructions repeated verbally and on screen at the start of each feedback run."
+        },
+        {
+          "what": "motor localizer (motorloc)",
+          "task_label": "Motor localizer, XP1 (dataset label motorloc)",
+          "catalog_task": "",
+          "note": "5 min 20 s, 8 rest and 8 movement blocks."
+        },
+        {
+          "what": "motor imagery without feedback (MIpre)",
+          "task_label": "Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost)",
+          "catalog_task": "",
+          "note": "3 min 20 s, 5 blocks."
+        },
+        {
+          "what": "three neurofeedback runs: eegNF, fmriNF, eegfmriNF",
+          "task_label": "Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost)",
+          "catalog_task": "",
+          "note": "6 min 40 s each, 10 blocks; order random across subjects."
+        },
+        {
+          "what": "motor imagery without feedback (MIpost)",
+          "task_label": "Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost)",
+          "catalog_task": "",
+          "note": "3 min 20 s, 5 blocks; the transfer run."
+        },
+        {
+          "what": "rest blocks",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "20 s with a fixation cross, alternating with the task blocks inside every run; each run starts with rest."
+        }
+      ]
+    },
+    {
+      "label": "XP2 session (20 participants, 17 public)",
+      "description": "One MR session with simultaneous EEG and fMRI: written and verbal instructions, then motor imagery without feedback (calibration), three neurofeedback runs with a 1 min break between them, and motor imagery without feedback again. Each participant saw one feedback display throughout (1d or 2d group).",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP2",
+          "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP2",
+          "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental Paradigm, XP2",
+          "quote": "A MIpost block without feedback concluded the session."
+        },
+        {
+          "source": "dataset_readme_xp2",
+          "where": "EXPERIMENTAL PARADIGM",
+          "quote": "Each subjects had 3 runs. 8 blocks per run."
+        }
+      ],
+      "reasoning": "The paper gives the runs in this order with Firstly and concluded; the three feedback runs are alike, so their order does not matter.",
+      "parts": [
+        {
+          "what": "written and verbal instructions on motor imagery and the feedback display",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before and during the session."
+        },
+        {
+          "what": "motor imagery without feedback (MIpre), used for calibration",
+          "task_label": "Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost)",
+          "catalog_task": "",
+          "note": "5 min 20 s (8 blocks per the dataset README)."
+        },
+        {
+          "what": "three neurofeedback runs (1dNF or 2dNF, by group)",
+          "task_label": "Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost)",
+          "catalog_task": "",
+          "note": "5 min 20 s each, a 1 min break between runs."
+        },
+        {
+          "what": "motor imagery without feedback (MIpost)",
+          "task_label": "Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost)",
+          "catalog_task": "",
+          "note": "Length not given in the paper; 8 blocks per the dataset README."
+        },
+        {
+          "what": "rest blocks",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Alternating with the task blocks inside every run (20 s per the dataset README); each run starts with rest."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Motor localizer, XP1 (dataset label motorloc)",
+      "experiment": "XP1 (10 participants), first run of the session, before the motor imagery runs. Its fMRI data set the regions of interest for the fMRI feedback.",
+      "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or clenches the right hand once a second while a cue on the screen says to move the right hand. Eight rest and eight movement blocks.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP1",
+            "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+          },
+          {
+            "source": "paper",
+            "where": "Usage Notes",
+            "quote": "An additional limit of the experimental setup is that hand movements were only monitored online by means of a camera in the MR bore and were not recorded (by measuring the electromyographic signal, for instance)."
+          }
+        ],
+        "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make a movement includes."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or speed emphasis is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One run of identical blocks; nothing is learned or tested across parts."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During rest blocks, a fixation cross was displayed and participants were asked to rest."
+            }
+          ],
+          "reasoning": "The cue and the fixation cross are on the screen; nothing else is presented."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            }
+          ],
+          "reasoning": "The paper gives the task cue of XP1 as the words move right or imagine right; move right is taken to be the cue of the localizer, the only run where the hand really moves. The fixation cross of the rest blocks belongs to the interleaved rest."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "a rear-facing mirror fixed on the top of the head coil allowed the subjects to view the screen."
+            }
+          ],
+          "reasoning": "An LCD screen at the back of the scanner, seen through a mirror on the head coil. No response device: the clenching is only watched on a camera."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": "Within a 20 s block the movement goes on with no trials; task and rest blocks alternate at fixed times."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": "No feedback is described for this run; the feedback display belongs to the neurofeedback runs."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "For the whole duration of the experiment the subjects were asked to lie still in the MR bore."
+            }
+          ],
+          "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Thirty right-handed NF-naïve healthy subjects were involved, of which 12 were female (mean age 33.7 ± 9.9 years old)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Healthy right-handed adults; XP1 participants were 19 to 39 years old (Table 2)."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (task) and 20 (rest); run 5 min 20 s",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "8",
+          "unit": "task blocks (alternating with 8 rest blocks, starting with rest)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "movement_rate",
+          "value": "1",
+          "unit": "clench per second",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The words move right on the screen during movement blocks and a fixation cross during rest blocks, seen through a mirror while lying in the MR scanner.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_rest",
+          "how": "interleaved",
+          "note": "20 s rest blocks with a fixation cross alternate with the 20 s movement blocks; the rest blocks are the baseline of the analysis."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant lies still in the MR scanner and sees a screen through a mirror.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "For the whole duration of the experiment the subjects were asked to lie still in the MR bore."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "a rear-facing mirror fixed on the top of the head coil allowed the subjects to view the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 20 s rest block: a fixation cross is shown and the participant rests.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During rest blocks, a fixation cross was displayed and participants were asked to rest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 20 s movement block: a cue says to move the right hand, and the participant clenches the right hand once every second.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            }
+          ],
+          "reasoning": "The wording of the cue (move right) is inferred from the cue sentence, which names the XP1 cues together."
+        },
+        {
+          "text": "Rest and movement blocks alternate, eight of each, for 5 min 20 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Block type: rest, right-hand clenching",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "BOLD activation (GLM) of movement against rest, used to place the left and right motor-cortex regions of interest for the fMRI feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "Data collected during the motorloc session were used to identify a ROI for fMRI NF computation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG and BOLD sources of the movement, estimated jointly in the technical validation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, A data fusion approach for joint EEG-fMRI source estimation (XP1)",
+              "quote": "to the motor localizer (motorloc) runs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedvar_id": "",
+        "note": "The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_execution",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_timing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": "The clenching is paced at one a second; no metronome is described, so the timing is the participant's own."
+        }
+      ],
+      "participants": {
+        "n": 10,
+        "description": "XP1: 10 healthy right-handed, neurofeedback-naive subjects (8 male, 2 female, ages 19-39 in Table 2), part of 30 across both studies. The paper's joint source analysis of motorloc uses all subjects having performed a motorloc run and averages over 8 subjects (Fig. 8); some XP1 sessions are missing (Usage Notes)."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible cap, 63 EEG channels and one ECG channel)",
+        "fMRI (BOLD, 3T, TR 2 s)",
+        "structural MRI (T1 MPRAGE)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game type Make a movement has no rule answers, so the model does not say that the whole right hand is clenched once a second in 20-s blocks that alternate with rest, or that the cue is a sentence on the screen; that is only in the procedure and the settings. The movement itself is not recorded, only watched on a camera.",
+      "notes": "Not stated: whether anything paced the clenching (no metronome is mentioned), the exact cue text of this run (inferred from the cue sentence for XP1), and practice. The paper gives no measure of the movement; it was only watched by camera. The dataset README of XP1 agrees with the paper on this run (8 blocks of 20 s rest and 20 s task)."
+    },
+    {
+      "task_label": "Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost)",
+      "experiment": "XP1 (10 participants): unimodal versus bimodal neurofeedback. Five runs after the motor localizer: motor imagery without feedback, three feedback runs (EEG only, fMRI only, EEG and fMRI) in random order, and motor imagery without feedback again.",
+      "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or imagines moving the right hand without moving it. In the three feedback runs a white ball on the screen moves with the participant's brain activity (up-down for EEG, left-right for fMRI, or both) and the job is to bring it to a square target; the runs before and after have no ball.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP1",
+            "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
+          },
+          {
+            "source": "paper",
+            "where": "Usage Notes",
+            "quote": "We therefore decided to repeat to participants before each training session to stay still and not to execute the imagined movement and we verified via video monitoring that these instructions were respected."
+          }
+        ],
+        "reasoning": "In every task block the participant imagines a right-hand movement and is told not to make it; nothing outward is produced and the measure is the EEG and BOLD recording. In the feedback runs the imagery moves a ball, but the ball is the recorded signal itself, shown back; the job stays the imagery, so keep_control (an outward control kept on course) is not taken."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Specifically, they were informed that the NF would be a measure of laterality and that they had to maximize the activity only over the right hand motor region, therefore avoiding to image movements involving the two hands."
+            }
+          ],
+          "reasoning": "A kinaesthetic imagery of a right-hand movement; the participant chooses the movement but must avoid movements of both hands."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
+            }
+          ],
+          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, but nothing is won or lost by it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "closed_loop_use",
+          "transfer"
+        ],
+        "basis": "stated",
+        "fit": "nearest",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP1",
+            "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP1",
+            "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP1",
+            "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+          }
+        ],
+        "reasoning": "The three feedback runs are closed_loop_use: the EEG and BOLD signals move the ball as they are recorded. The paper calls the last run without feedback a transfer block that assesses the learning effect, which is transfer. The first run without feedback (MIpre) comes before them as the baseline for that comparison; in XP1 it is not used to set up the feedback (the localizer is), so it is not calibration, and no phase names a pre-training baseline. See not_in_vocabulary."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            }
+          ],
+          "reasoning": "Cue, ball, target and fixation cross are on the screen; instructions are also given verbally."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "During NF runs the screen displayed a white ball moving in the vertical (condition eegNF, EEG laterality depicted the ball ordinate), or horizontal (condition fmriNF, BOLD laterality depicted the ball abscissa) or both dimensions (condition eegfmriNF) and a square representing the target."
+            }
+          ],
+          "reasoning": "The cue is the words imagine right; the feedback display is a white ball and a square target. The fixation cross of the rest blocks belongs to the interleaved rest."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "a rear-facing mirror fixed on the top of the head coil allowed the subjects to view the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "During NF runs the screen displayed a white ball moving in the vertical (condition eegNF, EEG laterality depicted the ball ordinate), or horizontal (condition fmriNF, BOLD laterality depicted the ball abscissa) or both dimensions (condition eegfmriNF) and a square representing the target."
+            }
+          ],
+          "reasoning": "An LCD screen seen through a mirror. In the feedback runs the EEG laterality index sets the ball's vertical position and the BOLD laterality index its horizontal position, so the recorded brain signal is the input. There is no response device."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+            }
+          ],
+          "reasoning": "Imagery goes on through each 20 s block with no trials; task and rest blocks alternate at fixed times, and each feedback condition has its own run."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "During NF runs the screen displayed a white ball moving in the vertical (condition eegNF, EEG laterality depicted the ball ordinate), or horizontal (condition fmriNF, BOLD laterality depicted the ball abscissa) or both dimensions (condition eegfmriNF) and a square representing the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "The EEG laterality index was then smoothed by averaging over the last 6 values, normalized and eventually translated as the ordinate of the NF ball and updated every 250 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "The fMRI NF dimension was updated every 2 s (TR)."
+            }
+          ],
+          "reasoning": "Feedback runs only. The ball follows the brain signal during each block (EEG every 250 ms, BOLD every 2 s); it is not a right-or-wrong verdict after a trial nor a score at the end of a run."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "For the whole duration of the experiment the subjects were asked to lie still in the MR bore."
+            }
+          ],
+          "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Thirty right-handed NF-naïve healthy subjects were involved, of which 12 were female (mean age 33.7 ± 9.9 years old)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Healthy right-handed adults; XP1 participants were 19 to 39 years old (Table 2)."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (task) and 20 (rest)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "3 min 20 s (MIpre, MIpost); 6 min 40 s (each feedback run)",
+          "unit": "run length",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Each of the NF training run consisted of 10 blocks (6 min and 40 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "5 (MIpre), 10 (each of 3 feedback runs)",
+          "unit": "task blocks per run, each after a rest block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Each of the NF training run consisted of 10 blocks (6 min and 40 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "5 (MIpost)",
+          "unit": "task blocks per run, each after a rest block",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": "The paper gives MIpost only as 3 min 20 s, the same length as MIpre, hence 5 blocks; the dataset README also says 5."
+        },
+        {
+          "setting": "display_update_interval",
+          "value": "250 ms (EEG, vertical); 2 s, one TR (BOLD, horizontal)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "The EEG laterality index was then smoothed by averaging over the last 6 values, normalized and eventually translated as the ordinate of the NF ball and updated every 250 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "The fMRI NF dimension was updated every 2 s (TR)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The words imagine right, a white ball and a square target on a screen seen through a mirror in the MR scanner; a fixation cross in rest blocks. The ball moves vertically with the EEG alpha-band (8-12 Hz) laterality between C1 and C2, horizontally with the BOLD laterality between left and right motor-cortex regions, or both.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_rest",
+          "how": "interleaved",
+          "note": "20 s rest blocks with a fixation cross alternate with the 20 s imagery blocks in every run; the rest blocks are the baseline of the feedback scores."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the runs the participant is told the task and shown the feedback display, a ball that moves in one or two dimensions with brain activity.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Subjects were briefed about the task and familiarized with the NF metaphor (a ball moving in one or two dimensions depending on their brain activity)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant is told to imagine, kinaesthetically, a movement of the right hand only, to find a personal strategy, and not to make the movement; the participant lies still in the scanner.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Specifically, they were informed that the NF would be a measure of laterality and that they had to maximize the activity only over the right hand motor region, therefore avoiding to image movements involving the two hands."
+            },
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "We therefore decided to repeat to participants before each training session to stay still and not to execute the imagined movement and we verified via video monitoring that these instructions were respected."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each run alternates 20 s rest blocks (fixation cross, rest) with 20 s imagery blocks (cue imagine right).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During rest blocks, a fixation cross was displayed and participants were asked to rest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run MIpre: 5 imagery blocks with no feedback (3 min 20 s).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three feedback runs of 10 imagery blocks each (6 min 40 s), in random order: EEG only (ball moves up and down), fMRI only (ball moves left and right), EEG and fMRI (both); at the start of each the instructions and the direction the ball can move are repeated, and the participant tries to bring the ball to the square target.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Each of the NF training run consisted of 10 blocks (6 min and 40 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Instructions were iterated verbally and on the screen at the beginning of NF run, together with the information about the direction (vertical, horizontal or both) along which the ball could be moved (Fig. 1a)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "During NF runs the screen displayed a white ball moving in the vertical (condition eegNF, EEG laterality depicted the ball ordinate), or horizontal (condition fmriNF, BOLD laterality depicted the ball abscissa) or both dimensions (condition eegfmriNF) and a square representing the target."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run MIpost: 5 imagery blocks with no feedback (3 min 20 s).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Feedback modality (within participants, order random): EEG only, fMRI only, EEG and fMRI",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Table 2. Participant demographic for XP1. Participants ID age and sex is indicated, together with the NF tasks listed in the order they performed them."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback: none (MIpre, MIpost), shown (feedback runs)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time: before training (MIpre), after training (MIpost)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block type: rest, motor imagery",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG neurofeedback score: laterality of 8-12 Hz band power between C1 and C2, relative to rest",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "In other words, NFeeg (t) is a measure of the MI desynchronization laterality."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "As dataset derivatives, we computed EEG and fMRI NF scores for each training session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "fMRI neurofeedback score: laterality of the BOLD signal change between left and right motor-cortex regions of interest",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP1",
+              "quote": "The activations from these two ROIs were included in the computation of the laterality NF feature and fed back to the subject during NF training."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Change in imagery-related activity from MIpre to MIpost (learning effect of the feedback)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion (framewise displacement) and its correlation with the feedback scores",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "A correlation analysis between the FD time-series and the NF signals was then performed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "These areas are involved in the planning and imagination of movement."
+            }
+          ],
+          "reasoning": "By analogy with the authors' statement about the same task in XP2: the sentence describes the group fMRI maps of XP2 (Fig. 7), not XP1. The catalog has no process for motor imagery; this is the nearest."
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "They were instructed to perform a kinaesthetic motor imagery (MI) of the right hand and to find their own strategy to control and bring the ball to the target."
+            }
+          ],
+          "reasoning": "Participants were told to find their own strategy to move the ball."
+        }
+      ],
+      "participants": {
+        "n": 10,
+        "description": "XP1: 10 healthy right-handed, neurofeedback-naive subjects (8 male, 2 female, ages 19-39 in Table 2), part of 30 across both studies (12 female, mean age 33.7 +/- 9.9)."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible cap, 63 EEG channels and one ECG channel)",
+        "fMRI (BOLD, 3T, TR 2 s)",
+        "structural MRI (T1 MPRAGE)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "phases",
+          "proposed": "pre_test",
+          "description": "A run of the task before training, without the training condition, that is the baseline for a later test; it is not used to set anything up, so it is not calibration.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The run before the feedback runs is a baseline for the run after them, and the model has no phase value for a baseline before training (proposed value of phases: pre_test). One entry covers five kinds of run: without a ball, and with a ball driven by the EEG (up and down), by the fMRI (left and right) or by both, so the model does not say which run has which feedback.",
+      "notes": "Not stated: the wording of the instructions beyond what is quoted, any practice, any payment, and what the participant saw during MIpre and MIpost task blocks beyond the cue (the dataset lists an instruction image). The cue imagine right is in a sentence that names the XP1 cues together. The abstract's 'five training sessions' does not match the protocol (one session of six runs in XP1); it is read as runs. The detailed methods are referred to an earlier paper (Perronnet et al. 2017), which was not read. The dataset README of XP1 agrees with the paper on the runs, the blocks and the random order of the feedback runs. One sentence of the XP1 real-time methods says the fMRI laterality index was translated in the ordinate of the ball, which conflicts with two statements that fMRI drives the horizontal axis (the ball abscissa); it is read as a slip."
+    },
+    {
+      "task_label": "Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost)",
+      "experiment": "XP2 (20 participants, 17 in the public dataset): bimodal EEG-fMRI neurofeedback shown as a one-dimensional gauge (1d group) or a two-dimensional plot (2d group). Five runs: motor imagery without feedback (used for calibration), three feedback runs, motor imagery without feedback.",
+      "summary": "In alternating 20 s blocks the participant rests or imagines moving one hand without moving it. In three feedback runs a ball moves with the participant's EEG and fMRI activity, on a vertical gauge (1d group), where the job is to bring it to the target at the top, or in a plane whose two axes are EEG and fMRI (2d group), where the paper names no target; a run before and a run after have no ball.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "Similar instructions for kinaesthetic MI were given and the two NF metaphors (bi-dimensional 2d and unidimensional 1d) described."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+          },
+          {
+            "source": "paper",
+            "where": "Usage Notes",
+            "quote": "We therefore decided to repeat to participants before each training session to stay still and not to execute the imagined movement and we verified via video monitoring that these instructions were respected."
+          }
+        ],
+        "reasoning": "As in XP1: in every task block the participant imagines a hand movement and is told not to make it; nothing outward is produced and the measure is the recording. The ball in the feedback runs is the recorded signal shown back, not an outward control, so keep_control is not taken."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Similar instructions for kinaesthetic MI were given and the two NF metaphors (bi-dimensional 2d and unidimensional 1d) described."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+            }
+          ],
+          "reasoning": "Kinaesthetic imagery of a hand movement. The paper says left hand here but right-hand imagery elsewhere (left motor cortex target, C3); see notes. Either way the imagined action is a movement."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+            }
+          ],
+          "reasoning": "No payment or reward is mentioned. In the feedback runs the participant works to bring the ball to the target, but nothing is won or lost by it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use",
+          "transfer"
+        ],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "Data collected from this session was used to identify the region-of-interest (ROI) for fMRI processing and the optimal EEG filter (see next section)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Real-Time Data processing and NF computation, XP2",
+            "quote": "For the second study, a more sophisticated calibration procedure was performed:data collected during the MIpre session were used to identify an optimal spatial filter for EEG and a ROI based on the maximum of activation in the target motor area."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental Paradigm, XP2",
+            "quote": "A MIpost block without feedback concluded the session."
+          }
+        ],
+        "reasoning": "MIpre is played without feedback and its recording sets the EEG spatial filter and the fMRI region of interest for the runs that follow: calibration (stated). The three feedback runs are closed_loop_use. The last run without feedback is taken as transfer by analogy with XP1, where the paper calls the same run a transfer block; for XP2 the paper only says it concluded the session."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "During NF runs the screen displayed instructions and the feedback which consisted of a ball moving in a two-dimensional plot for the 2d group or in a one-dimensional gauge for the 1d group (Fig. 1b)."
+            }
+          ],
+          "reasoning": "Instructions and the feedback display are on the screen; instructions are also given verbally."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "shapes"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "During NF runs the screen displayed instructions and the feedback which consisted of a ball moving in a two-dimensional plot for the 2d group or in a one-dimensional gauge for the 1d group (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+            }
+          ],
+          "reasoning": "The screen shows instructions (text) and a ball on a gauge or in a two-dimensional plot. Whether XP2 used the same word cue as XP1 is not said."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "a rear-facing mirror fixed on the top of the head coil allowed the subjects to view the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "EEG NF scores were then smoothed over the last 4 values, normalized and converted in the visual feedback (ball movement) every 250 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "The fMRI NF index was averaged over the last three volumes and translated in a movement of the ball in the NF animation every second."
+            }
+          ],
+          "reasoning": "An LCD screen seen through a mirror. In the feedback runs the EEG and BOLD scores move the ball, so the recorded brain signal is the input. There is no response device."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+            },
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "The experimental protocol consisted of 5 EEG-fMRI runs with a 20s block design alternating rest and task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "is divided by the corresponding signal averaged across the last 6 s of the previous rest block (to take into account the hemodynamic delay)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 5 caption",
+              "quote": "In the last column average (mean + std error) NF scores across 3 NF sessions are shown (rest blocks in white and NF task blocks in grey)."
+            }
+          ],
+          "reasoning": "The paper says XP2 runs alternate rest and task blocks but gives only run lengths; the 20 s rest and task blocks are from the dataset README and match the run lengths. Imagery goes on through each block with no trials."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "During NF runs the screen displayed instructions and the feedback which consisted of a ball moving in a two-dimensional plot for the 2d group or in a one-dimensional gauge for the 1d group (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "EEG NF scores were then smoothed over the last 4 values, normalized and converted in the visual feedback (ball movement) every 250 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "The fMRI NF index was averaged over the last three volumes and translated in a movement of the ball in the NF animation every second."
+            }
+          ],
+          "reasoning": "Feedback runs only. The ball follows the EEG every 250 ms and the BOLD signal every second during each block; no right-or-wrong verdict and no end-of-run score is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data acquisition",
+              "quote": "For the whole duration of the experiment the subjects were asked to lie still in the MR bore."
+            }
+          ],
+          "reasoning": "Lying in an MR scanner is a laboratory setting; no value applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Thirty right-handed NF-naïve healthy subjects were involved, of which 12 were female (mean age 33.7 ± 9.9 years old)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Table 3. Participant demographic for XP2. Participants ID, age and sex is indicated, together with the NF tasks listed in the order they performed them."
+            }
+          ],
+          "reasoning": "Healthy right-handed adults; the 17 public XP2 participants were 26 to 66 years old (Table 3). One participant (66, 1d group) is over 60, so older_adults was tested."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (task) and 20 (rest)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "The experimental protocol consisted of 5 EEG-fMRI runs with a 20s block design alternating rest and task."
+            }
+          ],
+          "reasoning": "Stated only in the dataset README; the paper's XP2 section gives run lengths, which fit 8 rest-task pairs of 40 s."
+        },
+        {
+          "setting": "block_duration",
+          "value": "5 min 20 s (each run); 1 min break between feedback runs",
+          "unit": "run length",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "8 per run (MIpre, each of 3 feedback runs, MIpost)",
+          "unit": "task blocks",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+            },
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "Each subjects had 3 runs. 8 blocks per run."
+            },
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "_task-MIpre : motor imagery run without NF. 8 blocks."
+            }
+          ],
+          "reasoning": "320 s divided by 40 s per rest-task pair gives 8; the dataset README says 8 blocks per run. The length of MIpost is not given in the paper."
+        },
+        {
+          "setting": "display_update_interval",
+          "value": "250 ms (EEG); 1 s (BOLD)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "EEG NF scores were then smoothed over the last 4 values, normalized and converted in the visual feedback (ball movement) every 250 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "The fMRI NF index was averaged over the last three volumes and translated in a movement of the ball in the NF animation every second."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Instructions and a ball on a screen seen through a mirror in the MR scanner: for the 1d group a ball on a vertical gauge whose darkest top part is the target; for the 2d group a ball in a plane whose two axes are the EEG and the fMRI score. The EEG score is 8-30 Hz desynchronization relative to rest after a spatial filter set in MIpre; the fMRI score is the BOLD change in a motor region of interest relative to a background slice.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_rest",
+          "how": "interleaved",
+          "note": "Rest blocks alternate with the imagery blocks in every run (20 s each per the dataset README); the rest blocks are the baseline of the feedback scores."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before and during the session the task and the feedback display are explained in writing and aloud; the participant is told to imagine a hand movement kinaesthetically and not to make it, and lies still in the scanner.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "As for the first study, the experimental procedure and the NF task were carefully explained to participants before and during the experiment, in the form of written and verbal instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Similar instructions for kinaesthetic MI were given and the two NF metaphors (bi-dimensional 2d and unidimensional 1d) described."
+            },
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "We therefore decided to repeat to participants before each training session to stay still and not to execute the imagined movement and we verified via video monitoring that these instructions were respected."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run MIpre: motor imagery blocks alternating with rest, no feedback (5 min 20 s). Its recording sets the EEG filter and the fMRI region of interest.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Data collected from this session was used to identify the region-of-interest (ROI) for fMRI processing and the optimal EEG filter (see next section)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three feedback runs of 5 min 20 s with a 1 min break between them: in each imagery block a ball moves with the EEG and fMRI scores. The 1d group tries to bring the ball to the top of the gauge; the 2d group moves a ball in a plane whose axes are the EEG and fMRI scores (the paper does not name a target for the 2d display).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "In the second group (2d) subjects could regulate separately the contribution of EEG and fMRI activities on the left and right axes, respectively (Fig. 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "During NF runs the screen displayed instructions and the feedback which consisted of a ball moving in a two-dimensional plot for the 2d group or in a one-dimensional gauge for the 1d group (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run MIpost: motor imagery blocks alternating with rest, no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "A MIpost block without feedback concluded the session."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Feedback display (between groups): one-dimensional gauge (1d), two-dimensional plot with EEG and fMRI on separate axes (2d)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "For the first group (1d) a ball moving on a mono-dimensional gauge was shown, and participants instructed to bring the ball towards the target (top, darkest areas of the gauge) by imagining moving their left hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "In the second group (2d) subjects could regulate separately the contribution of EEG and fMRI activities on the left and right axes, respectively (Fig. 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "experiment was intended to characterize a more subtle aspect: the impact of visual representation (2D or 1D) of bimodal NF on the NF performances"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback: none (MIpre, MIpost), shown (feedback runs)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "A MIpost block without feedback concluded the session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block type: rest, motor imagery",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "is divided by the corresponding signal averaged across the last 6 s of the previous rest block (to take into account the hemodynamic delay)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 5 caption",
+              "quote": "In the last column average (mean + std error) NF scores across 3 NF sessions are shown (rest blocks in white and NF task blocks in grey)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG neurofeedback score: event-related desynchronization in 8-30 Hz relative to the preceding rest block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "In XP2, EEG NF score was a measure of event-related desynchronization (ERD)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "NFeeg (t) is a measure of the desynchronization occurring during MI with respect to the baseline at rest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "fMRI neurofeedback score: BOLD change in the motor region of interest minus that of a background slice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "BBG(v) is the BOLD signal in a background lower slice, used here in order to normalize by global BOLD signal changes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERD per block and run, and its scalp and source distribution (technical validation)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "ERDs for each block and NF run were then computed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD activation of the feedback task against rest (group GLM)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "BOLD activation maps typically show activation of primary and supplementary motor areas and visual areas during the NF task as compared to rest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion (framewise displacement) and its correlation with the feedback scores",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "A correlation analysis between the FD time-series and the NF signals was then performed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "These areas are involved in the planning and imagination of movement."
+            }
+          ],
+          "reasoning": "The authors link the motor areas active during the feedback task to the planning and imagination of movement. The catalog has no process for motor imagery; this is the nearest."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "XP2: 20 healthy right-handed, neurofeedback-naive volunteers; 17 in the public dataset (Table 3: 9 in the 1d group, 8 in the 2d group, ages 26-66)."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible cap, 63 EEG channels and one ECG channel)",
+        "fMRI (BOLD, 3T, TR 1 s, upper half of the brain)",
+        "structural MRI (T1 MPRAGE)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "One entry covers two groups of participants and four kinds of run: a ball on a vertical gauge that mixes the EEG and fMRI activity (with a target at the top), a ball in a plane with the EEG on one axis and the fMRI on the other (no target named), and the runs before and after without a ball. The model does not say which group sees which display.",
+      "notes": "Not stated in the paper for XP2: the rest and task block lengths (from the dataset README), the cue text, the length of MIpost, practice and payment. The paper says participants in the 1d group imagined moving their left hand, but the target is the left motor cortex (C3), the XP1 instruction is the right hand, and the dataset README says right-hand imagery; the left hand is probably a slip. How the 1d gauge combines EEG and fMRI is not said in the paper; the dataset README says it shows the mean of the two scores. Group assignment is called random only in the README. Detailed methods are referred to Perronnet et al. (preprint, ref. 16), not read. Dataset differences: the README of XP2 says 16 subjects (line 15) where the paper says 20 volunteers and 17 public; participants.tsv lists 23; the NF events files end with a ninth rest block (onset 322 s), so the run is 340 s from the first onset against 5 min 20 s in the paper; the README gives an 8-mm smoothing kernel and background slice 3 of 16 for the offline fMRI scores where the paper says 6 mm and slice 6. participants.tsv and the NF events files of on002338 were read but are not cited."
+    }
+  ]
+}

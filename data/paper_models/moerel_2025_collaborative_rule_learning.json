@@ -1,0 +1,2006 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
+    "doi": "10.1371/journal.pbio.3003479",
+    "pmid": "",
+    "url": "https://doi.org/10.1371/journal.pbio.3003479",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006802",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006802"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006802",
+        "url": "https://openneuro.org/datasets/ds006802"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-04",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on006802 (OpenNeuro ds006802), Experiment Details.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-categorisation_events.json of dataset on006802 (OpenNeuro ds006802): column descriptions, including task_part_number and the responses of both partners.",
+      "read": "full_text",
+      "read_on": "2026-12-04"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "pair EEG session",
+      "description": "One EEG session of about 2 hours, with both partners recorded at once, sitting back to back: the transfer task as a pre-test, then Part 1 and Part 2 of the categorization task, then the transfer task again as a post-test.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Introduction",
+          "quote": "before and after participants agreed on the categorization rules and performed the categorization task."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 4.2, Participants",
+          "quote": "The EEG session took approximately 2 hours to complete, and participants received AU$30/ hour for their participation."
+        },
+        {
+          "source": "dataset_sidecar",
+          "where": "task_part_number",
+          "quote": "part of the experiment: pre-test (1), main categorisation task (2), or post-test (3)"
+        }
+      ],
+      "reasoning": "The pre-test comes before the pair agrees on the groups and the post-test after the categorization task; Part 1 must precede Part 2. The dataset numbers the parts 1 to 3 in this order. Practice, if any, is not mentioned.",
+      "parts": [
+        {
+          "what": "transfer task, pre-test",
+          "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
+          "catalog_task": "",
+          "note": "Three streams, about 5 min."
+        },
+        {
+          "what": "categorization task, part 1",
+          "task_label": "Categorization task, Part 1: agree on four groups together",
+          "catalog_task": "",
+          "note": "Once; duration not stated."
+        },
+        {
+          "what": "categorization task, part 2",
+          "task_label": "Categorization task, Part 2: categorize by the agreed groups",
+          "catalog_task": "",
+          "note": "20 blocks of 32 trials with self-paced breaks, about 30-45 min."
+        },
+        {
+          "what": "transfer task, post-test",
+          "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
+          "catalog_task": "",
+          "note": "Three streams, about 5 min."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Categorization task, Part 1: agree on four groups together",
+      "experiment": "First part of the main categorization task; done once, by the two members of a pair together. The EEG of this part was not analyzed.",
+      "summary": "The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.",
+      "game_type": {
+        "value": "",
+        "basis": "inferred",
+        "fit": "none",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+          },
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+          },
+          {
+            "source": "paper",
+            "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+            "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
+          }
+        ],
+        "reasoning": "The partners jointly make an arbitrary grouping and must agree on it; nothing is paid and no grouping is correct. Play against another player needs a payoff that depends on the other player's move and a partner with a stake in the outcome; here there is no payoff at all, only an agreement to reach. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing. Report on yourself and the other types do not describe a joint choice. No game type covers two people cooperating to reach an agreement, so the value is left empty; see not_in_vocabulary."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "The EEG session took approximately 2 hours to complete, and participants received AU$30/ hour for their participation."
+            }
+          ],
+          "reasoning": "Participants were paid by the hour for taking part, which is not a motivator; no reward, points or loss tied to performance is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The sorting is a single episode with no phases of its own."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_interaction"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "They saw identical screens and shared a cursor, which means they could both drag and drop the stimuli and observe the movements of the other participant. Both participants had to agree on the arbitrary rules before continuing the task."
+            }
+          ],
+          "reasoning": "A real partner takes part: the two talk, move the same images and must both approve the result."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "They saw identical screens and shared a cursor, which means they could both drag and drop the stimuli and observe the movements of the other participant. Both participants had to agree on the arbitrary rules before continuing the task."
+            }
+          ],
+          "reasoning": "Each partner has a screen. The images are dragged with a shared cursor, but the paper does not say what device moved the cursor, so none is given."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "Fifty-two participants took part in the EEG experiment (26 pairs). Two pairs of participants were excluded from the analysis due to an issue with the counterbalancing of the trial order, resulting in a final sample of 24 pairs (27 female/25 male, 48 right-handed/4 left-handed, mean age = 23.58, SD = 2.78, age range = 19–31)."
+            }
+          ],
+          "reasoning": "Ages 19 to 31, mean 23.6."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "16",
+          "unit": "images to sort",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "groups of 4 images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Sixteen grayscale images of lines that vary in four two-level dimensions (line thickness, wavy or straight, high or low contrast, circle or square outline), shown together on the screen with four areas labeled Group 1 to Group 4.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Both partners see all 16 images on their screens, which show the same display.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Talking freely and sharing one cursor, they drag and drop the images into four labeled areas, making four groups of four.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "They saw identical screens and shared a cursor, which means they could both drag and drop the stimuli and observe the movements of the other participant. Both participants had to agree on the arbitrary rules before continuing the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "To make the groups they choose two of the four stimulus dimensions and ignore the other two.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "To do this task, participants had to select two of the stimulus dimensions while ignoring the other two dimensions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Both partners confirm that they approve the groups before the second part begins.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None: the two dimensions used are chosen by each pair, not set by the experimenters; the choices were recorded and analyzed.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "To determine whether the different pairs came up with different strategies, we analyzed which rules were used by each pair (Fig 1D)."
+            }
+          ],
+          "reasoning": "The paper reports which dimensions the pairs chose as an outcome, not as a manipulated variable."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Which two stimulus dimensions the pair chose for the grouping",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "To determine whether the different pairs came up with different strategies, we analyzed which rules were used by each pair (Fig 1D)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has two people agree on a grouping together. Wisconsin Card Sorting also sorts cards by one of several dimensions, but there the rule is hidden and learned from feedback by one person."
+      },
+      "processes": [
+        {
+          "process_id": "hed_cooperation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Collaborative rule learning promotes interbrain information alignment"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion 3.3, Conclusion",
+              "quote": "information content aligns between individuals’ brains as they collaborate"
+            }
+          ],
+          "reasoning": "The authors frame the whole categorization task as collaboration."
+        },
+        {
+          "process_id": "hed_social_decision_making",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The pair has to reach one decision together, by discussion."
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "To do this task, participants had to select two of the stimulus dimensions while ignoring the other two dimensions."
+            }
+          ],
+          "reasoning": "The images are grouped by two chosen feature dimensions."
+        },
+        {
+          "process_id": "hed_feature_based_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "To do this task, participants had to select two of the stimulus dimensions while ignoring the other two dimensions."
+            }
+          ],
+          "reasoning": "Two dimensions are selected and the other two ignored."
+        }
+      ],
+      "participants": {
+        "n": 48,
+        "description": "Fifty-two participants (26 pairs) were tested; two pairs were excluded for a counterbalancing problem, leaving 24 pairs (48 participants). The demographics reported (27 female/25 male, 48 right-handed/4 left-handed, mean age 23.58, range 19-31) add up to 52, so they appear to describe everyone tested. Same- and different-sex pairs."
+      },
+      "recording": [
+        "EEG (64 channels, BioSemi, 2048 Hz), recorded from both members of each pair at once (hyperscanning)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "game_type",
+          "proposed": "agree_with_partner",
+          "description": "Two or more players work together, usually talking, to produce one joint answer, choice or product that all must accept. Nothing is won or lost and no answer is correct; what is measured is what they agree on and how they reach it. Differs from Play against another player, where each player's payoff depends on the other's move.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers, so the model does not say that the partners drag 16 images into four groups of four, that this takes two of the four ways the images differ, and that both must approve the grouping; that is only in the procedure and the settings.",
+      "notes": "The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed."
+    },
+    {
+      "task_label": "Categorization task, Part 2: categorize by the agreed groups",
+      "experiment": "Second and main part of the categorization task; both partners do it at the same time, sitting back to back. Its EEG is the main data of the paper.",
+      "summary": "An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+          },
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+          }
+        ],
+        "reasoning": "Each partner applies the grouping rule to the image in front of them and responds; the answer depends only on the image and the rule. The partner does not change which answer is correct and nothing is paid, so it is not Play against another player; the cooperation is recorded in the social_aspect facet and the joint feedback."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "To do this task, participants had to select two of the stimulus dimensions while ignoring the other two dimensions."
+            }
+          ],
+          "reasoning": "The two ignored dimensions are features of the same image, but they are not tied to any response, so they do not favour a wrong one."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            }
+          ],
+          "reasoning": "The trial starts with the image itself. The response-mapping screen comes after the image and says which key means which group, not anything about the coming target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            }
+          ],
+          "reasoning": "The image is classified by the agreed rule; it is not compared with an earlier item."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+            }
+          ],
+          "reasoning": "Both partners respond on every trial; trials with no response before the time-out were dropped from the behavioral measures, but there are no no-go trials."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "",
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            }
+          ],
+          "reasoning": "The rule is neither told to the players by the experimenter nor worked out from feedback: the two partners made it up themselves in Part 1 and agreed on it. instructed (the player is told the rule) is the closest value but does not mean this, so the value is left empty; see not_in_vocabulary."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            }
+          ],
+          "reasoning": "The same four groups apply throughout and are shown again at the start of every block; nothing says the pair could change them."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            }
+          ],
+          "reasoning": "Every trial calls for a categorization response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "The EEG session took approximately 2 hours to complete, and participants received AU$30/ hour for their participation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The fixation bullseye turned green if both participants were correct, orange if one of the participants was correct and the other incorrect, and red if both participants were incorrect. The same feedback was always presented to both individuals in the pair, which means that in the case of one correct response, it was not specific about which individual made the error."
+            }
+          ],
+          "reasoning": "Participants were paid by the hour, which is not a motivator. The colored feedback says only who was right; nothing is won or lost with it, so it is recorded under the feedback facet."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 4.3.1, Categorization task",
+            "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+          }
+        ],
+        "reasoning": "Twenty equivalent blocks; no learning, extinction or test phase is set apart. The rule was formed in Part 1, which is modeled as its own entry."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_interaction"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The fixation bullseye turned green if both participants were correct, orange if one of the participants was correct and the other incorrect, and red if both participants were incorrect. The same feedback was always presented to both individuals in the pair, which means that in the case of one correct response, it was not specific about which individual made the error."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "As we analyzed the EEG data from this part, participants were asked not to talk during this part, but they were allowed to talk during the breaks."
+            }
+          ],
+          "reasoning": "The partner is in the room, does the same trials at the same time, shares the feedback, and talks with the participant in the breaks."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
+            }
+          ],
+          "reasoning": "Each trial runs 100 ms image, 900 ms blank, 1000 ms response screen and 500 ms feedback, and moves on automatically. Blocks are not conditions, so blocked_trials is not given."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The fixation bullseye turned green if both participants were correct, orange if one of the participants was correct and the other incorrect, and red if both participants were incorrect. The same feedback was always presented to both individuals in the pair, which means that in the case of one correct response, it was not specific about which individual made the error."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion 3.1",
+              "quote": "On each trial, participants received feedback at the level of the pair."
+            }
+          ],
+          "reasoning": "Feedback follows every trial and is about the pair: three colors for both right, one right, neither right, without saying which partner erred. That the feedback is shared is said by the social facet."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "Fifty-two participants took part in the EEG experiment (26 pairs). Two pairs of participants were excluded from the analysis due to an issue with the counterbalancing of the trial order, resulting in a final sample of 24 pairs (27 female/25 male, 48 right-handed/4 left-handed, mean age = 23.58, SD = 2.78, age range = 19–31)."
+            }
+          ],
+          "reasoning": "Ages 19 to 31, mean 23.6."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1000",
+          "unit": "ms (image onset to response-mapping screen)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The mapping of the response buttons changed on each trial, and was shown on the screen for 1,000 ms, during which the participants could respond."
+            }
+          ],
+          "reasoning": "100 ms of image plus 900 ms of blank before the mapping screen."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "groups",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "16",
+          "unit": "unique images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "32 per block, 20 blocks (640 in all; each image 40 times)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            }
+          ],
+          "reasoning": "640 is 20 x 32."
+        },
+        {
+          "setting": "block_duration",
+          "value": "under 3",
+          "unit": "min between breaks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "There were a total of 19 breaks, spaced every 32 trials, with less than 3 minutes between breaks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The same 16 grayscale line images as in Part 1, one at a time at fixation behind a bullseye, followed by a screen of four group numbers in a random order that maps them onto four keys.",
+      "combined_with": [
+        {
+          "game_type": "hold_state",
+          "task": "",
+          "how": "throughout",
+          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Throughout, each partner keeps their eyes on the central fixation bullseye, behind which the images appear.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The stimuli were always presented behind a central fixation bullseye (18 by 18 pixels, approximately 0.46 by 0.46 degrees of visual angle) (Figs 1C and 6A), and participants were instructed to maintain fixation on the bullseye throughout the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the start of each block both partners see a reminder of the four groups they made.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An image is shown for 100 ms at fixation, then a blank screen for 900 ms, during which each partner decides which group it belongs to. Partners do not talk.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "As we analyzed the EEG data from this part, participants were asked not to talk during this part, but they were allowed to talk during the breaks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A screen shows the four group numbers in a new random order for 1000 ms; their order gives the key for each group, and each partner presses one of four keys on their own keyboard.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The mapping of the response buttons changed on each trial, and was shown on the screen for 1,000 ms, during which the participants could respond."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The order of the numbers on the response screen corresponded to the order of the buttons."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the response window, the fixation bullseye turns green (both right), orange (one right) or red (neither right) for 500 ms; the same feedback goes to both.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The fixation bullseye turned green if both participants were correct, orange if one of the participants was correct and the other incorrect, and red if both participants were incorrect. The same feedback was always presented to both individuals in the pair, which means that in the case of one correct response, it was not specific about which individual made the error."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block has 32 trials, two of each image in random order; after each block the partners may talk and both confirm before the next block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "The images were presented in a random order, and all 16 images were presented before any repeated images occurred."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "As we analyzed the EEG data from this part, participants were asked not to talk during this part, but they were allowed to talk during the breaks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Image: 16 images, the combinations of four two-level dimensions (line thickness, wavy or straight, contrast, circle or square)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Partner: real pair versus pseudo-pairs formed in the analysis (random, or same-rule), not a condition the participants experienced",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.3, Counterbalancing",
+              "quote": "There were four unique trial orders, each seen by six pairs of participants."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.6, Interbrain representational similarity analysis",
+              "quote": "we ran an exploratory analysis in which we formed pseudo-pairs based on the categorization rules that each pair picked."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Experiment half: first versus second half of the blocks, compared in the analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.6, Interbrain representational similarity analysis",
+              "quote": "We repeated the same analysis described here separately for the first and second half of the experiment"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy of each partner per block, against the pair's agreed groups",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.5, Behavioral analysis",
+              "quote": "First, for each block in the experiment, we calculated the accuracy, separately for both individuals in the pair. Second, we calculated the proportion the same response was given by both individuals, regardless of whether the response was correct or incorrect."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response alignment: proportion of trials on which both partners gave the same response, right or wrong, per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.5, Behavioral analysis",
+              "quote": "First, for each block in the experiment, we calculated the accuracy, separately for both individuals in the pair. Second, we calculated the proportion the same response was given by both individuals, regardless of whether the response was correct or incorrect."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Interbrain RSA: correlation between the two partners' EEG dissimilarity matrices of the 16 images, over time, channels and channel clusters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.6, Interbrain representational similarity analysis",
+              "quote": "to assess the degree to which representations were aligned between the two individuals in each pair during the categorization task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task classifies stimuli by categories the participants defined themselves, with a partner and joint feedback. The nearest catalog tasks, Wisconsin Card Sorting and Probabilistic Classification Learning, learn a hidden rule from feedback."
+      },
+      "processes": [
+        {
+          "process_id": "hed_categorization",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "performing a 4-way categorization task on visual stimuli"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_cooperation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Collaborative rule learning promotes interbrain information alignment"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion 3.3, Conclusion",
+              "quote": "information content aligns between individuals’ brains as they collaborate"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_feature_based_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion 3.1",
+              "quote": "reflects attentional enhancement of task-relevant features"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion 3.1",
+              "quote": "the later information alignment could represent the 4-way categorization decision that participants are making together"
+            }
+          ],
+          "reasoning": "The authors attribute the late alignment in part to the categorization decision about each image."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Early alignment (45–180 ms) occurred in both real and randomly matched pseudo-pairs, reflecting shared sensory responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "it made the response-button mapping unpredictable, preventing participants from preparing a motor response during the time window used in the analysis."
+            }
+          ],
+          "reasoning": "The key for the chosen group must be found anew on each trial from the mapping screen."
+        }
+      ],
+      "participants": {
+        "n": 48,
+        "description": "Fifty-two participants (26 pairs) were tested; two pairs were excluded for a counterbalancing problem, leaving 24 pairs (48 participants). The demographics reported (27 female/25 male, 48 right-handed/4 left-handed, mean age 23.58, range 19-31) add up to 52, so they appear to describe everyone tested. Same- and different-sex pairs."
+      },
+      "recording": [
+        "EEG (64 channels, BioSemi, 2048 Hz), recorded from both members of each pair at once (hyperscanning)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_source",
+          "proposed": "agreed_with_partner",
+          "description": "The rule was made up by the players themselves, together, before the task, and the task checks responses against it. Neither told by the experimenter nor learned from feedback.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule is one the two partners made up together in Part 1, which is neither told by the experimenter nor learned from feedback, so the model gives no value for where the rule comes from (proposed value of the rule rule_source: agreed_with_partner). The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.",
+      "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed."
+    },
+    {
+      "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
+      "experiment": "Transfer task run as a pre-test before the categorization task and again as a post-test after it, with the same stimuli; each partner does it at the same time in the same setup.",
+      "summary": "The 16 images flash one after another at two per second. Each partner silently counts how many times an image is shown twice in a row, and reports the count at the end of each stream. The groups agreed on in the main task do not matter here.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+            "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+            "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+          }
+        ],
+        "reasoning": "Each image is checked against an instructed rule (is it the same as the one before) and the result is counted; the answer depends on the stimuli and the rule, with nothing studied in advance."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": "Nothing described favours a wrong answer."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": "No cue comes before the images."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": "Each image is compared with the one just before it."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "To avoid a manual response"
+            }
+          ],
+          "reasoning": "There is no response to single images; the one response, the count, is given at the end of every stream. Nothing is withheld on purpose. always_respond (a response on every trial) fits only if a whole stream counts as one trial, so it is the nearest value; see not_in_vocabulary."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            }
+          ],
+          "reasoning": "The answer reported is the number of 1-back repeats in the stream."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": "The same 1-back rule applies throughout."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            }
+          ],
+          "reasoning": "Images follow at 2 Hz at one place, with no response to each item."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "There were 1–3 possible targets in a stream."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "A single stream consisted of 164 to 172 image presentations, depending on the number of targets in the stream."
+            }
+          ],
+          "reasoning": "The paper does not call the targets rare; their rarity follows from the counts: one to three repeats in a stream of 164 to 172 images."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "The EEG session took approximately 2 hours to complete, and participants received AU$30/ hour for their participation."
+            }
+          ],
+          "reasoning": "Participants were paid by the hour for taking part, which is not a motivator; no reward, points or loss tied to performance is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Within the task there are no phases; the pre-test and post-test are two runs of the same task placed around the categorization task, recorded under sessions."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": "Each image is a field of lines, thick or thin, wavy or straight, high or low contrast, inside a circle or a square: gratings, which abstract_patterns covers."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_interaction"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.5, No evidence for transfer of late information alignment beyond the task",
+              "quote": "Participants performed the pre- and post-test in the same experimental setup as the main task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            }
+          ],
+          "reasoning": "The partner sits back to back in the same room and sees the same stream, but the paper describes no interaction during this task. social_interaction (a partner takes part) is the nearest value for a partner who is present and doing the same task without interacting; see not_in_vocabulary."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.5, No evidence for transfer of late information alignment beyond the task",
+              "quote": "Participants performed the pre- and post-test in the same experimental setup as the main task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            }
+          ],
+          "reasoning": "How the count was reported is not stated, so no response device is given."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": "Images come at a fixed 2 Hz pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the count is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.2, Participants",
+              "quote": "Fifty-two participants took part in the EEG experiment (26 pairs). Two pairs of participants were excluded from the analysis due to an issue with the counterbalancing of the trial order, resulting in a final sample of 24 pairs (27 female/25 male, 48 right-handed/4 left-handed, mean age = 23.58, SD = 2.78, age range = 19–31)."
+            }
+          ],
+          "reasoning": "Ages 19 to 31, mean 23.6."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "2",
+          "unit": "images per second",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "1-3",
+          "unit": "1-back repeats per stream",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "There were 1–3 possible targets in a stream."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "164-172 images per stream, 3 streams per test",
+          "unit": "image presentations",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "A single stream consisted of 164 to 172 image presentations, depending on the number of targets in the stream."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "There were three streams of images, and participants were offered breaks between each stream. The pre- and post-test took approximately 5 minutes each to complete"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 5",
+          "unit": "min per test (pre-test or post-test)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "There were three streams of images, and participants were offered breaks between each stream. The pre- and post-test took approximately 5 minutes each to complete"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "16",
+          "unit": "unique images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The same 16 grayscale line images as in the categorization task, shown one at a time at fixation in streams with one to three immediate repeats.",
+      "combined_with": [
+        {
+          "game_type": "hold_state",
+          "task": "",
+          "how": "throughout",
+          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Throughout, the participant keeps their eyes on the central fixation bullseye, behind which the images appear.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The stimuli were always presented behind a central fixation bullseye (18 by 18 pixels, approximately 0.46 by 0.46 degrees of visual angle) (Figs 1C and 6A), and participants were instructed to maintain fixation on the bullseye throughout the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Images appear one at a time at fixation, each for 100 ms followed by 400 ms of blank screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant silently counts the times an image is the same as the one just before it, without pressing anything.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "To avoid a manual response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of each stream of 164 to 172 images the participant reports the count.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "A single stream consisted of 164 to 172 image presentations, depending on the number of targets in the stream."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three streams make one test, with breaks between streams.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "There were three streams of images, and participants were offered breaks between each stream. The pre- and post-test took approximately 5 minutes each to complete"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Test: pre-test (before the categorization task), post-test (after it)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "before and after participants agreed on the categorization rules and performed the categorization task."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "task_part_number",
+              "quote": "part of the experiment: pre-test (1), main categorisation task (2), or post-test (3)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Image: the 16 images, 10 analyzed presentations of each per stream",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "This leaves 160 stimulus presentations that were included in the analysis for each stream, consisting of 10 repetitions of the 16 unique images."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Interbrain RSA of the EEG to the images (repeats and padding removed), real pairs versus pseudo-pairs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.6, Interbrain representational similarity analysis",
+              "quote": "we repeated the analysis described above using the data from the transfer task (pre- and post-test)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "For each target event, the two target (i.e., same) stimuli and two additional consecutive stimuli, that were added as padding, were removed from analysis."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.5, No evidence for transfer of late information alignment beyond the task",
+              "quote": "Importantly, there was no difference between real pairs and pseudo-pairs (Fig 6C), suggesting that the alignment was purely driven by visually evoked responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reported count of 1-back repeats per stream (collected; no analysis of it is reported)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_n_back",
+        "hedvar_id": "",
+        "note": "A 1-back with abstract images in a rapid stream, where targets are counted silently and reported at the end of each stream instead of being answered one by one."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.5, No evidence for transfer of late information alignment beyond the task",
+              "quote": "Importantly, there was no difference between real pairs and pseudo-pairs (Fig 6C), suggesting that the alignment was purely driven by visually evoked responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 48,
+        "description": "Fifty-two participants (26 pairs) were tested; two pairs were excluded for a counterbalancing problem, leaving 24 pairs (48 participants). The demographics reported (27 female/25 male, 48 right-handed/4 left-handed, mean age 23.58, range 19-31) add up to 52, so they appear to describe everyone tested. Same- and different-sex pairs."
+      },
+      "recording": [
+        "EEG (64 channels, BioSemi, 2048 Hz), recorded from both members of each pair at once (hyperscanning)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule response_demand",
+          "proposed": "report_at_end",
+          "description": "No response is made to single items; the player gives one report (such as a count) after a whole stream or block of items.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+              "quote": "To avoid a manual response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet social_aspect",
+          "proposed": "partner_present",
+          "description": "Another participant is in the room and does the same task at the same time, but the two do not interact during it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 2.5, No evidence for transfer of late information alignment beyond the task",
+              "quote": "Participants performed the pre- and post-test in the same experimental setup as the main task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "No response is made to single images; the count is reported once at the end of each stream, and the model can only say this as a response on every trial, the nearest value (proposed value of the rule response_demand: report_at_end). The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).",
+      "notes": "The Introduction calls this part passive viewing in a rapid stream, but the Methods describe a 1-back counting task; the Methods are followed here. Not stated: how the count was reported, whether there was feedback, and the accuracy of the counts."
+    }
+  ]
+}
