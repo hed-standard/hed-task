@@ -91,14 +91,18 @@ When one label is modeled by several task entries (a recording that holds two ta
 
 | `basis` | Rows | Datasets | Meaning |
 | --- | --- | --- | --- |
-| `own_paper` | 147 | 71 | A task entry of the model of the dataset's own paper lists this dataset and label under `dataset_tasks` |
-| `not_modeled` | 9 | 6 | The paper has a model, and the model lists this label under `tasks_not_modeled`: no task entry covers it |
+| `own_paper` | 278 | 94 | A task entry of the model of the dataset's own paper lists this dataset and label under `dataset_tasks` |
+| `not_modeled` | 32 | 10 | The paper has a model, and the model lists this label under `tasks_not_modeled`: no task entry covers it |
 | `unmatched` | 0 | 0 | The paper has a model that says nothing about this label yet |
-| `same_battery` | 0 | 0 | The dataset runs the same tasks as a modeled dataset |
-| `same_kind` | 0 | 0 | A first-pass judgment that the task is of a kind that has a model |
-| `name_match` | 347 | 297 | The label, the dataset title or a keyword coincides with a name in the Catalog; automatic, read by nobody |
-| `none` | 2443 | 586 | Nothing covers the row yet |
+| `same_battery` | 6 | 6 | The dataset ran the tasks of a modeled dataset; the row carries the task entry of the label named in `nemar_same_battery.tsv` |
+| `same_kind` | 205 | 185 | First pass: the game type, with a paper model or a catalog task of the same kind of task. No task entry is matched, so `paper_task` is empty |
+| `first_pass` | 2326 | 619 | First pass: a game type only |
+| `none` | 99 | 38 | No game type: the dataset's files do not say what the participant does, or the recording is not a task |
 
-The first three bases are generated: `python src/build_nemar_links.py` reads every paper model and rewrites the rows of the datasets the models name, and never touches a row with the basis `same_battery` or `same_kind` of another dataset. Do not type such a row; edit `dataset_tasks` or `tasks_not_modeled` in the paper model and run the script. `python src/paper_models.py check data/paper_models/` reports a link to a label the dataset does not have and rows that are out of date, and notes a label that a model leaves unanswered; a unit test fails while the table is out of date. The page `papers/nemar_datasets.md` of the site is generated from the table.
+The first four bases are generated: `python src/build_nemar_links.py` reads every paper model and `nemar_same_battery.tsv` and rewrites the rows they name; it never touches a row with another basis. Do not type such a row; edit `dataset_tasks` or `tasks_not_modeled` in the paper model, or the same-battery list, and run the script. `python src/paper_models.py check data/paper_models/` and the unit tests fail when the table is out of date.
 
-The links were made on 2026-12-09 from the task labels, the task entries and session descriptions of the models, and the dataset descriptions; every row is still `checked` `no`. The `name_match` rows come from the automatic first pass of `src/match_nemar_tasks.py` over an inventory written by `src/build_nemar_inventory.py`; that script no longer writes this table. That an `on...` number is the OpenNeuro dataset of the same number holds for every dataset the paper models name, and is assumed for the rest.
+`nemar_same_battery.tsv` lists the labels of datasets that ran the tasks of a modeled dataset (the PURSUE datasets, which ran the ERP CORE tasks). Its columns are `dataset_id` and `task_label` (the row of the table), `like_dataset_id` and `like_task_label` (an `own_paper` label whose task entry it takes), and `note` (how it is known). A dataset is listed here only when its own paper is not modeled; when it is, the model's `dataset_tasks` says it.
+
+The `same_kind` and `first_pass` rows were written on 2026-12-09 from a first reading of each dataset's description, README and event files, done by language-model sessions; each note gives the confidence of the reading and what the participant does. They are provisional: every one is `checked` `no`, and a row is replaced when a model of the dataset's own paper names it. A name-matched catalog task that the first pass did not take is recorded in the note, not in `hedtsk_id`.
+
+The links were made on 2026-12-09 from the task labels, the task entries and session descriptions of the models, and the dataset descriptions; every row is still `checked` `no`. The table began as the automatic name matching of `src/match_nemar_tasks.py` over an inventory written by `src/build_nemar_inventory.py`; that script no longer writes this table, and no row keeps the basis `name_match`. That an `on...` number is the OpenNeuro dataset of the same number holds for every dataset the paper models name, and is assumed for the rest.

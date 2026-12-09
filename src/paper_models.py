@@ -579,6 +579,8 @@ def check_file(vocab: Vocabulary, path: Path, schema: dict, texts: Path | None =
         return [f"schema, at {'/'.join(str(p) for p in e.path) or '(root)'}: {e.message[:200]}" for e in errors], []
     problems: list[str] = []
     notes: list[str] = []
+    if b"\r" in path.read_bytes():
+        problems.append('the file has CRLF line ends; write it with newline="\\n"')
     listed = [s for s in model["sources"] if not _blank(s)]
     sources = {s["id"]: s["kind"] for s in listed}
     if len(sources) != len(listed):
@@ -718,7 +720,7 @@ def main() -> None:
         if args.out:
             args.out.write_text(text, encoding="utf-8", newline="\n")
         else:
-            sys.stdout.write(text)
+            sys.stdout.buffer.write(text.encode("utf-8"))  # bytes: text mode would write CRLF on Windows
         return
 
     schema = load_json(DATA_DIR / "schemas" / "paper_task_model.schema.json")
@@ -742,7 +744,7 @@ def main() -> None:
         for line in notes:
             print(f"  note    {line}")
     if table and any(path.is_dir() and path.resolve() == links.MODELS.resolve() for path in args.paths):
-        found = links.link_problems(table, links.all_claims(links.MODELS))
+        found = links.link_problems(table, links.current_claims()[0])
         for dataset_id in found["stale"]:
             print(f"{links.TABLE.name}: PROBLEM the rows of {dataset_id} are out of date; run python src/build_nemar_links.py")
         failed += bool(found["stale"])

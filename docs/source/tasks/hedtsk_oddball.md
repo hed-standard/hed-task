@@ -133,10 +133,13 @@ variant is `hedvar_<task>__<variant>`.
 - [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), P300 speller with four-letter and five-letter words (P3004L, P3005L): new variant; 8 differences (draft model)
 - [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Visual oddball counting task (Experiment 2 control, footnote 2): new variant of the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
 - [Huang et al. (2022)](../papers/huang_2022_m3cv_multi_subject.md), Visual oddball, counting red squares (dataset label p300): new variant of the variant "Visual Oddball"; 5 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Active visual oddball: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Active visual oddball: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), P3: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 9 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Count task (deviants counted, in Lab, Field and Campus): new variant of the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Three-stimulus oddball task (dataset label oddball): new variant; 2 differences (draft model)
+- [Singh et al. (2023)](../papers/singh_2023_evoked_midfrontal_activity.md), Cross-modal oddball distractor task (dataset label Oddball): new variant; 8 differences (draft model)
 
 ## Cognitive processes
 

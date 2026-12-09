@@ -130,6 +130,7 @@ variant is `hedvar_<task>__<variant>`.
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the standard form; 5 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 4 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 5 differences (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): standard form; 1 difference (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 
 ## Cognitive processes

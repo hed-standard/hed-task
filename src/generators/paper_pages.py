@@ -696,12 +696,12 @@ def _datasets_page(data_dir: Path, models: list[dict], games: dict) -> str:
     names = {g["game_type"]: g["name"] for g in games["game_types"]}
     lines = []
     datasets: set[str] = set()
-    modeled = 0
+    counts: dict[str, int] = {}
     for row in rows:
         if row["basis"] not in _BASIS_TEXT or not row["paper_model"]:
             continue
         datasets.add(row["dataset_id"])
-        modeled += row["basis"] == "own_paper"
+        counts[row["basis"]] = counts.get(row["basis"], 0) + 1
         stems = row["paper_model"].split("; ")
         game_types = [names.get(g, g) for g in row["game_type"].split("; ")] if row["game_type"] else []
         openneuro = row["openneuro_id"]
@@ -723,9 +723,15 @@ def _datasets_page(data_dir: Path, models: list[dict], games: dict) -> str:
         "covers, by dataset number and task label. Each row is one task label of one dataset, with\n"
         "the task of the paper's model that it runs. A label that several tasks of the model share\n"
         "lists them all; a label that the model has no task for is marked not modeled. A dataset\n"
-        "whose number begins with `on` is the OpenNeuro dataset of the same number.\n\n",
+        "whose number begins with `on` is the OpenNeuro dataset of the same number.\n\n"
+        "The status says how the row is tied to the model. **Modeled**: the model was written from\n"
+        "the dataset's own paper. **Same tasks as a modeled dataset**: the dataset ran the tasks of\n"
+        "another dataset whose paper is modeled, and the row carries that task. **Same kind of task\n"
+        "as a modeled one**: a first reading of the dataset's files put the task beside a model of\n"
+        "another paper; no task of that model has been matched to it, and nobody has checked it.\n\n",
         f"{count_phrase(len(lines), 'task label')} of {count_phrase(len(datasets), 'dataset')}: "
-        f"{modeled} modeled, {len(lines) - modeled} not.\n\n",
+        + ", ".join(f"{counts[b]} {_BASIS_TEXT[b]}" for b in _BASIS_TEXT if b in counts)
+        + ".\n\n",
     ]
     if lines:
         headers = ["Dataset", "OpenNeuro", "Task label", "Paper", "Task in the model", "Game type", "Status", "Note"]

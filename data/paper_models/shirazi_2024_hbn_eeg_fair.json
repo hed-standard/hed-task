@@ -1,0 +1,4146 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Shirazi, S. Y., Franco, A., Scopel Hoffmann, M., Esper, N. B., Truong, D., Delorme, A., Milham, M. P., & Makeig, S. (2024). HBN-EEG: The FAIR implementation of the Healthy Brain Network (HBN) electroencephalography dataset. bioRxiv.",
+    "doi": "10.1101/2024.10.03.615261",
+    "pmid": "",
+    "url": "https://doi.org/10.1101/2024.10.03.615261",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000103",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000103",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005505",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005505",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005506",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005506",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005507",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005507",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005508",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005508",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005509",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005509",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005510",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005510",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005511",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005511",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005512",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005512",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005514",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005514",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005515",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005515",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005516",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005516",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005505",
+        "url": "https://openneuro.org/datasets/ds005505",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005506",
+        "url": "https://openneuro.org/datasets/ds005506",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005507",
+        "url": "https://openneuro.org/datasets/ds005507",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005508",
+        "url": "https://openneuro.org/datasets/ds005508",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005509",
+        "url": "https://openneuro.org/datasets/ds005509",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005510",
+        "url": "https://openneuro.org/datasets/ds005510",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005511",
+        "url": "https://openneuro.org/datasets/ds005511",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005512",
+        "url": "https://openneuro.org/datasets/ds005512",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005514",
+        "url": "https://openneuro.org/datasets/ds005514",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005515",
+        "url": "https://openneuro.org/datasets/ds005515",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005516",
+        "url": "https://openneuro.org/datasets/ds005516",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The bioRxiv preprint (posted 2024-10-05); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "langer_2017",
+      "kind": "other",
+      "description": "Langer, N., et al. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040. DOI 10.1038/sdata.2017.40. The paper Shirazi 2024 cites for the task designs; full text extracted from the PDF. Its sample (126 participants aged 6-44) is not the HBN-EEG sample.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "alexander_2017",
+      "kind": "other",
+      "description": "Alexander, L. M., et al. (2017). An open resource for transdiagnostic research in pediatric mental health and learning disorders. Scientific Data, 4, 170181. Cited by Shirazi 2024 for HBN as a whole; not available, not read.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary materials S1-S6 of the preprint (bifactor loadings and the HED annotations of each task); not available, not read.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of the twelve datasets: on005505 read whole; the others compared with it line by line (they differ only in the release number and DOI badge; nm000103 has a different opening section).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_metadata",
+      "kind": "dataset_file",
+      "description": ".nemar/metadata.json of the twelve datasets: title and description only.",
+      "read": "fragments",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_restingstate",
+      "kind": "dataset_file",
+      "description": "task-RestingState_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; in on005515 and on005516 a placeholder with no levels.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_surroundsupp",
+      "kind": "dataset_file",
+      "description": "task-surroundSupp_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; in on005515 and on005516 a placeholder with no levels.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_movies",
+      "kind": "dataset_file",
+      "description": "task-DespicableMe_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; in on005515 and on005516 a placeholder with no levels; the other three film sidecars differ from it only in event codes.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_ccd",
+      "kind": "dataset_file",
+      "description": "task-contrastChangeDetection_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; in on005515 and on005516 a placeholder with no levels.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_seqlearning",
+      "kind": "dataset_file",
+      "description": "task-seqLearning8target_events.json and task-seqLearning6target_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; absent from on005515 and on005516.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_symbolsearch",
+      "kind": "dataset_file",
+      "description": "task-symbolSearch_events.json of on005505, read whole; byte-identical in nm000103 and on005506 to on005514; in on005515 and on005516 a placeholder with no levels.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "HBN-EEG session",
+      "description": "About 60 minutes of 128-channel EEG with concurrent eye tracking, seated in a dark room with the head on a chin rest, facing a computer screen; three passive tasks then three active tasks answered with a mouse. The order of the parts is Langer 2017's numbering of the paradigms, which Shirazi 2024's account follows.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Background & Summary",
+          "quote": "collection session of the HBN project included ~60-minute high-density EEG"
+        },
+        {
+          "source": "langer_2017",
+          "where": "Methods, Data acquisition overview",
+          "quote": "The order of the EEG and eye tracking paradigms was the same for all participants."
+        },
+        {
+          "source": "paper",
+          "where": "Movie Watching",
+          "quote": "The final passive tasks involved watching movies."
+        },
+        {
+          "source": "paper",
+          "where": "Symbol Search",
+          "quote": "The final task in the interactive battery of experiments involves an emulation"
+        }
+      ],
+      "reasoning": "Langer 2017 says the order was the same for everyone; Shirazi 2024 calls movie watching the last passive task and symbol search the last active task, which agrees with Langer's numbering. Neither says outright that the numbering is the order.",
+      "parts": [
+        {
+          "what": "resting state",
+          "task_label": "Resting State (dataset label RestingState)",
+          "catalog_task": "",
+          "note": "About 5 min (Langer 2017)."
+        },
+        {
+          "what": "surround suppression",
+          "task_label": "Surround Suppression (dataset label surroundSupp)",
+          "catalog_task": "",
+          "note": "Two runs of about 3.6 min."
+        },
+        {
+          "what": "movie watching",
+          "task_label": "Movie Watching (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
+          "catalog_task": "",
+          "note": "Four films, four dataset labels; order not stated."
+        },
+        {
+          "what": "contrast change detection",
+          "task_label": "Contrast Change Detection (dataset label contrastChangeDetection)",
+          "catalog_task": "",
+          "note": "Three blocks (Langer 2017)."
+        },
+        {
+          "what": "sequence learning",
+          "task_label": "Sequence Learning (dataset labels seqLearning6target, seqLearning8target)",
+          "catalog_task": "",
+          "note": "One version by age; training block first (Langer 2017)."
+        },
+        {
+          "what": "symbol search",
+          "task_label": "Symbol Search (dataset label symbolSearch)",
+          "catalog_task": "",
+          "note": "Training block first (Langer 2017)."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting State (dataset label RestingState)",
+      "experiment": "Passive task of the HBN-EEG session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "RestingState",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "RestingState",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "RestingState",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        }
+      ],
+      "summary": "The participant sits with the head on a chin rest facing a screen with a cross in the middle. A recorded female voice says when to open and when to close the eyes; with the eyes open the participant looks at the cross. Eyes open (20 s) and eyes closed (40 s) alternate five times.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Resting State",
+            "quote": "A pre-recorded voice instructed them to hold their eyes closed or open and"
+          },
+          {
+            "source": "paper",
+            "where": "Resting State",
+            "quote": "fixate on the central cross during `eyes open'."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "passive tasks (involving no motor responses) included Resting"
+          }
+        ],
+        "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "fixation cross at the center of the screen. A pre-recorded voice instructed them to hold their eyes closed or open and"
+            }
+          ],
+          "reasoning": "A cross on the screen and spoken prompts."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "the pre-recorded instruction was delivered using a female voice as a complete"
+            },
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"
+            }
+          ],
+          "reasoning": "The spoken sentences that say when to open and close the eyes are cues (spoken text). The fixation cross is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "loudspeaker",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "looking forward to the computer screen with a"
+            },
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            }
+          ],
+          "reasoning": "The paper's own example HED annotation of the voice prompt names a loudspeaker."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times, alternating between eyes opened and eyes closed"
+            }
+          ],
+          "reasoning": "From Langer 2017: one continuous recording divided into alternating eyes-open and eyes-closed blocks. Shirazi 2024 gives no block lengths."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20 (eyes open), 40 (eyes closed)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            }
+          ],
+          "reasoning": "From Langer 2017; Shirazi 2024 does not give block lengths."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5",
+          "unit": "open-closed cycles",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        }
+      ],
+      "material": "A fixation cross at the center of the screen and a recorded female voice asking the participant to open or close the eyes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dark room with the head on a chin rest, facing the screen with a cross at its center.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "Participants were seated in a dark room, resting their head on a"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "chin rest, viewing a computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "In the Resting State task, participants rested their heads on a chin rest, looking forward to the computer screen with a"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A recorded female voice says 'Now open your eyes'; the participant rests with the eyes open, looking at the cross, for 20 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "fixate on the central cross during `eyes open'."
+            },
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The voice says 'Now close your eyes'; the participant rests with the eyes closed for 40 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "now close your eyes' (rest with eyes closed for 40 s)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The open-closed cycle is repeated five times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open (20 s), closed (40 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "A pre-recorded voice instructed them to hold their eyes closed or open and"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Resting EEG (spectra, connectivity, microstates)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Output Measures",
+              "quote": "One can examine the data in the frequency domain using classical power spectral analysis"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Timing of the eye-state prompts as event markers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Resting State",
+              "quote": "The timeline of the event marker for the task is shown in Figure 4."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Rest with the eye state switched by a spoken prompt in short blocks (20 s open, 40 s closed, five cycles) instead of one block of minutes; with the eyes open the participant fixates a central cross."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken prompt in 20 s and 40 s blocks; that is only in the procedure and the settings.",
+      "notes": "Block lengths and the number of cycles are from Langer 2017; Shirazi 2024 says only that a voice instructed eyes open or closed and fixation during eyes open. Dataset file: task-RestingState_events.json line 18 describes instructed_toCloseEyes as 'A voice prompt instructed subject to open their eyes' (a copy error; its HED on line 23 says close); the definition on line 38 gives a black cross on a white background, which neither paper states."
+    },
+    {
+      "task_label": "Surround Suppression (dataset label surroundSupp)",
+      "experiment": "Passive task of the HBN-EEG session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "surroundSupp",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "surroundSupp",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "surroundSupp",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        }
+      ],
+      "summary": "The participant keeps the eyes on a central spot while four small grating disks around it flash on and off for a few seconds at a time, with or without a patterned background. Nothing is asked about the disks.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Surround Suppression",
+            "quote": "Participants observed a modified Surround Suppression stimulus sequence"
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "passive tasks (involving no motor responses) included Resting"
+          }
+        ],
+        "reasoning": "The flashing disks are shown and the EEG response to them is the measure; the paper counts the task among the passive tasks with no motor response, and no judgment about the disks is asked."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Participant Instructions",
+              "quote": "Just maintain fixation on the central spot at all times."
+            }
+          ],
+          "reasoning": "The only instruction given (Langer 2017) is to keep fixation; nothing is said about the disks. Shirazi 2024 says only that participants observed the sequence."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither source describes a question or rating after the runs."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Surround Suppression",
+              "quote": "Four flashing peripheral ... disks in the foreground were presented with a contrasting background"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern",
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Surround Suppression",
+              "quote": "Four flashing peripheral ... disks in the foreground were presented with a contrasting background"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "four circular 'foreground' stimuli (vertical grating, radius 2°) were flickered on-and-off at 25 Hz, embedded in a static (non-flickering) full-screen 'surround'"
+            }
+          ],
+          "reasoning": "The foreground disks are gratings flickering at a set rate to drive a steady-state response (flickering_pattern); the static grating surround is an abstract pattern."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "chin rest, viewing a computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Across trials, we randomly varied foreground contrast"
+            }
+          ],
+          "reasoning": "From Langer 2017: timed trials with the conditions mixed at random."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "about 3.6 (two runs)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Surround Suppression",
+              "quote": "in two runs, each ~3.6 minutes long"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "2 runs of 64",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "The entire task was recorded in two blocks, each consisting of 64 trials"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2400",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "25",
+          "unit": "Hz flicker",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "flickered on-and-off at 25 Hz"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "0, 30, 60 or 100",
+          "unit": "% foreground contrast",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            },
+            {
+              "source": "dataset_sidecar_surroundsupp",
+              "where": "foreground_contrast, Levels",
+              "quote": "\"0.33\": \"1/3 contrast\""
+            }
+          ],
+          "reasoning": "From Langer 2017; the dataset sidecar gives 0, 1/3, 2/3 and 1 instead."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": "From Langer 2017. The 500 ms fixation spot that opens each trial is part of the trial."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "5",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "at an eccentricity of 5°"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        }
+      ],
+      "material": "Four peripheral vertical-grating disks around a central fixation spot, flickering at 25 Hz, shown on a gray background or within a static full-screen grating surround parallel or orthogonal to them.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant keeps the eyes on a central spot throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Participant Instructions",
+              "quote": "Just maintain fixation on the central spot at all times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial opens with the fixation spot alone for 500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four grating disks around the spot flash at 25 Hz for 2.4 s at one of four contrasts, with no background or with a parallel or orthogonal grating background.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Surround Suppression",
+              "quote": "Four flashing peripheral ... disks in the foreground were presented with a contrasting background"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Across trials, we randomly varied foreground contrast (0%, 30%, 60% or 100%), surround contrast (0% or 100%) and surround orientation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms pass before the next trial; trials run in two runs of about 3.6 min.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            },
+            {
+              "source": "paper",
+              "where": "Surround Suppression",
+              "quote": "in two runs, each ~3.6 minutes long"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Foreground contrast: 0, 30, 60, 100 %",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            }
+          ],
+          "reasoning": "From Langer 2017; the dataset sidecar gives 0, 1/3, 2/3, 1."
+        },
+        {
+          "text": "Background: absent, present",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "surround contrast (0% or 100%)"
+            },
+            {
+              "source": "dataset_sidecar_surroundsupp",
+              "where": "background, Levels",
+              "quote": "\"0\": \"Background is not present\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Background orientation: parallel, orthogonal to the foreground",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "surround orientation (parallel or orthogonal to the foreground"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Steady-state visual evoked potential (SSVEP) amplitude at 25 Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Output Measures",
+              "quote": "The flickering foreground elicits a steady-state visual evoked potential (SSVEP)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Surround suppression: reduction of the SSVEP by the background",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Output Measures",
+              "quote": "Surround suppression is measured as a relative reduction in amplitude of the SSVEP due to surround contrast."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task presents flickering gratings for a steady-state response with only a fixation instruction."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Task Overview",
+              "quote": "The surround suppression paradigm enables measurement of basic sensory excitation by visual stimuli"
+            }
+          ],
+          "reasoning": "The task measures how strongly visual cortex responds to the flicker and how much the background suppresses that response."
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Shirazi 2024 gives only the four flashing disks, the contrasting background and the two runs of about 3.6 min; timing, contrasts, flicker rate and the fixation instruction are from Langer 2017. Dataset file task-surroundSupp_events.json lines 53-56 give foreground contrasts 0, 1/3, 2/3 and 1 (and its HED keys on lines 60-61 are 0.3 and 0.6), where Langer 2017 gives 0, 30, 60 and 100 %. Its stimulus_cond levels (lines 68-70) are three conditions - parallel opposite-phase, parallel in-phase and orthogonal background - which do not match Langer's surround contrast by orientation design."
+    },
+    {
+      "task_label": "Movie Watching (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
+      "experiment": "Passive task of the HBN-EEG session; four short films, one game.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "nm000103",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "nm000103",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "nm000103",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "DespicableMe",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "DiaryOfAWimpyKid",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "FunwithFractals",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "ThePresent",
+          "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        }
+      ],
+      "summary": "The participant watches four short films with sound: Despicable Me, Diary of a Wimpy Kid, Fun with Fractals and The Present. Nothing is asked about them.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Movie Watching",
+            "quote": "Participants were asked to watch four short movies with different"
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "passive tasks (involving no motor responses) included Resting"
+          }
+        ],
+        "reasoning": "The participant watches the films and makes no response or judgment, which is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "Participants were asked to watch four short movies with different"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, Participant Instructions",
+              "quote": "Now you can watch video clips. Enjoy!"
+            }
+          ],
+          "reasoning": ""
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither source describes a question or rating after the films."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            },
+            {
+              "source": "dataset_sidecar_movies",
+              "where": "hed_def, play_video_def",
+              "quote": "(Auditory-presentation, Loudspeaker)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "themes and aims (1) `Despicable Me', (2) `Diary of a Wimpy Kid', (3) `Fun with Fractals', and (4) `The Present'"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, list of clips",
+              "quote": "In this animation, a new adoptive father reads his three children a bedtime story."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, list of clips",
+              "quote": "This comedic movie trailer is a hyperbolic depiction of a child's experience of middle school. It contains several character vignettes."
+            },
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "the animated drama `The Present.'"
+            }
+          ],
+          "reasoning": "Three of the four films show people as characters (Langer 2017 describes two; Shirazi 2024 calls The Present an animated drama). Fun with Fractals shows geometry. Not stated by either source as a design property."
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "loudspeaker",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_sidecar_movies",
+              "where": "hed_def, play_video_def",
+              "quote": "(Definition/play-video,((Visual-presentation, Computer-screen, (Movie, Temporal-rate/24 Hz)), (Auditory-presentation, Loudspeaker)))"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            }
+          ],
+          "reasoning": "The loudspeaker is stated only by the dataset sidecar's HED; neither paper says how the sound was played."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+            }
+          ],
+          "reasoning": "Each film plays through; there are no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4:40 (Fun with Fractals), 2:00 (Diary of a Wimpy Kid), 2:50 (Despicable Me); The Present not given",
+          "unit": "min:s per film",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, list of clips",
+              "quote": "Length: 4:40"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, list of clips",
+              "quote": "Length: 2:00"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, list of clips",
+              "quote": "Length: 2:50"
+            }
+          ],
+          "reasoning": "From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present."
+        }
+      ],
+      "material": "Four short films with sound: an excerpt of Despicable Me, the Diary of a Wimpy Kid trailer, the educational video Fun with Fractals, and the animated short The Present.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to watch the films.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "Participants were asked to watch four short movies with different"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, Participant Instructions",
+              "quote": "Now you can watch video clips. Enjoy!"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four films play, each recorded as its own run with a start and a stop marker.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Film: Despicable Me, Diary of a Wimpy Kid, Fun with Fractals, The Present",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "themes and aims (1) `Despicable Me', (2) `Diary of a Wimpy Kid', (3) `Fun with Fractals', and (4) `The Present'"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG during each film, anchored to its start and stop markers",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Inter-subject correlation of the EEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #3, Output Measures",
+              "quote": "Naturalistic audiovisual stimuli have been shown to elicit highly reliable"
+            }
+          ],
+          "reasoning": "Langer 2017 proposes it as an output measure."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is free viewing of film clips with no judgment and no report. The four dataset labels are one game; the film is material, not a rule."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "higher-level audio-visual stimulation (movies)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The films contain speech; inferred, not said by the authors."
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Shirazi 2024 lists the four films as Despicable Me, Diary of a Wimpy Kid, Fun with Fractals and The Present, which agree with the dataset labels; Langer 2017 lists an arithmetic lesson video in place of The Present. The film order and the length of The Present are not stated. Shirazi says the rationale and links for the films are in the datasets' top-level _eeg.json files, which were not read."
+    },
+    {
+      "task_label": "Contrast Change Detection (dataset label contrastChangeDetection)",
+      "experiment": "Active task of the HBN-EEG session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "contrastChangeDetection",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "contrastChangeDetection",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "contrastChangeDetection",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        }
+      ],
+      "summary": "Two overlaid flickering striped disks, one tilted left and one tilted right, are always on the screen. Now and then one of them slowly gets stronger while the other fades; the participant clicks the left or right mouse button for the one that got stronger, as soon as they can tell, and sees a smiley or a sad face.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Contrast Change Detection",
+            "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+          },
+          {
+            "source": "paper",
+            "where": "Contrast Change Detection",
+            "quote": "soon as they could identify the disk."
+          }
+        ],
+        "reasoning": "Each change of contrast calls for a response under an instructed rule (which grating got stronger), and the answer depends only on what the display is doing now."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The other grating fades as the target strengthens; it does not call for the other response at the same time."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "After a randomly selected time, one of the two flickering grated disks on the screen would change"
+            }
+          ],
+          "reasoning": "Nothing announces a change; it comes after a random time."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on which grating is getting stronger now."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Based on their responses, feedback (a smiley face or sad face) was presented."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "a smiley (correct click) or sad face (incorrect click or no click)"
+            }
+          ],
+          "reasoning": "Every change calls for a click; a missed change is scored like a wrong click."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            }
+          ],
+          "reasoning": "The response says which grating got stronger; the change must first be noticed in a display that is always on, so the job is detection and classification in one response. See not_in_vocabulary."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The same left-right rule holds in every block."
+        },
+        "stream": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "From Langer 2017: the flickering display runs without a break and nothing marks a trial start; the changes are events inside it."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "Langer 2017 calls the target onsets infrequent; a change is under way about a third of the time."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked. The smiley and sad faces are feedback, recorded under the feedback facet."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "In this task, two co-centric flickering grated disks"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
+            }
+          ],
+          "reasoning": "The auditory warning is from Langer 2017 only."
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern",
+            "pictures",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "In this task, two co-centric flickering grated disks"
+            },
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "feedback (a smiley face or sad face) was presented."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "You just missed three targets in a row. Please focus again."
+            }
+          ],
+          "reasoning": "Gratings phase-reversing at set rates (flickering_pattern), drawn smiley and sad faces as feedback (pictures, not human faces), and a spoken warning sentence (text; Langer 2017 only)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "participant mouse click responses) included Sequence Learning, Contrast Change Detection, and Symbol Search."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "Participants were given a computer mouse with specific instructions for each active task to provide the response using"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, Levels",
+              "quote": "\"left_buttonPress\": \"The left mouse button was pressed\""
+            }
+          ],
+          "reasoning": "The device that played the warning voice is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks"
+            }
+          ],
+          "reasoning": "One unbroken stream per block with responses recorded throughout; the two kinds of change come in random order."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Based on their responses, feedback (a smiley face or sad face) was presented."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
+            }
+          ],
+          "reasoning": "trial_feedback covers the smiley and sad faces; the voice warning after three misses in a row (Langer 2017) has no value. See not_in_vocabulary."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "3 blocks of 24 (12 per target type)",
+          "unit": "targets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Twelve of each of these two target types were presented in each 3.1-minute block"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "each subject completed 3 blocks of this task"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, Levels",
+              "quote": "\"contrastChangeB3_start\": \"Start of contrast change detection block (run) 3\""
+            }
+          ],
+          "reasoning": "From Langer 2017; the sidecar has three block-start markers."
+        },
+        {
+          "setting": "block_duration",
+          "value": "3.1",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "each 3.1-minute block"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2.8, 4.4 or 6",
+          "unit": "s (inter-target interval)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
+            }
+          ],
+          "reasoning": "From Langer 2017, which calls it the inter-target interval; each change is answered on its own. Shirazi 2024 says only 'a randomly selected time'."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2400 (1600 ramp up + 800 return)",
+          "unit": "ms (contrast change)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, HED, right_target",
+              "quote": "((Def/right-target), Duration/1600 ms), (Delay/1600 ms, (Def/right-comeback), Duration/800 ms)"
+            }
+          ],
+          "reasoning": "From Langer 2017 and the sidecar."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "400",
+          "unit": "ms (feedback face)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "for the first 400 ms of the inter-target interval"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "feedback, Levels",
+              "quote": "\"smiley_face\": \"A green smiley face would show at the middle of the screen for 400 ms\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "20 and 25",
+          "unit": "Hz phase reversal",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "continuously phase-reversed at distinct rates of 20 and 25 Hz"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "50 baseline; 50 to 100 (target), 50 to 0 (other)",
+          "unit": "% contrast",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "both gratings had an equal contrast of 50%"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "one grating gradually increased to 100% and the other simultaneously decreased to 0%"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two overlaid gratings tilted left and right in a disk around a central dot, flickering at 20 and 25 Hz from a 50% contrast baseline; green smiley and red sad faces as feedback; a recorded warning voice.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant looks at a central dot inside two overlaid flickering gratings, one tilted left and one tilted right, both at 50% contrast.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "In this task, two co-centric flickering grated disks (one with left-leaning gratings and one with right-leaning gratings)"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Participant Instructions",
+              "quote": "Fixate on the central dot."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a random 2.8, 4.4 or 6 s, one grating rises to full contrast over 1.6 s while the other fades, then both return to 50% over 0.8 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "After a randomly selected time, one of the two flickering grated disks on the screen would change"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "As soon as they can tell, the participant clicks the left mouse button if the left-tilted grating got stronger, the right button if the right-tilted one did.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, Levels",
+              "quote": "\"right_buttonPress\": \"The right mouse button was pressed\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A smiley face (correct) or a sad face (wrong click or no click) is shown for 400 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Based on their responses, feedback (a smiley face or sad face) was presented."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "a smiley (correct click) or sad face (incorrect click or no click)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After three missed changes in a row a voice says: 'You just missed three targets in a row. Please focus again.'",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "You just missed three targets in a row. Please focus again."
+            }
+          ],
+          "reasoning": "From Langer 2017 only."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target: left-tilted grating gets stronger, right-tilted grating gets stronger",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, Levels",
+              "quote": "\"left_target\": \"The left-side leaning target was presented\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Inter-target interval: 2.8, 4.4, 6 s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy (correct, wrong-side and missed changes)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "imported participant responses from the behavioral recordings"
+            }
+          ],
+          "reasoning": "The responses are in the event files and the feedback separates correct from wrong or missing clicks; neither paper names a behavioral score."
+        },
+        {
+          "text": "Response time",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "soon as they could identify the disk."
+            }
+          ],
+          "reasoning": "Speed is asked for and the button presses carry onsets; no score is named."
+        },
+        {
+          "text": "SSVEP at 20 and 25 Hz and decision-related EEG signals",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Output Measures",
+              "quote": "By design, the principal components of activity on this task are the SSVEP over occipital scalp sites"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "Not hedtsk_change_detection, which is a study-then-test memory game; here a gradual change in a display that is always on is reported at once, with no memory component."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "Probes basic elements of sensorimotor translations"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Unpredictable targets in a continuous display over 3-minute blocks."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Left or right click by the side of the change."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_asks",
+          "proposed": "detect_and_classify",
+          "description": "The player must notice when a target event happens in an ongoing display and say which of several kinds it was, in one response. Defined by detection and classification fused in a single answer; a continuous random-dot display whose coherent motion starts unannounced and is reported by direction would also fall here. No candidate in data/vocabulary_candidates.json matches.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Contrast Change Detection",
+              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet feedback",
+          "proposed": "streak_warning",
+          "description": "A message given only after a run of errors or misses, separate from feedback on each trial: here a voice after three misses in a row; a vigilance task that warns after several lapses would also fall here.",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
+            }
+          ],
+          "reasoning": "Stated by Langer 2017 only."
+        }
+      ],
+      "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger in one response; the model can only say classify, the nearest value (proposed rule_asks value detect_and_classify). The voice warning after three misses in a row has no feedback value (proposed streak_warning).",
+      "notes": "Shirazi 2024 gives the display, the left-right identification, the speed instruction and the smiley or sad face; block counts, timing, contrasts, flicker rates and the voice warning are from Langer 2017. Shirazi does not say whether there was practice. Dataset file task-contrastChangeDetection_events.json lines 52-53 say the smiley is green and the sad face red, which neither paper states; line 64 gives the disk radius as 6 degrees, agreeing with Langer's outer radius."
+    },
+    {
+      "task_label": "Sequence Learning (dataset labels seqLearning6target, seqLearning8target)",
+      "experiment": "Active task of the HBN-EEG session; two versions by age, one game.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "nm000103",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "seqLearning6target",
+          "note": "Version for participants under 8: 7 flashes over 6 possible places."
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "seqLearning8target",
+          "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
+        }
+      ],
+      "summary": "Circles at eight places on a ring (six for children under 8) flash one at a time in a sequence of 10 (7). After each showing the participant clicks the places in the same order with the mouse. The same sequence is shown and reproduced five times.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Sequence Learning",
+            "quote": "sequence was repeated five times, and after each repetition, participants were asked to repeat the sequence using a"
+          }
+        ],
+        "reasoning": "A sequence of places is shown and then reproduced from memory, which is Study, then be tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "repeated_lists",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times, and after each repetition, participants were asked to repeat the sequence using a"
+            }
+          ],
+          "reasoning": ""
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither source says what comes between the end of the sequence and the response; nothing is described."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times, and after each repetition, participants were asked to repeat the sequence using a"
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Reproduction follows each presentation directly."
+        },
+        "studied_material": {
+          "value": "sequence_order",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Participant Instructions",
+              "quote": "Try to remember the sequence of the flashing dots."
+            }
+          ],
+          "reasoning": ""
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The sequence is watched; nothing else is done."
+        },
+        "test_form": {
+          "value": "serial_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "participants were asked to repeat the sequence using a"
+            },
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "computer mouse. The participant's response sequence was recorded for each repetition"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "flashed circles among 8 (or 6) possible and"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "flashed circles among 8 (or 6) possible and"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "computer mouse. The participant's response sequence was recorded for each repetition"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "self_paced_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "There was no restriction on the time provided to report the recalled sequence"
+            }
+          ],
+          "reasoning": "From Langer 2017: presentation is timed, reproduction is at the participant's pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "no feedback was provided throughout the task"
+            }
+          ],
+          "reasoning": "From Langer 2017; feedback was given in the training block only."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "10 (7 for participants under 8)",
+          "unit": "flashes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+            }
+          ],
+          "reasoning": "Shirazi 2024; Langer 2017 gives 8 flashes for participants 8 and under."
+        },
+        {
+          "setting": "set_size",
+          "value": "8 (6 for participants under 8)",
+          "unit": "possible places",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+            },
+            {
+              "source": "dataset_sidecar_seqlearning",
+              "where": "target_count, Levels",
+              "quote": "\"6\": \"The sequence has 6 targets\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5",
+          "unit": "presentations of the same sequence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1300",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "with an inter-stimulus interval of 1,300 ms"
+            }
+          ],
+          "reasoning": "From Langer 2017; the flashes are not answered one by one."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "5",
+          "unit": "cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "on a radius of 5 cm eccentricity"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        }
+      ],
+      "material": "Circles at 8 (or 6) equidistant places on an invisible ring around a central fixation dot, flashed one at a time in a fixed sequence of 10 (or 7).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A training block of five flashes is given, with feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Before the main task recording, a training block was administered, consisting of 5 stimuli on the same 8 locations"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "text": "The participant looks at a central dot while circles flash one at a time at 8 places (6 for participants under 8), 10 flashes (7), each 200 ms with 1.3 s between.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the sequence the participant clicks the places in the same order with the mouse, with no time limit.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "participants were asked to repeat the sequence using a"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "There was no restriction on the time provided to report the recalled sequence"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The same sequence is shown and reproduced five times in all, with no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "no feedback was provided throughout the task"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Repetition of the same sequence: 1 to 5",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times"
+            },
+            {
+              "source": "dataset_sidecar_seqlearning",
+              "where": "value, Levels",
+              "quote": "\"learningBlock_5\": \"Start of the fifth block of sequence learning\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Version by age: 10 flashes over 8 places, 7 flashes over 6 places (under 8 years)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+            },
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "this task into two tasks: a six-target task, and an eight-target task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reproduced sequence on each repetition, scored against the correct sequence (learning curve)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "computer mouse. The participant's response sequence was recorded for each repetition"
+            },
+            {
+              "source": "dataset_sidecar_seqlearning",
+              "where": "correct_answer",
+              "quote": "The correct sequence (correct sequence is the same for all blocks)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG during sequence presentation across repetitions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Output Measures",
+              "quote": "we analyzed behavioral recall performance as well as these neural correlates over the successive blocks of sequence observation"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_corsi_block_tapping",
+        "hedvar_id": "",
+        "note": "A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "Assesses successive visuo-spatial sequence learning"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Serial reproduction after each presentation."
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Shirazi 2024 gives 10 flashes over 8 places, or 7 over 6 for participants under 8; Langer 2017 gives 8 flashes over 6 places for participants 8 and under. Shirazi wins here. The response timestamps were not recorded, so only the reproduced sequences are available. Timing, training and the absence of feedback are from Langer 2017. Dataset file task-seqLearning8target_events.json lines 24-39 describe each dot as 'turned black', while its HED definitions (lines 117-124) and Langer 2017 give filled white circles; line 103 describes target_count as 'The number of target circles in the sequence', but 6 and 8 are the numbers of possible places, not the sequence lengths."
+    },
+    {
+      "task_label": "Symbol Search (dataset label symbolSearch)",
+      "experiment": "Active task of the HBN-EEG session; a computerized WISC-IV subtest.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000103",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005505",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005506",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005507",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005508",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005509",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005510",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005511",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005512",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005514",
+          "task_label": "symbolSearch",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005515",
+          "task_label": "symbolSearch",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        },
+        {
+          "dataset_id": "on005516",
+          "task_label": "symbolSearch",
+          "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
+        }
+      ],
+      "summary": "Each row on the screen has two target symbols and five search symbols. For each row the participant clicks yes or no with the mouse for whether either target is among the search symbols, 15 rows to a page, doing as many rows as possible in two minutes.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Symbol Search",
+            "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+          }
+        ],
+        "reasoning": "For each row the participant says whether a target symbol is among the search symbols under an instructed rule, and the answer depends only on the row in front of them."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The search symbols resemble the targets but do not call for a different response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The targets are in the same row; no cue precedes them."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            }
+          ],
+          "reasoning": "The targets stay on the screen in the same row, so the reference is visible."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "to the next set of sequences once they responded to all 15 rows."
+            }
+          ],
+          "reasoning": "Every row is answered."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            }
+          ],
+          "reasoning": "Say whether a target is there; compare also fits."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One rule throughout."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "The test was presented to the participants in 15-row sequences"
+            }
+          ],
+          "reasoning": "The rows of a page are on the screen together, but each is answered on its own."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "to the next set of sequences once they responded to all 15 rows."
+            }
+          ],
+          "reasoning": "Every row calls for a yes or no click."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
+            }
+          ],
+          "reasoning": "From Langer 2017: speed is put first within a time limit. No reward is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of block throughout; no learning, extinction or transfer phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "on the computer screen, in which participants"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "mouse",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "only the times participants pressed the mouse button to respond were recorded."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "high-density EEG (128 channels; GSN200, Magnetism-EGI,"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "and concurrent eye-tracking recordings"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "to the next set of sequences once they responded to all 15 rows."
+            }
+          ],
+          "reasoning": "The participant moves from row to row and page to page at their own pace within the time limit."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "No feedback was provided throughout the actual task."
+            }
+          ],
+          "reasoning": "From Langer 2017; feedback was given in the training block only."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "children and adolescents (5-21 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "were 35% female, with a median age of 10.38 years"
+            }
+          ],
+          "reasoning": "The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min (time limit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Participants were instructed to solve as many rows, or trials, as possible within two minutes."
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "search symbols per row",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "2",
+          "unit": "target symbols per row",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Each row contained two target symbols and five search symbols"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "15 rows per page; at most 4 pages (60 rows)",
+          "unit": "rows",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "The test was presented to the participants in 15-row sequences"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "There were 4 pages (a maximum of 60 trials) in total."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Pages of 15 rows, each with two target symbols, five search symbols and yes and no boxes, emulating the WISC-IV Symbol Search subtest.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A training block of 4 rows is done, with feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "participants performed a training block with 4 trials, for which they received feedback"
+            }
+          ],
+          "reasoning": "From Langer 2017."
+        },
+        {
+          "text": "A page of 15 rows appears; each row has two target symbols and five search symbols.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "The test was presented to the participants in 15-row sequences"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "Each row contained two target symbols and five search symbols"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For each row the participant clicks yes if either target symbol is among the search symbols, otherwise no; a click can be corrected.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "If you accidently press the wrong button you can make a correction by simply clicking on the other response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After all 15 rows the participant goes on to the next page; the task stops after two minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "to the next set of sequences once they responded to all 15 rows."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Participant Instructions",
+              "quote": "You have 2 min to solve as many trials as possible."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target present in the row, target absent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_sidecar_symbolsearch",
+              "where": "correct_answer, Levels",
+              "quote": "\"0\": \"Symbol was not present in the search query\""
+            },
+            {
+              "source": "dataset_sidecar_symbolsearch",
+              "where": "correct_answer, Levels",
+              "quote": "\"1\": \"Symbol was present in the search query\""
+            }
+          ],
+          "reasoning": "Stated by the dataset sidecar; the papers do not give the proportion."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Answers (yes or no) and their times, scored against the correct answer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Symbol Search",
+              "quote": "only the times participants pressed the mouse button to respond were recorded."
+            },
+            {
+              "source": "dataset_sidecar_symbolsearch",
+              "where": "user_answer",
+              "quote": "content of user's response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of rows answered correctly in two minutes",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Task Overview",
+              "quote": "the standard application of the task provides only one overall behavioral score (number relatively correct)"
+            }
+          ],
+          "reasoning": "The standard score of the subtest; neither paper says it was computed for this version."
+        },
+        {
+          "text": "Gaze measures (dwell time per symbol, saccades, pupil size)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Output Measures",
+              "quote": "time spent looking at each symbol, the number of saccade steps"
+            }
+          ],
+          "reasoning": "Langer 2017; the eye-tracking data are not yet in the datasets."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_visual_search",
+        "hedvar_id": "",
+        "note": "A visual search (is a target among the items, yes or no) with the targets shown beside each row and a timed page format. hedtsk_digit_symbol_substitution shares the purpose (processing speed) but its job is to write a paired symbol, which does not happen here."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Table 1",
+              "quote": "measuring processing speed capacity in a visual search task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_pattern_recognition",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Matching abstract symbols."
+        }
+      ],
+      "participants": {
+        "n": 2639,
+        "description": "The first nine HBN-EEG releases: 2639 participants (2634 with at least one data run marked available), 35% female, median age 10.38 years, mainly right-handed; HBN as a whole recruits children and adolescents aged 5-21 in the New York City area. The twelve NEMAR datasets linked here also include Releases 10 and 11 (on005515, on005516) and the not-for-commercial-use release (nm000103), which the paper describes but does not count in the 2639."
+      },
+      "recording": [
+        "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
+        "Eye tracking (table-top eye tracker; not yet released in the datasets)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Shirazi 2024 gives the row format, the 15-row pages and the mouse responses; the two-minute limit, the training block, the four pages and the correction option are from Langer 2017. The proportion of target-present rows is not stated. The processing-speed construct has no process id."
+    }
+  ]
+}

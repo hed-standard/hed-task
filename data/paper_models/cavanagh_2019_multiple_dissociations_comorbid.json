@@ -1,0 +1,1037 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Cavanagh, J. F., Bismark, A. W., Frank, M. J., & Allen, J. J. B. (2019). Multiple dissociations between comorbid depression and anxiety on reward and punishment processing: Evidence from computationally informed EEG. Computational Psychiatry, 3, 1-17.",
+    "doi": "10.1162/cpsy_a_00024",
+    "pmid": "31149639",
+    "url": "https://doi.org/10.1162/cpsy_a_00024",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003474",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003474",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003474",
+        "url": "https://openneuro.org/datasets/ds003474",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on003478",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003478",
+        "tasks_not_modeled": [
+          {
+            "task_label": "Rest",
+            "why": "The two 6-minute rest recordings (eyes open and closed in instructed one-minute spans), one before and one after the task; the paper does not describe them, and the model has them only as parts of the session, from the dataset README."
+          }
+        ]
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003478",
+        "url": "https://openneuro.org/datasets/ds003478",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supporting information named on the first page (predictsite.com, accession no. d006); not available and not read. The methods are in the paper.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_on003474",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003474 (OpenNeuro ds003474), the probabilistic selection task, by the first author.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme_on003478",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003478 (OpenNeuro ds003478), the rest recordings of the same participants, by the first author.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of datasets on003474 and on003478, which give the PMID of the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of datasets on003474 and on003478: original id, sex, age, BDI and trait anxiety, and in on003478 also the clinical interview outcome.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "experimental visit",
+      "description": "Questionnaires, then EEG: a 6-minute rest recording right after hook-up, the probabilistic learning task, and a second 6-minute rest recording about an hour later.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Material and methods, Participants",
+          "quote": "In the experimental visit, all participants ﬁrst completed the BDI as well as the Spielberger Trait Anxiety Inventory (TAI)."
+        },
+        {
+          "source": "dataset_readme_on003478",
+          "where": "README.md, line 3",
+          "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+        },
+        {
+          "source": "dataset_readme_on003478",
+          "where": "README.md, line 3",
+          "quote": "The first 6 mins happened immedately after EEG hook-up."
+        },
+        {
+          "source": "dataset_readme_on003478",
+          "where": "README.md, line 3",
+          "quote": "The second 6 minutes came after task performance (about 1 hour later)"
+        }
+      ],
+      "reasoning": "The paper says the questionnaires came first in the visit; it does not mention rest. The two rest recordings and their place before and after the task come from the README of dataset on003478.",
+      "parts": [
+        {
+          "what": "Beck Depression Inventory and Spielberger Trait Anxiety Inventory",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "First in the visit."
+        },
+        {
+          "what": "rest 1: eyes open and closed in instructed one-minute spans",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "6 minutes, right after EEG hook-up (dataset on003478, label Rest); not in the paper."
+        },
+        {
+          "what": "probabilistic learning task: training, then test",
+          "task_label": "Probabilistic learning task",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "rest 2: eyes open and closed in instructed one-minute spans",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "6 minutes, after the task, about an hour after the first (dataset on003478, label Rest); not in the paper."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Probabilistic learning task",
+      "experiment": "The only task of the study, run once in the experimental visit: a training phase with feedback followed by a test phase without it. The EEG analyzed is from the training phase.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003474",
+          "task_label": "ProbabilisticSelection",
+          "note": ""
+        }
+      ],
+      "summary": "Two Japanese Hiragana characters appear and the participant presses a button to pick one; the word correct or incorrect follows, but each character is correct only some of the time (80, 70 or 60 percent for the better one of its pair). In a later test the participant picks between all pairings of the six characters with no feedback.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Material and methods, Task",
+            "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+          },
+          {
+            "source": "paper",
+            "where": "Figure 1 caption",
+            "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+          }
+        ],
+        "reasoning": "The participant picks one of two characters and is told whether the pick was correct. No character is correct by instruction: each is followed by correct feedback with its own fixed probability, so the options differ in what they pay, which is the boundary of choose_for_payoff."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Note that the letter and percentage are not presented to the participant, nor are the green boxes surrounding the choice."
+            }
+          ],
+          "reasoning": "Nothing on a trial says which payoffs are in force; the letters and percentages of the figure are not shown to the participant, and the pair itself is what is learned about."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
+            }
+          ],
+          "reasoning": "Each character has one probability of correct feedback for the whole training phase; no change or reversal is described."
+        },
+        "option_set": {
+          "value": "stimulus_pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "During training, each pair is presented separately."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+            }
+          ],
+          "reasoning": "The participant learns what each character pays only from the feedback after choosing it; nothing tells the probabilities in advance."
+        },
+        "tradeoff": {
+          "value": "probability_learning",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+            }
+          ],
+          "reasoning": "The participant learns which character of each pair is followed by correct feedback more often; amounts do not differ and nothing else is traded."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+            }
+          ],
+          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by correct or incorrect feedback with a set probability, and the participant tries to maximize accuracy. No money or points are mentioned for the task; the paid interview is not part of it."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            }
+          ],
+          "reasoning": "A choice is followed by correct (positive) or incorrect (negative) feedback; the paper treats them as reward and punishment."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            }
+          ],
+          "reasoning": "The feedback depends on which character the participant chooses."
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            }
+          ],
+          "reasoning": "The words correct or incorrect, with nothing behind them."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "transfer"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Material and methods, Task",
+            "quote": "This task included a forced choice training phase followed by a subsequent testing phase (Frank, Seeberger, & O’Reilly, 2004), as shown in Figure 1."
+          },
+          {
+            "source": "paper",
+            "where": "Figure 1 caption",
+            "quote": "During the testing phase, each stimulus is paired with all other stimuli, and participants must choose the best one, without the aid of feedback."
+          },
+          {
+            "source": "paper",
+            "where": "Material and methods, Task",
+            "quote": "No feedback was provided in the testing phase."
+          }
+        ],
+        "reasoning": "Training with feedback on three pairs, then a test without feedback in which each character is paired with every other one."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": "Characters and feedback words are shown; nothing else is presented."
+        },
+        "stimulus_type": {
+          "value": [
+            "asian_characters",
+            "words"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            }
+          ],
+          "reasoning": "The options are Japanese Hiragana characters. The feedback is the word correct or incorrect; the paper puts both in quotation marks, which suggests they were shown as words, though it does not say so in so many words. The no-response message is an error message, not task material, and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The feedback follows a fixed probability, which is the payoff schedule of the game rather than a misrepresented result. The paper does not say what participants were told about the feedback being probabilistic, so nothing is coded."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": "The response is a button press. The stimuli appear and disappear on a display, which is taken to be a computer screen; the paper does not name the display, the response device or the hand used."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "If the participant failed to make a choice within the 4,000 ms, “no response detected” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
+            }
+          ],
+          "reasoning": "A trial ends at the choice or at the 4,000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or blocked, so neither value is given."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "No feedback was provided in the testing phase."
+            }
+          ],
+          "reasoning": "Feedback follows every training trial; the test has none."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Recruitment criteria included (a) age 18–25 years, (b) no history of head trauma or seizures, and (c) no current psychoactive medication use."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Participants in the high depressive symptomatology group (DEP) needed to have a stable high BDI (≥13) between mass testing and experimental assessment."
+            }
+          ],
+          "reasoning": "College students aged 18 to 25. The high-BDI group is defined by a questionnaire score, not by a diagnosis; only some of its members were interviewed and 23 met criteria for current or past MDD, so patients is not coded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_probability",
+          "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
+          "unit": "percent correct feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "characters per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "6 characters in 3 training pairs (AB, CD, EF)",
+          "unit": "characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "training: mean 221 (SD 115) in the control group and 256 (SD 110) in the high-BDI group; test: 120 (each of the 15 pairings 8 times)",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the testing phase, all possible stimulus pairs were presented eight times (120 trials total)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1, row No. trials",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The test count is stated. Table 1 gives a number of trials that varies between participants without saying which phase it counts; since the test is fixed at 120, it is taken to be the number of training trials, which suggests training ran to a criterion that the paper does not give."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "training 300-700, jittered; test 500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "All training trials began with a jittered intertrial interval (ITI) between 300 and 700 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Trials in the test phase began with an ITI of 500 ms."
+            }
+          ],
+          "reasoning": "The paper calls it the ITI that begins each trial; what is shown during it is not said."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "character pair up to 4000, removed at the choice; feedback 500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "4000 in training and test",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "If the participant failed to make a choice within the 4,000 ms, “no response detected” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "50-100, jittered, from the button press to the feedback",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Japanese Hiragana characters shown in pairs, the assignment of character sets pseudo-random; the words correct or incorrect as feedback.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A training trial begins with an interval of 300 to 700 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "All training trials began with a jittered intertrial interval (ITI) between 300 and 700 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two Hiragana characters of one of three pairs (AB, CD, EF) appear for up to 4,000 ms and the participant presses a button to pick one; the pair disappears at the choice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If no choice is made within 4,000 ms, the message no response detected is shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "If the participant failed to make a choice within the 4,000 ms, “no response detected” was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "50 to 100 ms after the press the word correct or incorrect is shown for 500 ms; A, C and E are followed by correct on 80, 70 and 60 percent of their choices, B, D and F on 20, 30 and 40 percent.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the test, each of the 15 pairings of the six characters is shown 8 times (120 trials); a trial begins with a 500 ms interval, the pair is shown for up to 4,000 ms and disappears at the choice, and no feedback is given.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "During the testing phase, all possible stimulus pairs were presented eight times (120 trials total)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Trials in the test phase began with an ITI of 500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "No feedback was provided in the testing phase."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Training pair: AB (80/20), CD (70/30), EF (60/40)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback in training: correct (reward), incorrect (punishment)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "were taken from the training phase (responses to feedback during learning), and behavioral indices of learning were taken from the testing phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test pair: choose-A pairs (A with C, D, E, F), avoid-B pairs (B with C, D, E, F), other pairings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Reward seeking (“Go learning”) was deﬁned as the accuracy of choosing A over C, D, E, and F (i.e., seeking A), whereas punishment avoidance, or “NoGo learning,” was deﬁned as the accuracy of choosing C, D, E, and F over B (i.e., avoiding B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group (between participants, by BDI score): control (low BDI, n = 75), high depressive symptomatology (high BDI, n = 46)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Control participants (CTL: N = 75, 40 female) had stable low BDI (<7) between mass survey and experimental assessment (2–14 weeks)"
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Participants in the high depressive symptomatology group (DEP) needed to have a stable high BDI (≥13) between mass testing and experimental assessment."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "A total of 46 (34 female) participants met these criteria."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Training accuracy, test accuracy and A-over-B accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go accuracy (choosing A in novel pairs), NoGo accuracy (avoiding B in novel pairs) and Go minus NoGo bias in the test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Reward seeking (“Go learning”) was deﬁned as the accuracy of choosing A over C, D, E, and F (i.e., seeking A), whereas punishment avoidance, or “NoGo learning,” was deﬁned as the accuracy of choosing C, D, E, and F over B (i.e., avoiding B)."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "As in previous reports, we contrast Go minus NoGo measures for a single measure of biased learning."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response times of Go and NoGo choices in the test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavior",
+              "quote": "Response time showed similar trends, with anxiety predicting nonsigniﬁcantly faster reaction times (RTs) for Go minus NoGo"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reinforcement learning model fit to choices: learning rates for gain and loss, softmax gain, single-trial prediction errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Computational Modeling",
+              "quote": "Two competing models were formally compared (common learning rate vs. gain and loss learning rates), and PEs from the best-ﬁtting model were used as regressors for EEG analyses."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Computational Modeling",
+              "quote": "The probability of action selection was predicted using a softmax logistic function with a free parameter for gain adjustment to select the highest-value option"
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Computational Modeling",
+              "quote": "The computationally derived prediction error (PE; Equation 2) was used as a single-trial regressor in EEG analyses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked FRN after incorrect feedback (P3 minus N2 at FCz) and Rew-P after correct feedback (250-350 ms at FCz) in training",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Electrophysiological Recording and Processing",
+              "quote": "The time window for punishment-locked FRN ERP activity is identical to our prior report from this data set and was computed as the difference between the P3 (376 ms) and the N2 (276 ms) at the FCz electrode."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Electrophysiological Recording and Processing",
+              "quote": "The reward-locked Rew-P ERP activity was quantiﬁed as the average activity from 250 to 350 ms at FCz, as in our prior report on that same component (Cavanagh, 2015)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked theta power (4-8 Hz) after punishment and delta power (2-3 Hz) after reward at FCz, 200-400 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Electrophysiological Recording and Processing",
+              "quote": "The punishment tf-ROI was 4–8 Hz from 200 to 400 ms, and the reward tf-ROI was 2–3 Hz from 200 to 400 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Single-trial coupling of feedback-locked EEG with model prediction errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Computational Modeling",
+              "quote": "The computationally derived prediction error (PE; Equation 2) was used as a single-trial regressor in EEG analyses."
+            },
+            {
+              "source": "paper",
+              "where": "Results, EEG-PE Correlations",
+              "quote": "Anxiety strongly correlated with the degree to which an individual’s |−PE| was reﬂected in the punishment-locked EEG"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "sLORETA source estimates of the ERP time windows",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Source Estimation",
+              "quote": "The sLORETA toolbox was used for source estimation of these ERP time windows"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedvar_id": "",
+        "note": "The paper names Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we described how individuals with current or past major depressive disorder (MDD) had increased neural signals to punishment, leading to a punishment learning bias in a reinforcement learning task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Computational Modeling",
+              "quote": "The computationally derived prediction error (PE; Equation 2) was used as a single-trial regressor in EEG analyses."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The reward positivity (Rew-P) is a delta-band dominant EEG feature that is sensitively and speciﬁcally elicited by rewards and is enhanced by better-than-expected outcomes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Reward seeking (“Go learning”) was deﬁned as the accuracy of choosing A over C, D, E, and F (i.e., seeking A), whereas punishment avoidance, or “NoGo learning,” was deﬁned as the accuracy of choosing C, D, E, and F over B (i.e., avoiding B)."
+            }
+          ],
+          "reasoning": "The paper names choosing A reward seeking."
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Reward seeking (“Go learning”) was deﬁned as the accuracy of choosing A over C, D, E, and F (i.e., seeking A), whereas punishment avoidance, or “NoGo learning,” was deﬁned as the accuracy of choosing C, D, E, and F over B (i.e., avoiding B)."
+            }
+          ],
+          "reasoning": "The paper names avoiding B punishment avoidance."
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 121,
+        "description": "College students aged 18-25 selected by Beck Depression Inventory scores from a mass survey: 75 controls with stable low BDI (<7; 40 female) and 46 with stable high BDI (>=13; 34 female). Of the high-BDI group, 14 declined a structured clinical interview, 9 did not meet criteria for MDD, 12 met criteria for past MDD and 11 for current MDD. All completed the BDI and the Spielberger Trait Anxiety Inventory at the visit."
+      },
+      "recording": [
+        "EEG (64 Ag/AgCl electrodes, Synamps2, 500 Hz, band-pass 0.5-100 Hz, online reference between Cz and CPz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: how training ended (Table 1 gives a number of trials that varies between participants, which suggests a performance criterion, but no criterion, block length or maximum is given), whether the training pairs were mixed or blocked and whether the better character's side was randomized, what was shown during the intertrial interval, the response device and hand, the display, practice, the instructions and what participants were told about the feedback, payment for the visit, and the length of the session. The phrase different pseudo-randomly assigned character sets is not explained; it is read as the characters differing between participants. The paper reanalyzes the data of Cavanagh, Bismark et al. (2011) and does not mention the two 6-minute rest recordings; they are known only from the README of dataset on003478, which says one was recorded right after EEG hook-up and one after the task, about an hour later, in instructed one-minute spans of eyes open or closed. They are placed in the session from that file and are not modeled. When the structured clinical interview of the high-BDI group took place, relative to the EEG visit, is not stated. The PMID is taken from the dataset_description.json of the datasets. Where the dataset files differ from the paper: (1) on003478 README.md line 3 says the excluded participant 544 had unstable BDI between mass assessment and lab assessment over 1-4 months, while the paper gives 2-14 weeks between mass survey and experimental assessment; (2) participants.tsv line 4 of both datasets (sub-003, Original_ID 509) has BDI 7 in a participant who by BDI and sex belongs to the control group, while the paper says controls had BDI below 7; (3) on003474 README.md line 3 says 122 participants against the paper's 121, but the same line says participant 544 was not used, which accounts for the difference. The README also warns that HEOG and VEOG may be swapped and that some channels were already interpolated; the paper does not mention EOG channels."
+    }
+  ]
+}

@@ -1,0 +1,3263 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A. J., Shaw, J. S., Stout, J. D., Namyst, A. M., Basavaraj, A., Earl, E., Riddle, T., Snow, J., Japee, S., Pavletic, A. J., Sinclair, S., Roopchansingh, V., Bandettini, P. A., & Chung, J. (2022). The NIMH intramural healthy volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data, 9, 518.",
+    "doi": "10.1038/s41597-022-01623-9",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-022-01623-9",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005752",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005752",
+        "tasks_not_modeled": [
+          {
+            "task_label": "airpuffAltVer",
+            "why": "Neither the paper nor the mirrored dataset files (README, dataset_description, participants) describe this label; the name suggests an alternative version of the somatosensory (airpuff) run, but how it differs is not known, so it is not linked to that entry."
+          }
+        ]
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005752",
+        "url": "https://openneuro.org/datasets/ds005752",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary information of the paper; Supplemental Table 3 gives the number of trials per condition and the timing of each MEG task. Not available as text.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on005752 (OpenNeuro ds005752, release 2), read whole; it lists the MEG task names.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on005752, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on005752: the column definitions, the row count, and the count and ages of participants with MEG.",
+      "read": "fragments",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "online screening",
+      "description": "Self-report screening questionnaires on the study website: demographics, clinical history, WHODAS 2.0, DSM-5 cross-cutting symptom measures, AUDIT, Edinburgh Handedness Inventory, perceived health.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Recruitment and online screening",
+          "quote": "The questionnaires include demographics, clinical history including medications, disability status (WHODAS 2.0), mental health symptoms (modified DSM-5 Self-Rated Level 1 Cross-Cutting Symptom Measure), substance use survey (DSM-5 Level 2), alcohol use (AUDIT), handedness (Edinburgh Handedness Inventory), and perceived health ratings."
+        }
+      ],
+      "reasoning": "Not modeled: no task label of the dataset belongs to it.",
+      "parts": [
+        {
+          "what": "screening questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "label": "in-person assessment",
+      "description": "Clinical evaluation: SCID-5 interview, BDI-II and BAI questionnaires, KBIT-2 intelligence test, medical history and examination, blood and urine tests; FIGS and ACEs were added later.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, In-person assessments",
+          "quote": "The mental health evaluation consists of a psychiatric diagnostic interview (Structured Clinical Interview for DSM-5 Disorders (SCID-5), along with self-report surveys of mood (Beck Depression Inventory-II (BD-II) and anxiety (Beck Anxiety Inventory, BAI) symptoms."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, In-person assessments",
+          "quote": "There are three subtests, including verbal knowledge, riddles, and matrices."
+        }
+      ],
+      "reasoning": "Not modeled: no task label of the dataset belongs to it.",
+      "parts": [
+        {
+          "what": "SCID-5 diagnostic interview",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Administered by a clinician."
+        },
+        {
+          "what": "BDI-II and BAI (later GAD-7 and PHQ-9), FIGS, ACEs",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "KBIT-2 (verbal knowledge, riddles, matrices)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "20-30 minutes, given by a trained examiner."
+        },
+        {
+          "what": "medical examination, blood and urine samples",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "label": "MRI visit",
+      "description": "Optional MRI scan (structural, DTI, ASL, eyes-open resting-state fMRI), and on the same visit four tasks of the NIH Toolbox Cognition Battery.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, MRI Scan",
+          "quote": "The four tasks asses attention and executive functioning (Flanker Inhibitory Control and Attention Task), executive functioning (Dimensional Change Card Sort Task), episodic memory (Picture Sequence Memory Task), and working memory (List Sorting Working Memory Task)."
+        }
+      ],
+      "reasoning": "Not modeled: the NEMAR dataset labels are those of the MEG recordings only; the NIH Toolbox scores are in a phenotype file.",
+      "parts": [
+        {
+          "what": "eyes-open resting-state fMRI",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": ""
+        },
+        {
+          "what": "NIH Toolbox Flanker Inhibitory Control and Attention Task",
+          "task_label": "",
+          "catalog_task": "hedtsk_eriksen_flanker",
+          "note": ""
+        },
+        {
+          "what": "NIH Toolbox Dimensional Change Card Sort, Picture Sequence Memory and List Sorting Working Memory tasks",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "label": "MEG session",
+      "description": "Optional MEG session in two halves with a break for setting up stimulus equipment between them. Artifact recording first; then the Hariri Hammer and Sternberg tasks with the resting state between them, in counterbalanced order; then the somatosensory task, then the go/no-go and oddball tasks in counterbalanced order with the film between them.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, MEG recording",
+          "quote": "Prior to any of the tasks, a brief"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, MEG recording",
+          "quote": "The first half of the MEG session consists of a modified Hariri Hammer task, a modified Sternberg task, and a resting state acquisition. The order is counterbalanced across subjects, with either the Hariri Hammer or Sternberg occurring first or last, and the resting state acquisition always acquired between the two tasks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, MEG recording",
+          "quote": "Following the somatosensory task, participants perform either a go/no-go task or a three-stimulus oddball task. Order is counterbalanced across participants, and a naturalistic viewing task is always performed between the two."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, MEG recording",
+          "quote": "The MEG battery is divided into two parts, with additional participant/equipment set-up in between."
+        }
+      ],
+      "reasoning": "The artifact recording, the resting state, the somatosensory task and the film have fixed places; the two pairs of tasks around them are counterbalanced across participants.",
+      "parts": [
+        {
+          "what": "artifact recording",
+          "task_label": "Artifact recording (dataset label artifact)",
+          "catalog_task": "",
+          "note": "Always first."
+        },
+        {
+          "what": "Hariri Hammer task",
+          "task_label": "Modified Hariri Hammer task (dataset label haririhammer)",
+          "catalog_task": "",
+          "note": "First or third, counterbalanced with the Sternberg task."
+        },
+        {
+          "what": "eyes-closed resting state",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "6 minutes, eyes closed and still; always between the Hariri Hammer and the Sternberg tasks. No dataset label of the list given for on005752 names it."
+        },
+        {
+          "what": "Sternberg task",
+          "task_label": "Modified Sternberg task (dataset label sternberg)",
+          "catalog_task": "",
+          "note": "First or third, counterbalanced with the Hariri Hammer task."
+        },
+        {
+          "what": "break to set up stimulus equipment",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "somatosensory task",
+          "task_label": "Somatosensory task (dataset label airpuff)",
+          "catalog_task": "",
+          "note": "First task of the second half."
+        },
+        {
+          "what": "go/no-go task",
+          "task_label": "Go/no-go task (dataset label gonogo)",
+          "catalog_task": "",
+          "note": "Before or after the film, counterbalanced with the oddball task."
+        },
+        {
+          "what": "naturalistic viewing",
+          "task_label": "Naturalistic viewing task (dataset label movie)",
+          "catalog_task": "",
+          "note": "Always between the go/no-go and the oddball tasks."
+        },
+        {
+          "what": "three-stimulus oddball",
+          "task_label": "Three-stimulus oddball task (dataset label oddball)",
+          "catalog_task": "",
+          "note": "Before or after the film, counterbalanced with the go/no-go task."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Artifact recording (dataset label artifact)",
+      "experiment": "MEG session; recorded first, before any of the tasks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "artifact",
+          "note": ""
+        }
+      ],
+      "summary": "An instruction on the screen asks the participant to blink, to move the eyes left and right, to move them up and down, to clench the jaw, to swallow, and to take a deep breath, so that the recording holds a sample of each artifact.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "Participants were asked to blink, move their eyes, breathe deeply, clench their jaw, and swallow."
+          },
+          {
+            "source": "paper",
+            "where": "Technical Validation, MEG data",
+            "quote": "These recordings can potentially be used to generate automated or semi-automated artifact detection and/or removal algorithms."
+          }
+        ],
+        "reasoning": "The participant makes movements on instruction, and the recording made while they are made is the point of the run: it is meant for building artifact detection and removal. Nothing is judged or chosen, so it is Make a movement."
+      },
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes left and right."
+            }
+          ],
+          "reasoning": "Each instruction names one simple movement - a blink, an eye movement back and forth, a jaw clench, a swallow, a deep breath - and the eye-movement instructions ask for movement to and fro. How many times each was made is not stated (it may be in Supplemental Table 3, not read)."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            }
+          ],
+          "reasoning": "An onscreen instruction starts each kind of movement; nothing is said about a beat or about speed, so the participant moves at their own pace once asked."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes up and down."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please clench your jaw."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please swallow."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please take a deep breath."
+            }
+          ],
+          "reasoning": "The onscreen instruction says which movement to make."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is a series of instructed movements with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            }
+          ],
+          "reasoning": "The instructions are shown on the screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes left and right."
+            }
+          ],
+          "reasoning": "The only thing presented is the written instruction that says which movement to make."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": "The onscreen instructions are projected; no response device is used, since the movements themselves are recorded by the MEG."
+        },
+        "trial_structure": {
+          "value": [
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            }
+          ],
+          "reasoning": "Each instruction asks for one kind of movement, so each movement is made in its own stretch of the run. How long each stretch was is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [],
+      "material": "Six onscreen instructions, one for each movement: blink, eyes left and right, eyes up and down, clench the jaw, swallow, take a deep breath.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "Before any of the tasks of the MEG session, the participant is asked to produce artifacts.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Participants were asked to blink, move their eyes, breathe deeply, clench their jaw, and swallow."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An instruction on the screen asks for one movement at a time: blink; move the eyes left and right; move them up and down; clench the jaw; swallow; take a deep breath.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes left and right."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes up and down."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please clench your jaw."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please swallow."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please take a deep breath."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Movement: blink, horizontal eye movement, vertical eye movement, jaw clench, swallow, deep breath",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please move your eyes up and down."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please take a deep breath."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "MEG signal during each kind of movement, as a template of that artifact",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, MEG data",
+              "quote": "These recordings can potentially be used to generate automated or semi-automated artifact detection and/or removal algorithms."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for a recording of instructed artifacts (blinks, eye movements, muscle and swallowing artifacts) made to build artifact removal. Finger tapping is the nearest Make-a-movement task, but its movement is the object of study."
+      },
+      "processes": [],
+      "participants": {
+        "n": 67,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 67 artifact recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game model says that movements are made on cue, but not that the run exists to record artifacts rather than to study the movements; the movements differ in kind (eye, jaw, swallowing, breathing), which the single value repeated_movement does not show.",
+      "notes": "The paper calls this a brief artifact recording and gives the onscreen instructions in Table 5; it does not give how long each instruction stayed up, how many times each movement was made, or whether the order of instructions was fixed (Supplemental Table 3, not read, may give the timing). The label name matches the paper. Differences between the dataset files and the paper, for the whole dataset: the dataset is release 2 (dataset_description.json line 53 names OpenNeuro ds005752 v2.1.0; the paper cites ds004215); participants.tsv has 1859 participants, 115 with MEG (README.md line 17 also gives 1859), where the paper has 1,090 and 67; README.md line 184 lists the MEG task names airpuff, artifact, gonogo, haririhammer, movie, oddball and sternberg, with no name for the MEG resting state the paper lists in Table 4 and without airpuffAltVer; README.md line 27 says some participants have 6-minute empty-room data, where the paper gives 100 s."
+    },
+    {
+      "task_label": "Modified Hariri Hammer task (dataset label haririhammer)",
+      "experiment": "MEG session, first half: counterbalanced with the Sternberg task, the resting-state recording always between them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "haririhammer",
+          "note": ""
+        }
+      ],
+      "summary": "A face is shown alone in the centre, then a fixation cross, then two faces side by side; the participant presses the left or the right button for the face that shows the same emotion as the first. Some trials use shapes instead of faces.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+          }
+        ],
+        "reasoning": "In the original Hariri task the target and the choices are on the screen together, which would be Respond under a rule. Here the target face is shown first and taken away, and the choice comes after a delay with a fixation cross, so the target's emotion has to be held over the delay and then tested by a choice between two faces: Study, then be tested, as in delayed match-to-sample."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "Each target is shown once and followed by one choice."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about one's own memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "Only a fixation cross fills the delay."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "The paper calls the delay small; its length is in Supplemental Table 3, not read. Within a trial it can only be seconds or less."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "One face (or shape) is studied per trial."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The instructions are not given; there is only one target per trial, so all of it is to be kept."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "The target face is only shown; no response to it is described."
+        },
+        "test_form": {
+          "value": "forced_choice",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": "The participant chooses one of two faces, the one whose emotion matches the target's. forced_choice is defined as picking the studied item back from alternatives; here the match is on the emotion, and the paper does not say whether either probe face is the target face itself, so the value is only the nearest. The proposed value is in not_in_vocabulary."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned; Table 5 marks correct and incorrect matches, but feedback to the participant is not described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase beyond the run of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": "Faces are the main material. Table 5 also marks shape targets and shape probes, which the text does not describe; they are taken to be the shape-matching control trials of the Hariri task."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": "The faces show emotions (Table 5: happy and sad), and the match is to be made on the emotion, so the job is about the emotion."
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "The stimuli are human faces."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": "Table 5 marks a left and a right response button; the faces are projected."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In Supplemental Table 3, we give the number of trials per condition and timing for each task, with a summary of the tasks presented here."
+            }
+          ],
+          "reasoning": "The paper gives a timing for each task in Supplemental Table 3 (not read), which suggests that the program sets the pace; whether face and shape trials are blocked or mixed is not known."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "faces to choose from",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Photographs of faces showing happy or sad expressions, male and female, and shapes for control trials.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A target face is shown alone in the centre of the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross follows for a short delay.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two probe faces are shown together in the centre.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or the right button for the probe face whose emotion matches the target's.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": "The rule to match the emotion is stated for the original task, which the paper says was only changed by separating target and probes in time; the left and right buttons are from Table 5."
+        },
+        {
+          "text": "On some trials a shape is the target and shapes are the probes.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": "Only Table 5 shows shape trials; that the shape is matched the same way is inferred."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Material: faces, shapes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Emotion of the target face: happy, sad",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sex of the face: male, female",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy of the match",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time of the choice",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "MEG evoked response to the single target face, and its trial-to-trial variation",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The delay was incorporated to isolate the evoked response to a single emotional face."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "This change allows studies investigating whether the trial-to-trial variation in the magnitude or duration of the response to the first face affects the reaction time or accuracy of the choice, and whether this relationship is modulated by emotion."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_delayed_match_to_sample",
+        "hedvar_id": "",
+        "note": "Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_facial_emotion_recognition__expression_matching); the delay added here makes it a memory game."
+      },
+      "processes": [
+        {
+          "process_id": "hed_emotion_recognition",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+            }
+          ],
+          "reasoning": "The match is made on the emotion of the faces."
+        },
+        {
+          "process_id": "hed_face_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The delay was incorporated to isolate the evoked response to a single emotional face."
+            }
+          ],
+          "reasoning": "The response to a single face is what the delay isolates."
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recognition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_encoding",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 65,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 65 Hariri Hammer recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule test_form",
+          "proposed": "match_on_attribute",
+          "description": "Pick, from a set of alternatives, the one that shares a stated attribute with the studied item - its emotion, its category, its colour - where the alternatives need not include the studied item itself. Defined by matching on an attribute across different items, as against picking the studied item back (forced_choice). A delayed conceptual match-to-sample, in which a picture is matched to another member of its category, would fall in it. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The test is a choice of the face that matches the target's emotion, which the value forced_choice (pick the studied item back) says only roughly (proposed value of the rule test_form: match_on_attribute). The shape control trials, which Table 5 shows, are not described by the game model beyond the stimulus type.",
+      "notes": "Not stated in the paper: the number of trials, the timing of target, delay and probes (Supplemental Table 3, not read), whether the probe faces are other identities than the target, whether face and shape trials are blocked or mixed, the instructions, and any feedback. The emotions (happy, sad), the face sex, the shape trials and the left and right buttons are known only from the marker list of Table 5. The paper says some early recordings had trigger problems for this task, corrected from the PsychoPy logs."
+    },
+    {
+      "task_label": "Modified Sternberg task (dataset label sternberg)",
+      "experiment": "MEG session, first half: counterbalanced with the Hariri Hammer task, the resting-state recording always between them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "sternberg",
+          "note": ""
+        }
+      ],
+      "summary": "A string of four or six letters is shown all at once; after it a single letter appears and the participant presses the left or the right button to say whether that letter was in the string.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "The Sternberg task was developed as a probe of working memory"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+          }
+        ],
+        "reasoning": "A set of letters is studied and a single probe is then judged as in the set or not."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": "Each string is followed by one probe (Table 5)."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about one's own memory is described."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes a delay only for the original version and does not say what is shown between the string and the probe in this one."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": "Table 5 marks the string and the probe following it as separate events."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+            }
+          ],
+          "reasoning": "The probe follows the string within the trial; the timing is in Supplemental Table 3, not read."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": "Letters, each one an item."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The instructions are not given; all letters of the string can be probed."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."
+            }
+          ],
+          "reasoning": "The string is only shown."
+        },
+        "test_form": {
+          "value": "old_new",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase beyond the run of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": "The strings are shown on the projected screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Right button press"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": "Left and right button presses are marked; the display is projected."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In Supplemental Table 3, we give the number of trials per condition and timing for each task, with a summary of the tasks presented here."
+            }
+          ],
+          "reasoning": "The paper gives a timing for each task in Supplemental Table 3 (not read), which suggests that the program sets the pace; whether the four- and six-letter conditions are blocked or mixed is not known."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "set_size",
+          "value": "4 or 6",
+          "unit": "letters in the string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Strings of four or six letters, and single probe letters.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A string of four or six letters is shown all at once.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A single probe letter follows.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or the right button to say whether the probe was in the string.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": "The in-or-out judgment is stated for the original version; the two buttons are from Table 5. Which button means which is not stated."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Set size: 4 letters, 6 letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probe: in the string, not in the string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_sternberg_item_recognition",
+        "hedvar_id": "",
+        "note": "The memory set is shown all at once rather than one item at a time, to save time; the catalog's inclusion test does not require serial presentation, and no rule records it."
+      },
+      "processes": [
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The Sternberg task was developed as a probe of working memory"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 65,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 65 Sternberg recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game model does not say that the memory set is shown all at once rather than item by item; no rule or setting records the mode of presentation of the set.",
+      "notes": "Not stated in the paper: the number of trials, the string duration, the delay before the probe and what fills it (Supplemental Table 3, not read), which button means in the set, the instructions, and any feedback. The probe types and the two buttons are known from the marker list of Table 5. The paper says some early recordings had trigger problems for this task, corrected from the PsychoPy logs."
+    },
+    {
+      "task_label": "Somatosensory task (dataset label airpuff)",
+      "experiment": "MEG session, second half: the first task after the break to set up the stimulus equipment.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "airpuff",
+          "note": "The paper calls it the somatosensory task; the dataset label and the Table 5 marks name the air-driven stimulus."
+        }
+      ],
+      "summary": "Brief touches are delivered to the right index finger by air pressure on a thin membrane; 15% of the expected touches are left out. No response is described.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+          }
+        ],
+        "reasoning": "Stimuli are delivered and the measure is the response to them and to their omission; no judgment, choice or response by the participant is described."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what the participant was told during the run. Attend is the default; it would be none if the participant was given no instruction about the touches."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No question or rating after the run is described."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned, and what the participant was asked to do is not stated."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phases are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "tactile"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "pressure"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Airpuff stimulus trigger Missing stimulus trigger"
+            }
+          ],
+          "reasoning": "A brief pneumatic touch, which the facet's definition of pressure covers (an air puff)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            }
+          ],
+          "reasoning": "A pneumatic device pressing a membrane on the finger applies the stimulus."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": "The program delivers or omits each stimulus at its own times; nothing waits for the participant. The interval between stimuli is in Supplemental Table 3, not read."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulation_site",
+          "value": "right index finger",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "15",
+          "unit": "% of stimuli omitted",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Brief pneumatic touches on the right index finger, with 15% of them omitted.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "After a break to set up the stimulus equipment, a membrane driven by air pressure is placed on the right index finger.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Brief touches are delivered one after another; 15% of the expected touches are left out.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Event: touch delivered, touch omitted",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Airpuff stimulus trigger Missing stimulus trigger"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "MEG response to the touch",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "MEG response at the time of an omitted touch (expectation of the stimulus)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for passive somatosensory stimulation, with or without omitted stimuli."
+      },
+      "processes": [
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            }
+          ],
+          "reasoning": "A touch on the finger is delivered and the response to it recorded."
+        }
+      ],
+      "participants": {
+        "n": 64,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 64 somatosensory recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the instruction to the participant (whether to attend, to ignore, or to watch something), the number of stimuli, the interval between them and whether it varied, the stimulus duration and pressure (Supplemental Table 3, not read), and whether the participant could hear the device. The dataset also has a label airpuffAltVer, which neither the paper nor the mirrored dataset files describe; it is listed under tasks_not_modeled."
+    },
+    {
+      "task_label": "Go/no-go task (dataset label gonogo)",
+      "experiment": "MEG session, second half: counterbalanced with the oddball task, the naturalistic viewing task always between them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "gonogo",
+          "note": ""
+        }
+      ],
+      "summary": "Outlines of shapes appear one after another in quick succession; the participant presses a button for every shape unless it has an X in the middle.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+          }
+        ],
+        "reasoning": "Each shape is answered by a press or held back by an instructed rule that depends only on the shape in view."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing besides the habit of pressing competes with the response; that habit is said by response_demand."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before the shapes is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "The decision depends only on the shape in view."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "No press when there is an X in the middle."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "Each shape is sorted into go (no X) or no-go (an X in the middle)."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "The participants are told the rule."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "The shapes come rapidly, but each is answered or withheld on its own."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "The rule to respond to every shape unless it has an X makes go the usual case, but the share of no-go trials is not given in the text (Supplemental Table 3, not read)."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase beyond the run of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes",
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "Outlines of shapes; the no-go mark is an X in the middle of the shape, written as a letter in the paper."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Button press response"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": "The shapes are presented rapidly by the program, so the run does not wait for the participant."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [],
+      "material": "Outlines of shapes, some with an X in the middle.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "Outlines of shapes are shown one at a time in quick succession.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button for every shape that has no X in the middle and holds back when it has one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Button press response"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulus: go (no X), no-go (X in the middle)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Go stimulus with correct response* Go stimulus with incorrect response* No-go stimulus with correct response* No-go stimulus with incorrect response*"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Correct and incorrect responses to go and no-go stimuli (hits, misses, correct rejections, false alarms)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Go stimulus with correct response* Go stimulus with incorrect response* No-go stimulus with correct response* No-go stimulus with incorrect response*"
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "For the go/no-go task, markers were used to encode trials with correct or incorrect responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "Shape outlines replace the catalog's example letters; stimulus type is one of the catalog's listed manipulations of the standard form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 64,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 64 go/no-go recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the share of no-go trials, the number of trials, the stimulus duration and the time between shapes (Supplemental Table 3, not read), which shapes were used, the instructions, and any feedback. The paper refers to an earlier MEG go/no-go (Vidal et al., 2012) as the model for this one."
+    },
+    {
+      "task_label": "Three-stimulus oddball task (dataset label oddball)",
+      "experiment": "MEG session, second half: counterbalanced with the go/no-go task, the naturalistic viewing task always between them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "oddball",
+          "note": ""
+        }
+      ],
+      "summary": "The participant hears a stream of sounds: a common 1 kHz tone, a rare higher 1.5 kHz tone, and a burst of white noise; they press a button only for the high tone.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+          }
+        ],
+        "reasoning": "Each sound is answered by a press or not under an instructed rule that depends only on the sound."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No competing feature or item is described; the white noise is a rare non-target, said under the manipulations."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue before the sounds is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The high tone is identified by its own pitch."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "A press is made only for the target; standards and noise get none."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The participant signals each occurrence of the target tone."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "Each sound is a separate event answered or not on its own."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The target is the higher-pitched rare tone."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phase beyond the run of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "tones",
+            "noise"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The device that played the sounds (earphones or tubes, as is usual in MEG) is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The sounds come in a preset order set by the program."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "1 (standard), 1.5 (target)",
+          "unit": "kHz (tones)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A 1 kHz standard tone, a 1.5 kHz target tone, and a white-noise distractor.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "Standard tones, rare high tones and white-noise bursts are played one after another, in one of four randomized orders.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button for each high-pitched rare tone and does nothing for the others.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sound: standard (1 kHz tone), target (1.5 kHz tone), distractor (white noise)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Correct and incorrect responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time to targets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Accuracy and reaction time can be calculated from the marker timing files for all tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "",
+        "note": "Classic three-stimulus oddball: one white noise as the rare non-target. The nearest variant, the Three-Stimulus Novelty Oddball (hedvar_oddball__three_stimulus_novelty_oddball), uses varied novel sounds as the third event; a single repeated white noise is not that."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+            }
+          ],
+          "reasoning": "The target is told from the standard by its pitch."
+        }
+      ],
+      "participants": {
+        "n": 63,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 63 three-stimulus oddball recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the probabilities of standard, target and noise, the number of stimuli, the interval between them, the sound level and how the sounds were delivered (Supplemental Table 3, not read), and what the four randomized orders are. The tone frequencies are from Table 5 only."
+    },
+    {
+      "task_label": "Naturalistic viewing task (dataset label movie)",
+      "experiment": "MEG session, second half: always between the go/no-go and the oddball tasks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005752",
+          "task_label": "movie",
+          "note": ""
+        }
+      ],
+      "summary": "The participant watches the 9-minute short film Growth by Sil van der Woerd, with sound but no dialogue, from start to end.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, MEG recording",
+            "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+          }
+        ],
+        "reasoning": "A film is shown and nothing is asked about it during or after, so it is taken in without a judgment or a choice."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+            }
+          ],
+          "reasoning": "The paper calls it a naturalistic viewing task but does not give the instruction; watching the film is the default, attend."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": "No question or rating is described; the credits handed out on paper after the session are not a report."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward or payment for the task is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The film is shown once with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": "The film has a picture and audio."
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participant was misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Preprocessing methods",
+              "quote": "A ProPixx projector was used for all visual presentation"
+            }
+          ],
+          "reasoning": "The film is projected; the device that played the audio is not stated."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "about 9",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The short film Growth by Sil van der Woerd, about 9 minutes, with audio and no dialogue, shown without its credits.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant watches the whole film, with its sound, apart from the credits.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the session the participant receives the film's credits on paper.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "MEG during film viewing, aligned to the start of the film",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Marks beginning of film presentation."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is free viewing of a film with no judgment and no report."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The naturalistic viewing task consists of the approximately 9-minute short film"
+            }
+          ],
+          "reasoning": "A film is watched."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": "The film has audio."
+        }
+      ],
+      "participants": {
+        "n": 63,
+        "description": "Healthy research volunteers of the NIMH Research Volunteer study who chose the optional MEG session; 67 had MEG in the first release (ages 20-64, 46 female, 21 male), and Table 4 gives 63 naturalistic viewing recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the instruction to the participant, the screen size and sound delivery, and any question about the film. The film's emotional content is not described, so no emotional aspect is coded."
+    }
+  ]
+}

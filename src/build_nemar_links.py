@@ -12,8 +12,14 @@ row is one of:
 - ``not_modeled``: the model lists the label under ``tasks_not_modeled`` of the dataset.
 - ``unmatched``: the model says nothing about the label yet.
 
-Rows of other datasets are left alone, except that a row which carries one of these three
-bases for a model that no longer names the dataset is reset to ``none``. A table still in
+A fourth basis is generated from ``data/mappings/nemar_same_battery.tsv``, a hand-kept list
+of labels of datasets that ran the tasks of a modeled dataset:
+
+- ``same_battery``: the row carries the task entry of the label it is listed as the same
+  as, which must be an ``own_paper`` label.
+
+Other rows are left alone, except that a row which carries one of these four bases and
+is no longer claimed is reset to ``none``. A table still in
 the columns written by ``match_nemar_tasks.py`` is first reshaped.
 
 With ``--check`` nothing is written; the differences are printed and the exit status is
@@ -31,13 +37,14 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 TABLE = DATA_DIR / "mappings" / "nemar_task_to_hed.tsv"
+BATTERIES = DATA_DIR / "mappings" / "nemar_same_battery.tsv"
 MODELS = DATA_DIR / "paper_models"
 COLUMNS = [
     "dataset_id", "openneuro_id", "task_label", "game_type", "paper_model", "paper_task",
     "hedtsk_id", "hed_variant_id", "basis", "checked", "notes",
 ]  # fmt: skip
-GENERATED = ("own_paper", "not_modeled", "unmatched")  # written by this script, never by hand
-BASES = (*GENERATED, "same_battery", "same_kind", "name_match", "none")
+GENERATED = ("own_paper", "not_modeled", "unmatched", "same_battery")  # written by this script, never by hand
+BASES = (*GENERATED, "same_kind", "first_pass", "name_match", "none")
 SEVERAL = "; "  # joins the values when two entries or two models cover one row
 
 
@@ -191,6 +198,54 @@ def all_claims(models_dir: Path) -> dict[str, dict[str, dict]]:
     return merged
 
 
+def read_batteries(path: Path) -> list[dict]:
+    """Read the list of same-battery labels; an absent file is an empty list.
+
+    Parameters:
+        path: A tab-separated file with the columns ``dataset_id``, ``task_label``,
+            ``like_dataset_id``, ``like_task_label`` and ``note``.
+    """
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
+
+
+def add_batteries(claims: dict[str, dict[str, dict]], batteries: list[dict]) -> list[str]:
+    """Add the same-battery labels to the claims, in place.
+
+    Parameters:
+        claims: The result of ``all_claims``.
+        batteries: The result of ``read_batteries``.
+
+    Returns:
+        One line per listed label that cannot be linked: its dataset is named by a
+        paper model itself, or the label it is the same as is not an ``own_paper`` label.
+    """
+    own = {d: dict(labels) for d, labels in claims.items()}
+    lines = []
+    for item in batteries:
+        where = f"{BATTERIES.name}: {item['dataset_id']} {item['task_label']}"
+        source = own.get(item["like_dataset_id"], {}).get(item["like_task_label"])
+        if item["dataset_id"] in own:
+            lines.append(f"{where}: the dataset is named by a paper model")
+        elif source is None or source["basis"] != "own_paper":
+            lines.append(f"{where}: {item['like_dataset_id']} {item['like_task_label']} is not a modeled label")
+        else:
+            claims.setdefault(item["dataset_id"], {})[item["task_label"]] = {
+                **source,
+                "basis": "same_battery",
+                "notes": item["note"],
+            }
+    return lines
+
+
+def current_claims() -> tuple[dict[str, dict[str, dict]], list[str]]:
+    """Return the claims of the paper models with the same-battery labels added, and the lines of ``add_batteries``."""
+    claims = all_claims(MODELS)
+    return claims, add_batteries(claims, read_batteries(BATTERIES))
+
+
 def apply_links(rows: list[dict], claims: dict[str, dict[str, dict]]) -> list[str]:
     """Make the rows agree with the paper models, in place.
 
@@ -208,11 +263,12 @@ def apply_links(rows: list[dict], claims: dict[str, dict[str, dict]]) -> list[st
     for row in rows:
         labels = claims.get(row["dataset_id"])
         before = dict(row)
-        if labels is not None:
+        cells = None if labels is None else labels.get(row["task_label"], labels.get(None))
+        if cells is not None:
             seen.add((row["dataset_id"], row["task_label"]))
             if row["basis"] == "name_match" and row["hedtsk_id"]:
                 row["notes"] = ""
-            row.update(labels.get(row["task_label"], labels[None]))
+            row.update(cells)
         elif row["basis"] in GENERATED:
             row.update(paper_model="", paper_task="", game_type="", hedtsk_id="", hed_variant_id="", basis="none", notes="")
         if row != before:
@@ -258,9 +314,12 @@ def main() -> None:
     parser.add_argument("--check", action="store_true", help="write nothing; exit 1 when the table is out of date")
     args = parser.parse_args()
     rows = read_table(TABLE)
-    claims = all_claims(MODELS)
+    claims, unlinked = current_claims()
+    for line in unlinked:
+        print(line)
     if args.check:
         found = link_problems(rows, claims)
+        found["no_such_label"] += unlinked
         for key, items in found.items():
             for item in items:
                 print(f"{key}: {item}")

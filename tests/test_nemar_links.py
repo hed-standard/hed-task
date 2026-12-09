@@ -98,6 +98,48 @@ class ModelClaimsTest(unittest.TestCase):
         self.assertEqual(list(links.model_claims("smith_2020_a", _model())), ["on000001"])
 
 
+class SameBatteryTest(unittest.TestCase):
+    """A label listed as the same as a modeled label takes that label's task entry."""
+
+    def setUp(self):
+        self.claims = {"on000001": links.model_claims("smith_2020_a", _model())["on000001"]}
+
+    @staticmethod
+    def _item(dataset_id, label, like_label, like_dataset="on000001"):
+        return {
+            "dataset_id": dataset_id,
+            "task_label": label,
+            "like_dataset_id": like_dataset,
+            "like_task_label": like_label,
+            "note": "same lab",
+        }
+
+    def test_listed_label_takes_the_entry_and_other_labels_are_left_alone(self):
+        self.assertEqual(links.add_batteries(self.claims, [self._item("on000005", "Flank", "flanker")]), [])
+        rows = [_row("on000005", "Flank"), _row("on000005", "other", basis="first_pass", game_type="hold_state")]
+        links.apply_links(rows, self.claims)
+        self.assertEqual(
+            (rows[0]["basis"], rows[0]["paper_model"], rows[0]["paper_task"], rows[0]["game_type"], rows[0]["notes"]),
+            ("same_battery", "smith_2020_a", "Flanker task", "respond_to_rule", "same lab"),
+        )
+        self.assertEqual((rows[1]["basis"], rows[1]["game_type"]), ("first_pass", "hold_state"))
+
+    def test_label_that_is_not_modeled_or_whose_dataset_has_a_model_is_reported(self):
+        items = [
+            self._item("on000005", "r", "rest"),
+            self._item("on000005", "x", "nothing"),
+            self._item("on000001", "extra", "flanker"),
+        ]
+        lines = links.add_batteries(self.claims, items)
+        self.assertEqual(len(lines), 3)
+        self.assertNotIn("on000005", self.claims)
+
+    def test_row_is_reset_when_its_label_leaves_the_list(self):
+        rows = [_row("on000005", "Flank", basis="same_battery", paper_model="smith_2020_a", game_type="respond_to_rule")]
+        links.apply_links(rows, self.claims)
+        self.assertEqual((rows[0]["basis"], rows[0]["paper_model"], rows[0]["game_type"]), ("none", "", ""))
+
+
 class ApplyLinksTest(unittest.TestCase):
     """The rows follow what the paper models say."""
 
@@ -168,7 +210,7 @@ class RepositoryTableTest(unittest.TestCase):
     def test_table_is_up_to_date(self):
         rows = links.read_table(links.TABLE)
         self.assertEqual(list(rows[0]), links.COLUMNS)
-        found = links.link_problems(rows, links.all_claims(links.MODELS))
+        found = links.link_problems(rows, links.current_claims()[0])
         self.assertEqual((found["stale"], found["no_such_label"]), ([], []))
         self.assertLessEqual({row["basis"] for row in rows}, set(links.BASES))
 

@@ -94,6 +94,10 @@ variant is `hedvar_<task>__<variant>`.
   - Samples range from simple colored shapes to detailed hard-to-name patterns and accuracy is compared across complexity levels.
 ```
 
+## Studies compared with this task
+
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Hariri Hammer task (dataset label haririhammer): new variant; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

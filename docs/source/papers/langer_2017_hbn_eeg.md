@@ -8,7 +8,7 @@ Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S.,
 
 **Paper:** DOI [10.1038/sdata.2017.40](https://doi.org/10.1038/sdata.2017.40); PMID [28398357](https://pubmed.ncbi.nlm.nih.gov/28398357/); [full text read](https://pmc.ncbi.nlm.nih.gov/articles/PMC5387929/)
 
-**Datasets:** NEMAR [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505); OpenNeuro [ds005505](https://openneuro.org/datasets/ds005505)
+**Datasets:** NEMAR [nm000153](https://nemar.org/dataexplorer/detail?dataset_id=nm000153)
 
 **Model file:** `data/paper_models/langer_2017_hbn_eeg.json` (template version 0.6)
 
@@ -57,8 +57,6 @@ Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S.,
 The participant sits with the head on a chin rest and looks at a cross in the middle of the screen. A recorded voice says when to open the eyes (20 s) and when to close them (40 s); this alternates five times.
 
 **In the study:** Paradigm #1 (Passive) of the EEG session.
-
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `RestingState`
 
 ### Relation to the catalog
 
@@ -140,8 +138,6 @@ The paper's Table 1 gives the aim as 'Measures endogenous brain activity during 
 The participant keeps the eyes on a central spot while four small grating disks around it flicker on and off for a few seconds at a time, sometimes with a grating background around them. Nothing is asked about the disks.
 
 **In the study:** Paradigm #2 (Passive) of the EEG session.
-
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `surroundSupp`
 
 ### Relation to the catalog
 
@@ -231,8 +227,6 @@ The participant watches four short video clips with sound, from television and f
 
 **In the study:** Paradigm #3 (Passive) of the EEG session; four short clips, one game.
 
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `DespicableMe`, [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `DiaryOfAWimpyKid`, [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `FunwithFractals`, [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `ThePresent`
-
 ### Relation to the catalog
 
 **New task.** No catalog task is free viewing of film clips with no judgment and no report. The four dataset labels are one game; the clip is material, not a rule.
@@ -307,8 +301,6 @@ The clip sets differ: the paper lists 'How to Improve at Simple Arithmetic: Less
 Two striped patterns, one tilted left and one tilted right, are laid over each other in a ring around a central dot and flicker continuously. Every few seconds one of them slowly gets stronger while the other fades; the participant clicks the left button when the left-tilted one gets stronger and the right button for the right-tilted one. A smiley or sad face follows each change, and a voice warns after three misses in a row.
 
 **In the study:** Paradigm #4 (Active) of the EEG session.
-
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `contrastChangeDetection`
 
 ### Relation to the catalog
 
@@ -419,8 +411,6 @@ Circles at eight places around a central dot (six places for children aged 8 or 
 
 **In the study:** Paradigm #5 (Active) of the EEG session; two versions by age, one game.
 
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `seqLearning6target`, [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `seqLearning8target`
-
 ### Relation to the catalog
 
 **New variant of [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the standard form.
@@ -514,8 +504,6 @@ The dataset labels (seqLearning6target, seqLearning8target) count places on the 
 Each row on the screen has two target symbols and five search symbols. For each row the participant decides whether either target appears among the search symbols and clicks a yes or no box with the mouse, doing as many rows as possible in two minutes.
 
 **In the study:** Paradigm #6 (Active) of the EEG session; a computerized WISC-IV subtest.
-
-**In the dataset:** [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505) `symbolSearch`
 
 ### Relation to the catalog
 
