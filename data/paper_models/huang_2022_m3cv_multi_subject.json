@@ -1,0 +1,4308 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., & Zhang, Z. (2022). M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage, 264, 119666.",
+    "doi": "10.1016/j.neuroimage.2022.119666",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.neuroimage.2022.119666",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000166",
+        "url": "https://nemar.org/dataset/nm000166",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000166: run list with task labels, motor execution details, notes on the distributed data.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session (two, on different days)",
+      "description": "Each participant did the same battery in two sessions on different days (6 to 139 days apart, mean 20); 95 of 106 did both. A session has 15 runs, about 50 min of recording within 2 h, with rests between runs.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm",
+          "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+        },
+        {
+          "source": "paper",
+          "where": "2.1 Subjects",
+          "quote": "the between-session time is in the range of 6 days to 139 days, with a mean of 20 days."
+        },
+        {
+          "source": "paper",
+          "where": "Table 2",
+          "quote": ""
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (1) Resting-state",
+          "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+          "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+          "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+          "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (5) Motor Execution",
+          "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+          "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+        }
+      ],
+      "reasoning": "The paper assigns each paradigm to numbered runs (Table 2 and the methods) and does not say that the order varied between participants or sessions, so the run order is taken as fixed. The rests between runs are breaks, not recorded.",
+      "parts": [
+        {
+          "what": "run 01, resting state with eyes closed",
+          "task_label": "Resting state, eyes closed (dataset label restEC)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "run 02, resting state with eyes open",
+          "task_label": "Resting state, eyes open (dataset label restEO)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "run 03, motor execution",
+          "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
+          "catalog_task": "",
+          "note": "20 trials of each movement"
+        },
+        {
+          "what": "run 04, transient sensory stimulation",
+          "task_label": "Transient-state sensory stimulation (dataset labels vep, aep, sep)",
+          "catalog_task": "",
+          "note": "30 stimuli of each modality, about 4.5 min"
+        },
+        {
+          "what": "run 05, steady-state visual stimulation",
+          "task_label": "Steady-state visual stimulation (dataset label ssvep)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "run 06, motor execution",
+          "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
+          "catalog_task": "",
+          "note": "20 trials of each movement"
+        },
+        {
+          "what": "run 07, visual oddball",
+          "task_label": "Visual oddball, counting red squares (dataset label p300)",
+          "catalog_task": "",
+          "note": "2 min"
+        },
+        {
+          "what": "run 08, SSVEP with selective attention",
+          "task_label": "SSVEP with selective attention (dataset label ssvepSA)",
+          "catalog_task": "",
+          "note": "12 trials of 10 s"
+        },
+        {
+          "what": "run 09, steady-state auditory stimulation",
+          "task_label": "Steady-state auditory stimulation (dataset label ssaep)",
+          "catalog_task": "",
+          "note": "2 min"
+        },
+        {
+          "what": "run 10, motor execution",
+          "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
+          "catalog_task": "",
+          "note": "20 trials of each movement"
+        },
+        {
+          "what": "run 11, transient sensory stimulation",
+          "task_label": "Transient-state sensory stimulation (dataset labels vep, aep, sep)",
+          "catalog_task": "",
+          "note": "30 stimuli of each modality, about 4.5 min"
+        },
+        {
+          "what": "run 12, steady-state somatosensory stimulation",
+          "task_label": "Steady-state somatosensory stimulation (dataset label sssep)",
+          "catalog_task": "",
+          "note": "2 min"
+        },
+        {
+          "what": "run 13, motor execution",
+          "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
+          "catalog_task": "",
+          "note": "20 trials of each movement"
+        },
+        {
+          "what": "run 14, resting state with eyes closed",
+          "task_label": "Resting state, eyes closed (dataset label restEC)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "run 15, resting state with eyes open",
+          "task_label": "Resting state, eyes open (dataset label restEO)",
+          "catalog_task": "",
+          "note": "1 min"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting state, eyes closed (dataset label restEC)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 01 and 14 of each session, one minute each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "restEC",
+          "note": ""
+        }
+      ],
+      "summary": "The participant sits with the eyes closed for one minute while EEG is recorded; nothing is presented and nothing is asked.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (1) Resting-state",
+            "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+          },
+          {
+            "source": "paper",
+            "where": "1. Introduction, list of paradigms",
+            "quote": "Paradigm 1: Resting-state with eye closed and eye open (EC and EO, each lasting for 2 min)."
+          }
+        ],
+        "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold a state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": "Each run is one unbroken one-minute recording."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "1 (2 in all, runs 01 and 14)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 1: Resting-state with eye closed and eye open (EC and EO, each lasting for 2 min)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: nothing is presented.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about one meter from the screen with the eyes closed and rests for one minute while EEG is recorded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            },
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "During the experiment, the subjects were seated in comfortable chairs and kept about one meter from the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The run is done at the start (run 01) and at the end (run 14) of each session.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: closed (this run), open (the eyes-open runs)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG power spectrum (Welch's method), compared between eyes closed and eyes open",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "For frequency domain analysis of the resting-state EEG with EC and EO (Fig. 3A), the difference was concentrated on the occipital area."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes-closed rest, the standard eye-state condition of the Rest Task, in two one-minute runs, shorter than the usual three to ten minutes."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not quote the instruction for this run beyond eyes closed, and says nothing about relaxing, staying awake or keeping still. The introduction gives 2 min for each rest condition and the methods 1 min per run; the two agree if the 2 min is the sum of runs 01 and 14. Dataset README.md line 67 says that in the eyes-closed run the participant fixates the LED (off); the paper says the LED fixation is for the eyes-open run. For the whole dataset: README.md lines 62-63 say that after one subject was removed for 10 Hz artifacts the remaining 95 are included, while the paper says the one was removed from among the 95 who did both sessions; and README.md line 53 gives a 4th-order Butterworth band-pass, as the paper's Table 3 does, while the paper's text says 2-order."
+    },
+    {
+      "task_label": "Resting state, eyes open (dataset label restEO)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 02 and 15 of each session, one minute each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "restEO",
+          "note": ""
+        }
+      ],
+      "summary": "The participant keeps the eyes open and fixed on an unlit LED in front of them for one minute, blinking as little as possible, while EEG is recorded.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (1) Resting-state",
+            "quote": "the subject was asked to keep their eyes fixed on the LED (staying off) during the resting state with their eyes open. In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+          }
+        ],
+        "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold a state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": "Each run is one unbroken one-minute recording."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "1 (2 in all, runs 02 and 15)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 1: Resting-state with eye closed and eye open (EC and EO, each lasting for 2 min)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "An unlit LED in the centre of the visual field, used only as a point to look at.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits with the eyes open and keeps them fixed on the LED in front of them, which stays off, blinking as little as possible, for one minute while EEG is recorded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "the subject was asked to keep their eyes fixed on the LED (staying off) during the resting state with their eyes open. In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The run follows the eyes-closed run at the start (run 02) and at the end (run 15) of each session.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open (this run), closed (the eyes-closed runs)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG power spectrum (Welch's method), compared between eyes closed and eyes open",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "For frequency domain analysis of the resting-state EEG with EC and EO (Fig. 3A), the difference was concentrated on the occipital area."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes-open rest, the other standard eye-state condition of the Rest Task, in one-minute runs. The eyes are kept on an unlit LED and blinking is kept low; the paper calls the run resting state and gaze is not monitored, so by the catalog's own line between the two tasks (a point given to rest the eyes on is still Rest; Fixate is when holding gaze is the required activity) it is Rest."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+            }
+          ],
+          "reasoning": "Keeping the eyes on one point for the whole minute asks for attention to be held over the run, beyond what the Rest Task itself asks."
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+            }
+          ],
+          "reasoning": "The instruction to blink as little as possible and keep the gaze fixed asks the participant to hold back blinks and eye movements."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The LED is the one used for the visual stimuli of the transient and steady-state runs; the paper says it is 45 cm from the eyes in the centre of the visual field, but does not say that this placement was the same during the rest runs. Dataset README.md line 67 puts the LED fixation in the eyes-closed run and line 68 gives 'fixate ahead, minimal blink' for the eyes-open run; the paper gives both instructions for the eyes-open run."
+    },
+    {
+      "task_label": "Transient-state sensory stimulation (dataset labels vep, aep, sep)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 04 and 11 of each session, about 4.5 min each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "vep",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "aep",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "sep",
+          "note": ""
+        }
+      ],
+      "summary": "A 50-ms flash of an LED in front of the eyes, a 50-ms tone in headphones, or a 50-ms vibration on the left hand comes every 2 to 4 s, in random order; the participant makes no response.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+            "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+          },
+          {
+            "source": "paper",
+            "where": "2.5.1 Time domain analysis",
+            "quote": "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"
+          }
+        ],
+        "reasoning": "Brief stimuli are delivered and the evoked potentials are the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what the participant was told during these runs. Attend is the default; it would be none if the participant was told nothing about the stimuli."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": "No report after the run is described for this paradigm, while one is described for the oddball run."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory",
+            "tactile"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            }
+          ],
+          "reasoning": "Light, tone and vibration on the skin."
+        },
+        "stimulus_type": {
+          "value": [
+            "lights",
+            "tones",
+            "vibration"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Auditory stimuli for AEP and SSAEP were presented via a Nokia WH-102 headphone. 1000 Hz pure tone was applied for the stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            }
+          ],
+          "reasoning": "A 50-ms flash of an LED with no pattern is lights; a 1000-Hz pure tone is tones; the disk motor on the hand gives vibration."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "light_source",
+            "headphones",
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Auditory stimuli for AEP and SSAEP were presented via a Nokia WH-102 headphone. 1000 Hz pure tone was applied for the stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
+            }
+          ],
+          "reasoning": "The flashes come from an LED in front of the eyes (light_source), the tones through headphones, and the somatosensory stimuli from a stimulator on the body."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": "The stimuli come at program-set intervals of 2 to 4 s, and the three modalities are mixed in random order within each run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "50",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "2-4",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": "No stimulus is answered, so the time between stimuli of the stream is the interstimulus interval, as the paper calls it."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "30 per modality per run; 60 per modality in each session (runs 04 and 11)",
+          "unit": "stimuli",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 4.5",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "LED 1074 (mean); tone 75 (average)",
+          "unit": "lux; dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The mean LED intensity was 1074 Lux as measured by a light meter"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The intensity was set at a comfortable level (75 dB SPL on average) for all subjects"
+            }
+          ],
+          "reasoning": "The vibration intensity was not measured; the paper gives only the motor's rated power of 3 W."
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "left hand (vibration)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "0 (LED in the centre of the visual field, 45 cm from the eyes)",
+          "unit": "deg",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Flashes of a 3-W LED behind a 2-cm circular shield, 1000-Hz pure tones in headphones, and pulses of a disk vibration motor on the left hand, each lasting 50 ms.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits facing the LED, with headphones on and the vibration motor on the left hand.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Auditory stimuli for AEP and SSAEP were presented via a Nokia WH-102 headphone. 1000 Hz pure tone was applied for the stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Every 2 to 4 s one 50-ms stimulus comes: a flash of the LED, a tone, or a vibration on the hand, in random order, 30 of each per run.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": "No response or report is described for this paradigm."
+        },
+        {
+          "text": "The run lasts about 4.5 min and is done twice per session (runs 04 and 11).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulus modality: visual (LED flash), auditory (tone), somatosensory (vibration on the left hand)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
+              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Evoked potentials (VEP, AEP, SEP): grand-averaged waveforms and topographies at the peaks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for evoked potentials to simple sensory stimuli delivered with no task. The nearest records, the Mismatch Negativity Task and the passive oddball, depend on rare deviants in a stream of standards, which this run does not have. The paper itself treats VEP, AEP and SEP as one condition, EP, because they share runs."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The runs record the brain's response to flashes, tones and vibrations; the paper names no processes."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Experience passively says that stimuli are delivered with nothing to do, but not that three modalities are mixed in one random stream; that is said only by the facets and the manipulations.",
+      "notes": "Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests."
+    },
+    {
+      "task_label": "Steady-state visual stimulation (dataset label ssvep)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 05 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssvep",
+          "note": ""
+        }
+      ],
+      "summary": "An LED in front of the eyes flickers at 10 Hz for one minute; the participant makes no response.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+          }
+        ],
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No report after the run is described."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            }
+          ],
+          "reasoning": "A light that flickers at a set rate is flickering_pattern."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "light_source"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
+            }
+          ],
+          "reasoning": "The flicker comes from an LED in front of the eyes, a light source that is itself the stimulus."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The stimulation runs without a break for the whole run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "10",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "1",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 3: Steady-state sensory with steady-state visual, auditory, and somatosensory stimulation (SSVEP 1 min, SSAEP 2 min, and SSSEP 2 min)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "1074 (mean)",
+          "unit": "lux",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The mean LED intensity was 1074 Lux as measured by a light meter"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "0 (LED in the centre of the visual field, 45 cm from the eyes)",
+          "unit": "deg",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A 3-W LED behind a 2-cm circular shield, flickering at 10 Hz.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The LED in front of the participant flickers at 10 Hz for one minute while EEG is recorded (run 05).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No response or report is described for this paradigm."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The run records the brain's response to periodic stimulation; the paper names no processes."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: what the participant was told to do or where to look, and the on-off duty cycle of the flicker."
+    },
+    {
+      "task_label": "Steady-state auditory stimulation (dataset label ssaep)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 09 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssaep",
+          "note": ""
+        }
+      ],
+      "summary": "A train of 1000-Hz tone bursts at 45.38 per second plays in headphones for two minutes; the participant makes no response.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+          }
+        ],
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No report after the run is described."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Auditory stimuli for AEP and SSAEP were presented via a Nokia WH-102 headphone. 1000 Hz pure tone was applied for the stimuli."
+            }
+          ],
+          "reasoning": "The stimulus is a 1000-Hz pure tone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Auditory stimuli for AEP and SSAEP were presented via a Nokia WH-102 headphone. 1000 Hz pure tone was applied for the stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
+            }
+          ],
+          "reasoning": "Headphones deliver the tones."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The stimulation runs without a break for the whole run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "45.38",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 3: Steady-state sensory with steady-state visual, auditory, and somatosensory stimulation (SSVEP 1 min, SSAEP 2 min, and SSSEP 2 min)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "75 (average)",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The intensity was set at a comfortable level (75 dB SPL on average) for all subjects"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A train of 1000-Hz pure tones at 45.38 Hz in headphones.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A train of 1000-Hz tones at 45.38 Hz plays in the headphones for two minutes while EEG is recorded (run 09).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No response or report is described for this paradigm."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The run records the brain's response to periodic stimulation; the paper names no processes."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: what the participant was told to do or where to look, and whether the 45.38-Hz train is of separate tone bursts or a tone modulated at that rate; the paper says only that a train of stimuli was released and that a 1000-Hz pure tone was used."
+    },
+    {
+      "task_label": "Steady-state somatosensory stimulation (dataset label sssep)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 12 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "sssep",
+          "note": ""
+        }
+      ],
+      "summary": "A vibration motor on the left hand delivers a train of vibration at 22.04 Hz for two minutes; the participant makes no response.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+            "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+          }
+        ],
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No report after the run is described."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "tactile"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "vibration"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            }
+          ],
+          "reasoning": "Vibration applied to the skin."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
+            }
+          ],
+          "reasoning": "The disk vibration motor on the hand applies stimulation to the body: stimulator."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The stimulation runs without a break for the whole run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "22.04",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 3: Steady-state sensory with steady-state visual, auditory, and somatosensory stimulation (SSVEP 1 min, SSAEP 2 min, and SSSEP 2 min)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "left hand",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            }
+          ],
+          "reasoning": "The same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself."
+        }
+      ],
+      "material": "A 1027 disk vibration motor (rated power 3 W) on the left hand, driven at 22.04 Hz.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The vibration motor on the left hand vibrates at 22.04 Hz for two minutes while EEG is recorded (run 12).",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
+            }
+          ],
+          "reasoning": "The rate and duration are stated. The site is inferred: the same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself."
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
+            }
+          ],
+          "reasoning": "No response or report is described for this paradigm."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not."
+      },
+      "processes": [
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The run records the brain's response to periodic stimulation; the paper names no processes."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: what the participant was told to do or where to look, and the vibration amplitude. The paper's sentence on the steady-state runs says '22.04 Hz ... and 2 min for SSAEP in Run 12', a slip for SSSEP: the paradigm list, Table 2 and the dataset README all put the SSSEP in run 12."
+    },
+    {
+      "task_label": "Visual oddball, counting red squares (dataset label p300)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 07 of each session, 2 min.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "p300",
+          "note": ""
+        }
+      ],
+      "summary": "Squares flash one after another at the centre of the screen, mostly white and now and then red; the participant silently counts the red ones and reports the count after the run.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+            "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+            "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+          }
+        ],
+        "reasoning": "The participant applies a rule to each square (red counts, white does not) and reports the result; the count is checkable against the 30 red squares. The paper gives the count as a way to keep attention on the screen, but counting the targets is the job given, so this is Respond under a rule and not a passive stream with an attention check."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            }
+          ],
+          "reasoning": "The white squares are not a response the red ones compete with; nothing is set to pull toward a wrong response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": "No cue precedes the squares."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            }
+          ],
+          "reasoning": "Each square is judged by its own colour. The running count is kept, but no stimulus is compared with an earlier one."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+            }
+          ],
+          "reasoning": "The red squares are counted silently and the white ones are let pass; no single square is answered."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            }
+          ],
+          "reasoning": "One rule for the whole run."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": "Six hundred squares in about two minutes, each 80 ms, a rate of several per second with no response to each: a rapid stream at one place."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": "5% of the squares are red."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward is mentioned; the count is reported, and the paper does not say it was scored for the participant."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."
+            }
+          ],
+          "reasoning": "Red and white squares."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."
+            }
+          ],
+          "reasoning": "The paper does not say how the count was reported."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": "The program sets the timing of every square."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "80",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": "The squares are counted, not answered one by one, so the time between them is the interstimulus interval. 600 squares in 2 min is one every 200 ms, so the paper's 200 ms may be the onset-to-onset time; with 80 ms squares and 200 ms gaps the run would last 2.8 min."
+        },
+        {
+          "setting": "target_probability",
+          "value": "5 (30 red of 600)",
+          "unit": "%",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "600 (30 target, 570 nontarget)",
+          "unit": "squares",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Red (target) and white (nontarget) squares of 300 x 300 pixels at the centre of a black 240-Hz screen.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Squares of 300 x 300 pixels appear one at a time at the centre of the black screen, each for 80 ms with 200 ms between them, 600 in about two minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "The size of the square was set to be 300*300 pixels in these paradigms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "5% of the squares (30) are red and the rest white.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant counts the red squares and reports the number after the run.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Square: red (target, 5%), white (nontarget, 95%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERP to target and nontarget squares (P300 at POz around 300 ms)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"
+            },
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "In the oddball experiment, the target P300 response was mainly concentrated on the channel POz at around 300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__visual_oddball",
+        "note": "A visual oddball with a silent count reported at the end: it has the visual material of the Visual Oddball variant and the response of the Active Counting variant (hedvar_oddball__active_counting_vs_button_press_response), with a fast stream of 80-ms squares and a 5% target rate."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+              "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+            }
+          ],
+          "reasoning": "The count is there so that attention would stay on the screen."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Keeping a running count of targets also updates working memory."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Visual Oddball variant."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated: how the count was reported, whether it was checked or fed back, and any practice. The paper's timing does not add up: 600 squares of 80 ms with a 200-ms ISI take 2.8 min, not 2 min, so the 200 ms may be the onset-to-onset interval. The dataset keeps only the 30 target epochs per subject (README.md lines 14-15 and 93); the nontarget epochs are not distributed."
+    },
+    {
+      "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 03, 06, 10 and 13 of each session, 20 trials of each movement per run.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorFoot",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorRHand",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorLHand",
+          "note": ""
+        }
+      ],
+      "summary": "A visual cue on the screen says which movement to make; for the 3 s the cue lasts, the participant repeatedly grips the left or right hand, or lifts the right ankle, at twice a second or faster with about 80% of maximum force, keeping the upper body still.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (5) Motor Execution",
+            "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (5) Motor Execution",
+            "quote": "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."
+          }
+        ],
+        "reasoning": "The movement is really made and the brain activity that goes with it is what is measured; the paper chose executed movement over motor imagery on purpose. The movement does not express a choice, so this is Make a movement."
+      },
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster"
+            }
+          ],
+          "reasoning": "A grip of one hand or a lift of the ankle is made over and over for the 3 s of the cue."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "There was no external tool, like a metronome or hint on the screen, to remind the subject, because it may have produced unnecessary evoked potential as an external stimulus."
+            }
+          ],
+          "reasoning": "The cue starts each 3-s run; within it the participant sets the rate, at twice a second or faster, with no beat to follow."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            }
+          ],
+          "reasoning": "The cue on each trial says which hand or the ankle."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."
+            }
+          ],
+          "reasoning": "Nothing is won or lost. The required rate of twice a second or faster is a criterion on the movement, recorded as a setting, not an instruction that puts speed before accuracy."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No training phase was given; the practice trials after a corrected run are a repair, not a phase of the task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Three white squares were also used in the motor execution paradigm to indicate the movement."
+            }
+          ],
+          "reasoning": "The cues are white squares; the paper does not say how a square says which movement to make."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Three white squares were also used in the motor execution paradigm to indicate the movement."
+            }
+          ],
+          "reasoning": "No device records the movement; the experimenter watches it."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.3 Time-frequency domain analysis, ROI #1",
+              "quote": "In this experiment, subjects did not know which movement and when they were going to execute."
+            }
+          ],
+          "reasoning": "Each movement lasts as long as the 3-s cue, and the participant did not know which movement would come next or when, so the three movements are mixed within the run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."
+            }
+          ],
+          "reasoning": "No feedback was given during recording. The experimenter's correction after a faulty run is not feedback on each trial."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "3",
+          "unit": "s (cue, and the movement period)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "movement_rate",
+          "value": "twice per second or faster",
+          "unit": "movements per s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "effort_level",
+          "value": "about 80",
+          "unit": "% of maximum voluntary contraction",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"
+            }
+          ],
+          "reasoning": "The sentence continues across a page break ('maximum vol-' ... 'untary contraction')."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "80 per movement per session (20 per movement in each of four runs)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 5: Motor execution with the movement of right foot, right hand, and left hand (FT, RH, and LH, each having 80 trials)"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Paradigms (14 signal types, 13 in distributed data, 15 runs/session)",
+              "quote": "20 trials each"
+            }
+          ],
+          "reasoning": "The 80 per movement is stated by the paper; the 20 per run is the dataset README's and follows from 80 over four runs."
+        }
+      ],
+      "material": "Three white squares of 300 x 300 pixels on the screen, used as cues for the three movements.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A visual cue on the screen, made with three white squares, shows which movement to make: grip the left hand, grip the right hand, or lift the right ankle; which one and when are not predictable.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Three white squares were also used in the motor execution paradigm to indicate the movement."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.3 Time-frequency domain analysis, ROI #1",
+              "quote": "In this experiment, subjects did not know which movement and when they were going to execute."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "While the cue is on, 3 s, the participant repeats the movement at twice a second or faster with about 80% of maximum voluntary contraction, keeping the upper body still, with no metronome or other pacing signal.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "while keeping their upper body still. There was no external tool, like a metronome or hint on the screen, to remind the subject, because it may have produced unnecessary evoked potential as an external stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant stops when the cue goes off. No feedback is given.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The experimenter watches; if the movement is too slow or the body moves along, the run is abandoned, the movement corrected and a few practice trials done.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "If the subjects did not move fast enough or were found that their body moved simultaneously, the experimenter would abandon the recording of the current run, correct the subject's movement and let them practice several more trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Movement: right ankle lift (FT), right hand grip (RH), left hand grip (LH)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 5: Motor execution with the movement of right foot, right hand, and left hand (FT, RH, and LH, each having 80 trials)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Time-frequency EEG (complex Morlet wavelet) at C3, Cz and C4: movement-related cortical potential, mu and beta desynchronization during the movement, and synchronization after it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.3 Time-frequency domain analysis",
+              "quote": "Time-frequency analysis was performed for the motor task because foot and hand movements led to rich neural oscillation changes in different time-frequency-spatial regions."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.3 Time-frequency domain analysis, ROI #2",
+              "quote": "By carefully comparing the responses of RH and LH, we found that the ERD phenomenon happened in motor areas of both left and right hemispheres."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task of cued, executed movements of several body parts. The Motor Imagery Task has the same cued structure but its movements are imagined, and the Finger Tapping Task repeats one finger's tap on a key in blocks; here whole-hand grips and ankle lifts are made at a set minimum rate and force in mixed 3-s trials."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The movement is executed on each cue."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The paper reports a movement-related cortical potential after cue onset."
+        },
+        {
+          "process_id": "hed_grasping",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The hand movement is a forceful grip."
+        },
+        {
+          "process_id": "hed_motor_timing",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The movement is repeated at twice a second or faster without a pacing signal."
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that a simple movement is repeated, that a cue starts it and that a cue picks it. They do not say what the cue picks (the left hand, the right hand or the right ankle), nor the minimum rate and the force asked for, which are in the settings.",
+      "notes": "Not stated: how the three white squares show which movement to make, the time between trials, the order of the movements within a run (only that the participant could not predict it), and the posture of the hands and foot. The paper's figure caption calls FT 'right angle movement' and RH 'angle hand'; the methods say right ankle lift and right hand grip. The dataset README splits the runs into the task labels motorFoot, motorRHand and motorLHand."
+    },
+    {
+      "task_label": "SSVEP with selective attention (dataset label ssvepSA)",
+      "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 08 of each session, 12 trials of 10 s.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssvepSA",
+          "note": ""
+        }
+      ],
+      "summary": "Six white squares on the screen flicker at six different rates for 10 s; one of them, shown red just before, is the target, and the participant keeps attention on it without moving the eyes from the centre of the screen. No response is made.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+            "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+            "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+          }
+        ],
+        "reasoning": "The participant attends to one flickering square while the recording measures the steady-state response; nothing is judged, chosen, answered or reported. Experience passively, with the attention instruction as its instruction."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend_one_source",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": "The participant is told to attend, covertly, to one cued square among six that flicker at once, and to let the others pass: one source attended among several."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": "No report is described."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward tied to the run is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one block with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Six white squares flashed simultaneously at different frequencies to deliver the stimulus in SSVEP with selective attention paradigm."
+            }
+          ],
+          "reasoning": "The six squares flicker at set rates (flickering_pattern); the red square that marks the target is a shape used as a cue."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Six white squares flashed simultaneously at different frequencies to deliver the stimulus in SSVEP with selective attention paradigm."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "In total, there were 12 trials arranged in Run 08."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 6: SSVEP with selective attention (SSVEP-SA, six classes, each class having 12 trials, each trial lasting for 10 s)"
+            }
+          ],
+          "reasoning": "Each trial runs a fixed 10 s set by the program (stated). The attended square, one of six frequencies, is the condition that varies, and all six fall within the single run 08, so they are mixed trial by trial; the paper does not say the order of the targets (inferred)."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Subjects",
+              "quote": "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"
+            }
+          ],
+          "reasoning": "The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "7, 8, 9, 11, 13 and 15 (one per square)",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "6",
+          "unit": "squares",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "10",
+          "unit": "s (flicker)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (red target cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "500",
+          "unit": "ms (cue to flicker onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": "The paper says the flicker starts 'after 500 ms'; it is not clear whether from the onset or the offset of the 200-ms cue."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "12",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": "The introduction says 12 trials for each of six classes; the methods say 12 trials in all, and Table 2 says 12 segments."
+        }
+      ],
+      "material": "Six white squares of 300 x 300 pixels flickering at 7, 8, 9, 11, 13 and 15 Hz; one turns red for 200 ms to mark the target.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "One of six white squares on the screen turns red for 200 ms: it is the target for the trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms later all six squares flicker, each at its own rate between 7 and 15 Hz, for 10 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps the eyes on the middle of the screen and attends covertly to the target square for the 10 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "No response is made. The run has 12 trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": "No response is described; the trial count is stated."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Attended square (frequency): 7, 8, 9, 11, 13, 15 Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 6: SSVEP with selective attention (SSVEP-SA, six classes, each class having 12 trials, each trial lasting for 10 s)"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm",
+              "quote": "Fig. 1 shows that the whole experiment was arranged in two sessions on separate days. The entire experiment with 6 paradigms, 15 runs, and 14 tasks was completed within 2 h (around 50 min of recording time and 70 min for experiment preparation and rest between the consecutive runs)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Amplitude spectrum (FFT) at the six flicker frequencies and their harmonics, target against nontarget frequencies",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 Frequency domain analysis",
+              "quote": "With selective attention, the target frequency (downward-pointing triangles) responses were larger than those at other nontarget frequencies"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."
+            },
+            {
+              "source": "paper",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
+              "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task of covert attention to one of several flickering items with no response. The Posner Spatial Cueing Task also cues a location to attend while fixating, but asks for a response to a target; the SSVEP paradigms of other paper models are selection tasks run through a brain-computer interface."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 6: SSVEP with selective attention (SSVEP-SA, six classes, each class having 12 trials, each trial lasting for 10 s)"
+            }
+          ],
+          "reasoning": "The paradigm is named SSVEP with selective attention."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
+            }
+          ],
+          "reasoning": "Attention is held covertly on one location while the eyes stay at the centre."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Attention is held on the target for 10 s."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 106,
+        "description": "106 healthy subjects from Shenzhen University; 95 of them (age 21.3 +/- 2.2 years, 73 male) took part in both sessions, 6 to 139 days apart (mean 20 days). Normal hearing, normal or corrected-to-normal vision, no history of neurological injury or disease (self-report). The paper says one of the 95 was removed for strong 10 Hz artifacts; the dataset README says 95 remain."
+      },
+      "recording": [
+        "EEG (64 channels, BrainAmp amplifier, Easycap, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the player attends to one of several sources, but not that the attention is covert, with the eyes kept at the center. The game type has no rule for the cue that marks the target before each trial; it is said only by the procedure.",
+      "notes": "Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers."
+    }
+  ]
+}

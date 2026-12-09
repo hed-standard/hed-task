@@ -8,7 +8,7 @@ Hajcak, G., &amp; Foti, D. (2008). Errors are aversive: Defensive motivation and
 
 **Paper:** DOI [not stated](https://doi.org/not stated)
 
-**Model file:** `data/paper_models/hajcak_2008_errors_aversive_defensive.json` (template version 0.5)
+**Model file:** `data/paper_models/hajcak_2008_errors_aversive_defensive.json` (template version 0.6)
 
 **Sources:**
 

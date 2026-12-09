@@ -10,7 +10,7 @@ Dzianok, P., &amp; Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health an
 
 **Datasets:** NEMAR [on004796](https://nemar.org/dataexplorer/detail?dataset_id=on004796); OpenNeuro [ds004796](https://openneuro.org/datasets/ds004796)
 
-**Model file:** `data/paper_models/dzianok_2024_pearl_neuro_database.json` (template version 0.5)
+**Model file:** `data/paper_models/dzianok_2024_pearl_neuro_database.json` (template version 0.6)
 
 **Sources:**
 
@@ -69,6 +69,8 @@ Dzianok, P., &amp; Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health an
 Three digits appear in a row, two the same and one different. The participant presses the key whose number is the odd digit, not the key at its position; in congruent trials the other two digits are zeros and the odd digit sits at its own key position, in incongruent trials the other two are digits that name another key and the odd digit is out of place.
 
 **In the study:** Second phase of the study: run in the EEG session and again in the fMRI session, on separate days, after the resting-state recording in EEG and after it in fMRI as well.
+
+**In the dataset:** [on004796](https://nemar.org/dataexplorer/detail?dataset_id=on004796) `msit`
 
 ### Relation to the catalog
 
@@ -176,6 +178,8 @@ Not stated in the paper: the instruction on speed and accuracy for the MSIT, whe
 A string of 4 or 8 consonants is shown, then a plus sign during a short wait. Three single letters then appear one after another, and for each the participant presses one key if it was in the string and another if it was not.
 
 **In the study:** Second phase of the study: run in the EEG session and again in the fMRI session, on separate days, after the MSIT in each.
+
+**In the dataset:** [on004796](https://nemar.org/dataexplorer/detail?dataset_id=on004796) `sternberg`
 
 ### Relation to the catalog
 

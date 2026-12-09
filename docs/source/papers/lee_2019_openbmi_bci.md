@@ -10,7 +10,7 @@ Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Faz
 
 **Datasets:** NEMAR [nm000338](https://nemar.org/dataexplorer/detail?dataset_id=nm000338); GigaDB [100542](https://doi.org/10.5524/100542)
 
-**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.5)
+**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.6)
 
 **Sources:**
 
@@ -40,6 +40,8 @@ Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Faz
 A fixation cross is shown for 3 s, then an arrow pointing left or right. For 4 s the participant imagines grasping with the hand on that side, without moving. In the online run the cross moves left or right according to what a classifier reads from the EEG.
 
 **In the study:** The second of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days.
+
+**In the dataset:** [nm000338](https://nemar.org/dataexplorer/detail?dataset_id=nm000338) `imagery`
 
 ### Relation to the catalog
 
@@ -133,7 +135,7 @@ A 6 by 6 grid of letters and digits is on the screen and the participant spells 
 
 **New variant of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual P300 oddball: the target is in 2 of 12 flashes and the player counts it, and the P300 is the measured response. It differs from the catalog's visual oddball and counting variants together: the rare event is a flash of a chosen symbol in a 6 by 6 grid, the target changes with each character of a sentence, a face is flashed to strengthen the ERP, no response is made, and in the online run the decoded character is shown. Rapid Serial Visual Presentation, whose BCI image-triage variant also has no response, was considered and set aside because its items come at one place.
 
-The model differs from the standard form on 8 answers; they are marked in the table below.
+The model differs from the standard form on 9 answers; they are marked in the table below.
 
 ### Game model
 
@@ -148,7 +150,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Experimental procedure, ERP paradigm: "two additional settings were incorporated into the original row-column speller design, namely, random-set presentation [45] and face stimuli [39]."<br>Experimental procedure, ERP paradigm: "These additional settings help to elicit stronger ERP responses by minimizing adjacency distraction errors and by presenting a familiar face image."<br>Non-target flashes call for no count, not for a different response, so nothing competes with the correct response in the sense of the rule. The authors note adjacency distraction (flashes next to the target drawing attention) and use random-set presentation to reduce it; the design works against a competitor rather than introducing one. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Experimental procedure, ERP paradigm: "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."<br>Experimental procedure, ERP paradigm: "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."<br>The target character is given by the sentence to copy, which the player holds throughout, and the player has 4.5 s to find it before the flashes start. No cue precedes each flash. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | Experimental procedure, ERP paradigm: "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."<br>The player gazes at the target character on the screen while it flashes, so each flash is judged against something in view, not against an item held in memory. Keeping track of the place in the sentence is not the comparison the rule asks for. |
-| Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a> (nearest value) | withhold on some | inferred | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."<br>Experimental procedure: "because the user only needs to passively gaze at the flashing target stimulus"<br>The player counts target flashes silently and does nothing on non-target flashes, which is the nearest value. No overt response is made on any flash and the count is never reported, so the decision is read only from the EEG; see not_in_vocabulary. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>** | withhold on some (differs) | inferred | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."<br>Experimental procedure: "because the user only needs to passively gaze at the flashing target stimulus"<br>The player counts target flashes silently and does nothing on non-target flashes. No overt response is made on any flash and the count is never reported; the decision is read only from the EEG. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>** | detect (differs) | stated | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."<br>The player is told to count the flashes of the target. That the count is not said aloud is a matter of the response, recorded under response_demand. |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed." |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."<br>Experimental procedure, ERP paradigm: "In the training session, subjects were asked to copy-spell a given sentence, “NEURAL NETWORKS AND DEEP LEARNING” (33 characters including spaces) by gazing at the target character on the screen."<br>The target character changes from one character of the sentence to the next, but the rule (count the flashes of the current target) stays the same throughout. |
@@ -221,16 +223,6 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 54. Fifty-four healthy subjects, ages 24-35, 25 female; 38 had no earlier BCI experience.
 
 **Recorded:** EEG (62 channels), EMG (4 channels, both forearms)
-
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule response_demand | `no_overt_response` | The player makes no overt response on any trial; the decision is read from the recorded brain response, and any count is kept silently and never reported. The catalog already holds this as a candidate under the Rapid Serial Visual Presentation BCI variant. | Experimental procedure, ERP paradigm: "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."<br>The player only counts silently; the decoder reads the target from the EEG. |
-
-### Game model limits
-
-The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response).
 
 ### Notes
 
@@ -339,8 +331,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - MI paradigm (dataset label imagery): 1 answers are still `assumed`
 - MI paradigm (dataset label imagery): 0 differences from hedvar_motor_imagery__with_neurofeedback
 - ERP speller paradigm: 1 answers are still `assumed`
-- ERP speller paradigm: 1 answers use the nearest value
-- ERP speller paradigm: 8 differences from the standard form of hedtsk_oddball
+- ERP speller paradigm: 9 differences from the standard form of hedtsk_oddball
+- ERP speller paradigm:   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - ERP speller paradigm:   rule rule_asks: 'count', catalog 'detect'
 - ERP speller paradigm:   rule stream: 'rapid_stream', catalog 'discrete_trials'
 - ERP speller paradigm:   phases: ['calibration', 'closed_loop_use'], catalog []

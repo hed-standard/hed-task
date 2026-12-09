@@ -10,7 +10,7 @@ Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J.
 
 **Datasets:** NEMAR [nm000375](https://nemar.org/dataexplorer/detail?dataset_id=nm000375); Dryad [10.5061/dryad.jdfn2z3k4](https://doi.org/10.5061/dryad.jdfn2z3k4)
 
-**Model file:** `data/paper_models/combrisson_2024_neural_interactions_human.json` (template version 0.5)
+**Model file:** `data/paper_models/combrisson_2024_neural_interactions_human.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J.
 On each trial two abstract symbols appear left and right of a cross and the patient presses the left or right button to pick one. The chosen symbol turns red and then the outcome is shown: for two of the four pairs it is +1 euro or nothing, for the other two it is -1 euro or nothing. Within a pair one symbol gives the better outcome on 75% of trials, and the patient learns by trial and error which one to pick.
 
 **In the study:** The only task of the study; first reported by Gueguen et al. (2021), whose patients and recordings are reanalyzed here.
+
+**In the dataset:** [nm000375](https://nemar.org/dataexplorer/detail?dataset_id=nm000375) `pblt`
 
 ### Relation to the catalog
 

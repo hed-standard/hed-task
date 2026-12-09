@@ -10,7 +10,7 @@ Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, 
 
 **Datasets:** NEMAR [nm000374](https://nemar.org/dataexplorer/detail?dataset_id=nm000374); Zenodo [14885382](https://doi.org/10.5281/zenodo.14885382)
 
-**Model file:** `data/paper_models/duan_2025_electrophysiological_signatures_underlying.json` (template version 0.5)
+**Model file:** `data/paper_models/duan_2025_electrophysiological_signatures_underlying.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, 
 Fifty objects, each with its own sound, are shown at places on a grid on a screen. In learning rounds each object appears in the middle of the screen with its sound, the participant moves it to where they think it belongs and confirms with a button press, and the object is then shown at its correct place for 3 s; rounds go on until every object has been placed close enough twice in a row. About 40 minutes later every object is placed once more with no feedback. The participant then sleeps; once NREM sleep (stage 2 or 3) is reached, the sounds of 25 of the objects and 25 guitar strums are played in random order, one about every 5.5 s, six times over. The next morning every object is placed once more with no feedback.
 
 **In the study:** The only experiment: a preview, learning to criterion with feedback, a test about 40 minutes later, a night of sleep in which the sounds of half the objects were replayed, and a second test the next morning.
+
+**In the dataset:** [nm000374](https://nemar.org/dataexplorer/detail?dataset_id=nm000374) `learning`, [nm000374](https://nemar.org/dataexplorer/detail?dataset_id=nm000374) `sleeptmr`
 
 ### Relation to the catalog
 

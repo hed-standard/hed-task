@@ -10,7 +10,7 @@ Pereira, M., Faivre, N., Iturrate, I., Wirthlin, M., Serafini, L., Martin, S., D
 
 **Datasets:** NEMAR [on002158](https://nemar.org/dataexplorer/detail?dataset_id=on002158); OpenNeuro [ds002158](https://openneuro.org/datasets/ds002158)
 
-**Model file:** `data/paper_models/pereira_2020_disentangling_origins_confidence.json` (template version 0.5)
+**Model file:** `data/paper_models/pereira_2020_disentangling_origins_confidence.json` (template version 0.6)
 
 **Sources:**
 
@@ -58,6 +58,8 @@ Pereira, M., Faivre, N., Iturrate, I., Wirthlin, M., Serafini, L., Martin, S., D
 Two boxes of dots flash for 60 ms on either side of a fixation cross and the participant presses a left or right button within 500 ms to say which box held more dots; a loud alarm sounds if the press is too slow. A mask of dots replaces the boxes, and 2 s after the flash a scale appears on which the participant stops a moving cursor, with a button, at how sure they are that their choice was right.
 
 **In the study:** Main experiment, simultaneous EEG-fMRI: the active blocks of each run, alternating with observation blocks.
+
+**In the dataset:** [on002158](https://nemar.org/dataexplorer/detail?dataset_id=on002158) `main`
 
 ### Relation to the catalog
 
@@ -179,6 +181,8 @@ Not stated in the paper: the display device and its distance, how the alarm was 
 The same dot boxes flash for 60 ms, but the participant does not respond: the picture of a hand appears over one box, said to be the choice of a computer. A mask follows, and 2 s after the flash the participant stops a moving cursor on a scale at how sure they are that the hand's choice was right.
 
 **In the study:** Main experiment, simultaneous EEG-fMRI: the observation blocks of each run, each replaying the preceding active block in shuffled order.
+
+**In the dataset:** [on002158](https://nemar.org/dataexplorer/detail?dataset_id=on002158) `main`
 
 ### Relation to the catalog
 

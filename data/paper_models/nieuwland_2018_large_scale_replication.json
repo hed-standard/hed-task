@@ -1,0 +1,1187 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Nieuwland, M. S., Politzer-Ahles, S., Heyselaar, E., Segaert, K., Darley, E., Kazanina, N., Von Grebmer Zu Wolfsthurn, S., Bartolozzi, F., Kogan, V., Ito, A., Mézière, D., Barr, D. J., Rousselet, G. A., Ferguson, H. J., Busch-Moreno, S., Fu, X., Tuomainen, J., Kulakova, E., Husband, E. M., Donaldson, D. I., Kohút, Z., Rueschemeyer, S.-A., & Huettig, F. (2018). Large-scale replication study reveals a limit on probabilistic prediction in language comprehension. eLife, 7, e33468.",
+    "doi": "10.7554/eLife.33468",
+    "pmid": "",
+    "url": "https://doi.org/10.7554/eLife.33468",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000228",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000228",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (eLife); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary file 1: the materials, the list of changes to them, and participant and recording information per laboratory.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "Dataset nm000228, README.md (whole file).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "single session",
+      "description": "Consent, then the replication experiment (80 sentences with occasional questions), then the control experiment (80 sentences), then a verbal fluency test and a reading span test.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "After giving written informed consent, participants were tested in a single session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "The replication experiment was followed by a control experiment, which served to detect sensitivity to the correct use of the a/an rule in our participants."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "After the control experiment, participants performed a Verbal Fluency Test and a Reading Span test; the results from these tests are not discussed here."
+        }
+      ],
+      "reasoning": "The paper gives the order of the two experiments and puts the two tests after them; the order of the two tests is not stated.",
+      "parts": [
+        {
+          "what": "written informed consent",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task."
+        },
+        {
+          "what": "replication experiment",
+          "task_label": "Sentence reading with comprehension questions (DeLong replication; dataset label delong)",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "control experiment",
+          "task_label": "Article-noun agreement control sentences (dataset label control)",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Verbal Fluency Test",
+          "task_label": "",
+          "catalog_task": "hedtsk_verbal_fluency",
+          "note": "Not described or analysed in the paper; not in the dataset."
+        },
+        {
+          "what": "Reading Span test",
+          "task_label": "",
+          "catalog_task": "hedtsk_operation_span",
+          "note": "The Reading Span variant (hedvar_operation_span__reading_span_rspan); not described or analysed in the paper; not in the dataset. Order relative to the fluency test not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Sentence reading with comprehension questions (DeLong replication; dataset label delong)",
+      "experiment": "The replication experiment, first in the session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000228",
+          "task_label": "delong",
+          "note": ""
+        }
+      ],
+      "summary": "The participant reads 80 sentences shown one word at a time in the middle of a computer screen at a fixed rate of two words per second. In each, an article (a or an) and a noun that are more or less expected from the context come part way through; after one sentence in four a yes/no question about it is answered with a hand-held button.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design and materials",
+            "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+          }
+        ],
+        "reasoning": "The participant reads the sentences for comprehension with nothing to judge or choose about each word; the measure is the brain response to the article and the noun. The yes/no questions come after the sentence, on one sentence in four, and are recorded under report_after. That is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": "Reading for comprehension is attending to what is presented."
+        },
+        "report_after": {
+          "value": "comprehension_question",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+            }
+          ],
+          "reasoning": "A yes/no question about the sentence follows one sentence in four."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "who received cash or course credit for taking part in the ERP experiment."
+            }
+          ],
+          "reasoning": "Nothing is won or lost for reading or for the answers; the cash or course credit is for taking part, which is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design and materials",
+            "quote": "We divided the 160 items in two lists of 80 sentences such that each list contained each noun only once. Each participant was presented with only one list (thus, each context was seen only once)."
+          }
+        ],
+        "reasoning": "One list of 80 sentences is read; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "The materials were 80 sentence contexts with two possible continuations each: a more or less expected indefinite article + noun combination. The noun was followed by at least one subsequent word."
+            }
+          ],
+          "reasoning": "Written sentences, shown one word at a time; the sentence as a whole is the material, so text."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": "Participants are told to read for comprehension, which is what the task is; nothing about a result, a partner or the purpose is misrepresented."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": "Words on a computer display; answers by pressing hand-held buttons."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "We divided the 160 items in two lists of 80 sentences such that each list contained each noun only once. Each participant was presented with only one list (thus, each context was seen only once)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "Each article + noun combination served once as the more expected continuation and the other time as the less expected continuation, in different contexts."
+            }
+          ],
+          "reasoning": "The program sets the pace of every word (200 ms on, 300 ms blank). Expected and unexpected continuations make up one list of 80 sentences with no blocks described, so the conditions are mixed within the list; the paper does not say how the sentences were ordered."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the comprehension questions is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "were right-handed, native English speakers with normal or corrected-to-normal vision, between 18 and 35 years (mean, 19.8 years), free from any known language or learning disorder."
+            }
+          ],
+          "reasoning": "Students aged 18 to 35 (mean 19.8), most within the young_adults range."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (each word)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "300; 380 after the critical article and noun in labs 1, 3, 5 and 8 by a programming error",
+          "unit": "ms (blank between words)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "in four labs (1, 3, 5 and 8, which used E-prime scripts) the critical articles and nouns, but not other words, were followed by a 380 ms blank instead of the intended 300 ms."
+            }
+          ],
+          "reasoning": "The words of a sentence are a stream that is not answered item by item, so the blank between them is the interstimulus interval."
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "2",
+          "unit": "words/s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Paradigm",
+              "quote": "Word-by-word RSVP: 200 ms word duration + 300 ms blank (2 words/sec)"
+            }
+          ],
+          "reasoning": "200 ms of word plus 300 ms of blank is one word every 500 ms; the paper does not give the rate as a number, the dataset README does."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "80",
+          "unit": "sentences per participant (one of two lists of 80)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "We divided the 160 items in two lists of 80 sentences such that each list contained each noun only once. Each participant was presented with only one list (thus, each context was seen only once)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "25",
+          "unit": "% of sentences followed by a comprehension question",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+            }
+          ],
+          "reasoning": "The share of sentences of one type (followed by a question) is set by the design."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "answers per question (yes/no)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "80 sentence contexts from DeLong, Urbach and Kutas (2005), adapted to British spelling, each continued by an indefinite article (a or an) and a noun that is either more or less expected (article and noun cloze 0 to 100%), the noun followed by at least one more word; split into two lists of 80 so that each noun and each context appears once per participant, with yes/no questions after one sentence in four.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant reads sentences shown one word at a time in the centre of a computer display; each word is on for 200 ms and is followed by a 300 ms blank.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Part way through each sentence comes an indefinite article (a or an) and a noun, which are either the more or the less expected continuation; the noun is followed by at least one more word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "The materials were 80 sentence contexts with two possible continuations each: a more or less expected indefinite article + noun combination. The noun was followed by at least one subsequent word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After one sentence in four a yes/no question about it appears and the participant answers by pressing a hand-held button.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each participant reads one list of 80 sentences, seeing each context and each noun once.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "We divided the 160 items in two lists of 80 sentences such that each list contained each noun only once. Each participant was presented with only one list (thus, each context was seen only once)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Expectedness of the article + noun continuation: more expected vs less expected, each pair serving once in each role in different contexts.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "Each article + noun combination served once as the more expected continuation and the other time as the less expected continuation, in different contexts."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Article cloze probability and noun cloze probability (continuous, 0 to 100%), from norms collected from a separate group.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "We obtained article cloze and noun cloze ratings from a separate group of native speakers of English who were students at the University of Edinburgh and did not participate in the ERP experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus list (list 1 or list 2), between participants, counterbalancing which continuation each context gets.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "We divided the 160 items in two lists of 80 sentences such that each list contained each noun only once. Each participant was presented with only one list (thus, each context was seen only once)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "N400 amplitude to the article and to the noun (mean voltage at Cz, C3, C4, Pz, P3, P4 in 200-500 ms), modeled on cloze trial by trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Pre-registered single-trial analysis",
+              "quote": "our dependent measure (N400 amplitude) was the average voltage across six centro-parietal channels (Cz/C3/C4/Pz/P3/P4) in the 200"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correlation of ERP amplitude (200-500 ms) with mean cloze across 10% cloze bins, per channel (replication analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Pre-registered replication analysis",
+              "quote": "For nouns and articles separately, and for each EEG channel, we computed the correlation between ERP amplitude in the 200"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Comprehension question accuracy (mean 95%), used as a covariate in an exploratory analysis",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Exploratory single-trial analyses",
+              "quote": "We also performed an exploratory analysis in which we control for a potential influence of response accuracy"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "Fixed-rate word-by-word reading (RSVP) for ERPs with occasional comprehension questions, manipulating word predictability (cloze). hedtsk_sentence_comprehension has the same game type and report_after, but its inclusion test requires sentences with a temporary syntactic ambiguity; hedtsk_self_paced_reading lists word predictability as a manipulation, but the reader advances each word by key press and reading time is the measure. Neither is fixed-rate RSVP reading measured by ERPs. Proposed new task: RSVP sentence reading with an ERP measure (the N400 cloze paradigm)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": "The participant reads printed words."
+        },
+        {
+          "process_id": "hed_sentence_comprehension",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": "Participants read for comprehension; the paper is about prediction during sentence comprehension."
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Large-scale replication study reveals a limit on probabilistic prediction in language comprehension"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Pre-registered single-trial analysis",
+              "quote": "our dependent measure (N400 amplitude) was the average voltage across six centro-parietal channels (Cz/C3/C4/Pz/P3/P4) in the 200"
+            }
+          ],
+          "reasoning": "The N400 to the noun indexes how well its meaning fits the context."
+        },
+        {
+          "process_id": "hed_phonological_encoding",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The hypothesis tested is that readers pre-activate the phonological form (initial sound) of the upcoming noun; the catalog has no process for linguistic prediction, and this is the nearest."
+        }
+      ],
+      "participants": {
+        "n": 356,
+        "description": "356 right-handed native English speakers (222 women), 18-35 years (mean 19.8), students or participant-pool volunteers at nine UK laboratories; 334 kept after excluding those with fewer than 60/80 article or noun trials."
+      },
+      "recording": [
+        "EEG from at least 32 electrodes at each of nine laboratories. Per the dataset README (not the paper): BioSemi, BrainVision and Neuroscan systems, 32 to 128 EEG channels, 250 to 2048 Hz."
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game model says only that sentences are read for comprehension with an occasional question; the study's content - the graded predictability (cloze) of the article and noun and the brain response to the article before the noun is seen - is in the manipulations and measurements, not in the game. The share of question trials is coded with proportion_congruent, which the definition allows but which is not its usual use.",
+      "notes": "Not stated in the paper: the order of the sentences within a list, whether practice trials were given, how the question was shown and how long the participant had to answer, any feedback, any fixation mark between sentences, and the inter-sentence interval. The comprehension questions were written new for this study because DeLong et al.'s were not available. Four labs had a 380 ms instead of 300 ms blank after the critical words by a programming error. The materials and per-lab details are in Supplementary file 1, which was not read. Dataset vs paper: no disagreement found for this task; the dataset README gives the same rate, list design and participant description as the paper, and participants.tsv has 356 rows with an included_in_paper flag for the 334 analysed."
+    },
+    {
+      "task_label": "Article-noun agreement control sentences (dataset label control)",
+      "experiment": "The control experiment, run right after the replication experiment in the same session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000228",
+          "task_label": "control",
+          "note": "Per the dataset README, recordings with this label exist only for the Bristol participants and London participants 1-2, though the paper has all participants run it."
+        }
+      ],
+      "summary": "The participant reads 80 short sentences shown one word at a time at the same fixed rate as before (two words per second). Each contains one of the nouns of the first experiment preceded by an article that is either correct or wrong for it (a kite vs an kite); there are no questions and nothing to answer.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "All words were presented at the same rate as the replication experiment."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "There were no comprehension questions in this experiment."
+          }
+        ],
+        "reasoning": "The participant only reads; nothing is judged, chosen or answered, and the measure is the brain response (P600) to the noun after a correct or incorrect article. That is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            }
+          ],
+          "reasoning": "The paper gives the instruction to read for comprehension once, in the procedure that covers the session, and says the control sentences were presented like those of the replication experiment; that the same reading instruction held is the coder's reading. No grammaticality judgment is mentioned."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "There were no comprehension questions in this experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "who received cash or course credit for taking part in the ERP experiment."
+            }
+          ],
+          "reasoning": "Nothing is won or lost for reading or for the answers; the cash or course credit is for taking part, which is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+          }
+        ],
+        "reasoning": "One run of 80 sentences; no learning or test phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": "Presented like the replication sentences, which were shown on a computer display."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."
+            }
+          ],
+          "reasoning": "Participants are told to read for comprehension, which is what the task is; nothing about a result, a partner or the purpose is misrepresented."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "There were no comprehension questions in this experiment."
+            }
+          ],
+          "reasoning": "Words on the computer display as before; with no questions, no response device is used."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "the same critical words as the replication experiment, preceded by a correct or incorrect article"
+            }
+          ],
+          "reasoning": "Words come at a fixed rate set by the program. Correct and incorrect articles occur in one run of 80 sentences with no blocks described; the paper does not say how they were ordered or in what proportion."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "There were no comprehension questions in this experiment."
+            }
+          ],
+          "reasoning": "Nothing is answered, so there is nothing to give feedback on."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "were right-handed, native English speakers with normal or corrected-to-normal vision, between 18 and 35 years (mean, 19.8 years), free from any known language or learning disorder."
+            }
+          ],
+          "reasoning": "Students aged 18 to 35 (mean 19.8), most within the young_adults range."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (each word)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": "Same rate as the replication experiment, whose words were on for 200 ms."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "300",
+          "unit": "ms (blank between words)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            }
+          ],
+          "reasoning": "Same rate as the replication experiment; whether the 380 ms programming error of four labs also applied here is not stated."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "80",
+          "unit": "sentences",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "80 short sentences (5 to 11 words, mean 8) containing the critical nouns of the replication experiment, each once, preceded by a phonologically correct or incorrect indefinite article and followed by at least one more word.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Right after the replication experiment, the participant reads 80 short sentences shown one word at a time at the same rate as before.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The replication experiment was followed by a control experiment, which served to detect sensitivity to the correct use of the a/an rule in our participants."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each sentence contains one of the nouns of the replication experiment, preceded by an article that is correct or incorrect for it, and followed by at least one more word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "the same critical words as the replication experiment, preceded by a correct or incorrect article"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "As in the replication experiment, each critical word was presented only once, and was followed by at least one more word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "No questions are asked and nothing is answered.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "There were no comprehension questions in this experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Article correctness (grammaticality): correct (a kite) vs incorrect (an kite) article before the noun.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "the same critical words as the replication experiment, preceded by a correct or incorrect article"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Control experiment",
+              "quote": "Analysis of the control experiment involved a comparison between a model with the categorical factor"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "P600 amplitude to the noun (mean voltage at Cz, C3, C4, Pz, P3, P4 in 500-800 ms), ungrammatical vs grammatical",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Control experiment",
+              "quote": "Our dependent measure (P600 amplitude; Osterhout and Holcomb, 1992; Wicha et al., 2004) was the average voltage across six centro-parietal channels (Cz/C3/C4/Pz/P3/P4) in the 500"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Control experiment",
+              "quote": "nouns following illicit articles elicited a late positive-going waveform compared to nouns following licit articles"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "Fixed-rate word-by-word reading of sentences with a grammatical (a/an) violation, measured by ERPs, with no task. hedtsk_sentence_comprehension lists the P600 as a measure but requires temporary syntactic ambiguity and has comprehension questions; no catalog task is a passive violation (ERP) reading paradigm. Same proposed new task as the replication experiment: RSVP sentence reading with an ERP measure, here with a grammatical violation and no questions."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reading",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_syntactic_parsing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The replication experiment was followed by a control experiment, which served to detect sensitivity to the correct use of the a/an rule in our participants."
+            }
+          ],
+          "reasoning": "The control experiment tests sensitivity to the a/an rule; the P600 to the violation is the standard index of grammatical processing."
+        },
+        {
+          "process_id": "hed_phonological_awareness",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "The replication experiment was followed by a control experiment, which served to detect sensitivity to the correct use of the a/an rule in our participants."
+            }
+          ],
+          "reasoning": "The a/an rule depends on whether the noun begins with a vowel or consonant sound."
+        }
+      ],
+      "participants": {
+        "n": 356,
+        "description": "The same participants as the replication experiment; the paper reports the P600 effect in each laboratory but does not give the number analysed. Per the dataset README, control recordings are in the dataset only for Bristol and London participants 1-2."
+      },
+      "recording": [
+        "EEG from at least 32 electrodes, as in the replication experiment."
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game model says only that sentences are read with nothing to answer; the grammatical violation that is the point of the task is in the manipulations and the P600 measure, not in the game.",
+      "notes": "Not stated in the paper: the instruction for this part (the reading-for-comprehension instruction is given once for the session), the proportion of incorrect articles, the order of the sentences, whether the 380 ms programming error of four labs applied here, and how many participants were analysed. Dataset vs paper: the dataset README (Tasks) says the control task holds only Bristol participants and London participants 1-2, while the paper describes the control experiment as part of every participant's session and reports a P600 in each laboratory; the dataset therefore holds control recordings for only part of the sample. The README calls it a 'Control grammaticality experiment' and names the conditions control_correct and control_incorrect, consistent with the paper."
+    }
+  ]
+}

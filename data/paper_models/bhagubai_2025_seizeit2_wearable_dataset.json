@@ -1,0 +1,579 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., & De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.",
+    "doi": "10.1038/s41597-025-05580-x",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-05580-x",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005873",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005873",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005873",
+        "url": "https://openneuro.org/datasets/ds005873",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Data Descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Table S1: per-patient clinical characteristics, recording durations and seizure counts. Not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on005873 (OpenNeuro ds005873): Overview and Methods.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on005873: participant_id and sex only.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "monitoring admission",
+      "description": "One stay on the epilepsy monitoring unit of 24 hours or longer, recorded continuously and stored as files of about 4 hours.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Study Design and Participants",
+          "quote": "Participants were included if they had a history of refractory epilepsy and were admitted to the Epilepsy Monitoring Unit (EMU) for routine 24 hour or long-term vEEG monitoring as a presurgical evaluation procedure."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Dataset Content",
+          "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
+        }
+      ],
+      "reasoning": "There is one part, so there is no order to set.",
+      "parts": [
+        {
+          "what": "video-EEG monitoring with the wearable device",
+          "task_label": "Video-EEG monitoring with the wearable Sensor Dot (SeizeIT2)",
+          "catalog_task": "",
+          "note": "24 hours or longer; recordings average 4 hours."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Video-EEG monitoring with the wearable Sensor Dot (SeizeIT2)",
+      "experiment": "The only recording of the study: patients admitted to one of five European epilepsy monitoring units for presurgical video-EEG monitoring wore the Sensor Dot device as an extra recording.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005873",
+          "task_label": "szMonitoring",
+          "note": ""
+        }
+      ],
+      "summary": "A patient with focal epilepsy stays on the epilepsy monitoring unit for 24 hours or longer while video, scalp EEG and two small wearable modules (behind-the-ear EEG, chest ECG, arm EMG and movement) record continuously. The patient is given nothing to do and nothing is presented; afterwards clinicians mark the seizures from the video and the scalp EEG.",
+      "game_type": {
+        "value": "be_observed",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design and Participants",
+            "quote": "Participants were included if they had a history of refractory epilepsy and were admitted to the Epilepsy Monitoring Unit (EMU) for routine 24 hour or long-term vEEG monitoring as a presurgical evaluation procedure."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Study Design and Participants",
+            "quote": "During the study, participants underwent standard vEEG monitoring procedures with the Sensor Dot device used as an additional recording modality."
+          },
+          {
+            "source": "paper",
+            "where": "Technical Validation, Data quality",
+            "quote": "The annotations were based on video records of the patients during monitoring and the full-scalp EEG data recorded with the EMU equipment."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Description of the dataset",
+            "quote": "admitted to the Epilepsy Monitoring Unit (EMU) for long-term vEEG monitoring as a presurgical evaluation procedure."
+          }
+        ],
+        "reasoning": "The patients undergo the standard monitoring of an epilepsy monitoring unit, a ward recording; the paper describes no instruction to keep a state and no stimulus, and the events of interest, the seizures, take their own course and are labelled afterwards by clinicians from the video and the scalp EEG. That is Be observed, the reading agreed for a ward recording with no instruction, rather than Hold a state, which needs an instructed state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "During the study, participants underwent standard vEEG monitoring procedures with the Sensor Dot device used as an additional recording modality."
+            }
+          ],
+          "reasoning": "Nothing is won, lost or delivered, and the patients are asked to do nothing: they take part in routine clinical monitoring, so there is nothing to try for. Admission for presurgical evaluation is the clinical reason for the stay, not an incentive within the game."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The monitoring is one continuous recording with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "During the study, participants underwent standard vEEG monitoring procedures with the Sensor Dot device used as an additional recording modality."
+            }
+          ],
+          "reasoning": "Nothing is presented to the patient as part of the study."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "During the study, participants underwent standard vEEG monitoring procedures with the Sensor Dot device used as an additional recording modality."
+            }
+          ],
+          "reasoning": "Nothing is presented to the patient as part of the study."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "motion_capture"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "The module itself contains ACC and GYR sensors, which measure movement data."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Data quality",
+              "quote": "The annotations were based on video records of the patients during monitoring and the full-scalp EEG data recorded with the EMU equipment."
+            }
+          ],
+          "reasoning": "The patient makes no responses. Two devices record what the patient does: the accelerometers and gyroscopes in the wearable modules, which record body movement (motion_capture), and the video camera of video-EEG, whose film is what the clinicians label the seizures from. No value names a camera that films the participant for later scoring, so the facet is nearest; the proposed value is in not_in_vocabulary. The EEG, ECG and EMG electrodes are the recording, not devices of the task."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
+            }
+          ],
+          "reasoning": "There are no trials: the recording runs continuously for hours, cut into files of about 4 hours."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "Participants were included if they had a history of refractory epilepsy and were admitted to the Epilepsy Monitoring Unit (EMU) for routine 24 hour or long-term vEEG monitoring as a presurgical evaluation procedure."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Seizure detection (discussion)",
+              "quote": "Additionally, the recording environment in which the data were obtained is the hospital."
+            }
+          ],
+          "reasoning": "The patients are recorded on the epilepsy monitoring unit of a hospital, under clinical care."
+        },
+        "participant_state": {
+          "value": [
+            "asleep"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "and vigilance (state of the patient during the seizure) are included as well."
+            }
+          ],
+          "reasoning": "Recordings come from 24-hour sessions, so part of each recording is sleep, and each seizure is annotated with the patient's vigilance state. The paper does not say how much was sleep or whether sleep stages were scored, so no stage is given."
+        },
+        "population": {
+          "value": [
+            "patients",
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "was carried out to validate the Sensor Dot device in adult and pediatric patients with epilepsy in a controlled environment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "The University Hospital Leuven was the only center that enrolled pediatric patients."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "The dataset includes only data from patients with focal epilepsy who experienced one or more seizure episodes during the monitoring period."
+            }
+          ],
+          "reasoning": "All participants are patients with refractory focal epilepsy. The paper says adult and pediatric patients were included but gives no ages; pediatric is read as children and adolescents and adult as young adults and adults. Older adults are not excluded by anything in the paper but are not stated; the per-patient characteristics are in the supplement, which was not read."
+        }
+      },
+      "settings": [
+        {
+          "setting": "session_duration",
+          "value": "24 hours or longer per admission; recordings average 4 hours, most sequential parts of 24-hour sessions; about 11,600 hours in all",
+          "unit": "hours",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "Participants were included if they had a history of refractory epilepsy and were admitted to the Epilepsy Monitoring Unit (EMU) for routine 24 hour or long-term vEEG monitoring as a presurgical evaluation procedure."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "The complete dataset contains around 11 600 hours of wearable data"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: nothing is presented; the patient is filmed and recorded with scalp EEG and two wearable modules while on the ward.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A patient with refractory focal epilepsy is admitted to the epilepsy monitoring unit for routine 24-hour or long-term video-EEG monitoring before possible surgery.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "Participants were included if they had a history of refractory epilepsy and were admitted to the Epilepsy Monitoring Unit (EMU) for routine 24 hour or long-term vEEG monitoring as a presurgical evaluation procedure."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Scalp EEG electrodes are placed by the 10-20 system or the 25-electrode array, and the patient is filmed throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "The participants were recorded with the specific center’s vEEG monitoring equipment, where the EEG electrodes were placed according to the 10-20 system or the 25-electrode array of the International Federation of Clinical Neurophysiology."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Data quality",
+              "quote": "The annotations were based on video records of the patients during monitoring and the full-scalp EEG data recorded with the EMU equipment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two wearable modules are attached: one on the upper back wired to electrodes behind the ears (two behind the ear on the side of suspected seizure onset and one behind the other ear, or two behind each ear when generalized seizures were suspected), and one on the left chest wired to ECG electrodes and to EMG electrodes on the left deltoid; both record movement.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "Two recording devices were used: one placed in the patient’s upper back using a patch and connected to electrodes attached behind the ear, on the mastoid bone (EEG SD); another placed on the left side of the chest, with two electrodes extended to the lower left rib cage and the fourth intercostal space in the left parasternal position to measure ECG, and two electrodes extended to the left deltoid muscle to measure EMG data (ECG/EMG SD)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "The EEG SD electrode placement depended on the patient’s medical history and is based on the seizure type and onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "When the seizures were suspected to originate from the left hemisphere, two electrodes were placed on the left side and one on the right side, forming one left same-side channel and one cross-head channel."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "the cross-head channel was non-existent and replaced by an additional lateral channel by using two electrodes on each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "The module itself contains ACC and GYR sensors, which measure movement data."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient goes through the standard monitoring of the unit for 24 hours or more, with nothing to do for the study; staff check the placement and impedance of the modules each day.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "During the study, participants underwent standard vEEG monitoring procedures with the Sensor Dot device used as an additional recording modality."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Data quality",
+              "quote": "All participants were monitored during the recordings, with daily checks on the wearable"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "The placement and impedance of each module were checked at the beginning and routinely during the monitoring sessions."
+            }
+          ],
+          "reasoning": "The paper names no instruction or activity for the patient beyond standard monitoring; what the standard monitoring of each unit included is not described."
+        },
+        {
+          "text": "Afterwards, neurologists at each center mark each seizure's start and end, type, side and lobe of onset, and the patient's vigilance from the video and the scalp EEG, and the marks are copied onto the wearable recording.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design and Participants",
+              "quote": "vEEG data were analyzed by the clinicians at each center, and seizure annotations were mapped onto the wearable data using the same start and end times, as well as clinical characteristics such as seizure type, lateralization, localization, and any additional symptoms."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Data quality",
+              "quote": "The annotations were based on video records of the patients during monitoring and the full-scalp EEG data recorded with the EMU equipment."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "and vigilance (state of the patient during the seizure) are included as well."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Seizures marked by clinicians: onset and duration, type (focal aware, focal impaired awareness, focal to bilateral tonic-clonic, focal of unclear awareness, subclinical, unknown), side and lobe of onset, and vigilance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "type of event (in the ‘eventType’ field) and, in the case of a seizure event, the lateralization (hemisphere in which the seizure onset is observed), localization (cerebral lobe of the seizure onset)"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "and vigilance (state of the patient during the seizure) are included as well."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "The majority of the seizures were focal aware (FA) and focal impaired awareness (FIA), with 316 and 391 occurrences, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "In total, 883 focal seizures were recorded with the wearable device."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Performance of two automated seizure detectors (a support vector machine and ChronoNet) on the wearable EEG: sensitivity, false alarms per hour, AUROC, AUPR and AUSF on the validation patients",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Seizure detection",
+              "quote": "The sensitivity and the false alarm rate per hour were used to report the performance of the models."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Seizure detection",
+              "quote": "The training set corresponds to the data from patients sub-001 to sub-096 and the validation set from patients sub-097 to sub-125 from the repository."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Be observed. The nearest catalog task, Rest (hedtsk_rest), is Hold a state: an instructed state for minutes, where this is clinical monitoring with no instruction over a day or more."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 125,
+        "description": "125 patients with refractory focal epilepsy (51 female, 41%), adult and pediatric (pediatric patients only at UZ Leuven), from five European epilepsy monitoring units; only patients with at least one seizure during monitoring were kept. Ages are not given in the paper."
+      },
+      "recording": [
+        "Wearable behind-the-ear EEG (2 channels, Sensor Dot)",
+        "ECG (wearable)",
+        "EMG, left deltoid (wearable)",
+        "Accelerometer and gyroscope (both wearable modules)",
+        "Video-EEG with full scalp EEG by each center's equipment, used for the annotations; not in the dataset"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet task_io_device",
+          "proposed": "video_camera",
+          "description": "A camera that films the participant so that what they visibly do can be scored afterwards by an observer: the video of video-EEG monitoring, a sleep or intensive-care recording, an infant's looking or a child's play coded from film. Defined by recording visible behaviour for later scoring, as against motion_capture, which measures the positions of the limbs or body. No candidate in data/vocabulary_candidates.json names it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Data quality",
+              "quote": "The annotations were based on video records of the patients during monitoring and the full-scalp EEG data recorded with the EMU equipment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Be observed has no rule questions, so the model does not say what is left to take its course and labelled (here seizures, as against sleep stages or daily activity), who labels it (clinicians from video and scalp EEG), how long the observation runs, or whether anything is done to bring the events on; these are only in the procedure and the settings. The device facet is nearest because no value names the video camera from whose film the seizures were labelled (proposed value of the facet task_io_device: video_camera).",
+      "notes": "Not stated in the paper: the patients' ages, any instructions given to them, how much of each recording was sleep, and whether the units used seizure provocation such as medication reduction, sleep deprivation, hyperventilation or photic stimulation as part of standard monitoring; if they did, parts of the recording would not be pure Be observed. The supplement (Table S1, per-patient characteristics) was not read. The dataset files differ from the paper: README.md line 27 says patients were admitted for long-term vEEG monitoring, the paper says routine 24 hour or long-term; README.md line 23 gives 2024 as the year the project ran, the paper says data collection ran from January 2020 to June 2022; README.md line 37 gives about 11 640 hours and 886 seizures (317 FA, 393 FIA, 12 focal of unclear awareness, 2 subclinical, 93 unknown onset), the paper about 11 600 hours and 883 seizures (316 FA, 391 FIA, 115 unclear awareness of which 17 subclinical, 6 unknown onset); participants.tsv (rows 2-126) lists 62 female and 63 male, the paper 51 female."
+    }
+  ]
+}

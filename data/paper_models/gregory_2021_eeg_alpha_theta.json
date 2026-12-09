@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Gregory, S. E. A., Wang, H., & Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.",
     "doi": "10.1093/scan/nsab123",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003702",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003702"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003702",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003702",
-        "url": "https://openneuro.org/datasets/ds003702"
+        "url": "https://openneuro.org/datasets/ds003702",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -177,6 +179,13 @@
     {
       "task_label": "Socially and non-socially cued working memory task in virtual reality",
       "experiment": "Experiment 1, the EEG study in virtual reality; the same task was run once with the avatar cue and once with the stick cue, in counterbalanced order.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003702",
+          "task_label": "",
+          "note": ""
+        }
+      ],
       "summary": "In a virtual environment seen through a headset, an avatar (or a stick) looks at the participant and then turns to one side of a table; four kitchen items appear briefly on that side or the other, and the participant, told to ignore the cue, remembers where each item was and what state it was in. After a short blank, one item reappears in grey at its old place or another item's place and the participant answers same or different; then a written question asks about one item's state, answered yes or no; feedback follows each answer.",
       "game_type": {
         "value": "study_then_test",
@@ -1164,6 +1173,7 @@
     {
       "task_label": "Socially and non-socially cued item-presence memory task (online)",
       "experiment": "Experiment 2, an online follow-up with a separate sample of 60 participants and no EEG; the same two cues (avatar and stick) in a simpler memory task.",
+      "dataset_tasks": [],
       "summary": "A human avatar's gaze or a stick turns to one side, and five items are shown on the cued side or the other one. A probe item then appears and the participant says whether it was one of the five.",
       "game_type": {
         "value": "study_then_test",

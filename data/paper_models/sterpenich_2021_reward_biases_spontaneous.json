@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -9,12 +9,19 @@
       {
         "repository": "NEMAR",
         "id": "on003574",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003574"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003574",
+        "tasks_not_modeled": [
+          {
+            "task_label": "rest",
+            "why": "The rest and sleep session in the scanner; the model has it as a part of the session with no task entry, because nothing is presented or asked."
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003574",
-        "url": "https://openneuro.org/datasets/ds003574/versions/1.0.2"
+        "url": "https://openneuro.org/datasets/ds003574/versions/1.0.2",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -250,6 +257,13 @@
     {
       "task_label": "Face game",
       "experiment": "Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the maze game, each game block followed by 90 s of rest.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003574",
+          "task_label": "game",
+          "note": ""
+        }
+      ],
       "summary": "The participant tries to identify a target face from clues, like the game Guess Who, exploring 18 hidden faces. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, which is the presenter's own face rather than one of the 18, and only if the maze game has not already been won.",
       "game_type": {
         "value": "solve_problem",
@@ -893,6 +907,13 @@
     {
       "task_label": "Maze game",
       "experiment": "Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the face game, each game block followed by 90 s of rest.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003574",
+          "task_label": "game",
+          "note": ""
+        }
+      ],
       "summary": "The participant steers with a trackball through a virtual maze (built on the game Duke Nukem 3D) to find the exit. Every 60-s block starts at the same place, with one more arrow pointing the way. The game is rigged: the exit can be reached only from block 7 on, and not at all if the face game was won first.",
       "game_type": {
         "value": "navigate",
@@ -1464,6 +1485,7 @@
     {
       "task_label": "Face location memory test",
       "experiment": "Third visit, two days after the scanning visit (one recovery night at home in between); tests memory for the face game.",
+      "dataset_tasks": [],
       "summary": "The participant sees a grid of 18 empty rectangles where the faces of the face game had been. The faces appear one at a time in random order at the bottom of the screen, and the participant drags each one to the place where they think it was.",
       "game_type": {
         "value": "study_then_test",
@@ -2005,6 +2027,7 @@
     {
       "task_label": "Maze start-point memory test",
       "experiment": "Third visit, two days after the scanning visit; tests memory for the maze game.",
+      "dataset_tasks": [],
       "summary": "The participant is put at a new place in the maze of the maze game and asked to get back to the starting point used in the game as fast as possible. After 30 s the remaining map distance to the starting point is measured.",
       "game_type": {
         "value": "navigate",

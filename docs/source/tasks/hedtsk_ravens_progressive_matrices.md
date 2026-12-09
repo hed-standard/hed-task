@@ -108,6 +108,10 @@ variant is `hedvar_<task>__<variant>`.
   - A named 15-item selection used as a quick screen.
 ```
 
+## Studies compared with this task
+
+- [Vianney et al. (2025)](../papers/vianney_2025_eeg_data_quality.md), Raven's progressive matrix task (dataset label pc): standard form; 2 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

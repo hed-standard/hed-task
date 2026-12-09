@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., & Blankertz, B. (2011). EEG potentials predict upcoming emergency brakings during simulated driving. Journal of Neural Engineering, 8(5), 056001.",
     "doi": "10.1088/1741-2560/8/5/056001",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000243",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000243"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000243",
+        "tasks_not_modeled": []
       },
       {
         "repository": "BNCI Horizon",
         "id": "BNCI2016-002",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -104,6 +106,13 @@
     {
       "task_label": "Car following with emergency braking (simulated driving)",
       "experiment": "The only task of the study, driven in three blocks of 45 minutes.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000243",
+          "task_label": "p300",
+          "note": ""
+        }
+      ],
       "summary": "The participant sits in a driving simulator with a steering wheel and gas and brake pedals and drives a racing car on a three-monitor screen, keeping within 20 m of a computer-driven car ahead at 100 km/h on a road with sharp curves and oncoming traffic; a colored circle shows green when close enough and yellow otherwise. Every 20 to 40 s the car ahead brakes hard with flashing brake lights, and the participant has to brake at once to avoid hitting it.",
       "game_type": {
         "value": "keep_control",

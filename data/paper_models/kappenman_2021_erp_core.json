@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -9,7 +9,8 @@
       {
         "repository": "NEMAR",
         "id": "nm000132",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000132"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000132",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -173,6 +174,13 @@
     {
       "task_label": "flankers",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "flankers",
+          "note": ""
+        }
+      ],
       "summary": "A central arrowhead points left or right between two arrowheads on each side that point the same or the opposite way. The participant presses a button with the hand on the side the central arrowhead points to.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1038,6 +1046,13 @@
     {
       "task_label": "P3",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "P3",
+          "note": ""
+        }
+      ],
       "summary": "Letters A to E appear one at a time in the center of the screen. At the start of each block one letter is named the target; the participant presses one button for the target and another for any other letter.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1855,6 +1870,13 @@
     {
       "task_label": "MMN",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "MMN",
+          "note": ""
+        }
+      ],
       "summary": "The participant watches a silent film of sand drawings while tones play over speakers and are to be ignored. Most tones are louder standards; one in five is a quieter deviant. Nothing is asked about the tones.",
       "game_type": {
         "value": "experience_passively",
@@ -2488,6 +2510,13 @@
     {
       "task_label": "N170",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "N170",
+          "note": ""
+        }
+      ],
       "summary": "A photograph of a face or a car, or a scrambled version of one, appears in the center of the screen. The participant presses one button for an object (face or car) and another for a texture (scrambled).",
       "game_type": {
         "value": "respond_to_rule",
@@ -3254,6 +3283,13 @@
     {
       "task_label": "N2pc",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "N2pc",
+          "note": ""
+        }
+      ],
       "summary": "Each display has 24 outlined squares, 12 on each side: 22 black, one blue and one pink, on opposite sides. The participant reports whether the gap in the square of this block's target color (blue or pink) is at the top or the bottom.",
       "game_type": {
         "value": "respond_to_rule",
@@ -4168,6 +4204,13 @@
     {
       "task_label": "N400",
       "experiment": "One of six tasks done in one session; see `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000132",
+          "task_label": "N400",
+          "note": ""
+        }
+      ],
       "summary": "A red word is followed about a second later by a green word. The participant presses one button if the green word is related in meaning to the red word and another if it is not.",
       "game_type": {
         "value": "respond_to_rule",

@@ -10,7 +10,7 @@ Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Ch
 
 **Datasets:** NEMAR [nm000357](https://nemar.org/dataexplorer/detail?dataset_id=nm000357); DANDI [000623](https://dandiarchive.org/dandiset/000623/0.240227.2023); OpenNeuro [ds004798](https://openneuro.org/datasets/ds004798)
 
-**Model file:** `data/paper_models/keles_2024_multimodal_single_neuron.json` (template version 0.5)
+**Model file:** `data/paper_models/keles_2024_multimodal_single_neuron.json` (template version 0.6)
 
 **Sources:**
 
@@ -47,6 +47,8 @@ Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Ch
 The participant, told beforehand that a memory test will follow, watches an 8-min black-and-white excerpt of a Hitchcock television drama with sound. Then 40 still frames are shown one by one, half from the excerpt and half from scenes cut from it, and for each the participant gives a rating from 1 (new, sure) to 6 (seen in the movie, sure) by pressing buttons on a response box.
 
 **In the study:** The runs recorded in the epilepsy monitoring unit with depth electrodes (single neurons, LFP, iEEG) and eye tracking. The dataset nm000357 holds the iEEG of these runs under the task label movie.
+
+**In the dataset:** [nm000357](https://nemar.org/dataexplorer/detail?dataset_id=nm000357) `movie`
 
 ### Relation to the catalog
 

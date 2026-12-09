@@ -31,7 +31,7 @@ own anchor, which the task pages link to. The source files are
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 6 game types have no rules: Solve a puzzle, Make a movement, Find the way, Report on yourself, Hold a state, Be observed.
+task states a rule only to give another answer. 5 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -74,6 +74,7 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-response-demand-always-respond"></span>`always_respond` | The player responds on every trial. |
 | <span id="rule-respond-to-rule-response-demand-withhold-on-some"></span>`withhold_on_some` | The player makes no response on some trials (no-go trials). |
 | <span id="rule-respond-to-rule-response-demand-cancel-on-signal"></span>`cancel_on_signal` | The player stops a response already under way when a signal comes. |
+| <span id="rule-respond-to-rule-response-demand-covert-response"></span>`covert_response` | The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the stream or block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`. |
 | <span id="rule-respond-to-rule-response-demand-respond-opposite"></span>`respond_opposite` | The player responds away from the stimulus, such as looking to the side opposite it. |
 
 <span id="rule-respond-to-rule-rule-asks"></span>**What does the rule ask about each stimulus?** Rule `rule_asks`, default `classify`.
@@ -295,6 +296,41 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
 | <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
 
+### Make a movement
+
+Rules of the game type `produce_movement`.
+
+<span id="rule-produce-movement-movement"></span>**What movement is made?** Rule `movement`, default `repeated_movement`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-movement-repeated-movement"></span>`repeated_movement` | The same simple movement made over and over: taps, squeezes, grips, lifts. |
+| <span id="rule-produce-movement-movement-aimed-movement"></span>`aimed_movement` | One movement to a target place: a reach, a point, a look. |
+| <span id="rule-produce-movement-movement-gesture-or-posture"></span>`gesture_or_posture` | A movement or a hold defined by its form and taken from a set: a pinch, a swipe, a hand shape, a held limb. |
+| <span id="rule-produce-movement-movement-sequence"></span>`sequence` | An ordered series of different movements: a series of key presses, a rhythm. |
+| <span id="rule-produce-movement-movement-traced-path"></span>`traced_path` | A continuous movement along a path or shape: tracing, drawing, handwriting. |
+| <span id="rule-produce-movement-movement-speech"></span>`speech` | Speaking, aloud or mouthed. |
+| <span id="rule-produce-movement-movement-locomotion"></span>`locomotion` | Moving the whole body from place to place or in place: walking, stepping. |
+| <span id="rule-produce-movement-movement-sustained-force"></span>`sustained_force` | Force held or ramped against something that does not move. |
+
+<span id="rule-produce-movement-pacing"></span>**What sets the timing of the movement?** Rule `pacing`, default `self_paced`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-pacing-self-paced"></span>`self_paced` | The player decides when to move, with or without a time window in which the movement must start. |
+| <span id="rule-produce-movement-pacing-cued-start"></span>`cued_start` | A signal starts each movement or run of movements; the player makes it at their own speed. |
+| <span id="rule-produce-movement-pacing-externally-paced"></span>`externally_paced` | A beat, a moving belt or a running prompt sets the rate throughout. |
+| <span id="rule-produce-movement-pacing-fastest-possible"></span>`fastest_possible` | As fast as the player can. |
+
+<span id="rule-produce-movement-selection"></span>**What decides which movement or target?** Rule `selection`, default `fixed`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-selection-fixed"></span>`fixed` | The same movement every time. |
+| <span id="rule-produce-movement-selection-cued"></span>`cued` | A cue on each trial names the body part, the gesture, the target or the text. |
+| <span id="rule-produce-movement-selection-free-choice"></span>`free_choice` | The player chooses. |
+| <span id="rule-produce-movement-selection-demonstrated"></span>`demonstrated` | The movement itself is shown or played first, and the player then copies it. |
+
 ### Imagine performing an action
 
 Rules of the game type `imagine_action`.
@@ -316,6 +352,7 @@ Rules of the game type `experience_passively`.
 | Value | Definition |
 |---|---|
 | <span id="rule-experience-passively-instruction-attend"></span>`attend` | The player is told to attend to what is presented; covers 'simply view' and 'listen'. |
+| <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
 | <span id="rule-experience-passively-instruction-regulate"></span>`regulate` | The player is told to change their emotional response to what is presented. |
 
@@ -370,6 +407,7 @@ Why the player tries. Every task answers the first question; the others are answ
 | <span id="motivator-incentive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for. |
 | <span id="motivator-incentive-outcome"></span>`outcome` | Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real. |
 | <span id="motivator-incentive-instructed-emphasis"></span>`instructed_emphasis` | The instruction puts one of speed or accuracy first. The ordinary 'as fast and as accurately as you can' is `instructions_only`. |
+| <span id="motivator-incentive-nothing-asked"></span>`nothing_asked` | Nothing is asked of the player, so there is nothing to try for: a patient monitored on a ward, a sleeper, a person who receives stimulation with no task. Being told to lie still or to go to sleep does not make it `instructions_only`. |
 
 <span id="motivator-sign"></span>**Can the player gain, lose, or both?** Key `sign`.
 
@@ -564,6 +602,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-brain-computer-interface"></span>`brain_computer_interface` | The player's recorded brain signal is the input to the task: it is turned into a choice, a movement or a display the player tries to change. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-stationary-movement-device"></span>`stationary_movement_device` | A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort. | No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one. |
 | <span id="facet-task-io-device-body-moving-device"></span>`body_moving_device` | A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`. | No standard tag for the class; a motion platform has HED's Motion-platform. |
+| <span id="facet-task-io-device-light-source"></span>`light_source` | A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel. | No standard tag found for a lamp or LED as a device. |
 
 ### Trial structure
 

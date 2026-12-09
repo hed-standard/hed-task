@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherence of gamma-band EEG activity as a basis for associative learning. Nature, 397(6718), 434-436.",
     "doi": "10.1038/17126",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -87,6 +88,7 @@
     {
       "task_label": "Pain threshold determination (method of limits)",
       "experiment": "The only experiment of the paper; run before the conditioning (training) phase in the same session, to set the shock intensity for each participant.",
+      "dataset_tasks": [],
       "summary": "Brief electrical pulses of rising and then falling strength are given to the skin, and after each one the participant says how painful it was on a scale from 1 (not painful at all) to 12 (unbearably painful). The current rated 5 is taken as the participant's pain threshold.",
       "game_type": {
         "value": "report_on_self",
@@ -485,6 +487,7 @@
     {
       "task_label": "Differential classical conditioning with colored room lights and painful shock",
       "experiment": "The only experiment of the paper: an acquisition phase of 120 trials followed by an extinction phase of 80 trials, with colour-preference questionnaires before, during and after each. Between subjects, the shock went to the dominant hand (8) or the non-dominant hand (8).",
+      "dataset_tasks": [],
       "summary": "The participant sits in a reclining chair, eyes open, while the room is lit for 3 s at a time in red or green. In acquisition one colour (CS+) ends with a brief painful shock to the tip of the middle finger and the other colour (CS-) never does; in extinction both colours come without shock. Now and then the participant fills in a questionnaire on how much they like each colour.",
       "game_type": {
         "value": "experience_passively",
@@ -716,10 +719,11 @@
         },
         "task_io_device": {
           "value": [
+            "light_source",
             "stimulator"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -732,7 +736,7 @@
               "quote": "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."
             }
           ],
-          "reasoning": "The shock is applied through electrodes on the finger (stimulator). The CS is a coloured light that illuminates the room, not a computer screen; no device value names a lamp or room light, so the facet is nearest; see not_in_vocabulary. How the questionnaire was answered is not stated."
+          "reasoning": "The CS is a coloured light that illuminates the room (light_source), and the shock is applied through electrodes on the finger (stimulator). How the questionnaire was answered is not stated."
         },
         "trial_structure": {
           "value": [
@@ -1294,20 +1298,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "lamp",
-          "description": "A light source other than a display: a lamp, an LED or a room light that is switched on, off or in a colour to deliver the stimulus, as against a screen that shows an image. The stimulus type lights has no device of its own; computer_screen is a flat image. Another task in the class: a reaction-time task whose go signal is an LED on a response panel, or a strobe used for photic stimulation. No candidate in data/vocabulary_candidates.json names it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text, paragraph 3 (design)",
-              "quote": "a room-illuminating light of 3-s duration and of one colour (CS+), either red or green"
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The colored light that lights the whole room is delivered by a lamp, and the vocabulary has no device for a light other than a screen, so the model lists only the stimulator for the shock (proposed value of the facet task_io_device: lamp). The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.",
+      "game_model_limits": "The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.",
       "notes": "One experiment; all subjects did both phases. Not stated: what the subjects were told about the colours and the shock (they were informed about all aspects of the experiment, which may include the contingency), the luminance of the lights, whether the 4-s intertrial interval runs from light offset, how and when within a phase the 'during' questionnaires were given, how the questionnaire was answered and what its items were, and whether there was practice or habituation. The colour-preference analysis reports F(1, 18) and F(4, 72), error degrees of freedom that imply 19 subjects, and the gamma-abundance test reports F(5, 55), which implies 12, against the 16 stated (the CNV tests, F(1, 15), fit 16). The shock hand is a between-subjects factor (8 per group), so each coherence map rests on 8 subjects."
     }
   ]

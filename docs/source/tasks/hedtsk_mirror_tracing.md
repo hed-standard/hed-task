@@ -20,7 +20,8 @@ of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) expl
 parts. A variant states only what it changes.
 
 - **Game type:** <a href="vocabulary.html#game-produce-movement">Make a movement</a> (`produce_movement`)
-- **Game rules:** none are defined for this game type
+- **Game rules:** the answers that differ from the defaults of the game type
+  - *What movement is made?* <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
 - **Game motivators:**
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
@@ -87,7 +88,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Prism Adaptation Analog
 
     `hedvar_mirror_tracing__prism_adaptation_analog`
-  - task I/O device: none
+  - task I/O device: none; movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
   - [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
   - The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.
 * - Dual-Hand Mirror Tracing
@@ -100,7 +101,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 4 differences (draft model)
+- [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 5 differences (draft model)
 
 ## Cognitive processes
 

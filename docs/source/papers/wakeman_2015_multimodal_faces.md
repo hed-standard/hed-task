@@ -10,7 +10,7 @@ Wakeman, D. G., &amp; Henson, R. N. (2015). A multi-subject, multi-modal human n
 
 **Datasets:** NEMAR [on003645](https://nemar.org/dataexplorer/detail?dataset_id=on003645); OpenNeuro [ds003645](https://openneuro.org/datasets/ds003645)
 
-**Model file:** `data/paper_models/wakeman_2015_multimodal_faces.json` (template version 0.5)
+**Model file:** `data/paper_models/wakeman_2015_multimodal_faces.json` (template version 0.6)
 
 **Sources:**
 
@@ -44,6 +44,8 @@ Wakeman, D. G., &amp; Henson, R. N. (2015). A multi-subject, multi-modal human n
 A photograph of a famous face, an unfamiliar face, or a scrambled face appears for about a second, followed by a white circle. On each image the participant presses one of two keys to say whether it looks more or less symmetric than average. Each image is shown twice, either straight away or after 5 to 15 other images.
 
 **In the study:** The M/EEG session (the fMRI session of the paper ran the same task with another stimulus set and is not in this dataset).
+
+**In the dataset:** [on003645](https://nemar.org/dataexplorer/detail?dataset_id=on003645) `FacePerception`
 
 ### Relation to the catalog
 
@@ -152,6 +154,8 @@ First drafted from short verbatim fragments returned by a fetch tool; checked ag
 The participant sees each of the 300 faces from the session again and presses one of three buttons: had not seen the face before the experiment, it looks familiar but they cannot say from where, or they know who it is.
 
 **In the study:** After the M/EEG recording, in the same visit.
+
+**In the dataset:** [on003645](https://nemar.org/dataexplorer/detail?dataset_id=on003645) `FaceRecognition`
 
 ### Relation to the catalog
 

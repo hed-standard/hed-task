@@ -10,7 +10,7 @@ Hassall, C. D., Hunt, L. T., &amp; Holroyd, C. B. (2022). Task-level value affec
 
 **Datasets:** NEMAR [on004147](https://nemar.org/dataexplorer/detail?dataset_id=on004147); OpenNeuro [ds004147](https://openneuro.org/datasets/ds004147)
 
-**Model file:** `data/paper_models/hassall_2022_task_level_value.json` (template version 0.5)
+**Model file:** `data/paper_models/hassall_2022_task_level_value.json` (template version 0.6)
 
 **Sources:**
 
@@ -35,6 +35,8 @@ Hassall, C. D., Hunt, L. T., &amp; Holroyd, C. B. (2022). Task-level value affec
 In each of three casinos the participant meets six slot machines, each shown as a coloured shape, many times in random order. When a tone sounds the participant presses a left or right key to pull one of the machine's two arms and then sees a fruit that means a win (3 cents) or no win. Some machines pay off 80% of the time on one arm and 20% on the other; others pay 50% whatever is chosen, and the casinos differ in how many machines of each kind they hold.
 
 **In the study:** The only experiment of the paper. The paper calls the three casinos three tasks (low-value, mid-value and high-value task); they are modeled here as one game whose average value is varied by block.
+
+**In the dataset:** [on004147](https://nemar.org/dataexplorer/detail?dataset_id=on004147) `casinos`
 
 ### Relation to the catalog
 

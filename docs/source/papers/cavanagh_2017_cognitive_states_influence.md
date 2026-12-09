@@ -10,7 +10,7 @@ Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. 
 
 **Datasets:** NEMAR [on003506](https://nemar.org/dataexplorer/detail?dataset_id=on003506); OpenNeuro [ds003506](https://openneuro.org/datasets/ds003506); NEMAR [on003509](https://nemar.org/dataexplorer/detail?dataset_id=on003509); OpenNeuro [ds003509](https://openneuro.org/datasets/ds003509)
 
-**Model file:** `data/paper_models/cavanagh_2017_cognitive_states_influence.json` (template version 0.5)
+**Model file:** `data/paper_models/cavanagh_2017_cognitive_states_influence.json` (template version 0.6)
 
 **Sources:**
 
@@ -61,6 +61,8 @@ Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. 
 A colored shape appears on the left or right of the screen and the participant presses the left gamepad button for yellow and the right for blue, whatever the side. After a correct press a green +1 or a red 0 appears; which one depends on the shape, and for two of the shapes on whether its side matched the button. After each training block the participant sees pairs of the shapes and picks the one that was more rewarding, with no feedback stated.
 
 **In the study:** One of the two tasks of each visit; four train-test blocks. Done ON and OFF medication by each patient and once by each control.
+
+**In the dataset:** [on003509](https://nemar.org/dataexplorer/detail?dataset_id=on003509) `SimonConflict`
 
 ### Relation to the catalog
 
@@ -181,6 +183,8 @@ Who was tested: Parkinson's patients ON and OFF medication and matched older con
 Each trial starts with the word Choose or Match. On Choose trials the participant picks one of two colored shapes and sees a green 1 or a red 0, with the better shape paying 90% or 70% of the time; on Match trials a box marks the shape to pick, and the outcomes copy those of earlier free choices. Afterwards all shapes are paired with each other and the participant picks the better one, with no feedback.
 
 **In the study:** One of the two tasks of each visit; three to five training blocks, then one test phase. Done ON and OFF medication by each patient and once by each control.
+
+**In the dataset:** [on003506](https://nemar.org/dataexplorer/detail?dataset_id=on003506) `ReinforcementLearning`
 
 ### Relation to the catalog
 

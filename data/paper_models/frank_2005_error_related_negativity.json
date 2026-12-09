@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predicts reinforcement learning and conflict biases. Neuron, 47(4), 495-501.",
     "doi": "10.1016/j.neuron.2005.06.020",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -78,6 +79,7 @@
     {
       "task_label": "Probabilistic selection task (probabilistic cognitive reinforcement learning task)",
       "experiment": "The only task of the study, run three times in one session (three segments, each with a new set of six Hiragana characters); each segment has a training phase with feedback and a test phase without it.",
+      "dataset_tasks": [],
       "summary": "Two Japanese characters appear side by side and the participant presses the left or right button to pick one; a smiley face or a red cross then says whether the pick was right, but each character is right only some of the time (80, 70 or 60 percent for the better one of a pair). After training, the participant picks between all pairings of the six characters, old and new, with no feedback.",
       "game_type": {
         "value": "choose_for_payoff",

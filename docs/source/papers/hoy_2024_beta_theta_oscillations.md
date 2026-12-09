@@ -10,7 +10,7 @@ Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain
 
 **Datasets:** NEMAR [nm000476](https://nemar.org/dataexplorer/detail?dataset_id=nm000476); OSF [jq6z4](https://doi.org/10.17605/OSF.IO/JQ6Z4)
 
-**Model file:** `data/paper_models/hoy_2024_beta_theta_oscillations.json` (template version 0.5)
+**Model file:** `data/paper_models/hoy_2024_beta_theta_oscillations.json` (template version 0.6)
 
 **Sources:**
 
@@ -45,6 +45,8 @@ Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain
 A picture of an apple tree appears: the number of apples is the points on offer, and a yellow mark on the trunk shows how hard a hand grip must be squeezed to get them. After 1.5 s the screen shows which arrow key means accept and which reject, and the participant presses one. The squeezes themselves are done only at the end of the session, for a random draw of the offers.
 
 **In the study:** The only task of the study, done by four patients with Parkinson's disease who had chronically implanted sensing DBS devices; one of them (PD5) also did it in three sessions with prefrontal stimulation on or off by block.
+
+**In the dataset:** [nm000476](https://nemar.org/dataexplorer/detail?dataset_id=nm000476) `effort`
 
 ### Relation to the catalog
 

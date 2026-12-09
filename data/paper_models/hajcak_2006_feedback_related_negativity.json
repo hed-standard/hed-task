@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-related negativity reflects the binary evaluation of good versus bad outcomes. Biological Psychology, 71(2), 148-154.",
     "doi": "10.1016/j.biopsycho.2005.04.001",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -118,6 +119,7 @@
     {
       "task_label": "Four-door gambling task with four outcome values (Experiment 1)",
       "experiment": "Experiment 1: the only task, after a 40-trial practice block; followed by outcome ratings.",
+      "dataset_tasks": [],
       "summary": "On each trial the participant chooses one of four doors with a key press and then sees green plus or minus signs saying they won or lost 5 or 25 cents from a 5-dollar starting bonus. Unknown to the participant, the outcomes were set in advance, each on a quarter of the trials.",
       "game_type": {
         "value": "choose_for_payoff",
@@ -927,6 +929,7 @@
     {
       "task_label": "Five-door gambling task with a break-even outcome (Experiment 2)",
       "experiment": "Experiment 2 (a different group of participants): the only task; no ratings afterwards.",
+      "dataset_tasks": [],
       "summary": "As in Experiment 1 but with five doors and a fifth outcome, 0 (broke even): the participant chooses a door and sees whether they won or lost 5 or 25 cents or broke even. Unknown to the participant, each outcome was set in advance on a fifth of the trials.",
       "game_type": {
         "value": "choose_for_payoff",

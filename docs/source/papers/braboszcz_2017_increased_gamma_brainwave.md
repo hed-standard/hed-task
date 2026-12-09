@@ -10,7 +10,7 @@ Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., &amp; Delorme, A. (2017). I
 
 **Datasets:** NEMAR [on003969](https://nemar.org/dataexplorer/detail?dataset_id=on003969); OpenNeuro [ds003969](https://openneuro.org/datasets/ds003969)
 
-**Model file:** `data/paper_models/braboszcz_2017_increased_gamma_brainwave.json` (template version 0.5)
+**Model file:** `data/paper_models/braboszcz_2017_increased_gamma_brainwave.json` (template version 0.6)
 
 **Sources:**
 
@@ -48,6 +48,8 @@ Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., &amp; Delorme, A. (2017). I
 With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators do their usual practice (presumably scanning sensations through the body), Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.
 
 **In the study:** One of the two 20-minute eyes-closed blocks of the recording session; the other is the instructed mind wandering block, and their order was counterbalanced. Four groups of 16: Vipassana, Himalayan Yoga and Isha Shoonya meditators, and controls with no meditation practice.
+
+**In the dataset:** [on003969](https://nemar.org/dataexplorer/detail?dataset_id=on003969) (no task label)
 
 ### Relation to the catalog
 
@@ -135,6 +137,8 @@ The paper does not give the exact instructions for the tradition-specific medita
 With eyes closed in a dark room, the participant spends 20 minutes deliberately remembering everyday events of their own life, from childhood to the recent past, avoiding emotionally charged ones. After 10 minutes they are told over the intercom to carry on. Nothing is said or reported during the block.
 
 **In the study:** The control block of the recording session: 20 minutes, eyes closed, order counterbalanced with the meditation block. The dataset calls it the thinking block.
+
+**In the dataset:** [on003969](https://nemar.org/dataexplorer/detail?dataset_id=on003969) (no task label)
 
 ### Relation to the catalog
 

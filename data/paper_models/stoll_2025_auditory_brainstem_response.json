@@ -1,0 +1,1933 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C., & Maddox, R. K. (2025). The auditory brainstem response to natural speech is not affected by selective attention. PLoS Biology, 23(10), e3003407.",
+    "doi": "10.1371/journal.pbio.3003407",
+    "pmid": "",
+    "url": "https://doi.org/10.1371/journal.pbio.3003407",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006434",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006434",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006434",
+        "url": "https://openneuro.org/datasets/ds006434",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, including the supporting-information captions.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "Dataset on006434 (OpenNeuro ds006434), README.md (whole file).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "Dataset on006434 (OpenNeuro ds006434), participants.tsv and participants.json (whole files).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Experiment 1 session",
+      "description": "One EEG session of about 2 hours, Rochester. Pure-tone audiometry confirmed normal hearing. For the 14 subjects with the eardrum electrode: tympanometry, ear canal flushed, scalp electrodes placed, eardrum electrode placed, 5 min of clicks to confirm its signal; then the 120 trials with a longer break every 12; tympanometry again at the end.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 1, Subjects",
+          "quote": "which was confirmed by pure-tone audiometry."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 1, EEG recording",
+          "quote": "Tympanometry was completed before the experiment to confirm an intact eardrum and aerated middle ear space. Tympanometry was also completed after the experiment to again verify an intact eardrum."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 1, EEG recording",
+          "quote": "The electrode was placed at the start of the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 1, EEG recording",
+          "quote": "Five minutes of clicks at 70, 80, and 90 dB peSPL at 20 stim/s with random timing were presented, and the responses were used to confirm a signal from the eardrum electrode was present."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 1, Experimental design",
+          "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+        },
+        {
+          "source": "paper",
+          "where": "Supporting information, S6 Fig caption",
+          "quote": "To address the possibility of the 2-hour experiment time impacting results"
+        }
+      ],
+      "reasoning": "The paper says the eardrum electrode and the click check come at the start and tympanometry before and after; when the audiometry was done is not stated.",
+      "parts": [
+        {
+          "what": "pure-tone audiometry (hearing screen)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "When it was done is not stated."
+        },
+        {
+          "what": "tympanometry, eardrum electrode placement and 5 min of clicks at 70, 80 and 90 dB peSPL to confirm the eardrum signal",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "14 of 28 subjects."
+        },
+        {
+          "what": "diotic selective listening",
+          "task_label": "Experiment 1: attend one of two audiobooks mixed in both ears (diotic)",
+          "catalog_task": "",
+          "note": "120 trials of 64 s, self-started; a longer break every 12."
+        },
+        {
+          "what": "tympanometry after the experiment",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Eardrum-electrode subjects only."
+        }
+      ]
+    },
+    {
+      "label": "Experiment 2 session",
+      "description": "One EEG session, Seattle, with different subjects: pure-tone audiometry and 60 trials of dichotic listening.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 2, Subjects",
+          "quote": "which was confirmed by pure-tone audiometry."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 2, Stimuli",
+          "quote": "Sixty trials of stimuli were presented, resulting in a total of 64 min of stimuli presented to each subject. One subject completed only 44 trials, a total 48 min of stimuli."
+        }
+      ],
+      "reasoning": "A single task; the paper does not say when the audiometry was done.",
+      "parts": [
+        {
+          "what": "pure-tone audiometry (hearing screen)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "When it was done is not stated."
+        },
+        {
+          "what": "dichotic selective listening",
+          "task_label": "Experiment 2: attend one of two audiobooks, one in each ear (dichotic)",
+          "catalog_task": "",
+          "note": "60 trials of 64 s (one subject 44)."
+        }
+      ]
+    },
+    {
+      "label": "Experiment 3 session",
+      "description": "One EEG session, Rochester: 32 trials of passive listening while the participant watches videos or reads. Whether the subjects overlap with Experiment 1 is not stated.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 3, Experimental design",
+          "quote": "Additionally, trial order was randomized so subjects could not follow along with the stories."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 3, Stimuli",
+          "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experiment 3, Subjects",
+          "quote": "All subjects met the criteria described under the diotic experiment and were compensated in the same way."
+        }
+      ],
+      "reasoning": "The session has one part, so the order of its parts is fixed; the randomized order is that of the story segments within the task, kept in the part's note. The screening of Experiment 1 applied.",
+      "parts": [
+        {
+          "what": "passive listening to the stories of Forte and colleagues",
+          "task_label": "Experiment 3: passive listening to the stimuli of Forte and colleagues",
+          "catalog_task": "",
+          "note": "32 trials, segments in random order, each repeated four times."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Experiment 1: attend one of two audiobooks mixed in both ears (diotic)",
+      "experiment": "Experiment 1 (diotic stimuli), 28 subjects at the University of Rochester; dataset task exp1Diotic.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp1DioticCortex",
+          "note": ""
+        },
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp1DioticSubcortex",
+          "note": ""
+        }
+      ],
+      "summary": "Two audiobooks, one read by a man and one by a woman, play at once, mixed into both ears. Before each 64-s trial the participant is told which narrator to follow, and a blue or magenta fixation dot keeps reminding them; after the trial they answer two multiple-choice questions about the story and are told whether they were right.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+            "quote": "We presented subjects simultaneously with one audiobook read by a male narrator [41] and another read by a female narrator [42] and asked them to attend to one or the other story in each trial."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+            "quote": "At the end of each trial, subjects were asked two comprehension questions to keep them engaged in the task."
+          }
+        ],
+        "reasoning": "The participant listens to one of two stories for a minute with nothing to judge or choose while it runs, and the measure is the neural response to the speech. The comprehension questions come after the trial and are there to keep the participant engaged; they are not an analysed measure, so the task is not Study, then be tested. That is Experience passively with a report after."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend_one_source",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "We presented subjects simultaneously with one audiobook read by a male narrator [41] and another read by a female narrator [42] and asked them to attend to one or the other story in each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
+            }
+          ],
+          "reasoning": "The participant is told to attend to one of the two stories heard at once and, by implication, not the other: one source attended among several."
+        },
+        "report_after": {
+          "value": "comprehension_question",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "Two multiple-choice questions about the story follow each trial."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost. Right-or-wrong feedback on the questions and the running score every 12 trials are feedback, and the hourly payment is for taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of trial throughout; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Sounds were presented using ER-2 insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "a fixation dot was displayed which was blue or magenta (luminance matched) to indicate the subject should attend the male or female narrator, respectively."
+            }
+          ],
+          "reasoning": "The stories are heard; the color of the fixation dot that says whom to attend, and the questions, are seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "We presented subjects simultaneously with one audiobook read by a male narrator [41] and another read by a female narrator [42] and asked them to attend to one or the other story in each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "a fixation dot was displayed which was blue or magenta (luminance matched) to indicate the subject should attend the male or female narrator, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "The material is two spoken stories (text, heard). The cue that says what to do on a trial is the colored fixation dot (shapes) and the instruction at the start of the trial. The questions are multiple choice; that they are written on the screen is inferred from the questions being presented by the experiment script."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Sounds were presented using ER-2 insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "a fixation dot was displayed which was blue or magenta (luminance matched) to indicate the subject should attend the male or female narrator, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Subjects pressed a key to start each trial so that they could take breaks between trials whenever they felt it necessary."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "The experiment was controlled using custom Python scripts and open-source software [72] to present the stimuli and questions."
+            }
+          ],
+          "reasoning": "Insert earphones are headphones. The fixation dot is shown on a display, taken to be a computer screen. A key starts each trial; how the multiple-choice answers were given is not stated, and keys are assumed."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Subjects pressed a key to start each trial so that they could take breaks between trials whenever they felt it necessary."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "The stories were ordered such that subjects could follow along, with each stimulus played twice (once attended, once ignored), so they would not miss sections of the story (see Table 1)."
+            }
+          ],
+          "reasoning": "The participant starts each trial with a key press. Which narrator is attended changes from trial to trial within the run (the cued narrator changes every four trials, with runs of two at the first and last trials, Table 1), so the two conditions are interleaved rather than blocked. Within a trial the speech is continuous."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback",
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": "Right-or-wrong feedback after each trial's questions, and a progress update with the overall score every 12 trials."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Subjects",
+              "quote": "We recruited 28 subjects (9 male, 19 female) for the diotic experiment with a mean age and standard deviation of 24 ± 4.8 years (range 18–38)."
+            }
+          ],
+          "reasoning": "Ages 18 to 38, mean 24."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "64 (1 s fade in and out; the last 4 s repeated at the start of the next trial)",
+          "unit": "s per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "The stories were then split into 64 s intervals, with 1 s cosine fade-in/fade-out."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "The last 4 s of a trial were repeated as the first 4 s of the next trial, so that subjects could follow along more easily."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "120",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "Over 120 trials, a total of 128 min of stimuli were presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "12",
+          "unit": "trials between longer breaks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2 (each story segment once attended, once ignored)",
+          "unit": "presentations",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "The stories were ordered such that subjects could follow along, with each stimulus played twice (once attended, once ignored), so they would not miss sections of the story (see Table 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Supporting information, S6 Fig caption",
+              "quote": "In order to ensure counterbalancing, all stimuli were presented exactly twice"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "68 combined (65 each story)",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "the male and female speech were summed together to be presented diotically at 68 dB SPL (i.e., each stimulus at 65 dB)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "128 min of stimuli; an experiment of about 2 hours",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "Over 120 trials, a total of 128 min of stimuli were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Supporting information, S6 Fig caption",
+              "quote": "To address the possibility of the 2-hour experiment time impacting results"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two English audiobooks, The Alchemyst (male narrator) and A Wrinkle in Time (female narrator, pitch lowered halfway toward the male's), resynthesized as 'peaky' speech that sounds nearly natural, with pauses cut to 0.5 s, cut into 64-s segments and summed into both ears.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a sound-isolated, electrically shielded room wearing insert earphones; in 14 of the 28 an electrode rests on the eardrum.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Subjects were seated in a comfortable chair in a sound-isolated and electrically shielded room"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Sounds were presented using ER-2 insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Subjects",
+              "quote": "Fourteen of these subjects (4 male, 10 female) had the eardrum electrode in place during the experiment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the start of each trial the participant is told to attend to the male or the female narrator, and a fixation dot, blue for the male and magenta for the female, stays on to remind them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "a fixation dot was displayed which was blue or magenta (luminance matched) to indicate the subject should attend the male or female narrator, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a key to start the trial, taking a break first if wanted.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Subjects pressed a key to start each trial so that they could take breaks between trials whenever they felt it necessary."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 64 s the two stories play at once, mixed into both ears; the participant follows the cued story and ignores the other. The stories continue from trial to trial, the last 4 s of one trial repeating at the start of the next.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "The stimuli were presented diotically by adding the audio together and presenting the same audio in both ears."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "The stories were then split into 64 s intervals, with 1 s cosine fade-in/fade-out."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Stimuli",
+              "quote": "The last 4 s of a trial were repeated as the first 4 s of the next trial, so that subjects could follow along more easily."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the trial the participant answers two multiple-choice questions about the story and is told whether the answers were right.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Every 12 trials the participant sees their progress and overall score and takes a longer break.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Attended narrator: male, female (cued on each trial; the cued narrator changes every four trials, with runs of two at the first and last trials, Table 1)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Table 1. Stimulus presentation structure."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "The stories were ordered such that subjects could follow along, with each stimulus played twice (once attended, once ignored), so they would not miss sections of the story (see Table 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Attention to a given story segment: attended, ignored (every segment is played once in each role)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "The stories were ordered such that subjects could follow along, with each stimulus played twice (once attended, once ignored), so they would not miss sections of the story (see Table 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Supporting information, S6 Fig caption",
+              "quote": "In order to ensure counterbalancing, all stimuli were presented exactly twice"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Compound action potential of the auditory nerve from the eardrum electrode: peak size and latency (12 subjects)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we simultaneously acquired the compound action potential (CAP) of the auditory nerve, the auditory brainstem response (ABR), and later cortical responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Response calculation",
+              "quote": "The peak value and latency of the CAP and ABR wave V were determined by applying a zero-phase low-pass filter with a cutoff of 500 Hz to each subjects’ average response waveform"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Auditory brainstem response (wave V) to attended and ignored speech, derived with a temporal response function on an auditory nerve model regressor: peak size and latency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Response calculation",
+              "quote": "We used the auditory nerve model (ANM) regressor as described previously [38] to determine the responses in conjunction with our peaky speech stimuli [37] for improved SNR [39]."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Response calculation",
+              "quote": "The peak value and latency of the CAP and ABR wave V were determined by applying a zero-phase low-pass filter with a cutoff of 500 Hz to each subjects’ average response waveform"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical responses to attended and ignored speech from 32 electrodes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
+              "quote": "Cortical responses were calculated in the same manner as the ABR, but with the recordings of 32 electrodes across the scalp and after applying a low-pass filter at 20 Hz"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Peak of the complex cross-correlation between the speech fundamental waveform and the EEG (the measure of Forte and colleagues)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Response calculation",
+              "quote": "We additionally computed the complex cross-correlation metric described in Forte and colleagues [7] by modifying our analysis pipeline."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The auditory brainstem response to natural speech is not affected by selective attention"
+            }
+          ],
+          "reasoning": "The title and the design are about selective attention to one of two talkers."
+        },
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The auditory brainstem response to natural speech is not affected by selective attention"
+            }
+          ],
+          "reasoning": "The material and the responses studied are to natural speech."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Encoding of sound along the auditory pathway is what is measured."
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "The participant follows the story well enough to answer questions about it."
+        }
+      ],
+      "participants": {
+        "n": 28,
+        "description": "28 subjects (9 male, 19 female), ages 18-38, mean 24; normal hearing; English as primary language. 14 had the eardrum electrode, of whom 2 were excluded from the CAP analysis."
+      },
+      "recording": [
+        "EEG (32 active channels for cortical responses; passive FCz-to-earlobe channels for subcortical responses; 25 kHz)",
+        "Eardrum electrode (14 of 28 subjects)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the player follows one of two talkers heard at once. The game type has no rule for the cue on each trial that says which talker to follow; it is said only in the procedure.",
+      "notes": "Not stated in the paper: the wording of the instructions, how the multiple-choice answers were given and how many options each had, the comprehension scores themselves, practice trials, and the exact order of audiometry, electrode placement, the click check and the task. The comprehension questions serve to keep the participant engaged and are not analysed. Dataset differences: the README (README.md:30) lists 12 subjects with the eardrum electrode, where the paper says 14 had it in place and 2 were excluded from the CAP analysis; the 12 listed are presumably those analysed (a guess). participants.tsv (lines 26-53) agrees with the paper: 28 subjects, 9 male, ages 18-38."
+    },
+    {
+      "task_label": "Experiment 2: attend one of two audiobooks, one in each ear (dichotic)",
+      "experiment": "Experiment 2 (dichotic stimuli), 24 subjects at the University of Washington; dataset task exp2Dichotic.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp2DichoticCortex",
+          "note": ""
+        },
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp2DichoticSubcortex",
+          "note": ""
+        }
+      ],
+      "summary": "The same two audiobooks play at once, now one in each ear. Before each 64-s trial the participant is told which story to follow by the story name, the narrator's sex and the side; after the trial they answer three questions about it.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment 2, Experimental design",
+            "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+            "quote": "specific audiobook on each trial, now with an added directional cue. The same trial order was used so that subjects could follow the stories."
+          }
+        ],
+        "reasoning": "The design is that of Experiment 1 with one story in each ear: the participant listens with nothing to judge while the speech runs, questions follow each trial, and the measure is the neural response to the speech. That is Experience passively with a report after."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend_one_source",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "specific audiobook on each trial, now with an added directional cue. The same trial order was used so that subjects could follow the stories."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
+            }
+          ],
+          "reasoning": "The participant attends to one of two stories, one in each ear, and ignores the other: one source attended among several."
+        },
+        "report_after": {
+          "value": "comprehension_question",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Subjects also responded to three questions instead of two."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            }
+          ],
+          "reasoning": "Three questions follow each trial, in place of the two of Experiment 1; that they are about the story follows from the design being the same."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The design is the same as Experiment 1: nothing is won or lost, the feedback on the questions is feedback, and the hourly payment is for taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of trial throughout; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "Here, the original (nonpeaky) audio was used, and sounds were presented dichotically."
+            }
+          ],
+          "reasoning": "The stories are heard; the cue is shown on the screen as in Experiment 1."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "shapes",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Experiment 2 - dichotic stimuli",
+              "quote": "with cues given before they started the trial and through a fixation dot with an arrow which remained for the duration of the trial."
+            }
+          ],
+          "reasoning": "The material is two spoken stories (text). The cue names the story, the narrator's sex and the side; the dataset README says it was shown as a fixation dot with an arrow (shapes and symbols). The arrow is stated only by the dataset README."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "stimuli were resampled to 24,414 Hz to match the native rate of the real-time processor used to present the stimuli (RP2.1, Tucker Davis Technologies, Alachua, FL, USA)."
+            }
+          ],
+          "reasoning": "The paper names the real-time processor that played the sounds but not the transducers; separate sounds in each ear need headphones, and the rest of the design is said to be that of Experiment 1 (insert earphones, a screen for the cue, a key to start each trial)."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "specific audiobook on each trial, now with an added directional cue. The same trial order was used so that subjects could follow the stories."
+            }
+          ],
+          "reasoning": "The design and trial order are those of Experiment 1: the participant starts each trial, and the attended story changes between trials within the run."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback",
+            "block_feedback"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1, which gave feedback on the questions after each trial and a score every 12 trials."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Subjects",
+              "quote": "Data was recorded from 24 subjects (7 male, 17 female) with a mean age and standard deviation of 28 ± 6.9 years (range 19–45)."
+            }
+          ],
+          "reasoning": "Ages 19 to 45, mean 28."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "64 (1 s fade in and out; the last 4 s repeated at the start of the next trial)",
+          "unit": "s per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "The stimuli were again split into 64 s epochs with 1 s cosine fade-in and fade-out, and the last 4 s of each trial was repeated as the first 4 s of the next trial and presented ordered so subjects could more easily follow along."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "60 (one subject 44)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "Sixty trials of stimuli were presented, resulting in a total of 64 min of stimuli presented to each subject. One subject completed only 44 trials, a total 48 min of stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "64 min of stimuli (one subject 48)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "Sixty trials of stimuli were presented, resulting in a total of 64 min of stimuli presented to each subject. One subject completed only 44 trials, a total 48 min of stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "spatial_separation",
+          "value": "one story in each ear (dichotic)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "Thus, we performed another experiment in which the audiobooks were presented separately to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "Here, the original (nonpeaky) audio was used, and sounds were presented dichotically."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "65",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Experiment 2 - dichotic stimuli",
+              "quote": "Stimuli were set to 65 dB SPL and presented diotically."
+            }
+          ],
+          "reasoning": "The paper gives no level for this experiment; the value is from the dataset README, which in the same sentence calls the presentation diotic."
+        },
+        {
+          "setting": "block_duration",
+          "value": "12",
+          "unit": "trials between longer breaks",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1, whose design this experiment is said to share."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2 (each story segment once attended, once ignored)",
+          "unit": "presentations",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "The same trial order was used so that subjects could follow the stories."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            }
+          ],
+          "reasoning": "The trial order of Experiment 1 (Table 1) plays every segment twice, once attended and once ignored; the same order was used here."
+        }
+      ],
+      "material": "The same two audiobooks as Experiment 1, unprocessed (the female voice at its natural pitch), high-pass filtered gently at 1 kHz, cut into 64-s segments, one story to each ear.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before each trial the participant is told which story to attend: its name, the narrator's sex and the side it will come from.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant starts the trial with a key press, as in Experiment 1.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1."
+        },
+        {
+          "text": "For 64 s one story plays in each ear; the participant follows the cued one. The stories continue from trial to trial in the order of Experiment 1.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "Here, the original (nonpeaky) audio was used, and sounds were presented dichotically."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "The stimuli were again split into 64 s epochs with 1 s cosine fade-in and fade-out, and the last 4 s of each trial was repeated as the first 4 s of the next trial and presented ordered so subjects could more easily follow along."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "specific audiobook on each trial, now with an added directional cue. The same trial order was used so that subjects could follow the stories."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the trial the participant answers three questions about the story.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Subjects also responded to three questions instead of two."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the questions the participant is told whether the answers were right.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1, which gave right-or-wrong feedback after the questions."
+        },
+        {
+          "text": "Every 12 trials the participant sees their progress and score and takes a longer break.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1, which gave a progress update and a longer break every 12 trials."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Attended story: male narrator, female narrator (cued on each trial, with its side)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "specific audiobook on each trial, now with an added directional cue. The same trial order was used so that subjects could follow the stories."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Attention to a story: attended, ignored",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "Thus, we performed another experiment in which the audiobooks were presented separately to each ear."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Auditory brainstem response (wave V) to attended and ignored speech: peak size and latency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "No eardrum electrode was used in this experiment, so we report only on the ABR."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical responses to attended and ignored speech",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "As above, selective attention showed clear effects in the later cortical responses (S3 Fig)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The auditory brainstem response to natural speech is not affected by selective attention"
+            }
+          ],
+          "reasoning": "The experiment tests selective attention to one of two talkers."
+        },
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The auditory brainstem response to natural speech is not affected by selective attention"
+            }
+          ],
+          "reasoning": "The material and the responses studied are to natural speech."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
+            }
+          ],
+          "reasoning": "With one story per ear and a directional cue, attention can go to one side."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Encoding of sound along the auditory pathway is what is measured."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "24 subjects (7 male, 17 female), ages 19-45, mean 28; normal hearing; English as first language except two who had spoken it daily for over 20 years."
+      },
+      "recording": [
+        "EEG (passive FCz to left earlobe, ground Fpz, 10 kHz; cortical responses also reported, S3 Fig)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the player follows one of two stories heard at once, but not that the two are separated by ear. The game type has no rule for the cue on each trial that names the story, the talker and the side; it is said only in the procedure.",
+      "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, what the questions were about, and the form of the cue on the screen. That each segment is played twice, once attended and once ignored, is not said directly but is implied by \"The same trial order was used\" (the Table 1 order of Experiment 1 plays every segment twice). The feedback and the break every 12 trials are carried over from Experiment 1 by the statement that the design was the same. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist)."
+    },
+    {
+      "task_label": "Experiment 3: passive listening to the stimuli of Forte and colleagues",
+      "experiment": "Experiment 3 (passive listening), 14 subjects at the University of Rochester; dataset task exp3Passive.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp3Passive",
+          "note": ""
+        }
+      ],
+      "summary": "Two audiobooks, one by a man and one by a woman, play at once while the participant ignores them and watches silent captioned videos of their own choice or reads a book they brought. Nothing is asked about the stories.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experiment 3, Experimental design",
+            "quote": "No attentional cues were given, and subjects were instructed to ignore all auditory stimuli in this experiment."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experiment 3, Experimental design",
+            "quote": "To prevent subjects from becoming engaged by the stimuli, subjects were given access to a computer connected to the internet and allowed to distract themselves by watching silent, captioned videos of their choosing or by reading a book they brought with them."
+          }
+        ],
+        "reasoning": "Speech is delivered while the participant is told to ignore it, nothing is judged or reported, and the measure is the response to the speech. Stimulation delivered with no task is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "No attentional cues were given, and subjects were instructed to ignore all auditory stimuli in this experiment."
+            }
+          ],
+          "reasoning": "The participant is told to ignore all the sounds, which is the value none."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Explaining recent contradictory results",
+              "quote": "We conducted a passive listening experiment to test this possibility using the same stimuli and analysis methods described in Forte and colleagues, but providing no task instructions, instead allowing subjects to watch captioned silent videos of their choice or read quietly."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, Addressing incongruity with recent studies also using natural speech",
+              "quote": "Third, subjects were not given any information about what the stories would be, or even that there were two different stories from each narrator being presented."
+            }
+          ],
+          "reasoning": "No task instructions were given and nothing about the stories is said to have been asked."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the payment is for taking part."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One kind of trial throughout."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            }
+          ],
+          "reasoning": "The stories are heard. The videos or book are the participant's own distraction, not material of the task."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            }
+          ],
+          "reasoning": "Two spoken stories (text, heard). The videos or the book are chosen by the participant and are not material of the task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "We additionally added shielding to the earphone transducers and used shielded electrode cables to further reduce stimulus artifact."
+            }
+          ],
+          "reasoning": "The sounds came through earphones. The computer used for the videos is the participant's distraction, not a device of the task."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            }
+          ],
+          "reasoning": "Trials were padded to equal length, so each runs for a set time; how a trial started is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Subjects",
+              "quote": "Fourteen subjects (3 male, 10 female, and 1 who did not wish to identify) participated in the passive experiment with a mean age and standard deviation of 23 ± 5.6 years (range 18–39)."
+            }
+          ],
+          "reasoning": "Ages 18 to 39, mean 23."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "about 170 (90 min over 32 equal trials; 10-130 s analysed)",
+          "unit": "s per trial",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "data from the first 10 s and after 130 s were discarded, leaving 64 min of data for analysis."
+            }
+          ],
+          "reasoning": "Just over 90 min spread over 32 trials of equal length is about 170 s per trial; the analysis window shows every trial lasts at least 130 s. The dataset README gives about 117 s (see notes)."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "32",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "4 in a row, polarity inverted on each",
+          "unit": "presentations of each segment",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli were repeated four times in a row, with the polarity inverted on each trial, to increase SNR and reduce stimulus artifact without affecting the response [7]."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "76 combined",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Subjects were presented with the same stimuli used in Forte and colleagues at the same intensity (76 dB SPL combined)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "just over 90 min of audio",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Four audiobooks from Forte and colleagues in two pairings, each pair a male-narrated and a female-narrated story played at once into both ears, two of them the 'target' and two the 'distractor' stories of that study; segments in random order, each repeated four times.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to ignore all the sounds and is given no cue about them; they watch silent captioned videos of their choice on an internet-connected computer or read a book they brought.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "No attentional cues were given, and subjects were instructed to ignore all auditory stimuli in this experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "To prevent subjects from becoming engaged by the stimuli, subjects were given access to a computer connected to the internet and allowed to distract themselves by watching silent, captioned videos of their choosing or by reading a book they brought with them."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, Addressing incongruity with recent studies also using natural speech",
+              "quote": "Finally, subjects brought in their own book to read or chose videos from the internet to watch"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On each trial two audiobooks play at once, one read by a man and one by a woman; each segment is played four times in a row, and the segments come in random order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli were repeated four times in a row, with the polarity inverted on each trial, to increase SNR and reduce stimulus artifact without affecting the response [7]."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "Additionally, trial order was randomized so subjects could not follow along with the stories."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Story role in Forte and colleagues: 'target' (attended there), 'distractor' (ignored there)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Explaining recent contradictory results",
+              "quote": "Here, we term the stimuli used for the attended condition in the Forte and colleagues paper as"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "The responses to male and female speech were then examined separately by comparing the response size for the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Narrator: male, female",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "The responses to male and female speech were then examined separately by comparing the response size for the"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Peak amplitude of the envelope of the complex cross-correlation between the speech fundamental waveform and the EEG, 0-20 ms, for 'target' and 'distractor' stories",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "The maximal amplitude of the envelope of these complex crosscorrelation waveforms in the time window 0–20 ms was then taken for comparison across conditions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "Nearest is hedtsk_mismatch_negativity, which has the same rule answers (instruction none, report_after none) and the same distraction by a silent video or a book, but its inclusion test needs a repeated standard sound occasionally replaced by a deviant; here two continuous stories are played and the response to their speech is measured. No catalog task is passive exposure to continuous speech."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            }
+          ],
+          "reasoning": "The responses studied are to natural speech heard without attention."
+        },
+        {
+          "process_id": "hed_acoustic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Explaining recent contradictory results",
+              "quote": "Acoustic differences between stimuli explain the reported effect."
+            }
+          ],
+          "reasoning": "The authors attribute the response differences to the acoustics of the stories."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Subcortical encoding of the sound is what is measured."
+        }
+      ],
+      "participants": {
+        "n": 14,
+        "description": "14 subjects (3 male, 10 female, 1 who did not wish to identify), ages 18-39, mean 23; the same criteria as Experiment 1."
+      },
+      "recording": [
+        "EEG (passive FCz-to-earlobe bipolar channel, from the dataset README; the paper gives no recording section for this experiment)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The videos or book the participant chooses to keep from listening are not coded as a second game, as in the catalog's Mismatch Negativity Task; they are said only in the procedure. The contrast the study measures, the 'target' against the 'distractor' stories of an earlier study, is a property of the material that no rule of the game type records.",
+      "notes": "Not stated in the paper directly: the length of each trial (about 170 s can be computed from just over 90 min over 32 equal trials, and the analysis keeps 10-130 s of each), whether trials were self-started, the earphone model, whether the two stories were presented to both ears (the material says so from README.md:64-65, \"summed together to be presented diotically\"; the paper gives only the combined level), and the EEG recording (no section for this experiment; the README describes a passive FCz-to-earlobe channel). The paper does not say whether any subjects also took part in Experiment 1. Dataset differences: README.md:57-58 gives 32 trials of about 117 s, about 62 min in all, where the paper says just over 90 min of audio over 32 trials and analyses the EEG from 10 s to 130 s of each trial (64 min). participants.tsv (lines 54-67) agrees with the paper: 14 subjects, 3 male, 10 female, 1 U, ages 18-39."
+    }
+  ]
+}

@@ -10,7 +10,7 @@ Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., &amp; Lang
 
 **Datasets:** NEMAR [nm000278](https://doi.org/10.82901/nemar.nm000278); OSF [q3zws](https://doi.org/10.17605/OSF.IO/Q3ZWS)
 
-**Model file:** `data/paper_models/hollenstein_2018_zuco_simultaneous_eeg.json` (template version 0.5)
+**Model file:** `data/paper_models/hollenstein_2018_zuco_simultaneous_eeg.json` (template version 0.6)
 
 **Sources:**
 
@@ -57,6 +57,8 @@ Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., &amp; Lang
 Sentences from movie reviews - positive, negative or neutral - appear one at a time on the screen. The participant reads each at their own pace and presses a key to go on. After 47 of the 400 sentences a question asks them to rate the movie from 1 (very bad) to 5 (very good) on the strength of the sentence just read.
 
 **In the study:** The first of the two normal reading tasks. Half of it was read at the end of each of the two sessions.
+
+**In the dataset:** [nm000278](https://nemar.org/dataexplorer/detail?dataset_id=nm000278) `sr`
 
 ### Relation to the catalog
 
@@ -144,6 +146,8 @@ Sentences about notable people from Wikipedia appear one at a time. The particip
 
 **In the study:** The second normal reading task, read first in session 1. It is the passive-reading comparison for Task 3, which uses the same kind of sentences.
 
+**In the dataset:** [nm000278](https://nemar.org/dataexplorer/detail?dataset_id=nm000278) `nr`
+
 ### Relation to the catalog
 
 **New task.** Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_sentence_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated.
@@ -228,6 +232,8 @@ Not stated: how the 68 questioned sentences were chosen, the number of answer op
 Sentences about notable people from Wikipedia appear one at a time, in blocks that each go with one relation type, such as award or political affiliation. A block starts with a definition of the relation and three practice sentences. Under each sentence a question asks whether it contains that relation, and the participant presses 1 for yes or 2 for no.
 
 **In the study:** The task-specific reading task, read first in session 2. It uses the same kind of sentences as Task 2 so that reading with a relation in mind can be compared with passive reading.
+
+**In the dataset:** [nm000278](https://nemar.org/dataexplorer/detail?dataset_id=nm000278) `tsr`
 
 ### Relation to the catalog
 

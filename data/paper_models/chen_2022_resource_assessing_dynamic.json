@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., & Wu, H. (2022). A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking. Scientific Data, 9, 416.",
     "doi": "10.1038/s41597-022-01538-5",
@@ -9,12 +9,19 @@
       {
         "repository": "NEMAR",
         "id": "on003766",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003766"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003766",
+        "tasks_not_modeled": [
+          {
+            "task_label": "resting",
+            "why": "A resting-state recording with a fixation cross; the model has it as a part of the session, with no task entry."
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003766",
-        "url": "https://openneuro.org/datasets/ds003766"
+        "url": "https://openneuro.org/datasets/ds003766",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -105,6 +112,7 @@
     {
       "task_label": "Food pre-rating",
       "experiment": "Part of Session 2, before the food choice task.",
+      "dataset_tasks": [],
       "summary": "A food picture appears at the center of the screen and the participant rates it on a five-point scale for how much they like its taste, how healthy it is, and how much they want to eat it after the experiment.",
       "game_type": {
         "value": "report_on_self",
@@ -466,6 +474,13 @@
     {
       "task_label": "Food choice task",
       "experiment": "Session 2 of the single experimental visit; preceded by ratings of the same food pictures.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003766",
+          "task_label": "foodchoice",
+          "note": ""
+        }
+      ],
       "summary": "Two food pictures appear in the upper left and upper right corners of the screen. The participant moves the mouse from a start box at the bottom of the screen to the food they prefer and clicks it; the chosen picture is outlined for a second.",
       "game_type": {
         "value": "report_on_self",
@@ -972,6 +987,13 @@
     {
       "task_label": "Image choice task",
       "experiment": "Session 3 of the single experimental visit.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003766",
+          "task_label": "imagechoice",
+          "note": ""
+        }
+      ],
       "summary": "A picture of an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1597,6 +1619,13 @@
     {
       "task_label": "Word choice task",
       "experiment": "Session 4 of the single experimental visit.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003766",
+          "task_label": "wordchoice",
+          "note": ""
+        }
+      ],
       "summary": "A written Chinese word naming an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.",
       "game_type": {
         "value": "respond_to_rule",

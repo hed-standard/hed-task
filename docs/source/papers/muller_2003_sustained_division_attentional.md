@@ -8,7 +8,7 @@ Müller, M. M., Malinowski, P., Gruber, T., &amp; Hillyard, S. A. (2003). Sustai
 
 **Paper:** DOI [10.1038/nature01812](https://doi.org/10.1038/nature01812); [full text read](https://doi.org/10.1038/nature01812)
 
-**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.5)
+**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.6)
 
 **Sources:**
 

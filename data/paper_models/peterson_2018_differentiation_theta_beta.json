@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Peterson, S. M., & Ferris, D. P. (2018). Differentiation in theta and beta electrocortical activity between visual and physical perturbations to walking and standing balance. eNeuro, 5(4), e0207-18.2018.",
     "doi": "10.1523/ENEURO.0207-18.2018",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003739",
-        "url": "https://nemar.org/dataset/on003739"
+        "url": "https://nemar.org/dataset/on003739",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003739",
-        "url": "https://openneuro.org/datasets/ds003739"
+        "url": "https://openneuro.org/datasets/ds003739",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -98,6 +100,28 @@
     {
       "task_label": "Perturbed beam walking and tandem stance",
       "experiment": "The only experiment: a 2 x 2 within-subject design, physical task (standing, walking) by perturbation type (visual rotation, waist pull), one 10-minute trial per cell.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003739",
+          "task_label": "pullstand",
+          "note": ""
+        },
+        {
+          "dataset_id": "on003739",
+          "task_label": "pullwalk",
+          "note": ""
+        },
+        {
+          "dataset_id": "on003739",
+          "task_label": "rotatestand",
+          "note": ""
+        },
+        {
+          "dataset_id": "on003739",
+          "task_label": "rotatewalk",
+          "note": ""
+        }
+      ],
       "summary": "The participant stands heel-to-toe, or walks heel-to-toe on a treadmill at a slow speed, on a narrow beam, arms crossed, looking straight ahead, and keeps balance by moving the hips side to side. In two trials a headset shows a live camera view of the room that every few seconds is tilted 20 degrees for half a second; in the other two a cable on the harness pulls the participant to the left or right for one second.",
       "game_type": {
         "value": "keep_control",

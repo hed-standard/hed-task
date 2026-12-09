@@ -10,7 +10,7 @@ Gramann, K., Hohlefeld, F. U., Gehrke, L., &amp; Klug, M. (2021). Human cortical
 
 **Datasets:** NEMAR [on004460](https://nemar.org/dataexplorer/detail?dataset_id=on004460); OpenNeuro [ds004460](https://openneuro.org/datasets/ds004460)
 
-**Model file:** `data/paper_models/gramann_2021_spot_rotation.json` (template version 0.5)
+**Model file:** `data/paper_models/gramann_2021_spot_rotation.json` (template version 0.6)
 
 **Sources:**
 
@@ -45,6 +45,8 @@ Gramann, K., Hohlefeld, F. U., Gehrke, L., &amp; Klug, M. (2021). Human cortical
 In a virtual world with only a green and black floor, the participant faces a red pole and presses a button. A red sphere appears and moves around them; they turn to keep it in the middle of their view. When it stops and turns blue, they turn back to the direction they started from and press the button.
 
 **In the study:** The only task of the study, done twice: once turning the body on the spot while wearing a head-mounted display (physR), and once turning the view with a joystick while standing in front of a monitor (joyR).
+
+**In the dataset:** [on004460](https://nemar.org/dataexplorer/detail?dataset_id=on004460) `Rotation`
 
 ### Relation to the catalog
 

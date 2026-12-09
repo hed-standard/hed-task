@@ -1,0 +1,595 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Getzmann, S., Gajewski, P. D., Schneider, D., & Wascher, E. (2024). Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up. Scientific Data, 11, 988.",
+    "doi": "10.1038/s41597-024-03797-w",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-024-03797-w",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005385",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005385",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005385",
+        "url": "https://openneuro.org/datasets/ds005385",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on005385 (OpenNeuro ds005385): overview, apparatus, task organization and task details.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset on005385: 608 rows with sex, age, handedness and the sessions taken part in.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_summary",
+      "kind": "other",
+      "description": "dataset_description.json, CHANGES and the NEMAR metadata summary of dataset on005385; the mirror holds no task sidecar or events file, and the task labels EyesClosed and EyesOpen come from the NEMAR task table.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "measurement day (session 1 baseline; session 2 follow-up about 5 years later)",
+      "description": "One morning in the laboratory, about two hours of cognitive tasks framed by two rest recordings. 608 participants took session 1 (2016-2023); 208 of them took session 2 (2021-2024), whose procedure is the same.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "The EC condition is always recorded prior to the EO condition."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "In order to assess potential effects of task performance and fatigue on brain activity, the rs-EEG measurements are repeated after the cognitive test battery is completed."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "These tasks are carried out one after the other with short breaks, with the entire procedure taking about two hours."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "In order to promote a state of wakefulness, the testing was conducted during the morning at the same time for all participants."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "The procedure for this ongoing follow-up measurement is exactly the same as for the first measurement."
+        }
+      ],
+      "reasoning": "The rest recordings have a fixed place: eyes closed then eyes open, before and again after the battery. The paper lists the five battery tasks but does not say in which order they were run, so the order of the battery parts is not stated; hence mixed.",
+      "parts": [
+        {
+          "what": "rest with eyes closed, then rest with eyes open (pre), EEG",
+          "task_label": "Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen)",
+          "catalog_task": "",
+          "note": "3 min each, eyes closed always first; dataset files acq-pre. Fixed place: first."
+        },
+        {
+          "what": "perceptual control task: respond to luminance changes of one of two symmetrical bars (visual attention), EEG",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Part of the about 2-hour battery; not in this dataset and not modeled. Place within the battery not stated."
+        },
+        {
+          "what": "psychomotor sustained attention task, 10 min, responses to visual stimuli at random intervals (vigilance), EEG",
+          "task_label": "",
+          "catalog_task": "hedtsk_psychomotor_vigilance",
+          "note": "Part of the battery; not in this dataset and not modeled. Place within the battery not stated."
+        },
+        {
+          "what": "Simon task (stimulus-response conflict), EEG",
+          "task_label": "",
+          "catalog_task": "hedtsk_simon",
+          "note": "Part of the battery; not in this dataset and not modeled. Place within the battery not stated."
+        },
+        {
+          "what": "AX-Continuous Performance Task (updating and statistical learning), EEG",
+          "task_label": "",
+          "catalog_task": "hedtsk_ax_continuous_performance",
+          "note": "Part of the battery; not in this dataset and not modeled. Place within the battery not stated."
+        },
+        {
+          "what": "multi-speaker listening task: respond to target speech while ignoring competing speech (speech-in-noise perception, auditory selective attention), EEG",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Part of the battery; not in this dataset and not modeled. Place within the battery not stated."
+        },
+        {
+          "what": "rest with eyes closed, then rest with eyes open (post), EEG",
+          "task_label": "Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen)",
+          "catalog_task": "",
+          "note": "3 min each, eyes closed first; dataset files post. Fixed place: last, about two hours after the first rest recordings."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen)",
+      "experiment": "Dortmund Vital Study measurement day; recorded before and after an about 2-hour battery of five cognitive tasks, at baseline (session 1) and at the 5-year follow-up (session 2).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005385",
+          "task_label": "EyesClosed",
+          "note": "The eyes-closed recording (EC in the paper); the files of each session hold a pre and a post recording (acq-pre and post in the paper's Fig. 2)."
+        },
+        {
+          "dataset_id": "on005385",
+          "task_label": "EyesOpen",
+          "note": "The eyes-open recording (EO in the paper); the files of each session hold a pre and a post recording."
+        }
+      ],
+      "summary": "The participant sits still and relaxed for 3 minutes with eyes closed and then for 3 minutes with eyes open while EEG is recorded, once before and once after about two hours of cognitive tasks.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "rs-EEG is measured during a state of rest, that is, while remaining still and relaxed, and without performing any assigned cognitive tasks."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README.md, Task details",
+            "quote": "During the resting-state EEG measurement, the subjects should sit quietly and relaxed."
+          }
+        ],
+        "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during rest; the paper mentions no reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+          }
+        ],
+        "reasoning": "Each recording is one unbroken 3-minute block in one eye state, with no parts within it."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "EC is suited more as a baseline measure of arousal (reflecting resting-state activity without external stimulation) and EO as a baseline measure of activation"
+            }
+          ],
+          "reasoning": "Nothing is presented; the authors describe the eyes-closed recording as activity without external stimulation."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented. Neither the paper nor the README says whether a fixation mark or a screen was in view in the eyes-open recording."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No device delivers anything or collects a response; the EEG cap is the recording, not the task's equipment."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+            }
+          ],
+          "reasoning": "Each eye state is one 3-minute recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Apparatus",
+              "quote": "The measurements took place in a quiet laboratory room while the subject was sitting."
+            }
+          ],
+          "reasoning": "The README places the recording in a quiet laboratory room with the participant seated; the laboratory is the default and gets no value. The paper itself does not describe the room."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "rs-EEG data from a total of 608 participants (age range 20–70 years, mean 44.1 years, SD 14.5;"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The participants reported to be healthy and free of medication that might affect their attention during the experimental sessions."
+            }
+          ],
+          "reasoning": "Healthy participants aged 20 to 70 years with a fairly even age distribution, so young adults, adults and older adults were tested. No group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "3 per eye state",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The EEG was measured for three minutes with eyes open and eyes closed before and after a 2-hour block of cognitive experimental tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the participant sits with eyes closed, then with eyes open.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "In the morning, after the EEG cap is fitted, the participant sits still and relaxed with eyes closed for 3 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The EC condition is always recorded prior to the EO condition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In order to promote a state of wakefulness, the testing was conducted during the morning at the same time for all participants."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Task details",
+              "quote": "During the resting-state EEG measurement, the subjects should sit quietly and relaxed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant then sits still and relaxed with eyes open for 3 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The EC condition is always recorded prior to the EO condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After about two hours of cognitive tasks, the eyes-closed and then the eyes-open recordings are repeated in the same way.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In order to assess potential effects of task performance and fatigue on brain activity, the rs-EEG measurements are repeated after the cognitive test battery is completed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Thus, the pre-test and post-test EEG measurements are about two hours"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: closed, open (closed always first)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The EC condition is always recorded prior to the EO condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time relative to the cognitive test battery: before (pre), after (post), about two hours apart",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In order to assess potential effects of task performance and fatigue on brain activity, the rs-EEG measurements are repeated after the cognitive test battery is completed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Thus, the pre-test and post-test EEG measurements are about two hours"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "for each session EEG files of four measurement conditions are provided, containing resting-state EEG with eyes closed (EyesClosed) and eyes open (EyesOpen), before (acq-pre) and after (post) the cognitive test battery."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Measurement session: baseline (session 1), follow-up about 5 years later (session 2)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "took also part in a follow-up measurement conducted between 2021 and 2024 (session 2), approximately 5 years after the baseline measurement."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The procedure for this ongoing follow-up measurement is exactly the same as for the first measurement."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Age of the participant: 20 to 70 years",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "rs-EEG data from a total of 608 participants (age range 20–70 years, mean 44.1 years, SD 14.5;"
+            }
+          ],
+          "reasoning": "A property of the participant, not of the task; the dataset is offered for studies of age."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG, 64 channels, raw and not preprocessed (no analysis in the paper)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "The data was checked for completeness and includes the non-preprocessed raw EEG."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The EEG signal was recorded with a 1000-Hz sampling rate and filtered online by a 250-Hz low-pass filter."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reliability (ICC) of absolute alpha power (8-13 Hz) across the four recordings of session 1, and of microstate measures, reported from earlier studies of these data",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "The ICC ranged between 0.92 and 0.94 in the EC condition and between 0.87 and 0.90 in the EO condition"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Seated rest with eyes closed and with eyes open, 3 minutes each, the low end of the 3 to 10 minutes of the standard form; eye state and position relative to task blocks (before and after a battery) are catalog manipulations."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 608,
+        "description": "608 healthy adults of the Dortmund Vital Study, aged 20-70 (mean 44.1, SD 14.5), 376 female, 566 right-handed, recorded at baseline 2016-2023; 208 of them (130 female) recorded again at follow-up 2021-2024, about 5 years later."
+      },
+      "recording": [
+        "EEG (64 channels, elastic cap, FCz reference, BrainVision Brainamp DC, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "What the paper says about the cognitive tasks, which are not in this dataset and are not modeled: the Dortmund Vital Study battery has five standardized EEG tasks run one after the other with short breaks, about two hours in all - a perceptual control task (respond to luminance changes of one of two symmetrically presented bars; visual attention), a 10-minute psychomotor sustained attention task (responses to visual stimuli at random interstimulus intervals; vigilance), a Simon task (stimulus-response conflict), the AX-Continuous Performance Task (updating and statistical learning), and a multi-speaker listening task (respond to target speech while ignoring competing speech; speech-in-noise perception and auditory selective attention). The order of the five tasks is not given. Not stated in the paper: the wording of the rest instruction (the paper's background defines rest as remaining still and relaxed; the README says sit quietly and relaxed), whether a fixation mark or a blank screen was in view in the eyes-open recording, how the participant was told to open the eyes, and whether alertness was checked. Testing was in the morning to promote wakefulness. Dataset files compared with the paper: participants.tsv agrees with it (608 rows; 376 F, 232 M; 566 right, 40 left, 2 n/a handedness; ages 20-70, mean 44.07; 208 with session2 yes). The README adds details the paper does not give (README.md line 75: a quiet laboratory room, the participant seated, actiCap system; README.md line 97: sit quietly and relaxed) without contradicting it. README.md line 20 cites OpenNeuro version 1.0.0 of ds005385, the paper version 1.0.2, and dataset_description.json (line 24) names version 1.0.3 as its source. dataset_description.json (line 5) lists the authors in the reverse order of the paper (Wascher first). participants.json describes columns late_ses1 and late_ses2 (late triggers; recordings probably not continuous) that the paper does not mention."
+    }
+  ]
+}

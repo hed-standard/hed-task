@@ -10,7 +10,7 @@ Cavanagh, J. F., &amp; Castellanos, J. (2016). Identification of canonical neura
 
 **Datasets:** NEMAR [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517); OpenNeuro [ds003517](https://openneuro.org/datasets/ds003517)
 
-**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.5)
+**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.6)
 
 **Sources:**
 
@@ -39,11 +39,13 @@ Pictures of two spaceships from the video game appear one at a time in the cente
 
 **In the study:** The first of two short exemplar tasks run before the video game; its EEG trained classifiers whose weights were applied to the game EEG.
 
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
+
 ### Relation to the catalog
 
 **New variant of the variant "Visual Oddball" of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual oddball (hedvar_oddball__visual_oddball) with the silent count of hedvar_oddball__active_counting_vs_button_press_response; the pictures are video-game spaceships rather than shapes or letters, and there is no response device. Combines two catalog variants, so new_variant.
 
-The model differs from that variant on 3 answers; they are marked in the table below.
+The model differs from that variant on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -58,7 +60,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Nothing in the picture calls for a different response. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Materials and methods, Exemplar tasks: "Images were centrally displayed for 500 ms with a 1000–2000 ms random inter-trial-interval marked by a fixation cross."<br>Only a fixation cross fills the interval; nothing says what or where the next picture will be. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | Whether a picture is the oddball can be read off the picture itself. The running count is kept in mind, but it is not a reference the picture is compared with. |
-| Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a> | withhold on some | inferred | Materials and methods, Exemplar tasks: "There were no other instructions and no response requirements."<br>Materials and methods, Exemplar tasks: "Participants were instructed to count the number of oddball images"<br>The count goes up on the rare pictures only and nothing is done to the standards. This follows the catalog's counting variant of the oddball task, which keeps withhold_on_some; there is no overt response on any trial. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>** | withhold on some (differs) | inferred | Materials and methods, Exemplar tasks: "There were no other instructions and no response requirements."<br>Materials and methods, Exemplar tasks: "Participants were instructed to count the number of oddball images"<br>The rare pictures are counted silently and nothing is done to the standards; there is no overt response on any trial. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>** | detect (differs) | stated | Materials and methods, Exemplar tasks: "Participants were instructed to count the number of oddball images" |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Materials and methods, Exemplar tasks: "Participants were instructed to count the number of oddball images" |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Materials and methods, Exemplar tasks: "The oddball task used images of the video game's Delton-class Starfighter as a standard and the enemy Glion Patroller as an oddball."<br>One standard and one oddball picture throughout; no change of rule is described. |
@@ -130,6 +132,8 @@ Not stated: how and when the count was reported, whether it was checked, whether
 Two doors appear and the participant picks one with the left or right trigger of a gamepad. The door then shows a win of 75 credits or a loss of 60 credits; the outcome is drawn at random, whatever door is picked.
 
 **In the study:** The second short exemplar task, run after the oddball task and before the video game; its EEG trained classifiers whose weights were applied to the game EEG.
+
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
 
 ### Relation to the catalog
 
@@ -234,6 +238,8 @@ The participant flies a spaceship through a continuous 8-bit style space environ
 
 **In the study:** The main task, played for 30 minutes after the two exemplar tasks. Game events (crashes, missile hits, collecting stars and ammo boxes) are compared with the oddball and gambling EEG by transfer of classifier weights.
 
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no video game or continuous goal-directed play task. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_continuous_performance and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog.
@@ -330,7 +336,8 @@ Continuous play did not fit the vocabulary in three places when it was first cod
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Oddball task (exemplar task): 1 answers are still `assumed`
-- Oddball task (exemplar task): 3 differences from hedvar_oddball__visual_oddball
+- Oddball task (exemplar task): 4 differences from hedvar_oddball__visual_oddball
+- Oddball task (exemplar task):   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - Oddball task (exemplar task):   rule rule_asks: 'count', catalog 'detect'
 - Oddball task (exemplar task):   facet stimulus_type: ['pictures'], catalog ['letters', 'shapes']
 - Oddball task (exemplar task):   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'keys_or_buttons']

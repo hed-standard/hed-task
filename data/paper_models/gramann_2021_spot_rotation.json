@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Gramann, K., Hohlefeld, F. U., Gehrke, L., & Klug, M. (2021). Human cortical dynamics during full-body heading changes. Scientific Reports, 11, 18186.",
     "doi": "10.1038/s41598-021-97749-8",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004460",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004460"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004460",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004460",
-        "url": "https://openneuro.org/datasets/ds004460"
+        "url": "https://openneuro.org/datasets/ds004460",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -132,6 +134,13 @@
     {
       "task_label": "Spot-rotation heading reproduction task (dataset label Rotation)",
       "experiment": "The only task of the study, done twice: once turning the body on the spot while wearing a head-mounted display (physR), and once turning the view with a joystick while standing in front of a monitor (joyR).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004460",
+          "task_label": "Rotation",
+          "note": ""
+        }
+      ],
       "summary": "In a virtual world with only a green and black floor, the participant faces a red pole and presses a button. A red sphere appears and moves around them; they turn to keep it in the middle of their view. When it stops and turns blue, they turn back to the direction they started from and press the button.",
       "game_type": {
         "value": "study_then_test",

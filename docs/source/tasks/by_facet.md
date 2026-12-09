@@ -117,6 +117,7 @@ What equipment delivers the task and collects the response?
 - <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>: no task's standard form; variants: <a href="hedtsk_motor_imagery.html#variants">Motor Imagery Task: With Neurofeedback</a>, <a href="hedtsk_motor_imagery.html#variants">Motor Imagery Task: Cursor Control</a>
 - <a href="vocabulary.html#facet-task-io-device-stationary-movement-device">stationary movement device</a>: no task's standard form
 - <a href="vocabulary.html#facet-task-io-device-body-moving-device">body moving device</a>: no task's standard form; variants: <a href="hedtsk_motor_imagery.html#variants">Motor Imagery Task: Imagined Walking with an Exoskeleton</a>
+- <a href="vocabulary.html#facet-task-io-device-light-source">light source</a>: no task's standard form
 
 ## Trial structure
 

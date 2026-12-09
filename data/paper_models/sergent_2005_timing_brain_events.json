@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events underlying access to consciousness during the attentional blink. Nature Neuroscience, 8(10), 1391-1400.",
     "doi": "10.1038/nn1549",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -78,6 +79,7 @@
     {
       "task_label": "Attentional blink with subjective visibility rating, dual task (report T1 and rate T2)",
       "experiment": "The single EEG experiment of the paper; the dual-task session, run before or after the single-task session (counterbalanced). Its short-SOA, T2-present trials are the critical attentional blink condition.",
+      "dataset_tasks": [],
       "summary": "Two letter strings flash briefly at the centre of the screen, each followed by a scrambled-letter mask: first XOOX or OXXO, then, on most trials, a French number word framed by four small squares. The participant rates on a sliding scale how visible the number word was and then says whether the first string had OO or XX in the middle.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1066,6 +1068,7 @@
     {
       "task_label": "Attentional blink with subjective visibility rating, single task (rate T2 only)",
       "experiment": "The single EEG experiment of the paper; the single-task session, run before or after the dual-task session (counterbalanced). It is the no-blink baseline.",
+      "dataset_tasks": [],
       "summary": "The same flashed and masked sequence as the dual task: XOOX or OXXO, then, on half the trials, a French number word framed by four small squares. The participant ignores the first string and only rates on a sliding scale how visible the number word was.",
       "game_type": {
         "value": "report_on_self",

@@ -10,7 +10,7 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 
 **Datasets:** NEMAR [on005776](https://nemar.org/dataexplorer/detail?dataset_id=on005776); OpenNeuro [ds005776](https://openneuro.org/datasets/ds005776)
 
-**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.5)
+**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.6)
 
 **Sources:**
 
@@ -48,6 +48,8 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 Electrodes on the left thumb deliver 5-second trains of 5 Hz electrical current, half at a level the participant earlier rated 3 of 10 (not painful) and half at a level rated 7 of 10 (painful), in random order with 25 s of rest after each. No response is described: the participant receives the stimuli while fNIRS records over the sensorimotor and frontal cortex.
 
 **In the study:** The only task the paper analyzes: the fNIRS run of electrical stimuli.
+
+**In the dataset:** [on005776](https://nemar.org/dataexplorer/detail?dataset_id=on005776) `Electrical`
 
 ### Relation to the catalog
 

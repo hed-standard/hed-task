@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., & Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.",
     "doi": "10.1371/journal.pbio.3002452",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004917",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004917"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004917",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004917",
-        "url": "https://openneuro.org/datasets/ds004917"
+        "url": "https://openneuro.org/datasets/ds004917",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -116,6 +118,13 @@
     {
       "task_label": "Probabilistic decision-making task under risk and ambiguity (dataset label pdm)",
       "experiment": "The only task of the study, run in an fMRI session (40 trials) and in a TMS-EEG session (240 trials, with TMS over the right IPS, the right PPC or the vertex). A behavioral replication sample of 20 people did a changed version that is not in the dataset (see notes).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004917",
+          "task_label": "pdm",
+          "note": ""
+        }
+      ],
       "summary": "Two options, left and right, each shown as a colored bar whose length gives its chance of paying and a number above it that gives the money it pays; the likelier option always pays less. On ambiguity trials a gray mask hides part of both bars. The participant picks one, waits, and a circle appears at the option that was rewarded: green if it was the one chosen, red otherwise; a win is paid in real money.",
       "game_type": {
         "value": "choose_for_payoff",

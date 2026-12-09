@@ -380,7 +380,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 
 - Game type: Respond under a rule
 - Catalog: new variant of [Oddball Task](../tasks/hedtsk_oddball.md), variant *Active Counting vs. Button-Press Response*
-- Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: count; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: rare
+- Rules: competitor: none; cue: none; reference: none; response demand: covert response; rule asks: count; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: rare
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: symbols; task io device: computer screen; trial structure: fixed time trials, blocked trials
 
@@ -847,9 +847,8 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 - Rules: instruction: none; report after: rating
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction
-- Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: stimulator (nearest value); trial structure: fixed time trials, interleaved trials
-- Not in the vocabulary (proposed): `lamp` (facet task_io_device)
-- Game model limits: The colored light that lights the whole room is delivered by a lamp, and the vocabulary has no device for a light other than a screen, so the model lists only the stimulator for the shock (proposed value of the facet task_io_device: lamp). The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.
+- Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: light source, stimulator; trial structure: fixed time trials, interleaved trials
+- Game model limits: The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.
 
 ## Source
 

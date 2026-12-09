@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000112",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000112"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000112",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Synapse",
         "id": "syn50614194",
-        "url": "https://doi.org/10.7303/syn50614194"
+        "url": "https://doi.org/10.7303/syn50614194",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -105,6 +107,13 @@
     {
       "task_label": "Emotion elicitation by film clips with ratings",
       "experiment": "The only experiment: 28 film clips in seven blocks of four, with arithmetic problems between blocks. Two cohorts of subjects went through the same procedure.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000112",
+          "task_label": "watchingVideoClips",
+          "note": "The task the label is named for; the session also has arithmetic problems between the blocks of clips."
+        }
+      ],
       "summary": "The participant looks at a fixation cross for 5 s, then watches a film clip of about a minute, with sound, chosen to bring on one emotion. After the clip they rate how much they felt each of eight emotions, and valence, arousal, liking and familiarity, on a 0 to 7 scale, then rest for at least 30 s.",
       "game_type": {
         "value": "experience_passively",
@@ -714,6 +723,13 @@
     {
       "task_label": "Inter-block arithmetic problems",
       "experiment": "Run between each two blocks of film clips, to clear the emotional state of the previous block.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000112",
+          "task_label": "watchingVideoClips",
+          "note": "The label is named for the film clips. The arithmetic problems come between the blocks of clips in the same session; the dataset README does not say whether those stretches are kept in the files."
+        }
+      ],
       "summary": "Between blocks of film clips the participant solves 20 arithmetic problems, one after another; a problem not finished within 4 s is skipped and the next one appears.",
       "game_type": {
         "value": "solve_problem",

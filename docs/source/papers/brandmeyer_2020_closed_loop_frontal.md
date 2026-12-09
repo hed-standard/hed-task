@@ -10,7 +10,7 @@ Brandmeyer, T., &amp; Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofee
 
 **Datasets:** NEMAR [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350); OpenNeuro [ds004350](https://openneuro.org/datasets/ds004350)
 
-**Model file:** `data/paper_models/brandmeyer_2020_closed_loop_frontal.json` (template version 0.5)
+**Model file:** `data/paper_models/brandmeyer_2020_closed_loop_frontal.json` (template version 0.6)
 
 **Sources:**
 
@@ -172,6 +172,8 @@ Letters (A, B, C or D) appear one at a time in the middle of the screen. The par
 
 **In the study:** Executive functioning battery, run on day 1 before training and on day 8 after it.
 
+**In the dataset:** [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350) `NB1`, [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350) `NB2`, [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350) `NB3`
+
 ### Relation to the catalog
 
 **Standard form of [N-Back Task](../tasks/hedtsk_n_back.md).** A letter n-back with loads 1 to 3, a press on targets only, and a pool of four letters. The only computed difference is blocked_trials, which the catalog record does not list although running each load as its own block is the usual form; it is not treated as a new variant.
@@ -270,6 +272,8 @@ Digits from 0 to 9 appear one at a time, every 2 s. The participant presses the 
 
 **In the study:** Executive functioning battery, run on day 1 before training and on day 8 after it.
 
+**In the dataset:** [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350) `SART`
+
 ### Relation to the catalog
 
 **Standard form of [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md).** The standard SART with 3 as the no-go digit. Digits run from 0 to 9 rather than 1 to 9, and the pace is slower (2 s between digits) than the usual 1150 ms; both are settings, not a different form.
@@ -364,6 +368,8 @@ Not stated: the proportion of 3s, practice, instructions on speed or accuracy, t
 A large H or T made of small Hs or Ts appears on the screen. In some blocks the participant presses the H or T key for the large letter, in others for the small letters; the figure stays until the key is pressed.
 
 **In the study:** Executive functioning battery, run on day 1 before training and on day 8 after it.
+
+**In the dataset:** [on004350](https://nemar.org/dataexplorer/detail?dataset_id=on004350) `LG`
 
 ### Relation to the catalog
 

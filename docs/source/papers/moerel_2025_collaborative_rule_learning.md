@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., &amp; Varlet, M. (2025). Co
 
 **Datasets:** NEMAR [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802); OpenNeuro [ds006802](https://openneuro.org/datasets/ds006802)
 
-**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.5)
+**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., &amp; Varlet, M. (2025). Co
 The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.
 
 **In the study:** First part of the main categorization task; done once, by the two members of a pair together. The EEG of this part was not analyzed.
+
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
 
 ### Relation to the catalog
 
@@ -124,6 +126,8 @@ The paper does not say how long the sorting took, what the partners were told be
 An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.
 
 **In the study:** Second and main part of the categorization task; both partners do it at the same time, sitting back to back. Its EEG is the main data of the paper.
+
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
 
 ### Relation to the catalog
 
@@ -239,6 +243,8 @@ The 16 images flash one after another at two per second. Each partner silently c
 
 **In the study:** Transfer task run as a pre-test before the categorization task and again as a post-test after it, with the same stimuli; each partner does it at the same time in the same setup.
 
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
+
 ### Relation to the catalog
 
 **New variant of [N-Back Task](../tasks/hedtsk_n_back.md).** A 1-back with abstract images in a rapid stream, where targets are counted silently and reported at the end of each stream instead of being answered one by one.
@@ -258,7 +264,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Methods 4.3.2, Transfer task (pre- and post-test): "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."<br>Nothing described favours a wrong answer. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Methods 4.3.2, Transfer task (pre- and post-test): "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."<br>No cue comes before the images. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a> | held in mind | stated | Methods 4.3.2, Transfer task (pre- and post-test): "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."<br>Each image is compared with the one just before it. |
-| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) (nearest value)** | withhold on some (differs) | inferred | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."<br>Methods 4.3.2, Transfer task (pre- and post-test): "To avoid a manual response"<br>There is no response to single images; the one response, the count, is given at the end of every stream. Nothing is withheld on purpose. always_respond (a response on every trial) fits only if a whole stream counts as one trial, so it is the nearest value; see not_in_vocabulary. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>** | withhold on some (differs) | inferred | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."<br>Methods 4.3.2, Transfer task (pre- and post-test): "To avoid a manual response"<br>There is no response to single images; the repeats are counted and the count is given once at the end of every stream. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>** | compare (differs) | stated | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."<br>The answer reported is the number of 1-back repeats in the stream. |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets." |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Methods 4.3.2, Transfer task (pre- and post-test): "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."<br>The same 1-back rule applies throughout. |
@@ -333,12 +339,11 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| rule response_demand | `report_at_end` | No response is made to single items; the player gives one report (such as a count) after a whole stream or block of items. | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."<br>Methods 4.3.2, Transfer task (pre- and post-test): "To avoid a manual response" |
 | facet social_aspect | `partner_present` | Another participant is in the room and does the same task at the same time, but the two do not interact during it. | Results 2.5, No evidence for transfer of late information alignment beyond the task: "Participants performed the pre- and post-test in the same experimental setup as the main task."<br>Methods 4.3, Stimuli and experiment procedure: "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input." |
 
 ### Game model limits
 
-No response is made to single images; the count is reported once at the end of each stream, and the model can only say this as a response on every trial, the nearest value (proposed value of the rule response_demand: report_at_end). The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).
+The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).
 
 ### Notes
 
@@ -352,9 +357,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Categorization task, Part 1: agree on four groups together: 1 answers have no value that fits
 - Categorization task, Part 2: categorize by the agreed groups: 1 answers have no value that fits
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 1 answers are still `assumed`
-- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 2 answers use the nearest value
+- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 1 answers use the nearest value
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 7 differences from the standard form of hedtsk_n_back
-- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule response_demand: 'always_respond', catalog 'withhold_on_some'
+- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule rule_asks: 'count', catalog 'compare'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule stream: 'rapid_stream', catalog 'discrete_trials'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   facet stimulus_type: ['abstract_patterns'], catalog ['letters']

@@ -107,6 +107,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Carretié et al. (2004)](../papers/carretie_2004_automatic_attention_emotional.md), Visual passive oddball with emotional deviant pictures and a frame-color counting task: new variant; 8 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Passive auditory oddball: new variant; 4 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: new variant; 4 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: standard form; 4 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 4 differences (draft model)

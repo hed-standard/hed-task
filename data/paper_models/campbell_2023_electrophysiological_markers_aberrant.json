@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -9,22 +9,26 @@
       {
         "repository": "NEMAR",
         "id": "on004595",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004595"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004595",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004595",
-        "url": "https://openneuro.org/datasets/ds004595"
+        "url": "https://openneuro.org/datasets/ds004595",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "on005907",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005907"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005907",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds005907",
-        "url": "https://openneuro.org/datasets/ds005907"
+        "url": "https://openneuro.org/datasets/ds005907",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -106,6 +110,18 @@
     {
       "task_label": "Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit)",
       "experiment": "The main task of the study, recorded with EEG in hazardous drinkers and controls.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004595",
+          "task_label": "ThreeArmedBandit",
+          "note": ""
+        },
+        {
+          "dataset_id": "on005907",
+          "task_label": "ThreeArmedBandit",
+          "note": ""
+        }
+      ],
       "summary": "On each trial three pictures of drinks appear and the participant presses the button for one of them; a +1 or a no-win symbol follows. Each picture pays a point with a hidden probability (0.2, 0.5 or 0.8). Every 5 to 9 trials one of the three pictures is replaced by a new alcohol or non-alcohol beverage picture with its own probability, so the participant must choose between trying the new picture and staying with a familiar one.",
       "game_type": {
         "value": "choose_for_payoff",
@@ -929,6 +945,7 @@
     {
       "task_label": "Image rating task",
       "experiment": "A separate task given to the same participants to check that the alcohol pictures were more pleasant to hazardous drinkers; adapted from Brown et al. (2022), with alcohol pictures in place of cow pictures.",
+      "dataset_tasks": [],
       "summary": "Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects and unpleasant things (such as garbage) are shown one at a time, and the participant rates how pleasant each one is from 1 (very unpleasant) to 9 (very pleasant).",
       "game_type": {
         "value": "experience_passively",

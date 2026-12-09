@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive components of the behavioral inhibition and activation systems: Implications for theories of self-regulation. Psychophysiology, 45(1), 11-19.",
     "doi": "10.1111/j.1469-8986.2007.00609.x",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -93,6 +94,7 @@
     {
       "task_label": "Baseline EEG assessment (resting EEG, eyes open and closed)",
       "experiment": "The single study of the paper; the baseline recording made before the Go/No-Go task.",
+      "dataset_tasks": [],
       "summary": "The participant sits in a comfortable chair in a dim, soundproofed room for eight 1-min recordings, four with the eyes open and four with the eyes closed, told over an intercom by the experimenter in the next room when to open or close the eyes.",
       "game_type": {
         "value": "hold_state",
@@ -486,6 +488,7 @@
     {
       "task_label": "Go/No-Go task",
       "experiment": "The single study of the paper; the computer task recorded after the baseline EEG.",
+      "dataset_tasks": [],
       "summary": "A fixation point appears, then the letter M or W flashes for 100 ms. The participant presses a key on a keyboard in the lap as fast as possible for one letter (80% of trials) and does nothing for the other (20%), within 500 ms; late responses bring a 'Too slow!' message and errors bring feedback.",
       "game_type": {
         "value": "respond_to_rule",

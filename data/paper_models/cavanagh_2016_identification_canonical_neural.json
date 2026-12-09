@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003517",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003517"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003517",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003517",
-        "url": "https://openneuro.org/datasets/ds003517"
+        "url": "https://openneuro.org/datasets/ds003517",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -111,6 +113,13 @@
     {
       "task_label": "Oddball task (exemplar task)",
       "experiment": "The first of two short exemplar tasks run before the video game; its EEG trained classifiers whose weights were applied to the game EEG.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003517",
+          "task_label": "ContinuousVideoGamePlay",
+          "note": "The label is named for the video game. The dataset README says the participants first completed the oddball and doors tasks and that each task sends triggers to the EEG file, so the recording holds this task too."
+        }
+      ],
       "summary": "Pictures of two spaceships from the video game appear one at a time in the center of the screen: the player's own ship often, an enemy ship rarely. The participant silently counts the enemy ships and makes no response.",
       "game_type": {
         "value": "respond_to_rule",
@@ -159,7 +168,7 @@
           "reasoning": "Whether a picture is the oddball can be read off the picture itself. The running count is kept in mind, but it is not a reference the picture is compared with."
         },
         "response_demand": {
-          "value": "withhold_on_some",
+          "value": "covert_response",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -174,7 +183,7 @@
               "quote": "Participants were instructed to count the number of oddball images"
             }
           ],
-          "reasoning": "The count goes up on the rare pictures only and nothing is done to the standards. This follows the catalog's counting variant of the oddball task, which keeps withhold_on_some; there is no overt response on any trial."
+          "reasoning": "The rare pictures are counted silently and nothing is done to the standards; there is no overt response on any trial."
         },
         "rule_asks": {
           "value": "count",
@@ -687,6 +696,13 @@
     {
       "task_label": "Doors gambling task (exemplar task)",
       "experiment": "The second short exemplar task, run after the oddball task and before the video game; its EEG trained classifiers whose weights were applied to the game EEG.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003517",
+          "task_label": "ContinuousVideoGamePlay",
+          "note": "The label is named for the video game. The dataset README says the participants first completed the oddball and doors tasks and that each task sends triggers to the EEG file, so the recording holds this task too."
+        }
+      ],
       "summary": "Two doors appear and the participant picks one with the left or right trigger of a gamepad. The door then shows a win of 75 credits or a loss of 60 credits; the outcome is drawn at random, whatever door is picked.",
       "game_type": {
         "value": "choose_for_payoff",
@@ -1316,6 +1332,13 @@
     {
       "task_label": "Escape from Asteroid Axon video game",
       "experiment": "The main task, played for 30 minutes after the two exemplar tasks. Game events (crashes, missile hits, collecting stars and ammo boxes) are compared with the oddball and gambling EEG by transfer of classifier weights.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003517",
+          "task_label": "ContinuousVideoGamePlay",
+          "note": "The task the label is named for; the recording also holds the oddball and doors tasks run before it."
+        }
+      ],
       "summary": "The participant flies a spaceship through a continuous 8-bit style space environment with a gamepad: steering with the left thumb stick, firing missiles with a right index-finger button, picking up stars (health) and ammo boxes (missiles), and avoiding walls and three kinds of enemy ships that cost health. When health runs out the round ends and the participant presses the fire button to start a new one; play goes on for 30 minutes with no trials.",
       "game_type": {
         "value": "keep_control",

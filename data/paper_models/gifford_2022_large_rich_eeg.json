@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Gifford, A. T., Dwivedi, K., Roig, G., & Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.",
     "doi": "10.1016/j.neuroimage.2022.119754",
@@ -9,12 +9,19 @@
       {
         "repository": "NEMAR",
         "id": "nm000232",
-        "url": "https://nemar.org/dataset/nm000232"
+        "url": "https://nemar.org/dataset/nm000232",
+        "tasks_not_modeled": [
+          {
+            "task_label": "rest",
+            "why": "A resting-state recording; the model has no task entry for it."
+          }
+        ]
       },
       {
         "repository": "OSF",
         "id": "3jk45",
-        "url": "https://osf.io/3jk45/"
+        "url": "https://osf.io/3jk45/",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -113,6 +120,18 @@
     {
       "task_label": "RSVP of object images with target detection (dataset labels train and test)",
       "experiment": "The only task of the study, run in four sessions per participant; test runs and training runs differ in which images are shown, how often they repeat, and the number of sequences per run (51 or 56); the 4 test runs come first in every session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000232",
+          "task_label": "train",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000232",
+          "task_label": "test",
+          "note": ""
+        }
+      ],
       "summary": "While keeping their eyes on a bull's eye in the middle of the screen, the participant watches streams of 20 photographs of objects on natural backgrounds, five per second. After each stream they blink and then press a key to say whether a picture of the Toy Story character Buzz Lightyear was in it.",
       "game_type": {
         "value": "experience_passively",

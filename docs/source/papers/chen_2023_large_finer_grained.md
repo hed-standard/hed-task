@@ -10,7 +10,7 @@ Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., &amp; Zhang, D. (2023). A large
 
 **Datasets:** NEMAR [nm000112](https://nemar.org/dataexplorer/detail?dataset_id=nm000112); Synapse [syn50614194](https://doi.org/10.7303/syn50614194)
 
-**Model file:** `data/paper_models/chen_2023_large_finer_grained.json` (template version 0.5)
+**Model file:** `data/paper_models/chen_2023_large_finer_grained.json` (template version 0.6)
 
 **Sources:**
 
@@ -37,6 +37,8 @@ Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., &amp; Zhang, D. (2023). A large
 The participant looks at a fixation cross for 5 s, then watches a film clip of about a minute, with sound, chosen to bring on one emotion. After the clip they rate how much they felt each of eight emotions, and valence, arousal, liking and familiarity, on a 0 to 7 scale, then rest for at least 30 s.
 
 **In the study:** The only experiment: 28 film clips in seven blocks of four, with arithmetic problems between blocks. Two cohorts of subjects went through the same procedure.
+
+**In the dataset:** [nm000112](https://nemar.org/dataexplorer/detail?dataset_id=nm000112) `watchingVideoClips`
 
 ### Relation to the catalog
 
@@ -127,6 +129,8 @@ Not stated in the paper: the wording of the instructions for watching, how the r
 Between blocks of film clips the participant solves 20 arithmetic problems, one after another; a problem not finished within 4 s is skipped and the next one appears.
 
 **In the study:** Run between each two blocks of film clips, to clear the emotional state of the previous block.
+
+**In the dataset:** [nm000112](https://nemar.org/dataexplorer/detail?dataset_id=nm000112) `watchingVideoClips`
 
 ### Relation to the catalog
 

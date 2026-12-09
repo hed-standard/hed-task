@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Pereira, M., Faivre, N., Iturrate, I., Wirthlin, M., Serafini, L., Martin, S., Desvachez, A., Blanke, O., Van De Ville, D., & Millán, J. d. R. (2020). Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging. Proceedings of the National Academy of Sciences, 117(15), 8382-8390.",
     "doi": "10.1073/pnas.1918335117",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on002158",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002158"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002158",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds002158",
-        "url": "https://openneuro.org/datasets/ds002158"
+        "url": "https://openneuro.org/datasets/ds002158",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -194,6 +196,13 @@
     {
       "task_label": "Active condition: numerosity judgment followed by a confidence rating (dataset task label main)",
       "experiment": "Main experiment, simultaneous EEG-fMRI: the active blocks of each run, alternating with observation blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002158",
+          "task_label": "main",
+          "note": ""
+        }
+      ],
       "summary": "Two boxes of dots flash for 60 ms on either side of a fixation cross and the participant presses a left or right button within 500 ms to say which box held more dots; a loud alarm sounds if the press is too slow. A mask of dots replaces the boxes, and 2 s after the flash a scale appears on which the participant stops a moving cursor, with a button, at how sure they are that their choice was right.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1159,6 +1168,13 @@
     {
       "task_label": "Observation condition: confidence rating for an observed decision (dataset task label main)",
       "experiment": "Main experiment, simultaneous EEG-fMRI: the observation blocks of each run, each replaying the preceding active block in shuffled order.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002158",
+          "task_label": "main",
+          "note": ""
+        }
+      ],
       "summary": "The same dot boxes flash for 60 ms, but the participant does not respond: the picture of a hand appears over one box, said to be the choice of a computer. A mask follows, and 2 s after the flash the participant stops a moving cursor on a scale at how sure they are that the hand's choice was right.",
       "game_type": {
         "value": "report_on_self",
@@ -1815,6 +1831,7 @@
     {
       "task_label": "Simultaneous choice and confidence condition (follow-up experiment 1)",
       "experiment": "Follow-up behavioral experiment 1 (n = 12), in a speeded session and an accuracy session, beside the active and observation conditions; trials of this condition were randomly interleaved with observation trials.",
+      "dataset_tasks": [],
       "summary": "The dot boxes flash as in the main task, but no choice is made at once: when a scale appears the participant gives, with one response on it, both which box held more dots and how sure they are. Because these trials are mixed with observation trials, on which a hand shows the choice, the participant cannot commit to a choice until the scale appears, since only then is it clear that no hand will show it.",
       "game_type": {
         "value": "respond_to_rule",

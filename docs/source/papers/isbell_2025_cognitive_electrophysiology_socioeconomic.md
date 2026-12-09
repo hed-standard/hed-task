@@ -10,7 +10,7 @@ Isbell, E., Peters, A. N., Richardson, D. M., &amp; Rodas De León, N. E. (2025)
 
 **Datasets:** NEMAR [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018); OpenNeuro [ds006018](https://openneuro.org/datasets/ds006018)
 
-**Model file:** `data/paper_models/isbell_2025_cognitive_electrophysiology_socioeconomic.json` (template version 0.5)
+**Model file:** `data/paper_models/isbell_2025_cognitive_electrophysiology_socioeconomic.json` (template version 0.6)
 
 **Sources:**
 
@@ -45,6 +45,8 @@ Isbell, E., Peters, A. N., Richardson, D. M., &amp; Rodas De León, N. E. (2025)
 The participant watches a silent cartoon (Pingu) on the monitor and is told to ignore the tones played over headphones. Most tones are louder standards; one in five is a quieter deviant. Nothing is asked about the tones.
 
 **In the study:** One of up to four EEG tasks in one session; 117 of the 127 participants had the chance to do it. See `sessions`.
+
+**In the dataset:** [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018) `auditoryoddball`
 
 ### Relation to the catalog
 
@@ -140,6 +142,8 @@ Not stated in the paper: the tone frequency (the paper says the tones were those
 Letters A to E appear one at a time in the center of the screen. In each block one letter is the target; the participant presses 'up' on a game controller for the target and 'down' for any other letter.
 
 **In the study:** One of up to four EEG tasks in one session; 100 of the 127 participants had the chance to do it. See `sessions`.
+
+**In the dataset:** [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018) `visualoddball`
 
 ### Relation to the catalog
 
@@ -238,6 +242,8 @@ Not stated in the paper: how the target letter is announced at the start of a bl
 Each display has 24 small outlined squares, 12 on each side of the screen; one square on each side is colored, blue on one side and pink on the other. The participant presses 'up' if the square of the block's target color has its gap at the top and 'down' if at the bottom.
 
 **In the study:** One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.
+
+**In the dataset:** [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018) `visualsearch`
 
 ### Relation to the catalog
 
@@ -346,6 +352,8 @@ Not stated in the paper: how the target color is shown at the start of a block, 
 A row of five arrowheads appears; the participant presses the left-hand or right-hand button for the direction of the central one, while the four flanking arrowheads point the same way or the opposite way. After each block a message asks for more speed or more accuracy if the error rate is too low or too high.
 
 **In the study:** One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.
+
+**In the dataset:** [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018) `flanker`
 
 ### Relation to the catalog
 

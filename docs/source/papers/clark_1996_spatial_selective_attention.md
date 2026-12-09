@@ -8,7 +8,7 @@ Clark, V. P., &amp; Hillyard, S. A. (1996). Spatial selective attention affects 
 
 **Paper:** DOI [10.1162/jocn.1996.8.5.387](https://doi.org/10.1162/jocn.1996.8.5.387); [full text read](https://doi.org/10.1162/jocn.1996.8.5.387)
 
-**Model file:** `data/paper_models/clark_1996_spatial_selective_attention.json` (template version 0.5)
+**Model file:** `data/paper_models/clark_1996_spatial_selective_attention.json` (template version 0.6)
 
 **Sources:**
 

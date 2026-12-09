@@ -8,7 +8,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., &amp; Tapia, M
 
 **Paper:** DOI [10.1002/hbm.20037](https://doi.org/10.1002/hbm.20037); [full text read](https://doi.org/10.1002/hbm.20037)
 
-**Model file:** `data/paper_models/carretie_2004_automatic_attention_emotional.json` (template version 0.5)
+**Model file:** `data/paper_models/carretie_2004_automatic_attention_emotional.json` (template version 0.6)
 
 **Sources:**
 

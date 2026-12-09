@@ -1,0 +1,3000 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
+    "doi": "10.1038/s41597-025-04861-9",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-04861-9",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000227",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000227",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "nm000136",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000136",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "nm000235",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000235",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "Synapse",
+        "id": "syn64005218",
+        "url": "https://doi.org/10.7303/syn64005218",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "readme_me",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000227 (Eye-BCI Motor Execution, a MOABB conversion).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "readme_mi",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000235 (Eye-BCI multimodal MI/ME, a MOABB conversion).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "readme_p300",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000136 (GuttmannFlury2025-P300, a MOABB conversion).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "participants_me",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000227 (the same rows as in nm000235).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "participants_p300",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000136.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "Each of 63 sessions (one to three per participant) holds all five tasks, about 45 min of recording in all, in a random order drawn at the start of the session. A brief questionnaire on the participant's condition opens the session (in the first session also demographic and physiological questions; photographs for facial landmarks were also taken, when is not stated); scheduled breaks between tasks, during which the participant may move freely, include reports of alertness, errors and distractions.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Multimodal Acquisition",
+          "quote": "A session commenced by randomly determining the sequence of paradigms."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Multimodal Acquisition",
+          "quote": "Participants responded to a brief questionnaire aimed at gauging their overall condition, including factors like sleepiness, coffee consumption, and hunger."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Paradigms",
+          "quote": "Sessions were on average 45 minutes long, excluding breaks and questionnaires, and included all five tasks randomly ordered."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "During the initial session, participants completed a questionnaire covering demographic, physiological, and psychophysiological state assessments"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Multimodal Acquisition",
+          "quote": "During these intermissions, participants provided feedback on their alertness level, potential errors, and any external distractions encountered."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Multimodal acquisition",
+          "quote": "Participants are afforded breaks between paradigms to relax and may move freely during these intervals."
+        }
+      ],
+      "reasoning": "The order of the five tasks is drawn at random for each session, while the questionnaire is placed first; that the questionnaire precedes the tasks is inferred from the order in which the paper describes the session.",
+      "parts": [
+        {
+          "what": "questionnaire on sleepiness, coffee, hunger and other state factors (demographics in the first session)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Opens the session."
+        },
+        {
+          "what": "motor imagery",
+          "task_label": "Motor imagery of hand grasping (MI)",
+          "catalog_task": "",
+          "note": "40 trials, at most 14 min; random place in the session."
+        },
+        {
+          "what": "motor execution",
+          "task_label": "Motor execution of hand grasping (ME)",
+          "catalog_task": "",
+          "note": "40 trials, at most 14 min; random place in the session."
+        },
+        {
+          "what": "SSVEP",
+          "task_label": "Steady-state visual evoked potentials (SSVEP)",
+          "catalog_task": "",
+          "note": "40 trials, at most 14 min; random place in the session."
+        },
+        {
+          "what": "P300 speller, four-letter words (P3004L)",
+          "task_label": "P300 speller with four-letter and five-letter words (P3004L, P3005L)",
+          "catalog_task": "",
+          "note": "40 letters; random place in the session."
+        },
+        {
+          "what": "P300 speller, five-letter words (P3005L)",
+          "task_label": "P300 speller with four-letter and five-letter words (P3004L, P3005L)",
+          "catalog_task": "",
+          "note": "50 letters; random place in the session; the two P300 parts take 24 min together."
+        },
+        {
+          "what": "breaks between tasks with reports of alertness, errors and distractions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Between tasks; not recorded."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Motor imagery of hand grasping (MI)",
+      "experiment": "One of five tasks run in random order in each of 63 recording sessions; the executed version (ME) uses the same screens and cues.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000235",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
+      "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant imagines grasping with all fingers of the hand on that side three times, at about one grasp per second, without moving.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #1: Motor Imagery",
+            "quote": "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #1: Motor Imagery",
+            "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+          }
+        ],
+        "reasoning": "On a cue the participant imagines a movement without making it, and the measure is the recording made meanwhile (ERD/ERS and classification of left against right). Nothing is produced and nothing is reported, which is Imagine performing an action."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."
+            }
+          ],
+          "reasoning": "The imagined action is a grasp with the whole hand."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment, reward or score in any task; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigms",
+            "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+          }
+        ],
+        "reasoning": "Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": "The fixation cross and the cue are shown on the monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": "The cue that says which hand to use is a red rectangle beside the fixation cross, a simple shape. The fixation cross is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "To avoid voluntary blinking, participants were briefed on the BCI paradigm objectives without mentioning blinks."
+            }
+          ],
+          "reasoning": "Participants were told the BCI aim of the task and not that their blinks were the other focus of the study. Leaving out one aim is not telling the hypothesis, which is not deception, and the BCI aim they were told is a real aim of the dataset."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            }
+          ],
+          "reasoning": "The cues are on a 23-inch monitor. No response is collected; the eye tracker built into the monitor records gaze for the study of eye movements, not as part of the task, so it is not listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": "Trial durations are fixed by the program. The side of the cue is random from trial to trial, so left and right trials are mixed within the run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "readme_me",
+              "where": "Experimental Protocol",
+              "quote": "**Feedback type**: none"
+            }
+          ],
+          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. The MOABB README of the dataset says there was no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "The recording environment is a sound-attenuated, electromagnetically shielded chamber tailored for EEG acquisitions."
+            }
+          ],
+          "reasoning": "A sound-attenuated, shielded EEG chamber is the ordinary lab setting, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "enrolled 31 healthy volunteers (11 women, 20 men; mean age 29"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 lists ages from 20 to 57, so both young adults and adults were tested; all were healthy volunteers."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "4",
+          "unit": "s (red rectangle cue; the grasps are imagined while it is shown)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "3-3.5",
+          "unit": "s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            }
+          ],
+          "reasoning": "The paper calls the 1-1.5 s relaxation period the intertrial interval; the 2-s fixation cross that opens each trial is counted with it, as the vocabulary defines the setting."
+        },
+        {
+          "setting": "movement_rate",
+          "value": "about 1",
+          "unit": "Hz (three grasps per trial, at the participant's own pace)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "hands (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 per session (20 left, 20 right)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "The 40 trials are evenly split between 20 Left Motor Imagery (MI) and 20 Right MI tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "at most 14",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Each task was limited to 14 minutes to manage the high-speed camera storage and reduce user fatigue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 45 min of tasks per session, excluding breaks and questionnaires; 1 to 3 sessions per participant",
+          "unit": "min; sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Sessions were on average 45 minutes long, excluding breaks and questionnaires, and included all five tasks randomly ordered."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 63 sessions were recorded, with 14 participants completing one, 2 attending two, and 15 completing three."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A white fixation cross at the center of the screen and a red rectangle shown on its left or its right to say which hand to imagine grasping with.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about 80 cm from the monitor with the head on a chin rest. A welcome message and then the instructions of the task are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "To minimize head movements, participants are instructed to maintain their head on a chin rest while engaging in a BCI task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "A greeting message appeared on screen, during which a 300 trigger code was sent along with a Welcome cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white fixation cross is shown at the center of the screen for 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A red rectangle appears at random on the left or the right of the cross for 4 s; the participant imagines making a grasp with all fingers of the hand on that side three times, at their own rhythm of about one per second, without moving (kinesthetic imagery).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The cross and the rectangle disappear and a relaxation period of 1-1.5 s, random in length, follows before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "This intertrial interval allows for relaxation while preventing subject adaptation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 40 trials a thank-you message ends the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed, until a thank-you message app at the end, during which a 300 trigger code was sent along with a Goodbye cue."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand: left, right (20 trials each, in random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "The 40 trials are evenly split between 20 Left Motor Imagery (MI) and 20 Right MI tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERD/ERS by frequency band over motor-cortex electrodes, left against right hand, and beta-band SNR topographies with source localization",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 9 caption",
+              "quote": "average ERDS with their corresponding confidence intervals on motor cortex-related electrodes, and (C) mean ERDS as a function of frequency band"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 8 caption",
+              "quote": "Segmented SNR topographies in the beta band (12.5-30 Hz) for both Left and Right MI"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of classifying left against right imagery from the EEG, after three blink-correction methods",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Accuracy",
+              "quote": "For the two-class Motor Imagery (MI) paradigm, the ABCD method achieves a classification accuracy of 94%, as presented in Table 4"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pupil size of each eye, left-hand against right-hand trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "specifically focusing on the pupil sizes of PupilLeft and PupilRight for target and non-target letters in the P300 speller paradigm and left versus right hand during ME and MI tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Blinks: peak potential on FP1, blink frequency, share of trials with a blink and blink width, from EEG, EOG, eyelid EMG and high-speed video",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Blink potential distribution parameters per subject."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Blinks",
+              "quote": "Blinks are also detected from EEG signals, using several criteria from amplitude to propagation"
+            }
+          ],
+          "reasoning": "The blink measures are given per subject over all tasks, not per task."
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "",
+        "note": "Cued left- or right-hand grasp imagery in fixed-time trials with no feedback, the standard form. The differences the checker finds are in the facets only: the cue here is a red rectangle beside the cross rather than an arrow (shapes, not symbols), the screen is named, and left and right trials are mixed in the run."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 31,
+        "description": "31 healthy volunteers (11 women, 20 men; mean age 29 +/- 7, range 20 to 57 in Table 1), left- and right-handed; 14 did one session, 2 did two and 15 did three, 63 sessions in all. Handedness and familiarity with BCI did not affect eligibility."
+      },
+      "recording": [
+        "EEG (62 electrodes of a 65-channel Quik-cap, SynAmps2, 1000 Hz)",
+        "Vertical EOG (bipolar, above and below the left eye)",
+        "EMG of two eyelid muscles of the right eye",
+        "Eye tracking (Tobii TX300, 300 Hz: gaze, pupil size)",
+        "High-speed video of the left eye (Phantom Miro M310, 150 fps)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. Whether muscle activity was checked during imagery is not said; no EMG of the hands was recorded. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000235 README.md line 3 calls the dataset MI/ME, but line 84 says its 2520 trials are 'MI only'. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue during which the imagery is done."
+    },
+    {
+      "task_label": "Motor execution of hand grasping (ME)",
+      "experiment": "One of five tasks run in random order in each of 63 recording sessions; the same screens, cues and timing as the motor imagery task, with the grasps really made.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000227",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
+      "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant grasps with all fingers of the hand on that side three times, at about one grasp per second.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #2: Motor Execution",
+            "quote": "The sole distinction lies in participants physically executing the hand grasping movements during ME tasks."
+          },
+          {
+            "source": "paper",
+            "where": "Technical Validation, SNR plots and data quality validation",
+            "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
+          }
+        ],
+        "reasoning": "The participant really makes the cued hand movement, and the measure is the brain activity that goes with it (ERD/ERS, pupil size); the movement does not express a choice. That is Make a movement. It is not Imagine performing an action because the grasps are executed."
+      },
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The sole distinction lies in participants physically executing the hand grasping movements during ME tasks."
+            }
+          ],
+          "reasoning": "A whole-hand grasp made three times in a row is the same simple movement repeated."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            }
+          ],
+          "reasoning": "The cue starts each run of three grasps; the participant makes them at about one a second with no beat to follow."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "Trigger codes and cues remain consistent across both tasks."
+            }
+          ],
+          "reasoning": "The side on which the rectangle appears says which hand to use on each trial."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment, reward or score in any task; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigms",
+            "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+          }
+        ],
+        "reasoning": "Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": "The fixation cross and the cue are shown on the monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "Trigger codes and cues remain consistent across both tasks."
+            }
+          ],
+          "reasoning": "The cue that says which hand to use is a red rectangle beside the fixation cross, a simple shape. The fixation cross is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "To avoid voluntary blinking, participants were briefed on the BCI paradigm objectives without mentioning blinks."
+            }
+          ],
+          "reasoning": "Participants were told the BCI aim of the task and not that their blinks were the other focus of the study. Leaving out one aim is not telling the hypothesis, which is not deception, and the BCI aim they were told is a real aim of the dataset."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            }
+          ],
+          "reasoning": "The cues are on a 23-inch monitor. No response is collected; the eye tracker built into the monitor records gaze for the study of eye movements, not as part of the task, so it is not listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            }
+          ],
+          "reasoning": "Trial durations are fixed by the program. The side of the cue is random from trial to trial, so left and right trials are mixed within the run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "readme_me",
+              "where": "Experimental Protocol",
+              "quote": "**Feedback type**: none"
+            }
+          ],
+          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. The MOABB README of the dataset says there was no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "The recording environment is a sound-attenuated, electromagnetically shielded chamber tailored for EEG acquisitions."
+            }
+          ],
+          "reasoning": "A sound-attenuated, shielded EEG chamber is the ordinary lab setting, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "enrolled 31 healthy volunteers (11 women, 20 men; mean age 29"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 lists ages from 20 to 57, so both young adults and adults were tested; all were healthy volunteers."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "4",
+          "unit": "s (red rectangle cue; the grasps are made while it is shown)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "3-3.5",
+          "unit": "s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
+            }
+          ],
+          "reasoning": "The paper calls the 1-1.5 s relaxation period the intertrial interval; the 2-s fixation cross that opens each trial is counted with it, as the vocabulary defines the setting."
+        },
+        {
+          "setting": "movement_rate",
+          "value": "about 1",
+          "unit": "Hz (three grasps per trial, at the participant's own pace)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "hands (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 per session (20 left, 20 right)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "The 40 trials are evenly split between 20 Left Motor Imagery (MI) and 20 Right MI tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "at most 14",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Each task was limited to 14 minutes to manage the high-speed camera storage and reduce user fatigue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 45 min of tasks per session, excluding breaks and questionnaires; 1 to 3 sessions per participant",
+          "unit": "min; sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Sessions were on average 45 minutes long, excluding breaks and questionnaires, and included all five tasks randomly ordered."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 63 sessions were recorded, with 14 participants completing one, 2 attending two, and 15 completing three."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A white fixation cross at the center of the screen and a red rectangle shown on its left or its right to say which hand to grasp with.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about 80 cm from the monitor with the head on a chin rest. A welcome message and then the instructions of the task are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "To minimize head movements, participants are instructed to maintain their head on a chin rest while engaging in a BCI task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "A greeting message appeared on screen, during which a 300 trigger code was sent along with a Welcome cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white fixation cross is shown at the center of the screen for 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A red rectangle appears at random on the left or the right of the cross for 4 s; the participant makes a grasp with all fingers of the hand on that side three times, at their own rhythm of about one per second.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "The sole distinction lies in participants physically executing the hand grasping movements during ME tasks."
+            }
+          ],
+          "reasoning": "The paper describes the ME trial only as the MI trial with the grasps really made."
+        },
+        {
+          "text": "The cross and the rectangle disappear and a relaxation period of 1-1.5 s, random in length, follows before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "This intertrial interval allows for relaxation while preventing subject adaptation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 40 trials a thank-you message ends the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed, until a thank-you message app at the end, during which a 300 trigger code was sent along with a Goodbye cue."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand: left, right (20 trials each, in random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "The 40 trials are evenly split between 20 Left Motor Imagery (MI) and 20 Right MI tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #2: Motor Execution",
+              "quote": "Trigger codes and cues remain consistent across both tasks."
+            }
+          ],
+          "reasoning": "The counts are given for MI; the paper says the ME paradigm mirrors it."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERD/ERS by frequency band over motor-cortex electrodes, left against right hand",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 9 caption",
+              "quote": "Time-frequency decomposition of Left and Right Event-Related Desynchronization/Synchronization (ERDS) for hand grasping Motor Execution (ME), (B) average ERDS with their corresponding confidence intervals on motor cortex-related electrodes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of classifying left against right grasps from the EEG",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Accuracy",
+              "quote": "Comparable accuracies were observed across additional paradigms, though these are beyond the scope of the current paper."
+            }
+          ],
+          "reasoning": "The paper says only that accuracies comparable to those of MI were found for the other paradigms, without giving them; that left and right grasps were the classes is taken from the MI analysis."
+        },
+        {
+          "text": "Pupil size of each eye, left-hand against right-hand trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "specifically focusing on the pupil sizes of PupilLeft and PupilRight for target and non-target letters in the P300 speller paradigm and left versus right hand during ME and MI tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Blinks: peak potential on FP1, blink frequency, share of trials with a blink and blink width, from EEG, EOG, eyelid EMG and high-speed video",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Blink potential distribution parameters per subject."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Blinks",
+              "quote": "Blinks are also detected from EEG signals, using several criteria from amplitude to propagation"
+            }
+          ],
+          "reasoning": "The blink measures are given per subject over all tasks, not per task."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedvar_id": "",
+        "note": "The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery standard form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_execution",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_timing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_planning",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Each trial calls for planning a grasp with the hand the cue names."
+        }
+      ],
+      "participants": {
+        "n": 31,
+        "description": "31 healthy volunteers (11 women, 20 men; mean age 29 +/- 7, range 20 to 57 in Table 1), left- and right-handed; 14 did one session, 2 did two and 15 did three, 63 sessions in all. Handedness and familiarity with BCI did not affect eligibility."
+      },
+      "recording": [
+        "EEG (62 electrodes of a 65-channel Quik-cap, SynAmps2, 1000 Hz)",
+        "Vertical EOG (bipolar, above and below the left eye)",
+        "EMG of two eyelid muscles of the right eye",
+        "Eye tracking (Tobii TX300, 300 Hz: gaze, pupil size)",
+        "High-speed video of the left eye (Phantom Miro M310, 150 fps)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that a simple movement is repeated, that a cue starts it and that a cue picks it. They do not say what the cue picks (the left or the right hand) or that the movement is a grasp made three times at about one a second; those are in the procedure and the settings.",
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper describes ME only as the MI paradigm with the grasps made; it does not say whether the grasp force or the movement was recorded or checked (no hand EMG or motion capture), and the first trial of one session (S04, session 1) is missing. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. The ME dataset nm000227 labels itself as imagery: README.md lines 10 and 42 'Paradigm: imagery', line 76 'Detected paradigm: motor_imagery', line 84 'MI only, default', and its HED annotations (lines 59-71) tag left_hand and right_hand with Imagine and Move, where the paper says the grasps are physically executed. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue."
+    },
+    {
+      "task_label": "Steady-state visual evoked potentials (SSVEP)",
+      "experiment": "One of five tasks run in random order in each of 63 recording sessions.",
+      "dataset_tasks": [],
+      "summary": "Four black-and-white checkerboards, one in each quadrant of the screen, flicker at 10, 11, 12 and 13 Hz. A red arrow shows which one to look at, and after a short black screen the participant fixates that checkerboard for 4.5 s.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #3: SSVEP",
+            "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #3: SSVEP",
+            "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+          }
+        ],
+        "reasoning": "On each trial an arrow says where to look and the participant applies the instructed rule (fixate the checkerboard the arrow points to); the response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also Respond under a rule. The arrow calls for a response, so Hold a state does not fit. The same reading was used for the SSVEP task of Lee et al. (2019). Experience passively with attention to one of several sources is also defensible: four checkerboards flicker at once, the participant is told to look at one, and this paper reports no decoding accuracy for the task."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            }
+          ],
+          "reasoning": "The other three checkerboards flicker at other rates but call for no different response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": "The red arrow is the stimulus the rule is applied to: it says where to look, and looking there is the response. Nothing comes before it as a cue. The SSVEP task of Lee et al. (2019) is coded the same way."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            }
+          ],
+          "reasoning": "The checkerboard to fixate is in view; nothing is compared with an item held in memory. Where the arrow pointed must be kept over the 0.5-s black screen, which is not a comparison."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            }
+          ],
+          "reasoning": "Every trial has a checkerboard to fixate. The gaze shift is an overt response, read through the EEG."
+        },
+        "rule_asks": {
+          "value": "localize",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": "The participant shows where the cued checkerboard is by looking at it, which the catalog codes as localize for gaze to a place."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": "Task instructions are shown before the run."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The 40 trials are randomly arranged, with an equal distribution across each target frequency."
+            }
+          ],
+          "reasoning": "The rule is the same on every trial; only the cued checkerboard changes."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            }
+          ],
+          "reasoning": "Each trial has its own cue, fixation period and rest."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The 40 trials are randomly arranged, with an equal distribution across each target frequency."
+            }
+          ],
+          "reasoning": "Every trial has a target; the four frequencies are equally often the target."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment, reward or score in any task; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigms",
+            "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+          }
+        ],
+        "reasoning": "Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": "The checkerboards flicker at set rates to drive a steady-state response; the cue is a red arrow."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "To avoid voluntary blinking, participants were briefed on the BCI paradigm objectives without mentioning blinks."
+            }
+          ],
+          "reasoning": "Participants were told the BCI aim of the task and not that their blinks were the other focus of the study. Leaving out one aim is not telling the hypothesis, which is not deception, and the BCI aim they were told is a real aim of the dataset."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "The monitor employed is a component of the Tobii TX300 Eye-Tracker (Tobii Technology AB, Stockholm, Sweden)"
+            }
+          ],
+          "reasoning": "The stimuli are on the monitor of the Tobii TX300. The eye tracker records gaze for the study of eye movements; the task does not use it to collect the response, which is read from the EEG, so it is not listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The 40 trials are randomly arranged, with an equal distribution across each target frequency."
+            }
+          ],
+          "reasoning": "Trial durations are fixed; the four targets are mixed at random within the run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            }
+          ],
+          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. No dataset of this paradigm was read."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "The recording environment is a sound-attenuated, electromagnetically shielded chamber tailored for EEG acquisitions."
+            }
+          ],
+          "reasoning": "A sound-attenuated, shielded EEG chamber is the ordinary lab setting, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "enrolled 31 healthy volunteers (11 women, 20 men; mean age 29"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 lists ages from 20 to 57, so both young adults and adults were tested; all were healthy volunteers."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "2",
+          "unit": "s (red arrow cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "0.5",
+          "unit": "s (black screen between the arrow and the fixation period)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "4.5",
+          "unit": "s (fixation of the target checkerboard)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1-1.5",
+          "unit": "s (random rest with a black screen)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "10, 13, 12 and 11 (one per quadrant)",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "checkerboards",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 per session (10 per target frequency)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The 40 trials are randomly arranged, with an equal distribution across each target frequency."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "at most 14",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Each task was limited to 14 minutes to manage the high-speed camera storage and reduce user fatigue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 45 min of tasks per session, excluding breaks and questionnaires; 1 to 3 sessions per participant",
+          "unit": "min; sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Sessions were on average 45 minutes long, excluding breaks and questionnaires, and included all five tasks randomly ordered."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 63 sessions were recorded, with 14 participants completing one, 2 attending two, and 15 completing three."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Four black-and-white checkerboards, one in each quadrant of the monitor, flickering at 10, 13, 12 and 11 Hz, and a red arrow that points to the one to fixate.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about 80 cm from the monitor with the head on a chin rest. A welcome message and then the instructions of the task are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "To minimize head movements, participants are instructed to maintain their head on a chin rest while engaging in a BCI task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "A greeting message appeared on screen, during which a 300 trigger code was sent along with a Welcome cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A red arrow is shown for 2 s; it points to the checkerboard to look at.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The screen is black for 0.5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant fixates the cued flickering checkerboard for 4.5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            }
+          ],
+          "reasoning": "The paper does not say in so many words that all four checkerboards flicker during the fixation period, or whether they are shown during the arrow; each is said to flicker at its fixed rate."
+        },
+        {
+          "text": "A black screen of 1-1.5 s, random in length, follows before the next trial; after 40 trials a thank-you message ends the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target checkerboard: 10, 11, 12 or 13 Hz, each in its own quadrant (10 trials each, in random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #3: SSVEP",
+              "quote": "The 40 trials are randomly arranged, with an equal distribution across each target frequency."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "SSVEP response in the temporal, spectral and spatial domains, at each stimulation frequency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "Figure 10 further showcases the Steady-State Visual Evoked Potentials (SSVEP) across temporal, spectral, and spatial domains"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of classifying the target from the EEG",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Accuracy",
+              "quote": "Comparable accuracies were observed across additional paradigms, though these are beyond the scope of the current paper."
+            }
+          ],
+          "reasoning": "The paper says only that accuracies comparable to those of MI were found for the other paradigms, without giving them."
+        },
+        {
+          "text": "Blinks: peak potential on FP1, blink frequency, share of trials with a blink and blink width, from EEG, EOG, eyelid EMG and high-speed video",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Blink potential distribution parameters per subject."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Blinks",
+              "quote": "Blinks are also detected from EEG signals, using several criteria from amplitude to propagation"
+            }
+          ],
+          "reasoning": "The blink measures are given per subject over all tasks, not per task."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no steady-state visual evoked potential task in which the participant looks at one of several flickering targets."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The measure is the visual cortex response driven by the flicker."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Attention is directed to the cued quadrant."
+        },
+        {
+          "process_id": "hed_saccade",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The arrow calls for a shift of gaze to the target."
+        }
+      ],
+      "participants": {
+        "n": 31,
+        "description": "31 healthy volunteers (11 women, 20 men; mean age 29 +/- 7, range 20 to 57 in Table 1), left- and right-handed; 14 did one session, 2 did two and 15 did three, 63 sessions in all. Handedness and familiarity with BCI did not affect eligibility."
+      },
+      "recording": [
+        "EEG (62 electrodes of a 65-channel Quik-cap, SynAmps2, 1000 Hz)",
+        "Vertical EOG (bipolar, above and below the left eye)",
+        "EMG of two eyelid muscles of the right eye",
+        "Eye tracking (Tobii TX300, 300 Hz: gaze, pupil size)",
+        "High-speed video of the left eye (Phantom Miro M310, 150 fps)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The response is a shift of gaze to the cued checkerboard, which the model can say only as localizing it; that the point of looking is to drive a steady-state brain response, which is then decoded, is said by the stimulus type and the measurements, not by the rules.",
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not say whether all four checkerboards flicker during the fixation period or are on screen during the arrow, the size of the checkerboards, or the checker size; the frequencies are given per quadrant without naming which quadrant is first. No NEMAR dataset of this paradigm was read, so no dataset discrepancy was checked for it."
+    },
+    {
+      "task_label": "P300 speller with four-letter and five-letter words (P3004L, P3005L)",
+      "experiment": "Two of the five tasks run in random order in each of 63 recording sessions: P3004L (10 four-letter words) and P3005L (10 five-letter words), which differ only in the words. One entry covers both.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000136",
+          "task_label": "p300",
+          "note": ""
+        }
+      ],
+      "summary": "A matrix of 36 gray letters, digits and a hyphen is on the screen. For each letter of a word, a green ellipse marks the target letter for 1 s; then groups of six symbols turn white in turn, and the participant silently counts the three times the target letter lights up.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #4: P3004L",
+            "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #4: P3004L",
+            "quote": "In the conventional visual oddball paradigm, the identification of the P3b component is used to deduce the intended stimulus."
+          }
+        ],
+        "reasoning": "Each flash of a group of symbols is a stimulus to which the participant applies the instructed rule: does it include the target letter, and if so count it. The answer depends only on the flash and the rule. The target letter is decoded from the response to each flash and scored against the true target, so Experience passively does not fit; nothing is imagined, so Imagine performing an action does not either. The same reading was used for the ERP speller of Lee et al. (2019)."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "However, the checkerboard paradigm (CBP) has demonstrated notable performance improvements over the RCP by eliminating adjacent letters in vertical or horizontal orientation"
+            }
+          ],
+          "reasoning": "Non-target flashes call for no count, not for a different response. The checkerboard grouping is used so that neighbours of the target in its row or column do not flash with it, which works against a competitor."
+        },
+        "cue": {
+          "value": "location_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "To indicate the target letter, a green ellipse briefly encircles it at the start of each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."
+            }
+          ],
+          "reasoning": "Before the flashes, a green ellipse encircles the target letter for 1 s, saying where the target flashes will appear."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Subjects are tasked with spelling words by focusing on the color change of each letter, initially gray against a dark background."
+            }
+          ],
+          "reasoning": "The participant focuses on the target letter in the matrix, so each flash is judged against something in view, not against an item held in memory."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            }
+          ],
+          "reasoning": "The participant counts the target flashes silently and does nothing on the others. No overt response is made on any flash and the count is not reported; the target is read from the EEG."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            }
+          ],
+          "reasoning": "The participant counts the highlights of the target letter."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Participants are instructed to spell 10 four-letter words: HOME, WITH, WHAT, GOOD, YOUR, FROM, MUCH, THEM, 6-17, and 2345."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "These words are presented randomly, totaling 40 letters for spelling."
+            }
+          ],
+          "reasoning": "The target letter changes from trial to trial, but the rule (count the highlights of the current target) stays the same."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
+            }
+          ],
+          "reasoning": "Three sequences of six images each, 18 highlights in all, unfold in 4 s, about one every 0.22 s, at changing groups of places across the matrix: faster than one response per item. The value covers a stream at one place or several."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            }
+          ],
+          "reasoning": "Each sequence has six images and each symbol is in one of them, so the target lights up in one image of six (about 17%), three times in the 18 images of a trial."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment, reward or score in any task; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigms",
+            "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+          }
+        ],
+        "reasoning": "Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "In our experiment, we employed the traditional white/gray flicker matrix containing the 26 letters of the Latin alphabet followed by Arabic numerals from 1 to 9 and the hyphen-minus symbol."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "numbers",
+            "symbols",
+            "words",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "In our experiment, we employed the traditional white/gray flicker matrix containing the 26 letters of the Latin alphabet followed by Arabic numerals from 1 to 9 and the hyphen-minus symbol."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Participants are instructed to spell 10 four-letter words: HOME, WITH, WHAT, GOOD, YOUR, FROM, MUCH, THEM, 6-17, and 2345."
+            }
+          ],
+          "reasoning": "The matrix holds the 26 letters, the digits 1 to 9 and a hyphen; the word being spelled is shown in the upper-left quadrant; the cue that marks the target is a green ellipse. Some of the 'words' are strings of digits and a hyphen (6-17, 2345, JUN88, 13-59)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "To avoid voluntary blinking, participants were briefed on the BCI paradigm objectives without mentioning blinks."
+            }
+          ],
+          "reasoning": "Participants were told the BCI aim of the task and not that their blinks were the other focus of the study. Leaving out one aim is not telling the hypothesis, which is not deception, and the BCI aim they were told is a real aim of the dataset."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            }
+          ],
+          "reasoning": "The matrix is on the monitor. No response is collected; the eye tracker records gaze for the study of eye movements, not as part of the task."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P300 speller task was split into two parts, one for four-letter words (P3004L) and the other for five-letter words (P3005L), totaling 24 minutes."
+            }
+          ],
+          "reasoning": "Trial durations are fixed. Four-letter and five-letter words are run in separate parts (P3004L and P3005L), each in its own random place in the session."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
+            },
+            {
+              "source": "readme_p300",
+              "where": "README.md line 47",
+              "quote": "Feedback type: none"
+            }
+          ],
+          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. The MOABB README of the dataset says there was no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "The recording environment is a sound-attenuated, electromagnetically shielded chamber tailored for EEG acquisitions."
+            }
+          ],
+          "reasoning": "A sound-attenuated, shielded EEG chamber is the ordinary lab setting, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "enrolled 31 healthy volunteers (11 women, 20 men; mean age 29"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 lists ages from 20 to 57, so both young adults and adults were tested; all were healthy volunteers."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s (word and green ellipse around the target letter)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "4",
+          "unit": "s (the three sequences of highlights for one letter)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "about 4.5",
+          "unit": "images per s (18 images in 4 s)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A trial usually consists of three consecutive sequences."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Once all 36 symbols have been divided into six groups, this algorithm is repeated 120 times."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
+            }
+          ],
+          "reasoning": "Three sequences of six images (stated for this speller) in 4 s. The paper gives no flash or gap duration."
+        },
+        {
+          "setting": "set_size",
+          "value": "36",
+          "unit": "symbols in the matrix (26 letters, 9 digits, a hyphen)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "In our experiment, we employed the traditional white/gray flicker matrix containing the 26 letters of the Latin alphabet followed by Arabic numerals from 1 to 9 and the hyphen-minus symbol."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "36",
+          "unit": "symbols to select from",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "In our experiment, we employed the traditional white/gray flicker matrix containing the 26 letters of the Latin alphabet followed by Arabic numerals from 1 to 9 and the hyphen-minus symbol."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "1 of 6",
+          "unit": "images per sequence contain the target",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
+            }
+          ],
+          "reasoning": "Each symbol is in one of the six images of a sequence."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "3",
+          "unit": "sequences per letter (the target lights up three times)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "120",
+          "unit": "checkerboard sequences, from which three are drawn at random per letter",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "sequences are randomly selected from 120 sequences generated using the CBP principle."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 letters (10 four-letter words) in P3004L; 50 letters (10 five-letter words) in P3005L; per session",
+          "unit": "letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "These words are presented randomly, totaling 40 letters for spelling."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "24 for P3004L and P3005L together",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P300 speller task was split into two parts, one for four-letter words (P3004L) and the other for five-letter words (P3005L), totaling 24 minutes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 45 min of tasks per session, excluding breaks and questionnaires; 1 to 3 sessions per participant",
+          "unit": "min; sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Sessions were on average 45 minutes long, excluding breaks and questionnaires, and included all five tasks randomly ordered."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 63 sessions were recorded, with 14 participants completing one, 2 attending two, and 15 completing three."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A matrix of the 26 Latin letters, the digits 1 to 9 and a hyphen, gray on a dark background, whose symbols turn white in checkerboard groups of six; the word being spelled in the upper-left quadrant; a green ellipse around the target letter.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about 80 cm from the monitor with the head on a chin rest. A welcome message and then the instructions of the task are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "Three devices concurrently capture data from participants seated approximately 80 cm away from a 23-inch TFT monitor (refer to Fig. 3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multimodal acquisition",
+              "quote": "To minimize head movements, participants are instructed to maintain their head on a chin rest while engaging in a BCI task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "A greeting message appeared on screen, during which a 300 trigger code was sent along with a Welcome cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The current word appears in white in the upper-left quadrant, and a green ellipse encircles the target letter in the matrix for 1 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a brief black screen, groups of six symbols turn from gray to white in turn, three complete sequences in 4 s; the ellipse is gone, and the participant focuses on the target letter and silently counts its three highlights.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Once the highlighting of letters begins, the green ellipse disappears."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next letter of the word follows; the words are in random order, 10 per part (40 letters in P3004L, 50 in P3005L), and a thank-you message ends each part.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "These words are presented randomly, totaling 40 letters for spelling."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #5: P3005L",
+              "quote": "The experimental setup for P3005L mirrors that of P3004L (refer to Fig. 2), with the sole alteration being the transition from four-letter to five-letter words."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flash: includes the target letter, does not include it",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "In addition, Event-Related Potentials (ERP) waveforms for target and non-target letters within the P300 speller paradigm are provided."
+            }
+          ],
+          "reasoning": "The paper compares responses to target and non-target letters; the share of target flashes is fixed by the design."
+        },
+        {
+          "text": "Word length: four letters (P3004L), five letters (P3005L), in separate parts",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #5: P3005L",
+              "quote": "The experimental setup for P3005L mirrors that of P3004L (refer to Fig. 2), with the sole alteration being the transition from four-letter to five-letter words."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Participants are instructed to spell 10 four-letter words: HOME, WITH, WHAT, GOOD, YOUR, FROM, MUCH, THEM, 6-17, and 2345."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #5: P3005L",
+              "quote": "The chosen words for this task include ABOUT, BLACK, ENJOY, PRIZE, EQUAL, FALSE, HEAVY, EXACT, JUN88, and 13-59."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERP waveforms (P300) for target and non-target letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "In addition, Event-Related Potentials (ERP) waveforms for target and non-target letters within the P300 speller paradigm are provided."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pupil size of each eye for target and non-target letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, SNR plots and data quality validation",
+              "quote": "specifically focusing on the pupil sizes of PupilLeft and PupilRight for target and non-target letters in the P300 speller paradigm and left versus right hand during ME and MI tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of classifying the target from the EEG",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Accuracy",
+              "quote": "Comparable accuracies were observed across additional paradigms, though these are beyond the scope of the current paper."
+            }
+          ],
+          "reasoning": "The paper says only that accuracies comparable to those of MI were found for the other paradigms, without giving them."
+        },
+        {
+          "text": "Blinks: peak potential on FP1, blink frequency, share of trials with a blink and blink width, from EEG, EOG, eyelid EMG and high-speed video",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Blink potential distribution parameters per subject."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Blinks",
+              "quote": "Blinks are also detected from EEG signals, using several criteria from amplitude to propagation"
+            }
+          ],
+          "reasoning": "The blink measures are given per subject over all tasks, not per task."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "",
+        "note": "A visual P300 speller is an oddball in which the rare target is the highlight of a letter the participant chose to attend, counted silently, in a rapid stream over a 6 by 6 matrix; the checkerboard grouping replaces rows and columns. The paper links it to the visual oddball itself. The Lee et al. (2019) ERP speller is modeled the same way."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The stimuli are visual; the catalog links this process to the visual oddball variant."
+        }
+      ],
+      "participants": {
+        "n": 31,
+        "description": "31 healthy volunteers (11 women, 20 men; mean age 29 +/- 7, range 20 to 57 in Table 1), left- and right-handed; 14 did one session, 2 did two and 15 did three, 63 sessions in all. Handedness and familiarity with BCI did not affect eligibility."
+      },
+      "recording": [
+        "EEG (62 electrodes of a 65-channel Quik-cap, SynAmps2, 1000 Hz)",
+        "Vertical EOG (bipolar, above and below the left eye)",
+        "EMG of two eyelid muscles of the right eye",
+        "Eye tracking (Tobii TX300, 300 Hz: gaze, pupil size)",
+        "High-speed video of the left eye (Phantom Miro M310, 150 fps)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.",
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm."
+    }
+  ]
+}

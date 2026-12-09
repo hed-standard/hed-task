@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang, Y., & Wang, H. (2024). An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios. Scientific Data, 11, 546.",
     "doi": "10.1038/s41597-024-03353-6",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004973",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004973"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004973",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004973",
-        "url": "https://openneuro.org/datasets/ds004973"
+        "url": "https://openneuro.org/datasets/ds004973",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -102,6 +104,68 @@
     {
       "task_label": "Watching highly automated drives as a passenger",
       "experiment": "The only task of the study, done twelve times (twelve different VTD segments, called tasks in the paper). The dataset files in the local mirror do not give the BIDS task label.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004973",
+          "task_label": "1",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "2",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "3",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "4",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "5",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "6",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "7",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "8",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "9",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "10",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "11",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        },
+        {
+          "dataset_id": "on004973",
+          "task_label": "12",
+          "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
+        }
+      ],
       "summary": "The participant sits in a driving simulator as a passenger and watches a simulated car drive itself along a three-lane road for about 13 minutes, without touching the controls. Now and then a vehicle ahead or alongside cuts in, cuts out or brakes, or a pedestrian crosses or stands at the roadside; the participant presses the keyboard on sensing danger, and also whenever an occasional sound is heard.",
       "game_type": {
         "value": "respond_to_rule",

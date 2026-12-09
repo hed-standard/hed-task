@@ -8,7 +8,7 @@ Yeung, N., &amp; Sanfey, A. G. (2004). Independent coding of reward magnitude an
 
 **Paper:** DOI [10.1523/JNEUROSCI.4537-03.2004](https://doi.org/10.1523/JNEUROSCI.4537-03.2004); [full text read](https://doi.org/10.1523/JNEUROSCI.4537-03.2004)
 
-**Model file:** `data/paper_models/yeung_2004_independent_coding_reward.json` (template version 0.5)
+**Model file:** `data/paper_models/yeung_2004_independent_coding_reward.json` (template version 0.6)
 
 **Sources:**
 

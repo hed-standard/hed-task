@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
     "doi": "10.1038/sdata.2017.40",
@@ -8,13 +8,90 @@
     "datasets": [
       {
         "repository": "NEMAR",
-        "id": "on005505",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005505"
-      },
-      {
-        "repository": "OpenNeuro",
-        "id": "ds005505",
-        "url": "https://openneuro.org/datasets/ds005505"
+        "id": "nm000153",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000153",
+        "tasks_not_modeled": [
+          {
+            "task_label": "block01",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block02",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block03",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block04",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block05",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block06",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block07",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block08",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block09",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block10",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block11",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block12",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block13",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block14",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block15",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block16",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block17",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block18",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block19",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          },
+          {
+            "task_label": "block398",
+            "why": "A recording block of this paper's battery; the dataset README says the mapping from block number to task is not enumerated in the paper and must be confirmed against the MIPDB documentation, so the block cannot be tied to a task entry."
+          }
+        ]
       }
     ]
   },
@@ -187,6 +264,7 @@
     {
       "task_label": "Resting-state (dataset label RestingState)",
       "experiment": "Paradigm #1 (Passive) of the EEG session.",
+      "dataset_tasks": [],
       "summary": "The participant sits with the head on a chin rest and looks at a cross in the middle of the screen. A recorded voice says when to open the eyes (20 s) and when to close them (40 s); this alternates five times.",
       "game_type": {
         "value": "hold_state",
@@ -584,6 +662,7 @@
     {
       "task_label": "Surround suppression (dataset label surroundSupp)",
       "experiment": "Paradigm #2 (Passive) of the EEG session.",
+      "dataset_tasks": [],
       "summary": "The participant keeps the eyes on a central spot while four small grating disks around it flicker on and off for a few seconds at a time, sometimes with a grating background around them. Nothing is asked about the disks.",
       "game_type": {
         "value": "experience_passively",
@@ -1078,6 +1157,7 @@
     {
       "task_label": "Naturalistic stimuli (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
       "experiment": "Paradigm #3 (Passive) of the EEG session; four short clips, one game.",
+      "dataset_tasks": [],
       "summary": "The participant watches four short video clips with sound, from television and film, after being told: 'Now you can watch video clips. Enjoy!'",
       "game_type": {
         "value": "experience_passively",
@@ -1479,6 +1559,7 @@
     {
       "task_label": "Contrast change detection (dataset label contrastChangeDetection)",
       "experiment": "Paradigm #4 (Active) of the EEG session.",
+      "dataset_tasks": [],
       "summary": "Two striped patterns, one tilted left and one tilted right, are laid over each other in a ring around a central dot and flicker continuously. Every few seconds one of them slowly gets stronger while the other fades; the participant clicks the left button when the left-tilted one gets stronger and the right button for the right-tilted one. A smiley or sad face follows each change, and a voice warns after three misses in a row.",
       "game_type": {
         "value": "respond_to_rule",
@@ -2178,6 +2259,7 @@
     {
       "task_label": "Sequence learning (dataset labels seqLearning6target, seqLearning8target)",
       "experiment": "Paradigm #5 (Active) of the EEG session; two versions by age, one game.",
+      "dataset_tasks": [],
       "summary": "Circles at eight places around a central dot (six places for children aged 8 or under) flash one at a time in a sequence. After each showing the participant clicks the places in the same order with the mouse. The same sequence is shown and reproduced five times, with no feedback.",
       "game_type": {
         "value": "study_then_test",
@@ -2806,6 +2888,7 @@
     {
       "task_label": "Symbol search (dataset label symbolSearch)",
       "experiment": "Paradigm #6 (Active) of the EEG session; a computerized WISC-IV subtest.",
+      "dataset_tasks": [],
       "summary": "Each row on the screen has two target symbols and five search symbols. For each row the participant decides whether either target appears among the search symbols and clicks a yes or no box with the mouse, doing as many rows as possible in two minutes.",
       "game_type": {
         "value": "respond_to_rule",

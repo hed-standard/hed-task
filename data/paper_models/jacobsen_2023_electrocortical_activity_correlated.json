@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004475",
-        "url": "https://nemar.org/dataset/on004475"
+        "url": "https://nemar.org/dataset/on004475",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004475",
-        "url": "https://doi.org/10.18112/openneuro.ds004475.v1.0.0"
+        "url": "https://doi.org/10.18112/openneuro.ds004475.v1.0.0",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -134,6 +136,13 @@
     {
       "task_label": "Split-belt treadmill walking",
       "experiment": "The only task of the study: 40 minutes of treadmill walking in which the belt speeds change between conditions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004475",
+          "task_label": "task",
+          "note": ""
+        }
+      ],
       "summary": "Healthy young adults, wearing earplugs and looking straight ahead, walk naturally on a treadmill with one belt under each foot. After 15 minutes with both belts at the same speed (slow, fast, then medium), the belts are suddenly set to different speeds, the right foot's belt twice as fast as the left, for 15 minutes; then, again without warning, they are set back to the same speed for 10 minutes.",
       "game_type": {
         "value": "keep_control",

@@ -10,7 +10,7 @@ Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel,
 
 **Datasets:** NEMAR [on004602](https://nemar.org/dataset/on004602); OpenNeuro [ds004602](https://openneuro.org/datasets/ds004602)
 
-**Model file:** `data/paper_models/clayson_2023_registered_replication_report.json` (template version 0.5)
+**Model file:** `data/paper_models/clayson_2023_registered_replication_report.json` (template version 0.6)
 
 **Sources:**
 
@@ -43,6 +43,8 @@ Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel,
 A row of five white arrowheads flashes on a black screen; the participant clicks the left or right mouse button for the direction of the middle arrowhead, whose neighbours point the same way on half the trials and the other way on the other half. After each block a message asks for more accuracy or more speed, or says the participant is doing well.
 
 **In the study:** One of three tasks done by every participant in one study, in counterbalanced order (Latin square).
+
+**In the dataset:** [on004602](https://nemar.org/dataexplorer/detail?dataset_id=on004602) `flanker`
 
 ### Relation to the catalog
 
@@ -147,6 +149,8 @@ Not stated in the paper: whether a fixation mark is shown between arrays, whethe
 The word 'red', 'green' or 'blue' flashes in red or green letters on a black screen; the participant clicks the left mouse button for red letters and the right button for green letters, whatever the word says. A third of the words match their color, a third name the other response color, and a third are 'blue', a color with no response. After each block a message asks for more accuracy or more speed, or says the participant is doing well.
 
 **In the study:** One of three tasks done by every participant in one study, in counterbalanced order (Latin square).
+
+**In the dataset:** [on004602](https://nemar.org/dataexplorer/detail?dataset_id=on004602) `stroop`
 
 ### Relation to the catalog
 
@@ -254,6 +258,8 @@ Not stated in the paper: the font and letter case, whether a fixation mark is sh
 A green triangle flashes on a black screen; the participant clicks the right mouse button when it is upright (80% of trials) and does nothing when it is tilted by 10 degrees (20%). After each block a message based on accuracy on the tilted triangles asks for more accuracy or more speed, or says the participant is doing well.
 
 **In the study:** One of three tasks done by every participant in one study, in counterbalanced order (Latin square).
+
+**In the dataset:** [on004602](https://nemar.org/dataexplorer/detail?dataset_id=on004602) `gonogo`
 
 ### Relation to the catalog
 

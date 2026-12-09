@@ -41,7 +41,7 @@ class PaperModelTestCase(unittest.TestCase):
         """Write a model to a temporary file and return the checker's (problems, notes)."""
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / f"{stem}.json"
-            path.write_text(json.dumps(model), encoding="utf-8")
+            path.write_text(json.dumps(model), encoding="utf-8", newline="\n")
             return paper_models.check_file(self.vocab, path, self.schema, texts)
 
 
@@ -204,7 +204,7 @@ class TestQuotations(PaperModelTestCase):
         model["sources"].append({"id": "supplement", "kind": "supplement", "description": "", "read": "", "read_on": ""})
         model["tasks"][0]["game_type"]["evidence"] = [{"source": source, "where": "Methods", "quote": quote}]
         with tempfile.TemporaryDirectory() as folder:
-            (Path(folder) / "model.md").write_text(self.TEXT, encoding="utf-8")
+            (Path(folder) / "model.md").write_text(self.TEXT, encoding="utf-8", newline="\n")
             return paper_models.check_quotations(model, "model", Path(folder))
 
     def test_quotation_is_found_across_a_line_break_and_a_hyphen(self):
@@ -236,6 +236,22 @@ class TestModelsInTheRepository(PaperModelTestCase):
             with self.subTest(model=path.name):
                 problems, _notes = paper_models.check_file(self.vocab, path, self.schema)
                 self.assertEqual(problems, [])
+
+
+class TestLineEnds(PaperModelTestCase):
+    """A model file is written with LF line ends."""
+
+    def test_crlf_line_ends_are_a_problem(self):
+        model = _filled_entry(self.vocab)
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "model.json"
+            path.write_bytes(json.dumps(model, indent=2).replace("\n", "\r\n").encode("utf-8"))
+            problems, _ = paper_models.check_file(self.vocab, path, self.schema)
+        self.assertTrue(any("CRLF" in p for p in problems), problems)
+
+    def test_lf_line_ends_are_accepted(self):
+        problems, _ = self.check(_filled_entry(self.vocab))
+        self.assertFalse(any("CRLF" in p for p in problems), problems)
 
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@ Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., &amp; Luck, S. J. (
 
 **Datasets:** NEMAR [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132)
 
-**Model file:** `data/paper_models/kappenman_2021_erp_core.json` (template version 0.5)
+**Model file:** `data/paper_models/kappenman_2021_erp_core.json` (template version 0.6)
 
 **Sources:**
 
@@ -45,6 +45,8 @@ Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., &amp; Luck, S. J. (
 A central arrowhead points left or right between two arrowheads on each side that point the same or the opposite way. The participant presses a button with the hand on the side the central arrowhead points to.
 
 **In the study:** One of six tasks done in one session; see `sessions`.
+
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `flankers`
 
 ### Relation to the catalog
 
@@ -144,6 +146,8 @@ Letters A to E appear one at a time in the center of the screen. At the start of
 
 **In the study:** One of six tasks done in one session; see `sessions`.
 
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `P3`
+
 ### Relation to the catalog
 
 **New variant of the variant "Visual Oddball" of [Oddball Task](../tasks/hedtsk_oddball.md).** The Visual Oddball variant, but with a button for every stimulus (not responding only to targets) and a target letter that changes from block to block, so that targets and non-targets are physically the same letters. Neither is a variant in the catalog.
@@ -239,6 +243,8 @@ The participant watches a silent film of sand drawings while tones play over spe
 
 **In the study:** One of six tasks done in one session; see `sessions`.
 
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `MMN`
+
 ### Relation to the catalog
 
 **Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant, with the tones ignored during a silent video, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video'). The computed differences are the speakers (catalog: headphones) and the video coded as a combined game and in the facets, which the catalog's standard form mentions in its procedure but does not code.
@@ -329,6 +335,8 @@ Not stated in the paper or the supplement: any check that the film was watched a
 A photograph of a face or a car, or a scrambled version of one, appears in the center of the screen. The participant presses one button for an object (face or car) and another for a texture (scrambled).
 
 **In the study:** One of six tasks done in one session; see `sessions`.
+
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `N170`
 
 ### Relation to the catalog
 
@@ -425,6 +433,8 @@ Not stated in the paper or the supplement: practice and feedback. The supplement
 Each display has 24 outlined squares, 12 on each side: 22 black, one blue and one pink, on opposite sides. The participant reports whether the gap in the square of this block's target color (blue or pink) is at the top or the bottom.
 
 **In the study:** One of six tasks done in one session; see `sessions`.
+
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `N2pc`
 
 ### Relation to the catalog
 
@@ -534,6 +544,8 @@ Not stated in the paper or the supplement: how the target color was announced, p
 A red word is followed about a second later by a green word. The participant presses one button if the green word is related in meaning to the red word and another if it is not.
 
 **In the study:** One of six tasks done in one session; see `sessions`.
+
+**In the dataset:** [nm000132](https://nemar.org/dataexplorer/detail?dataset_id=nm000132) `N400`
 
 ### Relation to the catalog
 

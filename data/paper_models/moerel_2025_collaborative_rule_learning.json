@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on006802",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006802"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006802",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds006802",
-        "url": "https://openneuro.org/datasets/ds006802"
+        "url": "https://openneuro.org/datasets/ds006802",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -101,6 +103,13 @@
     {
       "task_label": "Categorization task, Part 1: agree on four groups together",
       "experiment": "First part of the main categorization task; done once, by the two members of a pair together. The EEG of this part was not analyzed.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": ""
+        }
+      ],
       "summary": "The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.",
       "game_type": {
         "value": "",
@@ -532,6 +541,13 @@
     {
       "task_label": "Categorization task, Part 2: categorize by the agreed groups",
       "experiment": "Second and main part of the categorization task; both partners do it at the same time, sitting back to back. Its EEG is the main data of the paper.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": ""
+        }
+      ],
       "summary": "An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1321,6 +1337,13 @@
     {
       "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
       "experiment": "Transfer task run as a pre-test before the categorization task and again as a post-test after it, with the same stimuli; each partner does it at the same time in the same setup.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": "The pre-test and post-test are inside this recording: the events file marks them as parts 1 and 3 (task_part_number) and as fast streams (is_fast_stream)."
+        }
+      ],
       "summary": "The 16 images flash one after another at two per second. Each partner silently counts how many times an image is shown twice in a row, and reports the count at the end of each stream. The groups agreed on in the main task do not matter here.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1381,9 +1404,9 @@
           "reasoning": "Each image is compared with the one just before it."
         },
         "response_demand": {
-          "value": "always_respond",
+          "value": "covert_response",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1396,7 +1419,7 @@
               "quote": "To avoid a manual response"
             }
           ],
-          "reasoning": "There is no response to single images; the one response, the count, is given at the end of every stream. Nothing is withheld on purpose. always_respond (a response on every trial) fits only if a whole stream counts as one trial, so it is the nearest value; see not_in_vocabulary."
+          "reasoning": "There is no response to single images; the repeats are counted and the count is given once at the end of every stream."
         },
         "rule_asks": {
           "value": "count",
@@ -1963,24 +1986,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule response_demand",
-          "proposed": "report_at_end",
-          "description": "No response is made to single items; the player gives one report (such as a count) after a whole stream or block of items.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "To avoid a manual response"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "facet social_aspect",
           "proposed": "partner_present",
           "description": "Another participant is in the room and does the same task at the same time, but the two do not interact during it.",
@@ -1999,7 +2004,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "No response is made to single images; the count is reported once at the end of each stream, and the model can only say this as a response on every trial, the nearest value (proposed value of the rule response_demand: report_at_end). The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).",
+      "game_model_limits": "The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).",
       "notes": "The Introduction calls this part passive viewing in a rapid stream, but the Methods describe a 1-back counting task; the Methods are followed here. Not stated: how the count was reported, whether there was feedback, and the accuracy of the counts."
     }
   ]

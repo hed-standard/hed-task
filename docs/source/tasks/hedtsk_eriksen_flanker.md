@@ -112,6 +112,7 @@ variant is `hedvar_<task>__<variant>`.
 - [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task under evaluation and control conditions: new variant; 10 differences (draft model)
 - [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task with startle probes: new variant; 6 differences (draft model)
 - [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task without startle probes (comparison sample, footnote 1): standard form; 4 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Flanker: standard form; 3 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Flanker: standard form; 3 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), flankers: standard form; 3 differences (draft model)
 

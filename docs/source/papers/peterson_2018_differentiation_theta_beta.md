@@ -10,7 +10,7 @@ Peterson, S. M., &amp; Ferris, D. P. (2018). Differentiation in theta and beta e
 
 **Datasets:** NEMAR [on003739](https://nemar.org/dataset/on003739); OpenNeuro [ds003739](https://openneuro.org/datasets/ds003739)
 
-**Model file:** `data/paper_models/peterson_2018_differentiation_theta_beta.json` (template version 0.5)
+**Model file:** `data/paper_models/peterson_2018_differentiation_theta_beta.json` (template version 0.6)
 
 **Sources:**
 
@@ -34,6 +34,8 @@ Peterson, S. M., &amp; Ferris, D. P. (2018). Differentiation in theta and beta e
 The participant stands heel-to-toe, or walks heel-to-toe on a treadmill at a slow speed, on a narrow beam, arms crossed, looking straight ahead, and keeps balance by moving the hips side to side. In two trials a headset shows a live camera view of the room that every few seconds is tilted 20 degrees for half a second; in the other two a cable on the harness pulls the participant to the left or right for one second.
 
 **In the study:** The only experiment: a 2 x 2 within-subject design, physical task (standing, walking) by perturbation type (visual rotation, waist pull), one 10-minute trial per cell.
+
+**In the dataset:** [on003739](https://nemar.org/dataexplorer/detail?dataset_id=on003739) `pullstand`, [on003739](https://nemar.org/dataexplorer/detail?dataset_id=on003739) `pullwalk`, [on003739](https://nemar.org/dataexplorer/detail?dataset_id=on003739) `rotatestand`, [on003739](https://nemar.org/dataexplorer/detail?dataset_id=on003739) `rotatewalk`
 
 ### Relation to the catalog
 

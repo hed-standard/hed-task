@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. 
 
 **Datasets:** NEMAR [on006761](https://nemar.org/dataexplorer/detail?dataset_id=on006761); OpenNeuro [ds006761](https://openneuro.org/datasets/ds006761)
 
-**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.5)
+**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.6)
 
 **Sources:**
 
@@ -32,6 +32,8 @@ Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. 
 Two people in separate rooms play Rock-Paper-Scissors against each other on computers. In each game the player first thinks about which move to make, then picks Rock, Paper or Scissors with one of three buttons, and then sees both players' moves and who won.
 
 **In the study:** The only task of the study; both players of a pair are recorded with EEG at the same time (hyperscanning).
+
+**In the dataset:** [on006761](https://nemar.org/dataexplorer/detail?dataset_id=on006761) `RPS`
 
 ### Relation to the catalog
 

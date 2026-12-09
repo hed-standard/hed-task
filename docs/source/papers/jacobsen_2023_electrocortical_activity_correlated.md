@@ -10,7 +10,7 @@ Jacobsen, N. A., &amp; Ferris, D. P. (2023). Electrocortical activity correlated
 
 **Datasets:** NEMAR [on004475](https://nemar.org/dataset/on004475); OpenNeuro [ds004475](https://doi.org/10.18112/openneuro.ds004475.v1.0.0)
 
-**Model file:** `data/paper_models/jacobsen_2023_electrocortical_activity_correlated.json` (template version 0.5)
+**Model file:** `data/paper_models/jacobsen_2023_electrocortical_activity_correlated.json` (template version 0.6)
 
 **Sources:**
 
@@ -41,6 +41,8 @@ Jacobsen, N. A., &amp; Ferris, D. P. (2023). Electrocortical activity correlated
 Healthy young adults, wearing earplugs and looking straight ahead, walk naturally on a treadmill with one belt under each foot. After 15 minutes with both belts at the same speed (slow, fast, then medium), the belts are suddenly set to different speeds, the right foot's belt twice as fast as the left, for 15 minutes; then, again without warning, they are set back to the same speed for 10 minutes.
 
 **In the study:** The only task of the study: 40 minutes of treadmill walking in which the belt speeds change between conditions.
+
+**In the dataset:** [on004475](https://nemar.org/dataexplorer/detail?dataset_id=on004475) `task`
 
 ### Relation to the catalog
 

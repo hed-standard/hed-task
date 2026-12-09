@@ -10,6 +10,8 @@ Files written, all under docs/source/papers/ (a generated path):
                       the evidence of every answer
 - vocabulary_gaps.md  everything the models list under `not_in_vocabulary`, grouped by
                       the part of the model it belongs to
+- nemar_datasets.md   the task labels of the NEMAR datasets that a model covers, from
+                      data/mappings/nemar_task_to_hed.tsv
 
 The models are read from data/paper_models/*.json (template.json excepted) and checked
 with src/paper_models.py; a file with problems is reported and left out, so that a
@@ -20,6 +22,7 @@ is `draft` is shown with a notice saying so. `study_lines` gives the task pages 
 
 from __future__ import annotations
 
+import csv
 import html
 import re
 from pathlib import Path
@@ -132,8 +135,9 @@ def generate(docs_dir: Path, data_dir: Path, models: list[dict], processes_by_id
     for m in models:
         write_page(papers_dir / f"{m['stem']}.md", _paper_page(m, games, processes_by_id))
     write_page(papers_dir / "vocabulary_gaps.md", _gaps_page(models))
+    write_page(papers_dir / "nemar_datasets.md", _datasets_page(data_dir, models, games))
     write_page(papers_dir / "index.md", _index_page(models, games))
-    return len(models) + 2
+    return len(models) + 3
 
 
 # ---------------------------------------------------------------------------
@@ -360,6 +364,13 @@ def _task_section(
         parts.append(f"{html.escape(entry['summary'], quote=False)}\n\n")
     if entry["experiment"]:
         parts.append(f"**In the study:** {html.escape(entry['experiment'], quote=False)}\n\n")
+    links = [link for link in entry["dataset_tasks"] if link["dataset_id"]]
+    if links:
+        shown = ", ".join(
+            f"{_nemar_link(link['dataset_id'])} " + (f"`{link['task_label']}`" if link["task_label"] else "(no task label)")
+            for link in links
+        )
+        parts.append(f"**In the dataset:** {shown}\n\n")
 
     # Relation to the catalog, with the differences the checker computes.
     parts.append("### Relation to the catalog\n\n")
@@ -567,7 +578,8 @@ def _index_page(models: list[dict], games: dict) -> str:
         f"{count_phrase(len(models), 'paper')} and {count_phrase(n_tasks, 'task')} have been modeled so far.\n"
         "What the models could not say with the present vocabulary is collected under\n"
         "[Vocabulary gaps](vocabulary_gaps.md). The papers chosen for replication by the #EEGManyLabs\n"
-        "project are taken together under [The #EEGManyLabs origin papers](eeg_many_labs.md).\n\n",
+        "project are taken together under [The #EEGManyLabs origin papers](eeg_many_labs.md).\n"
+        "[NEMAR datasets](nemar_datasets.md) lists the modeled datasets by their NEMAR number.\n\n",
     ]
     if any(m["model"]["coding"]["status"] != "reviewed" for m in models):
         parts.append(":::{warning}\nModels marked **draft** have not been reviewed against their papers.\n:::\n\n")
@@ -609,7 +621,7 @@ def _index_page(models: list[dict], games: dict) -> str:
         parts.append(table(headers, rows) + "\n\n")
     parts.append("```{toctree}\n:hidden:\n:maxdepth: 1\n\n")
     parts += [f"{m['title']} <{m['stem']}>\n" for m in models]
-    parts.append("vocabulary_gaps\neeg_many_labs\n```\n")
+    parts.append("vocabulary_gaps\nnemar_datasets\neeg_many_labs\n```\n")
     return "".join(parts)
 
 
@@ -651,4 +663,77 @@ def _gaps_page(models: list[dict]) -> str:
     for kind in ordered:
         parts.append(f"## {headings.get(kind, kind.capitalize())}\n\n")
         parts.append(table(["Part of the model", "Proposed", "What it means", "Proposed by"], by_part[kind]) + "\n\n")
+    return "".join(parts)
+
+
+_BASIS_TEXT = {
+    "own_paper": "modeled",
+    "not_modeled": "not modeled",
+    "unmatched": "not yet matched",
+    "same_battery": "same tasks as a modeled dataset",
+    "same_kind": "same kind of task as a modeled one",
+}
+
+
+def _nemar_link(dataset_id: str) -> str:
+    return f"[{dataset_id}](https://nemar.org/dataexplorer/detail?dataset_id={dataset_id})"
+
+
+def _datasets_page(data_dir: Path, models: list[dict], games: dict) -> str:
+    """Return the page that lists the task labels of the NEMAR datasets a model covers.
+
+    Parameters:
+        data_dir: The data/ directory, for mappings/nemar_task_to_hed.tsv.
+        models: The result of `load_models`; a link is made only to a model among them.
+        games: The game vocabulary, for the names of the game types.
+    """
+    path = data_dir / "mappings" / "nemar_task_to_hed.tsv"
+    rows = []
+    if path.exists():
+        with path.open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle, delimiter="\t"))
+    titles = {m["stem"]: m["title"] for m in models}
+    names = {g["game_type"]: g["name"] for g in games["game_types"]}
+    lines = []
+    datasets: set[str] = set()
+    counts: dict[str, int] = {}
+    for row in rows:
+        if row["basis"] not in _BASIS_TEXT or not row["paper_model"]:
+            continue
+        datasets.add(row["dataset_id"])
+        counts[row["basis"]] = counts.get(row["basis"], 0) + 1
+        stems = row["paper_model"].split("; ")
+        game_types = [names.get(g, g) for g in row["game_type"].split("; ")] if row["game_type"] else []
+        openneuro = row["openneuro_id"]
+        lines.append(
+            [
+                _nemar_link(row["dataset_id"]),
+                f"[{openneuro}](https://openneuro.org/datasets/{openneuro})" if openneuro else "-",
+                f"`{row['task_label']}`" if row["task_label"] else "(none)",
+                ", ".join(f"[{titles[s]}]({s}.md)" if s in titles else f"`{s}`" for s in stems),
+                cell(row["paper_task"]) or "-",
+                "; ".join(game_types) or "-",
+                _BASIS_TEXT[row["basis"]],
+                cell(row["notes"]) or "-",
+            ]
+        )
+    parts = [
+        "# NEMAR datasets\n\n",
+        "The tasks of the [NEMAR](https://nemar.org) datasets that a [task model of a paper](index.md)\n"
+        "covers, by dataset number and task label. Each row is one task label of one dataset, with\n"
+        "the task of the paper's model that it runs. A label that several tasks of the model share\n"
+        "lists them all; a label that the model has no task for is marked not modeled. A dataset\n"
+        "whose number begins with `on` is the OpenNeuro dataset of the same number.\n\n"
+        "The status says how the row is tied to the model. **Modeled**: the model was written from\n"
+        "the dataset's own paper. **Same tasks as a modeled dataset**: the dataset ran the tasks of\n"
+        "another dataset whose paper is modeled, and the row carries that task. **Same kind of task\n"
+        "as a modeled one**: a first reading of the dataset's files put the task beside a model of\n"
+        "another paper; no task of that model has been matched to it, and nobody has checked it.\n\n",
+        f"{count_phrase(len(lines), 'task label')} of {count_phrase(len(datasets), 'dataset')}: "
+        + ", ".join(f"{counts[b]} {_BASIS_TEXT[b]}" for b in _BASIS_TEXT if b in counts)
+        + ".\n\n",
+    ]
+    if lines:
+        headers = ["Dataset", "OpenNeuro", "Task label", "Paper", "Task in the model", "Game type", "Status", "Note"]
+        parts.append(table(headers, lines) + "\n")
     return "".join(parts)

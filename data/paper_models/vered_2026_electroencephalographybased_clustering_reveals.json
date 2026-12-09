@@ -1,0 +1,882 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., & Maidan, I. (2026). Electroencephalography-Based Clustering Reveals Robust Neurophysiological Subtypes in Parkinson’s Disease. Movement Disorders, 41(8), 2107-2116.",
+    "doi": "10.1002/mds.70348",
+    "pmid": "",
+    "url": "https://doi.org/10.1002/mds.70348",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007526",
+        "url": "https://nemar.org/dataset/on007526",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007526",
+        "url": "https://doi.org/10.18112/openneuro.ds007526.v1.0.0",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Online supporting information of the paper: Table S1 (mapping of electrodes to regions), the clustering analysis section and Tables S2-S11, Figures S1-S8. Analysis and results rather than the procedure of the recordings; not available to the coder.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on007526 (OpenNeuro ds007526): participants, inclusion and exclusion criteria, the two recording conditions, clinical measures and EEG system.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset on007526: 144 rows (116 PD, 28 HC) with group, MDS-UPDRS, MoCA, age, sex, disease duration, LEDD, PIGD and TD scores and Color Trails time.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "assessment protocol",
+      "description": "Each participant went through clinical and cognitive assessments (MDS-UPDRS, MoCA, Color Trails Test), two 1-minute over-ground walks along a 20-m corridor (normal, and while counting backwards by sevens), and two 4-minute EEG recordings: seated rest with eyes open and walking on a treadmill. Patients were tested in their ON medication state. The paper does not say in what order the parts came or whether they were on one day.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Data Collection",
+          "quote": "All participants underwent a comprehensive assessment protocol."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Data Collection",
+          "quote": "Motor function was evaluated using two walking over-ground tasks, 1 min of normal walking and 1 min of walking while performing serial-7 subtractions (dual-task), along a 20-m corridor."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG Acquisition and Preprocessing",
+          "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+        }
+      ],
+      "reasoning": "The paper lists the assessments and the two EEG conditions but gives no order or timing for them; the dataset README does not either.",
+      "parts": [
+        {
+          "what": "clinical rating (MDS-UPDRS) and cognitive screening (MoCA)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled. The MoCA is a clinician-administered screening test, not a questionnaire."
+        },
+        {
+          "what": "Color Trails Test, parts 1 and 2",
+          "task_label": "",
+          "catalog_task": "hedtsk_trail_making",
+          "note": "Not modeled; the Color Trails Test is the catalog variant hedvar_trail_making__color_trails. CTT1 and CTT2 are compared across the EEG clusters (Results, Clinical Profiles), but the test was not recorded with EEG and is outside the scope of this model."
+        },
+        {
+          "what": "over-ground walking, 1 min normal and 1 min while doing serial-7 subtractions (dual task), along a 20-m corridor",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled and not recorded with EEG; gait speed and the number of subtractions are used to describe the clusters. The subtraction alone is the catalog variant hedvar_mental_arithmetic__serial_subtraction."
+        },
+        {
+          "what": "seated rest with eyes open, EEG",
+          "task_label": "Seated resting state with eyes open (dataset label rest)",
+          "catalog_task": "",
+          "note": "4 min."
+        },
+        {
+          "what": "treadmill walking, EEG",
+          "task_label": "Treadmill walking (dataset label walk)",
+          "catalog_task": "",
+          "note": "4 min."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Seated resting state with eyes open (dataset label rest)",
+      "experiment": "One of the two EEG conditions, recorded from all participants (the dataset holds 144 rest recordings).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007526",
+          "task_label": "rest",
+          "note": ""
+        }
+      ],
+      "summary": "The participant sits with eyes open for about 4 minutes while EEG is recorded.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG Acquisition and Preprocessing",
+            "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Experimental Design, item 1",
+            "quote": "Sitting"
+          }
+        ],
+        "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the paper mentions no reward or payment."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single 4-minute recording with no parts."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented; the paper mentions no fixation mark."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No device delivers anything or collects a response; the EEG system is the recording, not the task's equipment."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            }
+          ],
+          "reasoning": "Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "A laboratory at a medical center; the participants are outpatients and controls, not patients under care on a ward, so clinical_setting does not apply."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "We enrolled 116 PD patients and 30 healthy controls (HC)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 1",
+              "quote": "Duration: ~4 minutes"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the participant sits with eyes open and nothing is presented.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits with eyes open for about 4 minutes while EEG is recorded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 1",
+              "quote": "Eyes open"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Group: Parkinson's disease (in the ON medication state), healthy controls",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "EEG recordings were obtained from 116 PD patients and 30 healthy controls during resting state and treadmill walking."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Patients were assessed during their ‘ON’ medication state, approximately 1 hr after their last dose of dopaminergic medication, to minimize variability and ensure comparable conditions during EEG acquisition."
+            }
+          ],
+          "reasoning": "Group is a property of the participant, not a condition of the task; the analysis clusters the patients on their EEG."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Relative EEG power in the theta, alpha, beta and gamma bands, and the aperiodic exponent of the power spectrum, in 13 scalp regions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Feature Engineering",
+              "quote": "Spectral features included relative power in canonical frequency bands (theta, alpha, beta, gamma), along with parametrizations of the aperiodic component of the power spectrum, estimated using the FOOOF algorithm."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Signal complexity: permutation entropy and Lempel-Ziv complexity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Feature Engineering",
+              "quote": "signal complexity was assessed using permutation entropy (PermEn)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Seated rest with the eyes open for 4 minutes, within the 3 to 10 minutes of the standard form; eye state is one of the catalog manipulations and only one state was recorded."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 146,
+        "description": "116 Parkinson's disease patients (Hoehn and Yahr stage 2 or less, MoCA 21 or higher, tested ON medication) and 30 healthy controls, all aged 40 to 90. The dataset has 144 participants (28 controls) and 144 rest recordings."
+      },
+      "recording": [
+        "EEG (64 channels)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not give the instruction for the rest recording, whether a fixation mark was shown, whether rest came before or after walking, or whether the two recordings were on the same day. The dataset files differ from the paper in several places: README.md line 14 gives 28 healthy controls where the paper gives 30, and participants.tsv has 28 HC rows; README.md line 18 gives Hoehn and Yahr stage 3 or less as an inclusion criterion where the paper gives 2 or less; participants.tsv line 76 (sub-075, PD) gives age 39 where the paper requires 40 to 90."
+    },
+    {
+      "task_label": "Treadmill walking (dataset label walk)",
+      "experiment": "The second of the two EEG conditions (the dataset holds 133 walking recordings against 144 rest recordings).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007526",
+          "task_label": "walk",
+          "note": ""
+        }
+      ],
+      "summary": "The participant walks on a treadmill for about 4 minutes at a comfortable speed, holding the handrails, while EEG is recorded.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG Acquisition and Preprocessing",
+            "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "Moreover, EEG can be recorded during naturalistic tasks such as walking, providing insight into the neural dynamics underlying both motor and cognitive impairments."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Experimental Design, item 2",
+            "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+          }
+        ],
+        "reasoning": "The participant walks, and the brain activity that goes with the walking is what is measured and compared with rest; nothing is presented, and no response, target or score is involved. That is Make a movement, whose boundary names the brain activity that goes with the movement as a measure. Keep control was weighed, since walking on a moving belt means keeping pace and balance, but nothing is arranged to push the walker off course, the handrails are held, and the study measures neither how well gait is kept nor a reaction to a disturbance; the gait measures of the study come from separate over-ground walks without EEG. Hold a state was weighed and rejected because the participant moves throughout."
+      },
+      "rules": {
+        "movement": {
+          "value": "locomotion",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            }
+          ],
+          "reasoning": "The participant walks for about 4 minutes."
+        },
+        "pacing": {
+          "value": "externally_paced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "4 min of walking on a treadmill"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+            }
+          ],
+          "reasoning": "The treadmill belt sets the rate of walking throughout; the dataset README gives the speed only as comfortable, and neither source says when or by whom it was set."
+        },
+        "selection": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The same walking throughout."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the paper mentions no reward or payment."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single 4-minute recording with no parts."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented. The feel of the belt and of the walker's own steps is the feel of making the movement, which the facet leaves out."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented. The belt moves at one steady speed as the surface walked on; it is not a movement imposed as a stimulus, as a split or changing belt would be."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stationary_movement_device"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+            }
+          ],
+          "reasoning": "A treadmill is a stationary movement device. The handrails are part of it."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            }
+          ],
+          "reasoning": "Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "A laboratory at a medical center, indoors on a treadmill; not a ward, not outdoors."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "We enrolled 116 PD patients and 30 healthy controls (HC)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Duration: ~4 minutes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "travel_speed",
+          "value": "comfortable speed (not given as a number)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+            }
+          ],
+          "reasoning": "Only the dataset README gives the speed, and only as comfortable; who chose it and whether it was the speed of the over-ground walk is not said."
+        }
+      ],
+      "material": "None presented: the participant walks on a motorized treadmill, holding its handrails.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant stands on a treadmill and holds its handrails.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant walks at a comfortable speed for about 4 minutes while EEG is recorded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experimental Design, item 2",
+              "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Group: Parkinson's disease (in the ON medication state), healthy controls",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "EEG recordings were obtained from 116 PD patients and 30 healthy controls during resting state and treadmill walking."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Patients were assessed during their ‘ON’ medication state, approximately 1 hr after their last dose of dopaminergic medication, to minimize variability and ensure comparable conditions during EEG acquisition."
+            }
+          ],
+          "reasoning": "Group is a property of the participant, not a condition of the task."
+        },
+        {
+          "text": "Behavioral state: walking compared with seated rest (the other modeled task)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Feature Importance",
+              "quote": "This analysis was conducted separately for the sitting and walking conditions"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "each characterized by unique neurophysiological profiles across two behavioral states, resting and walking"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Relative EEG power in the theta, alpha, beta and gamma bands, and the aperiodic exponent of the power spectrum, in 13 scalp regions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Feature Engineering",
+              "quote": "Spectral features included relative power in canonical frequency bands (theta, alpha, beta, gamma), along with parametrizations of the aperiodic component of the power spectrum, estimated using the FOOOF algorithm."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Neurophysiological Profiles",
+              "quote": "During walking, differences were observed only in relative power: both PD-0 and PD-2 exhibited higher beta power compared with HC, whereas PD-1 showed lower beta power"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Signal complexity: permutation entropy and Lempel-Ziv complexity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Feature Engineering",
+              "quote": "signal complexity was assessed using permutation entropy (PermEn)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no walking or locomotion task. Its Make a movement tasks (hedtsk_finger_tapping, hedtsk_mirror_tracing, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded."
+      },
+      "processes": [
+        {
+          "process_id": "hed_proprioception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Walking is guided by the sense of the position and movement of the legs; the authors name no process for the walking condition beyond motor-related beta activity."
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "reflecting both cognitiverelated slowing and motor-related beta-band alterations"
+            }
+          ],
+          "reasoning": "The authors attribute the beta differences during walking to motor activity; the nearest process in the list is the overt production of movement, though it is defined for a selected response."
+        }
+      ],
+      "participants": {
+        "n": 146,
+        "description": "116 Parkinson's disease patients (Hoehn and Yahr stage 2 or less, MoCA 21 or higher, able to walk independently for at least 5 minutes, tested ON medication) and 30 healthy controls, all aged 40 to 90. The dataset has 144 participants (28 controls) and 133 walking recordings."
+      },
+      "recording": [
+        "EEG (64 channels)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the participant walks at a rate set by the treadmill. They do not say whether anything supports or disturbs the walking: here the handrails are held, which is only in the procedure.",
+      "notes": "The paper says only that the walking was 4 minutes on a treadmill; the comfortable speed and the holding of the handrails are in the dataset README alone (README.md line 42). Not stated in either source: the speed in m/s and who set it, any instruction about gaze or talking, whether the walking came before or after the rest recording, and why 11 participants have no walking recording (README.md line 41 gives 133 walking recordings, line 36 gives 144 rest recordings). The dataset files differ from the paper: README.md line 14 gives 28 healthy controls where the paper gives 30 (participants.tsv has 28 HC rows); README.md line 18 gives Hoehn and Yahr stage 3 or less where the paper gives 2 or less; participants.tsv line 76 (sub-075, PD) gives age 39 where the paper requires 40 to 90; and the paper says all 146 participants completed the EEG assessments while the dataset has 133 walking recordings."
+    }
+  ]
+}

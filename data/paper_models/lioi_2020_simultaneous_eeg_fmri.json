@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
     "doi": "10.1038/s41597-020-0498-3",
@@ -9,22 +9,26 @@
       {
         "repository": "NEMAR",
         "id": "on002336",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002336"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002336",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds002336",
-        "url": "https://openneuro.org/datasets/ds002336"
+        "url": "https://openneuro.org/datasets/ds002336",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "on002338",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002338"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002338",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds002338",
-        "url": "https://openneuro.org/datasets/ds002338"
+        "url": "https://openneuro.org/datasets/ds002338",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -205,6 +209,13 @@
     {
       "task_label": "Motor localizer, XP1 (dataset label motorloc)",
       "experiment": "XP1 (10 participants), first run of the session, before the motor imagery runs. Its fMRI data set the regions of interest for the fMRI feedback.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002336",
+          "task_label": "motorloc",
+          "note": ""
+        }
+      ],
       "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or clenches the right hand once a second while a cue on the screen says to move the right hand. Eight rest and eight movement blocks.",
       "game_type": {
         "value": "produce_movement",
@@ -224,7 +235,29 @@
         ],
         "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make a movement includes."
       },
-      "rules": {},
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The right hand is clenched over and over through each movement block."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The cue on the screen starts each 20-s block; the rate of one clench a second is instructed, with no beat to follow."
+        },
+        "selection": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "It is always the right hand and the same clench."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -617,13 +650,48 @@
         "fMRI (BOLD, 3T, TR 2 s)",
         "structural MRI (T1 MPRAGE)"
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "The game type Make a movement has no rule answers, so the model does not say that the whole right hand is clenched once a second in 20-s blocks that alternate with rest, or that the cue is a sentence on the screen; that is only in the procedure and the settings. The movement itself is not recorded, only watched on a camera.",
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the same movement is repeated when cued. They do not say that movement blocks of 20 s alternate with rest, which is in the procedure and the settings. The movement itself is not recorded, only watched on a camera.",
       "notes": "Not stated: whether anything paced the clenching (no metronome is mentioned), the exact cue text of this run (inferred from the cue sentence for XP1), and practice. The paper gives no measure of the movement; it was only watched by camera. The dataset README of XP1 agrees with the paper on this run (8 blocks of 20 s rest and 20 s task)."
     },
     {
       "task_label": "Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost)",
       "experiment": "XP1 (10 participants): unimodal versus bimodal neurofeedback. Five runs after the motor localizer: motor imagery without feedback, three feedback runs (EEG only, fMRI only, EEG and fMRI) in random order, and motor imagery without feedback again.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002336",
+          "task_label": "MIpre",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002336",
+          "task_label": "eegNF",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002336",
+          "task_label": "fmriNF",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002336",
+          "task_label": "eegfmriNF",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002336",
+          "task_label": "MIpost",
+          "note": ""
+        }
+      ],
       "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or imagines moving the right hand without moving it. In the three feedback runs a white ball on the screen moves with the participant's brain activity (up-down for EEG, left-right for fMRI, or both) and the job is to bring it to a square target; the runs before and after have no ball.",
       "game_type": {
         "value": "imagine_action",
@@ -1293,6 +1361,28 @@
     {
       "task_label": "Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost)",
       "experiment": "XP2 (20 participants, 17 in the public dataset): bimodal EEG-fMRI neurofeedback shown as a one-dimensional gauge (1d group) or a two-dimensional plot (2d group). Five runs: motor imagery without feedback (used for calibration), three feedback runs, motor imagery without feedback.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002338",
+          "task_label": "MIpre",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002338",
+          "task_label": "1dNF",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002338",
+          "task_label": "2dNF",
+          "note": ""
+        },
+        {
+          "dataset_id": "on002338",
+          "task_label": "MIpost",
+          "note": ""
+        }
+      ],
       "summary": "In alternating 20 s blocks the participant rests or imagines moving one hand without moving it. In three feedback runs a ball moves with the participant's EEG and fMRI activity, on a vertical gauge (1d group), where the job is to bring it to the target at the top, or in a plane whose two axes are EEG and fMRI (2d group), where the paper names no target; a run before and a run after have no ball.",
       "game_type": {
         "value": "imagine_action",

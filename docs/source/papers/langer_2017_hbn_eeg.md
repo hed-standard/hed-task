@@ -8,9 +8,9 @@ Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S.,
 
 **Paper:** DOI [10.1038/sdata.2017.40](https://doi.org/10.1038/sdata.2017.40); PMID [28398357](https://pubmed.ncbi.nlm.nih.gov/28398357/); [full text read](https://pmc.ncbi.nlm.nih.gov/articles/PMC5387929/)
 
-**Datasets:** NEMAR [on005505](https://nemar.org/dataexplorer/detail?dataset_id=on005505); OpenNeuro [ds005505](https://openneuro.org/datasets/ds005505)
+**Datasets:** NEMAR [nm000153](https://nemar.org/dataexplorer/detail?dataset_id=nm000153)
 
-**Model file:** `data/paper_models/langer_2017_hbn_eeg.json` (template version 0.5)
+**Model file:** `data/paper_models/langer_2017_hbn_eeg.json` (template version 0.6)
 
 **Sources:**
 

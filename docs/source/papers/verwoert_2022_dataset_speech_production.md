@@ -10,7 +10,7 @@ Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, 
 
 **Datasets:** NEMAR [nm000371](https://nemar.org/dataset/nm000371); OSF [nrgx6](https://doi.org/10.17605/OSF.IO/NRGX6)
 
-**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.5)
+**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.6)
 
 **Sources:**
 
@@ -35,6 +35,8 @@ A Dutch word appears on a laptop screen for 2 seconds and the participant reads 
 
 **In the study:** The only task of the study, run once by each of the 10 patients with implanted sEEG electrodes.
 
+**In the dataset:** [nm000371](https://nemar.org/dataexplorer/detail?dataset_id=nm000371) `wordProduction`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task of reading words aloud for their articulation. The nearest catalog tasks with a spoken response are Picture Naming (hedtsk_picture_naming) and the Pronunciation/Naming variant of Affective Priming (hedvar_affective_priming__pronunciation_naming), in which the target word is read aloud; both are Respond under a rule tasks (rule_asks identify) whose measures are naming latency, errors or a priming effect on them. Here no latency or accuracy is measured: the speech itself is recorded and reconstructed from brain activity, with a window set long enough for slow speakers. The same kind of task is the vocalized speech task of he_2025_vocalmind_stereotactic_eeg.json, also coded Make a movement and new_task.
@@ -49,6 +51,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | inferred | Methods, Experimental design: "One random word from the stimulus library ... was presented on the screen for a duration of 2 seconds during which the participant read the word aloud once. This relatively large window accounts for differences in word length and pronunciation speed."<br>Technical Validation: "We validate the recorded data by demonstrating that a spectral representation of speech can be reconstructed from the neural recordings using a simple linear regression model."<br>Abstract: "Speech production is an intricate process involving a large number of muscles and cognitive processes."<br>The participant says each displayed word aloud, and the spoken word itself is what the study records and models: the audio is recorded with the brain activity and the decoder reconstructs its spectrogram. There is no choice to express, no time pressure (the 2-s window is set long so that slow speakers fit) and no naming latency or accuracy is measured or scored. The boundary of Make a movement fits: the movement, and the brain activity that goes with it, is what is measured. Respond under a rule with rule_asks identify, as in Picture Naming, would describe a task where the spoken name is a response scored against the stimulus; reading a printed word needs no retrieval of a name the stimulus does not already give, and nothing here is scored. This follows the coding of vocalized speech in he_2025_vocalmind_stereotactic_eeg.json. |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | Each word is read aloud once. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing is the signal to speak; the 2-s display is long enough for slow speakers and is in the settings. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The word shown says what to say. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned; the paper says only that participants joined voluntarily. |
 | Phases | none | inferred | No phase is described. The decoding was done offline after the recording; no decoder was used while the participant was reading, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Experimental design: "In this study, participants were asked to read aloud words that were shown to them on a laptop screen (Fig. 1)." |
@@ -109,7 +114,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Make a movement has no rule answers, so the model does not say that each of 100 Dutch words is read aloud once, within a window of 2 s set long enough for slow speakers, or that the voice recorded is the target to be reconstructed; that is only in the procedure and the settings. No latency or accuracy is scored.
+The rule answers say that a cued word is spoken when it appears. They do not say that the voice recorded is the target to be reconstructed from the brain activity. No latency or accuracy is scored.
 
 ### Notes
 

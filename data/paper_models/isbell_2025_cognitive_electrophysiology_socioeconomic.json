@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Isbell, E., Peters, A. N., Richardson, D. M., & Rodas De León, N. E. (2025). Cognitive Electrophysiology in Socioeconomic Context in Adulthood. Scientific Data, 12(1), 841.",
     "doi": "10.1038/s41597-025-05209-z",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on006018",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006018"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006018",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds006018",
-        "url": "https://openneuro.org/datasets/ds006018"
+        "url": "https://openneuro.org/datasets/ds006018",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -274,6 +276,13 @@
     {
       "task_label": "Passive auditory oddball",
       "experiment": "One of up to four EEG tasks in one session; 117 of the 127 participants had the chance to do it. See `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006018",
+          "task_label": "auditoryoddball",
+          "note": ""
+        }
+      ],
       "summary": "The participant watches a silent cartoon (Pingu) on the monitor and is told to ignore the tones played over headphones. Most tones are louder standards; one in five is a quieter deviant. Nothing is asked about the tones.",
       "game_type": {
         "value": "experience_passively",
@@ -853,6 +862,13 @@
     {
       "task_label": "Active visual oddball",
       "experiment": "One of up to four EEG tasks in one session; 100 of the 127 participants had the chance to do it. See `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006018",
+          "task_label": "visualoddball",
+          "note": ""
+        }
+      ],
       "summary": "Letters A to E appear one at a time in the center of the screen. In each block one letter is the target; the participant presses 'up' on a game controller for the target and 'down' for any other letter.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1544,6 +1560,13 @@
     {
       "task_label": "Simple visual search",
       "experiment": "One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006018",
+          "task_label": "visualsearch",
+          "note": ""
+        }
+      ],
       "summary": "Each display has 24 small outlined squares, 12 on each side of the screen; one square on each side is colored, blue on one side and pink on the other. The participant presses 'up' if the square of the block's target color has its gap at the top and 'down' if at the bottom.",
       "game_type": {
         "value": "respond_to_rule",
@@ -2303,6 +2326,13 @@
     {
       "task_label": "Flanker",
       "experiment": "One of up to four EEG tasks in one session; 73 of the 127 participants had the chance to do it. See `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006018",
+          "task_label": "flanker",
+          "note": ""
+        }
+      ],
       "summary": "A row of five arrowheads appears; the participant presses the left-hand or right-hand button for the direction of the central one, while the four flanking arrowheads point the same way or the opposite way. After each block a message asks for more speed or more accuracy if the error rate is too low or too high.",
       "game_type": {
         "value": "respond_to_rule",

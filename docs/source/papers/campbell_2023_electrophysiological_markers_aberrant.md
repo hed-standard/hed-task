@@ -10,7 +10,7 @@ Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen
 
 **Datasets:** NEMAR [on004595](https://nemar.org/dataexplorer/detail?dataset_id=on004595); OpenNeuro [ds004595](https://openneuro.org/datasets/ds004595); NEMAR [on005907](https://nemar.org/dataexplorer/detail?dataset_id=on005907); OpenNeuro [ds005907](https://openneuro.org/datasets/ds005907)
 
-**Model file:** `data/paper_models/campbell_2023_electrophysiological_markers_aberrant.json` (template version 0.5)
+**Model file:** `data/paper_models/campbell_2023_electrophysiological_markers_aberrant.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen
 On each trial three pictures of drinks appear and the participant presses the button for one of them; a +1 or a no-win symbol follows. Each picture pays a point with a hidden probability (0.2, 0.5 or 0.8). Every 5 to 9 trials one of the three pictures is replaced by a new alcohol or non-alcohol beverage picture with its own probability, so the participant must choose between trying the new picture and staying with a familiar one.
 
 **In the study:** The main task of the study, recorded with EEG in hazardous drinkers and controls.
+
+**In the dataset:** [on004595](https://nemar.org/dataexplorer/detail?dataset_id=on004595) `ThreeArmedBandit`, [on005907](https://nemar.org/dataexplorer/detail?dataset_id=on005907) `ThreeArmedBandit`
 
 ### Relation to the catalog
 

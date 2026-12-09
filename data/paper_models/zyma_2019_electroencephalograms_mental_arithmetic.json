@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
     "doi": "10.3390/data4010014",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000109",
-        "url": "https://nemar.org/dataset/nm000109"
+        "url": "https://nemar.org/dataset/nm000109",
+        "tasks_not_modeled": []
       },
       {
         "repository": "PhysioNet",
         "id": "eegmat",
-        "url": "https://physionet.org/content/eegmat/1.0.0/"
+        "url": "https://physionet.org/content/eegmat/1.0.0/",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -100,6 +102,13 @@
     {
       "task_label": "Mental serial subtraction (dataset label mentalArithmetic)",
       "experiment": "The task condition of the study, done once by each participant after a 3-min eyes-closed rest recording.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000109",
+          "task_label": "",
+          "note": ""
+        }
+      ],
       "summary": "The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they report the number they reached.",
       "game_type": {
         "value": "solve_problem",
@@ -575,6 +584,13 @@
     {
       "task_label": "Rest with eyes closed (dataset label rest)",
       "experiment": "The reference recording of the study, made before the arithmetic task.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000109",
+          "task_label": "",
+          "note": ""
+        }
+      ],
       "summary": "The participant reclines in an armchair in a dark soundproof chamber with eyes closed and tries to relax for 3 minutes.",
       "game_type": {
         "value": "hold_state",

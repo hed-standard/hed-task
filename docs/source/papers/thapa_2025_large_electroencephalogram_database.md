@@ -10,7 +10,7 @@ Thapa, B. R., Boggess, J., &amp; Bae, J. (2025). A large electroencephalogram da
 
 **Datasets:** NEMAR [nm000324](https://nemar.org/dataexplorer/detail?dataset_id=nm000324); Figshare [10.6084/m9.figshare.28632599](https://doi.org/10.6084/m9.figshare.28632599)
 
-**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.5)
+**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Four cups stand on the desk, two with water and two empty. After a 'start' audio
 
 **In the study:** The only task of the study, run on one to three days per participant.
 
+**In the dataset:** [nm000324](https://nemar.org/dataexplorer/detail?dataset_id=nm000324) `imagery`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no reach-to-grasp task and no self-initiated (freewill) movement task. Its Make a movement tasks are finger tapping (whose self-paced form is the nearest in pacing), mirror tracing (whose prism-adaptation variant reaches to targets) and motor sequence learning; none has a free choice among real objects to reach for, grasp and move.
@@ -50,6 +52,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | inferred | Background &amp; Summary: "During the experiment, subjects moved their dominant arm and hand to complete a reaching and grasping task."<br>Data Processing, Movement Onset Time: "Movement onset was marked at the first sample where the difference exceeded the threshold within the time window between the 'start' and 'end' of the trial."<br>The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset have no rule question in this game type; they are named under not_in_vocabulary. |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a> (nearest value) | stated | Methods, Experimental Paradigm: "If they chose a cup with water (Tgt1 or Tgt3), they were instructed to take a sip of water and then place the cup in the designated red square on the table."<br>The hand reaches to a cup, which is a movement to a target place; but the cup is then grasped, sometimes sipped from, and carried to a marked square, which the value does not say. The proposed value is under not_in_vocabulary. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a> (default) | stated | Methods, Experimental Paradigm: "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."<br>The participant starts whenever they like within the 12 s between the start and end sounds; the window is in the setting response_deadline. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-free-choice">free choice</a> | stated | Methods, Experimental Paradigm: "During a trial, the subject freely selects one of the four cups without any external influence."<br>The participant freely picks one of the four cups, with no cue and no payoff. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | The paper mentions no reward, payment or score. The sip of water is part of the instructed movement for the water cups, not an outcome earned by performance. |
 | Phases | none | inferred | Background &amp; Summary: "continuous EEG input enables the simulation of online BMI implementation"<br>Technical Validation, Movement Intention Classification: "LSVM was trained and evaluated for each time segment, and average accuracies over five-fold stratified cross-validation are displayed in the right panels of Figs. 9, 10 and 11."<br>Every run is the same task. The EEG decoding was done afterwards on the recorded data, by cross-validation, and the paper offers the continuous data only for simulating online use, so there is no calibration phase and no closed-loop use. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | inferred | Methods, Experimental Paradigm: "Both 'start' and 'end' cues are played through two speakers"<br>Methods, Experimental Paradigm: "Four different cups were placed on the table in front of the subject"<br>Methods, Experimental Paradigm: "A designated red square and two white rectangles were marked on the table to guide participant’s movement."<br>Methods, Experimental Paradigm: "To minimize visual disturbances, participants were seated facing a plain white cement wall."<br>The cues are auditory (stated). Visual is inferred: the cups, the red square and the white rectangles are seen, and the marks were put on the table to guide the movement; the visual surroundings were kept plain for that reason. |
@@ -116,13 +121,11 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| rule target_choice | `free_choice_of_target` | Make a movement has no rule question for where the movement goes. Here the player freely chooses, with no cue and no payoff, which of several targets to move to on each trial, and the chosen target is recorded. It is not Choose for a payoff (the options do not differ in what they pay) and not Respond under a rule (no stimulus says which target). | Methods, Experimental Paradigm: "During a trial, the subject freely selects one of the four cups without any external influence." |
-| rule pacing | `self_paced_within_window` | The player chooses when to start the movement, but inside a window opened and closed by timed cues. The catalog candidate self_paced (cand_produce_movement__pacing__self_paced) does not say that trials are externally timed. | Methods, Experimental Paradigm: "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration." |
 | rule movement | `reach_grasp_and_place` | Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_produce_movement__movement__reach_to_target) has no grasp or transport of an object. | Methods, Experimental Paradigm: "If they chose a cup with water (Tgt1 or Tgt3), they were instructed to take a sip of water and then place the cup in the designated red square on the table." |
 
 ### Game model limits
 
-The game type Make a movement has no rule answers, so the model does not say that the participant freely chooses which of four cups to take, with no cue and no payoff, starting whenever they like inside a window of 12 s opened and closed by sounds, or that the movement is to reach, grasp and carry a real cup to a marked place, with a sip if it holds water. That is only in the procedure and the settings (proposed values of the rule target_choice, pacing and movement).
+The rule answers say that the participant freely chooses the target and the moment of a reach. The movement is only the nearest value: a real cup is grasped, sipped from if it holds water, and carried to a marked place, which an aimed movement does not say (proposed value of the rule movement: reach_grasp_and_place).
 
 ### Notes
 
@@ -133,3 +136,4 @@ Not stated in the paper: what the 'start' and 'end' cues sound like (words or to
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Freewill reaching and grasping task (dataset label reachingandgrasping): 1 answers are still `assumed`
+- Freewill reaching and grasping task (dataset label reachingandgrasping): 1 answers use the nearest value

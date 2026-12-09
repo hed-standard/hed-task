@@ -10,7 +10,7 @@ Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Y
 
 **Datasets:** NEMAR [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574); OpenNeuro [ds003574](https://openneuro.org/datasets/ds003574/versions/1.0.2)
 
-**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.5)
+**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.6)
 
 **Sources:**
 
@@ -64,6 +64,8 @@ Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Y
 The participant tries to identify a target face from clues, like the game Guess Who, exploring 18 hidden faces. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, which is the presenter's own face rather than one of the 18, and only if the maze game has not already been won.
 
 **In the study:** Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the maze game, each game block followed by 90 s of rest.
+
+**In the dataset:** [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574) `game`
 
 ### Relation to the catalog
 
@@ -162,6 +164,8 @@ Not stated: the exact instructions, how the face chosen in a block is scored bey
 The participant steers with a trackball through a virtual maze (built on the game Duke Nukem 3D) to find the exit. Every 60-s block starts at the same place, with one more arrow pointing the way. The game is rigged: the exit can be reached only from block 7 on, and not at all if the face game was won first.
 
 **In the study:** Game session of the second visit, in the scanner, 8 blocks interleaved in pseudorandom order with 8 blocks of the face game, each game block followed by 90 s of rest.
+
+**In the dataset:** [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574) `game`
 
 ### Relation to the catalog
 

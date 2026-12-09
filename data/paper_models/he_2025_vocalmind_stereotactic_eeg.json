@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000251",
-        "url": "https://nemar.org/dataset/nm000251"
+        "url": "https://nemar.org/dataset/nm000251",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Zenodo",
         "id": "14696348",
-        "url": "https://doi.org/10.5281/zenodo.14696348"
+        "url": "https://doi.org/10.5281/zenodo.14696348",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -123,6 +125,13 @@
     {
       "task_label": "Vocalized speech (dataset label vocalized)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "vocalized",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant reads it aloud, slowly and clearly, while his voice is recorded. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he reads it within 5 s.",
       "game_type": {
         "value": "produce_movement",
@@ -147,7 +156,29 @@
         ],
         "reasoning": "The participant carries out a speech movement on a displayed text, and the movement itself is what is recorded and modeled: the audio of the spoken word or sentence is the target the decoder reconstructs. No choice is expressed and no answer is scored against a rule; reading aloud is not here a naming response timed or scored for accuracy, as in the Respond under a rule tasks of the catalog (Picture Naming)."
       },
-      "rules": {},
+      "rules": {
+        "movement": {
+          "value": "speech",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant reads the displayed word or sentence aloud."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The word appearing, or the sentence turning green, is the signal to speak; the participant speaks slowly and clearly at his own speed."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The text shown on each trial says what to say."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -687,13 +718,28 @@
         "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)",
         "Audio (microphone, 48 kHz)"
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "The game type is Make a movement, which has no rule answers, so the model does not say that the movement is reading a displayed Mandarin word or sentence aloud, slowly and clearly, or that the voice recorded is the target to be reconstructed; that is only in the procedure and the settings. Words and sentences, which have different timing, are one entry.",
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the participant speaks a cued text when signalled. They do not say that the voice recorded is the target to be reconstructed from the brain activity. Words and sentences, which have different timing, are one entry.",
       "notes": "Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence."
     },
     {
       "task_label": "Mimed speech (dataset label mimed)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "mimed",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant mouths it: he moves his mouth and face as if speaking but makes no sound. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he mouths it within 5 s.",
       "game_type": {
         "value": "produce_movement",
@@ -723,7 +769,29 @@
         ],
         "reasoning": "Mouthing is a real articulatory movement made without voice. The boundary of Imagine performing an action sends a movement that is really made to Make a movement, so mimed speech is not imagined speech. The movement itself is not recorded (there is no audio, video or EMG); what is measured is the brain activity while it is made, in the same way as for an attempted movement, which the same boundary also assigns to Make a movement."
       },
-      "rules": {},
+      "rules": {
+        "movement": {
+          "value": "speech",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant mouths the displayed word or sentence without sound; the value covers speech aloud or mouthed."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The word appearing, or the sentence turning green, is the signal to start; the participant mouths it at his own speed."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The text shown on each trial says what to mouth."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -1241,13 +1309,28 @@
       "recording": [
         "sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)"
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "The game type is Make a movement, which has no rule answers, so the model does not say that the participant mouths a displayed word or sentence without sound; that is only in the procedure and the settings. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.",
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that the participant speaks a cued text when signalled; that it is mouthed without sound is said only by the summary and the procedure. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.",
       "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make a movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
     },
     {
       "task_label": "Imagined speech (dataset label imagined)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "imagined",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant imagines saying it, without any sound or movement of the mouth or face. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he imagines saying it within 5 s.",
       "game_type": {
         "value": "imagine_action",

@@ -1,0 +1,921 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam, N. P., Roy, S. S., Machunda, R., Sapuli, A., Pramanik, S., Kumar, J. V. A., Tiwari, P., Mathuram, G. N. M., Bembeleza, L. B., Laiser, J. P., Luhwago, W. J., Maduka, T. P., Mollel, J. O., Mollel, N. G., Mugizi, A. A., Mwamakula, I. L., Rweyemamu, R. E., Samweli, U. F., Simpito, J. I., Shirima, K. E., Anbalagan, A., Arumugam, S. K., Dhanapal, V., Gunasekaran, K., Kashyap, N., Kumar, D., Pandey, D., Pandey, P., Panneerselvam, A., Rai, S., Rajendran, P., Sekar, S., Sivalingam, O., Soni, P., Soni, P., & Thiagarajan, T. C. (2025). EEG Data Quality in Large-Scale Field Studies in India and Tanzania. eNeuro, 12(7), ENEURO.0006-25.2025.",
+    "doi": "10.1523/ENEURO.0006-25.2025",
+    "pmid": "",
+    "url": "https://doi.org/10.1523/ENEURO.0006-25.2025",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007358",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007358",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007358",
+        "url": "https://openneuro.org/datasets/ds007358",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Extended Data of the paper: cumulative distributions of bad channels and epochs (Figs. 3-1, 4-1), the analysis code and sample EEG data. Analysis rather than procedure; not available to the coder.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on007358 (OpenNeuro ds007358): the paper's abstract and a note that the dataset is a subset with participant metadata; nothing on the tasks.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset on007358: 2,000 rows with site, age, age group, income, MHQ score and sex.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_summary",
+      "kind": "other",
+      "description": "The NEMAR metadata summary of dataset on007358, which lists the task labels found in its file names (ec, eo, pc); the mirror of the dataset holds no task sidecar or events file.",
+      "read": "fragments",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "field visit",
+      "description": "One visit of about an hour at a field site. A 3-minute session information questionnaire on the participant's current physical and mental state comes before the EEG. The EEG protocol is 3 minutes of rest with eyes closed, 3 minutes with eyes open and two to five minutes of Raven's matrices. The Mental Health Quotient and demographic, life-context and lifestyle questions (30 minutes to 1 hour, on a tablet or read out by the researcher) are given along with the EEG protocol.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Questionnaires and survey administration",
+          "quote": "A session form taking 3 min to complete was also administered prior to the start of EEG recording"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Field EEG protocol and data quality monitoring",
+          "quote": "A session information questionnaire was administered prior to the start of recording and queried the mental and physical status of the participant"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Field EEG protocol and data quality monitoring",
+          "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Field EEG protocol and data quality monitoring",
+          "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Questionnaires and survey administration",
+          "quote": "extensive demographic, life context, and lifestyle questions were administered along with the EEG protocol."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Questionnaires and survey administration",
+          "quote": "Depending on the mode of collection, the questionnaires took anywhere from 30 min to 1 h to complete."
+        },
+        {
+          "source": "paper",
+          "where": "Results",
+          "quote": "Only participants for whom the full EEG and survey protocol was completed were included (total of 1 h per participant)."
+        }
+      ],
+      "reasoning": "Only the session information questionnaire is placed (before the recording). The paper lists the eyes-closed, eyes-open and Raven's recordings in that order in the text and in Table 1 but does not say they were run in that order, nor whether the long questionnaires came before or after the EEG.",
+      "parts": [
+        {
+          "what": "session information questionnaire (symptoms, medication, substances, last meal, sleep, mood, alertness)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "About 3 min, before the EEG recording."
+        },
+        {
+          "what": "resting state with eyes closed and with eyes open, EEG",
+          "task_label": "Resting state with eyes closed and eyes open (dataset labels ec, eo)",
+          "catalog_task": "",
+          "note": "3 min each."
+        },
+        {
+          "what": "Raven's progressive matrices, EEG",
+          "task_label": "Raven's progressive matrix task (dataset label pc)",
+          "catalog_task": "",
+          "note": "2 to 5 min."
+        },
+        {
+          "what": "Mental Health Quotient and demographic, life-context and lifestyle questions",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "30 min to 1 h, self-completed on a tablet or administered by a researcher; place relative to the EEG not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting state with eyes closed and eyes open (dataset labels ec, eo)",
+      "experiment": "Part of the field EEG protocol recorded from every participant, before or after the Raven's task (order not stated).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007358",
+          "task_label": "ec",
+          "note": "The eyes-closed recording (EC in the paper)."
+        },
+        {
+          "dataset_id": "on007358",
+          "task_label": "eo",
+          "note": "The eyes-open recording (EO in the paper)."
+        }
+      ],
+      "summary": "The participant sits quietly for 3 minutes with eyes closed and for 3 minutes with eyes open, looking at the surroundings rather than at the laptop or the researcher, while EEG is recorded.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Field EEG protocol and data quality monitoring",
+            "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Field EEG protocol and data quality monitoring",
+            "quote": "During the EO task, participants were instructed to look at their surroundings, rather than the laptop or the researcher."
+          }
+        ],
+        "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the paper mentions no reward. Payment for taking part is not stated and would not be a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Two 3-minute recordings, one per eye state, with no parts within them."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "During the EO task, participants were instructed to look at their surroundings, rather than the laptop or the researcher."
+            }
+          ],
+          "reasoning": "Nothing is presented; in the eyes-open part the participant looks at the surroundings, and there is no fixation mark."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No device delivers anything or collects a response; the EEG headset is the recording, not the task's equipment."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            }
+          ],
+          "reasoning": "Each eye state is one unbroken 3-minute recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "outdoors"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Recordings were carried out in various locations including offices, schools, and open air."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Comparison of conditions",
+              "quote": "Within our data, we made comparisons between multiple recording conditions including recordings conducted indoor versus outdoor and during summer versus winter months."
+            }
+          ],
+          "reasoning": "Recordings were made by mobile field teams wherever the participants were: offices, schools and open-air locations, rural and urban, never in a laboratory. outdoors fits the open-air recordings; the indoor field recordings (offices, schools) have no value, and the lab default is not true either, so the fit is nearest and a value for a field site is proposed under not_in_vocabulary."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Participants were age 18+ in Tanzania and age 13+ in India."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Study participants were recruited in multiple locations in India and Tanzania according to a sampling frame designed to cover a broad range of income groups (low, medium, and high) across the lifespan"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Comparison of peak alpha frequency",
+              "quote": "In India, where data were available for age 13"
+            }
+          ],
+          "reasoning": "Participants were 13 and over in India and 18 and over in Tanzania, sampled across the lifespan; the peak alpha analysis runs from age 13-15 to 65-74. So adolescents, young adults, adults and older adults were tested. No group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "3 per eye state",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Three minutes of 16-channel EEG with eyes closed"
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Three minutes of 16-channel EEG with eyes open and looking ahead"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the participant sits with eyes closed, then (or before) with eyes open looking at the surroundings.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Electrodes are placed and a test recording is checked for signal quality; the protocol starts only when it passes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Experimental protocols were initiated only after the test signal passed this quality test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits quietly with eyes closed for 3 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits quietly with eyes open for 3 minutes, looking at the surroundings rather than at the laptop or the researcher.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "During the EO task, participants were instructed to look at their surroundings, rather than the laptop or the researcher."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: closed, open",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording place and season: indoor, outdoor; summer, winter (compared for the eyes-closed recordings only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Comparison of conditions",
+              "quote": "Within our data, we made comparisons between multiple recording conditions including recordings conducted indoor versus outdoor and during summer versus winter months."
+            }
+          ],
+          "reasoning": "These are conditions under which recordings happened to be made, compared afterwards; they were not assigned by design."
+        },
+        {
+          "text": "Country: India, Tanzania; sex: male, female",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data quality analysis",
+              "quote": "The quality of EEG recordings from India (EC, N = 3,402; EO, N = 3,413; TASK, N = 3,241) and Tanzania (EC, N = 2,418;"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Difference between conditions",
+              "quote": "We next compared the percentage of bad channels during the EC condition between measurements conducted in females, who on average tend to have longer hair, versus males (Table 3)."
+            }
+          ],
+          "reasoning": "Properties of the participant, not of the task."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Percentage of bad channels and of bad 2-s epochs by the FASTER and PREP criteria, compared with lab benchmark datasets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data quality analysis",
+              "quote": "Each EEG recording was evaluated for the percentage of bad epochs and bad channels based on the criteria proposed by the FASTER and PREP methods."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Peak alpha frequency (7-12 Hz) in the eyes-closed recording, by age group",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calculation of peak alpha frequency",
+              "quote": "Peak alpha frequency was computed for the resting EC condition by identifying the peak value within the alpha range"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Seated rest with eyes closed and with eyes open, 3 minutes each, the low end of the 3 to 10 minutes of the standard form; eye state is a catalog manipulation. In the eyes-open part the participant looks around at the surroundings instead of at a fixation mark. Recorded at field sites, not in a laboratory."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 5831,
+        "description": "The analyses use the first 5,831 records: 3,413 participants in India (age 13 and over; Tamil Nadu and the National Capital Region) and 2,418 in Tanzania (age 18 and over; Arusha and Manyara regions), sampled across income groups, ages, sexes and settlement types, from Hadzabe hunter-gatherers to office workers. The program had recorded 7,933 participants by the time of writing. Dataset on007358 holds a subset of 2,000 (participants.tsv)."
+      },
+      "recording": [
+        "EEG (16 channels, Emotiv FLEX 2 Gel, wireless)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet experimental_environment",
+          "proposed": "field_site",
+          "description": "The recording is taken to the participants by a mobile team and made wherever they are found - offices, schools, homes, village or open-air sites - instead of in a laboratory. Defined by the uncontrolled, non-laboratory place of recording, indoors or out; outdoors covers only the open-air part and real_world is for tasks that are themselves everyday activities. Another task in this class: a resting EEG or an auditory oddball recorded in participants' homes or schools with a portable system. No candidate in data/vocabulary_candidates.json is the same idea; the paper model gregory_2021_eeg_alpha_theta proposes the related value online for tasks done over the internet.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Recordings were carried out in various locations including offices, schools, and open air."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The recordings were made at field sites (offices, schools, open air) by mobile teams, and the vocabulary has only outdoors for the open-air part, so experimental_environment is nearest (proposed value field_site).",
+      "notes": "The paper does not say in what order the eyes-closed and eyes-open recordings came, whether they came before or after the Raven's task, or how the participant was told when to open the eyes. The methods text says that in the eyes-open part participants looked at their surroundings, while Table 2 says eyes open and looking ahead; the model follows the methods text. The dataset files say nothing about the task: the labels ec and eo are matched to EC and EO of the paper by name. The dataset participants.tsv lists Tanzanian participants older than the oldest group in the paper's peak alpha analysis (Fig. 5 ends at 65-74): 19 rows in the age group 75-84 and one 85+ (participants.tsv line 1762); the paper gives no upper age limit, so this is a difference of detail, not a contradiction."
+    },
+    {
+      "task_label": "Raven's progressive matrix task (dataset label pc)",
+      "experiment": "Part of the field EEG protocol recorded from every participant (TASK in the paper), with the resting-state recordings.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007358",
+          "task_label": "pc",
+          "note": "Neither the paper nor the dataset files explain pc. The dataset has three labels and the paper three recordings (EC, EO, TASK); ec and eo match the rest recordings, so pc is taken to be the Raven's task recording (perhaps for pattern completion). Inferred, not stated."
+        }
+      ],
+      "summary": "While EEG is recorded, the participant works for two to five minutes on Raven's progressive matrices: each item is a pattern with a missing piece, and the participant picks the piece that completes it.",
+      "game_type": {
+        "value": "solve_problem",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Field EEG protocol and data quality monitoring",
+            "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+          },
+          {
+            "source": "paper",
+            "where": "Table 2",
+            "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
+          }
+        ],
+        "reasoning": "The paper names the task only as Raven's progressive matrices. In that task the answer to each item has to be worked out by finding the rules of the pattern, which is Solve a puzzle, the game type of the catalog task. The paper does not describe the items or the answer format."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the paper mentions no reward. Payment for taking part is not stated and would not be a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The paper describes no parts such as practice items."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            }
+          ],
+          "reasoning": "Raven's matrices are figures to be looked at; the paper does not describe them."
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            }
+          ],
+          "reasoning": "Raven's matrices are geometric patterns; taken from the catalog task, as the paper does not describe the items."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "During the EO task, participants were instructed to look at their surroundings, rather than the laptop or the researcher."
+            }
+          ],
+          "reasoning": "The paper does not say how the items were shown or answered. A laptop was present during the recordings and questionnaires were given on a tablet to those used to one, so a screen is likely, but neither is said of the Raven's task; the facet is left empty rather than guessed."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
+            }
+          ],
+          "reasoning": "The recording lasted two to five minutes, which suggests the participant worked through the items at their own pace; the paper does not say whether there was a time limit or a fixed number of items."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "outdoors"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Recordings were carried out in various locations including offices, schools, and open air."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Comparison of conditions",
+              "quote": "Within our data, we made comparisons between multiple recording conditions including recordings conducted indoor versus outdoor and during summer versus winter months."
+            }
+          ],
+          "reasoning": "Recordings were made by mobile field teams wherever the participants were: offices, schools and open-air locations, rural and urban, never in a laboratory. outdoors fits the open-air recordings; the indoor field recordings (offices, schools) have no value, and the lab default is not true either, so the fit is nearest and a value for a field site is proposed under not_in_vocabulary."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Participants were age 18+ in Tanzania and age 13+ in India."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Study participants were recruited in multiple locations in India and Tanzania according to a sampling frame designed to cover a broad range of income groups (low, medium, and high) across the lifespan"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Comparison of peak alpha frequency",
+              "quote": "In India, where data were available for age 13"
+            }
+          ],
+          "reasoning": "Participants were 13 and over in India and 18 and over in Tanzania, sampled across the lifespan; the peak alpha analysis runs from age 13-15 to 65-74. So adolescents, young adults, adults and older adults were tested. No group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2-5",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Raven's progressive matrices (the version, number of items and number of options are not given).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Electrodes are placed and a test recording is checked for signal quality; the protocol starts only when it passes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Experimental protocols were initiated only after the test signal passed this quality test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant views matrix patterns with a missing element and chooses the completion, for two to five minutes, while EEG is recorded.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
+            }
+          ],
+          "reasoning": "The paper names the task and gives its duration; the steps of an item are those of Raven's progressive matrices as the catalog describes them."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None within the task; country (India, Tanzania) is compared",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data quality analysis",
+              "quote": "The quality of EEG recordings from India (EC, N = 3,402; EO, N = 3,413; TASK, N = 3,241) and Tanzania (EC, N = 2,418;"
+            }
+          ],
+          "reasoning": "The paper describes no condition of the Raven's task; its recordings are compared across the two countries and with a benchmark dataset."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Percentage of bad channels and of bad 2-s epochs by the FASTER and PREP criteria, compared with lab benchmark datasets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data quality analysis",
+              "quote": "Each EEG recording was evaluated for the percentage of bad epochs and bad channels based on the criteria proposed by the FASTER and PREP methods."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Percentage of bad channels",
+              "quote": "In the case of the TASK condition (Fig. 3C), BM1 and BM2 had a significantly lower percentage of bad channels (p < 0.05) using the PREP method"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_ravens_progressive_matrices",
+        "hedvar_id": "",
+        "note": "Named Raven's progressive matrix task, citing Raven (2000); the paper gives only its duration (two to five minutes), not the version, items, answer format or device, so the match rests on the name. The device facet is empty because the paper does not say it, not because none was used. No score of the task is reported; the recording serves as a task condition for EEG data quality."
+      },
+      "processes": [
+        {
+          "process_id": "hed_inductive_reasoning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_analogical_reasoning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_pattern_recognition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 5831,
+        "description": "The analyses use the first 5,831 records: 3,413 participants in India (age 13 and over; Tamil Nadu and the National Capital Region) and 2,418 in Tanzania (age 18 and over; Arusha and Manyara regions), sampled across income groups, ages, sexes and settlement types, from Hadzabe hunter-gatherers to office workers. The program had recorded 7,933 participants by the time of writing. Dataset on007358 holds a subset of 2,000 (participants.tsv)."
+      },
+      "recording": [
+        "EEG (16 channels, Emotiv FLEX 2 Gel, wireless)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet experimental_environment",
+          "proposed": "field_site",
+          "description": "The recording is taken to the participants by a mobile team and made wherever they are found - offices, schools, homes, village or open-air sites - instead of in a laboratory. Defined by the uncontrolled, non-laboratory place of recording, indoors or out; outdoors covers only the open-air part and real_world is for tasks that are themselves everyday activities. Another task in this class: a resting EEG or an auditory oddball recorded in participants' homes or schools with a portable system. No candidate in data/vocabulary_candidates.json is the same idea; the paper model gregory_2021_eeg_alpha_theta proposes the related value online for tasks done over the internet.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participant recruitment",
+              "quote": "Recordings were carried out in various locations including offices, schools, and open air."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Solve a puzzle has no rule questions, so the model does not say how the items were built or answered. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).",
+      "notes": "The paper does not say which version of the matrices was used, how many items, how many options, whether there was a time limit, on what device the items were shown and answered, what instructions were given, or where the task fell relative to the rest recordings. No Raven's score is reported. The dataset label pc is explained nowhere: the README, dataset_description.json, participants.json and CHANGES of on007358 do not mention it, and the local mirror holds no task sidecar or events file; the link of pc to this task is inferred from there being three labels and three recordings in the paper. The dataset participants.tsv lists Tanzanian participants older than the oldest group in the paper's peak alpha analysis (Fig. 5 ends at 65-74): 19 rows in the age group 75-84 and one 85+ (participants.tsv line 1762); the paper gives no upper age limit, so this is a difference of detail, not a contradiction."
+    }
+  ]
+}

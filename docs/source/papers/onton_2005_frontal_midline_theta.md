@@ -10,7 +10,7 @@ Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics du
 
 **Datasets:** NEMAR [on004117](https://nemar.org/dataexplorer/detail?dataset_id=on004117); OpenNeuro [ds004117](https://openneuro.org/datasets/ds004117)
 
-**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.5)
+**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.6)
 
 **Sources:**
 
@@ -33,6 +33,8 @@ Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics du
 Eight letters appear one at a time. The black ones are to be remembered and the green ones ignored. After a few seconds a red letter appears and the participant presses one of two buttons to say whether it was among the black letters; a beep or a buzz says whether the answer was right.
 
 **In the study:** The only task of the study. Eleven of the 23 subjects also did it with letters shown for 150 ms instead of 1200 ms, in alternating blocks.
+
+**In the dataset:** [on004117](https://nemar.org/dataexplorer/detail?dataset_id=on004117) `WorkingMemory`
 
 ### Relation to the catalog
 
