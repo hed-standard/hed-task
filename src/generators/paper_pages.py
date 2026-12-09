@@ -564,7 +564,8 @@ def _index_page(models: list[dict], games: dict) -> str:
         "fits it, and the passage it rests on, so that it can be checked against the paper.\n\n",
         f"{count_phrase(len(models), 'paper')} and {count_phrase(n_tasks, 'task')} have been modeled so far.\n"
         "What the models could not say with the present vocabulary is collected under\n"
-        "[Vocabulary gaps](vocabulary_gaps.md).\n\n",
+        "[Vocabulary gaps](vocabulary_gaps.md). The papers chosen for replication by the #EEGManyLabs\n"
+        "project are taken together under [The #EEGManyLabs origin papers](eeg_many_labs.md).\n\n",
     ]
     if any(m["model"]["coding"]["status"] != "reviewed" for m in models):
         parts.append(":::{warning}\nModels marked **draft** have not been reviewed against their papers.\n:::\n\n")
@@ -606,7 +607,7 @@ def _index_page(models: list[dict], games: dict) -> str:
         parts.append(table(headers, rows) + "\n\n")
     parts.append("```{toctree}\n:hidden:\n:maxdepth: 1\n\n")
     parts += [f"{m['title']} <{m['stem']}>\n" for m in models]
-    parts.append("vocabulary_gaps\n```\n")
+    parts.append("vocabulary_gaps\neeg_many_labs\n```\n")
     return "".join(parts)
 
 

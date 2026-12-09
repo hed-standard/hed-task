@@ -100,6 +100,10 @@ variant is `hedvar_<task>__<variant>`.
   - The participant places each face on continuous scales (pleasantness, arousal) instead of choosing an emotion category.
 ```
 
+## Studies compared with this task
+
+- [Eimer et al. (2003)](../papers/eimer_2003_role_spatial_attention.md), Emotion task: new variant; 2 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

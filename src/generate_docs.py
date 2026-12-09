@@ -56,6 +56,7 @@ from generators import (  # noqa: E402
     crossref_atlas_pages,
     crossref_cogpo_pages,
     crossref_page,
+    eeg_many_labs_page,
     fragments,
     paper_pages,
     process_pages,
@@ -638,6 +639,9 @@ def main() -> None:
     n = paper_pages.generate(docs_dir, data_dir, paper_models, processes_by_id)
     total += n
     print(f"  Wrote {n} paper model files (index, vocabulary_gaps, {len(paper_models)} paper pages).")
+    n = eeg_many_labs_page.generate(docs_dir, data_dir, paper_models)
+    total += n
+    print(f"  Wrote {n} page of the #EEGManyLabs origin papers (eeg_many_labs).")
 
     print("Generating docs/source/task_process_links.md ...")
     total += crossref_page.generate(docs_dir, tasks, processes, categories)

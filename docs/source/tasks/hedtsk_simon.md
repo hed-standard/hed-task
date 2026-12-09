@@ -117,6 +117,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Boksem et al. (2006)](../papers/boksem_2006_mental_fatigue_motivation.md), Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min: new variant; 10 differences (draft model)
 - [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 10 differences (draft model)
 - [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Multi-source interference task (dataset label msit): new variant; 4 differences (draft model)
 

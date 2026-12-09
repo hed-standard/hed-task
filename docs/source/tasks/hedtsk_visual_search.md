@@ -126,6 +126,12 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 1 (experiment 1a): new variant; 2 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 1 (experiment 1b): new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 2: new variant; 2 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 2: new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target content condition, experiment 3: new variant; 3 differences (draft model)
+- [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target location condition, experiment 3: new variant; 3 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Simple visual search: new variant; 5 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 5 differences (draft model)
 - [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 5 differences (draft model)

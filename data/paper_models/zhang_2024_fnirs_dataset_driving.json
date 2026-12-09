@@ -218,10 +218,10 @@
           ],
           "reasoning": "The scenarios happen one after another inside one unbroken simulated drive; for the participant there are no trial boundaries. The scenarios are cut into epochs only in the analysis."
         },
-        "target_rate": {
-          "value": "rare_target",
+        "target_stimulus_rate": {
+          "value": "rare",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -234,7 +234,7 @@
               "quote": ""
             }
           ],
-          "reasoning": "The stream is continuous, so there are no trials and neither value fits exactly. Counted by scenario, the hazards are the majority: by the Number column of Table 2, the four types without a cut-out, braking, cut-in or crossing (vehicle alongside on the right or the left without cutting in, pedestrian standing on the left or the right) make up 19 + 17 + 19 + 25 = 80 of the 288 analysed scenarios, so 208 (72 percent) contain a possible danger, which would be every_trial. Counted by time, the 25 events of a 13-minute drive come about two a minute and most of the drive calls for no press, which is rare_target. rare_target is kept as the nearest value on the time reading; every_trial is equally defensible on the scenario reading. See not_in_vocabulary."
+          "reasoning": "The drive is a continuous stream with no trials, and the dangers that call for the press come now and then in it: the 25 events of a 13-minute drive come about two a minute and most of the drive calls for no press, which is `rare` as the rule defines it for a stream. Counted by scenario instead, 208 of the 288 analysed scenarios (72 percent, by the Number column of Table 2) contain a cut-out, braking, cut-in or crossing; the participant does not meet the scenarios as trials, so that count does not decide the value."
         }
       },
       "motivators": {
@@ -770,16 +770,10 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule target_rate",
-          "proposed": "event_rate",
-          "description": "In a continuous stream there are no trials, so the target rate is a rate of events in time: here about two scenarios a minute, of which about 72 percent (208 of 288 analysed) contain a cut-out, braking, cut-in or crossing. every_trial and rare_target are both defined over trials.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 2",
-              "quote": ""
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],

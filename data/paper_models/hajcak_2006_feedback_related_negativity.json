@@ -1,0 +1,1775 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-related negativity reflects the binary evaluation of good versus bad outcomes. Biological Psychology, 71(2), 148-154.",
+    "doi": "10.1016/j.biopsycho.2005.04.001",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.biopsycho.2005.04.001",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Experiment 1 session",
+      "description": "One EEG session: a brief description, sensor attachment and instructions, a 40-trial practice block with no money at stake, four participant-started blocks of the four-door gambling task, then ratings of the four outcomes.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "After a brief description of the experiment, EEG sensors were attached and the subject was given detailed task instructions."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "To become familiar with the task, subjects were given a practice block consisting of 40 trials, in which no money could be gained or lost."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 1, Method, Procedure",
+          "quote": "Upon completion of the task, participants were asked to rate the valence of their reactions to each of the four trial outcomes."
+        }
+      ],
+      "reasoning": "The procedure is given in this order for every participant.",
+      "parts": [
+        {
+          "what": "practice block of the gambling task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "40 trials; no money could be gained or lost."
+        },
+        {
+          "what": "four-door gambling task",
+          "task_label": "Four-door gambling task with four outcome values (Experiment 1)",
+          "catalog_task": "",
+          "note": "Four participant-started blocks of 40 trials."
+        },
+        {
+          "what": "post-task ratings of the four outcomes",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "How the participant felt on seeing each outcome, 1 (very unhappy) to 7 (very happy)."
+        }
+      ]
+    },
+    {
+      "label": "Experiment 2 session",
+      "description": "One EEG session with a different group of participants: as in Experiment 1, but six blocks of the five-door gambling task and no ratings afterwards.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Task and procedure",
+          "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Task and procedure",
+          "quote": "No self-report data was collected after Experiment 2."
+        },
+        {
+          "source": "paper",
+          "where": "Experiment 2, Method, Task and procedure",
+          "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+        }
+      ],
+      "reasoning": "All procedures other than those named were identical to Experiment 1, so the practice block is presumably kept; the paper does not say so directly.",
+      "parts": [
+        {
+          "what": "practice block of the gambling task (presumed)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not stated for Experiment 2; carried over from Experiment 1."
+        },
+        {
+          "what": "five-door gambling task",
+          "task_label": "Five-door gambling task with a break-even outcome (Experiment 2)",
+          "catalog_task": "",
+          "note": "Six blocks of 40 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Four-door gambling task with four outcome values (Experiment 1)",
+      "experiment": "Experiment 1: the only task, after a 40-trial practice block; followed by outcome ratings.",
+      "summary": "On each trial the participant chooses one of four doors with a key press and then sees green plus or minus signs saying they won or lost 5 or 25 cents from a 5-dollar starting bonus. Unknown to the participant, the outcomes were set in advance, each on a quarter of the trials.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Task",
+            "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Task",
+            "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+          }
+        ],
+        "reasoning": "The participant picks one of 4 doors on each trial and sees a monetary outcome; no door is correct by instruction. The game type is answered as the task is presented to the player: the doors hide different outcomes on a trial, so the options differ in what they pay and the game is choosing for a payoff. That the outcome was in fact set in advance in a pseudo-random order whatever door was picked is recorded under the facet deception, not here. Nothing can be learned about the doors, which makes the choice a pure guess; the rules option_set and tradeoff say that (see not_in_vocabulary), and it does not change the game type."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "However, in the current experiment, subjects were not aware of trial magnitude prior to receiving feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To avoid the issue raised by Nieuwenhuis et al. (2004a), we used a paradigm in which subjects did not know prior to feedback whether the magnitude of the feedback would be small or large."
+            }
+          ],
+          "reasoning": "Nothing before the choice says which outcome is in force; the paper stresses that participants did not know the magnitude of the outcome before the feedback."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "Each of the 4 outcomes is given on the same share of trials (25%) throughout the blocks; nothing about what a door pays changes."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": "4 doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays more, because the outcome of the trial is set in advance whatever door is chosen. See not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "described",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were informed that they would begin the experiment with US$ 5.00 in bonus money, and could earn and lose money based on their performance."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, subjects were told that they would begin the experiment with US$ 5.00 and could gain or lose money based on their performance during the experiment."
+            }
+          ],
+          "reasoning": "The participant is told before the task that money can be gained or lost from a 5-dollar endowment; the paper does not say in Experiment 1 that the four amounts were named in the instructions, but Experiment 2 is said to differ in telling participants of the break-even outcome, which suggests the gain and loss amounts were told in both. How often each outcome comes is not told (setting information_completeness)."
+        },
+        "tradeoff": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Subjects",
+              "quote": "In addition, subjects were told that they could earn between US$ 0.00 and US$ 10.00 in bonus money based on their performance."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were informed that they would begin the experiment with US$ 5.00 in bonus money, and could earn and lose money based on their performance."
+            }
+          ],
+          "reasoning": "Money can be won or lost on every trial. Course credit for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            }
+          ],
+          "reasoning": "Each trial gains or loses money."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, subjects were told that they would begin the experiment with US$ 5.00 and could gain or lose money based on their performance during the experiment."
+            }
+          ],
+          "reasoning": "As presented, the outcome goes with the door chosen (the paper says earnings were described as based on performance, and the only thing done on a trial is choosing a door); in fact the outcome was set in advance (recorded under deception)."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Thus, all subjects were compensated US$ 5.00 for their participation."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": "The bonus was paid; because every outcome came equally often the gains and losses cancel, so every participant ended with the 5-dollar endowment."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 1, Method, Procedure",
+            "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+          }
+        ],
+        "reasoning": "Repeated blocks of the same task; the practice block is a session part, not a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "All stimuli were presented against a black background and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "All stimuli are on the screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            }
+          ],
+          "reasoning": "The doors are a graphic; the feedback is one or two green plus or minus signs, which stand for the amount won or lost (the extracted text renders the minus sign as a capital A with a grave accent)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The feedback is presented as the result of the participant's choice of door but was set in advance in a pseudo-random order, without the participant knowing."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "All stimuli were presented against a black background and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "Keyboard keys select the door; the stimuli are on a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The doors stay up until the participant responds, and each block is started by the participant. The outcome types are mixed trial by trial in a pseudo-random order."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            }
+          ],
+          "reasoning": "The outcome is shown after every choice. The paper does not mention any running total or block summary."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Subjects",
+              "quote": "Sixteen undergraduate students (10 females) were recruited through the University of Delaware Psychology Department subject pool to participate in the current study."
+            }
+          ],
+          "reasoning": "Undergraduate students; ages are not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "4",
+          "unit": "doors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "+0.25, +0.05, -0.05, -0.25",
+          "unit": "US dollars per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "5.00 (starting endowment)",
+          "unit": "US dollars",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were informed that they would begin the experiment with US$ 5.00 in bonus money, and could earn and lose money based on their performance."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.25 for each outcome",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": "The share of trials on which each outcome is given, whatever door is chosen."
+        },
+        {
+          "setting": "information_completeness",
+          "value": "possible outcomes told; their frequency, and that they do not depend on the door, not told",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were informed that they would begin the experiment with US$ 5.00 in bonus money, and could earn and lose money based on their performance."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": "The participant is told that money can be gained or lost; the predetermined schedule is kept from the participant."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "160 in four blocks of 40, after a practice block of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "To become familiar with the task, subjects were given a practice block consisting of 40 trials, in which no money could be gained or lost."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "500 (response to feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000 (feedback offset to next doors)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the onset of the following set of doors was 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A graphic of 4 doors in a row and green feedback signs ('+ +', '+', '-', '- -') about 2 degrees across, centred on a black background; two plus signs are stacked vertically and two minus signs side by side so that they look different (the extracted text garbles the minus and degree signs).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is given task instructions and a practice block of 40 trials in which no money can be won or lost, then is told that they start with 5 dollars and can gain or lose money by their performance.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "After a brief description of the experiment, EEG sensors were attached and the subject was given detailed task instructions."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "To become familiar with the task, subjects were given a practice block consisting of 40 trials, in which no money could be gained or lost."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, subjects were told that they would begin the experiment with US$ 5.00 and could gain or lose money based on their performance during the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four doors in a row appear and stay until the participant presses one of four keys (left and right ctrl and alt) to choose a door.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms after the key press a green sign appears for 1000 ms: two plus signs (won 25 cents), one plus (won 5 cents), one minus (lost 5 cents) or two minus signs (lost 25 cents). Unknown to the participant, the outcome was set in advance, each on exactly 25% of trials, in a pseudo-random order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "1000 ms after the feedback goes off, the next set of doors appears. A white fixation cross is shown just before each stimulus.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the onset of the following set of doors was 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A white fixation mark (+) was presented just prior to the onset of each stimulus."
+            }
+          ],
+          "reasoning": "The paper does not say how long the fixation cross lasts or how it fits in the 1000 ms interval."
+        },
+        {
+          "text": "The participant starts each of four blocks of 40 trials (160 trials, 40 of each outcome).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Each feedback was presented exactly 40 times over the course of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the task the participant rates how they felt on seeing each of the four outcomes, from 1 (very unhappy) to 7 (very happy).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Upon completion of the task, participants were asked to rate the valence of their reactions to each of the four trial outcomes."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "subjects were asked to complete a post-task questionnaire in which they rated how they felt when they saw each stimulus on a scale from 1 (very unhappy) to 7 (very happy)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome valence: gain, loss (set in advance, equally often)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Outcome magnitude: 5 cents, 25 cents (crossed with valence; not known before the feedback)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "However, in the current experiment, subjects were not aware of trial magnitude prior to receiving feedback."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "FRN at Fz: base-to-peak, the most positive point 150-350 ms after feedback minus the most negative point between it and 350 ms, against a 200 ms pre-feedback baseline, for each of the four outcomes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological recording, data reduction, and analysis",
+              "quote": "Each data point after feedback onset was subtracted from a baseline equal to the average activity in a 200 ms window prior to the feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological recording, data reduction, and analysis",
+              "quote": "The FRN was then defined as the difference between the maximum value between 150 ms and 350 ms following feedback onset and the most negative point between this maximum and 350 ms following feedback onset."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, ERP results",
+              "quote": "The FRN was quantified at Fz, where it was maximal"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rated feeling on seeing each outcome, 1 (very unhappy) to 7 (very happy)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "subjects were asked to complete a post-task questionnaire in which they rated how they felt when they saw each stimulus on a scale from 1 (very unhappy) to 7 (very happy)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_multi_armed_bandit",
+        "hedvar_id": "",
+        "note": "A 4-door gambling task with predetermined, equally frequent outcomes; the catalog has no guessing or gambling-feedback task. The Multi-Armed Bandit Task is the nearest by game type (repeated choice among options with hidden payoffs), but it needs options that pay differently, and here every door pays alike."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "argues that a FRN is generated when outcomes are first evaluated as worse than expected."
+            }
+          ],
+          "reasoning": "The reinforcement learning account of the FRN that the study tests holds that it marks outcomes worse than expected."
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Holroyd and Coles (2002) subsequently argued that the FRN reflects the activity of a reinforcement learning system, and is used to adjust subsequent behavior."
+            }
+          ],
+          "reasoning": "The FRN is framed as the signal of a reinforcement learning system."
+        },
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These data suggest that the FRN reflects the early appraisal of feedback based on a binary classification of good versus bad outcomes."
+            }
+          ],
+          "reasoning": "The study is about how the received outcome is evaluated (good versus bad); the paper does not use this term."
+        }
+      ],
+      "participants": {
+        "n": 16,
+        "description": "Sixteen undergraduate students (10 women) from the University of Delaware psychology subject pool, for course credit; told they could earn 0 to 10 dollars in bonus money."
+      },
+      "recording": [
+        "EEG (Fz, FCz, Cz, Pz, mastoids; 200 Hz)",
+        "VEOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule option_set",
+          "proposed": "equivalent_options",
+          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule tradeoff",
+          "proposed": "none_outcome_random",
+          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the wording of the instructions, including whether the four amounts and their equal frequency were named before the task (Experiment 2 is said to differ by telling participants of the break-even outcome); how the four keys map onto the four doors; how the pseudo-random order was made; how long the fixation cross lasts; whether the practice block gave feedback; whether participants saw a running total; whether they were debriefed about the predetermined outcomes; ages. The extracted text renders the minus sign as a capital A with a grave accent, the degree sign as an 8 after the 2 (28 for 2 degrees), the times sign as a capital A with a circumflex, kilohm as kV, and some 1s as l; one rating SD is labelled S.E. and two tests report 14 error df with 16 participants. Participants were told they could earn 0 to 10 dollars by performance, but all were paid the 5-dollar endowment."
+    },
+    {
+      "task_label": "Five-door gambling task with a break-even outcome (Experiment 2)",
+      "experiment": "Experiment 2 (a different group of participants): the only task; no ratings afterwards.",
+      "summary": "As in Experiment 1 but with five doors and a fifth outcome, 0 (broke even): the participant chooses a door and sees whether they won or lost 5 or 25 cents or broke even. Unknown to the participant, each outcome was set in advance on a fifth of the trials.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, introduction",
+            "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+          },
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task and procedure",
+            "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+          }
+        ],
+        "reasoning": "The participant picks one of 5 doors on each trial and sees a monetary outcome; no door is correct by instruction. The game type is answered as the task is presented to the player: the doors hide different outcomes on a trial, so the options differ in what they pay and the game is choosing for a payoff. That the outcome was in fact set in advance in a pseudo-random order whatever door was picked is recorded under the facet deception, not here. Nothing can be learned about the doors, which makes the choice a pure guess; the rules option_set and tradeoff say that (see not_in_vocabulary), and it does not change the game type."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, introduction",
+              "quote": "However, in the current experiment, subjects were not aware of trial magnitude prior to receiving feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To avoid the issue raised by Nieuwenhuis et al. (2004a), we used a paradigm in which subjects did not know prior to feedback whether the magnitude of the feedback would be small or large."
+            }
+          ],
+          "reasoning": "Nothing before the choice says which outcome is in force; the paper stresses that participants did not know the magnitude of the outcome before the feedback. Experiment 2 states only its differences from Experiment 1 and that all other procedures were identical, so this is carried over from Experiment 1."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Each of the 5 outcomes is given on the same share of trials (20%) throughout the blocks; nothing about what a door pays changes."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "5 doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays more, because the outcome of the trial is set in advance whatever door is chosen. See not_in_vocabulary."
+        },
+        "outcome_knowledge": {
+          "value": "described",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Subjects performed a gambling experiment similar to the one in Experiment 1, except they were told that on each trial they could either gain or lose either a small (5¢) or large (25¢) amount of money, or break even."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, subjects were told that they would begin the experiment with US$ 5.00 and could gain or lose money based on their performance during the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Participants are told that on each trial they could gain or lose a small (5 cents) or large (25 cents) amount, or break even. Which outcome comes and how often is not told (setting information_completeness)."
+        },
+        "tradeoff": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Subjects",
+              "quote": "In addition, subjects were told that they could earn between US$ 0.00 and US$ 10.00 in bonus money based on their performance."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Subjects performed a gambling experiment similar to the one in Experiment 1, except they were told that on each trial they could either gain or lose either a small (5¢) or large (25¢) amount of money, or break even."
+            }
+          ],
+          "reasoning": "Money can be won or lost on every trial. Course credit for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "Each trial gains or loses money, or breaks even."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "Following the practice, subjects were told that they would begin the experiment with US$ 5.00 and could gain or lose money based on their performance during the experiment."
+            }
+          ],
+          "reasoning": "As presented, the outcome goes with the door chosen (the paper says earnings were described as based on performance, and the only thing done on a trial is choosing a door); in fact the outcome was set in advance (recorded under deception)."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Thus, all subjects were compensated US$ 5.00 for their participation."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "The bonus was paid; because every outcome came equally often the gains and losses cancel, so every participant ended with the 5-dollar endowment. Experiment 2 does not state the payment; with 48 of each of five outcomes the net is again zero, and all other procedures were identical."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experiment 2, Method, Task and procedure",
+            "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+          }
+        ],
+        "reasoning": "Repeated blocks of the same task; the practice block is a session part, not a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "All stimuli were presented against a black background and were positioned in the center of the screen."
+            }
+          ],
+          "reasoning": "All stimuli are on the screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "symbols",
+            "value_amounts"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Following each choice, subjects received feedback indicating that they either won 25¢ (‘+ +’), won 5¢ (‘+’), lost 5¢ (‘À’), or lost 25¢ (‘À À’)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "The doors are a graphic; the feedback is one or two green plus or minus signs, which stand for the amount won or lost (the extracted text renders the minus sign as a capital A with a grave accent). The break-even feedback is the digit 0, an amount of money (none) shown as a number."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "The feedback is presented as the result of the participant's choice of door but was set in advance in a pseudo-random order, without the participant knowing."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "All stimuli were presented against a black background and were positioned in the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Keyboard keys select the door; the stimuli are on a computer screen. The paper does not say which keys select the fifth door."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "The actual experiment consisted of four blocks of 40 trials (160 total trials) with each block initiated by the subject."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Results, Behavioral results",
+              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
+            }
+          ],
+          "reasoning": "The doors stay up until the participant responds, and each block is started by the participant. The outcome types are mixed trial by trial in a pseudo-random order."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "The outcome is shown after every choice. The paper does not mention any running total or block summary."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Subjects",
+              "quote": "Seventeen undergraduate students (12 females) at the University of Delaware participated in the current"
+            }
+          ],
+          "reasoning": "Undergraduate students; ages are not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "5",
+          "unit": "doors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "+0.25, +0.05, -0.05, -0.25, 0",
+          "unit": "US dollars per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "reward_magnitude",
+          "value": "5.00 (starting endowment)",
+          "unit": "US dollars",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Subjects were informed that they would begin the experiment with US$ 5.00 in bonus money, and could earn and lose money based on their performance."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1: all other procedures were identical."
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.20 for each outcome",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "The share of trials on which each outcome is given, whatever door is chosen."
+        },
+        {
+          "setting": "information_completeness",
+          "value": "possible outcomes told; their frequency, and that they do not depend on the door, not told",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Subjects performed a gambling experiment similar to the one in Experiment 1, except they were told that on each trial they could either gain or lose either a small (5¢) or large (25¢) amount of money, or break even."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            }
+          ],
+          "reasoning": "The participant is told that money can be gained or lost, and the amounts; the predetermined schedule is kept from the participant."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "240 in six blocks of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (feedback)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1: all other procedures were identical."
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "500 (response to feedback)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1: all other procedures were identical."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000 (feedback offset to next doors)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the onset of the following set of doors was 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1: all other procedures were identical."
+        }
+      ],
+      "material": "A graphic of 5 doors in a row and green feedback signs ('+ +', '+', '-', '- -', '0') about 2 degrees across, centred on a black background; two plus signs are stacked vertically and two minus signs side by side so that they look different (the extracted text garbles the minus and degree signs).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is given task instructions and, as in Experiment 1, a practice block; they are told they start with 5 dollars and that on each trial they can gain or lose a small (5 cents) or large (25 cents) amount, or break even.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Subjects performed a gambling experiment similar to the one in Experiment 1, except they were told that on each trial they could either gain or lose either a small (5¢) or large (25¢) amount of money, or break even."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Procedure",
+              "quote": "To become familiar with the task, subjects were given a practice block consisting of 40 trials, in which no money could be gained or lost."
+            }
+          ],
+          "reasoning": "Experiment 2 states the instruction about outcomes; the practice block and the endowment are carried over from Experiment 1 because all other procedures were identical."
+        },
+        {
+          "text": "Five doors in a row appear and stay until the participant presses a key to choose a door.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "The keys for five doors are not stated."
+        },
+        {
+          "text": "500 ms after the key press a green sign appears for 1000 ms: two plus signs (won 25 cents), one plus (won 5 cents), 0 (broke even), one minus (lost 5 cents) or two minus signs (lost 25 cents). Unknown to the participant, each outcome was set in advance on exactly 20% of trials.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            }
+          ],
+          "reasoning": "The outcomes and their shares are stated for Experiment 2; the timing is carried over from Experiment 1."
+        },
+        {
+          "text": "1000 ms after the feedback goes off, the next set of doors appears. A white fixation cross is shown just before each stimulus.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the onset of the following set of doors was 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "A white fixation mark (+) was presented just prior to the onset of each stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1."
+        },
+        {
+          "text": "The participant goes through six blocks of 40 trials (240 trials, 48 of each outcome). No ratings are collected afterwards.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "No self-report data was collected after Experiment 2."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Outcome: gain 25 cents, gain 5 cents, break even, lose 5 cents, lose 25 cents (set in advance, equally often)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "FRN at Fz, scored base-to-peak as in Experiment 1, for each of the five outcomes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Results",
+              "quote": "presents the average FRN amplitudes for each type of feedback at Fz, where the FRN was maximal."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Psychophysiological recording, data reduction, and analysis",
+              "quote": "The FRN was then defined as the difference between the maximum value between 150 ms and 350 ms following feedback onset and the most negative point between this maximum and 350 ms following feedback onset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_multi_armed_bandit",
+        "hedvar_id": "",
+        "note": "A 5-door gambling task with predetermined, equally frequent outcomes; the catalog has no guessing or gambling-feedback task. The Multi-Armed Bandit Task is the nearest by game type (repeated choice among options with hidden payoffs), but it needs options that pay differently, and here every door pays alike."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "argues that a FRN is generated when outcomes are first evaluated as worse than expected."
+            }
+          ],
+          "reasoning": "The reinforcement learning account of the FRN that the study tests holds that it marks outcomes worse than expected."
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Holroyd and Coles (2002) subsequently argued that the FRN reflects the activity of a reinforcement learning system, and is used to adjust subsequent behavior."
+            }
+          ],
+          "reasoning": "The FRN is framed as the signal of a reinforcement learning system."
+        },
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These data suggest that the FRN reflects the early appraisal of feedback based on a binary classification of good versus bad outcomes."
+            }
+          ],
+          "reasoning": "The study is about how the received outcome is evaluated (good versus bad); the paper does not use this term."
+        }
+      ],
+      "participants": {
+        "n": 17,
+        "description": "Seventeen undergraduate students (12 women) at the University of Delaware, for extra credit in an upper-level psychology course; told they could earn 0 to 10 dollars in bonus money."
+      },
+      "recording": [
+        "EEG (Fz, FCz, Cz, Pz, mastoids; 200 Hz)",
+        "VEOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule option_set",
+          "proposed": "equivalent_options",
+          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, introduction",
+              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule tradeoff",
+          "proposed": "none_outcome_random",
+          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Experiment 2 is described by its differences from Experiment 1, so timing, keys, endowment, practice and payment are carried over from Experiment 1 (basis inferred). Not stated: which keys select the five doors; whether there was a practice block; the payment (the equal schedule gives a net of zero, so presumably 5 dollars); whether participants were debriefed; ages. The text says the break-even outcome was 'e.g., breaking even' and calls the loss-related negativity an ERN once in the introduction to Experiment 2. The results cite Fig. 2 where Fig. 3 is meant."
+    }
+  ]
+}

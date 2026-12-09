@@ -1040,8 +1040,8 @@
           ],
           "reasoning": "One letter per trial, each followed by a fixation cross."
         },
-        "target_rate": {
-          "value": "rare_target",
+        "target_stimulus_rate": {
+          "value": "rare",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1677,8 +1677,8 @@
           ],
           "reasoning": ""
         },
-        "target_rate": {
-          "value": "every_trial",
+        "target_stimulus_rate": {
+          "value": "frequent",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1693,7 +1693,7 @@
               "quote": "The Sustained Attention to response task (SART) is designed to measure a person’s ability to withhold responses to infrequent and unpredictable stimuli during a period of rapid and rhythmic responding to frequent stimuli."
             }
           ],
-          "reasoning": "The main response is the press, and it is called for on every digit but 3, that is on about nine digits in ten; a withheld press is not a response. The vocabulary note on target_rate codes Go/No-Go as every_trial with response_demand withhold_on_some, which is this design. The rareness of the no-go digit is recorded under the setting target_probability. The catalog record of the SART has rare_target."
+          "reasoning": "The main response is the press, and it is called for on every digit but 3, that is on about nine digits in ten; a withheld press is not a response. The vocabulary note on target_stimulus_rate codes Go/No-Go as frequent with response_demand withhold_on_some, which is this design. The rareness of the no-go digit is recorded under the setting target_probability. The catalog record of the SART has rare."
         }
       },
       "motivators": {
@@ -2281,8 +2281,8 @@
           ],
           "reasoning": ""
         },
-        "target_rate": {
-          "value": "every_trial",
+        "target_stimulus_rate": {
+          "value": "frequent",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [

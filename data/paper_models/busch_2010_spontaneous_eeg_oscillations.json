@@ -1,0 +1,854 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
+    "doi": "10.1073/pnas.1004801107",
+    "pmid": "",
+    "url": "https://doi.org/10.1073/pnas.1004801107",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supporting Information of the paper (SI Materials and Methods, Figs. S1-S5): the ROC analysis, the circular-to-linear correlation and further figures. Not saved, so not read.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG session",
+      "description": "One EEG session of the cued visual detection task, run as a series of runs of nine trials, each run opened by a central arrow cue. The number of runs, any practice and the length of the session are not stated.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Stimuli and Procedure",
+          "quote": "Each run comprised nine randomly interleaved trials: two for each combination of cue validity and hemifield and one catch trial without actual stimulus presentation."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, EEG Acquisition",
+          "quote": "Continuous EEG was acquired with a 64-channel ActiveTwo system (Biosemi)."
+        }
+      ],
+      "reasoning": "The paper describes one task and nothing else that participants did; it does not say whether the session had practice or how the runs were grouped, so the order of parts is not stated.",
+      "parts": [
+        {
+          "what": "cued visual detection of threshold light points",
+          "task_label": "Cued detection of threshold light flashes",
+          "catalog_task": "",
+          "note": "Runs of nine trials, each opened by an arrow cue; the number of runs is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Cued detection of threshold light flashes",
+      "experiment": "The only experiment and the only task of the paper.",
+      "summary": "At the start of each run a central arrow tells the participant to attend to the left or the right while keeping the eyes on a central cross. Over the next nine trials a tiny, very faint point of light flashes for 6 ms at the attended or the unattended side (or not at all), and the participant presses the space bar whenever they see one, wherever it is. The faintness is adjusted so that about half the flashes are seen.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Stimuli and Procedure",
+            "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+          }
+        ],
+        "reasoning": "Each flash is answered by applying an instructed rule (press if a light is seen) to the stimulus in front of the participant; nothing studied earlier is needed."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "All stimuli were presented on a black background on a 160-Hz cathode ray tube monitor."
+            }
+          ],
+          "reasoning": "The target is made hard to see by its low luminance alone, on a black background; no mask, noise, flanker or prime is described."
+        },
+        "cue": {
+          "value": "location_cue",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run started with the presentation of a central arrow pointing leftward or rightward, instructing participants to focus attention at the indicated location while maintaining central fixation."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Given that the cue was in fact not predictive of the occurrence of stimuli"
+            }
+          ],
+          "reasoning": "The arrow names a location, which is the nearest value, but it does not say where the target will appear: half the targets of a run come at the uncued side. It is an instruction to keep attention on one side for a whole run of nine trials, not a cue before each target. The gap is named in not_in_vocabulary."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Whether to press depends only on whether a light is seen now; nothing is held in mind to compare against."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run comprised nine randomly interleaved trials: two for each combination of cue validity and hemifield and one catch trial without actual stimulus presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The luminance of the stimuli was adjusted by running staircase procedures, such that observers detected only half of the stimuli (hits) and entirely missed the other half (misses)."
+            }
+          ],
+          "reasoning": "There is one key, pressed only when a flash is detected. Each run of nine trials has one catch trial with no flash, and by design about half of the flashes are too faint to be seen, so on some trials no response is made. This is the value the catalog gives detection answered with a single key (the Oddball Task: press for the target, nothing otherwise)."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Subjects performed a demanding visual detection task."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "whenever they detected any stimulus, irrespective of the stimulus’ location."
+            }
+          ],
+          "reasoning": "The response rule (press for any light, at either side) never changes. The side to attend changes from run to run, which is a change of where attention goes, not of what is done with the stimuli."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
+            }
+          ],
+          "reasoning": "Each flash is a trial, answered on its own, with 1.5 to 1.9 s between flashes; that is slower than one response per item."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each run of trials consisted of a symbolic cue followed by four targets at the cued location (attended), four targets at the uncued location (unattended), and one catch trial without a target in randomized order."
+            }
+          ],
+          "reasoning": "Eight of the nine trials of a run hold a target."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Subjects",
+              "quote": "Seventeen participants volunteered after giving written informed"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus"
+            }
+          ],
+          "reasoning": "Participants volunteered and nothing is won or lost. The instruction asks for speed, but there is no wrong key to trade speed against, and response times are not analysed; detection is the measure. So the instruction is read as the ordinary one, not an emphasis on speed over accuracy."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The task has no learning and no separate phases; the paper describes only the runs of cued detection trials."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Subjects detected brief light flashes that were presented peripherally at locations that were either attended or unattended."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "lights",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "A target was a very small point of light (diameter: 7′ visual angle) presented for 6 ms at an eccentricity of 5.7° visual angle to the left or to the right of the central fixation cross."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run started with the presentation of a central arrow pointing leftward or rightward"
+            }
+          ],
+          "reasoning": "The target is a formless point of light that flashes once, which is lights; it is drawn on the monitor rather than by a lamp, but the value is about what the stimulus is. The arrow cue is a symbol. The fixation cross is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose. The paper does not say whether participants were told that the cue does not predict where the target will be; leaving that unsaid is not deception as defined."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "All stimuli were presented on a black background on a 160-Hz cathode ray tube monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Participants were instructed to press the space bar"
+            }
+          ],
+          "reasoning": "The space bar is a key of a keyboard; the CRT monitor is the computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run comprised nine randomly interleaved trials: two for each combination of cue validity and hemifield and one catch trial without actual stimulus presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The targets’ luminance was determined with an adaptive staircase procedure (50), which found the individual luminance threshold at which 50% of the stimuli were detected."
+            }
+          ],
+          "reasoning": "The program sets the pace: the next flash comes 1.5 to 1.9 s after the last whether or not the participant pressed (inferred from the random interval and from targets that are missed by design). Validity, hemifield and catch trials are mixed within a run. Luminance follows a staircase. The attended side is constant within a run but is not a condition the paper compares, so blocked_trials is not listed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback; none is assumed."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Subjects",
+              "quote": "subjects in the sample (5 female; mean age 26 y; 11 right handed)."
+            }
+          ],
+          "reasoning": "Only the mean age (26 years) is given; the range is not, so some participants may have been over 30."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "6",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "A target was a very small point of light (diameter: 7′ visual angle) presented for 6 ms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "7",
+          "unit": "arcmin diameter",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "A target was a very small point of light (diameter: 7′ visual angle)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "5.7, left or right of fixation",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "at an eccentricity of 5.7° visual angle to the left or to the right of the central fixation cross."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "luminance at each participant's 50% detection threshold, set by four separate QUEST staircases (one per cue validity x hemifield)",
+          "unit": "luminance",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The targets’ luminance was determined with an adaptive staircase procedure (50), which found the individual luminance threshold at which 50% of the stimuli were detected. Four separate staircases were run: one for each combination of cue validity and hemifield."
+            }
+          ],
+          "reasoning": "Reference 50 of the paper is Watson and Pelli's QUEST. The luminance values themselves are shown only in Fig. 1."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1500-1900, random",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
+            }
+          ],
+          "reasoning": "The paper calls it the interstimulus interval; each flash is answered on its own, so it is the time between trials."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50 (4 valid and 4 invalid targets per run)",
+          "unit": "% valid of target trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each run of trials consisted of a symbolic cue followed by four targets at the cued location (attended), four targets at the uncued location (unattended), and one catch trial without a target in randomized order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "8 of 9 trials (1 catch trial per run)",
+          "unit": "trials with a target",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run comprised nine randomly interleaved trials: two for each combination of cue validity and hemifield and one catch trial without actual stimulus presentation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "9 per run; the number of runs and the total are not stated",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run comprised nine randomly interleaved trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "d' of at least 0.5 to be kept in the sample",
+          "unit": "d'",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Subjects",
+              "quote": "Two other subjects were excluded owing to poor behavioral performance (d′ <0.5), which prevented the staircase from converging"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A central fixation cross on a black screen, a central arrow pointing left or right at the start of each run, and a tiny near-threshold point of light flashed 5.7 degrees left or right of fixation.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A run starts with a central arrow pointing left or right; the participant is to focus attention on that side while keeping the eyes on the central fixation cross.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run started with the presentation of a central arrow pointing leftward or rightward, instructing participants to focus attention at the indicated location while maintaining central fixation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Nine trials follow in random order: on eight a tiny point of light flashes for 6 ms, four times at the cued side and four at the other side; on one (the catch trial) nothing is shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each run of trials consisted of a symbolic cue followed by four targets at the cued location (attended), four targets at the uncued location (unattended), and one catch trial without a target in randomized order."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "A target was a very small point of light (diameter: 7′ visual angle) presented for 6 ms at an eccentricity of 5.7° visual angle to the left or to the right of the central fixation cross."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the space bar as fast as possible whenever a light is seen, on either side.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next trial comes 1.5 to 1.9 s later, at a random interval.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Across runs, the luminance of the light at each combination of cued or uncued side and left or right hemifield is adjusted by its own staircase so that about half the flashes are seen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "The targets’ luminance was determined with an adaptive staircase procedure (50), which found the individual luminance threshold at which 50% of the stimuli were detected. Four separate staircases were run: one for each combination of cue validity and hemifield."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Cue validity: target at the cued side (valid, attended), target at the uncued side (invalid, unattended)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Targets were then presented either at the cued location (valid; attended) or at the uncued location (invalid; unattended)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target hemifield: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "two for each combination of cue validity and hemifield"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cued side for the run: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "Each run started with the presentation of a central arrow pointing leftward or rightward"
+            }
+          ],
+          "reasoning": "The paper uses this factor in the analysis of alpha power ipsilateral and contralateral to the attended side; how the cued side was ordered across runs is not stated."
+        },
+        {
+          "text": "Trial type: target, catch trial with no target",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "one catch trial without actual stimulus presentation."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Luminance detection threshold (50%) for each cue validity and hemifield, from the staircases",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "Attention was effectively allocated on the cued location, as assessed by the lower detection threshold for cued vs. uncued stimuli"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Hit rate (detection of each target, hit or miss) and false-alarm rate on catch trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "The overall false-alarm rate was 1.8%."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "The staircase procedures were successful at keeping detection performance fixed at 50% in all experimental conditions (attended and unattended) and across hemifields (left and right)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP amplitudes at posterior-parietal channels, 200-270 ms and 400-520 ms, for hits and misses, attended and unattended",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Event-Related Potentials",
+              "quote": "ERPs were tested statistically after data were averaged across channels in a posterior–parietal region of interest (Fig. 2) and sampling points in the time windows from 200 ms to 270 ms and from 400 ms to 520 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Single-trial global field power (GFP) after the target, at the time it best predicts hit or miss",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Electrophysiological Results",
+              "quote": "As a measure for the EEG response, we used global field power (GFP)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Prestimulus EEG phase (wavelet, 2-50 Hz) and its circular-linear correlation with GFP, and phase differences between hits and misses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Time-Frequency Analysis",
+              "quote": "Phase and power were computed by means of a continuous wavelet transform of single-trial data for the frequency range from 2 to 50 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Electrophysiological Results",
+              "quote": "Here we used the circular-to-linear correlation (SI Materials and Methods) between prestimulus phase (circular) and poststimulus GFP (linear)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Prestimulus spectral power (alpha) for hits vs misses and at channels ipsilateral vs contralateral to the attended side",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Analysis of Spectral Power",
+              "quote": "Spectral power was tested for effects of perception by computing two-sample t tests between hits and misses after data were averaged across a time–frequency window from −400 to 0 ms."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_posner_spatial_cueing",
+        "hedvar_id": "",
+        "note": "A Posner detection task with a central arrow cue, but the cue is given once per run of nine trials, does not predict the target side (50% valid), the targets are held at each participant's 50% luminance threshold by staircases, and the measures are thresholds and hit rates rather than response times."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "An important effect of sustained attention is the facilitation of perception."
+            }
+          ],
+          "reasoning": "The paper frames the attended side as held by sustained, voluntary attention."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "One mechanism that limits this input to a manageable amount is selective attention—the ability to enhance processing of a particular object or location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "One mechanism that limits this input to a manageable amount is selective attention"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "An important effect of sustained attention is the facilitation of perception."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Most importantly, phase can also influence whether a stimulus is perceived at all"
+            }
+          ],
+          "reasoning": "Hits and misses of physically identical threshold flashes are contrasted, which is a contrast of seen versus unseen stimuli."
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 13,
+        "description": "Seventeen volunteers, normal or corrected-to-normal vision; two excluded for EEG artifacts in more than 50% of trials and two for d' below 0.5, leaving 13 (5 female; mean age 26 years; 11 right-handed)."
+      },
+      "recording": [
+        "EEG (64 channels, Biosemi ActiveTwo, 1024 Hz)",
+        "EOG (vertical and horizontal)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule cue",
+          "proposed": "attend_instruction_cue",
+          "description": "A cue that tells the player where (or to what) to direct attention for the coming trial or run, without saying where or what the target will be: targets come equally at the cued and the uncued place and all must be reported. Differs from location_cue, which says where the target will appear. Another task in the class: dichotic listening with an instruction to attend one ear while targets in both ears are reported. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Given that the cue was in fact not predictive of the occurrence of stimuli"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "and to keep attention deployed at that location while a stream of stimuli was presented at either the attended or an unattended location."
+            }
+          ],
+          "reasoning": "The arrow comes once per run of nine trials and is an instruction to attend, not a prediction of the target side."
+        }
+      ],
+      "notes": "The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. The catalog's standard form is combined with a fixation game; here keeping the eyes on the cross is an instruction, said in the procedure, as the brief requires. No dataset was used."
+    }
+  ]
+}

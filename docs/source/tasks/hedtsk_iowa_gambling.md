@@ -98,6 +98,10 @@ variant is `hedvar_<task>__<variant>`.
   - The win and loss amounts and probabilities of each deck are stated before play, so the options are described rather than discovered.
 ```
 
+## Studies compared with this task
+
+- [Yeung and Sanfey (2004)](../papers/yeung_2004_independent_coding_reward.md), Gambling game with two colored cards (chosen and alternative outcomes): new variant; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

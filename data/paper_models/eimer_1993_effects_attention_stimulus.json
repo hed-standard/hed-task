@@ -1,0 +1,2123 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/Nogo task. Biological Psychology, 35(2), 123-138.",
+    "doi": "10.1016/0301-0511(93)90009-W",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/0301-0511(93)90009-W",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF with pdftotext from an older OCR, with some wrong letters.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "experiment I session",
+      "description": "Three training blocks, then 24 blocks of 60 trials (2.5 min each) of the cued go/nogo task; after block 12 the go and nogo letters swap roles.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "The order of response assignments was balanced across subjects."
+        }
+      ],
+      "reasoning": "Which letter is go in the first half is balanced across subjects; the paper does not say whether all subjects ran in one sitting.",
+      "parts": [
+        {
+          "what": "training blocks",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Three blocks, run because holding fixation was hard at first; their content is not described."
+        },
+        {
+          "what": "cued go/nogo blocks, first response assignment",
+          "task_label": "Cued Go/Nogo letter task, experiment I",
+          "catalog_task": "",
+          "note": "Blocks 1-12."
+        },
+        {
+          "what": "cued go/nogo blocks, letters swapped",
+          "task_label": "Cued Go/Nogo letter task, experiment I",
+          "catalog_task": "",
+          "note": "Blocks 13-24."
+        }
+      ]
+    },
+    {
+      "label": "experiment II session",
+      "description": "A separate group of six subjects. Three training blocks, then 24 blocks of 60 trials (2.5 min each) of the cued go/nogo task; after block 12 the go and nogo letters swap roles.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.1.3 Procedure",
+          "quote": "The order of response assignments was balanced across subjects."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+          "quote": "These were identical to experiment I."
+        }
+      ],
+      "reasoning": "Which letter is go in the first half is balanced across subjects; the paper does not say whether all subjects ran in one sitting.",
+      "parts": [
+        {
+          "what": "training blocks",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Three blocks, run because holding fixation was hard at first; their content is not described."
+        },
+        {
+          "what": "cued go/nogo blocks, first response assignment",
+          "task_label": "Cued Go/Nogo letter task, experiment II",
+          "catalog_task": "",
+          "note": "Blocks 1-12."
+        },
+        {
+          "what": "cued go/nogo blocks, letters swapped",
+          "task_label": "Cued Go/Nogo letter task, experiment II",
+          "catalog_task": "",
+          "note": "Blocks 13-24."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Cued Go/Nogo letter task, experiment I",
+      "experiment": "Experiment I: six subjects; nogo letters on about a quarter of the trials (36 valid go, 8 valid nogo, 8 invalid go and 8 invalid nogo trials in each block of 60).",
+      "summary": "An arrow in the middle of the screen points left or right; 0.9 s after it appears, the letter M or W is flashed 6 degrees to the left or right, on the side the arrow pointed to on about three trials in four. For the go letter (about three trials in four) the participant presses the button under the hand on the letter's side; for the nogo letter they do nothing. Halfway through, the two letters swap roles.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "Subjects had to react to a specific letter and to withhold reaction to another letter."
+          }
+        ],
+        "reasoning": "Each letter is answered by a fixed rule, from the letter and its side alone."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Since the required response to Go stimuli was dependent on their position, the cue pointed to the correct response side on valid trials."
+            }
+          ],
+          "reasoning": "No flankers, mask or irrelevant feature compete with the letter. On invalid trials the arrow points to the side, and so to the hand, opposite the letter, so it favours the wrong hand; that is the effect of the location cue, recorded under cue, and not a separate competitor."
+        },
+        "cue": {
+          "value": "location_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The cue indicated the likely position of the following letter stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": "A central arrow says where the letter will probably appear; it is right on about 75 percent of the trials. Because the go response is made with the hand on the letter's side, a valid arrow also points to the hand that may be needed."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The response depends only on the letter on the screen and its side."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Responses had to be withheld when a Nogo stimulus appeared, regardless of its location."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Subjects had to react to a specific letter and to withhold reaction to another letter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The participant sorts the letter into go or nogo by its identity and, for a go letter, gives the response of the side it appeared on; both are features of the stimulus, which classify covers."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The paper gives the response rule as what subjects were to do."
+        },
+        "rule_stability": {
+          "value": "changes_by_block",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            }
+          ],
+          "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            }
+          ],
+          "reasoning": "Each trial is one arrow and one letter, with 2 s before the next arrow."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Thus, on 44 out of 60 trials, a response was required, and on the same number of trials, a letter was preceded by a correct cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": "A response is required on 44 of 60 trials, about 75 percent: most trials."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, loss or emphasis on speed or accuracy is mentioned. The subjects were paid for taking part, which is not a motivator within the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The training blocks are practice of the same task, and the halves before and after the swap are one task with a changed rule, not learning and test phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Stimuli were presented white-on-gray on a computer display."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            }
+          ],
+          "reasoning": "The targets are the letters M and W; the cue is an arrow."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is arranged to mislead the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Stimuli were presented white-on-gray on a computer display."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The subject was seated in a dimly lit, electrically-shielded and sound-attenuated cabin, with response buttons under the left and right hand."
+            }
+          ],
+          "reasoning": "One response button under each hand; the stimuli are on a computer display."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "In 36 out of 60 trials (60%) of each block, the imperative stimulus was a valid Go letter, while the stimulus categories “Valid-Nogo”, “ Invalid-Go” and “Invalid-Nogo” each appeared eight times per block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "that pointed on a random basis either to the left or to the right side (0.5 probability each)."
+            }
+          ],
+          "reasoning": "The next arrow comes 2 s after the letter whether or not the participant responds, and go, nogo, valid and invalid trials are mixed within each block. The swap of the go and nogo letters between the two halves is a rule change, recorded under rule_stability, not a blocked condition."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention feedback of any kind."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.1 Subjects",
+              "quote": "Thus six subjects (2 female), aged 25-31 years (mean age: 27.7 years), remained in the sample."
+            }
+          ],
+          "reasoning": "Ages 25 to 31, mean 27.7: mostly young adults, the oldest 31."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "go 44 of 60 trials (about 75%), nogo 16 of 60 trials (about 25%)",
+          "unit": "trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "In 36 out of 60 trials (60%) of each block, the imperative stimulus was a valid Go letter, while the stimulus categories “Valid-Nogo”, “ Invalid-Go” and “Invalid-Nogo” each appeared eight times per block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Thus, on 44 out of 60 trials, a response was required, and on the same number of trials, a letter was preceded by a correct cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "44 of 60 (about 75%) valid cues",
+          "unit": "trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Thus, on 44 out of 60 trials, a response was required, and on the same number of trials, a letter was preceded by a correct cue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": "Cue validity: the share of trials on which the arrow points to the letter's side."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200 (arrow cue)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100 (letter)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "700 (arrow offset to letter onset)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            }
+          ],
+          "reasoning": "The blank time between the cue and the target within a trial."
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "900 (arrow onset to letter onset)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            }
+          ],
+          "reasoning": "200 ms of arrow plus 700 ms from arrow offset to letter onset."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2 (letter offset to next arrow onset)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            }
+          ],
+          "reasoning": "The paper calls it the interval between letter offset and onset of the next arrow."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "6 (letter centre left or right of fixation)",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "1 x 1 (letter)",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            }
+          ],
+          "reasoning": "The extracted text reads the second 1 as the letter l; 1 by 1 degree is meant."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "24 blocks of 60 (1440), after three training blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "block consisting of 60 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2.5",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_changes",
+          "value": "1 (go and nogo letters swapped after block 12)",
+          "unit": "reversals",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A central fixation point, a central arrow pointing left or right, and the uppercase letters M and W (1 by 1 degree, white on gray) 6 degrees left or right of fixation.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dim, shielded cabin 100 cm from the screen, one response button under each hand, and keeps the eyes on a central point throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The subject was seated in a dimly lit, electrically-shielded and sound-attenuated cabin, with response buttons under the left and right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The display was placed 100 cm in front of the subject’s eyes and carefully positioned so that the stimuli occurred on the subject’s horizontal straight-ahead line of sight."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were instructed to maintain their fixation upon a central point."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three training blocks are run first, because holding fixation was hard for most subjects at the start.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial: a central arrow pointing left or right (at random) is shown for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "that pointed on a random basis either to the left or to the right side (0.5 probability each)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "700 ms after the arrow goes off, the letter M or W is shown for 100 ms, 6 degrees to the left or right of fixation, on the side the arrow pointed to on about 75 percent of the trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the letter is the go letter, the participant presses the button with the hand on the letter's side; if it is the nogo letter, the participant does nothing, whichever side it is on.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Responses had to be withheld when a Nogo stimulus appeared, regardless of its location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next arrow comes 2 s after the letter goes off.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Blocks of 60 trials last 2.5 min; after 12 of the 24 blocks the go and nogo letters swap roles, in an order balanced across subjects.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "block consisting of 60 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Go/nogo letter (response assignment): go on about 75%, nogo on about 25% of trials (the share differs from experiment II, between groups)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The a priori probability of Go and Nogo stimuli was varied between experiments I and II."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue validity: valid (arrow to the letter's side, 44 of 60), invalid (arrow to the other side, 16 of 60)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Thus, on 44 out of 60 trials, a response was required, and on the same number of trials, a letter was preceded by a correct cue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Letter side: left, right (equally often)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Which letter is go: M or W, swapped after half of the blocks; order balanced across subjects",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Half of the experiment: blocks 1-12, blocks 13-24 (an analysis factor)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "For each condition, separate averages were computed for the first half (blocks 1-12) and second half (blocks 13-24) of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time to go letters, valid against invalid",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Reaction times were recorded for each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.1.1 Reaction times",
+              "quote": "RTs to invalid Go letters were significantly longer than to valid letters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response errors (false alarms to nogo letters, false presses and misses on go trials) and their reaction times",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "trials on which an overt response error was recorded (false button press or miss in the case of Go trials, false alarm in the case of Nogo trials) were excluded from further analysis."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.1.1 Reaction times",
+              "quote": "Overt error reaction occurred in only 5% of the trials."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.1.1 Reaction times",
+              "quote": "70% of the false alarms occurred in response to valid Nogo stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP peak and mean amplitudes of P1 and N1 (occipital), P2, N2 and P3 at FZ, CZ, PZ, O1 and O2, and N2 and P3 peak latencies",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Peak and mean amplitude values were determined within the following intervals: SO-130 ms (Pl), 130-180 ms (Nl), 200-260 ms (P2), 250-310 ms (N2), and 300-550 ms (P3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Peak latencies were determined for the N2 and P3 time windows."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean amplitude of the nogo-minus-go difference wave in the N2 range, valid against invalid",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Effects of attention on the Nogo-induced N2 modulations were measured by performing repeated measures ANOVAs on the Go/Nogo difference waves for the factor cue validity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Lateralized readiness potential (bipolar C3'-C4'), recorded but not reported in this paper",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "To obtain the lateralized readiness potential, a bipolar recording was made from C3’-C4’"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "A go/no-go task on letters (nogo on about 25 percent of trials) with a Posner-style central arrow that says where the letter will appear (75 percent valid), the go response made with the hand on the letter's side, and the go and nogo letters swapped halfway. The catalog's Cued Go/No-Go variant cues whether to respond, not where the target will be, so none of the listed variants is this one."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These results are discussed in terms of “Response Mismatch” and action inhibition processes."
+            }
+          ],
+          "reasoning": "The nogo N2 is discussed as a sign of action inhibition."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The precue was supposed to influence the direction of spatial selective attention."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "We employed a variant of the Posner paradigm (Posner, Nissen & Ogden, 1978)."
+            }
+          ],
+          "reasoning": "A central-arrow cueing design, which orients attention to the cued side."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Since the cue also indicated the correct response side on valid Go trials, part of the observed RT benefit might be due to selective motor preparation in the cue-target interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 6,
+        "description": "Seven paid volunteers; one excluded because more than 40% of trials had ocular artifacts, leaving six subjects (2 female), aged 25-31 years (mean age: 27.7 years), all right-handed, with normal or corrected-to-normal vision."
+      },
+      "recording": [
+        "EEG (FZ, CZ, PZ, O1, O2, referenced to the right earlobe; bipolar C3'-C4' for the lateralized readiness potential)",
+        "EOG (horizontal and vertical)",
+        "Reaction times"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the wording of the instructions, any emphasis on speed or accuracy, a response deadline, feedback, how subjects were told of the swap of the letters after block 12, what the three training blocks contained, and the look of the fixation point. The excluded subject is described in a sentence the extraction broke apart. The citation's issue number (2) is not in the extracted text."
+    },
+    {
+      "task_label": "Cued Go/Nogo letter task, experiment II",
+      "experiment": "Experiment II: a second group of six subjects; the same task with go and nogo letters equally likely (22 valid go, 22 valid nogo and 16 invalid trials in each block of 60).",
+      "summary": "An arrow in the middle of the screen points left or right; 0.9 s after it appears, the letter M or W is flashed 6 degrees to the left or right, on the side the arrow pointed to on about three trials in four. For the go letter the participant presses the button under the hand on the letter's side; for the nogo letter, now as often as the go letter, they do nothing. Halfway through, the two letters swap roles.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "Subjects had to react to a specific letter and to withhold reaction to another letter."
+          }
+        ],
+        "reasoning": "Each letter is answered by a fixed rule, from the letter and its side alone."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Since the required response to Go stimuli was dependent on their position, the cue pointed to the correct response side on valid trials."
+            }
+          ],
+          "reasoning": "No flankers, mask or irrelevant feature compete with the letter. On invalid trials the arrow points to the side, and so to the hand, opposite the letter, so it favours the wrong hand; that is the effect of the location cue, recorded under cue, and not a separate competitor."
+        },
+        "cue": {
+          "value": "location_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The cue indicated the likely position of the following letter stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": "A central arrow says where the letter will probably appear; it is right on about 75 percent of the trials. Because the go response is made with the hand on the letter's side, a valid arrow also points to the hand that may be needed. Experiment II used the same stimuli, apparatus and procedure, apart from the share of nogo trials."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The response depends only on the letter on the screen and its side."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Responses had to be withheld when a Nogo stimulus appeared, regardless of its location."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Subjects had to react to a specific letter and to withhold reaction to another letter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The participant sorts the letter into go or nogo by its identity and, for a go letter, gives the response of the side it appeared on; both are features of the stimulus, which classify covers."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            }
+          ],
+          "reasoning": "The paper gives the response rule as what subjects were to do."
+        },
+        "rule_stability": {
+          "value": "changes_by_block",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            }
+          ],
+          "reasoning": "Each trial is one arrow and one letter, with 2 s before the next arrow."
+        },
+        "target_stimulus_rate": {
+          "value": "balanced",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "the probability of Nogo trials was raised to 50%, Nogo trials being thereby equiprobable to Go trials."
+            }
+          ],
+          "reasoning": "The go stimulus, which calls for the main response, is shown on half of the trials: neither the usual case nor the exception. In experiment I it is shown on about 75 percent of the trials (`frequent`)."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, loss or emphasis on speed or accuracy is mentioned. The subjects were paid for taking part, which is not a motivator within the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The training blocks are practice of the same task, and the halves before and after the swap are one task with a changed rule, not learning and test phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Stimuli were presented white-on-gray on a computer display."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            }
+          ],
+          "reasoning": "The targets are the letters M and W; the cue is an arrow."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is arranged to mislead the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Stimuli were presented white-on-gray on a computer display."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The subject was seated in a dimly lit, electrically-shielded and sound-attenuated cabin, with response buttons under the left and right hand."
+            }
+          ],
+          "reasoning": "One response button under each hand; the stimuli are on a computer display."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "In 36 out of 60 trials (60%) of each block, the imperative stimulus was a valid Go letter, while the stimulus categories “Valid-Nogo”, “ Invalid-Go” and “Invalid-Nogo” each appeared eight times per block."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "that pointed on a random basis either to the left or to the right side (0.5 probability each)."
+            }
+          ],
+          "reasoning": "The next arrow comes 2 s after the letter whether or not the participant responds, and go, nogo, valid and invalid trials are mixed within each block. The swap of the go and nogo letters between the two halves is a rule change, recorded under rule_stability, not a blocked condition."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention feedback of any kind."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.1 Subjects",
+              "quote": "Six paid subjects (2 female), aged 24-41 years (mean age: 34.8 years),"
+            }
+          ],
+          "reasoning": "Ages 24 to 41, mean 34.8: young adults and adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "go 30 of 60 trials (50%), nogo 30 of 60 trials (50%)",
+          "unit": "trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "the probability of Nogo trials was raised to 50%, Nogo trials being thereby equiprobable to Go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "This resulted in a total of 22 Valid-Go trials (instead of 36 validly indicated Go trials in experiment I) and 22 Valid-Nogo trials (as compared with 8 Valid-Nogo trials in experiment I)."
+            }
+          ],
+          "reasoning": "22 valid go plus 22 valid nogo plus 16 invalid trials; with nogo at 50 percent the 16 invalid trials split 8 go and 8 nogo (inferred)."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "44 of 60 (about 75%) valid cues",
+          "unit": "trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "The ratio of valid trials to invalid trials was kept constant at 44/16"
+            }
+          ],
+          "reasoning": "Cue validity: the share of trials on which the arrow points to the letter's side."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200 (arrow cue)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100 (letter)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "700 (arrow offset to letter onset)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "The blank time between the cue and the target within a trial."
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "900 (arrow onset to letter onset)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "200 ms of arrow plus 700 ms from arrow offset to letter onset."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2 (letter offset to next arrow onset)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "The paper calls it the interval between letter offset and onset of the next arrow."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "6 (letter centre left or right of fixation)",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_size",
+          "value": "1 x 1 (letter)",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "The extracted text reads the second 1 as the letter l; 1 by 1 degree is meant."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "24 blocks of 60 (1440), after three training blocks",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "block consisting of 60 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "Experiment II is said to have the procedure of experiment I."
+        },
+        {
+          "setting": "block_duration",
+          "value": "2.5",
+          "unit": "min",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "Experiment II is said to have the procedure of experiment I."
+        },
+        {
+          "setting": "number_of_changes",
+          "value": "1 (go and nogo letters swapped after block 12)",
+          "unit": "reversals",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "Stimuli and apparatus were identical to those in experiment I, except that"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.3 Procedure, recording and data analysis",
+              "quote": "These were identical to experiment I."
+            }
+          ],
+          "reasoning": "Experiment II is said to have the procedure of experiment I."
+        }
+      ],
+      "material": "A central fixation point, a central arrow pointing left or right, and the uppercase letters M and W (1 by 1 degree, white on gray) 6 degrees left or right of fixation.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dim, shielded cabin 100 cm from the screen, one response button under each hand, and keeps the eyes on a central point throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The subject was seated in a dimly lit, electrically-shielded and sound-attenuated cabin, with response buttons under the left and right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The display was placed 100 cm in front of the subject’s eyes and carefully positioned so that the stimuli occurred on the subject’s horizontal straight-ahead line of sight."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were instructed to maintain their fixation upon a central point."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three training blocks are run first, because holding fixation was hard for most subjects at the start.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Because this proved to be difficult at the beginning for most subjects, three training blocks were run at the beginning of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial: a central arrow pointing left or right (at random) is shown for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "that pointed on a random basis either to the left or to the right side (0.5 probability each)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "700 ms after the arrow goes off, the letter M or W is shown for 100 ms, 6 degrees to the left or right of fixation, on the side the arrow pointed to on about 75 percent of the trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "700 ms after cue offset, an uppercase letter (either M or W) appeared 6” to the left or right of fixation for 100 ms, subtending a visual angle of 1” x l”, and designated as Go or Nogo stimulus, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "This resulted in an overall cue validity and response probability of approximately 75%, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the letter is the go letter, the participant presses the button with the hand on the letter's side; if it is the nogo letter, the participant does nothing, whichever side it is on.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Subjects were to respond with the right hand when a Go stimulus appeared on the right side of the display and with the left hand when it appeared on the left side."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Responses had to be withheld when a Nogo stimulus appeared, regardless of its location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next arrow comes 2 s after the letter goes off.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.2 Stimuli and apparatus",
+              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Blocks of 60 trials last 2.5 min; after 12 of the 24 blocks the go and nogo letters swap roles, in an order balanced across subjects.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Twenty-four experimental blocks of 2.5 min duration each were run"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "block consisting of 60 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Go/nogo letter (response assignment): go on 50%, nogo on 50% of trials (the share differs from experiment I, between groups)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2.2 Stimuli and apparatus",
+              "quote": "the probability of Nogo trials was raised to 50%, Nogo trials being thereby equiprobable to Go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The a priori probability of Go and Nogo stimuli was varied between experiments I and II."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue validity: valid (arrow to the letter's side, 44 of 60), invalid (arrow to the other side, 16 of 60)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Thus, on 44 out of 60 trials, a response was required, and on the same number of trials, a letter was preceded by a correct cue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Letter side: left, right (equally often)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "Letters appeared with equal probability on the left and right side and were preceded either by an arrow pointing to the side where the letter appeared (valid stimuli) or by an arrow pointing to the opposite side (invalid stimuli)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Which letter is go: M or W, swapped after half of the blocks; order balanced across subjects",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "After twelve blocks, response assignment (Go vs. Nogo) was reversed between the letters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.3 Procedure",
+              "quote": "The order of response assignments was balanced across subjects."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Half of the experiment: blocks 1-12, blocks 13-24 (an analysis factor)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "For each condition, separate averages were computed for the first half (blocks 1-12) and second half (blocks 13-24) of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time to go letters, valid against invalid",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Reaction times were recorded for each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.2.1 Reaction times",
+              "quote": "RTs to valid target letters were again faster than to invalid letters"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response errors (false alarms to nogo letters, false presses and misses on go trials) and their reaction times",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "trials on which an overt response error was recorded (false button press or miss in the case of Go trials, false alarm in the case of Nogo trials) were excluded from further analysis."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.2.1 Reaction times",
+              "quote": "Although half of the trials were Nogo trials, the rate of overt response error (6.5%) was comparable with that for experiment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP peak and mean amplitudes of P1 and N1 (occipital), P2, N2 and P3 at FZ, CZ, PZ, O1 and O2, and N2 and P3 peak latencies",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Peak and mean amplitude values were determined within the following intervals: SO-130 ms (Pl), 130-180 ms (Nl), 200-260 ms (P2), 250-310 ms (N2), and 300-550 ms (P3)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Peak latencies were determined for the N2 and P3 time windows."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean amplitude of the nogo-minus-go difference wave in the N2 range, valid against invalid",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "Effects of attention on the Nogo-induced N2 modulations were measured by performing repeated measures ANOVAs on the Go/Nogo difference waves for the factor cue validity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Lateralized readiness potential (bipolar C3'-C4'), recorded but not reported in this paper",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1.4 Recording and data analysis",
+              "quote": "To obtain the lateralized readiness potential, a bipolar recording was made from C3’-C4’"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "A go/no-go task on letters (nogo on 50 percent of trials) with a Posner-style central arrow that says where the letter will appear (75 percent valid), the go response made with the hand on the letter's side, and the go and nogo letters swapped halfway. The catalog's Cued Go/No-Go variant cues whether to respond, not where the target will be, so none of the listed variants is this one."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These results are discussed in terms of “Response Mismatch” and action inhibition processes."
+            }
+          ],
+          "reasoning": "The nogo N2 is discussed as a sign of action inhibition."
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The precue was supposed to influence the direction of spatial selective attention."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "We employed a variant of the Posner paradigm (Posner, Nissen & Ogden, 1978)."
+            }
+          ],
+          "reasoning": "A central-arrow cueing design, which orients attention to the cued side."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Since the cue also indicated the correct response side on valid Go trials, part of the observed RT benefit might be due to selective motor preparation in the cue-target interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 6,
+        "description": "Six paid subjects (2 female), aged 24-41 years (mean age: 34.8 years), all right-handed, with normal or corrected-to-normal vision; a different group from experiment I as far as the paper says."
+      },
+      "recording": [
+        "EEG (FZ, CZ, PZ, O1, O2, referenced to the right earlobe; bipolar C3'-C4' for the lateralized readiness potential)",
+        "EOG (horizontal and vertical)",
+        "Reaction times"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The paper says only that stimuli, apparatus, procedure, recording and analysis were identical to experiment I apart from the share of nogo trials, so the block count, block length, training and reversal are carried over from experiment I. The split of the 16 invalid trials into 8 go and 8 nogo is inferred from the 50 percent nogo share. The paper does not say whether any experiment I subject took part again, the instructions' wording, any emphasis on speed, a response deadline, feedback, or how subjects were told of the swap of the letters. The fixation point is not described beyond a central point."
+    }
+  ]
+}

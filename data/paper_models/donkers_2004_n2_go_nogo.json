@@ -1,0 +1,1986 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks reflects conflict monitoring not response inhibition. Brain and Cognition, 56(2), 165-176.",
+    "doi": "10.1016/j.bandc.2004.04.005",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.bandc.2004.04.005",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. No supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "test day",
+      "description": "Two training sessions and two experimental sessions: the maximum force of each hand is measured, then a training block of white arrows only, one practice run of the first task and its seven experimental blocks; after a 15-min break, a second training session (white arrows only, then practice of the second task) and its seven blocks. Short breaks follow every block of 150 trials.",
+      "order": "randomized",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "Each participant took part in two training sessions and two experimental sessions."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "maximum force was recorded for the right and the left hand."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "The training sessions always started with only white arrows (go signals) to which the participants had to respond as fast as possible."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "After this training block the go/no-go or go/GO task was practiced once and then the first experimental session of the corresponding task was presented to the participants."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "After a 15-min break the second training session started with either the go/no-go or the go/GO task and then the corresponding second experimental session started."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "After every block of 150 trials a short break was given to the participants."
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental design and procedure",
+          "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+        }
+      ],
+      "reasoning": "Which task came first was randomised between participants; within each task the order of 80% and 50% blocks varied randomly. The paper does not say whether the four sessions were on one day; the 15-min break between them suggests one visit.",
+      "parts": [
+        {
+          "what": "measurement of the maximum voluntary force of each hand",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "In the first training session; sets the force limits of both tasks."
+        },
+        {
+          "what": "training block: white arrows only, respond as fast as possible",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Starts each training session."
+        },
+        {
+          "what": "practice of the first task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The first task is go/no-go or go/GO, randomised between participants; practised once. The parts are listed in time order with the two tasks in one of their two orders."
+        },
+        {
+          "what": "go/no-go task, first or second",
+          "task_label": "Go/no-go task (white go arrows, red no-go arrows)",
+          "catalog_task": "",
+          "note": "7 blocks of 150 trials; it comes first for some participants and second for others, the order randomised."
+        },
+        {
+          "what": "break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "15 min."
+        },
+        {
+          "what": "training block: white arrows only, then practice of the second task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "go/GO task, second or first",
+          "task_label": "Go/GO task (white go arrows, green GO arrows answered with maximal force)",
+          "catalog_task": "",
+          "note": "7 blocks of 150 trials; it takes the other place, before the break or after it."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Go/no-go task (white go arrows, red no-go arrows)",
+      "experiment": "The only experiment; one of its two tasks, run as seven consecutive blocks before or after the go/GO task, with the order randomised between participants.",
+      "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is red the participant does not press. A plot of the force appears after a correct press, a black screen after an error.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+          },
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+          }
+        ],
+        "reasoning": "Each arrow calls for one response, chosen by a rule the participant was given; the answer depends only on the arrow in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            }
+          ],
+          "reasoning": "Only a single arrow is shown and nothing else on the screen favours another response. The pull of the frequent go response in the 80% blocks is the prepotency the design sets through the go probability (target_probability), not a competing item, as in the catalog Go/No-Go."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "The trial timing names only the arrow, the interval and the feedback; no warning or cue before the arrow is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "The response depends on the direction and color of the arrow on the screen alone."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task, a response to a go stimulus was considered correct when the response force was between 25% and 50% of MVF. A successful no-go trial was produced when response force remained below 2% of MVF."
+            }
+          ],
+          "reasoning": "No response is made to the red no-go arrows; a no-go trial counts as successful when the force stays below 2% of the participant's maximum."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "Each arrow is classified twice: its direction picks the hand and its color picks the kind of response."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "The participants were asked to respond by the arrow's direction and color; the rule was given, and practised before each task."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": "The mapping of colors and directions to responses stays the same within the task. The go probability changes between blocks, which is a change of the trial mix and not of the rule; the other task is modeled as its own entry."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "Each trial has an arrow, an interval, feedback and an intertrial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            }
+          ],
+          "reasoning": "The white go arrow, which calls for the normal response, is shown on 80% of the trials in one condition (`frequent`) and on 50% in the other (`balanced`). A rule takes one value, so `frequent` is given and the 50% condition is listed under manipulations; the go arrow is never the minority, so `rare` does not apply."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Throughout the experiment participants were instructed to respond as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Participants received course credits or money"
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task; the force plot is feedback. The instruction mentions only speed, but correct responses also had to fall in a force band and only those were shown the force plot, so the instruction is not read as putting speed above accuracy. Course credit or pay for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "After this training block the go/no-go or go/GO task was practiced once and then the first experimental session of the corresponding task was presented to the participants."
+          }
+        ],
+        "reasoning": "The practice before the task is a separate part of the session, not a phase of the game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": "Arrows on a monitor; the feedback is a plot on the same screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            }
+          ],
+          "reasoning": "The stimuli are arrows, which symbols covers. After a correct response the participant sees a plot of the force of the response over time; no stimulus type says a graph or plot of data, so the fit of the facet is nearest and the gap is named under not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participants were misled about results, a partner or the purpose; the force feedback is the measured force."
+        },
+        "task_io_device": {
+          "value": [
+            "grip_force_device",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "A voltage proportional to the force applied to the transducer was generated, which was on-line A/ D converted and analyzed, allowing immediate determination of the response characteristics."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": "The response is a press of the index finger on a zero-displacement force transducer built into a hand rest; the force, not a key closure, decides whether a response was made and which kind. grip_force_device (a hand grip that measures how hard the participant squeezes) is the nearest value: it measures force, but it is a squeezed grip, not a finger pressing on a fixed sensor. keys_or_buttons would hide that force is measured. The gap is named under not_in_vocabulary."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": "The arrow, the interval and the feedback have fixed durations and the next trial follows after a jittered interval, so the program sets the pace. The two go probabilities are run in separate blocks of 150 trials, in random order."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The participants received knowledge of results about their response after every trial."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When an incorrect response was made the screen remained black."
+            }
+          ],
+          "reasoning": "After every trial the participant sees whether the response counted: a force-time plot after a correct response, a black screen after an incorrect one."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Thirteen right-handed participants, seven men, and six women, between the ages of 18 and 32 (mean = 21 years) participated in the experiment."
+            }
+          ],
+          "reasoning": "Ages 18 to 32, mean 21: mostly young adults, with the top of the range just inside the adults band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (arrow)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "500",
+          "unit": "ms (arrow offset to feedback onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "The paper calls this the inter-stimulus interval; it is the blank between the arrow and the feedback within one trial, so it is interstimulus_interval and not the time between trials."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (feedback display)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "3000 mean (2500-3500)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            }
+          ],
+          "reasoning": "The paper's inter-trial interval, from the end of the feedback to the next arrow."
+        },
+        {
+          "setting": "target_probability",
+          "value": "go 80 or 50 (no-go 20 or 50)",
+          "unit": "percent of trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            }
+          ],
+          "reasoning": "The paper states the probability of the go arrow; the no-go arrow, the item whose rarity matters for the N2, has the complement. Left and right arrows are equally likely."
+        },
+        {
+          "setting": "effort_level",
+          "value": "25-50",
+          "unit": "percent of the participant's maximum voluntary force (a correct go response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task, a response to a go stimulus was considered correct when the response force was between 25% and 50% of MVF. A successful no-go trial was produced when response force remained below 2% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "maximum voluntary force (MVF) was recorded for both hands separately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "effort_level",
+          "value": "below 2",
+          "unit": "percent of maximum voluntary force (a successful no-go trial)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task, a response to a go stimulus was considered correct when the response force was between 25% and 50% of MVF. A successful no-go trial was produced when response force remained below 2% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment response onset was defined as the instant at which the force reached 2% of the MVF."
+            }
+          ],
+          "reasoning": "The same 2% level is the force that defines response onset."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 responses (left or right index finger) and withholding",
+          "unit": "",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "4. Discussion",
+              "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+            }
+          ],
+          "reasoning": "The authors call the task 4-choice in the introduction and discuss in the Discussion whether it is better seen as a 2-choice-plus-no-go task; physically there are two responses and the option of not responding."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "150 per block, 7 blocks (1050)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Participants received 14 experimental blocks consisting of 150 trials each."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            }
+          ],
+          "reasoning": "Fourteen blocks of 150 trials in all, seven of each task."
+        }
+      ],
+      "material": "White (go) and red (no-go) arrows pointing left or right, 1.5 degrees of visual angle at most, at the centre of a black screen; a plot of response force over time after a correct response.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dimly lit, shielded cabin with both hands resting on hand supports that each hold a force transducer under the index finger, facing a monitor 1 m away.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The experiment was carried out in a dimly illuminated, sound attenuating and electrically shielded cabin."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The participants were seated in a comfortable chair with support for all extremities."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An arrow pointing left or right appears at the centre of the screen for 500 ms; white arrows are go stimuli and red arrows no-go stimuli.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On a white arrow the participant presses as quickly as possible with the index finger of the hand the arrow points to; the press counts as correct if its force is between 25% and 50% of that hand's maximum force.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task, a response to a go stimulus was considered correct when the response force was between 25% and 50% of MVF. A successful no-go trial was produced when response force remained below 2% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Throughout the experiment participants were instructed to respond as quickly as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On a red arrow the participant does not press; the trial is successful if the force stays below 2% of the maximum.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task, a response to a go stimulus was considered correct when the response force was between 25% and 50% of MVF. A successful no-go trial was produced when response force remained below 2% of MVF."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms after the arrow goes off, feedback is shown for 500 ms: a plot of the force of the press over time after a correct response, a black screen after an incorrect one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When an incorrect response was made the screen remained black."
+            }
+          ],
+          "reasoning": "The paper does not say what is shown after a successful no-go trial, when there is no press to plot."
+        },
+        {
+          "text": "After 2500 to 3500 ms (mean 3000 ms) the next arrow appears; blocks of 150 trials are separated by short breaks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "After every block of 150 trials a short break was given to the participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: go (white arrow), no-go (red arrow)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go probability per block: 80%, 50%",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Arrow direction (responding hand): left, right, equally likely",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "Direction is balanced and averaged over in the analyses; it is not analysed as a factor except in the LRP."
+        },
+        {
+          "text": "Task (between halves of the session): go/no-go, go/GO",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "Within-Subjects factors were Task (go/no-go versus go/GO) Probability of go trials (80% versus 50%), Location (Frontal, Central, Parietal), and Laterality (Left, Middle, Right)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            }
+          ],
+          "reasoning": "The task is a within-participant factor of the analyses; the go/GO task is modeled as its own entry."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Proportions of responses by force band (0-2%, 2-25%, 25-50%, 50-100% of maximum force) and hand errors, per trial type and go probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "Table 1 lists the proportions of all trial types specified by force level and errors of hand."
+            },
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "In normal RT tasks force under- and overshoots are not really errors but they were excluded in this experiment in order to end up with homogeneous force levels for the correct go trials in both tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time of correct go responses (force reaching 2% of maximum)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "Reaction times for all trial types are given in Table 2, which shows that mean correct RTs to go stimuli were longer in the go/GO task than in the go/no-go task"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment response onset was defined as the instant at which the force reached 2% of the MVF."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N2 amplitude and latency at F3, Fz and F4, most negative peak 200-325 ms after the arrow, relative to the preceding positivity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "On average the N2 in the go/ no-go task was scored as the most negative peak in the interval between 200 and 325 ms after stimulus presentation, and the N2 in the go/GO task in an interval of 225 and 350 ms after stimulus presentation, both relative to the immediately preceding positivity."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "All N2 analyses were restricted to the three frontal electrodes F3, Fz and F4, because the other sites did not allow accurate scoring."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3 amplitude, most positive value 250-500 ms after the arrow, relative to a 200-ms baseline, at frontal, central and parietal sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "The P3 was scored as the most positive value in the interval between 250 and 500 ms after the stimulus, relative to a 200 ms pre-stimulus baseline."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "Within-Subjects factors were Task (go/no-go versus go/GO) Probability of go trials (80% versus 50%), Location (Frontal, Central, Parietal), and Laterality (Left, Middle, Right)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "hedvar_go_no_go__probabilistic_go_no_go",
+        "note": "A Go/No-Go with the go probability set per block (80% or 50%), as in the probabilistic variant, but the go response is a choice of hand by arrow direction and counts only within a force band of 25-50% of each participant's maximum, with a force plot after each correct response. No catalog variant has a choice go response or a force criterion."
+      },
+      "processes": [
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The N2 in go/no-go tasks reflects conflict monitoring not response inhibition"
+            }
+          ],
+          "reasoning": "The authors conclude that the N2 in this task reflects conflict monitoring."
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "Combining these two tasks is interesting because they share a common element of conflict, but only the go/nogo task entails overt response inhibition."
+            }
+          ],
+          "reasoning": "The authors take the go/no-go task to entail overt response inhibition, which the go/GO task lacks."
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "We also manipulated the probability of receiving no-go and GO stimuli in both tasks, because the conflict monitoring hypotheses predicts that low frequent stimuli elicit a higher degree of conflict than higher frequent stimuli."
+            }
+          ],
+          "reasoning": "The probability manipulation is meant to vary the conflict between the frequent and infrequent responses."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 13,
+        "description": "Thirteen right-handed participants (seven men, six women), aged 18 to 32 (mean 21), healthy non-smokers with normal or corrected vision and hearing; course credit, money (5 euro an hour) or both. All did both tasks."
+      },
+      "recording": [
+        "EEG (27 channels, left mastoid reference, 200 Hz)",
+        "EOG (six electrodes)",
+        "Response force (two force transducers)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet task_io_device",
+          "proposed": "force_sensor",
+          "description": "A sensor that measures how hard the participant presses, pulls or squeezes, with little or no movement, so that the force itself is the response: a zero-displacement force key under a finger (here), a hand-grip dynamometer, an isometric handle. It would take in grip_force_device. Another task in the class: an isometric force-tracking or force-production task in which a finger press must match a target force. No candidate in data/vocabulary_candidates.json is this idea (cand_census__choose_for_a_payoff__effort_type lists grip_force as a kind of effort, not a device).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "A voltage proportional to the force applied to the transducer was generated, which was on-line A/ D converted and analyzed, allowing immediate determination of the response characteristics."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet stimulus_type",
+          "proposed": "data_displays",
+          "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: whether there was a response deadline or how long after the arrow a press could still count; what was shown after a successful no-go trial, when there was no press to plot; the instruction's wording beyond responding as quickly as possible, and whether the force bands were explained; how many practice trials there were; whether a fixation mark was shown; the exact durations of the short breaks between blocks; how many go-probability blocks of each kind each task had (seven blocks cannot split evenly). The citation's issue number (2) is not in the extracted text; the rest follows the paper. The force limits (2%, 25%, 50% of maximum voluntary force) are set per participant and per hand from the maximum force measured before the experiment; the setting rows give the percentages."
+    },
+    {
+      "task_label": "Go/GO task (white go arrows, green GO arrows answered with maximal force)",
+      "experiment": "The only experiment; the other of its two tasks, run as seven consecutive blocks before or after the go/no-go task, with the order randomised between participants. It was designed as a control with response conflict but no withholding.",
+      "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is green the participant presses with that finger as hard as possible. A plot of the force appears after a correct press, a black screen after an error.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+          },
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+          }
+        ],
+        "reasoning": "Each arrow calls for one response, chosen by a rule the participant was given; the answer depends only on the arrow in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            }
+          ],
+          "reasoning": "Only a single arrow is shown and nothing else on the screen favours another response. The pull of the frequent go response in the 80% blocks is the prepotency the design sets through the go probability (target_probability), not a competing item, as in the catalog Go/No-Go."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "The trial timing names only the arrow, the interval and the feedback; no warning or cue before the arrow is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "The response depends on the direction and color of the arrow on the screen alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task a response to a go stimulus was also considered correct when the response force was between 25% and 50% of MVF. A successful GO trial was considered correct when response force was greater than 50% of MVF."
+            }
+          ],
+          "reasoning": "A press is made on every trial; the green GO arrow calls for a press with maximal force, counted correct above 50% of the participant's maximum."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "Each arrow is classified twice: its direction picks the hand and its color picks the kind of response."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "The participants were asked to respond by the arrow's direction and color; the rule was given, and practised before each task."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": "The mapping of colors and directions to responses stays the same within the task. The go probability changes between blocks, which is a change of the trial mix and not of the rule; the other task is modeled as its own entry."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "Each trial has an arrow, an interval, feedback and an intertrial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            }
+          ],
+          "reasoning": "The white go arrow, which calls for the normal response, is shown on 80% of the trials in one condition (`frequent`) and on 50% in the other (`balanced`). A rule takes one value, so `frequent` is given and the 50% condition is listed under manipulations; the go arrow is never the minority, so `rare` does not apply."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Throughout the experiment participants were instructed to respond as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Participants received course credits or money"
+            }
+          ],
+          "reasoning": "Nothing is won or lost in the task; the force plot is feedback. The instruction mentions only speed, but correct responses also had to reach the right force band and only those were shown the force plot, so the instruction is not read as putting speed above accuracy. Course credit or pay for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental design and procedure",
+            "quote": "After this training block the go/no-go or go/GO task was practiced once and then the first experimental session of the corresponding task was presented to the participants."
+          }
+        ],
+        "reasoning": "The practice before the task is a separate part of the session, not a phase of the game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": "Arrows on a monitor; the feedback is a plot on the same screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            }
+          ],
+          "reasoning": "The stimuli are arrows, which symbols covers. After a correct response the participant sees a plot of the force of the response over time; no stimulus type says a graph or plot of data, so the fit of the facet is nearest and the gap is named under not_in_vocabulary."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participants were misled about results, a partner or the purpose; the force feedback is the measured force."
+        },
+        "task_io_device": {
+          "value": [
+            "grip_force_device",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "A voltage proportional to the force applied to the transducer was generated, which was on-line A/ D converted and analyzed, allowing immediate determination of the response characteristics."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": "The response is a press of the index finger on a zero-displacement force transducer built into a hand rest; the force, not a key closure, decides whether a response was made and which kind. grip_force_device (a hand grip that measures how hard the participant squeezes) is the nearest value: it measures force, but it is a squeezed grip, not a finger pressing on a fixed sensor. keys_or_buttons would hide that force is measured. The gap is named under not_in_vocabulary."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": "The arrow, the interval and the feedback have fixed durations and the next trial follows after a jittered interval, so the program sets the pace. The two go probabilities are run in separate blocks of 150 trials, in random order."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The participants received knowledge of results about their response after every trial."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When an incorrect response was made the screen remained black."
+            }
+          ],
+          "reasoning": "After every trial the participant sees whether the response counted: a force-time plot after a correct response, a black screen after an incorrect one."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Thirteen right-handed participants, seven men, and six women, between the ages of 18 and 32 (mean = 21 years) participated in the experiment."
+            }
+          ],
+          "reasoning": "Ages 18 to 32, mean 21: mostly young adults, with the top of the range just inside the adults band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (arrow)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "500",
+          "unit": "ms (arrow offset to feedback onset)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": "The paper calls this the inter-stimulus interval; it is the blank between the arrow and the feedback within one trial, so it is interstimulus_interval and not the time between trials."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (feedback display)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "3000 mean (2500-3500)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            }
+          ],
+          "reasoning": "The paper's inter-trial interval, from the end of the feedback to the next arrow."
+        },
+        {
+          "setting": "target_probability",
+          "value": "go 80 or 50 (GO 20 or 50)",
+          "unit": "percent of trials per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            }
+          ],
+          "reasoning": "The paper states the probability of the white go arrow; the green GO arrow, the infrequent response whose rarity matters for the N2, has the complement. Left and right arrows are equally likely."
+        },
+        {
+          "setting": "effort_level",
+          "value": "25-50",
+          "unit": "percent of the participant's maximum voluntary force (a correct go response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task a response to a go stimulus was also considered correct when the response force was between 25% and 50% of MVF. A successful GO trial was considered correct when response force was greater than 50% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "maximum voluntary force (MVF) was recorded for both hands separately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "effort_level",
+          "value": "above 50 (instructed: maximal force)",
+          "unit": "percent of maximum voluntary force (a correct GO response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task a response to a go stimulus was also considered correct when the response force was between 25% and 50% of MVF. A successful GO trial was considered correct when response force was greater than 50% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "4 (left or right index finger, normal or maximal force)",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4. Discussion",
+              "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+            }
+          ],
+          "reasoning": "The authors call the go/GO task a 4-choice RT task."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "150 per block, 7 blocks (1050)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Participants received 14 experimental blocks consisting of 150 trials each."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            }
+          ],
+          "reasoning": "Fourteen blocks of 150 trials in all, seven of each task."
+        }
+      ],
+      "material": "White (go) and green (GO) arrows pointing left or right, 1.5 degrees of visual angle at most, at the centre of a black screen; a plot of response force over time after a correct response.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a dimly lit, shielded cabin with both hands resting on hand supports that each hold a force transducer under the index finger, facing a monitor 1 m away.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The experiment was carried out in a dimly illuminated, sound attenuating and electrically shielded cabin."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The participants were seated in a comfortable chair with support for all extremities."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The stimuli were presented in the centre of a black monitor (14-in.) background placed one meter in front of the participants at eye level."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An arrow pointing left or right appears at the centre of the screen for 500 ms; white arrows are go stimuli and green arrows GO stimuli.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On a white arrow the participant presses as quickly as possible with the index finger of the hand the arrow points to; the press counts as correct if its force is between 25% and 50% of that hand's maximum force.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task a response to a go stimulus was also considered correct when the response force was between 25% and 50% of MVF. A successful GO trial was considered correct when response force was greater than 50% of MVF."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Throughout the experiment participants were instructed to respond as quickly as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On a green arrow the participant presses as quickly as possible with the same finger and maximal force; the press counts as correct if its force is above 50% of the maximum.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task a response to a go stimulus was also considered correct when the response force was between 25% and 50% of MVF. A successful GO trial was considered correct when response force was greater than 50% of MVF."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "500 ms after the arrow goes off, feedback is shown for 500 ms: a plot of the force of the press over time after a correct response, a black screen after an incorrect one.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Stimulus duration was 500 ms, then a 500 ms inter-stimulus interval (ISI) and 500 ms of visual feedback was followed by a mean inter-trial interval (ITI) of 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When an incorrect response was made the screen remained black."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 2500 to 3500 ms (mean 3000 ms) the next arrow appears; blocks of 150 trials are separated by short breaks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "The ITI had a minimum of 2500 ms and a maximum of 3500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "After every block of 150 trials a short break was given to the participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: go (white arrow, normal force), GO (green arrow, maximal force)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go probability per block: 80%, 50%",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Both tasks were run under two conditions. In the first condition the probability of receiving a go stimulus was 80% and in the second condition it was 50%."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment the order of presentation of tasks was randomised between participants and the order of the 80% and 50% go trial conditions was varied randomly between blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Arrow direction (responding hand): left, right, equally likely",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "Stimuli consisted of white and red (go/no-go task) or white and green (go/GO task) arrows pointing to the left or to the right (p = .5)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+            }
+          ],
+          "reasoning": "Direction is balanced; it enters the LRP computation."
+        },
+        {
+          "text": "Task (between halves of the session): go/GO, go/no-go",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "Within-Subjects factors were Task (go/no-go versus go/GO) Probability of go trials (80% versus 50%), Location (Frontal, Central, Parietal), and Laterality (Left, Middle, Right)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "Since pilot work also indicated a within blocks design made the task too complicated to perform for the participants, we chose to keep the tasks totally separated. So either the first 7 blocks consisted of the go/GO task and the remaining 7 of the go/no-go task or vice versa."
+            }
+          ],
+          "reasoning": "The task is a within-participant factor of the analyses; the go/no-go task is modeled as its own entry."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Proportions of responses by force band (0-2%, 2-25%, 25-50%, 50-100% of maximum force) and hand errors, per trial type and go probability",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "Table 1 lists the proportions of all trial types specified by force level and errors of hand."
+            },
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "In normal RT tasks force under- and overshoots are not really errors but they were excluded in this experiment in order to end up with homogeneous force levels for the correct go trials in both tasks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reaction time of correct go and GO responses (force reaching 2% of maximum)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.1. Performance",
+              "quote": "Reaction times for all trial types are given in Table 2, which shows that mean correct RTs to go stimuli were longer in the go/GO task than in the go/no-go task"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "During the experiment response onset was defined as the instant at which the force reached 2% of the MVF."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N2 amplitude and latency at F3, Fz and F4, most negative peak 225-350 ms after the arrow, relative to the preceding positivity",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "On average the N2 in the go/ no-go task was scored as the most negative peak in the interval between 200 and 325 ms after stimulus presentation, and the N2 in the go/GO task in an interval of 225 and 350 ms after stimulus presentation, both relative to the immediately preceding positivity."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "All N2 analyses were restricted to the three frontal electrodes F3, Fz and F4, because the other sites did not allow accurate scoring."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3 amplitude, most positive value 250-500 ms after the arrow, relative to a 200-ms baseline, at frontal, central and parietal sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "The P3 was scored as the most positive value in the interval between 250 and 500 ms after the stimulus, relative to a 200 ms pre-stimulus baseline."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "Within-Subjects factors were Task (go/no-go versus go/GO) Probability of go trials (80% versus 50%), Location (Frontal, Central, Parietal), and Laterality (Left, Middle, Right)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response-locked force traces: peak force and the time of the last force decrease before the peak (a dip or plateau would show an aborted normal response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.4. Response force and lateralized readiness potential",
+              "quote": "Fig. 7 (upper panel) shows the response-locked force traces recorded on normal trials and GO trials in the go/GO task."
+            },
+            {
+              "source": "paper",
+              "where": "3.4. Response force and lateralized readiness potential",
+              "quote": "Clearly, peak forces were different on normal and GO trials 34.9% versus 72.5 % of MVF, respectively"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response-locked lateralized readiness potential (C3 minus C4, right-hand minus left-hand): peak and shape (dispersion, skewness, kurtosis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Data analyses",
+              "quote": "The lateralized readiness potential (LRP) was computed by subtracting the activity measured at the C4 electrode from the activity measured at the C3 electrode, separately for all trial categories."
+            },
+            {
+              "source": "paper",
+              "where": "3.4. Response force and lateralized readiness potential",
+              "quote": "Fig. 7 (lower panel) shows the response-locked LRP on normal go and GO trials"
+            },
+            {
+              "source": "paper",
+              "where": "3.4. Response force and lateralized readiness potential",
+              "quote": "Normal and GO trials did not differ statistically on any of these measures"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "Built as the counterpart of the Go/No-Go: the no-go arrow is replaced by an arrow that calls for a press with maximal force, so a response is made on every trial and the infrequent response differs in force, not in whether to act. It fails the Go/No-Go inclusion test (nothing is withheld) and no catalog task chooses a response by its force; named only so that the differences are computed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "Combining these two tasks is interesting because they share a common element of conflict, but only the go/nogo task entails overt response inhibition."
+            }
+          ],
+          "reasoning": "The task was built to share the element of conflict with the go/no-go task."
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "In the go/GO task the normal and forceful response compete for execution"
+            }
+          ],
+          "reasoning": "The normal and forceful responses are said to compete for execution."
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4. Discussion",
+              "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+            }
+          ],
+          "reasoning": "Each arrow requires selecting one of four responses (hand by force)."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.4. Response force and lateralized readiness potential",
+              "quote": "Fig. 7 (lower panel) shows the response-locked LRP on normal go and GO trials"
+            }
+          ],
+          "reasoning": "The LRP analysis is used to test whether a prepared normal response is covertly inhibited on GO trials."
+        }
+      ],
+      "participants": {
+        "n": 13,
+        "description": "The same thirteen right-handed participants (seven men, six women), aged 18 to 32 (mean 21), who did the go/no-go task."
+      },
+      "recording": [
+        "EEG (27 channels, left mastoid reference, 200 Hz)",
+        "EOG (six electrodes)",
+        "Response force (two force transducers)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet task_io_device",
+          "proposed": "force_sensor",
+          "description": "A sensor that measures how hard the participant presses, pulls or squeezes, with little or no movement, so that the force itself is the response: a zero-displacement force key under a finger (here), a hand-grip dynamometer, an isometric handle. It would take in grip_force_device. Another task in the class: an isometric force-tracking or force-production task in which a finger press must match a target force. No candidate in data/vocabulary_candidates.json is this idea (cand_census__choose_for_a_payoff__effort_type lists grip_force as a kind of effort, not a device).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "The response devices consisted of two zero-displacement force transducers (Kyowa LM-20KA) mounted into the hand support, which had the shape of an open, slightly bent hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli and apparatus",
+              "quote": "A voltage proportional to the force applied to the transducer was generated, which was on-line A/ D converted and analyzed, allowing immediate determination of the response characteristics."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet stimulus_type",
+          "proposed": "data_displays",
+          "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental design and procedure",
+              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: whether there was a response deadline or how long after the arrow a press could still count; what was shown after a successful no-go trial, when there was no press to plot; the instruction's wording beyond responding as quickly as possible, and whether the force bands were explained; how many practice trials there were; whether a fixation mark was shown; the exact durations of the short breaks between blocks; how many go-probability blocks of each kind each task had (seven blocks cannot split evenly). The citation's issue number (2) is not in the extracted text; the rest follows the paper. The force limits (2%, 25%, 50% of maximum voluntary force) are set per participant and per hand from the maximum force measured before the experiment; the setting rows give the percentages."
+    }
+  ]
+}

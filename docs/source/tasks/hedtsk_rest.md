@@ -54,6 +54,7 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Studies compared with this task
 
+- [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Baseline EEG assessment (resting EEG, eyes open and closed): new variant; 4 differences (draft model)
 - [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 0 differences (draft model)
 - [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Resting-state (dataset label RestingState): new variant; 4 differences (draft model)
 - [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Rest with eyes closed (dataset label rest): standard form; 0 differences (draft model)

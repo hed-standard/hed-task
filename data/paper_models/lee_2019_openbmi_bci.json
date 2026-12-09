@@ -837,8 +837,8 @@
           ],
           "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is the sense of rapid_stream. They do not come at one place, as the value says, but at different groups of symbols across a fixed 6 by 6 grid; see not_in_vocabulary."
         },
-        "target_rate": {
-          "value": "rare_target",
+        "target_stimulus_rate": {
+          "value": "rare",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1709,8 +1709,8 @@
           ],
           "reasoning": "4 s of stimulation followed by 6 s without, 100 trials per run."
         },
-        "target_rate": {
-          "value": "every_trial",
+        "target_stimulus_rate": {
+          "value": "frequent",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [

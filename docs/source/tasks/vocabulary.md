@@ -112,12 +112,13 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-stream-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
 | <span id="rule-respond-to-rule-stream-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly at one place, faster than one response per item. |
 
-<span id="rule-respond-to-rule-target-rate"></span>**How often is there a target?** Rule `target_rate`, default `every_trial`.
+<span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-respond-to-rule-target-rate-every-trial"></span>`every_trial` | The main response is called for on most or all trials. |
-| <span id="rule-respond-to-rule-target-rate-rare-target"></span>`rare_target` | The stimulus that calls for the main response appears on a minority of trials. |
+| <span id="rule-respond-to-rule-target-stimulus-rate-frequent"></span>`frequent` | The target stimulus occurs on most or all trials, or makes up most of a stream. |
+| <span id="rule-respond-to-rule-target-stimulus-rate-balanced"></span>`balanced` | The target stimulus occurs on roughly half of the trials or events: neither the usual case nor the exception. |
+| <span id="rule-respond-to-rule-target-stimulus-rate-rare"></span>`rare` | The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance). |
 
 ### Study, then be tested
 

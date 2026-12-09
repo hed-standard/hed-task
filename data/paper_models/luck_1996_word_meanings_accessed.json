@@ -1,0 +1,1824 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accessed but not reported during the attentional blink. Nature, 383(6601), 616-618.",
+    "doi": "10.1038/383616a0",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/383616a0",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published letter (Nature 383, pages 616-618); full text extracted from the PDF. The PDF pages also carry the end of a preceding article (on fire ants) and the start of a following article (on prism adaptation), which were not used.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "No supplementary information for this letter was saved. The letter's own Methods section is short and the trial timing is given only in Fig. 1, which did not survive text extraction intact. Whether a supplement with further methods exists is not known.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session in which each participant did six 60-trial blocks of the experimental condition and six 60-trial blocks of the control condition, the order of the conditions counterbalanced across participants.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods",
+          "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+        }
+      ],
+      "reasoning": "The paper says the blocks were in counterbalanced order; it does not say whether the six blocks of a condition were run together or alternated, nor whether there was practice or a break.",
+      "parts": [
+        {
+          "what": "experimental condition",
+          "task_label": "Attentional blink task with semantic probe, experimental condition (report both targets)",
+          "catalog_task": "",
+          "note": "Six blocks of 60 trials."
+        },
+        {
+          "what": "control condition",
+          "task_label": "Attentional blink task with semantic probe, control condition (ignore the first target)",
+          "catalog_task": "",
+          "note": "Six blocks of 60 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Attentional blink task with semantic probe, experimental condition (report both targets)",
+      "experiment": "The single experiment of the letter. Experimental condition: six blocks of 60 trials in which both targets are reported.",
+      "summary": "A word is shown, then a fast stream of letter strings at one place. Somewhere in it a digit string appears, and a little later a red word. At the end the participant presses one button to say whether the digit was odd or even and another to say whether the red word was related in meaning to the first word.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Main text, design paragraph (Fig. 1)",
+            "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+          }
+        ],
+        "reasoning": "Each response applies an instructed rule to what was shown on the trial (parity, relatedness to the context word); the context word is part of the trial, not studied material tested later."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "The targets are embedded among consonant-string distractors shown one after another at the same place, which is the arrangement the catalog codes as neighbouring_items for the standard form of the RSVP task. The distractors call for no response of their own; they compete for the moment of selection, not for a different key."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            }
+          ],
+          "reasoning": "Nothing before the stream says where, when or which target will come. The context word that opens the trial is the reference for the relatedness judgment, recorded under reference, not a cue in the sense of this rule."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": "The probe word is judged against the context word, which was shown before the stream and is no longer on the screen, so the participant must keep the context word in mind through the stream."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": "A response is made on every trial at the question mark. In this condition there are two responses, one per target."
+        },
+        "rule_asks": {
+          "value": "compare",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": "Two questions are asked on each trial: the first target (a digit string) is classified as odd or even, and the probe word is compared with the context word for relatedness of meaning. compare is given because the probe judgment is the measure of interest (the attentional blink and the N400 are both measured on the probe). One value cannot say that the two targets each carry their own question; the gap is under not_in_vocabulary. compare is read broadly here: the criterion is relatedness in meaning, not identity."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A control condition was also included in which subjects ignored the first target."
+            }
+          ],
+          "reasoning": "Participants are told what to report and, in the control condition, to ignore the first target; the instructions themselves are not quoted."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": "Within this condition the same instruction holds in every block. The other condition, with a different instruction, is modeled as its own entry. The catalog's RSVP with Task Switch variant codes two targets with different judgments as switches_on_cue; that is not used here because the two rules do not change during play: each kind of target always carries the same question."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "Twenty strings follow one another at one string every 83 ms, faster than one response per item; the responses come at the end of the stream."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            }
+          ],
+          "reasoning": "Two of the 20 strings in a stream are targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or instructed emphasis is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The paper describes no learning, test or other phases; practice is not mentioned."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The probe word was presented in red and all other items were drawn in blue."
+            }
+          ],
+          "reasoning": "All stimuli are printed strings."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "letters",
+            "numbers",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": "Words are the context word and the probe word; letters are the consonant strings of the distractors (and the Xs that pad short probe words); numbers are the digit strings of the first target; symbols is the question mark that signals the response."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participants were misled about results, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": "The responses are button presses; the device holding the buttons is not named. The display is not described; the 83-ms presentation rate and coloured strings imply a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Conditions are run in separate blocks (blocked). Within a block the lag, the relatedness of the probe, the parity of the first target and its position vary from trial to trial (interleaved; the paper says each was equally likely or chosen on a given trial but does not say the order was random). The program sets the pace of the stream; Fig. 1 gives fixed durations for the response cue and the blank after it, as far as the extracted figure can be read, so the trial is taken as fixed in time. Whether the trial waited for the responses is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "we recorded event-related potentials (ERPs) from normal young adults and measured the 'N400' peak"
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "ERPs were recorded from 14 right-handed, neurologically normal native English speakers"
+            }
+          ],
+          "reasoning": "The paper says normal young adults; no ages are given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_rate",
+          "value": "1 string every 83 (about 12 per second)",
+          "unit": "ms per string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "The paper gives the rate as one string every 83 ms; whether each string stayed on for the whole 83 ms with no blank is not stated."
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "2",
+          "unit": "targets per stream",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "18 consonant strings",
+          "unit": "strings per stream",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            }
+          ],
+          "reasoning": "Twenty strings minus the digit string and the probe word."
+        },
+        {
+          "setting": "lag",
+          "value": "1, 3 or 7",
+          "unit": "strings from the first target to the probe word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "serial_position",
+          "value": "7th or 10th",
+          "unit": "position of the first target (digit string) in the stream of 20",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": "The position of the first target in the stream is a quantity the design sets; no setting of the vocabulary names it (see not_in_vocabulary)."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "0.5",
+          "unit": "share of trials with a related probe word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            }
+          ],
+          "reasoning": "The relatedness proportion: half the probe words were related to the context word."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 per response (odd or even; related or unrelated)",
+          "unit": "response options",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "360 in six blocks of 60",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (context word); 1000 (response cue, uncertain)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Fig. 1 shows a timeline whose numbers survive in the extracted text only as a list (1,000; 1,000; twenty times 83; 1,000 2,000; 2,000) under the row of stimulus labels (context word, blank, the stream, blank, response cue, blank). Matching them in order gives 1000 ms for the context word and a blank, about 1000 ms of blank after the stream, and 2000 ms for the response cue and for the final blank, but the alignment is a reading of a broken figure, not a statement of the text."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1000 (blank between context word and stream, uncertain)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Read from the Fig. 1 timeline as above; uncertain."
+        }
+      ],
+      "material": "Seven-character strings at one place: blue random-consonant distractors, a blue digit repeated seven times as the first target, and a red word of 3-7 letters (padded with Xs) as the probe, related or unrelated to a context word shown before the stream; each string 4.9 x 0.8 degrees of visual angle.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A context word is shown at the start of the trial (about 1000 ms, followed by a blank of about 1000 ms, as read from Fig. 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The word is stated; the durations are read from the broken Fig. 1 timeline and are uncertain."
+        },
+        {
+          "text": "A stream of 20 seven-character strings appears at one place, one every 83 ms. Most are blue strings of random consonants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The 7th or 10th string is the first target, a digit repeated seven times (for example 3333333), in blue.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The probe word was presented in red and all other items were drawn in blue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One, three or seven strings after the first target, a red word of 3-7 letters appears (padded with Xs to seven characters): the probe word, related or unrelated in meaning to the context word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Also note that the probe word was flanked by Xs, when necessary, to create a total of seven characters in the string."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The context word and probe word were either closely related (for example, jam and jelly) or clearly unrelated (for example, shoe and mouse)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of the trial a question mark appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses two buttons: one says whether the digit was odd or even, the other whether the probe word was related or unrelated to the context word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Lag from the first target to the probe word: 1, 3, 7 strings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probe word: related, unrelated in meaning to the context word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The context word and probe word were either closely related (for example, jam and jelly) or clearly unrelated (for example, shoe and mouse)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Position of the first target in the stream: 7th, 10th string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": "The paper does not analyse this; it presumably keeps the first target's time unpredictable."
+        },
+        {
+          "text": "Condition: experimental (both targets reported), control (first target ignored); run in separate blocks, order counterbalanced. This entry is the experimental condition.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A control condition was also included in which subjects ignored the first target."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Parity of the first target: odd, even digit",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Probe-discrimination accuracy (related or unrelated), by lag, on trials where the first target was correctly discriminated",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, results (Fig. 2a)",
+              "quote": "probe word was 87-90% correct at lags 1 and 7, but dropped to 66% correct at lag 3."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "These values reflect only the trials on which the first target was correctly discriminated (firsttarget accuracy was 96% correct overall, with no effect of lag)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "First-target (parity) accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "These values reflect only the trials on which the first target was correctly discriminated (firsttarget accuracy was 96% correct overall, with no effect of lag)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N400 amplitude: mean amplitude 300-500 ms after the probe word in the unrelated-minus-related difference wave, 200-ms prestimulus baseline, averaged over F3, Fz, F4, C3, Cz, C4, P3, Pz and P4",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, results (difference waves)",
+              "quote": "we constructed 'difference waves' in which the ERPs elicited by probe words that were related to the initial context word were subtracted from the ERPs elicited by unrelated probe words."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "N400 amplitude was computed as the mean amplitude of electrical activity between 300 and 500 ms poststimulus, relative to a 200-ms prestimulus baseline, at the F3, Fz, F4, C3, Cz, C4, P3, Pz and P4 electrode sites."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N400 on trials with an incorrect probe response, by lag",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, results (error trials)",
+              "quote": "This prediction was tested in a separate analysis of the ERPs elicited on trials with incorrect responses for the probe word."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, results (error trials)",
+              "quote": "In the experimental condition, the N400 on these error trials was found to be significantly larger at lag 3 than at lags 1 or 7 (P < 0.05)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+        "hedvar_id": "",
+        "note": "A dual-target attentional blink stream in which the second target is a word judged for relatedness to a context word shown before the stream, so that the N400 can be measured, and the first target is judged for parity. No catalog variant has a semantic judgment against a context word."
+      },
+      "processes": [
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the RSVP task; the attentional blink is a limit of attention over time."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract (first paragraph)",
+              "quote": "words presented during the attentional blink period are analysed to the point of meaning extraction, even though these extracted meanings cannot be reported 1-2 s later."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "Because a word must be identified before it can be compared with a semantic context, the presence of an N400 peak for a mismatching word indicates that this word has been identified."
+            }
+          ],
+          "reasoning": "The authors use the N400 to show that the meaning of the probe word was extracted and compared with the semantic context."
+        },
+        {
+          "process_id": "hed_word_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "Because a word must be identified before it can be compared with a semantic context, the presence of an N400 peak for a mismatching word indicates that this word has been identified."
+            }
+          ],
+          "reasoning": "The authors argue that an N400 to a mismatching word shows that the word was identified."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            }
+          ],
+          "reasoning": "The context word must be held through the stream to judge the probe word; the authors point to visual short-term memory as the stage where blinked information is lost."
+        },
+        {
+          "process_id": "hed_divided_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": "Both targets must be reported, against the control condition where only the probe word is."
+        }
+      ],
+      "participants": {
+        "n": 14,
+        "description": "14 right-handed, neurologically normal native English speakers, described as normal young adults; ages and sex not given. All did both conditions."
+      },
+      "recording": [
+        "EEG (15 standard sites of the International 10/20 system)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule rule_asks",
+          "proposed": "question_per_target_kind",
+          "description": "One trial holds two or more kinds of target, each with its own fixed question, and the kind of item says which question applies: here the digit string is classified (odd or even) and the red word is compared with the context word (related or unrelated), both answered at the end of the stream. rule_asks takes one value, so one of the questions is lost. The class: tasks where several targets in one trial or stream are each judged by a different rule that does not change during play. Another task in it: the catalog's RSVP with Task Switch variant (name the first target, say whether the second was present), which the catalog codes with rule_stability switches_on_cue. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting serial_position",
+          "proposed": "serial_position",
+          "description": "The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The paper is a short letter; its Methods give only stimulus size, block structure and participants. Not stated: the instructions' wording, practice, the response device, whether responses were timed, the intertrial interval, how word pairs were chosen and how many there were, whether each word appeared once, the display and its refresh rate, payment, and any exclusion of participants or trials. The durations of the context word, blanks and response cue are read from the Fig. 1 timeline, whose numbers are only partly readable in the extracted text. The issue number 6601 of the citation is not in the extracted text; volume, pages, journal and date are."
+    },
+    {
+      "task_label": "Attentional blink task with semantic probe, control condition (ignore the first target)",
+      "experiment": "The single experiment of the letter. Control condition: six blocks of 60 trials, the same streams, in which only the probe word is reported.",
+      "summary": "The same trials as the experimental condition: a word, then a fast stream of letter strings with a digit string and a red word in it. The participant ignores the digit string and at the end presses one button to say whether the red word was related in meaning to the first word.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Main text, design paragraph (Fig. 1)",
+            "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+          }
+        ],
+        "reasoning": "Each response applies an instructed rule to what was shown on the trial (parity, relatedness to the context word); the context word is part of the trial, not studied material tested later."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "The targets are embedded among consonant-string distractors shown one after another at the same place, which is the arrangement the catalog codes as neighbouring_items for the standard form of the RSVP task. The distractors call for no response of their own; they compete for the moment of selection, not for a different key. In this condition the digit string is also an item to let pass, like the consonant strings."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            }
+          ],
+          "reasoning": "Nothing before the stream says where, when or which target will come. The context word that opens the trial is the reference for the relatedness judgment, recorded under reference, not a cue in the sense of this rule."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": "The probe word is judged against the context word, which was shown before the stream and is no longer on the screen, so the participant must keep the context word in mind through the stream."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": "A response is made on every trial at the question mark. In this condition only the probe word is answered."
+        },
+        "rule_asks": {
+          "value": "compare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": "The only response says whether the probe word is related or unrelated in meaning to the context word shown at the start of the trial, which is a comparison of the stimulus with an earlier item. The criterion is relatedness in meaning rather than identity; compare does not restrict the criterion."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A control condition was also included in which subjects ignored the first target."
+            }
+          ],
+          "reasoning": "Participants are told what to report and, in the control condition, to ignore the first target; the instructions themselves are not quoted."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": "Within this condition the same instruction holds in every block. The other condition, with a different instruction, is modeled as its own entry."
+        },
+        "stream": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "Twenty strings follow one another at one string every 83 ms, faster than one response per item; the responses come at the end of the stream."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            }
+          ],
+          "reasoning": "One of the 20 strings in a stream, the probe word, calls for the response; the digit string is ignored in this condition."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or instructed emphasis is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The paper describes no learning, test or other phases; practice is not mentioned."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The probe word was presented in red and all other items were drawn in blue."
+            }
+          ],
+          "reasoning": "All stimuli are printed strings."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "letters",
+            "numbers",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": "Words are the context word and the probe word; letters are the consonant strings of the distractors (and the Xs that pad short probe words); numbers are the digit strings of the first target; symbols is the question mark that signals the response."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participants were misled about results, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": "The responses are button presses; the device holding the buttons is not named. The display is not described; the 83-ms presentation rate and coloured strings imply a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Conditions are run in separate blocks (blocked). Within a block the lag, the relatedness of the probe, the parity of the first target and its position vary from trial to trial (interleaved; the paper says each was equally likely or chosen on a given trial but does not say the order was random). The program sets the pace of the stream; Fig. 1 gives fixed durations for the response cue and the blank after it, as far as the extracted figure can be read, so the trial is taken as fixed in time. Whether the trial waited for the responses is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "we recorded event-related potentials (ERPs) from normal young adults and measured the 'N400' peak"
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "ERPs were recorded from 14 right-handed, neurologically normal native English speakers"
+            }
+          ],
+          "reasoning": "The paper says normal young adults; no ages are given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_rate",
+          "value": "1 string every 83 (about 12 per second)",
+          "unit": "ms per string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            }
+          ],
+          "reasoning": "The paper gives the rate as one string every 83 ms; whether each string stayed on for the whole 83 ms with no blank is not stated."
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "1 (the digit string is present but ignored)",
+          "unit": "targets per stream",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "18 consonant strings (19 items to let pass, counting the ignored digit string)",
+          "unit": "strings per stream",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            }
+          ],
+          "reasoning": "Twenty strings minus the digit string and the probe word."
+        },
+        {
+          "setting": "lag",
+          "value": "1, 3 or 7",
+          "unit": "strings from the first target to the probe word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "serial_position",
+          "value": "7th or 10th",
+          "unit": "position of the first target (digit string) in the stream of 20",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": "The position of the first target in the stream is a quantity the design sets; no setting of the vocabulary names it (see not_in_vocabulary)."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "0.5",
+          "unit": "share of trials with a related probe word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            }
+          ],
+          "reasoning": "The relatedness proportion: half the probe words were related to the context word."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 per response (related or unrelated)",
+          "unit": "response options",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "360 in six blocks of 60",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (context word); 1000 (response cue, uncertain)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Fig. 1 shows a timeline whose numbers survive in the extracted text only as a list (1,000; 1,000; twenty times 83; 1,000 2,000; 2,000) under the row of stimulus labels (context word, blank, the stream, blank, response cue, blank). Matching them in order gives 1000 ms for the context word and a blank, about 1000 ms of blank after the stream, and 2000 ms for the response cue and for the final blank, but the alignment is a reading of a broken figure, not a statement of the text."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1000 (blank between context word and stream, uncertain)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Read from the Fig. 1 timeline as above; uncertain."
+        }
+      ],
+      "material": "Seven-character strings at one place: blue random-consonant distractors, a blue digit repeated seven times as the first target, and a red word of 3-7 letters (padded with Xs) as the probe, related or unrelated to a context word shown before the stream; each string 4.9 x 0.8 degrees of visual angle.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A context word is shown at the start of the trial (about 1000 ms, followed by a blank of about 1000 ms, as read from Fig. 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 (stimulus timeline; numbers only partly readable in the extracted text)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The word is stated; the durations are read from the broken Fig. 1 timeline and are uncertain."
+        },
+        {
+          "text": "A stream of 20 seven-character strings appears at one place, one every 83 ms. Most are blue strings of random consonants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A stream of 20 seven-character strings of letters or numbers was then presented at a rapid rate of one string every 83 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Most were distractor items consisting of randomly selected consonants, drawn in blue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The 7th or 10th string is the first target, a digit repeated seven times (for example 3333333), in blue.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The probe word was presented in red and all other items were drawn in blue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One, three or seven strings after the first target, a red word of 3-7 letters appears (padded with Xs to seven characters): the probe word, related or unrelated in meaning to the context word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The second target consisted of a word of 3-7 characters, drawn in red."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Also note that the probe word was flanked by Xs, when necessary, to create a total of seven characters in the string."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The context word and probe word were either closely related (for example, jam and jelly) or clearly unrelated (for example, shoe and mouse)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of the trial a question mark appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant has been told to ignore the digit string and presses one button to say whether the probe word was related or unrelated to the context word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A control condition was also included in which subjects ignored the first target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Lag from the first target to the probe word: 1, 3, 7 strings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, lag paragraph",
+              "quote": "The probe word was always the first, third or seventh string after the first target (denoted below as lag 1, lag 3 and lag 7)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Probe word: related, unrelated in meaning to the context word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "The context word and probe word were either closely related (for example, jam and jelly) or clearly unrelated (for example, shoe and mouse)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "The first target was equally likely to be an odd or even digit, and the probe word was equally likely to be related or unrelated to the context word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Position of the first target in the stream: 7th, 10th string",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": "The paper does not analyse this; it presumably keeps the first target's time unpredictable."
+        },
+        {
+          "text": "Condition: experimental (both targets reported), control (first target ignored); run in separate blocks, order counterbalanced. This entry is the control condition.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods",
+              "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "A control condition was also included in which subjects ignored the first target."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Probe-discrimination accuracy (related or unrelated), by lag",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, results (Fig. 2a)",
+              "quote": "Accuracy for identifying the relatedness of the probe word was higher at all lags in the control condition than in the experimental condition and showed no decline at lag 3"
+            }
+          ],
+          "reasoning": "In the control condition there is no first-target response, so the conditioning on a correct first target cannot apply; the paper does not say how control trials were selected."
+        },
+        {
+          "text": "N400 amplitude: mean amplitude 300-500 ms after the probe word in the unrelated-minus-related difference wave, 200-ms prestimulus baseline, averaged over F3, Fz, F4, C3, Cz, C4, P3, Pz and P4",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, results (difference waves)",
+              "quote": "we constructed 'difference waves' in which the ERPs elicited by probe words that were related to the initial context word were subtracted from the ERPs elicited by unrelated probe words."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "N400 amplitude was computed as the mean amplitude of electrical activity between 300 and 500 ms poststimulus, relative to a 200-ms prestimulus baseline, at the F3, Fz, F4, C3, Cz, C4, P3, Pz and P4 electrode sites."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+        "hedvar_id": "",
+        "note": "The control of the same new variant: the streams are identical but the first target is ignored, so only the probe word's relatedness to the context word is judged. It is the single-target baseline for the attentional blink."
+      },
+      "processes": [
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the RSVP task; the attentional blink is a limit of attention over time."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract (first paragraph)",
+              "quote": "words presented during the attentional blink period are analysed to the point of meaning extraction, even though these extracted meanings cannot be reported 1-2 s later."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "Because a word must be identified before it can be compared with a semantic context, the presence of an N400 peak for a mismatching word indicates that this word has been identified."
+            }
+          ],
+          "reasoning": "The authors use the N400 to show that the meaning of the probe word was extracted and compared with the semantic context."
+        },
+        {
+          "process_id": "hed_word_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, second paragraph",
+              "quote": "Because a word must be identified before it can be compared with a semantic context, the presence of an N400 peak for a mismatching word indicates that this word has been identified."
+            }
+          ],
+          "reasoning": "The authors argue that an N400 to a mismatching word shows that the word was identified."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "each trial in this experiment began with the presentation of a 'context word' that created the semantic context for that trial."
+            }
+          ],
+          "reasoning": "The context word must be held through the stream to judge the probe word; the authors point to visual short-term memory as the stage where blinked information is lost."
+        }
+      ],
+      "participants": {
+        "n": 14,
+        "description": "14 right-handed, neurologically normal native English speakers, described as normal young adults; ages and sex not given. All did both conditions."
+      },
+      "recording": [
+        "EEG (15 standard sites of the International 10/20 system)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting serial_position",
+          "proposed": "serial_position",
+          "description": "The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, design paragraph (Fig. 1)",
+              "quote": "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The paper is a short letter; its Methods give only stimulus size, block structure and participants. Not stated: the instructions' wording, practice, the response device, whether responses were timed, the intertrial interval, how word pairs were chosen and how many there were, whether each word appeared once, the display and its refresh rate, payment, and any exclusion of participants or trials. The durations of the context word, blanks and response cue are read from the Fig. 1 timeline, whose numbers are only partly readable in the extracted text. The issue number 6601 of the citation is not in the extracted text; volume, pages, journal and date are. The paper does not say how the probe accuracy of the control condition was conditioned, since no first-target response was made."
+    }
+  ]
+}

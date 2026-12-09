@@ -126,6 +126,11 @@ variant is `hedvar_<task>__<variant>`.
   - A brief tone followed by a noise burst after a variable delay, presence reported.
 ```
 
+## Studies compared with this task
+
+- [Del Cul et al. (2007)](../papers/del_cul_2007_brain_dynamics_underlying.md), Masked digit: comparison with 5, then subjective visibility rating: new variant; 4 differences (draft model)
+- [Mathewson et al. (2009)](../papers/mathewson_2009_prestimulus_alpha_phase.md), Metacontrast masking target detection: standard form; 1 difference (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

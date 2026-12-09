@@ -1,0 +1,833 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the nonlinear threshold for access to consciousness. PLoS Biology, 5(10), e260.",
+    "doi": "10.1371/journal.pbio.0050260",
+    "pmid": "",
+    "url": "https://doi.org/10.1371/journal.pbio.0050260",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. The supporting figures S1-S3 are described only by their captions in the paper; they show results, not methods.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG session",
+      "description": "One session with high-density EEG: an explanation of the task with a demonstration of the display sequence, a short training, then 592 trials of the masked-digit task, each trial ending with the comparison with 5 and the visibility rating.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Design and procedure",
+          "quote": "The experiment began with an explanation of the task and a visualization of the displays sequence. After a short training, the subject performed 592 randomly presented trials belonging to six different SOA conditions"
+        }
+      ],
+      "reasoning": "The paper names the parts in this order; the trial types within the main task are randomly intermixed, but the parts of the session come in a fixed order. Breaks and blocks are not described.",
+      "parts": [
+        {
+          "what": "explanation of the task and a visualization of the display sequence",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a game; instructions with a demonstration."
+        },
+        {
+          "what": "short training",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Practice on the same task; its length and content are not stated."
+        },
+        {
+          "what": "masked digit task with numerical comparison and visibility rating",
+          "task_label": "Masked digit: comparison with 5, then subjective visibility rating",
+          "catalog_task": "",
+          "note": "592 trials: 64 at each of SOA 16, 33, 83 and 100 ms, 128 at each of SOA 50 and 66 ms, and 80 mask-only trials, in random order."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Masked digit: comparison with 5, then subjective visibility rating",
+      "experiment": "The only experiment of the paper: one task, run with EEG. On every trial two responses follow the same masked digit, an objective one (comparison with 5) and a subjective one (visibility rating); the rating is modeled as an inserted report_on_self game.",
+      "summary": "A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation cross and is followed, after a delay of 16 to 100 ms, by a mask of four letters (M, M, E, E) around its place; on some trials only the mask appears. After a short wait the participant presses a key to say whether the digit was smaller or larger than 5, then moves a cursor along a bar from 'not seen' to 'maximal visibility' to say how well the digit was seen.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Fig. 2 caption",
+            "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
+          }
+        ],
+        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating has no correct answer and is a report on the participant's own perception; it is the second game of the trial, under combined_with."
+      },
+      "rules": {
+        "competitor": {
+          "value": "noise_or_mask",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "After a variable delay (SOA) between the onset of the prime and the onset of the target, a mask appeared at the target location (mask duration 250 ms). The mask was composed of four letters (two horizontally aligned M’s and two vertically aligned E’s) surrounding the target stimulus without superimposing or touching it."
+            }
+          ],
+          "reasoning": "A backward mask of four letters around the target's place degrades it. The letters surround the target without covering it, so the masking is by spatially adjacent contours, the metacontrast-like form of the catalog's standard form rather than a pattern laid over the target."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The trial began when four peripheral moving dots converged to a central cross that the subject had to fixate constantly. Then, the target stimulus was presented for 16 ms at a random position among the four dots"
+            }
+          ],
+          "reasoning": "The converging dots open the trial and bring the eyes to the fixation cross; they say nothing about where the digit will appear (its position is random among four) and no fixed foreperiod is given, so they are treated as the opening fixation display of the trial, not as a cue. They are described in the procedure."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "the subject performed a forced-choice task of comparing the target numeral to the numeral 5, thus providing an objective measure of stimulus perception."
+            }
+          ],
+          "reasoning": "The digit is judged against the fixed number 5, which is part of the instructed rule; nothing from an earlier trial has to be held in mind."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Following each such stimulus, subjects performed two consecutive tasks"
+            }
+          ],
+          "reasoning": "Both responses follow every stimulus. The paper does not say what the participant did for the comparison on mask-only trials, where there was no digit; visibility ratings were collected on those trials, and the comparison was presumably answered by guessing."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The stimuli (the numerals 1, 4, 6, or 9) were presented on a black background at the center of the computer screen using E-Prime software."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "Similarly, in the objective task, performance in comparing the target with the numeral 5 increased with SOA"
+            }
+          ],
+          "reasoning": "None of the four digits is 5, so comparing the digit with 5 means saying whether it is smaller or larger: the digit is put into one of two categories. compare is for a match with a reference or an earlier item, which this is not; the catalog's Numerical Flanker variant codes the same larger-or-smaller-than-5 judgment as classify. The paper does not spell out the two response categories."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The experiment began with an explanation of the task and a visualization of the displays sequence."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility"
+            }
+          ],
+          "reasoning": "The same two questions, in the same order, follow every stimulus; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "On each trial, a target numeral (16 ms) was presented at one of four possible location, and followed by a letter mask (250 ms)."
+            }
+          ],
+          "reasoning": "One target and one mask per trial, then the responses."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "the subject performed 592 randomly presented trials belonging to six different SOA conditions (64 trials for 16, 33, 83, and 100 ms; 128 for intermediate SOAs 50 and 66 ms, where pilot work led us to anticipate mixed seen and not-seen responses), and one ‘‘mask only’’ condition with no target (80 trials)."
+            }
+          ],
+          "reasoning": "The comparison is asked after every stimulus, and a digit is present on 512 of the 592 trials (about 86%), so the target is not rare."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or speed or accuracy emphasis for the comparison is mentioned. The rating was to be made without time pressure, which is not an emphasis on one of speed or accuracy."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The short training before the task is practice, placed in the session, not a phase of the game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The stimuli (the numerals 1, 4, 6, or 9) were presented on a black background at the center of the computer screen using E-Prime software."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers",
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The stimuli (the numerals 1, 4, 6, or 9)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The mask was composed of four letters (two horizontally aligned M’s and two vertically aligned E’s)"
+            }
+          ],
+          "reasoning": "The targets are digits and the mask is made of letters. The converging dots that open the trial and the visibility scale (a bar with a cursor and two labels) are left out: the dots are the opening fixation display, and the scale belongs to the inserted rating."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests the participants were misled about results, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "presented on a black background at the center of the computer screen"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Subjects moved a cursor on the scale by pressing two designated keys on the answer box, and then validated their choice by pressing a third key."
+            }
+          ],
+          "reasoning": "The keys of the answer box are stated for the rating; the keys used for the comparison are not named, and are taken to be on the same box."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Six conditions of SOAs were randomly intermixed across trials (16, 33, 50, 66, 83, and 100 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "which participants were instructed to use in order to rate the visibility of the prime as finely and coherently as possible, without time pressure."
+            }
+          ],
+          "reasoning": "The SOA conditions and the mask-only condition are mixed at random within the run (stated). The rating is made without time pressure and ends with a validating key press, so the trial waits for the participant (inferred); no deadline is given for the comparison either. The catalog's standard form has fixed_time_trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the comparison is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Twelve right-handed native French speakers took part in the experiment (7 women and 5 men; mean age: 23 y, ranging from 21 to 29 y)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "16 (target digit; a blank screen of the same duration on mask-only trials)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Then, the target stimulus was presented for 16 ms at a random position among the four dots"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "In the mask-only condition, the target number was replaced by a blank screen with the same duration of 16 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "250 (mask)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "a mask appeared at the target location (mask duration 250 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "16, 33, 50, 66, 83 or 100 (target to mask)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Six conditions of SOAs were randomly intermixed across trials (16, 33, 50, 66, 83, and 100 ms)."
+            }
+          ],
+          "reasoning": "The steps are whole frames of the 60-Hz screen."
+        },
+        {
+          "setting": "response_delay",
+          "value": "800 (before the comparison response)",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "After a subsequent delay of 800 ms (during which ERPs could be recorded without interference), the subject performed a forced-choice task of comparing the target numeral to the numeral 5"
+            }
+          ],
+          "reasoning": "The comparison comes only after an 800-ms wait that keeps the EEG free of response activity. The paper does not say whether the wait is counted from the onset or the offset of the mask, or whether a prompt marked its end."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "1.4 above or below and 1.4 right or left of fixation",
+          "unit": "degrees of visual angle",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "forming a virtual square around the fixation cross (1.4 degrees above or below and 1.4 degrees right or left of the fixation cross)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "target_probability",
+          "value": "512 of 592 trials with a digit (about 86%); 80 mask-only trials",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "(64 trials for 16, 33, 83, and 100 ms; 128 for intermediate SOAs 50 and 66 ms, where pilot work led us to anticipate mixed seen and not-seen responses), and one ‘‘mask only’’ condition with no target (80 trials)."
+            }
+          ],
+          "reasoning": "The share is computed from the trial counts: 4 x 64 + 2 x 128 = 512 target trials."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "592: 64 at each of SOA 16, 33, 83 and 100 ms, 128 at each of SOA 50 and 66 ms, 80 mask-only",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "the subject performed 592 randomly presented trials belonging to six different SOA conditions (64 trials for 16, 33, 83, and 100 ms; 128 for intermediate SOAs 50 and 66 ms, where pilot work led us to anticipate mixed seen and not-seen responses), and one ‘‘mask only’’ condition with no target (80 trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "4 (the digits 1, 4, 6 and 9)",
+          "unit": "digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The stimuli (the numerals 1, 4, 6, or 9)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (comparison with 5); 21 cursor positions on the visibility scale",
+          "unit": "response options",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The cursor, a vertical rectangle (1.28 3 28), could take 21 contiguous positions on the scale"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "forced-choice comparison of the target numeral with the numeral 5"
+            }
+          ],
+          "reasoning": "The 21 positions are stated; two alternatives for the comparison (smaller or larger) follow from the digits used, none of which is 5."
+        }
+      ],
+      "material": "Single digits (1, 4, 6, 9) flashed for 16 ms at one of four parafoveal places, each followed by a mask of four letters (two M's and two E's) placed around the digit's place, on a black background on a 60-Hz screen; a horizontal visibility scale with a cursor for the rating.",
+      "combined_with": [
+        {
+          "game_type": "report_on_self",
+          "task": "",
+          "how": "inserted",
+          "note": "After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Four dots move in from the edges of the screen and converge on a central cross, which the participant keeps the eyes on for the whole trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The trial began when four peripheral moving dots converged to a central cross that the subject had to fixate constantly."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A digit (1, 4, 6 or 9) is shown for 16 ms at one of four places at the corners of a square around the cross, 1.4 degrees up or down and left or right; on mask-only trials a blank screen is shown for the same time instead.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Then, the target stimulus was presented for 16 ms at a random position among the four dots, forming a virtual square around the fixation cross (1.4 degrees above or below and 1.4 degrees right or left of the fixation cross)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "In the mask-only condition, the target number was replaced by a blank screen with the same duration of 16 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "16 to 100 ms after the digit appeared, a mask of four letters (two M's to its left and right, two E's above and below) appears around its place for 250 ms, without covering or touching it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "a mask appeared at the target location (mask duration 250 ms). The mask was composed of four letters (two horizontally aligned M’s and two vertically aligned E’s) surrounding the target stimulus without superimposing or touching it."
+            }
+          ],
+          "reasoning": "The paper says the M's are aligned horizontally and the E's vertically; their exact places around the digit are read from that and from Fig. 2."
+        },
+        {
+          "text": "After a wait of 800 ms, the participant says with a key press whether the digit was smaller or larger than 5.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "After a subsequent delay of 800 ms (during which ERPs could be recorded without interference), the subject performed a forced-choice task of comparing the target numeral to the numeral 5"
+            }
+          ],
+          "reasoning": "The comparison is stated; that the answer is smaller or larger and is given by key press is inferred from the digits used and from the answer box used for the rating."
+        },
+        {
+          "text": "The participant then rates the visibility of the digit by moving a cursor, which starts at a random place, along a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, with two keys, and confirms with a third key, without time pressure.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Then, the subject evaluated the subjective visibility of the target on a continuous scale"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "labeled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right, which participants were instructed to use in order to rate the visibility of the prime as finely and coherently as possible, without time pressure. Subjects moved a cursor on the scale by pressing two designated keys on the answer box, and then validated their choice by pressing a third key."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The initial cursor position was random."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Target-mask SOA: 16, 33, 50, 66, 83, 100 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "Six conditions of SOAs were randomly intermixed across trials (16, 33, 50, 66, 83, and 100 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target presence: digit and mask, mask only (the mask-only ERP is subtracted from the others to isolate the activity evoked by the digit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "In the mask-only condition, the target number was replaced by a blank screen with the same duration of 16 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, ERP analysis",
+              "quote": "(2) Subtraction of ERP evoked by the mask alone from each of the other target þ mask conditions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target place: one of four places, in the left or right visual field, above or below fixation (contralateral and ipsilateral ERPs are compared)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "the target stimulus was presented for 16 ms at a random position among the four dots"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, ERP analysis",
+              "quote": "An additional criterion differentiated contralateral and ipsilateral waveforms according to the hemifield of stimulus presentation (right or left)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target digit: 1, 4 (smaller than 5), 6, 9 (larger than 5)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Design and procedure",
+              "quote": "The stimuli (the numerals 1, 4, 6, or 9)"
+            }
+          ],
+          "reasoning": "The digits are listed; the paper does not analyse the digit or its side of 5 as a factor."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Objective performance: percent correct in the comparison with 5 at each SOA, fitted with a sigmoid whose inflexion point is the objective threshold",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral data analysis",
+              "quote": "For the objective measure, we calculated for each SOA and for each participant the performance in comparing the target with the numeral 5."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral data analysis",
+              "quote": "threshold was defined as the SOA for which the sigmoid curve reached its inflexion point, i.e., parameter a4."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Subjective visibility: rating on a 0-100 scale; percentage of seen trials (rating above 25%) at each SOA, fitted with a sigmoid whose inflexion point is the subjective threshold",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Behavioral data analysis",
+              "quote": "Thus, the value of 25% visibility was used as a cut-off between seen and not-seen trials. We then calculated for each SOA and each subject the percentage of seen trials (Figure 2C)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Objective performance within four bins of the visibility scale, at each SOA",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "We then computed the objective performance for the different SOA within each of these four subjective bins (Figure 2D)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Peak amplitude and latency of mask-subtracted ERP components (target-evoked P1a, P1b, N1, N2, P3; mask-evoked N1 and N2) as a function of SOA, with a test of sigmoidal (nonlinear) increase",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, ERP analysis",
+              "quote": "For each component and for each hemifield of stimulus presentation, we calculated its maximal (for positive waveforms) or minimal (for negative waveforms) amplitude and the corresponding latency within a predefined time window."
+            },
+            {
+              "source": "paper",
+              "where": "Results, ERPs",
+              "quote": "This nonlinear sigmoidal contrast was only significant for the P3, not for any of the earlier components (see Table 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP difference between seen and not-seen trials at SOA 50 ms, and between not-seen trials and mask-only trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, ERP analysis",
+              "quote": "For the remaining nine subjects, a t-test comparing those two trial types was performed separately for each of the previously identified ERP components, and also a t-test contrasting target-present, not-seen trials with mask-only trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cortical current density of reconstructed sources in regions of interest, over time, by SOA and by seen versus not seen",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, ERP analysis",
+              "quote": "Cortical current density mapping was obtained using a distributed model consisting of 10,000 current dipoles."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_visual_masking",
+        "hedvar_id": "",
+        "note": "A backward masking task (an alias of the catalog Visual Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Brain Dynamics Underlying the Nonlinear Threshold for Access to Consciousness"
+            }
+          ],
+          "reasoning": "The paper is about the threshold at which a masked stimulus becomes consciously seen."
+        },
+        {
+          "process_id": "hed_masking",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, Target-Mask Interactions",
+              "quote": "Masking must be caused by an interference of the mask on the brain activity induced by the target, but its locus remains debated"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_awareness",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral Results",
+              "quote": "this transition affects a broad range of cognitive processes, including those leading to introspective reports as well as those leading to simple numerical decisions."
+            }
+          ],
+          "reasoning": "The visibility rating is an introspective report on one's own perception of the digit, compared by the authors with objective performance."
+        }
+      ],
+      "participants": {
+        "n": 12,
+        "description": "Twelve right-handed native French speakers (7 women, 5 men), mean age 23 years, range 21-29, with normal or corrected-to-normal vision. The objective data of one subject were lost through a hardware problem; one outlier was left out of the objective-subjective threshold correlation and the chance tests; three were left out of the seen versus not-seen analysis at SOA 50 ms."
+      },
+      "recording": [
+        "EEG (128-electrode geodesic sensor net, 250 Hz, vertex reference); ERPs and cortical source reconstruction"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text."
+    }
+  ]
+}

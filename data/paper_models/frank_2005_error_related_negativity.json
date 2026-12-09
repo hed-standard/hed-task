@@ -1,0 +1,1097 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predicts reinforcement learning and conflict biases. Neuron, 47(4), 495-501.",
+    "doi": "10.1016/j.neuron.2005.06.020",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.neuron.2005.06.020",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplemental material of the Neuron paper, which may hold more of the methods; not saved and not read. The paper text does not refer to one.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG session",
+      "description": "One EEG session in which the probabilistic selection task is run three times (segments), each with a new set of six characters: training to criterion, then the test.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Experimental Procedures, Task Procedures (p. 500)",
+          "quote": "participants performed three segments of the same task, each time with new stimuli."
+        },
+        {
+          "source": "paper",
+          "where": "Experimental Procedures, Task Procedures",
+          "quote": "We enforced a performance criterion (evaluated after each training block of 60 trials) to ensure that all participants were at the same performance level before advancing to each test segment."
+        }
+      ],
+      "reasoning": "Within each segment training precedes the test; the segments follow one another. The paper does not say whether practice, rest or breaks came between them, or that the segments were in one session, though nothing suggests otherwise.",
+      "parts": [
+        {
+          "what": "segment 1: training, then test",
+          "task_label": "Probabilistic selection task (probabilistic cognitive reinforcement learning task)",
+          "catalog_task": "",
+          "note": "Training blocks of 60 trials until the criterion; test of 6 presentations of each pairing."
+        },
+        {
+          "what": "segment 2: training, then test, with new characters",
+          "task_label": "Probabilistic selection task (probabilistic cognitive reinforcement learning task)",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "segment 3: training, then test, with new characters",
+          "task_label": "Probabilistic selection task (probabilistic cognitive reinforcement learning task)",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Probabilistic selection task (probabilistic cognitive reinforcement learning task)",
+      "experiment": "The only task of the study, run three times in one session (three segments, each with a new set of six Hiragana characters); each segment has a training phase with feedback and a test phase without it.",
+      "summary": "Two Japanese characters appear side by side and the participant presses the left or right button to pick one; a smiley face or a red cross then says whether the pick was right, but each character is right only some of the time (80, 70 or 60 percent for the better one of a pair). After training, the participant picks between all pairings of the six characters, old and new, with no feedback.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "Feedback follows the choice to indicate whether it was correct or incorrect, but this feedback is probabilistic."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "CD and EF pairs are less reliable: stimulus C is correct in 70% of CD trials, while E is correct in 60% of EF trials."
+          }
+        ],
+        "reasoning": "The participant picks one of two characters and sees whether it paid (positive or negative feedback). No character is correct by instruction: each is followed by positive feedback with a fixed probability, so the options differ in what they pay, which is the boundary of choose_for_payoff."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing on a trial says which payoffs are in force; the pair itself is the stimulus to learn about."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "CD and EF pairs are less reliable: stimulus C is correct in 70% of CD trials, while E is correct in 60% of EF trials."
+            }
+          ],
+          "reasoning": "The probability of each character is fixed within a segment; no change or reversal is described. Each new segment brings new characters, not a change of what the old ones pay."
+        },
+        "option_set": {
+          "value": "stimulus_pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Three different stimulus pairs (AB, CD, EF) are presented in random order, and participants have to learn to choose one of the two stimuli (Figure 1A)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants sit in front of a computer screen and view pairs of visual stimuli that are not easily verbalized (Japanese Hiragana characters, Figure 1A), presented in white on a black background, in 44 pt font."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Feedback follows the choice to indicate whether it was correct or incorrect, but this feedback is probabilistic."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Over the course of training, participants learn to choose stimuli A, C, and E more often than B, D, or F."
+            }
+          ],
+          "reasoning": "The participant learns what each character pays only from the feedback after choosing it."
+        },
+        "tradeoff": {
+          "value": "probability_learning",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Over the course of training, participants learn to choose stimuli A, C, and E more often than B, D, or F."
+            }
+          ],
+          "reasoning": "The participant learns which character of each pair is followed by positive feedback more often; amounts do not differ and nothing else is traded."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            }
+          ],
+          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by positive or negative feedback with a set probability. This follows the catalog record of the task. No money or points are mentioned."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            }
+          ],
+          "reasoning": "A choice is followed by positive or by negative feedback."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            }
+          ],
+          "reasoning": "The feedback depends on which character the participant chooses."
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            }
+          ],
+          "reasoning": "A smiley face or a red cross, with nothing behind it."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "transfer"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental Procedures, Task Procedures",
+            "quote": "We enforced a performance criterion (evaluated after each training block of 60 trials) to ensure that all participants were at the same performance level before advancing to each test segment."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental Procedures, Task Procedures",
+            "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "To evaluate whether participants learned more about positive or negative outcomes of their decisions, we subsequently tested them with all novel combinations of training stimuli (e.g., AC, BD, etc.)."
+          }
+        ],
+        "reasoning": "Training with feedback until the criterion is reached, then a test without feedback on all pairings, novel ones included. The pair is repeated in each of three segments with new characters; the settings record that."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants sit in front of a computer screen and view pairs of visual stimuli that are not easily verbalized (Japanese Hiragana characters, Figure 1A), presented in white on a black background, in 44 pt font."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "asian_characters",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants sit in front of a computer screen and view pairs of visual stimuli that are not easily verbalized (Japanese Hiragana characters, Figure 1A), presented in white on a black background, in 44 pt font."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            }
+          ],
+          "reasoning": "The options are Japanese Hiragana characters. The feedback is a smiley face or a cross-out symbol, which symbols covers. The red warning words shown when no response is made in time are an error message, not task material, and are left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The feedback follows a fixed probability, which is the payoff schedule of the game rather than a misrepresented result. The paper does not say what participants were told about the feedback being probabilistic, so nothing is coded."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants sit in front of a computer screen and view pairs of visual stimuli that are not easily verbalized (Japanese Hiragana characters, Figure 1A), presented in white on a black background, in 44 pt font."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Three different stimulus pairs (AB, CD, EF) are presented in random order."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+            }
+          ],
+          "reasoning": "Each trial runs on fixed timings with a 1000 ms response limit, and the three training pairs (and in the test all pairs) are mixed in random order within a block."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
+            }
+          ],
+          "reasoning": "Feedback follows every training trial; the test has none."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Sample",
+              "quote": "The remaining 49 participants (female:male = 28:21; between the ages of 18 and 29, mean 20.0, SEM 0.39) were included in the behavioral and electrophysiological analysis described above."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_probability",
+          "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
+          "unit": "percent positive feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "CD and EF pairs are less reliable: stimulus C is correct in 70% of CD trials, while E is correct in 60% of EF trials."
+            }
+          ],
+          "reasoning": "F at 40 percent follows from E being correct in 60 percent of EF trials."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "characters per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "6 characters in 3 pairs (AB, CD, EF) per segment",
+          "unit": "characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Three different stimulus pairs (AB, CD, EF) are presented in random order."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "The position of the correct stimulus was randomized across trials, and the assignment of Hiragana character to hierarchical element A–F was randomized across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "18 (6 per segment, new in each of 3 segments)",
+          "unit": "characters",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "participants performed three segments of the same task, each time with new stimuli."
+            }
+          ],
+          "reasoning": "Three segments each with new stimuli and six characters per segment give 18; the paper does not give the total."
+        },
+        {
+          "setting": "number_of_changes",
+          "value": "2 (three segments, each with a new set of characters)",
+          "unit": "new stimulus sets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "participants performed three segments of the same task, each time with new stimuli."
+            }
+          ],
+          "reasoning": "The task is run three times with new characters, so new options are brought in twice after the first segment."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "65% A in AB, 60% C in CD, 50% E in EF, checked after each training block of 60 trials, before each test",
+          "unit": "percent choices",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "We enforced a performance criterion (evaluated after each training block of 60 trials) to ensure that all participants were at the same performance level before advancing to each test segment."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Because of the different probabilistic structure of each stimulus pair, we used a different criterion for each (65% A in AB, 60% C in CD, 50% E in EF)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "above chance (50%) on the A or B test pairs across all segments, for inclusion in the analysis",
+          "unit": "percent correct",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Sample",
+              "quote": "Thus, we filtered out data from participants who did not perform better than chance (50%) on either the A or B test pairs across all segments (Frank et al., 2004)."
+            }
+          ],
+          "reasoning": "A second criterion, used to keep a participant's data, not to steer the task."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "training blocks of 60 until criterion; test 6 presentations of each pair (90 per segment if all 15 pairings are shown); 3 segments",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "We enforced a performance criterion (evaluated after each training block of 60 trials) to ensure that all participants were at the same performance level before advancing to each test segment."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "participants performed three segments of the same task, each time with new stimuli."
+            }
+          ],
+          "reasoning": "The 90 is inferred: six characters give 15 pairings (3 training pairs and 12 novel ones), each shown six times. The number of training blocks, and any maximum, is not stated."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "250-750, random (green fixation plus sign)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            }
+          ],
+          "reasoning": "The fixation period that opens each trial."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "stimulus pair 750 in training (up to 1000 in the test); feedback 600",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "350 (blank screen between the stimulus pair and the feedback)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1000 in training and test",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "If no response is made within 1000 ms, the words ... are printed in red."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Japanese Hiragana characters in white on black, 44 pt, shown in pairs left and right of center; a yellow smiley face or a red cross-out symbol as feedback.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A green plus sign is shown for 250 to 750 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two Hiragana characters of one of three pairs (AB, CD, EF, in random order, with the better character randomly on left or right) are shown for 750 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Three different stimulus pairs (AB, CD, EF) are presented in random order."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "The position of the correct stimulus was randomized across trials, and the assignment of Hiragana character to hierarchical element A–F was randomized across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or right button of a button box to pick the character on that side, within 1000 ms; otherwise a red message says no response was detected.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "If no response is made within 1000 ms, the words ... are printed in red."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a 350 ms blank screen, a yellow smiley face (correct) or a red cross-out symbol (incorrect) is shown for 600 ms; A, C and E are followed by the smiley face on 80, 70 and 60 percent of their trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "CD and EF pairs are less reliable: stimulus C is correct in 70% of CD trials, while E is correct in 60% of EF trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training runs in blocks of 60 trials until the participant chooses A in at least 65 percent of AB trials, C in 60 percent of CD trials and E in 50 percent of EF trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "We enforced a performance criterion (evaluated after each training block of 60 trials) to ensure that all participants were at the same performance level before advancing to each test segment."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Because of the different probabilistic structure of each stimulus pair, we used a different criterion for each (65% A in AB, 60% C in CD, 50% E in EF)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before the test the participant is told to use gut instinct when unsure how to respond to the new pairs.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "They were instructed (prior to the test phase) to use gut instinct if they did not know how to respond to these novel pairs."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the test, the training pairs and all new pairings of the six characters are shown in random order, each six times, for up to 1000 ms, with no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Training and test are run three times, each time with new characters.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "participants performed three segments of the same task, each time with new stimuli."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Training pair: AB (80/20), CD (70/30), EF (60/40)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "CD and EF pairs are less reliable: stimulus C is correct in 70% of CD trials, while E is correct in 60% of EF trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback in training: positive, negative",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "To test this idea, we recorded feedback-locked ERPs during training."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test pair: training pair, novel pair; among novel pairs, A pairs (choose A) and B pairs (avoid B)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "performance on A test pairs (AC, AD, AE, EF) and B pairs (BC, BD, BE, BF) was averaged across the three segments."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test decision conflict: low (positive against negative character), high win/win (two positive), high lose/lose (two negative)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Low-conflict decisions were defined as test trials that required choosing an overall positive stimulus (A, C, or E) over an overall negative stimulus (B, D, or F), whereas high-conflict decisions required choosing among two stimuli that have similar overall associations (both positive or both negative)."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "we further divided high-conflict decisions into win/win decisions (choosing among two positive stimuli) and lose/lose decisions (two negative stimuli)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response accuracy in the test: correct, error",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Figure 2 caption",
+              "quote": "Response-locked ERPs during correct and erroneous choices in the test phase of the probabilistic reinforcement task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Learner group (between participants, assigned after the fact): positive learners (n = 24), negative learners (n = 25)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "If accuracy in choosing stimulus A was greater than that of avoiding stimulus B, the participant was classified as a positive learner, and vice versa for negative learners."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Segment: 1, 2, 3, each with new characters (pooled in the analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "participants performed three segments of the same task, each time with new stimuli."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Test accuracy in choosing A and in avoiding B on novel pairs, averaged over the three segments",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures (p. 500)",
+              "quote": "performance on A test pairs (AC, AD, AE, EF) and B pairs (BC, BD, BE, BF) was averaged across the three segments."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test accuracy on the AB pair and over all novel pairs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "either in the tendency to choose A over B in the AB pair (F[1,47] = 1.0, n.s.) or in overall performance among novel test pairs"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response-locked ERN and CRN in the test (peak-to-peak, electrode cluster around FCz)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Electrophysiological Recording and Analysis",
+              "quote": "we defined the ERN/ CRN and FRN as the peak-to-peak voltage difference between the first negative peak following the response (mean latency = 58 ms) and the preceding positive peak."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Electrophysiological Recording and Analysis",
+              "quote": "response-locked ERPs (ERN, CRN) were computed within epochs starting 800 ms prior to the response and lasting 200 ms after the response"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked FRN in training (peak-to-peak, 190-300 ms) and its latency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "To test this idea, we recorded feedback-locked ERPs during training."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Electrophysiological Recording and Analysis",
+              "quote": "Similarly, FRN amplitude was calculated as the difference between the negative FRN peak within a window of 190–300 ms (mean latency = 249 ms) and the preceding positive peak."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked P300 in training",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "In the feedback-locked ERP, there was also a late positive P300 component that was larger for negative than positive feedback"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus-locked N2 in the test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "We also found no effect of conflict on the stimulus-locked N2."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedvar_id": "",
+        "note": "This is the probabilistic selection task of Frank et al. (2004), the catalog task's source, adapted for ERPs by running training and test three times with new characters. The computed differences (Hiragana as asian_characters against the catalog's symbols; interleaved pairs) describe the same procedure, not a change to it."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Error-Related Negativity Predicts Reinforcement Learning and Conflict Biases"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "larger ERNs were associated with a bias to learn to avoid negative events more than to seek positive events."
+            }
+          ],
+          "reasoning": "The paper contrasts learning to avoid negative events with seeking positive ones."
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "our results are consistent with a large literature pointing to a role for the ERN in error detection"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_error_correction",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "but go beyond these studies to demonstrate that the ERN also reflects error correction."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Summary",
+              "quote": "We also tested for effects of response conflict on ERN magnitude."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "According to the conflict monitoring hypothesis, rather than detecting errors per se, the ACC (and by extension, the ERN)"
+            }
+          ],
+          "reasoning": "The paper tests the conflict monitoring account of the ERN."
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 49,
+        "description": "Sixty-five young healthy individuals took part; 5 were excluded for technical problems (a computer crash, one fell asleep, three EEG net problems) and 11 of the remaining 60 for not performing above chance on the A or B test pairs. The 49 analyzed were 28 female and 21 male, aged 18-29 (mean 20.0)."
+      },
+      "recording": [
+        "EEG (128-channel Geodesic Sensor Net, 250 Hz)",
+        "EOG (used to reject trials with eye movements)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: how many training blocks were run or allowed before the criterion, how the 60 trials of a block divide among the three pairs, practice, the wording of the instructions beyond the gut-instinct instruction for the test, what participants were told about the feedback being probabilistic, payment, breaks and the length of the session, the response hand, and viewing distance or character size in degrees. The paper says the procedure follows Frank et al. (2004); any further detail would be there or in a supplement, which was not available and is not referred to in the text. The stimulus pair is shown for 750 ms in the trial description, while the test pairs are said to be shown for up to 1000 ms; whether the test pair stayed until the response is not clear. The list of A test pairs reads AC, AD, AE, EF in the extracted text, where AF is presumably meant. The EEG analysis says trials with incorrect responses were discarded, which cannot hold for the ERN analysis of error trials; the meaning is unclear (perhaps trials without a valid response). Learner groups and the conflict categories are defined in the analysis, not by the design. No dataset was read."
+    }
+  ]
+}

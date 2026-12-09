@@ -108,6 +108,10 @@ variant is `hedvar_<task>__<variant>`.
   - The target job is either a single press for any target, as in the standard form, or a report of which of two target forms appeared.
 ```
 
+## Studies compared with this task
+
+- [Busch and VanRullen (2010)](../papers/busch_2010_spontaneous_eeg_oscillations.md), Cued detection of threshold light flashes: new variant; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

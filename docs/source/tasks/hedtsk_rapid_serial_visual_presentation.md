@@ -23,7 +23,7 @@ parts. A variant states only what it changes.
 - **Game rules:** the answers that differ from the defaults of the game type
   - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
   - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
-  - *How often is there a target?* <a href="vocabulary.html#rule-respond-to-rule-target-rate-rare-target">rare target</a>
+  - *How often does the target stimulus, the stimulus that calls for the main response, occur?* <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
   - *How do the stimuli arrive?* <a href="vocabulary.html#rule-respond-to-rule-stream-rapid-stream">rapid stream</a>
 - **Game motivators:**
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
@@ -135,6 +135,11 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, experimental condition (report both targets): new variant; 4 differences (draft model)
+- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 4 differences (draft model)
+- [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 4 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 6 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 1 difference (draft model)
 - [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 4 differences (draft model)
 
 ## Cognitive processes

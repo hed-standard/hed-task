@@ -82,7 +82,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Rapid Serial Visual Presentation Task, throughout. Target detection: watch each 20-image stream for any of 10 images of Buzz Lightyear and, after the stream, report with a keypress whether one appeared. Targets are in 6 sequences per run; mean accuracy 99.55%. The paper calls the job orthogonal and uses it to keep attention on the images; trials with targets are left out of the analysis. As a game it is respond_to_rule with rule_asks detect, rare_target and rapid_stream, closest to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence reported once per stream), but with object photographs instead of scenes.
+- Rapid Serial Visual Presentation Task, throughout. Target detection: watch each 20-image stream for any of 10 images of Buzz Lightyear and, after the stream, report with a keypress whether one appeared. Targets are in 6 sequences per run; mean accuracy 99.55%. The paper calls the job orthogonal and uses it to keep attention on the images; trials with targets are left out of the analysis. As a game it is respond_to_rule with rule_asks detect, target_stimulus_rate rare and rapid_stream, closest to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence reported once per stream), but with object photographs instead of scenes.
 - hold state, throughout. Gaze constantly at the central bull's eye present throughout the experiment; blink or move only in the response window after each stream.
 
 ### Procedure, manipulations and measurements

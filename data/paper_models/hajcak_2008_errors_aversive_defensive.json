@@ -1,0 +1,1782 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the error-related negativity. Psychological Science, 19(2), 103-108.",
+    "doi": "not stated",
+    "pmid": "",
+    "url": "",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published research report; full text extracted from the PDF (6 pages). No supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "main experiment session",
+      "description": "One session for each of the 31 participants: a practice block of 30 flanker trials with startle probes on 10% of trials, then eight blocks of 30 trials with probes scheduled by errors, EEG and startle EMG recorded throughout.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, task paragraph",
+          "quote": "All participants performed one practice block of 30 trials."
+        },
+        {
+          "source": "paper",
+          "where": "Method, task paragraph",
+          "quote": "Participants performed eight blocks of 30 trials."
+        },
+        {
+          "source": "paper",
+          "where": "Method, startle probe paragraph",
+          "quote": "The startle probe was delivered on 10% of all trials in the practice block; in the actual experiment, startle probes were presented on 50% of error trials, on 50% of correct trials that followed errors, and on a random 4% of other correct trials."
+        }
+      ],
+      "reasoning": "Practice comes before the experiment; no other task, questionnaire or rest is described.",
+      "parts": [
+        {
+          "what": "practice block (30 trials, startle probe on 10% of trials)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Same task as the main blocks with a different probe schedule."
+        },
+        {
+          "what": "flanker task with startle probes",
+          "task_label": "Arrow flanker task with startle probes",
+          "catalog_task": "",
+          "note": "Eight blocks of 30 trials with a message after each block."
+        }
+      ]
+    },
+    {
+      "label": "comparison sample session",
+      "description": "A separate group of 36 participants did the same flanker paradigm without startle probes (footnote 1).",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Footnote 1",
+          "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+        }
+      ],
+      "reasoning": "Only the identity of the paradigm is stated; nothing about practice or the session is given.",
+      "parts": [
+        {
+          "what": "flanker task without startle probes",
+          "task_label": "Arrow flanker task without startle probes (comparison sample, footnote 1)",
+          "catalog_task": "",
+          "note": "Between-groups comparison of the ERN with the main sample."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Arrow flanker task with startle probes",
+      "experiment": "The single experiment of the paper (31 undergraduates): flanker task with acoustic startle probes after responses, EEG and startle EMG recorded.",
+      "summary": "Five arrowheads appear in a row and the participant clicks the left or right mouse button for the direction of the middle one, ignoring the outer four, which point the same or the other way. On some trials a loud burst of noise sounds 300 ms after the click, most often after mistakes and after the trial that follows a mistake; the blink it causes is measured.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, task paragraph",
+            "quote": "The task was an arrow version of the flankers task (cf. Hajcak et al., 2005)."
+          },
+          {
+            "source": "paper",
+            "where": "Method, task paragraph",
+            "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+          }
+        ],
+        "reasoning": "Each display is answered by a rule about the central arrowhead."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On compatible trials, all five arrowheads pointed in the same direction (either left or right), and on incompatible trials, the central arrowhead pointed in the direction opposite the direction of the flanking arrowheads."
+            }
+          ],
+          "reasoning": "On incompatible trials the four flanking arrowheads point the other way and call for the other button."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Nothing is described before the arrow display; the startle probe comes after the response, not before the target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "The response depends only on the direction of the central arrowhead in view."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "A left or right press is asked for on each trial; no no-go or stop trials are described."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the central arrowhead, its direction."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "The paper says what participants had to respond to; the instructions themselves are not quoted, but nothing is left to be learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "One rule is described for all blocks."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Separate trials with an intertrial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Every display calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            },
+            {
+              "source": "paper",
+              "where": "Method, participants",
+              "quote": "all received course credit for their participation."
+            }
+          ],
+          "reasoning": "Nothing is won or lost and no payment depends on performance (course credit is payment for taking part), so the participant tries because they were asked to. The message after each block, which asks for more accuracy when accuracy was 75% or lower, for more speed when it was above 90%, and praises otherwise, is feedback and is recorded under the facet feedback as block_feedback; it does not put one of speed or accuracy first throughout, so it is not instructed_emphasis. The same messages are coded this way in the model of Clayson et al. (2023). The startle noise is more frequent after errors, but the paper does not say it was presented to participants as a consequence of errors, so it is not coded as an aversive outcome."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, task paragraph",
+            "quote": "All participants performed one practice block of 30 trials."
+          }
+        ],
+        "reasoning": "One practice block and eight test blocks of the same task; a practice block is not a phase in the vocabulary sense, and it is placed in the session."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
+            }
+          ],
+          "reasoning": "The arrows and block messages are seen; the startle probe is a burst of white noise."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols",
+            "noise",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "Arrowheads are symbols. The startle probe is broadband white noise; it is listed because it is delivered to the participant inside the trials, though it calls for no response and serves only to elicit the measured blink reflex. The block feedback is a short written message (text)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The startle response is a reflex in which the body contracts into a defensive posture and is typically measured in humans by recording blink magnitude from the obicularis oculi in response to a sudden and loud acoustic probe."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "it is possible that the presence of startle probes made errors particularly aversive."
+            }
+          ],
+          "reasoning": "No emotional stimuli, induction, emotion judgment or regulation instruction is part of the task. The loud noise probe measures defensive reactivity; the authors raise the possibility that it made errors more aversive and checked this with the comparison sample, but it is not used to induce a state. No value."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper suggests that participants were misled about a result, a partner or the purpose. What they were told about the noise bursts is not stated."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Responses are left and right mouse-button presses, which the vocabulary codes as mouse. The screen is inferred from the visual displays. The device that delivered the 105-dB noise (headphones or loudspeaker) is not stated, so no sound device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Accordingly, there were three trial types: error trials, predictable correct trials (i.e., correct trials on which the startle probe was predictable), and unpredictable correct trials (i.e., correct trials on which the startle probe was not predictable)."
+            }
+          ],
+          "reasoning": "Compatible and incompatible trials are equally frequent within the blocks and the probe trial types follow from performance, so conditions are interleaved (inferred). Whether a trial waited for the response or ended at a deadline is not stated; fixed_time_trials, the catalog standard form, is assumed because the stimulus is shown for a fixed 200 ms followed by a random intertrial interval."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "A message at the end of each block of 30 trials, chosen by the block's accuracy. No trial-by-trial feedback is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, participants",
+              "quote": "Thirty-one undergraduate students (26 male, 5 female) participated in this study."
+            }
+          ],
+          "reasoning": "Undergraduate students; ages are not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (arrow display)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500-1000, random",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "The paper calls it the intertrial interval; it does not say whether it runs from the response or from display offset."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% compatible trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50% of error trials, 50% of correct trials that follow an error, 4% of other correct trials; 10% of all trials in practice",
+          "unit": "share of trials with a startle probe",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "The startle probe was delivered on 10% of all trials in the practice block; in the actual experiment, startle probes were presented on 50% of error trials, on 50% of correct trials that followed errors, and on a random 4% of other correct trials."
+            }
+          ],
+          "reasoning": "The share of probe trials is a trial-type share set by the design, conditional on the participant's response, so it is recorded here rather than as target_probability."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "8 blocks of 30 (240), after 1 practice block of 30",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Participants performed eight blocks of 30 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "All participants performed one practice block of 30 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (left or right mouse button)",
+          "unit": "responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "arrowheads per display",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "75 and 90",
+          "unit": "% correct in a block (thresholds that choose the feedback message)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "The design acts on block accuracy: 75% or lower brings the accuracy message, above 90% the speed message."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "105",
+          "unit": "dB (startle probe)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "50, instantaneous rise time",
+          "unit": "ms (startle probe)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "post_response_delay",
+          "value": "300",
+          "unit": "ms from the response to the startle probe",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "In all cases, the startle probe was presented 300 ms after the response."
+            }
+          ],
+          "reasoning": "No setting of the vocabulary is the time from a response to a stimulus within the same trial; the proposed setting is named under not_in_vocabulary."
+        }
+      ],
+      "material": "A row of five arrowheads, the central one pointing the same way as the flankers or the opposite way; a 105-dB white-noise burst as startle probe; written block messages.",
+      "combined_with": [
+        {
+          "game_type": "experience_passively",
+          "task": "",
+          "how": "inserted",
+          "note": "Acoustic startle probes: a 105-dB, 50-ms white-noise burst 300 ms after the response on 50% of error trials, 50% of correct trials after errors and 4% of other correct trials. Nothing is asked about the noise; the blink reflex it elicits, recorded by EMG under the left eye, is the measure. No catalog task is a startle-probe procedure."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does one practice block of 30 flanker trials, with a startle probe on 10% of them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "All participants performed one practice block of 30 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "The startle probe was delivered on 10% of all trials in the practice block; in the actual experiment, startle probes were presented on 50% of error trials, on 50% of correct trials that followed errors, and on a random 4% of other correct trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On each trial five arrowheads appear in a row for 200 ms; all point the same way (compatible) or the centre one points the other way (incompatible).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On compatible trials, all five arrowheads pointed in the same direction (either left or right), and on incompatible trials, the central arrowhead pointed in the direction opposite the direction of the flanking arrowheads."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left or right mouse button for the direction of the central arrowhead.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "On some trials a loud burst of white noise (105 dB, 50 ms) sounds 300 ms after the button press: on half of the error trials, half of the correct trials that follow an error, and 4% of the other correct trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "The startle probe was delivered on 10% of all trials in the practice block; in the actual experiment, startle probes were presented on 50% of error trials, on 50% of correct trials that followed errors, and on a random 4% of other correct trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "In all cases, the startle probe was presented 300 ms after the response."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next trial follows after a random 500 to 1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After each block of 30 trials a message appears: be more accurate (75% correct or lower), respond faster (above 90%), or you are doing a great job (in between). Eight blocks are run.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Participants performed eight blocks of 30 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker compatibility: compatible, incompatible (equally frequent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On compatible trials, all five arrowheads pointed in the same direction (either left or right), and on incompatible trials, the central arrowhead pointed in the direction opposite the direction of the flanking arrowheads."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Startle probe trial type: error trial, predictable correct trial (correct trial after an error), unpredictable correct trial (random 4% of other correct trials); set by the participant's own responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Accordingly, there were three trial types: error trials, predictable correct trials (i.e., correct trials on which the startle probe was predictable), and unpredictable correct trials (i.e., correct trials on which the startle probe was not predictable)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "Thus, some startle probes were predictable (after both errors and correct trials that followed errors), whereas others were not (randomly selected correct trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Startle probe predictability on correct trials: predictable, unpredictable",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "To evaluate the role of startle predictability, we included both predictable and unpredictable startle probes on correct trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Startle blink magnitude: peak of rectified, filtered orbicularis oculi EMG 20-120 ms after the probe, by trial type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, analysis paragraphs",
+              "quote": "Startle response magnitudes and latencies were quantified in terms of the peak in the 20- to 120-ms window after the presentation of the startle probe."
+            },
+            {
+              "source": "paper",
+              "where": "Method, recording paragraph",
+              "quote": "The startle response was measured with two electrodes placed approximately 12 mm apart under the participant’s left eye on the obicularis muscle."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Startle blink latency, by trial type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, analysis paragraphs",
+              "quote": "Startle response magnitudes and latencies were quantified in terms of the peak in the 20- to 120-ms window after the presentation of the startle probe."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error-potentiated startle: startle after errors minus the mean of the two correct trial types",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, analysis paragraphs",
+              "quote": "we first defined startle potentiation for each participant as the startle magnitude after errors minus the average of startle responses on predictable correct and unpredictable correct trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERN: mean amplitude 0-100 ms after the response on error trials, at FCz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, analysis paragraphs",
+              "quote": "The ERN was defined as the average activity in a 0- to 100-ms window following response onset on error trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, analysis paragraphs",
+              "quote": "At FCz, where the difference was numerically maximal, a one-sample t test confirmed that the ERN was significantly less than zero"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pe: mean amplitude 200-400 ms after the response at Pz, on error trials without a probe",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "The error positivity (Pe) was scored at Pz, where it was maximal, as the average activity in a 200- to 400-ms postresponse window on error trials on which a startle probe was not presented"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of errors",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "On average, participants made 23.39 (SD 5 9.68) errors."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correlation of ERN amplitude with error-potentiated startle across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "the magnitude of the ERN predicted the degree of startle potentiation following errors."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The flanker itself is the arrow standard form (with a mouse for the buttons and block messages); what is new is an acoustic startle probe 300 ms after the response, scheduled by the participant's errors, to measure defensive reactivity. No flanker variant has a measurement probe after the response."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "we evaluated the possibility that errors prime defensive motivational responses, and that the ERN may predict the magnitude of defensive reactivity after errors."
+            }
+          ],
+          "reasoning": "The study is about the error-related negativity and what follows the detection of an error."
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Our findings are consistent with the notion that errors prompt defensive motivation"
+            }
+          ],
+          "reasoning": "Defensive motivation, measured by the startle reflex, is the authors' process; avoidance motivation is the nearest catalog process."
+        },
+        {
+          "process_id": "hed_orienting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "errors prompt both orienting and defensive responses."
+            }
+          ],
+          "reasoning": "The authors speak of orienting responses to errors (autonomic orienting), not spatial orienting of attention, so the link is weak; listed for the reviewer to judge."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 31,
+        "description": "Thirty-one undergraduate students (26 male, 5 female); all received course credit; none discontinued. Ages not given."
+      },
+      "recording": [
+        "EEG (64 scalp channels, BioSemi ActiveTwo, 1024 Hz, plus two mastoids)",
+        "EOG (four facial electrodes)",
+        "EMG (startle blink, two electrodes under the left eye on the orbicularis oculi)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting post_response_delay",
+          "proposed": "post_response_delay",
+          "description": "Time from the participant's response to a stimulus delivered within the same trial: a startle or other measurement probe after the response, or trial feedback shown a set time after the button press (for example the 400-ms feedback delay of the modified Sternberg task in Onton et al., 2005). Not intertrial_interval (time to the next trial), not interstimulus_interval or stimulus_onset_asynchrony (both from a stimulus), not delay_to_outcome (a reward or outcome). The register has cand_uncaptured__task_switching_task__response_stimulus_interval_rsi_manipulation, but that is the time from a response to the next trial, which is now intertrial_interval; no candidate is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, startle probe paragraph",
+              "quote": "In all cases, the startle probe was presented 300 ms after the response."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: the instructions (wording, any speed or accuracy emphasis beyond the block messages), what participants were told about the noise bursts, the device that played them, viewing distance and arrow size, the response window or deadline, whether the intertrial interval runs from the response or the display offset, ages, handedness, and whether the 105 dB was calibrated at the ear. Probe trials depend on performance: a probe follows half of the errors and half of the correct trials right after an error, so error trials and post-error correct trials make up most probe trials; the authors acknowledge that probes were more predictable after errors. Startle trials were rejected if the blink began less than 20 ms after probe onset. The paper has no DOI in the extracted text."
+    },
+    {
+      "task_label": "Arrow flanker task without startle probes (comparison sample, footnote 1)",
+      "experiment": "A separate sample of 36 participants, reported only in footnote 1, run in the same paradigm with no startle probes, to check whether the probes changed the ERN.",
+      "summary": "The same arrow flanker task, clicking the left or right mouse button for the direction of the middle arrowhead, with no noise bursts.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Footnote 1",
+            "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+          },
+          {
+            "source": "paper",
+            "where": "Method, task paragraph",
+            "quote": "The task was an arrow version of the flankers task (cf. Hajcak et al., 2005)."
+          }
+        ],
+        "reasoning": "The paper says the paradigm was identical to the main one except for the probes."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On compatible trials, all five arrowheads pointed in the same direction (either left or right), and on incompatible trials, the central arrowhead pointed in the direction opposite the direction of the flanking arrowheads."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. On incompatible trials the four flanking arrowheads point the other way and call for the other button."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Nothing is described before the arrow display; the startle probe comes after the response, not before the target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. The response depends only on the direction of the central arrowhead in view."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. A left or right press is asked for on each trial; no no-go or stop trials are described."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. The participant reports a feature of the central arrowhead, its direction."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. The paper says what participants had to respond to; the instructions themselves are not quoted, but nothing is left to be learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. One rule is described for all blocks."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Separate trials with an intertrial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Every display calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "Inferred from the identity of the paradigm with the main experiment: the same block messages, by the same accuracy thresholds, which are feedback (block_feedback) and not an incentive. Whether these participants were paid or got course credit is not stated."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Footnote 1",
+            "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+          }
+        ],
+        "reasoning": "As in the main experiment; whether there was a practice block is not stated for this sample but follows from the identical paradigm."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Without the noise probes only visual stimuli remain."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols",
+            "text"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "Arrowheads and the written block messages; no noise."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            }
+          ],
+          "reasoning": "Nothing emotional is part of the task."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            }
+          ],
+          "reasoning": "Nothing suggests that participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "As in the main experiment: mouse buttons and a screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Compatible and incompatible trials are interleaved as in the main experiment; whether trials waited for the response is not stated, and fixed_time_trials is assumed."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            }
+          ],
+          "reasoning": "The same block messages, by the identity of the paradigm."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            }
+          ],
+          "reasoning": "The 36 participants are not described; undergraduates like the main sample are assumed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (arrow display)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500-1000, random",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes. The paper calls it the intertrial interval; it does not say whether it runs from the response or from display offset."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% compatible trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "8 blocks of 30 (240), after 1 practice block of 30",
+          "unit": "trials",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Participants performed eight blocks of 30 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "All participants performed one practice block of 30 trials."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 (left or right mouse button)",
+          "unit": "responses",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
+        },
+        {
+          "setting": "set_size",
+          "value": "5",
+          "unit": "arrowheads per display",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "75 and 90",
+          "unit": "% correct in a block (thresholds that choose the feedback message)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "If performance was 75% correct or lower, the message ‘‘Please try to be more accurate’’ was displayed; performance above 90% correct was followed by ‘‘Please try to respond faster’’; if performance was between these levels, the message ‘‘You’re doing a great job’’ was displayed."
+            }
+          ],
+          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes. The design acts on block accuracy: 75% or lower brings the accuracy message, above 90% the speed message."
+        }
+      ],
+      "material": "A row of five arrowheads, the central one pointing the same way as the flankers or the opposite way; written block messages.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does a practice block of 30 trials (assumed from the identical paradigm).",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "All participants performed one practice block of 30 trials."
+            }
+          ],
+          "reasoning": "The paper gives no procedure for this sample beyond its identity with the main one."
+        },
+        {
+          "text": "On each trial five arrowheads appear for 200 ms, compatible or incompatible.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Identical paradigm."
+        },
+        {
+          "text": "The participant presses the left or right mouse button for the direction of the central arrowhead; no noise follows.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+            }
+          ],
+          "reasoning": "Identical paradigm without startle probes."
+        },
+        {
+          "text": "The next trial follows after a random 500 to 1000 ms.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
+            }
+          ],
+          "reasoning": "Identical paradigm."
+        },
+        {
+          "text": "A feedback message follows each block of 30 trials; eight blocks are run.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "Participants performed eight blocks of 30 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "At the end of each block, participants received performance feedback designed to encourage fast and accurate responding."
+            }
+          ],
+          "reasoning": "Identical paradigm."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker compatibility: compatible, incompatible (equally frequent)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, task paragraph",
+              "quote": "On compatible trials, all five arrowheads pointed in the same direction (either left or right), and on incompatible trials, the central arrowhead pointed in the direction opposite the direction of the flanking arrowheads."
+            }
+          ],
+          "reasoning": "Identical paradigm."
+        },
+        {
+          "text": "Startle probes (between samples): present in the main sample, absent in this sample",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERN: mean amplitude after errors, compared with the main sample",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "did not differ from the mean ERN in the present study"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "An arrow flanker task with block feedback. The computed differences (mouse buttons, block messages, interleaved trials) are details of the run, not a different procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Footnote 1",
+              "quote": "This finding suggests that the presence of startle probes did not influence the magnitude of the ERN."
+            }
+          ],
+          "reasoning": "The comparison sample serves only to measure the ERN."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 participants; no other description is given."
+      },
+      "recording": [
+        "EEG (assumed as in the main experiment; not stated)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Reported only in footnote 1. Everything about this task except the absence of probes, the sample size and the ERN comparison is inferred from the statement that the paradigm was identical. Not stated: who the 36 participants were, when they were run, whether they were paid or got credit, the recording, and the number of errors."
+    }
+  ]
+}

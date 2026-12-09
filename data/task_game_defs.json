@@ -209,18 +209,22 @@
           ]
         },
         {
-          "rule": "target_rate",
-          "question": "How often is there a target?",
-          "default": "every_trial",
-          "note": "`every_trial` means the main response is called for on most or all trials; `rare_target` means the stimulus that calls for it is rare (Oddball, Continuous Performance). Go/No-Go is `every_trial` with `response_demand: withhold_on_some`.",
+          "rule": "target_stimulus_rate",
+          "question": "How often does the target stimulus, the stimulus that calls for the main response, occur?",
+          "default": "frequent",
+          "note": "The target stimulus is the one the main response is for: the go stimulus in Go/No-Go (also when a paper calls the no-go stimulus the target), the target item in an Oddball, and every stimulus in a task where each one is answered by its category (Stroop, flanker). Go/No-Go is `frequent` or `balanced` with `response_demand: withhold_on_some`. The exact share is the setting `target_probability`.",
           "values": [
             {
-              "value": "every_trial",
-              "definition": "The main response is called for on most or all trials."
+              "value": "frequent",
+              "definition": "The target stimulus occurs on most or all trials, or makes up most of a stream."
             },
             {
-              "value": "rare_target",
-              "definition": "The stimulus that calls for the main response appears on a minority of trials."
+              "value": "balanced",
+              "definition": "The target stimulus occurs on roughly half of the trials or events: neither the usual case nor the exception."
+            },
+            {
+              "value": "rare",
+              "definition": "The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance)."
             }
           ]
         }

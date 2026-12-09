@@ -1,0 +1,878 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive correlates of liberalism and conservatism. Nature Neuroscience, 10(10), 1246-1247.",
+    "doi": "10.1038/nn1979",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/nn1979",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published brief communication (2 pages); full text extracted from the PDF of the advance online publication, which carries no volume or page numbers.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary materials (6 pages): Supplementary Figure 1 and the Supplementary Methods (procedure, political attitudes questionnaire, EEG recording, the Go/No-Go task, ERP processing, source localization); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "laboratory session",
+      "description": "One laboratory visit. On arrival the participant gives consent and fills in, in private, a set of personality and attitude questionnaires that holds the political orientation item, and seals them in an envelope. After being fitted with the EEG cap, the participant sits in a dimly lit, sound-proofed room about one meter from a monitor; baseline recordings are taken, then the Go/No-Go task (500 trials, about 15 minutes, with a two-minute break halfway). The participant is then debriefed and paid or given credit.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "supplement",
+          "where": "Supplementary Methods, Procedure",
+          "quote": "Upon arrival to the laboratory, participants provided their informed consent and were prepared for physiological recording."
+        },
+        {
+          "source": "supplement",
+          "where": "Supplementary Methods, Procedure",
+          "quote": "The experimenter explained that, following baseline recordings, the participant would complete a simple computer task."
+        },
+        {
+          "source": "supplement",
+          "where": "Supplementary Methods, Political attitudes questionnaire",
+          "quote": "A measure of political attitudes was embedded in a larger set of personality and attitudes surveys completed at the every beginning of the experimental session."
+        },
+        {
+          "source": "supplement",
+          "where": "Supplementary Methods, Go/No-Go task",
+          "quote": "Participants received a two-minute break halfway through the task, which took approximately 15 minutes to complete. Following completion of the task, participants were debriefed, thanked, paid or awarded credit, and dismissed."
+        }
+      ],
+      "reasoning": "The supplement places the questionnaires at the very beginning, then the baseline recordings, then the task, then the debriefing, so the order is fixed. What the baseline recordings were (eyes open or closed, how long) is not stated.",
+      "parts": [
+        {
+          "what": "set of personality and attitude questionnaires, completed in private, holding the single political orientation item (-5 extremely liberal to +5 extremely conservative); a report of voting in the 2004 presidential election is analyzed for some participants",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "At the very beginning of the session, before the EEG preparation as described; the other questionnaires are not named."
+        },
+        {
+          "what": "baseline EEG recordings",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Content and length not stated, so no catalog task is named."
+        },
+        {
+          "what": "Go/No-Go task with letters M and W",
+          "task_label": "Go/No-Go task",
+          "catalog_task": "",
+          "note": "500 trials, about 15 minutes, two-minute break halfway."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Go/No-Go task",
+      "experiment": "The only experiment and the only task of the letter. Its measures are correlated with each participant's self-reported political orientation.",
+      "summary": "A fixation point appears, then the letter M or W flashes in the middle of the screen. The participant presses a key on a keyboard on the lap within half a second when the go letter appears (80% of trials) and does nothing when the other letter appears (20%); 'Too slow!' follows a late response and 'Incorrect' an error.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "supplement",
+            "where": "Supplementary Methods, Go/No-Go task",
+            "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+          }
+        ],
+        "reasoning": "Each letter is answered by the instructed rule (go letter: press; no-go letter: no press), and the answer depends only on the letter in view."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "On each trial of the Go/No–Go task, either the letter “M” or “W” was presented in the center of a computer monitor screen"
+            }
+          ],
+          "reasoning": "A single letter is shown with no flankers, prime or mask. The pull to press on no-go trials comes from the frequent go trials, which response_demand and target_probability record, not from a competing stimulus."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Each trial began with a fixation point, presented for 500 ms. The target then appeared for 100 ms, followed by a blank screen."
+            }
+          ],
+          "reasoning": "Only a fixation point precedes the letter; it says nothing about the coming trial beyond that it starts each trial at a fixed time."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends on the letter in view; nothing is compared with an earlier item."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant sorts each letter into go or no-go."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "the remaining participants completed a version in which “W” was the Go stimulus and “M” was the No–Go stimulus; assignment to either version of the task was random."
+            }
+          ],
+          "reasoning": "Each participant has one assignment of go and no-go letters for the whole task; the swap is between participants, not within the task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Each trial began with a fixation point, presented for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            }
+          ],
+          "reasoning": "The press is called for on most trials; the rule definition puts Go/No-Go under frequent with withhold_on_some."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Participants were instructed to respond within 500 ms of target onset. A “Too slow!” warning message appeared after responses that exceeded this deadline"
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 2",
+              "quote": "participants must quickly respond to a frequently presented Go stimulus, such that the ‘Go’ response becomes habitual."
+            }
+          ],
+          "reasoning": "The instruction sets a 500-ms deadline from target onset and a warning follows a late response, which puts speed first so that the go response becomes habitual. The warning and the error message tell the participant how the trial went and are feedback, not an outcome. Payment or course credit is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The two halves of the task, separated by a break, are the same task; no practice or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "either the letter “M” or “W” was presented in the center of a computer monitor screen"
+            }
+          ],
+          "reasoning": "The letters and the feedback messages are shown on the monitor; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "letters",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "either the letter “M” or “W” was presented"
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "A “Too slow!” warning message appeared after responses that exceeded this deadline, and “Incorrect” feedback was given after erroneous responses."
+            }
+          ],
+          "reasoning": "The go and no-go items are single letters. The feedback is given as written messages, which text covers (as in other models with written feedback); the paper does not say outright that the messages were shown on the screen, but there is no other display."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The letters carry no emotional content and no emotion is induced."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Procedure",
+              "quote": "Experimenters were blind to participants’ political attitudes."
+            }
+          ],
+          "reasoning": "The task has no social stimuli or partner. The political attitudes are collected confidentially before the task and play no part in it."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Procedure",
+              "quote": "The experimenter explained that, following baseline recordings, the participant would complete a simple computer task."
+            }
+          ],
+          "reasoning": "Nothing indicates that feedback, a partner or the purpose was misrepresented. The participant is told only that a simple computer task follows; not being told the hypothesis about political orientation is not a false purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Responses were registered on a computer keyboard placed in the participants’ laps."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Procedure",
+              "quote": "approximately one meter from a computer monitor."
+            }
+          ],
+          "reasoning": "Which key was pressed is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Each trial began with a fixation point, presented for 500 ms. The target then appeared for 100 ms, followed by a blank screen. Participants were instructed to respond within 500 ms of target onset."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            }
+          ],
+          "reasoning": "No-go trials cannot wait for a response, so the program sets the pace. Go and no-go letters are mixed within the task; the order (random or fixed) is not stated."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "A “Too slow!” warning message appeared after responses that exceeded this deadline, and “Incorrect” feedback was given after erroneous responses."
+            }
+          ],
+          "reasoning": "A message follows each late or wrong response, so each trial's outcome is shown: a message means it went wrong and no message means it went right. That only failures get a message is said in the notes."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Procedure",
+              "quote": "The participant was seated in a dimly-lit, sound-proofed room in a comfortable chair, approximately one meter from a computer monitor."
+            }
+          ],
+          "reasoning": "An ordinary laboratory room with a monitor; no value of the facet applies."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is awake."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3",
+              "quote": "we recorded electroencephalographs from 43 right-handed subjects (63% female)"
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "participants were debriefed, thanked, paid or awarded credit, and dismissed."
+            }
+          ],
+          "reasoning": "No ages are given. Course credit as an alternative to payment points to university students, and 21 of them reported voting in the 2004 presidential election, so most were at least 18 then; young_adults is the nearest reading but the age range is not stated."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "80 go, 20 no-go",
+          "unit": "% of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "500, in two halves with a two-minute break between",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials"
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Participants received a two-minute break halfway through the task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "100",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The target then appeared for 100 ms, followed by a blank screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "500 from target onset",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Participants were instructed to respond within 500 ms of target onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500 ms fixation point opening each trial, plus the blank screen after the letter, whose length is not stated",
+          "unit": "ms",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Each trial began with a fixation point, presented for 500 ms. The target then appeared for 100 ms, followed by a blank screen."
+            }
+          ],
+          "reasoning": "The fixation point that opens a trial counts toward the time between letters. How long the blank screen lasted is not given; 500 trials in about 15 minutes including a 2-minute break suggests roughly 1.5 s from one letter to the next, but that is an estimate."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "1 (a single go response)",
+          "unit": "responses",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+            }
+          ],
+          "reasoning": "There is one response, made or withheld."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "2 (the letters M and W)",
+          "unit": "letters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "either the letter “M” or “W” was presented"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 15 for the whole task, break included",
+          "unit": "minutes",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "the task, which took approximately 15 minutes to complete."
+            }
+          ],
+          "reasoning": "Whether the 15 minutes include the break is not said; the value takes the sentence as written."
+        }
+      ],
+      "material": "Two capital letters, M and W, one of them the go letter and the other the no-go letter, shown singly in the center of a monitor, with the written messages 'Too slow!' and 'Incorrect' as feedback.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told which letter is the go letter (M or W, assigned at random) and to press a key on the keyboard on the lap within 500 ms when it appears, and not to press when the other letter appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”; the remaining participants completed a version in which “W” was the Go stimulus and “M” was the No–Go stimulus; assignment to either version of the task was random."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Responses were registered on a computer keyboard placed in the participants’ laps."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial opens with a fixation point for 500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Each trial began with a fixation point, presented for 500 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The letter M or W appears in the center of the screen for 100 ms, then the screen goes blank; on 80% of trials it is the go letter, on 20% the no-go letter.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The target then appeared for 100 ms, followed by a blank screen."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the key for the go letter and withholds the press for the no-go letter.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "'Too slow!' appears after a response later than 500 ms, and 'Incorrect' after an error (in practice a press on a no-go trial, or presumably a missed go letter).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "A “Too slow!” warning message appeared after responses that exceeded this deadline, and “Incorrect” feedback was given after erroneous responses."
+            }
+          ],
+          "reasoning": "That a press on a no-go trial counts as an erroneous response follows from the rule; whether an omission on a go trial also drew 'Incorrect' is not stated."
+        },
+        {
+          "text": "After 250 trials the participant has a two-minute break, then completes the remaining 250 trials.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Participants received a two-minute break halfway through the task"
+            }
+          ],
+          "reasoning": "Halfway through 500 trials is after 250."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type (within subjects): go letter (80%), no-go letter (20%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go letter (between subjects, random assignment, a counterbalancing factor): M go and W no-go, or W go and M no-go",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "the remaining participants completed a version in which “W” was the Go stimulus and “M” was the No–Go stimulus; assignment to either version of the task was random."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Political orientation (measured, not manipulated; a continuous individual difference): self-rating from -5 extremely liberal to +5 extremely conservative, correlated with the task measures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3",
+              "quote": "Subjects reported their political attitudes confidentially on a –5 (extremely liberal) to +5 (extremely conservative) scale."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, page 2, paragraph 1",
+              "quote": "Relationships between political orientation and these neurocognitive indices were examined using correlation analyses (two-tailed)."
+            }
+          ],
+          "reasoning": "The comparison of interest is between participants along this scale; Fig. 1b splits them into liberal and conservative for display only."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy (error rate) on no-go trials (commission errors) and on go trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "participants made a significantly higher percentage of errors on No–Go trials (M = 39%, SD = .16) than on Go trials"
+            },
+            {
+              "source": "paper",
+              "where": "Main text, page 2, paragraph 3",
+              "quote": "stronger liberalism was correlated with greater accuracy on No-Go trials (r(41) ¼ 0.30, P o 0.05)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error-related negativity (ERN): peak negative deflection from -50 to 150 ms around the response at FCz, on incorrect responses to no-go letters (1-15 Hz, baseline -400 to -50 ms)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, ERP processing, ERN",
+              "quote": "The ERN was scored as the peak negative deflection occurring between –50 and 150 ms, relative to response onset, at the frontocentral scalp site (Fcz), as in previous research."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, ERP processing, ERN",
+              "quote": "The ERN component refers to the average amplitude associated with incorrect “Go” responses on “No–Go” trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "No-Go N2: peak negative deflection from 200 to 400 ms after the letter at Cz, on correctly withheld no-go trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, ERP processing, N2",
+              "quote": "The N2 was scored as the peak negative deflection occurring between 200 and 400 ms, relative to target onset, at the vertex site (Cz), where it is typically maximal."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, ERP processing, N2",
+              "quote": "The No–Go N2 component refers to the average N2 amplitude associated with correct “No–Go” responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERPs on correct go trials scored in the same windows as the ERN and the No-Go N2, as a comparison",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, page 2, paragraph 2",
+              "quote": "ERPs associated with correct Go responses, scored to correspond to the ERN and No-Go N2, were not related to political orientation"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Source of the ERN and the No-Go N2: single equivalent current dipole fitted at the peak of the grand-average difference wave (no-go minus correct go)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Source localization",
+              "quote": "A single equivalent current dipole model was estimated from the peak of the ERP wave, for both the ERN"
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Source localization",
+              "quote": "Difference waveforms were then averaged across subjects for localization analyses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Self-rated political orientation (one item, -5 to +5) from the questionnaire before the task, and reported vote in the 2004 presidential election",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Political attitudes questionnaire",
+              "quote": "The critical political orientation item asked participants to indicate their political orientation on a scale ranging from Extremely Liberal (–5) to Extremely Conservative (+5), with neutral corresponding to 0."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3",
+              "quote": "Among participants in the present study who reported voting in the 2004 presidential election, a more liberal (versus conservative) ideological orientation strongly predicted voting for John Kerry versus George Bush"
+            }
+          ],
+          "reasoning": "Measured outside the task, in the questionnaire part of the session."
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_go_no_go",
+        "hedvar_id": "",
+        "note": "The standard 80:20 letter Go/No-Go (after Nieuwenhuis et al., 2003) with a 500-ms deadline and messages after slow or wrong responses; the deadline and the stimulus type are manipulations the catalog lists, and the feedback and speed emphasis do not change the job. What is not textbook is outside the task: performance is correlated with a political orientation rating."
+      },
+      "processes": [
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 2",
+              "quote": "Behavioral research suggests that psychological differences between conservatives and liberals map onto the widely-studied self-regulatory"
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 2",
+              "quote": "Conflict monitoring is a general mechanism for detecting when one’s habitual response tendency is mismatched with responses required by the current situation"
+            }
+          ],
+          "reasoning": "The ERN and the No-Go N2 are taken as indices of conflict monitoring in the anterior cingulate."
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 2",
+              "quote": "Hence, a No-Go stimulus conflicts with the prepotent Go response tendency."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, page 2, paragraph 2",
+              "quote": "liberalism (versus conservatism) was associated with significantly greater conflict-related neural activity when response inhibition was required"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 43,
+        "description": "43 right-handed subjects (63% female); ages not given. Paid or awarded course credit. 21 reported voting in the 2004 presidential election (from the degrees of freedom of the voting correlation)."
+      },
+      "recording": [
+        "EEG (29 scalp sites, 10-10 system, left-earlobe reference, re-referenced offline to averaged earlobes; 500 Hz; 0.1-100 Hz)",
+        "Vertical and horizontal EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper or the supplement: participants' ages, which key was pressed and with which hand, whether there was practice, the length of the blank screen after the letter (so the time between letters), the order of go and no-go trials (random or constrained), whether a missed go letter drew the 'Incorrect' message, how long the feedback messages stayed on the screen, what the baseline recordings were, which other questionnaires were in the set, and the amount of payment. Feedback is given only after failures (a late response or an error); a correct trial is followed by no message. The participant is not told that political orientation is of interest, and the experimenters were blind to it; the questionnaires were sealed in envelopes until the end of the study. 21 is inferred from r(21) for the voting correlation. The main-text note that the ERN 'peaks at approximately 50 ms following an incorrect behavioral response' and the supplement's scoring window (-50 to 150 ms) agree. The extracted main text renders the equals and less-than signs of the statistics as other characters (for example 'r(41) ¼ 0.59, P o 0.001'); quotations keep them as extracted. The supplement's reference 3 gives the Nieuwenhuis et al. citation differently from the main text's reference 7 (volume 16, page 805 against volume 3, pages 17-26); this does not affect the model."
+    }
+  ]
+}

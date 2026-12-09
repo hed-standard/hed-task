@@ -123,7 +123,14 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Amodio et al. (2007)](../papers/amodio_2007_neurocognitive_correlates_liberalism.md), Go/No-Go task: standard form; 4 differences (draft model)
+- [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Go/No-Go task: standard form; 4 differences (draft model)
 - [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: standard form; 4 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant of the variant "Probabilistic Go/No-Go"; 3 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the standard form; 5 differences (draft model)
+- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 4 differences (draft model)
+- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 5 differences (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 
 ## Cognitive processes
 

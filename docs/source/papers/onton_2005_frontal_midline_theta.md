@@ -130,7 +130,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| rule study_instruction | `remember_or_ignore_by_cue` | A feature of each item (here its color) says, as the item appears, whether it is to be remembered or ignored. Differs from directed forgetting, where the cue follows the item. | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
+| rule study_instruction | `remember_cued_subset` | A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored: here the color of each letter says, as it appears, whether it is to be memorized or ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item (directed forgetting). The Vogel and Machizawa (2004) paper model proposes the same value for a side cued by an arrow. | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
 
 ### Notes
 

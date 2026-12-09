@@ -1,0 +1,1689 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in the processing of facial expression: An ERP study of rapid brain responses to six basic emotions. Cognitive, Affective, & Behavioral Neuroscience, 3(2), 97-110.",
+    "doi": "10.3758/CABN.3.2.97",
+    "pmid": "",
+    "url": "https://doi.org/10.3758/CABN.3.2.97",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF with pdftotext.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session of 24 blocks of 80 trials: 12 successive blocks of the emotion task and 12 successive blocks of the lines task. Half the participants did the emotion task first, half the lines task first. Within each half, the six block types (one per emotion, each twice) came in a random order per participant.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, Procedure",
+          "quote": "The experiment consisted of 24 experimental blocks, each containing 80 trials."
+        },
+        {
+          "source": "paper",
+          "where": "Method, Procedure",
+          "quote": "Seven participants performed the emotion task prior to the lines task, and this order was reversed for the other 7 participants."
+        },
+        {
+          "source": "paper",
+          "where": "Method, Procedure",
+          "quote": "The order in which these blocks were presented was randomized for each participant."
+        }
+      ],
+      "reasoning": "The order of the two halves was counterbalanced across participants (7 and 7). Practice blocks and breaks are not mentioned.",
+      "parts": [
+        {
+          "what": "emotion task, 12 blocks",
+          "task_label": "Emotion task",
+          "catalog_task": "",
+          "note": "First half for 7 participants, second half for the other 7."
+        },
+        {
+          "what": "lines task, 12 blocks",
+          "task_label": "Lines task",
+          "catalog_task": "",
+          "note": "First half for 7 participants, second half for the other 7."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Emotion task",
+      "experiment": "The only experiment; one of its two halves (12 blocks). Physically identical displays to the lines task.",
+      "summary": "Two identical faces appear briefly left and right of fixation, with two small lines near fixation. The participant presses a left-hand or right-hand button to say whether the faces show an emotional or a neutral expression, ignoring the lines.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Procedure",
+            "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+          }
+        ],
+        "reasoning": "Each display is classified under an instructed rule, with no material studied earlier."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Long and short lines, which were irrelevant in these blocks, appeared randomly and with equal probability to the left and right of fixation."
+            }
+          ],
+          "reasoning": "The lines in the display are irrelevant to the emotion judgment and are not mapped to the response keys in this half, so nothing in the display calls for the other response. The two faces are identical and placed symmetrically, so they favour neither hand."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is shown before the display except the fixation cross, which is always present."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The answer depends only on the display in front of the participant."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": "A response is asked on every trial."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": "The face pair is placed in one of two categories, emotional or neutral."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": "One display per trial, shown for 300 ms."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every display calls for one of two responses; neither is a rare target."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": "The ordinary 'as fast and accurately as possible'; no reward is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One test-like run of 12 blocks; no learning, transfer or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "All stimuli were presented on a computer screen in front of a black background."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "On each trial, two identical faces were presented together with two line stimuli in front of a black background (Figure 1, bottom)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Each display also contained a pair of gray vertical lines (0.1º width), and each line was either short (0.4º) or slightly longer (0.5º)."
+            }
+          ],
+          "reasoning": "Each display holds two identical face photographs and two vertical lines. The lines are simple drawn forms, which shapes covers. The faces are listed in both tasks because they are material of every display, whether judged or ignored."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": "The faces show six basic emotions or a neutral expression, and the participant's job is to say whether the expression is emotional or neutral."
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            }
+          ],
+          "reasoning": "The faces depict people. Nothing about the people is judged in either task, so explicit_social_task is not listed."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "All stimuli were presented on a computer screen in front of a black background."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": "Responses are left-hand or right-hand button presses; the paper does not describe the button device further."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Emotional expression was varied across blocks, with angry, disgusted, fearful, happy, sad, and surprised faces each shown in two blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 40 trials per block, emotional faces were presented; in the other randomly intermingled 40 trials, facial expression was neutral."
+            }
+          ],
+          "reasoning": "Displays follow one another at a fixed 2000 ms interval, so the program sets the pace. The emotion shown (anger, disgust, fear, happiness, sadness, surprise) is a block condition, and emotional and neutral trials are randomly mixed within a block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention feedback of any kind; none is assumed."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were seated in a dimly lit sound-attenuated cabin,"
+            }
+          ],
+          "reasoning": "A dimly lit sound-attenuated cabin is the ordinary lab setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants were awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Participants",
+              "quote": "so 14 participants (7 female and 7 male; 18–54 years old; average age, 29.6 years) remained in the sample."
+            }
+          ],
+          "reasoning": "Ages 18 to 54, mean 29.6; healthy volunteers, no patient group."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "300",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": "The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "2.2",
+          "unit": "deg (faces, fixation to face centre)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "0.4",
+          "unit": "deg (lines)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "80 per block, 12 blocks (960 in this task)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The experiment consisted of 24 experimental blocks, each containing 80 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": "960 is 12 blocks of 80."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left hand, right hand)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% of trials in a block with emotional faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 40 trials per block, emotional faces were presented; in the other randomly intermingled 40 trials, facial expression was neutral."
+            }
+          ],
+          "reasoning": "The share of emotional-face trials is set by the design: 40 of 80 in each block."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "70 (10 individuals x 7 expressions)",
+          "unit": "face photographs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Ekman and Friesen photographs of 10 individuals with an angry, disgusted, fearful, happy, sad, surprised or neutral expression, shown as an identical pair left and right of fixation, with two gray vertical lines (0.4 or 0.5 deg long) near fixation, on a black background.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A white fixation cross stays at the centre of the screen throughout; the participant keeps the eyes on it during each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "A white fixation cross was continuously present at the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial, a display appears for 300 ms: two identical photographs of one face, 2.2 deg left and right of fixation, and two short gray vertical lines just left and right of fixation (0.4 deg), each line short or slightly longer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "On each trial, two identical faces were presented together with two line stimuli in front of a black background (Figure 1, bottom)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Each display also contained a pair of gray vertical lines (0.1º width), and each line was either short (0.4º) or slightly longer (0.5º)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a left-hand or right-hand button to say whether the faces show an emotional or a neutral expression, as fast and accurately as possible; the lines are ignored.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The other half of the experiment (emotion task) was physically identical to the lines task, but participants now had to decide on each trial whether facial expression was emotional or neutral. Here, lines could be entirely ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next display comes 2000 ms later.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block of 80 trials pairs one emotion with neutral faces, 40 trials each in random order; each of the six emotions has two blocks, in a random order per participant.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 40 trials per block, emotional faces were presented; in the other randomly intermingled 40 trials, facial expression was neutral."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Emotional expression was varied across blocks, with angry, disgusted, fearful, happy, sad, and surprised faces each shown in two blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The order in which these blocks were presented was randomized for each participant."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Face valence: emotional, neutral (within block, random)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In 40 trials per block, emotional faces were presented; in the other randomly intermingled 40 trials, facial expression was neutral."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block type (the emotion shown in the block): angry, disgusted, fearful, happy, sad, surprised",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Emotional expression was varied across blocks, with angry, disgusted, fearful, happy, sad, and surprised faces each shown in two blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task (between halves, compared with the lines task): emotion task, lines task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "Separate averages were computed for the emotion task and the lines task, for all combinations of block type (experimental blocks including angry vs. disgusted vs. fearful vs. happy vs. sad vs. surprised faces) and valence (emotional vs. neutral faces), resulting in 24 average waveforms for each electrode and participant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block position: first or second block of a given emotion (post hoc analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "These data were then analyzed with the additional factor of block position (first vs. second block containing a specific emotional facial expression)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response mapping of valence to hand: counterbalanced across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The mapping of emotional valence to response hand was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Line pair (irrelevant here): identical, different, at random",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Long and short lines, which were irrelevant in these blocks, appeared randomly and with equal probability to the left and right of fixation."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time of correct responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "Reaction times (RTs) were measured on each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "For keypress responses, repeated measures ANOVAs were performed on the latencies of correct responses and on error rates, separately for the emotion task and the lines task, for the factors block type and valence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error rate",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "For keypress responses, repeated measures ANOVAs were performed on the latencies of correct responses and on error rates, separately for the emotion task and the lines task, for the factors block type and valence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP mean amplitude of the N170 at T5 and T6, 160-200 ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "The first set of analyses was based on mean amplitudes obtained at lateral posterior electrodes T5 and T6 (where the N170 is maximal) within a time window centered on the mean latency of the facespecific posterior N170 component (160–200 msec poststimulus)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP mean amplitudes in five windows (120-155, 160-215, 220-315, 320-495, 500-700 ms) at frontal, central, parietal, lateral temporal and lateral occipital sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "The second set of analyses was based on mean amplitude values computed within five successive poststimulus time windows"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_facial_emotion_recognition",
+        "hedvar_id": "",
+        "note": "The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection."
+      },
+      "processes": [
+        {
+          "process_id": "hed_emotion_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In one half of the experiment, the task was to discriminate emotional and neutral facial expressions."
+            }
+          ],
+          "reasoning": "The task is the discrimination of emotional from neutral expressions."
+        },
+        {
+          "process_id": "hed_face_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Another aim in the present study was to investigate whether early stages in the perceptual encoding of face stimuli are affected by emotional facial expression."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "The role of spatial attention in the processing of facial expression"
+            }
+          ],
+          "reasoning": "Attention is directed to the faces in this half and away from them in the other."
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_social_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 14,
+        "description": "Fifteen participants took part; one was excluded for excessive eye blinks, leaving 14 (7 female, 7 male; 18-54 years, mean 29.6; one left-handed by self-report). The same participants did both tasks."
+      },
+      "recording": [
+        "EEG (23 scalp electrodes, linked-earlobe reference)",
+        "horizontal EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated: practice, feedback, breaks between blocks, whether the participant was told which emotion a block held, the response deadline (missed responses were under 3% of trials), the button device, and whether the 2000 ms interval is onset to onset. The two faces of a pair are identical; the paper does not say how the 10 individuals were distributed over the 40 emotional and 40 neutral trials of a block. Results report t(14) and Fs(1,14) in two places although 14 participants were analysed (13 degrees of freedom elsewhere)."
+    },
+    {
+      "task_label": "Lines task",
+      "experiment": "The only experiment; the other of its two halves (12 blocks). Physically identical displays to the emotion task.",
+      "summary": "The same displays of two faces and two small lines appear. The participant attends to the two lines near fixation and presses a left-hand or right-hand button to say whether they are the same length or different, ignoring the faces.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, Procedure",
+            "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+          }
+        ],
+        "reasoning": "Each display is judged under an instructed rule, with no material studied earlier."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            }
+          ],
+          "reasoning": "The faces are task irrelevant and are not mapped to any response in this half: an emotional face does not favour 'same' or 'different'. They are bilateral and identical, so they favour neither hand. Their presence as ignored material is the point of the design, but it is not a competitor of the response in the sense of this rule; see the notes."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is shown before the display except the fixation cross, which is always present."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The two lines are compared with each other in the same display; nothing is held in memory from an earlier trial."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": "A response is asked on every trial."
+        },
+        "rule_asks": {
+          "value": "compare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+            }
+          ],
+          "reasoning": "The participant says whether the two lines match in length or not, a same-different comparison in which each line is the reference for the other."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"
+            }
+          ],
+          "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": "One display per trial, shown for 300 ms."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every display calls for one of two responses; neither is a rare target."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": "The ordinary 'as fast and accurately as possible'; no reward is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One test-like run of 12 blocks; no learning, transfer or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "All stimuli were presented on a computer screen in front of a black background."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "faces",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "On each trial, two identical faces were presented together with two line stimuli in front of a black background (Figure 1, bottom)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Each display also contained a pair of gray vertical lines (0.1º width), and each line was either short (0.4º) or slightly longer (0.5º)."
+            }
+          ],
+          "reasoning": "Each display holds two identical face photographs and two vertical lines. The lines are simple drawn forms, which shapes covers. The faces are listed in both tasks because they are material of every display, whether judged or ignored."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotional_stimuli"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            }
+          ],
+          "reasoning": "The displays hold the same emotional and neutral faces, but the faces are to be ignored; the job is about the lines, so explicit_emotion_task is not listed."
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            }
+          ],
+          "reasoning": "The faces depict people. Nothing about the people is judged in either task, so explicit_social_task is not listed."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "All stimuli were presented on a computer screen in front of a black background."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+            }
+          ],
+          "reasoning": "Responses are left-hand or right-hand button presses; the paper does not describe the button device further."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Again, short and long lines appeared randomly and equiprobably on the left or right side."
+            }
+          ],
+          "reasoning": "Displays follow one another at a fixed 2000 ms interval, so the program sets the pace. The emotion shown (anger, disgust, fear, happiness, sadness, surprise) is a block condition, and emotional and neutral trials are randomly mixed within a block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention feedback of any kind; none is assumed."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were seated in a dimly lit sound-attenuated cabin,"
+            }
+          ],
+          "reasoning": "A dimly lit sound-attenuated cabin is the ordinary lab setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants were awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Participants",
+              "quote": "so 14 participants (7 female and 7 male; 18–54 years old; average age, 29.6 years) remained in the sample."
+            }
+          ],
+          "reasoning": "Ages 18 to 54, mean 29.6; healthy volunteers, no patient group."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "300",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "2000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": "The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval."
+        },
+        {
+          "setting": "eccentricity",
+          "value": "2.2",
+          "unit": "deg (faces, fixation to face centre)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "eccentricity",
+          "value": "0.4",
+          "unit": "deg (lines)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "80 per block, 12 blocks (960 in this task)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The experiment consisted of 24 experimental blocks, each containing 80 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"
+            }
+          ],
+          "reasoning": "960 is 12 blocks of 80."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left hand, right hand)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% of trials in a block with emotional faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            }
+          ],
+          "reasoning": "The share of emotional-face trials is set by the design: 40 of 80 in each block."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "70 (10 individuals x 7 expressions)",
+          "unit": "face photographs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Facial expression was angry, disgusted, fearful, happy, sad, surprised, or neutral, resulting in a total of 70 different face stimuli (see Figure 1, top panel, for examples)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "0.4 vs 0.5",
+          "unit": "deg line length (short vs long)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Each display also contained a pair of gray vertical lines (0.1º width), and each line was either short (0.4º) or slightly longer (0.5º)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "about 50",
+          "unit": "% of trials with identical lines",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Again, short and long lines appeared randomly and equiprobably on the left or right side."
+            }
+          ],
+          "reasoning": "Short and long lines appear randomly and with equal probability on each side; if the two sides are drawn independently, half of the pairs are identical. The paper does not give the share of identical pairs."
+        }
+      ],
+      "material": "The same displays as the emotion task: an identical pair of Ekman and Friesen face photographs (emotional or neutral) left and right of fixation and two gray vertical lines, each 0.4 or 0.5 deg long, close to fixation, on a black background.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A white fixation cross stays at the centre of the screen throughout; the participant keeps the eyes on it during each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "A white fixation cross was continuously present at the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial, a display appears for 300 ms: two identical photographs of one face, 2.2 deg left and right of fixation, and two short gray vertical lines just left and right of fixation (0.4 deg), each line short or slightly longer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "On each trial, two identical faces were presented together with two line stimuli in front of a black background (Figure 1, bottom)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Stimuli",
+              "quote": "Each display also contained a pair of gray vertical lines (0.1º width), and each line was either short (0.4º) or slightly longer (0.5º)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant attends to the two lines and presses a left-hand or right-hand button to say whether they differ in length or are identical, as fast and accurately as possible; the faces are ignored.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Participants had to monitor a pair of vertical lines presented bilaterally close to fixation (Figure 1, bottom panel) in order to decide on each trial whether the two lines were identical or differed in length. Faces had to be entirely ignored."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next display comes 2000 ms later.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block of 80 trials holds 40 trials with faces of one emotion and 40 with neutral faces; each of the six emotions has two blocks, in a random order per participant.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The order in which these blocks were presented was again randomized for each participant."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Line pair (target type): identical, different",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "In the analysis of behavioral performance in the lines task, the additional factor of target type (identical lines vs. different lines) was included."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Face valence of the ignored faces: emotional, neutral",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block type (the emotion of the ignored faces): angry, disgusted, fearful, happy, sad, surprised",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "Faces, which were now task irrelevant, were emotional on 40 trials and neutral on the other 40 trials, with emotional expression varied across blocks (two blocks each with angry, disgusted, fearful, happy, sad, and surprised faces)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Task (between halves, compared with the emotion task): emotion task, lines task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "Separate averages were computed for the emotion task and the lines task, for all combinations of block type (experimental blocks including angry vs. disgusted vs. fearful vs. happy vs. sad vs. surprised faces) and valence (emotional vs. neutral faces), resulting in 24 average waveforms for each electrode and participant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block position: first or second block of a given emotion (post hoc analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "These data were then analyzed with the additional factor of block position (first vs. second block containing a specific emotional facial expression)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response mapping of line length to hand: counterbalanced across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "The mapping of line length to response hand was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time of correct responses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "Reaction times (RTs) were measured on each trial."
+            },
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "For keypress responses, repeated measures ANOVAs were performed on the latencies of correct responses and on error rates, separately for the emotion task and the lines task, for the factors block type and valence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error rate, by target type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "For keypress responses, repeated measures ANOVAs were performed on the latencies of correct responses and on error rates, separately for the emotion task and the lines task, for the factors block type and valence."
+            },
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "In the analysis of behavioral performance in the lines task, the additional factor of target type (identical lines vs. different lines) was included."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP mean amplitude of the N170 at T5 and T6, 160-200 ms, to emotional versus neutral ignored faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "The first set of analyses was based on mean amplitudes obtained at lateral posterior electrodes T5 and T6 (where the N170 is maximal) within a time window centered on the mean latency of the facespecific posterior N170 component (160–200 msec poststimulus)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP mean amplitudes in five windows (120-155, 160-215, 220-315, 320-495, 500-700 ms) at frontal, central, parietal, lateral temporal and lateral occipital sites, to emotional versus neutral ignored faces",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, ERP procedures and data analysis",
+              "quote": "The second set of analyses was based on mean amplitude values computed within five successive poststimulus time windows"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task of judging whether two lines are the same length, nor a task whose point is emotional faces shown while attention is held on another judgment. Facial Emotion Recognition is the task this one is the attention-away control for, but its inclusion test requires the emotion to be identified, which is not done here."
+      },
+      "processes": [
+        {
+          "process_id": "hed_spatial_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "In the other half of the experiment, attention was directed away from the faces toward a demanding perceptual discrimination task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Participants had to monitor a pair of vertical lines presented bilaterally close to fixation (Figure 1, bottom panel) in order to decide on each trial whether the two lines were identical or differed in length. Faces had to be entirely ignored."
+            }
+          ],
+          "reasoning": "The lines are selected and the faces in the same display are ignored."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In the present experiment, a sustained attention paradigm was employed (with emotion and lines tasks delivered in separate experimental halves), facial expression was task relevant in the emotion task, and, most important, all six basic facial emotional expressions were included in different blocks."
+            }
+          ],
+          "reasoning": "The authors call the design a sustained attention paradigm: attention stays on the lines for the whole half."
+        },
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Procedure",
+              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+            }
+          ],
+          "reasoning": "A same-different decision on a small length difference."
+        },
+        {
+          "process_id": "hed_face_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The face-specific N170 component was unaffected by any emotional expression, supporting the hypothesis that structural encoding and expression analysis are independent processes."
+            }
+          ],
+          "reasoning": "Processing of the ignored faces is measured by ERPs."
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "If emotional facial expressions were detected preattentively and attracted attention automatically, systematic ERP modulations in response to arrays containing emotional versus neutral faces should be found not only in the emotion task, but also, although perhaps in an attenuated fashion, in the lines task."
+            }
+          ],
+          "reasoning": "The hypothesis tested is whether ignored emotional faces capture attention; the paper concludes they do not."
+        }
+      ],
+      "participants": {
+        "n": 14,
+        "description": "The same 14 participants as the emotion task (15 tested, one excluded; 7 female, 7 male; 18-54 years, mean 29.6)."
+      },
+      "recording": [
+        "EEG (23 scalp electrodes, linked-earlobe reference)",
+        "horizontal EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "notes": "The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset."
+    }
+  ]
+}

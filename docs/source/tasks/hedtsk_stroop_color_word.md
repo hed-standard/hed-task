@@ -126,6 +126,11 @@ variant is `hedvar_<task>__<variant>`.
 
 - [Anderson et al. (2025)](../papers/anderson_2025_high_density_multidistance.md), Word-color Stroop (WCS) task: new variant of the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
 - [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Stroop task: new variant of the variant "Manual (Button-Press) Stroop"; 3 differences (draft model)
+- [Hajcak et al. (2003)](../papers/hajcak_2003_anxiety_error_related.md), Modified Stroop task (Gehring et al., 2000 version): the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 1: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 2: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Colour-word go/no-go choice reaction time task (Experiment I): new variant of the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Three-choice word-meaning reaction time task (Experiment II, choice RT task): new task, compared with the standard form; 3 differences (draft model)
 
 ## Cognitive processes
 

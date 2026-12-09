@@ -228,8 +228,8 @@
           ],
           "reasoning": "Each picture is shown for 500 ms and followed by a fixation interval."
         },
-        "target_rate": {
-          "value": "rare_target",
+        "target_stimulus_rate": {
+          "value": "rare",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -690,7 +690,7 @@
       "game_type": {
         "value": "choose_for_payoff",
         "basis": "inferred",
-        "fit": "nearest",
+        "fit": "exact",
         "evidence": [
           {
             "source": "paper",
@@ -698,7 +698,7 @@
             "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
           }
         ],
-        "reasoning": "The participant picks one of two options and sees what it pays; no option is correct by instruction. But both doors draw from one random sequence, so the options do not differ in what they pay, which the boundary of choose_for_payoff requires; it is the nearest game type. See not_in_vocabulary."
+        "reasoning": "The participant picks one of two doors and sees what it pays; no door is correct by instruction. The game type is answered as the task is presented to the player: one door wins on a trial and the other does not, so the options differ in what they pay and the game is choosing for a payoff. Both doors draw from one random sequence. Nothing can be learned about the doors, which makes the choice a pure guess; the rules option_set and tradeoff say that (see not_in_vocabulary), and it does not change the game type."
       },
       "rules": {
         "contingency_cue": {
@@ -1282,19 +1282,6 @@
         "VEOG and HEOG"
       ],
       "not_in_vocabulary": [
-        {
-          "part": "game_type",
-          "proposed": "choose_among_equal_options",
-          "description": "Choose among options that pay the same, drawn from one random sequence whatever is chosen, used to deliver win and loss feedback rather than to study a decision (doors or card guessing tasks). choose_for_payoff requires options that differ in what they pay. See also the rule option_set row two_equivalent_options.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "part": "rule option_set",
           "proposed": "two_equivalent_options",

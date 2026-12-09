@@ -135,6 +135,10 @@ variant is `hedvar_<task>__<variant>`.
   - Two cues (a light and a tone) are presented together before the US and later tested as elements and as a compound.
 ```
 
+## Studies compared with this task
+
+- [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: standard form; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

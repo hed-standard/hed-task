@@ -1,0 +1,941 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and valence in the human brain. The Journal of Neuroscience, 24(28), 6258-6264.",
+    "doi": "10.1523/JNEUROSCI.4537-03.2004",
+    "pmid": "",
+    "url": "https://doi.org/10.1523/JNEUROSCI.4537-03.2004",
+    "datasets": [
+      {
+        "repository": "",
+        "id": "",
+        "url": ""
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-08",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. There is no supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-08"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session holding only the card gambling game: 480 trials in 15 equal blocks of 32, with the cumulative winnings shown at the end of each block. Practice, rest and instructions are not described.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Procedure",
+          "quote": "They were informed about their current cumulative winnings at the end of each block. There were 480 trials total, divided into 15 equal blocks."
+        }
+      ],
+      "reasoning": "There is one task, so there is no order of parts to set. The paper describes no practice block, questionnaire or rest period.",
+      "parts": [
+        {
+          "what": "card gambling game",
+          "task_label": "Gambling game with two colored cards (chosen and alternative outcomes)",
+          "catalog_task": "",
+          "note": "15 blocks of 32 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Gambling game with two colored cards (chosen and alternative outcomes)",
+      "experiment": "The only experiment and the only task of the paper.",
+      "summary": "On each trial two colored cards appear, one left and one right of fixation, and the participant picks one with a left or right button press. A number on the chosen card says how much money was won or lost; then the participant is shown what the other card would have paid. Two of the four card colors always pay large amounts and two pay small amounts, but whether a card wins or loses is random.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Abstract",
+            "quote": "a simple gambling game that required participants to choose between cards that were unpredictably associated with monetary gains and losses of variable magnitude."
+          }
+        ],
+        "reasoning": "The participant picks a card, sees what it pays and picks again; no card is correct by instruction, and the card colors differ in the size of what they pay."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Two of the colors were always associated with large outcomes"
+            }
+          ],
+          "reasoning": "The color of a card is a property of the option itself, not a cue that says which payoffs are in force; the payoffs never change, so no cue is needed or given."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Two of the colors were always associated with large outcomes, which were wins or losses of 32"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "and two were always associated with small outcomes"
+            }
+          ],
+          "reasoning": "Each color keeps its outcome magnitude for the whole session."
+        },
+        "option_set": {
+          "value": "k_hidden_outcome",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "were asked to imagine that these rectangles were cards dealt from a randomly shuffled deck containing cards of four colors."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The participants were not told about these experimental contingencies"
+            }
+          ],
+          "reasoning": "There are four decks (colors) whose payoffs the participant is not told and can learn only by choosing. On each trial two of them, drawn at random (the same color may appear twice), are offered; the value does not say whether all options are offered on every trial, so it still fits."
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card. We called this the alternative outcome."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The participants were not told about these experimental contingencies"
+            }
+          ],
+          "reasoning": "Nothing is described before choosing, so the payoffs are learned from outcomes. But the participant sees on every trial not only what the chosen card paid but also what the unchosen card would have paid, which experienced (learned by choosing and seeing the outcome) does not say. The proposed value is in not_in_vocabulary."
+        },
+        "tradeoff": {
+          "value": "amount_vs_risk",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, ERPs and behavioral adjustments",
+              "quote": "participants are more likely to choose large (or risky) gambles after such losses."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Within these ranges, the frequency of possible outcomes was weighted such that the mean expected value of each trial was"
+            }
+          ],
+          "reasoning": "A large card can win more but can lose more; the authors call the large decks risky. Expected value is the same for both kinds of deck, so the choice is between a bigger possible win and a bigger possible loss, as for the Iowa decks."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "a number (either positive or negative) appeared on the card for 1000 msec to indicate how much money they won or lost on the trial"
+            }
+          ],
+          "reasoning": ""
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "a number (either positive or negative) appeared on the card for 1000 msec to indicate how much money they won or lost on the trial"
+            }
+          ],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "were asked to imagine that these rectangles were cards dealt from a randomly shuffled deck containing cards of four colors."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The outcome of each trial was determined pseudorandomly with the constraint that each participant experienced equal numbers of small wins"
+            }
+          ],
+          "reasoning": "As presented, the card chosen decides what is won or lost. In fact only the magnitude follows from the choice (the color); whether it is a win or a loss is set pseudorandomly."
+        },
+        "what": {
+          "value": [
+            "money"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Two of the colors were always associated with large outcomes, which were wins or losses of 32"
+            }
+          ],
+          "reasoning": "Outcomes are in cents. The instruction quoted in the paper speaks of a points total, but the paper says the numbers show money won or lost and that the winnings were paid."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were (truthfully) told that they would keep whatever money they won playing the game, in addition to their course"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The same game runs for all 15 blocks; no learning, test or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "they were presented with two colored rectangles displayed on either side of a fixation point"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "game_objects",
+            "value_amounts"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "were asked to imagine that these rectangles were cards dealt from a randomly shuffled deck containing cards of four colors."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "a number (either positive or negative) appeared on the card for 1000 msec to indicate how much money they won or lost on the trial"
+            }
+          ],
+          "reasoning": "The colored rectangles are presented as cards; the outcomes are amounts of money shown as numbers."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were (truthfully) told that they would keep whatever money they won playing the game"
+            }
+          ],
+          "reasoning": "The outcomes are pseudorandom, which matches the shuffled-deck story the participants were given, and the money is real. Not telling the participants which colors pay large amounts withholds information but misleads no one."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "in front of a computer screen in an electromagnetically shielded room."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "This pair of cards remained on the screen until the participant selected one of them by pressing a button with either their left or right index finger, corresponding to the location of the chosen card."
+            }
+          ],
+          "reasoning": "The Fig. 1 caption calls the response a keypress; whether the buttons were on a keyboard or a response box is not said, and keys_or_buttons covers both."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "This pair of cards remained on the screen until the participant selected one of them"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The colors presented on any given trial were randomized with the constraint that each possible pairing occurred with equal frequency."
+            }
+          ],
+          "reasoning": "The trial waits for the choice; the card pairings, and with them the outcome magnitudes and valences, are mixed within blocks."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback",
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "a number (either positive or negative) appeared on the card for 1000 msec to indicate how much money they won or lost on the trial"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were informed about their current cumulative winnings at the end of each block."
+            }
+          ],
+          "reasoning": "The outcome of the unchosen card is recorded at the rule outcome_knowledge."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "Sixteen right-handed participants (eight females and eight males, 18 –22 years of age), all undergraduates at Princeton University"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_magnitude",
+          "value": "6-11 (small decks); 32-40 (large decks); each a win or a loss",
+          "unit": "cents",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "because small outcomes varied between 6 and 11¢ and large outcomes varied between 32 and 40¢."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "expected_value",
+          "value": "+1 for both small and large decks",
+          "unit": "cents per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Within these ranges, the frequency of possible outcomes was weighted such that the mean expected value of each trial was"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Thus, participants won $4.80 on average."
+            }
+          ],
+          "reasoning": "The value +1 cent is in the extracted text with a garbled plus sign; 480 trials at +1 cent gives the stated average of $4.80. No setting of the vocabulary says it; see not_in_vocabulary."
+        },
+        {
+          "setting": "reward_probability",
+          "value": "0.5 (equal numbers of wins and losses for each magnitude)",
+          "unit": "proportion of trials won",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The outcome of each trial was determined pseudorandomly with the constraint that each participant experienced equal numbers of small wins"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "and small losses and equal numbers of large wins and large losses."
+            }
+          ],
+          "reasoning": "Equal numbers of wins and losses within each magnitude means each chosen card won on half of the trials of its kind."
+        },
+        {
+          "setting": "set_size",
+          "value": "4",
+          "unit": "decks (card colors)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Four colors of cards were used: red, green, blue, and purple."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "cards per trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "0.5 of trials offer one large and one small card; 0.5 offer two small or two large cards",
+          "unit": "proportion of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Thus, on half of all trials, participants chose between one large card and one small card. The other half of trials involved selecting between two small cards or between two large cards."
+            }
+          ],
+          "reasoning": "The share of trials of one type (a mixed large-small pair) is set by the design through equal frequencies of every color pairing."
+        },
+        {
+          "setting": "delay_to_outcome",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After their response, the chosen card was highlighted with a thick white border for 500 msec, after which time a number (either positive or negative) appeared on the card"
+            }
+          ],
+          "reasoning": "From the response to the chosen outcome; the chosen card is highlighted during this time."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1000 (chosen outcome); 1000 (alternative outcome)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "appeared on the card for 1000 msec"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card."
+            }
+          ],
+          "reasoning": "Between the chosen outcome and the alternative outcome within one trial. The paper does not say what the screen showed during this interval."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "500",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "480 in 15 equal blocks (32 per block)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "There were 480 trials total, divided into 15 equal blocks."
+            }
+          ],
+          "reasoning": "32 per block is 480 divided by 15."
+        }
+      ],
+      "material": "Colored rectangles presented as playing cards in four colors (red, green, blue, purple), two per trial, with a positive or negative number of cents shown on a card as its outcome.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits about 1 m from a computer screen in a shielded room and is told to imagine that the rectangles on the screen are cards dealt from a shuffled deck of four colors, and to use any strategy to maximize the total.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "were asked to imagine that these rectangles were cards dealt from a randomly shuffled deck containing cards of four colors."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "use any strategy you want to help you maximize your points total."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two colored cards appear, one on each side of a fixation point, and stay until the participant picks one by pressing the left or right button with the index finger of that hand.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "This pair of cards remained on the screen until the participant selected one of them by pressing a button with either their left or right index finger, corresponding to the location of the chosen card."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The chosen card gets a thick white border for 500 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After their response, the chosen card was highlighted with a thick white border for 500 msec"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A positive or negative number appears on the chosen card for 1000 ms: the cents won or lost (the chosen outcome).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "a number (either positive or negative) appeared on the card for 1000 msec to indicate how much money they won or lost on the trial; this was the chosen outcome."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 500 ms more, the participant is shown for 1000 ms what the other card would have won or lost (the alternative outcome).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card. We called this the alternative outcome."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a 500-ms intertrial interval the next pair of cards appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "followed by an intertrial interval of 500 msec."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of each block of 32 trials the participant is told the cumulative winnings, and is paid them at the end in addition to course credit.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were informed about their current cumulative winnings at the end of each block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were (truthfully) told that they would keep whatever money they won playing the game, in addition to their course"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Reward magnitude of the chosen outcome: small (6-11 cents), large (32-40 cents); set by the color of the card the participant chooses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Two of the colors were always associated with large outcomes, which were wins or losses of 32"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reward valence of the chosen outcome: win, loss; set pseudorandomly with equal numbers for each magnitude",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The outcome of each trial was determined pseudorandomly with the constraint that each participant experienced equal numbers of small wins"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Card pair offered: one large and one small, two small, two large (every color pairing equally often, identical colors allowed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The colors presented on any given trial were randomized with the constraint that each possible pairing occurred with equal frequency. Pairings of identical colored cards were allowed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Alternative outcome: small or large, win or loss, and better or worse than the chosen outcome",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "Results are shown separately as a function of the objective reward magnitude and valence of these outcomes ( a) and the value of these outcomes relative to the chosen outcome on the trial ( b)."
+            }
+          ],
+          "reasoning": "These are analysis categories of the alternative outcome; how its value was generated is not described."
+        },
+        {
+          "text": "Assignment of the four colors to large and small decks: varied across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "The assignment of colors to reward magnitudes was varied across participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Proportion of large-deck choices, and its stability between the two halves of the session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral results",
+              "quote": "The proportion of large decks selected by participants varied between 0.38 and 0.66"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Choice of a large card after a win or a loss on the previous trial, and choice of a deck after the alternative outcome of the previous trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral results",
+              "quote": "Participants were more likely to select a large card if they had lost money on the previous trial than if they had won money"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Behavioral results",
+              "quote": "They were more likely to choose decks that on the previous trial had been associated with positive alternative outcomes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response time to choose a small or a large card",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Behavioral results",
+              "quote": "the greater the proportion of small (or large) choices made by a participant, the faster they were to select a small (or large) card"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P300 amplitude to chosen and alternative outcomes: most positive peak at Pz 200-600 ms after the outcome, on single trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG methods and analysis",
+              "quote": "We measured P300 amplitude on individual trials as the most positive peak in the waveform at electrode location Pz in the period 200 – 600 msec after feedback onset, after 2 Hz low-pass filtering."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback negativity to chosen and alternative outcomes: base-to-peak amplitude of the most negative peak 200-400 ms after the outcome in averaged waveforms, maximal at FCz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG methods and analysis",
+              "quote": "We quantified the feedback negativity in the averaged ERP waveforms for each participant as the base-to-peak difference in voltage between the most negative peak 200 – 400 msec after stimulus onset and the average voltage of the immediately preceding and following positive peaks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Scalp distribution of both components over 15 electrodes (anteroposterior by lateral location)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG methods and analysis",
+              "quote": "component amplitudes were calculated across 15 electrode locations that were chosen to cover scalp areas known from previous studies to be the focus of the feedback negativity and P300."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback negativity and P300 effects compared between participants split by the size of their behavioral adjustment after losses and after missed large wins",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, ERPs and behavioral adjustments",
+              "quote": "we divided the participants into two groups on the basis of the size of their behavioral adjustment after losses of money on the chosen outcome."
+            },
+            {
+              "source": "paper",
+              "where": "Results, ERPs and behavioral adjustments",
+              "quote": "we divided the participants into two groups on the basis of the size of their behavioral adjustment after trials in which they failed to select a card associated with a large win."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_iowa_gambling",
+        "hedvar_id": "",
+        "note": "Four decks, two paying large and two paying small wins and losses, chosen for real money, as in the Iowa Gambling Task. It differs in that the decks have equal expected value (none is advantageous), only two of the four are offered on a trial, every draw is a win or a loss set pseudorandomly, and the unchosen card's outcome is shown; no catalog variant has these."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "suggesting that these two fundamental features of rewarding stimuli are evaluated rapidly and separately in the human brain."
+            }
+          ],
+          "reasoning": "The paper is about the brain's response to received gains and losses."
+        },
+        {
+          "process_id": "hed_risk_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "individual differences in the amplitude of the feedback negativity correlated with individual differences in risk-taking behavior observed after monetary losses"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Instead, the result provides evidence of higher-level strategic adjustments."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Interestingly, evidence of associative learning effects were apparent in participants' responses to alternative outcomes."
+            }
+          ],
+          "reasoning": "The authors test the reinforcement-learning account of the feedback negativity and find learning effects only for alternative outcomes."
+        },
+        {
+          "process_id": "hed_value_based_decision_making",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 16,
+        "description": "Sixteen right-handed undergraduates at Princeton University (eight females, eight males), 18-22 years of age, who received course credit and a monetary bonus that depended on the game."
+      },
+      "recording": [
+        "EEG (31 scalp channels, Ag-AgCl electrodes in a fabric cap, left-mastoid reference re-referenced to linked mastoids, 250 Hz)",
+        "EOG (above and below the right eye, outer canthi)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule outcome_knowledge",
+          "proposed": "experienced_with_foregone_outcome",
+          "description": "The player learns what pays by choosing, and after each choice is also shown what the unchosen option or options would have paid (full or counterfactual feedback). Defined by the foregone outcome being shown after the chosen one; a full-feedback bandit or a regret task with two wheels of fortune would fall in it. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card. We called this the alternative outcome."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "setting expected_value",
+          "proposed": "expected_value",
+          "description": "The mean payoff per choice of an option or per trial that the design fixes, as against the size of a single outcome (reward_magnitude) or its chance (reward_probability). Here both kinds of deck have the same expected value; the net loss per ten cards of the Iowa disadvantageous decks would also fall in it. Related to the candidate cand_census__choose_for_a_payoff__payoff_structure, which names payoff structures but not this quantity.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Within these ranges, the frequency of possible outcomes was weighted such that the mean expected value of each trial was"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "notes": "Not stated in the paper: any practice, the full instructions (only one quoted sentence is given), what the screen showed during the 500-ms interval between outcomes, where the alternative outcome was shown (presumably on the unchosen card), how the alternative outcome's value was generated, the size of the cards or the viewing angle, the response device beyond 'a button' and 'keypress', and whether there was any time limit for the choice (the cards stay until a choice). The quoted instruction speaks of a points total although the outcomes are money. The start of the Procedure paragraph on outcome ranges (the text before 'because small outcomes varied') is missing from the extracted text, and the plus and cent signs of the expected value are garbled. The outcome of a trial depends on the choice only through its magnitude; the participants were not told that valence was random or that colors carried magnitude."
+    }
+  ]
+}
