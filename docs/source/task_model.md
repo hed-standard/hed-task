@@ -69,8 +69,8 @@ exactly what makes it distinctive.
 ```{include} _generated/game_rules_table.md
 ```
 
-Six game types (Solve a puzzle, Make a movement, Find the way, Report on yourself,
-Hold a state and Be observed) have no rule questions yet. Few tasks in the catalog are of those types,
+Five game types (Solve a puzzle, Find the way, Report on yourself, Hold a state and
+Be observed) have no rule questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
 
@@ -100,7 +100,7 @@ task. The other four are answered only when something is gained, lost or deliver
 ```{include} _generated/game_motivators_table.md
 ```
 
-The first question, `incentive`, has three answers:
+The first question, `incentive`, has four answers:
 
 - `instructions_only` - the player tries because they were asked to. This is most
   tasks. The ordinary instruction "as fast and as accurately as you can" is this value,
@@ -113,6 +113,9 @@ The first question, `incentive`, has three answers:
   An outcome need not be worth anything outside the game; points, or a bare win or
   loss, count.
 - `instructed_emphasis` - the instruction puts one of speed or accuracy first.
+- `nothing_asked` - nothing is asked of the player, so there is nothing to try for: a
+  patient monitored on a ward, a sleeper, a person who receives stimulation with no
+  task. It is the answer for the game type Be observed.
 
 The motivators are not the cognitive processes of reward or motivation. They record
 what the experimenter built into the game; what that engages in the player belongs to

@@ -1,0 +1,665 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Castegnaro, G., Demuru, M., Zweiphenning, W. J. E. M., van Eijsden, P., Miller, K. J., Leijten, F. S. S., & Hermes, D. (2023). Developmental trajectory of transmission speed in the human brain. Nature Neuroscience, 26(4), 537-541.",
+    "doi": "10.1038/s41593-023-01272-0",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41593-023-01272-0",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004080",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004080"
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004080",
+        "url": "https://openneuro.org/datasets/ds004080"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Brief Communication with its Methods and the Nature Portfolio reporting summary; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary information of the paper (Supplementary Figs. 1-9 and Supplementary Table 2); the methods are in the main text.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004080 (OpenNeuro ds004080): dataset description and data organization, including the task label SPESclin and the naming of runs.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "clinical SPES during long-term ECoG monitoring",
+      "description": "During presurgical monitoring with implanted subdural grids and strips, the patient receives clinical single-pulse electrical stimulation, ten pulses to each of many pairs of adjacent electrodes, while ECoG is recorded. The dataset stores the recordings as runs named by the day of monitoring and the start time.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Subjects",
+          "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Acquisition",
+          "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Data organization",
+          "quote": "The task key-value pair in long-term iEEG recordings describes the patient's state during the recording of this file. The task label is “SPESclin“ since these files contain data collected during clinical single pulse electrical stimulation (SPES)."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Data organization",
+          "quote": "We use the optional run key-value pair to specify the day and the start time of the recording (e.g. run-021315, day 2 after implantation, which is day 1 of the monitoring period, at 13:15)."
+        }
+      ],
+      "reasoning": "There is one procedure, so there is no order of parts to set; the order of the electrode pairs is not stated.",
+      "parts": [
+        {
+          "what": "clinical single-pulse electrical stimulation",
+          "task_label": "Clinical single-pulse electrical stimulation during ECoG monitoring (dataset label SPESclin)",
+          "catalog_task": "",
+          "note": "Ten pulses at 0.2 Hz per electrode pair; possibly over several runs on different days."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Clinical single-pulse electrical stimulation during ECoG monitoring (dataset label SPESclin)",
+      "experiment": "The only procedure of the study: clinical single-pulse electrical stimulation (SPES) of patients with implanted subdural grids and strips, analysed retrospectively for the latency of the evoked response.",
+      "summary": "A patient with epilepsy who has electrode grids on the surface of the brain for presurgical monitoring is given nothing to do. Pairs of neighbouring electrodes are stimulated one pair at a time with ten brief electrical pulses, one every 5 s, while the brain activity is recorded at all the other electrodes.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Subjects",
+            "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Acquisition",
+            "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Subjects",
+            "quote": "No different experimental conditions were applied to the subjects and randomization was not possible."
+          }
+        ],
+        "reasoning": "Electrical pulses are delivered to the cortex and the measure is the brain's response to them; the patient is asked for no judgment, choice or report. Stimulation delivered with no task is Experience passively, also when nothing is perceived. It is not Be observed, because a stimulus is delivered, and not Hold a state, because no state is instructed."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+            }
+          ],
+          "reasoning": "The paper does not say what the patients were told. The stimulation was a clinical procedure on the monitoring ward and nothing in the paper asks the patient to attend to it, so the value for no instruction about what is presented is taken."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No question, rating or report from the patient is described; the only data analysed are the evoked potentials. The paper does not say whether sensations were asked about during the clinical procedure."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Subjects were not provided with compensation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+            }
+          ],
+          "reasoning": "Nothing is won or lost and no speed or accuracy instruction exists. The patient is asked to do nothing and has nothing to try for, which is nothing_asked. The statement about compensation concerns taking part in the study, not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Subjects",
+            "quote": "No different experimental conditions were applied to the subjects and randomization was not possible."
+          }
+        ],
+        "reasoning": "One procedure with no phases: the same ten-pulse stimulation is repeated over electrode pairs."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "A current intensity of 8 mA was used, but in case electrodes were located near central nerves or in the primary sensorimotor cortex, the intensity was lowered to 4 mA to avoid pain or twitches."
+            }
+          ],
+          "reasoning": "The current is applied to the cortex through implanted electrodes and reaches no sense organ, so no sense is listed. The current was lowered near central nerves and primary sensorimotor cortex to avoid pain or twitches, which says that a felt or motor effect was to be avoided, not that the pulses were meant to be felt."
+        },
+        "stimulus_type": {
+          "value": [
+            "neuromodulation"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Single-pulse electrical stimulation was performed during ECoG recordings with data sampled at 2,048 Hz using a MicroMed LTM64/128 express electroencephalography headbox with integrated programmable stimulator (MicroMed)."
+            }
+          ],
+          "reasoning": "Current is passed between two adjacent subdural electrodes on the cortex, which is stimulation applied to the brain directly."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented to the patient as a result, a partner or a purpose; the procedure is a clinical one with no game to mislead about."
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Single-pulse electrical stimulation was performed during ECoG recordings with data sampled at 2,048 Hz using a MicroMed LTM64/128 express electroencephalography headbox with integrated programmable stimulator (MicroMed)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Long-term ECoG data were recorded with subdural electrode grids and strips of 4.2 mm2 contact surface and an interelectrode distance of 1 cm (Ad-Tech and PMT)."
+            }
+          ],
+          "reasoning": "The pulses come from the programmable stimulator built into the recording headbox and are delivered through the implanted subdural electrodes. There is no response device and no display."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "For each electrode, ten epochs with a time window of 2 s prestimulus to 3 s poststimulus, time-locked to the stimulus, are corrected for baseline"
+            }
+          ],
+          "reasoning": "Each pulse is a trial whose epoch is cut around it, and pulses come at a fixed 0.2 Hz set by the stimulator, so the pace is fixed. The ten pulses of one electrode pair are averaged together, which is read as their being given as a run for that pair before the next pair: the stimulated pair is the condition and is blocked. The paper does not say outright that the ten pulses of a pair are consecutive."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Long-term ECoG data were recorded with subdural electrode grids and strips of 4.2 mm2 contact surface and an interelectrode distance of 1 cm (Ad-Tech and PMT)."
+            },
+            {
+              "source": "paper",
+              "where": "Reporting summary, Recruitment",
+              "quote": "After 2018, subjects undergoing epilepsy monitoring and single pulse electrical stimulation for clinical purposes were asked for informed consent to include their data for research purposes."
+            }
+          ],
+          "reasoning": "The stimulation was done for clinical purposes during the long-term monitoring period with implanted grids, that is, on patients under care in hospital. The paper does not name the ward; the epilepsy monitoring unit is the usual place for such recordings."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say whether the patients were awake or asleep during stimulation; awake, the default, is taken."
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "In total, 74 subjects were included in this study (median age 17 years (4–51 years), 38 females)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "thus spanning age ranges from childhood (6–13 years), adolescence (14–18 years), young adult (19–33 years) and middle age (49–64 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "All subjects who underwent epilepsy surgery in the University Medical Center (UMC) Utrecht between 2008 and 2020 were included in a retrospective epilepsy surgery database"
+            }
+          ],
+          "reasoning": "Ages run from 4 to 51 years with a median of 17, which covers children, adolescents, young adults and adults; no one is 60 or older. All are patients with epilepsy evaluated for surgery."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "ms (pulse width, monophasic)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "0.2",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "10",
+          "unit": "pulses per stimulated electrode pair",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "8 (4 near central nerves or in primary sensorimotor cortex)",
+          "unit": "mA",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "A current intensity of 8 mA was used, but in case electrodes were located near central nerves or in the primary sensorimotor cortex, the intensity was lowered to 4 mA to avoid pain or twitches."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "two adjacent electrodes of the subdural grids and strips (1 cm apart), pair after pair",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Long-term ECoG data were recorded with subdural electrode grids and strips of 4.2 mm2 contact surface and an interelectrode distance of 1 cm (Ad-Tech and PMT)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Monophasic electrical pulses of 1 ms passed between two adjacent subdural electrodes on the cortex.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient has subdural electrode grids and strips implanted for presurgical epilepsy monitoring and is recorded with ECoG over the long-term monitoring period.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Long-term ECoG data were recorded with subdural electrode grids and strips of 4.2 mm2 contact surface and an interelectrode distance of 1 cm (Ad-Tech and PMT)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "As a clinical procedure, two adjacent electrodes are stimulated with ten monophasic 1-ms pulses at 0.2 Hz, one pulse every 5 s; the patient is given nothing to do.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."
+            }
+          ],
+          "reasoning": "The 5 s between pulses follows from 0.2 Hz. That nothing is asked of the patient is inferred from the absence of any instruction or response in the paper."
+        },
+        {
+          "text": "The current is 8 mA, or 4 mA where the electrodes lie near central nerves or in primary sensorimotor cortex, to avoid pain or twitches.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "A current intensity of 8 mA was used, but in case electrodes were located near central nerves or in the primary sensorimotor cortex, the intensity was lowered to 4 mA to avoid pain or twitches."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In 27 patients the polarity of the pulses is reversed after the first five, so that averaging reduces the stimulation artifact.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Polarity was alternated after five pulses in 27 of the subjects such that stimulation artifacts are reduced by averaging."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The stimulation moves to the next pair of adjacent electrodes and is repeated, while ECoG is recorded at 2048 Hz at all electrodes.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Single-pulse electrical stimulation was performed during ECoG recordings with data sampled at 2,048 Hz using a MicroMed LTM64/128 express electroencephalography headbox with integrated programmable stimulator (MicroMed)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "For each electrode, ten epochs with a time window of 2 s prestimulus to 3 s poststimulus, time-locked to the stimulus, are corrected for baseline"
+            }
+          ],
+          "reasoning": "The paper averages responses for each stimulus pair and compares connections between many electrode pairs, so many pairs were stimulated in turn; it does not describe the order of the pairs or how many there were."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulated electrode pair: each pair of adjacent electrodes stimulated in the clinical procedure",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "For each electrode, ten epochs with a time window of 2 s prestimulus to 3 s poststimulus, time-locked to the stimulus, are corrected for baseline"
+            }
+          ],
+          "reasoning": "The stimulated pair is what differs from one run of ten pulses to the next; it is set by the clinical plan, not by an experimental design, and the paper says no experimental conditions were applied. The main contrast of the study is age, a property of the patients, not a manipulation."
+        },
+        {
+          "text": "Current intensity: 8 mA, 4 mA (near central nerves or in primary sensorimotor cortex)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "A current intensity of 8 mA was used, but in case electrodes were located near central nerves or in the primary sensorimotor cortex, the intensity was lowered to 4 mA to avoid pain or twitches."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Polarity: alternated after five pulses (27 patients), not alternated (the others)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Polarity was alternated after five pulses in 27 of the subjects such that stimulation artifacts are reduced by averaging."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Latency of the N1, the earliest negative deflection of the evoked potential 9-100 ms after the pulse, averaged over the ten pulses of a pair",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "To estimate conduction delays across different connections, we calculated the latency of the earliest surface negative deflection in the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "CCEP in 9–100 ms after stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "N1s are detected when the evoked response exceeds 3.4 × s.d. in a time window of 9–100 ms poststimulation, excluding earlier times due to potential stimulation artifacts."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Transmission speed: N1 latency divided by the length of the white matter tract between the two sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Transmission speed estimation",
+              "quote": "To estimate transmission speed, the latency of each CCEP along a specific tract was divided by the respective length of the tract to obtain a speed in meters per second."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of evoked responses (N1 detected) per patient",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, association fibers",
+              "quote": "We note that the number of CCEPs does not change consistently with age, indicating no age-related changes in the overall level of connectivity (Supplementary Fig. 2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Variance and width of the N1 response",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, variability",
+              "quote": "We indeed find that slower N1 responses often had increased variance (Supplementary Fig. 4) and increased widths (Supplementary Fig. 5)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task delivers stimulation directly to the brain with no task. The catalog tasks of Experience passively present sensory material (pictures, faces, tones, film); the nearest in form is the passive presentation of the Mismatch Negativity task (hedtsk_mismatch_negativity), but there the stream is heard and structured as an oddball. Proposed new task: single-pulse electrical stimulation for cortico-cortical evoked potentials."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 74,
+        "description": "74 patients who underwent epilepsy surgery at UMC Utrecht and had clinical single-pulse electrical stimulation during intracranial grid monitoring between 2012 and 2020; median age 17 years (range 4-51), 38 females. Not compensated."
+      },
+      "recording": [
+        "ECoG (subdural grids and strips, 1 cm spacing), 2048 Hz"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Experience passively with no instruction and no report after says only that something is delivered and nothing is asked; that the stimulus bypasses the senses and goes straight to the cortex is said only by the stimulus type and the device. The model does not say that the site of stimulation steps across the implanted grid pair by pair under a clinical plan; that is only in the procedure and the settings.",
+      "notes": "Not stated in the paper: what the patients were told, whether they were awake or asleep during stimulation, whether they reported sensations, how many electrode pairs were stimulated per patient, the order of the pairs, how long the stimulation session lasted, and on which day of monitoring it took place (the dataset README says runs are named by day and start time). The ten pulses of a pair are taken to be consecutive. The age groups the paper names include middle age 49-64 years, although the oldest patient is 51. The supplementary information (figures and Supplementary Table 2) was not read; the methods are in the main text. Dataset files against the paper: participants.tsv agrees (74 patients, 38 female, ages 4-51, median 17). The README gives the analysis code as mnl_ccepAge (README.md line 36), where the paper gives mnl_ccepBids. The README acknowledgements (README.md line 39) list R. van Griethuysen and leave out R. van Regteren, where the paper's acknowledgements list R. van Regteren and not R. van Griethuysen. Neither touches the task. No events sidecar is in the local mirror."
+    }
+  ]
+}

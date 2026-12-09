@@ -20,7 +20,9 @@ of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) expl
 parts. A variant states only what it changes.
 
 - **Game type:** <a href="vocabulary.html#game-produce-movement">Make a movement</a> (`produce_movement`)
-- **Game rules:** none are defined for this game type
+- **Game rules:** the answers that differ from the defaults of the game type
+  - *What movement is made?* <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+  - *What sets the timing of the movement?* <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
 - **Game motivators:**
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
@@ -89,7 +91,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Continuous Tracking + Sequence
 
     `hedvar_motor_sequence_learning__continuous_tracking_sequence`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>; pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
   - -
   - The participant follows a moving target with a joystick, and part of the target's path secretly repeats.
 ```

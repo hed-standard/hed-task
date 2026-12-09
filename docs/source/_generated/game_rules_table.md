@@ -29,6 +29,9 @@
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-players-acting">Who makes a move?</a> | `both` | `several` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation">Is what is sent changed on the way?</a> | `none` | `multiplied` |
+| Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-movement">What movement is made?</a> | `repeated_movement` | `aimed_movement`, `gesture_or_posture`, `sequence`, `traced_path`, `speech`, `locomotion`, `sustained_force` |
+| Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-pacing">What sets the timing of the movement?</a> | `self_paced` | `cued_start`, `externally_paced`, `fastest_possible` |
+| Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |
 | Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `none`, `regulate` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment` |

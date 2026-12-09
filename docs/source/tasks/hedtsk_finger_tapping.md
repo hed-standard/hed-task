@@ -20,7 +20,7 @@ of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) expl
 parts. A variant states only what it changes.
 
 - **Game type:** <a href="vocabulary.html#game-produce-movement">Make a movement</a> (`produce_movement`)
-- **Game rules:** none are defined for this game type
+- **Game rules:** every rule takes the default of the game type
 - **Game motivators:**
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
 - **Game phases:** none beyond the game's own structure
@@ -71,13 +71,13 @@ variant is `hedvar_<task>__<variant>`.
 * - Auditorily-Paced Tapping
 
     `hedvar_finger_tapping__auditorily_paced_tapping`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>; pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
   - The participant taps in time with a metronome click, so pacing is external.
 * - Visually-Paced Tapping
 
     `hedvar_finger_tapping__visually_paced_tapping`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
   - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
   - The pacing signal is a flashing shape on a screen instead of a sound.
 * - Unimanual vs. Bimanual
@@ -89,13 +89,13 @@ variant is `hedvar_<task>__<variant>`.
 * - Sequential Multi-Finger
 
     `hedvar_finger_tapping__sequential_multi_finger`
-  - named form
+  - movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
   - [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
   - A fixed order of fingers is tapped over and over instead of one finger repeating.
 * - Complex Rhythmic Patterns
 
     `hedvar_finger_tapping__complex_rhythmic_patterns`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>; movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
   - One finger reproduces a rhythm with unequal intervals (long-short-short) rather than tapping an even beat.
 * - Continuation Paradigm
@@ -108,7 +108,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 5 differences (draft model)
+- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor execution of hand grasping (ME): new variant; 7 differences (draft model)
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 6 differences (draft model)
 
 ## Cognitive processes
 

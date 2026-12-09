@@ -1,0 +1,654 @@
+{
+  "template_version": "0.5",
+  "paper": {
+    "citation": "Jacques, C., Jonas, J., Colnat-Coulbois, S., & Rossion, B. (2026). Concurrent category-selective neural activity across the ventral occipitotemporal cortex supports a nonhierarchical view of human visual recognition. eLife, 15, RP109640 (Reviewed Preprint v1).",
+    "doi": "10.7554/eLife.109640.1",
+    "pmid": "",
+    "url": "https://doi.org/10.7554/eLife.109640.1",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000487",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000487"
+      },
+      {
+        "repository": "OSF",
+        "id": "2qzym",
+        "url": "https://osf.io/2qzym/"
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The eLife Reviewed Preprint v1, with the eLife assessment and the public reviews; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "The supplementary material the paper cites (Table S1, Figures S1-S7, supplementary results): the anatomical parcellation and further timing analyses. Not available as text; the stimulation procedure is in the main Methods.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000487, a derivative repackaging of the authors' OSF release: what the files hold and the sampling rates.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of NEMAR dataset nm000487: age at SEEG, sex, handedness, reference contact, sequence length, sampling rate and number of sequences per participant.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "SEEG recording during presurgical evaluation",
+      "description": "While implanted with depth electrodes for epilepsy surgery planning, the participant watches 70-s sequences of rapidly changing images, doing the fixation-cross color-change job during each. Participants saw between 2 and 8 or more sequences (2 for 69 of them, 4 for 55). The paper does not say whether the sequences were run in one sitting.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "Among the 140 participants, participants viewed either 2 sequences (69 participants), 3 sequences (6 participants), 4 sequences (55 participants), 5 sequences (1 participant), 6 sequences (3 participants), 8 or more sequences (6 participants)."
+        }
+      ],
+      "reasoning": "There is one task, repeated as sequences of the same kind, so there is no order of parts to set.",
+      "parts": [
+        {
+          "what": "fast periodic visual stimulation sequences",
+          "task_label": "Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces)",
+          "catalog_task": "",
+          "note": "2 to 8 or more sequences of 70 s each, the number varying by participant."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces)",
+      "experiment": "The only task of the study.",
+      "summary": "Photographs of objects flash up six per second at the center of the screen for about a minute, and every fifth one is a face. The participant keeps the eyes on a small black cross in the middle of the images and watches for the moments when it briefly turns red; nothing is asked about the images.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz (i.e., stimulus onset asynchrony of 167ms) through sinusoidal contrast modulation."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Procedure",
+            "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+          },
+          {
+            "source": "paper",
+            "where": "Discussion, section 1",
+            "quote": "observers perform an orthogonal task, are unaware of the periodicity of face stimulation and unable to determine it due to the rapid base stimulation rate."
+          }
+        ],
+        "reasoning": "The images are what is measured, and no judgment or choice about them is asked: the measure is the neural response to faces against objects. The only job is detecting color changes of the fixation cross, which the authors call orthogonal to the images. Following the reading agreed on 2026-12-09, a stream watched with a small attention check on the fixation cross is experience_passively combined with a second game, which is entered under combined_with."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The only instruction the paper reports is about the fixation cross. Nothing is said to the participant about the images, which is what `none` covers (given no instruction about what is presented). The images are at fixation and so are seen; `attend` would also be defensible if 'viewed' is read as an instruction to view, but the paper gives no such instruction."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The Methods describe each sequence and the fixation job and mention nothing asked after a sequence."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment, reward or feedback is mentioned; the participants are patients taking part during their clinical evaluation."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Every sequence is of the same kind; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants viewed continuous sequences of natural images of objects"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "faces"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "Two hundred grayscale natural images of various non-face objects (from 14 non-face categories: cats, dogs, horses, birds, flowers, fruits, vegetables, houseplants, phones, chairs, cameras, dishes, guitars, lamps) and 50 grayscale natural images of faces were used"
+            }
+          ],
+          "reasoning": "Photographs of objects and animals are pictures; the photographs of faces are faces. The images are faded in and out by a sinusoidal contrast modulation at 6 Hz, but each cycle shows a new photograph, so this is a rapid stream of pictures rather than a flickering_pattern; the rate is given under settings. The fixation cross, whose color change is the target of the second job, is a fixation mark and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "50 grayscale natural images of faces"
+            }
+          ],
+          "reasoning": "Human faces are social stimuli; nothing about them is judged."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are not told about the periodic faces, but they are not misled about a result, a partner or the purpose; leaving a design feature unmentioned is not deception."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, HFB time-domain preprocessing",
+              "quote": "This corresponds to 4 frames at 120Hz screen refresh rate"
+            }
+          ],
+          "reasoning": "The images are shown on a screen with a 120 Hz refresh rate. How the color changes of the fixation cross were reported (a button, a key, or not at all) is not stated, so no response device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz"
+            }
+          ],
+          "reasoning": "Each 70-s sequence is an unbroken stream with no trial boundaries; faces and objects are mixed within it by a fixed periodic schedule, not by trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "undergoing clinical intracerebral evaluation with depth electrodes (stereotactic electroencephalography or SEEG, Figure 1A ) for refractory partial epilepsy."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "No participant had seizures in the 2 hours preceding the recordings."
+            }
+          ],
+          "reasoning": "The participants are patients implanted with depth electrodes during presurgical evaluation, whose seizures are being monitored, so the recordings were made on the hospital ward where they are under care. The paper does not name the room."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The study included 140 participants (71 females, mean age: 33.0±9.2 years; 123 right-handed, 3 ambidextrous) undergoing clinical intracerebral evaluation with depth electrodes (stereotactic electroencephalography or SEEG, Figure 1A ) for refractory partial epilepsy."
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, rows sub-115, sub-125, sub-132",
+              "quote": "sub-132\t14\tF\tL"
+            }
+          ],
+          "reasoning": "All participants have refractory partial epilepsy, a group defined by a diagnosis, so patients. The paper gives only the mean age and SD (33.0, 9.2), which spans young adults and adults. The paper gives no range; participants.tsv gives ages 14 to 56, with three participants aged 14, 15 and 16, so adolescents is added from the dataset file."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_rate",
+          "value": "6 (stimulus onset asynchrony 167 ms)",
+          "unit": "images per s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz (i.e., stimulus onset asynchrony of 167ms) through sinusoidal contrast modulation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "6 (sinusoidal contrast modulation, one image per cycle)",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "presented at a fast rate of 6 Hz (i.e., stimulus onset asynchrony of 167ms) through sinusoidal contrast modulation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "1.2 (a face as every 5th image)",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Images of faces appear periodically as every 5th stimulus, so that neural activity that is common to faces and nonface stimuli is manifested at 6 Hz and harmonics, while differential (i.e., selective) reliable activity to faces are expressed at 1.2 Hz (i.e., 6 Hz/5)"
+            }
+          ],
+          "reasoning": "The face frequency is the periodicity of the contrasting category within the stream."
+        },
+        {
+          "setting": "block_duration",
+          "value": "70 (66 at full contrast plus 2 of fade-in and 2 of fade-out)",
+          "unit": "s per sequence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "A stimulation sequence lasted 70 s: 66 s of stimulation at full-contrast flanked by 2 s of fade-in and fade-out, where contrast gradually increased or decreased, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "full contrast, with contrast ramped up over the first 2 s and down over the last 2 s",
+          "unit": "contrast",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "66 s of stimulation at full-contrast flanked by 2 s of fade-in and fade-out, where contrast gradually increased or decreased, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "Images were equalized for mean pixel luminance and contrast"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "200 object images (14 categories) and 50 face images",
+          "unit": "images",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "Two hundred grayscale natural images of various non-face objects (from 14 non-face categories: cats, dogs, horses, birds, flowers, fruits, vegetables, houseplants, phones, chairs, cameras, dishes, guitars, lamps) and 50 grayscale natural images of faces were used"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All images were randomly selected from their respective categories (face and nonface), with the constrain that no image could be immediately repeated."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500 (color change of the fixation cross, second job)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "This is the duration of the target of the combined detection job, not of the images; the number and timing of the color changes are not stated."
+        }
+      ],
+      "material": "Grayscale photographs of 200 non-face objects from 14 categories and of 50 faces, varying in size, viewpoint, lighting and background, shown at the center of the screen with a small black fixation cross on top.",
+      "combined_with": [
+        {
+          "game_type": "respond_to_rule",
+          "task": "",
+          "how": "throughout",
+          "note": "Fixate the small black cross at the center of the images for the whole sequence and detect its brief (500 ms) changes from black to red. As a game it is respond_to_rule with rule_asks detect, target_stimulus_rate rare, competitor none (the images are not to be judged), instructed and fixed. The paper does not say how the detections were reported (presumably a button press), how many changes there were or when, or how well participants did; the detection is not analysed. The authors call it an orthogonal task (Discussion, section 1). Keeping the eyes on the cross is part of this job and is not coded as a separate hold_state game."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A sequence starts: images fade in over 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "A stimulation sequence lasted 70 s: 66 s of stimulation at full-contrast flanked by 2 s of fade-in and fade-out, where contrast gradually increased or decreased, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Grayscale photographs appear at the center of the screen six per second, each one fading in and out (sinusoidal contrast); every fifth image is a face and the rest are objects, animals or plants, drawn at random with no image repeated back to back.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz (i.e., stimulus onset asynchrony of 167ms) through sinusoidal contrast modulation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Images of faces appear periodically as every 5th stimulus"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All images were randomly selected from their respective categories (face and nonface), with the constrain that no image could be immediately repeated."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Throughout the sequence the participant keeps the eyes on a small black cross at the center of the images and watches for it to turn red for half a second.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After 66 s at full contrast the images fade out over 2 s, ending the 70-s sequence. The participant sees 2 to 8 or more sequences.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Among the 140 participants, participants viewed either 2 sequences (69 participants), 3 sequences (6 participants), 4 sequences (55 participants), 5 sequences (1 participant), 6 sequences (3 participants), 8 or more sequences (6 participants)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Image category within the stream: face (every 5th image, 1.2 Hz), non-face object (the other images, 6 Hz base rate)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Images of faces appear periodically as every 5th stimulus, so that neural activity that is common to faces and nonface stimuli is manifested at 6 Hz and harmonics, while differential (i.e., selective) reliable activity to faces are expressed at 1.2 Hz (i.e., 6 Hz/5)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Face-selective high-frequency broadband (30-160 Hz) amplitude at each SEEG contact: the sum of the 1.2 Hz harmonics in the frequency domain, tested against neighbouring bins (Z > 3.1)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Face-selective high frequency broadband (30-160 Hz) neural activity is distributed across the VOTC"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, HFB frequency-domain processing",
+              "quote": "A contact was considered as showing a faceselective response in HFB if the Z-score at the frequency bin of face stimulation exceeded 3.1"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "General visual response at 6 Hz and harmonics, and the face-selectivity index (face-selective relative to overall visual response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Increase in selectivity",
+              "quote": "that reflects the magnitude of the face-selective response relative to the overall visual responsiveness of the cortex around the recording contact."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time course of the face-selective response after each face (6 Hz response filtered out): onset and offset latency, temporal overlap and correlation between regions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Concurrent face-selective activity across VOTC",
+              "quote": "Timing was characterized by 4 parameters: (1) latency of response onset and (2) offset, as well as (3) response overlap and (4) response correlation across VOTC regions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Functional connectivity between face-selective regions: lagged correlation of single-trial face-selective amplitude",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Concurrent functional connectivity between face-selective regions",
+              "quote": "we estimated the functional connectivity between pairs of main face-selective regions (IOG, latFG, antFG+) by correlating single-trial face-selective amplitude measured in different VOTC regions"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_face_processing",
+        "hedvar_id": "",
+        "note": "Faces are contrasted with non-face objects to locate face-selective cortex while a simple job keeps attention, which is the inclusion test of the Face Processing Task; the catalog codes it the same way, as experience_passively with a respond_to_rule job throughout. It is a new variant because the faces are not in blocks but inserted periodically into a rapid 6 Hz stream of objects (fast periodic visual stimulation, frequency tagging), the face-selective response is read out at the face frequency, and the cover job is on the fixation cross rather than a repetition detection on the images. No variant of the catalog has this form. Proposed variant name: Fast Periodic Visual Stimulation (faces among objects)."
+      },
+      "processes": [
+        {
+          "process_id": "hed_face_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Faces are used as the key target category for visual recognition"
+            }
+          ],
+          "reasoning": "The study measures face-selective neural activity as the marker of visual recognition of faces."
+        },
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "supports a nonhierarchical view of human visual recognition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, section 1",
+              "quote": "supporting an initial fast feedforward sweep of activity for rapid face categorization"
+            }
+          ],
+          "reasoning": "The face-selective response is read as the neural categorization of an image as a face, without an explicit categorization response."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The cover job asks for watching the fixation cross for rare brief changes over 70 s; this belongs to the combined job, not to the images."
+        }
+      ],
+      "participants": {
+        "n": 140,
+        "description": "140 patients with refractory partial epilepsy undergoing presurgical SEEG evaluation (71 female; mean age 33.0, SD 9.2 years; 123 right-handed, 3 ambidextrous), each with at least one electrode in the ventral occipito-temporal cortex. The dataset participants.tsv gives ages 14 to 56 and a different handedness breakdown (see notes)."
+      },
+      "recording": [
+        "SEEG (intracerebral depth electrodes, 5-15 contacts each; 11121 contacts in the ventral occipito-temporal cortex across participants; sampled at 500 or 512 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Experience passively has no rule that says how what is presented is structured, so the defining design of this task - a face inserted as every fifth image of a 6 Hz stream so that the face response is tagged at 1.2 Hz - is said only by the settings presentation_rate and stimulus_frequency. The instruction value `none` says that nothing was asked about the images, but not that the eyes were held on them by a job on the fixation cross; that is said under combined_with, whose detection job is itself only partly described by the paper.",
+      "notes": "Not stated in the paper: how the fixation-cross color changes were reported (button or not), how many changes a sequence held and when, the detection performance, the screen size and viewing distance, the image size, whether the sequences of one participant were run in one sitting, payment, and practice. The paper says the HFB onset was shifted by 33 ms to allow for the sinusoidal fade-in of each image. The supplement (Table S1, Figures S1-S7) was not available as text. Dataset files that differ from the paper: (1) participants.tsv lines 2-3 (sub-001, sub-002) give a sequence_length of 50 s, where the paper says a sequence lasted 70 s; (2) participants.tsv has 123 R, 13 L, 4 n/a and no A in the handedness column (n/a at lines 47, 48, 58, 129), where the paper reports 123 right-handed and 3 ambidextrous; (3) README.md line 7 and participants.tsv (lines 5, 8, 70: sub-004, sub-007, sub-069) give 3 files sampled at 256 Hz, where the paper says recordings were sampled at 500 or 512 Hz; (4) README.md line 3 and dataset_description.json line 2 date the paper 2025, where the Reviewed Preprint is dated January 22, 2026. participants.tsv agrees with the paper on 140 participants, 71 female, mean age (32.99) and the number of sequences per participant (69, 6, 55, 1, 3 and 6); it adds an age range of 14 to 56 that the paper does not give."
+    }
+  ]
+}

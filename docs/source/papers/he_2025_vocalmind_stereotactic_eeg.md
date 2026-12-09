@@ -54,6 +54,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | inferred | Methods, Experiment Protocol: "Participants were instructed to read the displayed words or sentences aloud"<br>Methods, Experiment Protocol: "Please read the words or sentences aloud. Speak slowly, and pronounce each character clearly and fully."<br>Methods, Data Acquisition: "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."<br>The participant carries out a speech movement on a displayed text, and the movement itself is what is recorded and modeled: the audio of the spoken word or sentence is the target the decoder reconstructs. No choice is expressed and no answer is scored against a rule; reading aloud is not here a naming response timed or scored for accuracy, as in the Respond under a rule tasks of the catalog (Picture Naming). |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | The participant reads the displayed word or sentence aloud. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing, or the sentence turning green, is the signal to speak; the participant speaks slowly and clearly at his own speed. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The text shown on each trial says what to say. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the vocalized mode. |
 | Phases | none | inferred | No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Data Acquisition: "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."<br>The words and sentences are shown on the screen; nothing is presented by sound. |
@@ -116,7 +119,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type is Make a movement, which has no rule answers, so the model does not say that the movement is reading a displayed Mandarin word or sentence aloud, slowly and clearly, or that the voice recorded is the target to be reconstructed; that is only in the procedure and the settings. Words and sentences, which have different timing, are one entry.
+The rule answers say that the participant speaks a cued text when signalled. They do not say that the voice recorded is the target to be reconstructed from the brain activity. Words and sentences, which have different timing, are one entry.
 
 ### Notes
 
@@ -142,6 +145,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | inferred | Methods, Experiment Protocol: "Participants were instructed to silently articulate the words or sentences without producing sound"<br>Methods, Experiment Protocol: "Please silently articulate the words or sentences. Move your mouth and face as if speaking, but do not make any sound."<br>Background &amp; Summary: "This involves the silent articulation of speech without producing sound"<br>Data Records: "No audio recordings were available for the mimed and imagined speech modes, as these modes do not produce any vocal output."<br>Mouthing is a real articulatory movement made without voice. The boundary of Imagine performing an action sends a movement that is really made to Make a movement, so mimed speech is not imagined speech. The movement itself is not recorded (there is no audio, video or EMG); what is measured is the brain activity while it is made, in the same way as for an attempted movement, which the same boundary also assigns to Make a movement. |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | The participant mouths the displayed word or sentence without sound; the value covers speech aloud or mouthed. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing, or the sentence turning green, is the signal to start; the participant mouths it at his own speed. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The text shown on each trial says what to mouth. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the mimed mode. |
 | Phases | none | inferred | No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Data Acquisition: "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."<br>The words and sentences are shown on the screen; nothing is presented by sound. |
@@ -201,7 +207,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type is Make a movement, which has no rule answers, so the model does not say that the participant mouths a displayed word or sentence without sound; that is only in the procedure and the settings. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.
+The rule answers say that the participant speaks a cued text when signalled; that it is mouthed without sound is said only by the summary and the procedure. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.
 
 ### Notes
 

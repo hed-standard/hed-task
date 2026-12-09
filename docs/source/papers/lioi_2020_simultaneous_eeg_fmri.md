@@ -58,7 +58,7 @@ In alternating 20 s blocks the participant rests, looking at a fixation cross, o
 
 **New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the standard form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -70,6 +70,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | Make a movement | stated | Methods, Experimental Paradigm, XP1: "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."<br>Usage Notes: "An additional limit of the experimental setup is that hand movements were only monitored online by means of a camera in the MR bore and were not recorded (by measuring the electromyographic signal, for instance)."<br>The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make a movement includes. |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a> (default) | repeated movement | inferred | The right hand is clenched over and over through each movement block. |
+| Rule: *What sets the timing of the movement?* | **<a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a>** | self paced (differs) | inferred | The cue on the screen starts each 20-s block; the rate of one clench a second is instructed, with no beat to follow. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-fixed">fixed</a> (default) | fixed | inferred | It is always the right hand and the same clench. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | No payment, reward or speed emphasis is mentioned. |
 | Phases | none | none | inferred | One run of identical blocks; nothing is learned or tested across parts. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | none (differs) | inferred | Methods, Real-Time Data processing and NF computation, XP1: "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."<br>Methods, Real-Time Data processing and NF computation, XP1: "During rest blocks, a fixation cross was displayed and participants were asked to rest."<br>The cue and the fixation cross are on the screen; nothing else is presented. |
@@ -128,7 +131,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Make a movement has no rule answers, so the model does not say that the whole right hand is clenched once a second in 20-s blocks that alternate with rest, or that the cue is a sentence on the screen; that is only in the procedure and the settings. The movement itself is not recorded, only watched on a camera.
+The rule answers say that the same movement is repeated when cued. They do not say that movement blocks of 20 s alternate with rest, which is in the procedure and the settings. The movement itself is not recorded, only watched on a camera.
 
 ### Notes
 
@@ -335,7 +338,8 @@ Not stated in the paper for XP2: the rest and task block lengths (from the datas
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Motor localizer, XP1 (dataset label motorloc): 1 answers are still `assumed`
-- Motor localizer, XP1 (dataset label motorloc): 5 differences from the standard form of hedtsk_finger_tapping
+- Motor localizer, XP1 (dataset label motorloc): 6 differences from the standard form of hedtsk_finger_tapping
+- Motor localizer, XP1 (dataset label motorloc):   rule pacing: 'cued_start', catalog 'self_paced'
 - Motor localizer, XP1 (dataset label motorloc):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']
 - Motor localizer, XP1 (dataset label motorloc):   facet stimulus_modality: ['visual'], catalog []
 - Motor localizer, XP1 (dataset label motorloc):   facet stimulus_type: ['text'], catalog []

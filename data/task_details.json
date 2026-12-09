@@ -8309,6 +8309,9 @@
             "headphones"
           ]
         },
+        "rules": {
+          "pacing": "externally_paced"
+        },
         "candidates": [
           "cand_produce_movement__pacing__externally_paced"
         ],
@@ -8332,6 +8335,9 @@
             "keys_or_buttons"
           ]
         },
+        "rules": {
+          "pacing": "externally_paced"
+        },
         "candidates": [
           "cand_produce_movement__pacing__externally_paced"
         ],
@@ -8351,6 +8357,9 @@
         "variant_id": "hedvar_finger_tapping__sequential_multi_finger",
         "name": "Sequential Multi-Finger",
         "note": "A fixed order of fingers is tapped over and over instead of one finger repeating.",
+        "rules": {
+          "movement": "sequence"
+        },
         "candidates": [
           "cand_produce_movement__movement__sequence"
         ],
@@ -8373,6 +8382,9 @@
             "keys_or_buttons",
             "headphones"
           ]
+        },
+        "rules": {
+          "movement": "sequence"
         },
         "candidates": [
           "cand_produce_movement__movement__rhythm_pattern"
@@ -10933,6 +10945,9 @@
       ]
     },
     "game_type": "produce_movement",
+    "rules": {
+      "movement": "traced_path"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -10999,6 +11014,9 @@
         "note": "The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.",
         "task_facets": {
           "task_io_device": []
+        },
+        "rules": {
+          "movement": "aimed_movement"
         },
         "candidates": [
           "cand_produce_movement__guidance__prism_shifted",
@@ -12209,6 +12227,10 @@
       ]
     },
     "game_type": "produce_movement",
+    "rules": {
+      "movement": "sequence",
+      "pacing": "fastest_possible"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -12278,6 +12300,10 @@
           "trial_structure": [
             "continuous_recording"
           ]
+        },
+        "rules": {
+          "movement": "traced_path",
+          "pacing": "externally_paced"
         },
         "candidates": [
           "cand_produce_movement__movement__trace",

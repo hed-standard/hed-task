@@ -31,7 +31,7 @@ own anchor, which the task pages link to. The source files are
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 6 game types have no rules: Solve a puzzle, Make a movement, Find the way, Report on yourself, Hold a state, Be observed.
+task states a rule only to give another answer. 5 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -295,6 +295,41 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
 | <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
 
+### Make a movement
+
+Rules of the game type `produce_movement`.
+
+<span id="rule-produce-movement-movement"></span>**What movement is made?** Rule `movement`, default `repeated_movement`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-movement-repeated-movement"></span>`repeated_movement` | The same simple movement made over and over: taps, squeezes, grips, lifts. |
+| <span id="rule-produce-movement-movement-aimed-movement"></span>`aimed_movement` | One movement to a target place: a reach, a point, a look. |
+| <span id="rule-produce-movement-movement-gesture-or-posture"></span>`gesture_or_posture` | A movement or a hold defined by its form and taken from a set: a pinch, a swipe, a hand shape, a held limb. |
+| <span id="rule-produce-movement-movement-sequence"></span>`sequence` | An ordered series of different movements: a series of key presses, a rhythm. |
+| <span id="rule-produce-movement-movement-traced-path"></span>`traced_path` | A continuous movement along a path or shape: tracing, drawing, handwriting. |
+| <span id="rule-produce-movement-movement-speech"></span>`speech` | Speaking, aloud or mouthed. |
+| <span id="rule-produce-movement-movement-locomotion"></span>`locomotion` | Moving the whole body from place to place or in place: walking, stepping. |
+| <span id="rule-produce-movement-movement-sustained-force"></span>`sustained_force` | Force held or ramped against something that does not move. |
+
+<span id="rule-produce-movement-pacing"></span>**What sets the timing of the movement?** Rule `pacing`, default `self_paced`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-pacing-self-paced"></span>`self_paced` | The player decides when to move, with or without a time window in which the movement must start. |
+| <span id="rule-produce-movement-pacing-cued-start"></span>`cued_start` | A signal starts each movement or run of movements; the player makes it at their own speed. |
+| <span id="rule-produce-movement-pacing-externally-paced"></span>`externally_paced` | A beat, a moving belt or a running prompt sets the rate throughout. |
+| <span id="rule-produce-movement-pacing-fastest-possible"></span>`fastest_possible` | As fast as the player can. |
+
+<span id="rule-produce-movement-selection"></span>**What decides which movement or target?** Rule `selection`, default `fixed`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-produce-movement-selection-fixed"></span>`fixed` | The same movement every time. |
+| <span id="rule-produce-movement-selection-cued"></span>`cued` | A cue on each trial names the body part, the gesture, the target or the text. |
+| <span id="rule-produce-movement-selection-free-choice"></span>`free_choice` | The player chooses. |
+| <span id="rule-produce-movement-selection-demonstrated"></span>`demonstrated` | The movement itself is shown or played first, and the player then copies it. |
+
 ### Imagine performing an action
 
 Rules of the game type `imagine_action`.
@@ -370,6 +405,7 @@ Why the player tries. Every task answers the first question; the others are answ
 | <span id="motivator-incentive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for. |
 | <span id="motivator-incentive-outcome"></span>`outcome` | Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real. |
 | <span id="motivator-incentive-instructed-emphasis"></span>`instructed_emphasis` | The instruction puts one of speed or accuracy first. The ordinary 'as fast and as accurately as you can' is `instructions_only`. |
+| <span id="motivator-incentive-nothing-asked"></span>`nothing_asked` | Nothing is asked of the player, so there is nothing to try for: a patient monitored on a ward, a sleeper, a person who receives stimulation with no task. Being told to lie still or to go to sleep does not make it `instructions_only`. |
 
 <span id="motivator-sign"></span>**Can the player gain, lose, or both?** Key `sign`.
 

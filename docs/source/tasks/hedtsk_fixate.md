@@ -56,6 +56,10 @@ least one of the listed variables, and it records at least one of the listed mea
     - Fixation breaks during the other task's trials
 ```
 
+## Studies compared with this task
+
+- [Huang et al. (2022)](../papers/huang_2022_m3cv_multi_subject.md), Resting state, eyes open (dataset label restEO): new variant; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

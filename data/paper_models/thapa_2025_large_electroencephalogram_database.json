@@ -119,7 +119,47 @@
         ],
         "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset have no rule question in this game type; they are named under not_in_vocabulary."
       },
-      "rules": {},
+      "rules": {
+        "movement": {
+          "value": "aimed_movement",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "If they chose a cup with water (Tgt1 or Tgt3), they were instructed to take a sip of water and then place the cup in the designated red square on the table."
+            }
+          ],
+          "reasoning": "The hand reaches to a cup, which is a movement to a target place; but the cup is then grasped, sometimes sipped from, and carried to a marked square, which the value does not say. The proposed value is under not_in_vocabulary."
+        },
+        "pacing": {
+          "value": "self_paced",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
+            }
+          ],
+          "reasoning": "The participant starts whenever they like within the 12 s between the start and end sounds; the window is in the setting response_deadline."
+        },
+        "selection": {
+          "value": "free_choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
+            }
+          ],
+          "reasoning": "The participant freely picks one of the four cups, with no cue and no payoff."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -683,32 +723,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule target_choice",
-          "proposed": "free_choice_of_target",
-          "description": "Make a movement has no rule question for where the movement goes. Here the player freely chooses, with no cue and no payoff, which of several targets to move to on each trial, and the chosen target is recorded. It is not Choose for a payoff (the options do not differ in what they pay) and not Respond under a rule (no stimulus says which target).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm",
-              "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule pacing",
-          "proposed": "self_paced_within_window",
-          "description": "The player chooses when to start the movement, but inside a window opened and closed by timed cues. The catalog candidate self_paced (cand_produce_movement__pacing__self_paced) does not say that trials are externally timed.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm",
-              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "rule movement",
           "proposed": "reach_grasp_and_place",
           "description": "Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_produce_movement__movement__reach_to_target) has no grasp or transport of an object.",
@@ -722,7 +736,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type Make a movement has no rule answers, so the model does not say that the participant freely chooses which of four cups to take, with no cue and no payoff, starting whenever they like inside a window of 12 s opened and closed by sounds, or that the movement is to reach, grasp and carry a real cup to a marked place, with a sip if it holds water. That is only in the procedure and the settings (proposed values of the rule target_choice, pacing and movement).",
+      "game_model_limits": "The rule answers say that the participant freely chooses the target and the moment of a reach. The movement is only the nearest value: a real cup is grasped, sipped from if it holds water, and carried to a marked place, which an aimed movement does not say (proposed value of the rule movement: reach_grasp_and_place).",
       "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials."
     }
   ]
