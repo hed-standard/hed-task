@@ -823,7 +823,7 @@
         "stream": {
           "value": "rapid_stream",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -836,7 +836,7 @@
               "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
             }
           ],
-          "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is the sense of rapid_stream. They do not come at one place, as the value says, but at different groups of symbols across a fixed 6 by 6 grid; see not_in_vocabulary."
+          "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is rapid_stream. They come at changing groups of symbols across a fixed 6 by 6 grid; the value covers a stream at one place or several."
         },
         "target_stimulus_rate": {
           "value": "rare",
@@ -1541,27 +1541,9 @@
             }
           ],
           "reasoning": "The player only counts silently; the decoder reads the target from the EEG."
-        },
-        {
-          "part": "rule stream",
-          "proposed": "rapid_flashes_in_array",
-          "description": "Items of a fixed array light up one group at a time, faster than one response per item, at changing places; rapid_stream has the items at one place.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "A single iteration of stimulus presentation in all rows and columns was considered a sequence. Therefore, one sequence consisted of 12 stimulus flashes."
-            }
-          ],
-          "reasoning": "The flashes come every 215 ms at different groups of a 6 by 6 grid."
         }
       ],
-      "game_model_limits": "The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response). The flashes come at changing groups of a fixed grid of symbols and not at one place, so the model's rapid stream is also only the nearest value (proposed value of the rule stream: rapid_flashes_in_array).",
+      "game_model_limits": "The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response).",
       "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
     },
     {

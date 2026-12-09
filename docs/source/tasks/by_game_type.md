@@ -176,3 +176,7 @@ The player keeps a bodily or mental state as instructed while the recording runs
 - [Fixate Task](hedtsk_fixate.md)
 - [Meditation Task](hedtsk_meditation.md)
 - [Rest Task](hedtsk_rest.md)
+
+## Be observed
+
+The player is given nothing to do and nothing is presented; their state takes its own course while the recording runs, and what happened is labelled afterwards by an observer or from the record. Game type <a href="vocabulary.html#game-be-observed">be observed</a>; 0 tasks.

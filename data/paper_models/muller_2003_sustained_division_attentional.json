@@ -183,7 +183,7 @@
         "stream": {
           "value": "rapid_stream",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -196,7 +196,7 @@
               "quote": "The symbols were presented simultaneously at the 4 locations for 11 frames (180.95 ms) followed immediately by the next symbol array."
             }
           ],
-          "reasoning": "A new symbol array replaces the last every 181 ms within each 3.06-s trial, faster than one response per item, so rapid_stream is the closest value. But it is defined as a stream at one place, and here four streams run at once at four places, two of which are monitored. The proposed value is under not_in_vocabulary."
+          "reasoning": "A new symbol array replaces the last every 181 ms within each 3.06-s trial, faster than one response per item, which is rapid_stream. Four streams run at once at four places, two of which are monitored; the value covers a stream at one place or several."
         },
         "target_stimulus_rate": {
           "value": "rare",
@@ -972,24 +972,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule stream",
-          "proposed": "parallel_rapid_streams",
-          "description": "Several rapid streams run at the same time at different places and the player monitors one or more of them; defined by more than one concurrent stream location, as against rapid_stream at one place. Two-stream and triple-stream RSVP fall in it. Same idea as the register candidates cand_uncaptured__rapid_serial_visual_presentation_task__spatial_two_stream_rsvp and cand_uncaptured__rapid_serial_visual_presentation_task__triple_rsvp_multiple_streams.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text",
-              "quote": "Randomized sequences of five different symbols were presented at each location."
-            },
-            {
-              "source": "paper",
-              "where": "Main text",
-              "quote": "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "setting trial_duration",
           "proposed": "trial_duration",
           "description": "Length of one trial when the program fixes it, as against block_duration for a block and presentation_duration for one stimulus: here a 3.06-s flicker epoch. A fixed-length trial of a steady-state or imagery paradigm would fall in it. No register candidate found.",
@@ -1016,7 +998,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Four streams of symbols run at the same time at four places and the participant watches two of them, which the model can only say as a rapid stream at one place, the nearest value (proposed value of the rule stream: parallel_rapid_streams). The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.",
+      "game_model_limits": "The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.",
       "notes": "Not stated in the paper: participants' ages, sex and handedness; the other four symbols (only the target 8 is named, in the Fig. 1 caption); the length of the intertrial interval and how trials were started; practice; the exact instruction (speed or accuracy, whether single targets were to be ignored, which is inferred from the false-alarm scoring); the response box; payment. A Methods supplement is not referred to in the text read. Each flicker frequency stays at one position, so position and frequency are confounded by design. About 30% of trials were rejected for artefacts and eye movements. The issue number 6946 of the citation is not in the extracted text; volume, pages and date are."
     }
   ]

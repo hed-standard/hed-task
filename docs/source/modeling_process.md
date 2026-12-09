@@ -41,13 +41,13 @@ as in a dual n-back, are one game, not two.
 
 ### 2. Choose the game type
 
-Read the "How to tell" sentence of each of the twelve
+Read the "How to tell" sentence of each of the thirteen
 [game types](task_model.md#game-type) and choose the one that is true of the main game.
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
 
 - Is any answer scored against a correct one? If not, the game is Experience passively,
-  Report on yourself, Hold a state, or Imagine performing an action.
+  Report on yourself, Hold a state, Be observed, or Imagine performing an action.
 - Is the correct answer fixed by a rule and the stimulus in front of the player
   (Respond under a rule), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve a puzzle)?

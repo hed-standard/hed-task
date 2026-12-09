@@ -204,7 +204,7 @@
             },
             {
               "value": "rapid_stream",
-              "definition": "Items follow one another rapidly at one place, faster than one response per item."
+              "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
             }
           ]
         },
@@ -832,7 +832,14 @@
       "game_type": "hold_state",
       "name": "Hold a state",
       "what_the_player_does": "The player keeps a bodily or mental state as instructed while the recording runs.",
-      "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the state is the whole job (rest, fixation).",
+      "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed.",
+      "rules": []
+    },
+    {
+      "game_type": "be_observed",
+      "name": "Be observed",
+      "what_the_player_does": "The player is given nothing to do and nothing is presented; their state takes its own course while the recording runs, and what happened is labelled afterwards by an observer or from the record.",
+      "boundary": "No instruction to keep a state (that is Hold a state) and no stimulus delivered (that is Experience passively). Sleep, seizure monitoring, intensive care, anesthesia without stimulation, and recordings of daily life fall here.",
       "rules": []
     }
   ],
