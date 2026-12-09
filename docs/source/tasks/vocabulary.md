@@ -25,12 +25,13 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
 | <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. |
 | <span id="game-report-on-self"></span>`report_on_self` | Report on yourself | The player reports an internal state, a timing, or a memory of their own. | No answer can be checked against a correct one. |
-| <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the state is the whole job (rest, fixation). |
+| <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed. |
+| <span id="game-be-observed"></span>`be_observed` | Be observed | The player is given nothing to do and nothing is presented; their state takes its own course while the recording runs, and what happened is labelled afterwards by an observer or from the record. | No instruction to keep a state (that is Hold a state) and no stimulus delivered (that is Experience passively). Sleep, seizure monitoring, intensive care, anesthesia without stimulation, and recordings of daily life fall here. |
 
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 5 game types have no rules: Solve a puzzle, Make a movement, Find the way, Report on yourself, Hold a state.
+task states a rule only to give another answer. 6 game types have no rules: Solve a puzzle, Make a movement, Find the way, Report on yourself, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -110,7 +111,7 @@ Rules of the game type `respond_to_rule`.
 |---|---|
 | <span id="rule-respond-to-rule-stream-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. |
 | <span id="rule-respond-to-rule-stream-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
-| <span id="rule-respond-to-rule-stream-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly at one place, faster than one response per item. |
+| <span id="rule-respond-to-rule-stream-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. |
 
 <span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 

@@ -482,11 +482,11 @@ Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects earl
 
 - Game type: Respond under a rule
 - Catalog: new variant of [Oddball Task](../tasks/hedtsk_oddball.md), variant *Visual Oddball*
-- Rules: competitor: neighbouring items (nearest value); cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream (nearest value); target stimulus rate: rare
+- Rules: competitor: neighbouring items (nearest value); cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: abstract patterns; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, adaptive trials
-- Not in the vocabulary (proposed): `ignored_channel_items` (rule competitor); `rapid_stream_across_locations` (rule stream); `stimulus_size` (setting stimulus_size)
-- Game model limits: The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). The flashes follow one another every 150 to 450 ms and jump at random between two places, which the model can only call a rapid stream at one place (a proposed value, rapid_stream_across_locations). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).
+- Not in the vocabulary (proposed): `ignored_channel_items` (rule competitor); `stimulus_size` (setting stimulus_size)
+- Game model limits: The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).
 
 ### Mueller, Malinowski, Gruber and Hillyard (2003)
 
@@ -506,11 +506,11 @@ Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained 
 
 - Game type: Respond under a rule
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
-- Rules: competitor: neighbouring items; cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream (nearest value); target stimulus rate: rare
+- Rules: competitor: neighbouring items; cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: flickering pattern, symbols, numbers; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials
-- Not in the vocabulary (proposed): `parallel_rapid_streams` (rule stream); `trial_duration` (setting trial_duration); `stimulus_size` (setting stimulus_size)
-- Game model limits: Four streams of symbols run at the same time at four places and the participant watches two of them, which the model can only say as a rapid stream at one place, the nearest value (proposed value of the rule stream: parallel_rapid_streams). The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.
+- Not in the vocabulary (proposed): `trial_duration` (setting trial_duration); `stimulus_size` (setting stimulus_size)
+- Game model limits: The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.
 
 ### Busch and VanRullen (2010)
 
