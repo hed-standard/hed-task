@@ -759,9 +759,9 @@
           "reasoning": "The player gazes at the target character on the screen while it flashes, so each flash is judged against something in view, not against an item held in memory. Keeping track of the place in the sentence is not the comparison the rule asks for."
         },
         "response_demand": {
-          "value": "withhold_on_some",
+          "value": "covert_response",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -774,7 +774,7 @@
               "quote": "because the user only needs to passively gaze at the flashing target stimulus"
             }
           ],
-          "reasoning": "The player counts target flashes silently and does nothing on non-target flashes, which is the nearest value. No overt response is made on any flash and the count is never reported, so the decision is read only from the EEG; see not_in_vocabulary."
+          "reasoning": "The player counts target flashes silently and does nothing on non-target flashes. No overt response is made on any flash and the count is never reported; the decision is read only from the EEG."
         },
         "rule_asks": {
           "value": "count",
@@ -1530,20 +1530,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule response_demand",
-          "proposed": "no_overt_response",
-          "description": "The player makes no overt response on any trial; the decision is read from the recorded brain response, and any count is kept silently and never reported. The catalog already holds this as a candidate under the Rapid Serial Visual Presentation BCI variant.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
-            }
-          ],
-          "reasoning": "The player only counts silently; the decoder reads the target from the EEG."
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
         }
       ],
-      "game_model_limits": "The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response).",
+      "game_model_limits": "",
       "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
     },
     {

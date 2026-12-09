@@ -200,9 +200,9 @@
       },
       "rules": {
         "instruction": {
-          "value": "attend",
+          "value": "attend_one_source",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -215,7 +215,7 @@
               "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
             }
           ],
-          "reasoning": "The participant is told to attend to one of the two stories and, by implication, not the other. The value attend says the player attends to what is presented, not to one of two concurrent streams, so it is only the nearest value; the proposed value is in not_in_vocabulary."
+          "reasoning": "The participant is told to attend to one of the two stories heard at once and, by implication, not the other: one source attended among several."
         },
         "report_after": {
           "value": "comprehension_question",
@@ -816,20 +816,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule instruction",
-          "proposed": "attend_selected_part",
-          "description": "The player is told to attend to one part of what is presented - one item, place, ear or stream among several running at once, chosen by a cue or by instruction - and to let the rest pass, with no response to make while it runs. Defined by attention given to one of several concurrent sources, as against attend (the whole presentation) and none (no instruction, or ignore it all). Here: attend one of two audiobooks heard at once and ignore the other. Another task in the class: covert attention to one cued square among several flickering ones; the paper model huang_2022_m3cv_multi_subject proposes the same name. No candidate in data/vocabulary_candidates.json is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
-              "quote": "We presented subjects simultaneously with one audiobook read by a male narrator [41] and another read by a female narrator [42] and asked them to attend to one or the other story in each trial."
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Experience passively says the player attends, but not that the player follows one of two talkers heard at once and ignores the other, so the instruction is the nearest value (proposed value of the rule instruction: attend_selected_part). The game type has no rule for the cue on each trial that says which talker to follow; it is said only in the procedure.",
+      "game_model_limits": "The rule answers say that the player follows one of two talkers heard at once. The game type has no rule for the cue on each trial that says which talker to follow; it is said only in the procedure.",
       "notes": "Not stated in the paper: the wording of the instructions, how the multiple-choice answers were given and how many options each had, the comprehension scores themselves, practice trials, and the exact order of audiometry, electrode placement, the click check and the task. The comprehension questions serve to keep the participant engaged and are not analysed. Dataset differences: the README (README.md:30) lists 12 subjects with the eardrum electrode, where the paper says 14 had it in place and 2 were excluded from the CAP analysis; the 12 listed are presumably those analysed (a guess). participants.tsv (lines 26-53) agrees with the paper: 28 subjects, 9 male, ages 18-38."
     },
     {
@@ -856,9 +850,9 @@
       },
       "rules": {
         "instruction": {
-          "value": "attend",
+          "value": "attend_one_source",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -871,7 +865,7 @@
               "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
             }
           ],
-          "reasoning": "The participant attends to one of two stories, one per ear, and ignores the other. The value attend does not say that only one of two concurrent streams is attended, so it is the nearest value; the proposed value is in not_in_vocabulary."
+          "reasoning": "The participant attends to one of two stories, one in each ear, and ignores the other: one source attended among several."
         },
         "report_after": {
           "value": "comprehension_question",
@@ -1355,20 +1349,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule instruction",
-          "proposed": "attend_selected_part",
-          "description": "The player is told to attend to one part of what is presented - one item, place, ear or stream among several running at once, chosen by a cue or by instruction - and to let the rest pass, with no response to make while it runs. Defined by attention given to one of several concurrent sources, as against attend (the whole presentation) and none (no instruction, or ignore it all). Here: attend one of two audiobooks heard at once and ignore the other. Another task in the class: covert attention to one cued square among several flickering ones; the paper model huang_2022_m3cv_multi_subject proposes the same name. No candidate in data/vocabulary_candidates.json is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Experimental design",
-              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial."
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Experience passively says the player attends, but not that the player follows the story in one ear and ignores the other, so the instruction is the nearest value (proposed value of the rule instruction: attend_selected_part). The game type has no rule for the cue on each trial that names the story, the talker and the side; it is said only in the procedure.",
+      "game_model_limits": "The rule answers say that the player follows one of two stories heard at once, but not that the two are separated by ear. The game type has no rule for the cue on each trial that names the story, the talker and the side; it is said only in the procedure.",
       "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, whether the 60 trials repeat each segment once attended and once ignored as in Experiment 1, what the questions were about, and the form of the cue on the screen. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist)."
     },
     {

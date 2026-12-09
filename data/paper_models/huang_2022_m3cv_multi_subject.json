@@ -793,10 +793,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_variant",
-        "hedtsk_id": "hedtsk_fixate",
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
         "hedvar_id": "",
-        "note": "The paper calls this run resting state, but the participant is told to keep the eyes fixed on a point and to blink as little as possible, which the catalog's Rest Task record assigns to the Fixate Task. The point is an LED that stays off, not a cross on a screen, so nothing is presented. If the paper's own name is preferred, the match is the eyes-open condition of hedtsk_rest."
+        "note": "Eyes-open rest, the other standard eye-state condition of the Rest Task, in one-minute runs. The eyes are kept on an unlit LED and blinking is kept low; the paper calls the run resting state and gaze is not monitored, so by the catalog's own line between the two tasks (a point given to rest the eyes on is still Rest; Fixate is when holding gaze is the required activity) it is Rest."
       },
       "processes": [
         {
@@ -1000,11 +1000,12 @@
         },
         "task_io_device": {
           "value": [
+            "light_source",
             "headphones",
             "stimulator"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1027,7 +1028,7 @@
               "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
             }
           ],
-          "reasoning": "Headphones deliver the tone and the vibration motor, a device that applies stimulation to the body, is stimulator. The LED that delivers the flashes is a light source, not a screen, and no value says it; see not_in_vocabulary."
+          "reasoning": "The flashes come from an LED in front of the eyes (light_source), the tones through headphones, and the somatosensory stimuli from a stimulator on the body."
         },
         "trial_structure": {
           "value": [
@@ -1353,20 +1354,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "light_source",
-          "description": "A lamp, LED or flash unit that delivers light to the eyes as the stimulus itself, not as an image on a display: here an LED in front of the participant that flashes or flickers. computer_screen is for the computer's image, and stimulator for stimulation applied to the body. Another task in the class: photic stimulation with a strobe lamp in a clinical EEG. No candidate in data/vocabulary_candidates.json is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3 Experimental platform",
-              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The device that delivers the flashes, an LED in front of the eyes, has no value in task_io_device, so the facet is the nearest (proposed value: light_source). Experience passively says that stimuli are delivered with nothing to do, but not that three modalities are mixed in one random stream; that is said only by the facets and the manipulations.",
+      "game_model_limits": "Experience passively says that stimuli are delivered with nothing to do, but not that three modalities are mixed in one random stream; that is said only by the facets and the manipulations.",
       "notes": "Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests."
     },
     {
@@ -1517,9 +1512,11 @@
           "reasoning": ""
         },
         "task_io_device": {
-          "value": [],
+          "value": [
+            "light_source"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1532,7 +1529,7 @@
               "quote": "An Arduino Uno platform was programmed to release the visual, auditory, and somatosensory stimuli in tasks 2 and 3"
             }
           ],
-          "reasoning": "The flicker comes from an LED, a light source that is neither a screen nor a stimulator on the body; no value of the facet says it (see not_in_vocabulary), so the list is empty."
+          "reasoning": "The flicker comes from an LED in front of the eyes, a light source that is itself the stimulus."
         },
         "trial_structure": {
           "value": [
@@ -1762,20 +1759,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
-          "proposed": "light_source",
-          "description": "A lamp, LED or flash unit that delivers light to the eyes as the stimulus itself, not as an image on a display: here an LED in front of the participant that flickers. computer_screen is for the computer's image, and stimulator for stimulation applied to the body. Another task in the class: photic stimulation with a strobe lamp in a clinical EEG. No candidate in data/vocabulary_candidates.json is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3 Experimental platform",
-              "quote": "Visual stimuli for VEP and SSVEP were delivered by a 3 W lightemitting diode (LED) with a 2 cm diameter circular light shield, which was placed in the center of the visual field of view 45 cm away from the subjects"
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The device that delivers the flicker, an LED in front of the eyes, has no value in task_io_device, so the facet is left empty with the fit none (proposed value: light_source).",
+      "game_model_limits": "",
       "notes": "Not stated: what the participant was told to do or where to look, and the on-off duty cycle of the flicker."
     },
     {
@@ -2623,7 +2614,7 @@
           "reasoning": "Each square is judged by its own colour. The running count is kept, but no stimulus is compared with an earlier one."
         },
         "response_demand": {
-          "value": "withhold_on_some",
+          "value": "covert_response",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -2633,7 +2624,7 @@
               "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
             }
           ],
-          "reasoning": "Only red squares are counted; white ones are let pass. The catalog's counting variant of the Oddball Task keeps this value for a silent count reported at the end."
+          "reasoning": "The red squares are counted silently and the white ones are let pass; no single square is answered."
         },
         "rule_asks": {
           "value": "count",
@@ -3668,9 +3659,9 @@
       },
       "rules": {
         "instruction": {
-          "value": "attend",
+          "value": "attend_one_source",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -3678,7 +3669,7 @@
               "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
             }
           ],
-          "reasoning": "The participant is told to attend, but to one cued square among six that flicker at once, and to do so covertly. Attend is for attending to what is presented as a whole, so it is only the nearest value; see not_in_vocabulary."
+          "reasoning": "The participant is told to attend, covertly, to one cued square among six that flicker at once, and to let the others pass: one source attended among several."
         },
         "report_after": {
           "value": "none",
@@ -4135,20 +4126,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule instruction",
-          "proposed": "attend_selected_part",
-          "description": "The player is told to attend to one part of what is presented - one item, place, ear or stream among several running at once, chosen by a cue or by instruction - and to let the rest pass, with no response to make. Defined by attention divided out of a display that is otherwise taken in as a whole, as against attend (the whole presentation) and none (no instruction or ignore it). Another task in the class: dichotic listening with no response, attending to the tones of one ear. No candidate in data/vocabulary_candidates.json is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Experience passively says the player attends, but not that attention goes covertly to one cued square among six that flicker at once, so the instruction is the nearest value (proposed value of the rule instruction: attend_selected_part). The game type has no rule for the cue that marks the target before each trial; it is said only by the procedure.",
+      "game_model_limits": "The rule answers say that the player attends to one of several sources, but not that the attention is covert, with the eyes kept at the center. The game type has no rule for the cue that marks the target before each trial; it is said only by the procedure.",
       "notes": "Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers."
     }
   ]

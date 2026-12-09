@@ -74,6 +74,7 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-response-demand-always-respond"></span>`always_respond` | The player responds on every trial. |
 | <span id="rule-respond-to-rule-response-demand-withhold-on-some"></span>`withhold_on_some` | The player makes no response on some trials (no-go trials). |
 | <span id="rule-respond-to-rule-response-demand-cancel-on-signal"></span>`cancel_on_signal` | The player stops a response already under way when a signal comes. |
+| <span id="rule-respond-to-rule-response-demand-covert-response"></span>`covert_response` | The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the stream or block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`. |
 | <span id="rule-respond-to-rule-response-demand-respond-opposite"></span>`respond_opposite` | The player responds away from the stimulus, such as looking to the side opposite it. |
 
 <span id="rule-respond-to-rule-rule-asks"></span>**What does the rule ask about each stimulus?** Rule `rule_asks`, default `classify`.
@@ -351,6 +352,7 @@ Rules of the game type `experience_passively`.
 | Value | Definition |
 |---|---|
 | <span id="rule-experience-passively-instruction-attend"></span>`attend` | The player is told to attend to what is presented; covers 'simply view' and 'listen'. |
+| <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
 | <span id="rule-experience-passively-instruction-regulate"></span>`regulate` | The player is told to change their emotional response to what is presented. |
 
@@ -600,6 +602,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-brain-computer-interface"></span>`brain_computer_interface` | The player's recorded brain signal is the input to the task: it is turned into a choice, a movement or a display the player tries to change. | No standard tag; catalog only. |
 | <span id="facet-task-io-device-stationary-movement-device"></span>`stationary_movement_device` | A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort. | No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one. |
 | <span id="facet-task-io-device-body-moving-device"></span>`body_moving_device` | A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`. | No standard tag for the class; a motion platform has HED's Motion-platform. |
+| <span id="facet-task-io-device-light-source"></span>`light_source` | A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel. | No standard tag found for a lamp or LED as a device. |
 
 ### Trial structure
 

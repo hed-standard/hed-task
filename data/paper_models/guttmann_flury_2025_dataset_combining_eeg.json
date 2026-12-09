@@ -2172,9 +2172,9 @@
           "reasoning": "The participant focuses on the target letter in the matrix, so each flash is judged against something in view, not against an item held in memory."
         },
         "response_demand": {
-          "value": "withhold_on_some",
+          "value": "covert_response",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -2182,7 +2182,7 @@
               "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
             }
           ],
-          "reasoning": "The participant counts the target flashes silently and does nothing on the others, which is the nearest value. No overt response is made on any flash and the count is not reported; the target is read from the EEG. See not_in_vocabulary."
+          "reasoning": "The participant counts the target flashes silently and does nothing on the others. No overt response is made on any flash and the count is not reported; the target is read from the EEG."
         },
         "rule_asks": {
           "value": "count",
@@ -2913,20 +2913,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule response_demand",
-          "proposed": "no_overt_response",
-          "description": "The player makes no overt response on any trial; the decision is read from the recorded brain response, and any count is kept silently and never reported. This is candidate cand_respond_to_rule__response_demand__no_overt_response (Rapid Serial Visual Presentation BCI variant); the ERP speller of Lee et al. (2019) uses it too.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
-            }
-          ],
-          "reasoning": "The participant only counts silently; the target is decoded from the EEG."
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
         }
       ],
-      "game_model_limits": "The participant makes no overt response on any flash: the target highlights are counted silently and the count is never reported, and the target is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response). One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.",
+      "game_model_limits": "One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.",
       "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters; the six images per sequence are stated for spellers in general. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm."
     }
   ]

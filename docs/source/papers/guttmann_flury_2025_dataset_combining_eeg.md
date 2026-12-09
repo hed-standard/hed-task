@@ -327,7 +327,7 @@ A matrix of 36 gray letters, digits and a hyphen is on the screen. For each lett
 
 **New variant of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual P300 speller is an oddball in which the rare target is the highlight of a letter the participant chose to attend, counted silently, in a rapid stream over a 6 by 6 matrix; the checkerboard grouping replaces rows and columns. The paper links it to the visual oddball itself. The Lee et al. (2019) ERP speller is modeled the same way.
 
-The model differs from the standard form on 7 answers; they are marked in the table below.
+The model differs from the standard form on 8 answers; they are marked in the table below.
 
 ### Game model
 
@@ -342,7 +342,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Methods, Paradigm #4: P3004L: "However, the checkerboard paradigm (CBP) has demonstrated notable performance improvements over the RCP by eliminating adjacent letters in vertical or horizontal orientation"<br>Non-target flashes call for no count, not for a different response. The checkerboard grouping is used so that neighbours of the target in its row or column do not flash with it, which works against a competitor. |
 | Rule: *Does a cue come before the target?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>** | none (differs) | stated | Methods, Paradigm #4: P3004L: "To indicate the target letter, a green ellipse briefly encircles it at the start of each trial."<br>Methods, Paradigm #4: P3004L: "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."<br>Before the flashes, a green ellipse encircles the target letter for 1 s, saying where the target flashes will appear. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | Methods, Paradigm #4: P3004L: "Subjects are tasked with spelling words by focusing on the color change of each letter, initially gray against a dark background."<br>The participant focuses on the target letter in the matrix, so each flash is judged against something in view, not against an item held in memory. |
-| Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a> (nearest value) | withhold on some | inferred | Methods, Paradigm #4: P3004L: "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."<br>The participant counts the target flashes silently and does nothing on the others, which is the nearest value. No overt response is made on any flash and the count is not reported; the target is read from the EEG. See not_in_vocabulary. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>** | withhold on some (differs) | inferred | Methods, Paradigm #4: P3004L: "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."<br>The participant counts the target flashes silently and does nothing on the others. No overt response is made on any flash and the count is not reported; the target is read from the EEG. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>** | detect (differs) | stated | Methods, Paradigm #4: P3004L: "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."<br>The participant counts the highlights of the target letter. |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Methods, Paradigm #4: P3004L: "Participants are instructed to spell 10 four-letter words: HOME, WITH, WHAT, GOOD, YOUR, FROM, MUCH, THEM, 6-17, and 2345."<br>Methods, Paradigms: "Then instructions specific to the task were displayed" |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Methods, Paradigm #4: P3004L: "These words are presented randomly, totaling 40 letters for spelling."<br>The target letter changes from trial to trial, but the rule (count the highlights of the current target) stays the same. |
@@ -415,15 +415,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (62 electrodes of a 65-channel Quik-cap, SynAmps2, 1000 Hz), Vertical EOG (bipolar, above and below the left eye), EMG of two eyelid muscles of the right eye, Eye tracking (Tobii TX300, 300 Hz: gaze, pupil size), High-speed video of the left eye (Phantom Miro M310, 150 fps)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule response_demand | `no_overt_response` | The player makes no overt response on any trial; the decision is read from the recorded brain response, and any count is kept silently and never reported. This is candidate cand_respond_to_rule__response_demand__no_overt_response (Rapid Serial Visual Presentation BCI variant); the ERP speller of Lee et al. (2019) uses it too. | Methods, Paradigm #4: P3004L: "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."<br>The participant only counts silently; the target is decoded from the EEG. |
-
 ### Game model limits
 
-The participant makes no overt response on any flash: the target highlights are counted silently and the count is never reported, and the target is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response). One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.
+One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.
 
 ### Notes
 
@@ -450,9 +444,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Motor execution of hand grasping (ME):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials', 'continuous_recording']
 - Steady-state visual evoked potentials (SSVEP): 1 answers are still `assumed`
 - P300 speller with four-letter and five-letter words (P3004L, P3005L): 1 answers are still `assumed`
-- P300 speller with four-letter and five-letter words (P3004L, P3005L): 1 answers use the nearest value
-- P300 speller with four-letter and five-letter words (P3004L, P3005L): 7 differences from the standard form of hedtsk_oddball
+- P300 speller with four-letter and five-letter words (P3004L, P3005L): 8 differences from the standard form of hedtsk_oddball
 - P300 speller with four-letter and five-letter words (P3004L, P3005L):   rule cue: 'location_cue', catalog 'none'
+- P300 speller with four-letter and five-letter words (P3004L, P3005L):   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - P300 speller with four-letter and five-letter words (P3004L, P3005L):   rule rule_asks: 'count', catalog 'detect'
 - P300 speller with four-letter and five-letter words (P3004L, P3005L):   rule stream: 'rapid_stream', catalog 'discrete_trials'
 - P300 speller with four-letter and five-letter words (P3004L, P3005L):   facet stimulus_modality: ['visual'], catalog ['auditory']

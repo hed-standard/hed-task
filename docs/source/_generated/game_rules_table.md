@@ -3,7 +3,7 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-competitor">What competes with the correct response?</a> | `none` | `neighbouring_items`, `irrelevant_dimension`, `noise_or_mask`, `preceding_prime`, `previous_rule` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-cue">Does a cue come before the target?</a> | `none` | `location_cue`, `incentive_cue`, `rule_cue`, `alerting_cue`, `demand_probability_cue`, `feature_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-reference">Is something held in mind to compare against?</a> | `none` | `held_in_mind` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `respond_opposite` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `covert_response`, `respond_opposite` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity`, `learned_from_feedback` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
@@ -33,7 +33,7 @@
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-pacing">What sets the timing of the movement?</a> | `self_paced` | `cued_start`, `externally_paced`, `fastest_possible` |
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |
 | Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
-| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `none`, `regulate` |
+| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none`, `regulate` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |

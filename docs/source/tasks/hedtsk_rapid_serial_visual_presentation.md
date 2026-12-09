@@ -98,7 +98,7 @@ variant is `hedvar_<task>__<variant>`.
 * - RSVP Image Triage (BCI)
 
     `hedvar_rapid_serial_visual_presentation__rsvp_image_triage_bci`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
   - -
   - The participant looks for target images but never presses anything; their EEG response marks which images were targets.
 * - Whole-Report RSVP

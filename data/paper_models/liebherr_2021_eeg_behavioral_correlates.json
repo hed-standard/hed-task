@@ -189,9 +189,9 @@
           "reasoning": "Each tone is judged as standard or deviant by what it is; the running count is a tally, not a reference the tone is compared with."
         },
         "response_demand": {
-          "value": "withhold_on_some",
+          "value": "covert_response",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -204,7 +204,7 @@
               "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
             }
           ],
-          "reasoning": "No overt response is made to any tone: the participant counts silently and the only response is one count per block, which is what rule_asks count says. withhold_on_some is the nearest value, as in the catalog's counting variant of the oddball: only deviants are added to the tally and standards call for nothing. But withhold_on_some describes a per-trial response that is made on some trials and not others, and here no trial has an overt response, so the fit is only nearest; the gap is named under not_in_vocabulary."
+          "reasoning": "No overt response is made to any tone: the participant counts the deviants silently and gives one count after each block."
         },
         "rule_asks": {
           "value": "count",
@@ -977,25 +977,14 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule response_demand",
-          "proposed": "report_after_sequence",
-          "description": "No overt response is made to any single item of a stream; the player gives one report after the whole stream or block (for example a count of the targets). Covers silent counting in oddball and similar tasks. The first half of the idea, no overt response to single items, is the vocabulary candidate cand_respond_to_rule__response_demand__no_overt_response in data/vocabulary_candidates.json (seen in RSVP Image Triage, BCI); this proposal adds the single report after the stream.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "We chose counting rather than button press responses as our measure of attentional engagement because previous studies have reported that P3 topography is confounded by motor-evoked"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Data analysis",
-              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable"
-            }
-          ],
-          "reasoning": "The participant counts the deviants instead of pressing a button, so no tone gets an overt response, and the analysis uses one count per block. withhold_on_some, the value used, is about responding on some trials and not on others, which does not describe this."
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
         }
       ],
-      "game_model_limits": "No overt response is made to any tone; the participant counts silently and gives one count after each block. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: report_after_sequence). Walking around the field and following a map across the campus are only combined games with no rule answers, so how they are done is left to the procedure and the settings; one entry covers all three places.",
+      "game_model_limits": "Walking around the field and following a map across the campus are only combined games with no rule answers, so how they are done is left to the procedure and the settings; one entry covers all three places.",
       "notes": "The paper calls Count and Ignore the task manipulation; they are modeled as two entries because the participant's job differs (count the deviants, or ignore the tones), which changes the game type. The three environments are one manipulation within each entry, because the oddball job is the same in all three. The Lab condition is seated, not standing. Not stated: whether participants were told which tone was the deviant (the tones were familiarized beforehand and the assignment of standard and deviant was random, but whether per participant or per block is not said); how and to whom the count was reported; the instructions' wording; the length of a block and of the pauses; whether there was practice; the order of the 5 blocks within an environment; how long a walk or route took and whether a route was repeated across blocks; and any payment. The walking and navigating are modeled under combined_with; the vocabulary has no facet for the participant's posture or locomotion, and none is needed while combined_with says it. The Campus route is modeled as a navigate game although the paper does not measure the path. The Campus route required interacting with other people on the campus, but that interaction was not controlled or measured and passers-by are not a partner, so social_aspect has no value. Count estimates of the final block were lost for 21 participants (programming error); that a programming error could lose them suggests the counts were entered into the OpenSesame program, by the participant or an experimenter, which is a guess and the only clue to how the count was given. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11."
     },
     {
