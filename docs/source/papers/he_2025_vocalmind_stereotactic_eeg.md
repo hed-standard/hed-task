@@ -114,6 +114,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded), Audio (microphone, 48 kHz)
 
+### Game model limits
+
+The game type is Make a movement, which has no rule answers, so the model does not say that the movement is reading a displayed Mandarin word or sentence aloud, slowly and clearly, or that the voice recorded is the target to be reconstructed; that is only in the procedure and the settings. Words and sentences, which have different timing, are one entry.
+
 ### Notes
 
 Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence.
@@ -194,6 +198,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 1. One 22-year-old male native Mandarin speaker with intact language functions, a neurosurgical patient with epilepsy implanted with sEEG electrodes for clinical reasons.
 
 **Recorded:** sEEG (9 shafts in the right hemisphere, 140 contacts, 1000 Hz; 30 contacts with epileptiform discharges excluded)
+
+### Game model limits
+
+The game type is Make a movement, which has no rule answers, so the model does not say that the participant mouths a displayed word or sentence without sound; that is only in the procedure and the settings. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.
 
 ### Notes
 

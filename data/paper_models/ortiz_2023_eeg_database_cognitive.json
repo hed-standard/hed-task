@@ -785,6 +785,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The participant imagines and attends to the steps that the exoskeleton is making with the legs at the same moment, and the model can only say this as imagining a movement, whose value assumes that nothing happens (proposed value of the rule imagined_action: moving_while_moved). In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).",
       "notes": "Imagining and walking are modeled as one game: the exoskeleton walks for the participant at full assistance in open loop, and no walking job or walking measure is described, so the walking is the condition of the game, not a second game. Not stated: who gave the voice command (a person or a recording) and the exact wording beyond 'Imagine'; whether a cue was spoken in the Slopes scenario; whether the eyes were open or a gaze target used; practice; payment. The paper is inconsistent on the reference: Methods puts ground on the right and reference on the left ear lobe, the example .json in Fig. 6 the opposite. The Results give task code 758 both for motor imagery and for count on the way down the ramp. Table 1 is garbled in the extracted text; the counts of participants per scenario are from a layout-preserving extraction of page 6. Dataset nm000320 (flat-ground Experience scenario only) differs from the paper: README.md lines 13 and 38 give 10 subjects, where Table 1 lists nine Mat codes under Experience out of 14 participants; README.md line 14 gives 1 session per subject (line 18 gives session IDs 0 and 1), where some participants did Experience in two weeks; README.md lines 16 and 47 give a 9 s trial, where the paper's periods are 15, 24, 22 and 14 s with 10 or 20 s analysed; participants.tsv lines 2-11 give age 28.7 for every participant, which is the paper's group mean."
     },
     {
@@ -1282,6 +1283,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The count is silent and is neither reported nor scored, so the model gives it as thinking in a game of imagining, and the walking of the exoskeleton is only a condition of it, not a second game. In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).",
       "notes": "Not stated: whether the count was silent (inferred, since no answers are recorded or scored), how the step was adjusted for each participant, whether the starting number changed between trials, the wording of the command, and practice. The Results give task code 758 both for motor imagery and for count on the way down the ramp. Dataset nm000320 differs from the paper in the subject count, sessions per subject, trial length and per-participant ages; see the notes of the motor imagery entry (README.md lines 13-18, 38, 47; participants.tsv lines 2-11)."
     }
   ]

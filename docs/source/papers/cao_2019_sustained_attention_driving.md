@@ -39,7 +39,7 @@ The participant sits in a real car frame on a motion platform and drives at a co
 
 ### Relation to the catalog
 
-**New task.** No catalog task has the game type Keep control, so no task is named and no differences are computed. Written before that game type existed, when the Psychomotor Vigilance Task was named as the nearest task: The Psychomotor Vigilance Task is the nearest catalog task and is named here so that the differences are computed: both measure the reaction time to an unannounced event at random 2-10 s intervals as an index of alertness. Not a variant of it: the driver keeps a car on the lane centre all the time, the event is a disturbance of that state, the response is a corrective steer whose direction depends on the drift, and the drive lasts 90 minutes in a motion simulator with no feedback. The PVT inclusion test (press a button on seeing a counter, 10 minutes) is not met.
+**New task.** No catalog task has the game type Keep control, so no task is named and no differences are computed. The nearest catalog task in what it measures is the Psychomotor Vigilance Task: both take the reaction time to an unannounced event at random 2-10 s intervals as an index of alertness. It is not a variant of that task: the driver keeps a car on the lane centre all the time, the event is a disturbance of that state, the response is a corrective steer whose direction depends on the drift, and the drive lasts 90 minutes in a motion simulator with no feedback. The inclusion test of the Psychomotor Vigilance Task (press a button on seeing a counter, 10 minutes) is not met.
 
 ### Game model
 
@@ -113,6 +113,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 27. Twenty-seven voluntary participants (age: 22–28 years), students or staff of the National Chiao Tung University, each doing one or more sessions on the same or different days; 'In total, 62 EEG data sets were collected from these participants' (Methods, Participants; one to five sessions each, Table 2). A driver's licence was required; normal sleep for a week before and no alcohol, caffeine or strenuous exercise the day before. About USD $20 per session.
 
 **Recorded:** EEG (32 channels: 30 scalp, 2 mastoid references; 500 Hz), Vehicle lateral position (simulator channel, recorded with the EEG), Facial video from a dashboard camera, used for live monitoring (not in the shared data)
+
+### Game model limits
+
+The study is built around time on task and the drowsiness it brings, and the model has no place for what a task is designed to do to the participant over time; it appears only as a manipulation and as the length of the session. The rule answers say that a vehicle is kept on course against disturbances, but not that each drift is a separately timed event whose response time is the measure.
 
 ### Notes
 

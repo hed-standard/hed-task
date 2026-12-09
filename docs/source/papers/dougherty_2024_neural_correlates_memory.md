@@ -110,6 +110,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (128 channels, BioSemi Active-Two, 2048 Hz), Audio of spoken recalls, Navigation path in the virtual town
 
+### Game model limits
+
+The game type Navigate has no rule answers, so the model does not say that the participant rides to each of 17 businesses in turn as they are named, or that an arrow shows the way after 12 s; that is only in the procedure and the settings.
+
 ### Notes
 
 The paper does not say whether EEG was analyzed or recorded in usable form during town learning, how long it took, or whether the participant was told the layout would matter later.
@@ -220,6 +224,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (128 channels, BioSemi Active-Two, 2048 Hz), Audio of spoken recalls, Navigation path in the virtual town
 
+### Game model limits
+
+The rule answers describe the items and their recall. The ride from one business to the next is a second, inserted game with no rule answers, so the model does not say that each item is met at the place it is delivered to, after a ride whose path is measured; that is only in the note of the combined game and the procedure.
+
 ### Notes
 
 Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title.
@@ -309,6 +317,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule interval_filler | `earlier_test` | The interval before the test holds an earlier test of the same material (here a free recall), which is neither unrelated distraction nor a new list. | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location." |
+
+### Game model limits
+
+Before the cued test the participant has already recalled the same items freely, in the 90 s at the end of each delivery day. The interval holds an earlier test of the same material, which is neither unrelated distraction nor a new list, so the model has no answer for it (a proposed value, earlier_test).
 
 ### Notes
 

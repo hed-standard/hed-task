@@ -55,7 +55,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | stated | Methods, Behavioral paradigm: "participants were instructed to respond with the button that indicated the side to which the tone was presented." |
+| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | stated | Methods, Behavioral paradigm: "participants were instructed to respond with the button that indicated the side to which the tone was presented."<br>Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule. The stop signal on a third of the trials is said by the rule response_demand. |
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Only the tone's side is relevant; no distractor or irrelevant feature is described. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>The go tone comes every 4 s; nothing announces it or the chance of a stop signal. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | The response depends on the present tone only. |
@@ -157,7 +157,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | stated | Methods, Data collection procedure: "it was purely a two-alternative forced-choice reaction time task." |
+| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | stated | Methods, Data collection procedure: "it was purely a two-alternative forced-choice reaction time task."<br>Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule. |
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | inferred | Only the tone's side is relevant. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | inferred | Results: "This short, 40-trial block was identical to the main stop-signal task but did not contain stop signals"<br>The main task has no cue, and the localizer is identical to it apart from the stop signals. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | inferred | The response depends on the present tone only. |

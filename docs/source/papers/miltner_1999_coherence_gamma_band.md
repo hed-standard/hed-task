@@ -106,6 +106,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | facet trial_structure | `graded_intensity_series` | Stimulus intensity is stepped in fixed order in one direction per series (ascending or descending), each stimulus judged, until or through a criterion level; the method of limits. It differs from adaptive_trials, where each step depends on the last response (staircase). Another task in the class: an audiometric hearing threshold by ascending and descending tone series. The paper model yucel_2015_specificity_hemodynamic_brain has the same idea as ascending_series; no candidate in data/vocabulary_candidates.json names it. | Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities." |
 
+### Game model limits
+
+The game type Report on yourself has no rule answers, so the model does not say that the electrical pulses are stepped up in one series and down in the next, three pairs of series in all, and that every pulse is rated; that is only in the procedure and the settings. The vocabulary has no trial structure for a series of graded intensities run in one direction (proposed value of the facet trial_structure: graded_intensity_series).
+
 ### Notes
 
 Not stated: the step size and range of the currents, how each series started and stopped, whether pulses were applied to the same finger as the later shock, how the rating was given, whether EEG was recorded, and the instructions. That every pulse was rated is inferred.
@@ -216,6 +220,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | facet task_io_device | `lamp` | A light source other than a display: a lamp, an LED or a room light that is switched on, off or in a colour to deliver the stimulus, as against a screen that shows an image. The stimulus type lights has no device of its own; computer_screen is a flat image. Another task in the class: a reaction-time task whose go signal is an LED on a response panel, or a strobe used for photic stimulation. No candidate in data/vocabulary_candidates.json names it. | Main text, paragraph 3 (design): "a room-illuminating light of 3-s duration and of one colour (CS+), either red or green" |
+
+### Game model limits
+
+The colored light that lights the whole room is delivered by a lamp, and the vocabulary has no device for a light other than a screen, so the model lists only the stimulator for the shock (proposed value of the facet task_io_device: lamp). The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.
 
 ### Notes
 

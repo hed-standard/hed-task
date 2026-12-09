@@ -887,6 +887,7 @@
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the settings. The rigging is recorded only in the facet deception (result).",
       "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods."
     },
     {
@@ -1457,6 +1458,7 @@
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The game type Navigate has no rule answers, so the model does not say that every 60-s block starts at the same place with one more arrow pointing the way, or that the exit can be reached only from the seventh block and not at all if the face game was won first; that is only in the procedure and the settings. The rigging is recorded only in the facet deception (result).",
       "notes": "The authors say the game recruits spatial navigation networks (PPA, hippocampus); the vocabulary has no navigation process, so spatial memory is taken from the catalog task. Not stated: any path or time measure during the game, and the instructions' wording. The size of the maze is described only as relatively large for the time allowed."
     },
     {
@@ -1997,6 +1999,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "What is studied is a game played two days earlier, in which the participant was looking for a target and not learning where the faces were, and the model can only say this as a judgment about each item, the nearest value (proposed value of the rule study_job: play_game). That the participant drags each face to its place on a grid, with credit for near places, is only in the procedure.",
       "notes": "How the vocabulary handles the sleep: the sleep period can be modeled as what fills the retention interval of this waking memory test, with no separate task for the sleeper, but only with a new interval_filler value (proposed: sleep); the existing values nothing, distraction and interference_list do not cover it, and retention_interval hours_or_days gives only the length. The interval is not pure sleep: it also holds a break, a day awake and a second night. The recorded sleep session itself is a part of the visit-2 session with no task entry, because nothing is presented or asked; the paper's main measure (classifier output on the sleep fMRI) belongs to that part, so the vocabulary has no place to say that the face and maze games are replayed there except through these memory tests and the sessions list. Not stated: whether participants knew their memory would be tested, the device used to drag the faces, time limits, and how many participants were tested (the analyses use 13; the dataset participants.tsv has scores for 18). The dataset README says the memory test was performed the next day; the paper says two days after the scanning visit, after one recovery night. Supplementary Fig. 2 shows the test displays; the supplement was not read."
     },
     {
@@ -2390,6 +2393,7 @@
       },
       "recording": [],
       "not_in_vocabulary": [],
+      "game_model_limits": "The game type Navigate has no rule answers, so the model does not say that the participant is put at a new place and must go back to the starting point of the maze game, that the layout was learned two days earlier, or that only the distance left to the start after 30 s is measured; that is only in the procedure and the settings.",
       "notes": "Navigate has no rule questions, so the two-day interval and the sleep in it can be given only as the retention_interval setting and the test phase; the face location test, modeled as study_then_test, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later."
     }
   ]

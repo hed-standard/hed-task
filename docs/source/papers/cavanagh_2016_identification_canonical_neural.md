@@ -220,6 +220,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | rule option_set | `two_equivalent_options` | Two options whose outcomes are hidden and drawn from one random sequence whatever is chosen, so no option can be learned to be better (doors or card guessing tasks). k_hidden_outcome assumes the options' payoffs differ and are learned. | Materials and methods, Exemplar tasks: "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)." |
 | rule tradeoff | `none_outcome_random` | Nothing is traded: the outcome does not depend on the choice. Used to elicit win and loss feedback rather than to study a decision. | Materials and methods, Exemplar tasks: "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)." |
 
+### Game model limits
+
+Both doors draw their wins and losses from one random sequence, so nothing about them can be learned, although the participant is told to outsmart the computer. The model can only say that two doors have hidden outcomes (a proposed value, two_equivalent_options), and that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).
+
 ### Notes
 
 Not stated: what the door and outcome screens look like beyond Fig. 2A, what happened when no door was chosen within 4000 ms, whether a running total of credits was shown, whether the credits had any real value, and whether there was practice. The participant was told to outsmart the computer, so may have believed the doors could be learned; the paper does not say whether participants were debriefed.
@@ -312,6 +316,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 17. 17 undergraduates (11 male), mean age 20.94 (SD 5.02), all right-handed, for course credit.
 
 **Recorded:** EEG (64 channels, Brain Vision), VEOG and HEOG, Game log in CSV at about 100 Hz
+
+### Game model limits
+
+The rule answers say that a character is steered among hazards and goals, but not which events the game holds: crashing into walls, being hit by three kinds of enemy ship, firing missiles, and picking up stars and ammunition. These events, which the study analyses and which arise from the participant's own play, are only in the procedure.
 
 ### Notes
 

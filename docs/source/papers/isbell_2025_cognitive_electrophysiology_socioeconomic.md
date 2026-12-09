@@ -127,6 +127,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG, EOG
 
+### Game model limits
+
+The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent cartoon is a second game run throughout, and that the tones are the stream to be ignored is only in its note.
+
 ### Notes
 
 Not stated in the paper: the tone frequency (the paper says the tones were those of ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv lines 13, 20 and 56 (sub-012, sub-019, sub-055) give the reason for the 3 missing recordings as 'Experimenter error', and participants.json line 25 lists 'experimenter error' as a category, where the paper says equipment error (trigger code or headphone malfunction); the log for sub-019 and sub-055 names a headphone error. participants.tsv line 85 (sub-084) says that after a playback failure 'the E-prime software is and will be used to run TONE moving forward', where the paper says the tasks were run with Presentation.
@@ -328,6 +332,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule competitor | `salient_distractor` | A distractor elsewhere in the display, as conspicuous as the target and carrying the response feature, that calls for a different response on some trials; here the square of the other pop-out color in the opposite visual field. The class is defined by a competitor that is not adjacent to the target and is singled out by salience rather than by position; another member is a search display with two color singletons in which the participant reports the one of the instructed color (the ERP CORE N2pc task, Kappenman 2021). `neighbouring_items` is for items next to the target, as in a flanker display. No candidate in data/vocabulary_candidates.json is the same idea; the same gap was named for the ERP CORE paper model. | Methods, EEG tasks, Simple visual search: "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."<br>Methods, EEG tasks, Simple visual search: "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials." |
+
+### Game model limits
+
+What competes with the target is the square of the other color, as salient as the target and in the opposite half of the screen, with its own top or bottom gap, so that on some trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).
 
 ### Notes
 

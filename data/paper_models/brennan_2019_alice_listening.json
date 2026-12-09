@@ -124,7 +124,7 @@
             "quote": "recorded from human participants who listen passively to an audiobook story"
           }
         ],
-        "reasoning": ""
+        "reasoning": "The participant listens to the story with nothing else to do; no judgment is made and nothing is chosen while it plays, and the EEG response to the words is the measure. That is Experience passively. The questions come only after the story and are recorded under the rule report_after."
       },
       "rules": {
         "instruction": {
@@ -669,6 +669,7 @@
           "reasoning": "The paper uses the score only to exclude participants, not as a measure analysed with the EEG."
         }
       ],
+      "game_model_limits": "The eight questions after the story are only a check, and a participant who gets fewer than 5 right is excluded; the questions are not a measure that is analysed. The model can say only that a comprehension question follows, which is the nearest value (a proposed value, comprehension_check). The study itself is about how well each word of a continuous natural story can be predicted, and that is in the analysis, not in the game model.",
       "notes": "Is the comprehension test part of the game? Yes, modeled as report_after comprehension_question: it follows the story in the same session and is about the story, and the game type allows a report afterwards. It does not break the boundary of experience_passively, because the score is used only to exclude participants (fewer than 5 of 8 correct), not as a main measure; that role is listed under not_in_vocabulary. Not stated in the paper: whether participants were told before listening that questions would follow (which would bear on how they listened), the exact instruction wording, any instruction about eyes or fixation, whether the 12 audio segments were separated by pauses, how and on what the questions were answered, and feedback. The study's real content, word-by-word prediction measured by surprisal, lives in the analysis and the events file, not in the game: the model is correctly almost empty. The catalog has no process for linguistic prediction or prediction in general; hed_syntactic_parsing is the nearest. Discrepancies: the paper says 52 participants and an online filter of 0.1-200 Hz; the dataset README says 49 recorded and 0.01-200 Hz, and calls the earphones ER-2 where the paper reads EA-2. The dataset README also says 4 comprehension questions for an early subset of participants; the paper does not mention this, and its 5-of-8 criterion cannot apply to them. The model was first coded from excerpts returned by an automated fetch of the paper page; the full text was then read from the PDF on 2026-12-03 and the quotations checked against it."
     }
   ]

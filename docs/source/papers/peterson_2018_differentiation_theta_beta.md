@@ -120,6 +120,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (136-channel BioSemi system, two channels used for neck EMG; the dataset gives 128 EEG channels), EMG (four lower leg muscles per leg), Motion capture (16 markers on feet, sacrum, neck and head), Load cells on the pull cables
 
+### Game model limits
+
+One entry covers four conditions: standing or walking heel-to-toe on the beam, with either a tilt of the view in the headset or a pull at the waist, and the model does not say which condition has which. The rule answers say that the body is controlled and that disturbances come, but not that the disturbances are of the view in two trials and of the body in the other two, or that they come on average every 4 s.
+
 ### Notes
 
 No stimulus type or device names a force that moves the body or a harness pull; the modality proprioceptive and the device stationary_movement_device, both added on 2026-12-07, cover the felt pull and the treadmill. Modeled as one task entry, with standing and walking as levels of a manipulation, because the paper treats the four trials as one 2 x 2 design with the same instructions; they could be split into two entries if standing and walking are to be compared as separate tasks. Not stated in the paper: the interval between perturbations (on average one every 4 s), whether the timing was predictable, whether arms were crossed while standing, the order of standing and walking, when the baseline walk was recorded, rest between trials, practice, the instruction wording beyond posture and gaze, what happened on a step off the beam, and payment. Whether the headset was worn during the pull trials is not stated directly; the Discussion contrasts the headset with unaltered viewing during the pulls, which suggests it was not. The dataset README agrees with the paper on the task and adds only the channel counts. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was produce_movement as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed.

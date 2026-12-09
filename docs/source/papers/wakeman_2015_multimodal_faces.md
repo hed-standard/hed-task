@@ -139,6 +139,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | combined_with | `cover_judgment` | A judgment made on every presented item only to keep the participant attending; it has no correct answer, is chosen to be unrelated to the manipulated factor, and is not analysed. combined_with respond_to_rule cannot say that the second job is about the same item, unscored, and a device rather than a measure. | Methods, Experimental design: "To ensure attention to each stimulus, participants were asked to press one of two keys with either their"<br>Methods, Experimental design: "The reason for using this task was because it can be performed equally well on face and non-face stimuli." |
 
+### Game model limits
+
+The participant judges every image as more or less symmetric than average, only to keep attention, and the judgment has no right answer. The model gives the game type Experience passively, whose boundary excludes a judgment about each item, and can only say the judgment as a combined game of responding under a rule (proposed value of combined_with: cover_judgment). That each image is shown twice, at once or after 5 to 15 others, is only in the procedure and the settings.
+
 ### Notes
 
 First drafted from short verbatim fragments returned by a fetch tool; checked against the full text of the paper, read from the PDF on 2026-12-03. Structural MRI (used for source localisation) comes from the separate MRI visit, not from this session, so it is not listed under recording. Not stated in the paper: payment, feedback, any speed instruction, the number of trials per run (the total is given), how the three image types were ordered within a run, and the response device (keys; the dataset HED says keyboard). The game type is the hardest call: the catalog's experience_passively reading follows the paper's stated purpose, but its boundary text excludes a judgment about each item, so a reviewer may prefer respond_to_rule (see catalog_match.note). The repetition structure, which the design is about, can be said only as a manipulation and a setting.
@@ -214,6 +218,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 19. Same participants as FacePerception; the dataset holds 18.
 
 **Recorded:** behavior only (button presses)
+
+### Game model limits
+
+The game type Report on yourself has no rule answers, so the model does not say that each of the 300 faces is shown again and rated on three levels, as not seen before the experiment, looking familiar, or known by name; that is only in the procedure and the settings. The rating is about knowing the face before the experiment, not about seeing it in the session, so it is not a memory test.
 
 ### Notes
 

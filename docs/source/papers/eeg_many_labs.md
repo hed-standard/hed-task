@@ -90,6 +90,7 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 - Catalog: new variant of [Rest Task](../tasks/hedtsk_rest.md)
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: continuous recording, blocked trials
+- Game model limits: The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
 
 **Go/No-Go task**
 
@@ -148,6 +149,7 @@ Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks refle
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: symbols (nearest value); task io device: grip force device, computer screen (nearest value); trial structure: fixed time trials, blocked trials; feedback: trial feedback
 - Not in the vocabulary (proposed): `force_sensor` (facet task_io_device); `data_displays` (facet stimulus_type)
+- Game model limits: The response is a press of the finger on a sensor that measures how hard it presses, and the force decides whether a press counts; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor). After a correct press the participant sees a plot of the force against time, which the model can only call a symbol (a proposed stimulus value, data_displays).
 
 **Go/GO task (white go arrows, green GO arrows answered with maximal force)**
 
@@ -155,6 +157,7 @@ Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks refle
 - Catalog: new task; the nearest catalog task is [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Differs from *Go/no-go task (white go arrows, red no-go arrows)* in: response demand: always respond (there: withhold on some)
 - Not in the vocabulary (proposed): `force_sensor` (facet task_io_device); `data_displays` (facet stimulus_type)
+- Game model limits: The response is a press of the finger on a sensor that measures how hard it presses, and the force decides which kind of press it was; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor). After a correct press the participant sees a plot of the force against time, which the model can only call a symbol (a proposed stimulus value, data_displays).
 
 ## Conflict tasks: Stroop, flanker and Simon
 
@@ -269,6 +272,7 @@ Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the 
 - Motivators: incentive: outcome; sign: gain; earned by: performance; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: symbols, value amounts; task io device: mouse, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `stakes` (facet deception)
+- Game model limits: The participant is told that points become money, and in fact everyone is paid the same. The motivators are answered as the task is presented, so they show a paid, performance-based reward; that it was not paid can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
 
 **Arrowhead flanker task under evaluation and control conditions**
 
@@ -276,6 +280,7 @@ Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the 
 - Catalog: new variant of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md)
 - Differs from *Arrowhead flanker task with 5- or 100-point cues* in: cue: none (there: incentive cue); incentive: outcome, instructions only (there: outcome); sign: both (there: gain); what: social (there: money); stimulus type: symbols (there: symbols, value amounts); social aspect: being observed (there: none); deception: result (nearest value) (there: none); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials); feedback: block feedback (there: none)
 - Not in the vocabulary (proposed): `stakes` (facet deception)
+- Game model limits: One entry covers both the evaluation and the control condition, so the incentive lists two values and the model does not say which condition each belongs to. That no evaluation was in fact carried out can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
 
 ### Hajcak and Foti (2008)
 
@@ -301,6 +306,7 @@ Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the
 - Facets: stimulus modality: visual, auditory; stimulus type: symbols, noise, text; task io device: mouse, computer screen; trial structure: fixed time trials, interleaved trials; feedback: block feedback
 - Combined with: Experience passively (inserted)
 - Not in the vocabulary (proposed): `post_response_delay` (setting post_response_delay)
+- Game model limits: A loud burst of noise sounds 300 ms after the click on some trials, mostly after mistakes, and the model has no setting for the time from a response to a probe in the same trial (a proposed setting, post_response_delay). The noise is only a measuring probe that nothing is asked about; the rule answers cover the flanker task alone, and the probes are in the combined game and the procedure.
 
 **Arrow flanker task without startle probes (comparison sample, footnote 1)**
 
@@ -330,6 +336,7 @@ Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motiva
 - Motivators: incentive: instructions only, outcome; sign: gain; earned by: performance; what: money (nearest value); real: paid
 - Facets: stimulus modality: visual; stimulus type: letters, symbols; social aspect: being observed; deception: purpose; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `response_cue` (rule cue); `competition` (motivator what); `stakes_change` (phases); `correction_window` (setting correction_window)
+- Game model limits: The run has two parts with the same rule, 2 h and then 20 min after a reward is announced, and their comparison is a main result; the model has no way to say that an incentive is added partway (a proposed phase value, stakes_change). The arrow before each letter names the hand to be used, with 80% validity, and the model can only call it a cue to a feature of the target (a proposed cue value, response_cue). Money goes only to the best performers, which the model cannot say as competition with others (a proposed motivator value, competition). The 500 ms in which an error may be corrected has no setting (a proposed setting, correction_window).
 
 ## Guessing, gambling and learning from feedback
 
@@ -359,6 +366,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 - Motivators: incentive: outcome; sign: gain; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: numbers, pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Not in the vocabulary (proposed): `equivalent_options` (rule option_set); `none_outcome_random` (rule tradeoff)
+- Game model limits: The outcome is set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random). The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.
 
 **Balloon guessing task with block-wise reward frequency (Experiment 2)**
 
@@ -366,6 +374,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Differs from *Door guessing task with reward-probability cues (Experiment 1)* in: contingency cue: none (there: per trial cue); contingency stability: fixed (nearest value) (there: fixed); outcome knowledge: experienced (nearest value) (there: described); stimulus type: shapes, symbols (there: numbers, pictures, symbols); trial structure: self paced trials, blocked trials (there: self paced trials, interleaved trials)
 - Not in the vocabulary (proposed): `equivalent_options` (rule option_set); `none_outcome_random` (rule tradeoff); `changes_between_blocks` (rule contingency_stability); `mixed` (rule outcome_knowledge)
+- Game model limits: The feedback is random whatever balloon is picked, so nothing can be learned about the balloons, which the model cannot say (proposed values, equivalent_options and none_outcome_random). The chance of a reward is fixed within a block of 160 trials and changes without notice between blocks (a proposed value, changes_between_blocks). The participant is told the amount and that one balloon in four holds it, and learns the real rate only from the outcomes (a proposed value, mixed).
 
 **Visual oddball counting task (Experiment 2 control, footnote 2)**
 
@@ -395,6 +404,7 @@ Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-r
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback
 - Not in the vocabulary (proposed): `equivalent_options` (rule option_set); `none_outcome_random` (rule tradeoff)
+- Game model limits: The outcomes were set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).
 
 **Five-door gambling task with a break-even outcome (Experiment 2)**
 
@@ -402,6 +412,7 @@ Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-r
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Differs from *Four-door gambling task with four outcome values (Experiment 1)* in: stimulus type: pictures, symbols, value amounts (there: pictures, symbols)
 - Not in the vocabulary (proposed): `equivalent_options` (rule option_set); `none_outcome_random` (rule tradeoff)
+- Game model limits: The outcomes were set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes five doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).
 
 ### Yeung and Sanfey (2004)
 
@@ -425,6 +436,7 @@ Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and va
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: game objects, value amounts; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Not in the vocabulary (proposed): `experienced_with_foregone_outcome` (rule outcome_knowledge); `expected_value` (setting expected_value)
+- Game model limits: After each choice the participant is also shown what the other card would have paid, which the model can only say as learning from the outcome of the choice (proposed value of the rule outcome_knowledge: experienced_with_foregone_outcome). That the card colors have the same expected value, none being the better choice, is only in the settings (proposed setting expected_value).
 
 ### Frank, Woroch and Curran (2005)
 
@@ -474,6 +486,7 @@ Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects earl
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: abstract patterns; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, adaptive trials
 - Not in the vocabulary (proposed): `ignored_channel_items` (rule competitor); `rapid_stream_across_locations` (rule stream); `stimulus_size` (setting stimulus_size)
+- Game model limits: The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). The flashes follow one another every 150 to 450 ms and jump at random between two places, which the model can only call a rapid stream at one place (a proposed value, rapid_stream_across_locations). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).
 
 ### Mueller, Malinowski, Gruber and Hillyard (2003)
 
@@ -497,6 +510,7 @@ Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained 
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: flickering pattern, symbols, numbers; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials
 - Not in the vocabulary (proposed): `parallel_rapid_streams` (rule stream); `trial_duration` (setting trial_duration); `stimulus_size` (setting stimulus_size)
+- Game model limits: Four streams of symbols run at the same time at four places and the participant watches two of them, which the model can only say as a rapid stream at one place, the nearest value (proposed value of the rule stream: parallel_rapid_streams). The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.
 
 ### Busch and VanRullen (2010)
 
@@ -520,6 +534,7 @@ Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal period
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: lights, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, adaptive trials
 - Not in the vocabulary (proposed): `attend_instruction_cue` (rule cue)
+- Game model limits: The arrow tells the participant to attend to the left or the right for a run of nine trials, but half of the flashes come at the other side and all must be reported. The model can only call it a cue to a location, which says where the target will be (a proposed value, attend_instruction_cue). That the flash is held at each participant's 50% threshold by adjusting it is only in the settings and the trial structure.
 
 ### Eimer (1996)
 
@@ -603,6 +618,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 - Game type: Respond under a rule
 - Catalog: new task; no catalog task is near
 - Differs from *Emotion task* in: rule asks: compare (there: classify); emotional aspect: emotional stimuli (there: emotional stimuli, explicit emotion task)
+- Game model limits: The point of this task is the faces the participant is told to ignore: their emotion changes from block to block and from trial to trial, and the brain response to them is what is measured. The rule answers have no place for material that is manipulated but answered by nothing, and they say competitor none because the faces favour neither key. The model therefore does not say that the faces carry emotion that varies; that is only in the procedure and the facets.
 
 ### Carretie, Hinojosa, Martin-Loeches, Mercado and Tapia (2004)
 
@@ -625,6 +641,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2
 - Facets: stimulus modality: visual; stimulus type: pictures; emotional aspect: emotional stimuli; social aspect: social stimuli; task io device: computer screen; trial structure: fixed time trials, interleaved trials
 - Combined with: Respond under a rule (throughout)
 - Not in the vocabulary (proposed): `stimulus_size` (setting stimulus_size)
+- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The rule answers describe only the report after the blocks, the ratings of the four pictures. The silent count of frame-color changes, which keeps attention off the pictures, is in the combined game and the procedure, not in these answers.
 
 ## Seeing a masked or briefly shown target
 
@@ -675,6 +692,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: numbers, letters; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials
 - Combined with: Report on yourself (inserted)
+- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the note of the combined game and the procedure.
 
 ### Luck, Vogel and Shapiro (1996)
 
@@ -698,6 +716,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, numbers, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials
 - Not in the vocabulary (proposed): `question_per_target_kind` (rule rule_asks); `serial_position` (setting serial_position)
+- Game model limits: Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind). The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
 
 **Attentional blink task with semantic probe, control condition (ignore the first target)**
 
@@ -705,6 +724,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Differs from *Attentional blink task with semantic probe, experimental condition (report both targets)* in: rule asks: compare (there: compare (nearest value))
 - Not in the vocabulary (proposed): `serial_position` (setting serial_position)
+- Game model limits: The model's rule answers say only that the red word is compared with the first word. They do not say that the digit string is shown but not to be answered, which is what separates this entry from the one in which both targets are reported. The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
 
 ### Sergent, Baillet and Dehaene (2005)
 
@@ -728,6 +748,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
 - Combined with: Report on yourself (inserted)
+- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the procedure and the settings.
 
 **Attentional blink with subjective visibility rating, single task (rate T2 only)**
 
@@ -735,6 +756,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
+- Game model limits: The whole task is Report on yourself, which has no rule answers, so the model does not say that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. For the same reason the game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task.
 
 ## Working memory
 
@@ -764,6 +786,7 @@ Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual dif
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `sample_array` (rule studied_material); `remember_cued_subset` (rule study_instruction)
+- Game model limits: What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). The arrow before the display says which side to remember and which to leave out, which the model can only say as a cue to remember or forget, defined for a cue after the item (proposed value of the rule study_instruction: remember_cued_subset). One entry covers four experiments that differ only in the number of squares.
 
 ### Onton, Delorme and Makeig (2005)
 
@@ -787,6 +810,7 @@ Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual, auditory; stimulus type: letters, tones; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials; feedback: trial feedback
 - Not in the vocabulary (proposed): `remember_cued_subset` (rule study_instruction)
+- Game model limits: The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).
 
 ## Conditioning
 
@@ -814,6 +838,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: somatic; stimulus type: electrical, pain; task io device: stimulator
 - Not in the vocabulary (proposed): `graded_intensity_series` (facet trial_structure)
+- Game model limits: The game type Report on yourself has no rule answers, so the model does not say that the electrical pulses are stepped up in one series and down in the next, three pairs of series in all, and that every pulse is rated; that is only in the procedure and the settings. The vocabulary has no trial structure for a series of graded intensities run in one direction (proposed value of the facet trial_structure: graded_intensity_series).
 
 **Differential classical conditioning with colored room lights and painful shock**
 
@@ -824,6 +849,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 - Phases: acquisition, extinction
 - Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: stimulator (nearest value); trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `lamp` (facet task_io_device)
+- Game model limits: The colored light that lights the whole room is delivered by a lamp, and the vocabulary has no device for a light other than a screen, so the model lists only the stimulator for the shock (proposed value of the facet task_io_device: lamp). The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.
 
 ## Source
 

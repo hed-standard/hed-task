@@ -104,6 +104,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (28 scalp sites of the 10-10 system, Ag/AgCl electrodes in a stretch-lycra cap, left-earlobe reference, re-referenced off-line to average earlobes; 0.1-100 Hz, 1000 Hz, Neuroscan Synamps), Vertical and horizontal EOG
 
+### Game model limits
+
+The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
+
 ### Notes
 
 Eye state, the main design choice of this recording, has no rule in hold_state and is recorded under manipulations (the register has cand_census__not_a_game__eye_state). Not stated: the wording of the instructions, whether anything was on the monitor or a fixation point was to be looked at during eyes-open intervals, whether the intervals were separated by pauses, and how the counterbalanced orders were formed. The paper does not say whether the eyes-open and eyes-closed intervals were analysed separately or pooled into one asymmetry score.

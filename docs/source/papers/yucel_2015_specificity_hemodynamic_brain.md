@@ -203,6 +203,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | facet trial_structure | `ascending_series` | Stimulus intensity is stepped in one direction in fixed steps until the participant reports a set level (method of limits); differs from a staircase, which reverses with the responses. | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments" |
 
+### Game model limits
+
+The game type Report on yourself has no rule answers, so the model does not say that the current is raised in steps of 0.05 mA from 0.7 mA until the participant says that it reaches a pain level of 3 and then of 7; that is only in the procedure and the settings. The vocabulary has no trial structure for an ascending series (proposed value of the facet trial_structure: ascending_series).
+
 ### Notes
 
 Not stated: whether the stimulation was continuous or in trains while the current was raised, how the participant gave the rating, whether 3 and 7 were found in one series or two, whether the procedure was repeated, and whether fNIRS was recorded during it. Dataset differences: none beyond those noted for the stimulation run.

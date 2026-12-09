@@ -143,6 +143,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (128-electrode geodesic sensor net, 250 Hz, vertex reference); electrooculogram used for artifact rejection
 
+### Game model limits
+
+The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the procedure and the settings.
+
 ### Notes
 
 Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the &gt;= and &lt; signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods.
@@ -240,6 +244,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 16. Sixteen right-handed native French speakers (seven women, nine men; mean age 24, range 18-36), normal or corrected-to-normal vision. All did both conditions.
 
 **Recorded:** EEG (128-electrode geodesic sensor net, 250 Hz, vertex reference); electrooculogram used for artifact rejection
+
+### Game model limits
+
+The whole task is Report on yourself, which has no rule answers, so the model does not say that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. For the same reason the game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task.
 
 ### Notes
 

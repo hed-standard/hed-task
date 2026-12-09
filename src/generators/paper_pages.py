@@ -474,6 +474,8 @@ def _task_section(
         ]
         parts.append(table(["Part of the model", "Proposed", "What it means", "Evidence"], rows) + "\n\n")
 
+    if entry.get("game_model_limits"):
+        parts.append(f"### Game model limits\n\n{html.escape(entry['game_model_limits'], quote=False)}\n\n")
     if entry["notes"]:
         parts.append(f"### Notes\n\n{html.escape(entry['notes'], quote=False)}\n\n")
     return "".join(parts)

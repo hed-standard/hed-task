@@ -156,6 +156,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | facet deception | `stakes` | The participant is misled about what rides on performance: an outcome or consequence said to follow from how they do that does not follow (a bonus that is not paid, an evaluation that is not carried out, as in Experiment 2 of this paper). Differs from `result`, which is about what the participant is shown as the result. No candidate in the register. | Experiment 1, Methods, Participants: "Participants were told that they could earn bonus money based on their performance, but, in fact, performance was unrelated to subject remuneration." |
 
+### Game model limits
+
+The participant is told that points become money, and in fact everyone is paid the same. The motivators are answered as the task is presented, so they show a paid, performance-based reward; that it was not paid can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
+
 ### Notes
 
 Not stated: how points were scored (what counted as fast enough), whether points or a score were ever shown, the share of 5- and 100-point trials, the response hand, the participants' ages, and the exact fixation mark (the extracted text shows '(1)'). The arrowhead strings in the extracted text are garbled ('ooooo' for the left-pointing displays). The text says the Experiment 1 difference wave subtracts correct from error averages, while the Figure 2 caption says 100-point minus 5-point errors; the measurement follows the caption. The 2 participants with near perfect performance were dropped because they made too few errors for an ERN average.
@@ -272,6 +276,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | facet deception | `stakes` | The participant is misled about what rides on performance: here, that an observer receives and judges their speed and accuracy and compares it with other students, when no evaluation is done. The class also takes in a performance bonus that is not paid (Experiment 1 of this paper). No candidate in the register. | Experiment 2, Method, Procedures: "However, no actual evaluation was performed; at the conclusion of the experiment, all participants were told that they performed above average." |
+
+### Game model limits
+
+One entry covers both the evaluation and the control condition, so the incentive lists two values and the model does not say which condition each belongs to. That no evaluation was in fact carried out can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
 
 ### Notes
 

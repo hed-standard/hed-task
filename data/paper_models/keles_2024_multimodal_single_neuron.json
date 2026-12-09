@@ -890,6 +890,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "What is studied is one continuous audio-visual episode, an 8-minute movie, while the test probes single frames taken from it and from scenes cut from it. The model can only say the studied material as items, the nearest value, which describes the test probes (proposed value of the rule studied_material: continuous_episode). The paper treats the test as a separate task; here the movie is its study phase.",
       "notes": "Not stated in the paper: the wording of the instructions, how long each test frame stayed on screen, whether a frame stayed up until the response, the length of the inter-trial interval and of the delay between movie and test, how the movie sound was played, practice, and the interval between the two runs. In the second run the participant sees the movie a second time and is tested on new frames; the authors note that familiarity from the first viewing may affect the second run, and found no difference in accuracy between runs. 11 of the 16 participants had also done the fMRI session, typically several weeks before implantation, where they watched the same edited movie in two runs and answered 14 multiple-choice questions about it; for them the first EMU run is the third viewing, for the other 5 it is the first. The novel test frames come from scenes cut from the edit, so they were not seen in the scanner either. The neural analysis of the test excluded runs that failed behavioral criteria (the paper words the first as 'behavioral AUC > 0.6 on all trials', which reads as the opposite of what is meant, and the second as fewer than 10 correct trials per condition): P44CS run 1, P51CS run 2, P56CS run 2, P57CS runs 1 and 2. Dataset differences: the dataset README (README.md line 94) says recording CS53/P53CSR2 has 34 recognition trials instead of 40, as in the source trials table; the paper says every run had 40 test frames. participants.tsv agrees with Table 1 of the paper on age, sex, diagnosis and run counts for all 16 participants."
     },
     {
@@ -1331,6 +1332,7 @@
         "Structural T1w and T2w MRI"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated in the paper: how the questions were shown and answered (device, time allowed), how the sound was delivered in the scanner, the wording of the instructions, and the questions themselves (they are in Naci et al. 2014, not read). Eye tracking was not reliable in the scanner and is not released. The abstract's '11 of these participants' for fMRI disagrees with Table 1 and the Methods, which give 15 participants with fMRI runs (11 with both sessions and 4 with fMRI only). Dataset differences: none; nm000357 holds only the EMU iEEG, and its participants.tsv lists n_fmri_runs for its 16 participants in agreement with Table 1."
     }
   ]

@@ -43,6 +43,7 @@ Then work through the entry in the order of the steps on the site.
 10. `processes` - a process id of `data/process_details.json` and its `source`: `authors` (the paper says so), `catalog` (linked to the matched catalog task) or `coder` (your inference).
 11. `participants`, `recording` - in the paper's own words.
 12. `not_in_vocabulary` - anything the vocabulary could not say: the `part` it belongs to (`game_type`, `rule <name>`, `motivator <question>`, `phases`, `facet <name>`, `setting`, `combined_with`), a `proposed` name, a `description` and the passage. Do not force the nearest value.
+13. `game_model_limits` - two to four plain sentences on what the game model does not say about this task, or says only roughly: an answer whose fit is `nearest` or `none`, a row of `not_in_vocabulary`, a game type with no rule answers that leaves the structure of the task unsaid, a `catalog_match` whose game type differs from the catalog's. Leave it empty when there is nothing to report. What the paper leaves unstated goes under `notes`, not here.
 
 Then, once for the file, `sessions` - what a participant goes through, in order. One entry per kind of session, with a `label`, a `description`, how the `order` of its parts is set (`fixed`, `randomized`, `counterbalanced`, `mixed` or `not_stated`), the `evidence` and the `reasoning`. Each of its `parts` says `what` it is; a part that is modeled in this file gives the `task_label` of its entry under `tasks`, and a part that is not (rest, practice, a questionnaire) gives the `catalog_task` it is, if there is one, such as `hedtsk_rest` or `hedtsk_take_questionnaire`. A `note` holds the duration, the repeats, or where the part falls when the order varies. A study with a single task still has one session with one part.
 
@@ -75,7 +76,7 @@ python src/paper_models.py check data/paper_models/ --texts <folder>
 The checker validates each file against the schema and the vocabulary, and reports for each task:
 
 - **problems**, which make the file invalid: a value that is not in the vocabulary, a rule question left out, an unknown task or process id, an evidence entry naming a source that is not listed, an answer with a basis and no `fit`, a `nearest` or `none` whose gap is not named;
-- **notes**: how many answers are still `assumed`, how many use the nearest value or have none, how many are `stated` only by a dataset file, a `stated` answer with no evidence, a setting that is not in the vocabulary, a quotation not found in the text;
+- **notes**: a game type with no reasoning, an empty `game_model_limits` although an answer does not fit or a value is proposed, how many answers are still `assumed`, how many use the nearest value or have none, how many are `stated` only by a dataset file, a `stated` answer with no evidence, a setting that is not in the vocabulary, a quotation not found in the text;
 - **the sessions**: a part that names a task entry or a catalog task that does not exist is a problem; a task entry that no session places is a note;
 - **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged. `population` is not compared, because here it says who was tested.
 

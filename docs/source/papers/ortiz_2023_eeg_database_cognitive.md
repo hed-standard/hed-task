@@ -139,6 +139,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | rule imagined_action | `moving_while_moved` | The player imagines, and attends to the feel of, a movement that a device is moving their body through at the same time, such as the steps of a fully assisting exoskeleton. Differs from moving, where the movement is imagined without happening, and from Make a movement, where the player makes it. | Methods, Protocols: "Therefore, MI class in this investigation should be considered as a high focused gait mental task during the use of the exoskeleton instead of the traditional definition of it." |
 | facet trial_structure | `event_marked_periods` | Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant. Neither fixed_time_trials nor self_paced_trials. | Methods, Slopes protocol: "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it." |
 
+### Game model limits
+
+The participant imagines and attends to the steps that the exoskeleton is making with the legs at the same moment, and the model can only say this as imagining a movement, whose value assumes that nothing happens (proposed value of the rule imagined_action: moving_while_moved). In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).
+
 ### Notes
 
 Imagining and walking are modeled as one game: the exoskeleton walks for the participant at full assistance in open loop, and no walking job or walking measure is described, so the walking is the condition of the game, not a second game. Not stated: who gave the voice command (a person or a recording) and the exact wording beyond 'Imagine'; whether a cue was spoken in the Slopes scenario; whether the eyes were open or a gaze target used; practice; payment. The paper is inconsistent on the reference: Methods puts ground on the right and reference on the left ear lobe, the example .json in Fig. 6 the opposite. The Results give task code 758 both for motor imagery and for count on the way down the ramp. Table 1 is garbled in the extracted text; the counts of participants per scenario are from a layout-preserving extraction of page 6. Dataset nm000320 (flat-ground Experience scenario only) differs from the paper: README.md lines 13 and 38 give 10 subjects, where Table 1 lists nine Mat codes under Experience out of 14 participants; README.md line 14 gives 1 session per subject (line 18 gives session IDs 0 and 1), where some participants did Experience in two weeks; README.md lines 16 and 47 give a 9 s trial, where the paper's periods are 15, 24, 22 and 14 s with 10 or 20 s analysed; participants.tsv lines 2-11 give age 28.7 for every participant, which is the paper's group mean.
@@ -229,6 +233,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | facet trial_structure | `event_marked_periods` | Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant. | Methods, Slopes protocol: "The change to the active class was marked by visual inspection of the technical staff, after the exoskeleton stepped on the ramp/down and before finishing it." |
+
+### Game model limits
+
+The count is silent and is neither reported nor scored, so the model gives it as thinking in a game of imagining, and the walking of the exoskeleton is only a condition of it, not a second game. In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).
 
 ### Notes
 

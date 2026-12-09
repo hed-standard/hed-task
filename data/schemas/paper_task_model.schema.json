@@ -325,6 +325,7 @@
         "participants",
         "recording",
         "not_in_vocabulary",
+        "game_model_limits",
         "notes"
       ],
       "properties": {
@@ -614,6 +615,10 @@
               }
             }
           }
+        },
+        "game_model_limits": {
+          "type": "string",
+          "description": "Two to four sentences on what the game model does not say about this task, or says only roughly. Empty when there is nothing to report. What the paper leaves unstated goes under notes."
         },
         "notes": {
           "type": "string"

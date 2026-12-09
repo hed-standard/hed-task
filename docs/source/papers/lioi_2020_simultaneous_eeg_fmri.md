@@ -126,6 +126,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (64-channel MR-compatible cap, 63 EEG channels and one ECG channel), fMRI (BOLD, 3T, TR 2 s), structural MRI (T1 MPRAGE)
 
+### Game model limits
+
+The game type Make a movement has no rule answers, so the model does not say that the whole right hand is clenched once a second in 20-s blocks that alternate with rest, or that the cue is a sentence on the screen; that is only in the procedure and the settings. The movement itself is not recorded, only watched on a camera.
+
 ### Notes
 
 Not stated: whether anything paced the clenching (no metronome is mentioned), the exact cue text of this run (inferred from the cue sentence for XP1), and practice. The paper gives no measure of the movement; it was only watched by camera. The dataset README of XP1 agrees with the paper on this run (8 blocks of 20 s rest and 20 s task).
@@ -225,6 +229,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | phases | `pre_test` | A run of the task before training, without the training condition, that is the baseline for a later test; it is not used to set anything up, so it is not calibration. | Methods, Experimental Paradigm, XP1: "A preliminary MI (MIpre) without feedback was then executed for 3 min and 20 s (5 blocks)."<br>Methods, Experimental Paradigm, XP1: "Finally, a transfer block of MI without NF (MIpost) was performed (3 min and 20 s), with the rationale of assessing the NF learning effect with respect to MIpre." |
 
+### Game model limits
+
+The run before the feedback runs is a baseline for the run after them, and the model has no phase value for a baseline before training (proposed value of phases: pre_test). One entry covers five kinds of run: without a ball, and with a ball driven by the EEG (up and down), by the fMRI (left and right) or by both, so the model does not say which run has which feedback.
+
 ### Notes
 
 Not stated: the wording of the instructions beyond what is quoted, any practice, any payment, and what the participant saw during MIpre and MIpost task blocks beyond the cue (the dataset lists an instruction image). The cue imagine right is in a sentence that names the XP1 cues together. The abstract's 'five training sessions' does not match the protocol (one session of six runs in XP1); it is read as runs. The detailed methods are referred to an earlier paper (Perronnet et al. 2017), which was not read. The dataset README of XP1 agrees with the paper on the runs, the blocks and the random order of the feedback runs. One sentence of the XP1 real-time methods says the fMRI laterality index was translated in the ordinate of the ball, which conflicts with two statements that fMRI drives the horizontal axis (the ball abscissa); it is read as a slip.
@@ -313,6 +321,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 20. XP2: 20 healthy right-handed, neurofeedback-naive volunteers; 17 in the public dataset (Table 3: 9 in the 1d group, 8 in the 2d group, ages 26-66).
 
 **Recorded:** EEG (64-channel MR-compatible cap, 63 EEG channels and one ECG channel), fMRI (BOLD, 3T, TR 1 s, upper half of the brain), structural MRI (T1 MPRAGE)
+
+### Game model limits
+
+One entry covers two groups of participants and four kinds of run: a ball on a vertical gauge that mixes the EEG and fMRI activity (with a target at the top), a ball in a plane with the EEG on one axis and the fMRI on the other (no target named), and the runs before and after without a ball. The model does not say which group sees which display.
 
 ### Notes
 

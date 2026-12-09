@@ -234,6 +234,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (23 scalp electrodes, linked-earlobe reference), horizontal EOG
 
+### Game model limits
+
+The point of this task is the faces the participant is told to ignore: their emotion changes from block to block and from trial to trial, and the brain response to them is what is measured. The rule answers have no place for material that is manipulated but answered by nothing, and they say competitor none because the faces favour neither key. The model therefore does not say that the faces carry emotion that varies; that is only in the procedure and the facets.
+
 ### Notes
 
 The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset.

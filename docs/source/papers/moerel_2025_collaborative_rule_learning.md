@@ -111,6 +111,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | game_type | `agree_with_partner` | Two or more players work together, usually talking, to produce one joint answer, choice or product that all must accept. Nothing is won or lost and no answer is correct; what is measured is what they agree on and how they reach it. Differs from Play against another player, where each player's payoff depends on the other's move. | Methods 4.3.1, Categorization task: "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."<br>Methods 4.3.1, Categorization task: "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed." |
 
+### Game model limits
+
+The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers, so the model does not say that the partners drag 16 images into four groups of four, that this takes two of the four ways the images differ, and that both must approve the grouping; that is only in the procedure and the settings.
+
 ### Notes
 
 The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed.
@@ -221,6 +225,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | rule rule_source | `agreed_with_partner` | The rule was made up by the players themselves, together, before the task, and the task checks responses against it. Neither told by the experimenter nor learned from feedback. | Methods 4.3.1, Categorization task: "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"<br>Methods 4.3.1, Categorization task: "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed." |
 
+### Game model limits
+
+The rule is one the two partners made up together in Part 1, which is neither told by the experimenter nor learned from feedback, so the model gives no value for where the rule comes from (proposed value of the rule rule_source: agreed_with_partner). The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.
+
 ### Notes
 
 Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed.
@@ -327,6 +335,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | rule response_demand | `report_at_end` | No response is made to single items; the player gives one report (such as a count) after a whole stream or block of items. | Methods 4.3.2, Transfer task (pre- and post-test): "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."<br>Methods 4.3.2, Transfer task (pre- and post-test): "To avoid a manual response" |
 | facet social_aspect | `partner_present` | Another participant is in the room and does the same task at the same time, but the two do not interact during it. | Results 2.5, No evidence for transfer of late information alignment beyond the task: "Participants performed the pre- and post-test in the same experimental setup as the main task."<br>Methods 4.3, Stimuli and experiment procedure: "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input." |
+
+### Game model limits
+
+No response is made to single images; the count is reported once at the end of each stream, and the model can only say this as a response on every trial, the nearest value (proposed value of the rule response_demand: report_at_end). The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).
 
 ### Notes
 

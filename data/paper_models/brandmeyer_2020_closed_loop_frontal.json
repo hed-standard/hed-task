@@ -912,6 +912,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The square's color follows the participant's own theta, and the range that maps theta to color is rescaled all the time, so doing better makes full blue harder to reach, and the range carries over from block to block. The model gives only the nearest value, adaptive trials, which speaks of trials and staircases and not of a continuous recording (a proposed trial structure value, adaptive_feedback_range). Hold a state has no rule answers, so the three breath strategies are only in the procedure.",
       "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The feedback band is also given two ways: the Methods compute theta power at 4, 5 and 6 Hz, while the Discussion says the feedback was based on a 4-7 Hz average; the procedure keeps the Methods value. The Experimental Protocol says the breaks between blocks were there to assess the comparability of the groups in motivation, commitment and perceived training difficulty, but no such assessment is described, and the Discussion says motivation was not evaluated quantitatively; no session part is added for it. The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
     },
     {
@@ -1553,6 +1554,7 @@
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated: the proportion of targets, whether lures were controlled, the order of the three load levels, practice, instructions on speed or accuracy, and whether a key press shortened the trial. The Results speak of faster reaction times on correct n-back trials, while the Discussion speaks of correct 2-back trials. The dataset README (line 27) says the second run of NB in session 1 of sub-11 was excluded, so each session held more than one NB run; the paper does not say how the 840 letters were divided into runs. This is extra information, not a contradiction. The README text of the task (line 17) otherwise repeats the paper."
     },
     {
@@ -2152,6 +2154,7 @@
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated: the proportion of 3s, practice, instructions on speed or accuracy, the measures used (only the general GLM measures, number correct and reaction time), and the place of the SART in the battery. The paper reports no significant SART effect. The dataset README (line 27) says the SART run in session 1 of sub-18 was excluded; its description of the task (line 19) repeats the paper."
     },
     {
@@ -2760,6 +2763,7 @@
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated: the proportion of congruent figures, the stimulus size in visual angle, practice, instructions on speed or accuracy, and the measures used beyond the general number correct and reaction time. The paper reports no significant local-global effect. The paper calls the four blocks 'sessions'. The dataset README (line 21) repeats the paper's description and does not give the number of trials; nothing contradicts the paper."
     }
   ]

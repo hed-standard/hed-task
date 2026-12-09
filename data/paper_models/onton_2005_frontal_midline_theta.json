@@ -95,7 +95,7 @@
             "quote": "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."
           }
         ],
-        "reasoning": ""
+        "reasoning": "Letters are shown to be held in mind and, after a few seconds, a probe letter is judged as one of them or not, which is Study, then be tested."
       },
       "rules": {
         "cycles": {
@@ -765,6 +765,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).",
       "notes": "Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events."
     }
   ]

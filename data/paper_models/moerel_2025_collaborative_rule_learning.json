@@ -526,6 +526,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers, so the model does not say that the partners drag 16 images into four groups of four, that this takes two of the four ways the images differ, and that both must approve the grouping; that is only in the procedure and the settings.",
       "notes": "The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed."
     },
     {
@@ -1314,6 +1315,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The rule is one the two partners made up together in Part 1, which is neither told by the experimenter nor learned from feedback, so the model gives no value for where the rule comes from (proposed value of the rule rule_source: agreed_with_partner). The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.",
       "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed."
     },
     {
@@ -1997,6 +1999,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "No response is made to single images; the count is reported once at the end of each stream, and the model can only say this as a response on every trial, the nearest value (proposed value of the rule response_demand: report_at_end). The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).",
       "notes": "The Introduction calls this part passive viewing in a rapid stream, but the Methods describe a 1-back counting task; the Methods are followed here. Not stated: how the count was reported, whether there was feedback, and the accuracy of the counts."
     }
   ]

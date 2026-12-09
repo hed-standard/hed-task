@@ -578,6 +578,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken request, in short blocks of 20 s and 40 s, five times over; that is only in the procedure and the settings.",
       "notes": "The paper's Table 1 gives the aim as 'Measures endogenous brain activity during rest.' Not stated: whether gaze was required during eyes open beyond the instruction."
     },
     {
@@ -1071,6 +1072,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "The foreground contrasts in the paper (0, 30, 60, 100 %) and in the dataset sidecar (0, 1/3, 2/3, 1) differ slightly. The dataset sidecar distinguishes three stimulus conditions (parallel opposite-phase, parallel in-phase, orthogonal surround); the paper varies surround contrast and orientation, and gives opposite temporal phase for the upper versus lower disks as a fixed property of every trial ('we flickered the upper disks with opposite temporal phase relative to the lower disks in the foreground'), so the sidecar's in-phase condition is not in the paper."
     },
     {
@@ -1093,7 +1095,7 @@
             "quote": "Measures neurophysiological activity during higher-level audio-visual stimulation (movies)."
           }
         ],
-        "reasoning": ""
+        "reasoning": "The participant watches the video clips and nothing is asked about them, which is Experience passively."
       },
       "rules": {
         "instruction": {
@@ -1471,6 +1473,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "The clip sets differ: the paper lists 'How to Improve at Simple Arithmetic: Lessons in Math', 'Fun with Fractals', 'Diary of a Wimpy Kid Trailer' and 'Despicable Me'; the dataset has DespicableMe, DiaryOfAWimpyKid, FunwithFractals and ThePresent. The paper's clip lengths (1:40, 4:40, 2:00, 2:50) do not add to its stated total of 12:50, and its statement that 'Each clip was between 2 and 6 min in length' contradicts the 1:40 given for the arithmetic clip. The paper does not say whether the clip order was fixed. Parents could exclude clips beforehand; none did."
     },
     {
@@ -1488,7 +1491,7 @@
             "quote": "Fixate on the central dot. Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."
           }
         ],
-        "reasoning": ""
+        "reasoning": "Each change of contrast calls for the button on the side of the pattern that got stronger, under an instructed rule, and the answer depends only on what the display is doing now, which is Respond under a rule. That the display runs without a break is said by the rule stream."
       },
       "rules": {
         "competitor": {
@@ -2169,6 +2172,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger, in one response; the model can only say this as classify, the nearest value (proposed value of the rule rule_asks: detect_and_classify). After three misses in a row a voice gives a warning, which no feedback value names; the model gives only the smiley and sad faces after each change (proposed value of the facet feedback: streak_warning).",
       "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.'"
     },
     {
@@ -2191,7 +2195,7 @@
             "quote": "after viewing each presentation, the participant attempted to reproduce the sequence"
           }
         ],
-        "reasoning": ""
+        "reasoning": "A sequence of places is shown and then reproduced from memory, five times over, which is Study, then be tested."
       },
       "rules": {
         "cycles": {
@@ -2796,6 +2800,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "The dataset labels (seqLearning6target, seqLearning8target) count places on the ring (the sidecars define 6 or 8 dot positions), although their target_count description says 'The number of target circles in the sequence'; the paper's sequence lengths are 8 and 10. The sidecar note that 'correct sequence is the same for all blocks' agrees with the paper. Not stated in the paper: the delay between the end of the sequence and the response, and whether a response could be corrected."
     },
     {
@@ -2813,7 +2818,7 @@
             "quote": "The task is to figure out if either one of the two first symbols are presented again in the same line."
           }
         ],
-        "reasoning": ""
+        "reasoning": "For each row the participant says whether a target symbol is among the search symbols, under an instructed rule, and the answer depends only on the row in front of them, which is Respond under a rule."
       },
       "rules": {
         "competitor": {
@@ -3384,6 +3389,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "The processing-speed construct (Table 1) has no process id; the nearest are listed. The proportion of target-present rows was not stated; in the WISC-IV form about half are. The dataset sidecar defines a page as 15 items of 7 symbols each, which agrees with the paper."
     }
   ]

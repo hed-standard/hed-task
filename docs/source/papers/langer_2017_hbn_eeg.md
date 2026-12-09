@@ -125,6 +125,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (128-channel Geodesic Hydrocel, 500 Hz), Eye tracking (infrared video, 120 Hz; eye position and pupil size)
 
+### Game model limits
+
+The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken request, in short blocks of 20 s and 40 s, five times over; that is only in the procedure and the settings.
+
 ### Notes
 
 The paper's Table 1 gives the aim as 'Measures endogenous brain activity during rest.' Not stated: whether gaze was required during eyes open beyond the instruction.
@@ -236,7 +240,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | stated | Paradigm #3, Participant Instructions: "Now you can watch video clips. Enjoy!"<br>Table 1: "Measures neurophysiological activity during higher-level audio-visual stimulation (movies)." |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | stated | Paradigm #3, Participant Instructions: "Now you can watch video clips. Enjoy!"<br>Table 1: "Measures neurophysiological activity during higher-level audio-visual stimulation (movies)."<br>The participant watches the video clips and nothing is asked about them, which is Experience passively. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | stated | Paradigm #3, Participant Instructions: "Now you can watch video clips. Enjoy!" |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | No question or rating after the clips is described in Paradigm #3. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Methods, Data acquisition overview: "Participants were also offered snacks and juice during the breaks"<br>The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance. |
@@ -311,7 +315,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | stated | Paradigm #4, Participant Instructions: "Fixate on the central dot. Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger." |
+| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | stated | Paradigm #4, Participant Instructions: "Fixate on the central dot. Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."<br>Each change of contrast calls for the button on the side of the pattern that got stronger, under an instructed rule, and the answer depends only on what the display is doing now, which is Respond under a rule. That the display runs without a break is said by the rule stream. |
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | inferred | Paradigm #4, Stimuli &amp; Experimental Design: "one grating gradually increased to 100% and the other simultaneously decreased to 0%"<br>The other grating is overlaid and fades as the target grating strengthens. It does not call for the other response; nothing else competes. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | inferred | Paradigm #4, Stimuli &amp; Experimental Design: "an inter-target interval of 2.8, 4.4 or 6 s"<br>No cue before a contrast change is described, and the inter-target interval varies. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | inferred | The response depends on which grating is getting stronger now. |
@@ -393,6 +397,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | rule rule_asks | `detect_and_classify` | The player must notice when a change happens in a continuous display and say which of two changes it was, in one response; neither detect nor classify alone says both. | Paradigm #4, Participant Instructions: "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger." |
 | facet feedback | `streak_warning` | A message given only after a run of errors or misses (here three misses in a row), separate from feedback on each trial. | Paradigm #4, Stimuli &amp; Experimental Design: "If a subject missed three consecutive targets, a short voice recording was played" |
 
+### Game model limits
+
+The participant must notice a change in a display that is always on and say which of two gratings got stronger, in one response; the model can only say this as classify, the nearest value (proposed value of the rule rule_asks: detect_and_classify). After three misses in a row a voice gives a warning, which no feedback value names; the model gives only the smiley and sad faces after each change (proposed value of the facet feedback: streak_warning).
+
 ### Notes
 
 Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.'
@@ -418,7 +426,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | stated | Paradigm #5, Participant Instructions: "Fixate on the yellow dot. Try to remember the sequence of the flashing dots."<br>Paradigm #5, Stimuli &amp; Experimental Design: "after viewing each presentation, the participant attempted to reproduce the sequence" |
+| Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | stated | Paradigm #5, Participant Instructions: "Fixate on the yellow dot. Try to remember the sequence of the flashing dots."<br>Paradigm #5, Stimuli &amp; Experimental Design: "after viewing each presentation, the participant attempted to reproduce the sequence"<br>A sequence of places is shown and then reproduced from memory, five times over, which is Study, then be tested. |
 | Rule: *How many study-test rounds?* | **<a href="../tasks/vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>** | one (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "The same sequence was presented a total of 5 times"<br>Paradigm #5, Stimuli &amp; Experimental Design: "after viewing each presentation, the participant attempted to reproduce the sequence" |
 | Rule: *Is a judgment about one's own memory added?* | <a href="../tasks/vocabulary.html#rule-study-then-test-inserted-judgment-none">none</a> (default) | none | inferred | No judgment about memory is described. |
 | Rule: *What fills the interval?* | <a href="../tasks/vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a> (default) | nothing | assumed | The paper is silent on what comes between the end of the sequence and the response; nothing is described. |
@@ -512,7 +520,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | stated | Paradigm #6, Participant Instructions: "The task is to figure out if either one of the two first symbols are presented again in the same line." |
+| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | stated | Paradigm #6, Participant Instructions: "The task is to figure out if either one of the two first symbols are presented again in the same line."<br>For each row the participant says whether a target symbol is among the search symbols, under an instructed rule, and the answer depends only on the row in front of them, which is Respond under a rule. |
 | Rule: *What competes with the correct response?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default)** | neighbouring items (differs) | inferred | The search symbols resemble the targets but do not call for a different response; nothing else competes. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | The targets are in the same row; no cue precedes them. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | Table 1: "which involves multiple perceptual decisions, short-term memory and motor response"<br>Paradigm #6, Task Overview: "(b) hold this information in short-term and/or working memory;"<br>The two targets stay on the screen in the same row, so the reference is visible. The authors describe holding them in short-term memory while scanning. |

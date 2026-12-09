@@ -14,6 +14,7 @@ type by the answers that differ from it.
 
 from __future__ import annotations
 
+import html
 import sys
 from pathlib import Path
 
@@ -262,4 +263,6 @@ def _task_lines(entry: dict, earlier: dict | None, names: dict[str, dict]) -> li
     gaps = [f"`{row['proposed']}` ({row['part']})" for row in entry.get("not_in_vocabulary", []) if row.get("proposed")]
     if gaps:
         lines.append("- Not in the vocabulary (proposed): " + "; ".join(gaps))
+    if entry.get("game_model_limits"):
+        lines.append(f"- Game model limits: {html.escape(entry['game_model_limits'], quote=False)}")
     return lines + [""]

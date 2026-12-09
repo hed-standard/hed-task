@@ -99,6 +99,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Participants:** n = 31. Thirty-one right-handed college students, 18-33 years old (mean 20.68), 14 male, with normal or corrected-to-normal vision and no reported neurological or psychiatric history. Four were excluded from the authors' validation analyses (one for accuracy below 90% on the semantic tasks, two for 20 Hz EEG noise, one for too few clean epochs).
 
+### Game model limits
+
+The whole task is Report on yourself, which has no rule answers, so the model does not say that each food picture is rated three times on a five-point scale, for liking, healthiness and wanting; that is only in the procedure and the settings.
+
 ### Notes
 
 Not stated in the paper: whether EEG was recorded during the ratings (the behavioral files in the dataset are named only for the three choice tasks, and the authors analyze no rating EEG), the device used to rate, the pacing, whether the three aspects were rated in three passes or together for each picture, how long the ratings took, and when they were done relative to the resting state. The paper does not say how the ratings were used, for example to form the food pairs. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders.
@@ -181,6 +185,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 31. Thirty-one right-handed college students, 18-33 years old (mean 20.68), 14 male, with normal or corrected-to-normal vision and no reported neurological or psychiatric history. Four were excluded from the authors' validation analyses (one for accuracy below 90% on the semantic tasks, two for 20 Hz EEG noise, one for too few clean epochs).
 
 **Recorded:** EEG (128 channels, EGI, 1000 Hz), mouse tracking (cursor trajectory)
+
+### Game model limits
+
+The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure and the settings.
 
 ### Notes
 

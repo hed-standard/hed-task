@@ -195,7 +195,7 @@
             "quote": "Participants indicated the direction of the central arrowhead on each trial with a left or right-hand buttonpress."
           }
         ],
-        "reasoning": ""
+        "reasoning": "The participant presses for the direction of the central arrowhead under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule."
       },
       "rules": {
         "competitor": {
@@ -1032,6 +1032,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "",
       "notes": "The paper's main text leaves the details to the supplement, which gives the trial and block counts, the equal proportion of congruent trials, the instruction to respond as quickly and accurately as possible, the message after each block, and the gamepad. Neither the paper nor the supplement mentions practice trials. The dataset merged the labels task-ERN and task-LRP into task-flankers."
     },
     {
@@ -1054,7 +1055,7 @@
             "quote": "Participants pressed one button for targets and another button for non-targets."
           }
         ],
-        "reasoning": ""
+        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown, which is Respond under a rule."
       },
       "rules": {
         "competitor": {
@@ -1848,6 +1849,7 @@
         "EOG"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated in the paper or the supplement: how the target letter was announced, practice, and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible; the presentation time, interval and trial counts are in the supplement as well as the dataset sidecar. The README heads this section 'Active visual search', a slip for the active visual oddball. The paper did not attribute the P3 to a named process; the processes are the catalog's. `hed_attentional_capture` of the catalog task is left out because there are no novel stimuli."
     },
     {
@@ -1875,7 +1877,7 @@
             "quote": "Participants were instructed to ignore the tones and to keep their eyes focused on the silent movie during the task, which was presented in a single block of trials."
           }
         ],
-        "reasoning": ""
+        "reasoning": "The tones are to be ignored and nothing is asked about them; the EEG response to them is the measure. That is Experience passively. Watching the silent film is a second game, recorded under combined_with."
       },
       "rules": {
         "instruction": {
@@ -2480,6 +2482,7 @@
         "EOG"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent film is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
       "notes": "Not stated in the paper or the supplement: any check that the film was watched and any question afterwards. The supplement shows the film in the center of the video display (5 x 5 degrees) and puts the speakers 195 cm in front of the participant, 90 cm to either side of the midline. The catalog links `hed_pitch_perception`, left out here because the deviant differs in loudness, not pitch. The paper does not name the process the MMN reflects. The sketch's proposal of a new `instruction` value for 'ignore' is not needed: `none` is defined to cover it."
     },
     {
@@ -3245,6 +3248,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond under a rule. The catalog task it is a variant of treats the faces as passive viewing, so the game type differs from it; and the face against car contrast, the thing the study compares, is irrelevant to the judgment and is only in the stimulus settings.",
       "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible. The game type differs from the catalog task because the catalog's standard form is passive viewing; this is the honest coding of an overt judgment on every trial, not a claim that the catalog is wrong."
     },
     {
@@ -3267,7 +3271,7 @@
             "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
           }
         ],
-        "reasoning": ""
+        "reasoning": "The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule."
       },
       "rules": {
         "competitor": {
@@ -4158,6 +4162,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and always in the opposite half of the display, with its own top or bottom gap, so on half the trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
       "notes": "Not stated in the paper or the supplement: how the target color was announced, practice and feedback. With 320 trials in blocks of 40 and each color the target for half of the task, each color is the target for four blocks (computed). The supplement gives the gamepad, the index finger for a top gap and the middle finger for a bottom gap with the mapping the same for all participants, and the instruction to respond as quickly and accurately as possible. The paper does not name the process the N2pc reflects; the processes are the catalog's."
     },
     {
@@ -4180,7 +4185,7 @@
             "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
           }
         ],
-        "reasoning": ""
+        "reasoning": "The participant says with one of two buttons whether the green word is related to the red word that came just before it, under an instructed rule; nothing is studied for a later test, which is Respond under a rule."
       },
       "rules": {
         "competitor": {
@@ -5023,6 +5028,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "",
       "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, the instruction to respond as quickly and accurately as possible, and that each target word appeared once in each half of the experiment, as the README does. The dataset sidecar codes two word lists, which neither the paper nor the supplement mentions."
     }
   ]

@@ -681,6 +681,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "",
       "notes": "Not stated: how and when the count was reported, whether it was checked, whether there was practice, and the picture size. The paper says only that there was no response requirement; the dataset README calls the task a 2-stim visual oddball."
     },
     {
@@ -1309,6 +1310,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "Both doors draw their wins and losses from one random sequence, so nothing about them can be learned, although the participant is told to outsmart the computer. The model can only say that two doors have hidden outcomes (a proposed value, two_equivalent_options), and that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).",
       "notes": "Not stated: what the door and outcome screens look like beyond Fig. 2A, what happened when no door was chosen within 4000 ms, whether a running total of credits was shown, whether the credits had any real value, and whether there was practice. The participant was told to outsmart the computer, so may have believed the doors could be learned; the paper does not say whether participants were debriefed."
     },
     {
@@ -1969,6 +1971,7 @@
         "Game log in CSV at about 100 Hz"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers say that a character is steered among hazards and goals, but not which events the game holds: crashing into walls, being hit by three kinds of enemy ship, firing missiles, and picking up stars and ammunition. These events, which the study analyses and which arise from the participant's own play, are only in the procedure.",
       "notes": "Continuous play did not fit the vocabulary in three places when it was first coded. Two were the motivators, settled on 2026-12-07 by the incentive value outcome and by points as any tally the game keeps; the third, the facet stimulus_type, was settled the same day: the sprites are game_objects and the moving scene is said by virtual_world. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
     }
   ]

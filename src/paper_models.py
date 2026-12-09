@@ -176,6 +176,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         "participants": {"n": None, "description": ""},
         "recording": [],
         "not_in_vocabulary": [{"part": "", "proposed": "", "description": "", "evidence": [], "reasoning": ""}],
+        "game_model_limits": "",
         "notes": "",
     }
     return {
@@ -457,6 +458,14 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
     )
     if dataset_only:
         notes.append(f"{label}: {dataset_only} answers are `stated` only by a dataset file, not by the paper")
+
+    if entry["game_type"]["value"] and not entry["game_type"]["reasoning"].strip():
+        notes.append(f"{label}: game_type has no reasoning; say why this game type fits")
+    falls_short = any(a["fit"] in ("nearest", "none") for a in answers) or any(
+        g["proposed"] for g in entry["not_in_vocabulary"]
+    )
+    if falls_short and not entry.get("game_model_limits", "").strip():
+        notes.append(f"{label}: game_model_limits is empty although an answer does not fit or a value is proposed")
 
     match = entry["catalog_match"]
     if not match["relation"]:

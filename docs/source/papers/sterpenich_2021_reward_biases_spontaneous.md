@@ -149,6 +149,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min, EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI
 
+### Game model limits
+
+The game type Solve a problem has no rule answers here, so the model does not say that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the settings. The rigging is recorded only in the facet deception (result).
+
 ### Notes
 
 Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods.
@@ -242,6 +246,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 26. Twenty-six right-handed healthy participants (18 women, 8 men; mean age 22.0, SD 2.3 years), non-smokers, not regular video game players. Eight were excluded (4 technical problems, 2 won no game, 2 did not sleep), leaving 18 for the game session and classifier training (12 women, mean age 22.1); 13 who reached sustained N3 sleep were used for the sleep analysis (9 women, mean age 22.0).
 
 **Recorded:** fMRI (3 T Siemens Tim Trio, 12-channel head coil, gradient-echo EPI, TR 2100 ms), two runs of 20 min, EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI
+
+### Game model limits
+
+The game type Navigate has no rule answers, so the model does not say that every 60-s block starts at the same place with one more arrow pointing the way, or that the exit can be reached only from the seventh block and not at all if the face game was won first; that is only in the procedure and the settings. The rigging is recorded only in the facet deception (result).
 
 ### Notes
 
@@ -338,6 +346,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | rule study_job | `play_game` | The material is taken in while playing a game with its own goal (here searching the faces for a target), and the test is about features of the game that were never set as material to learn (here where each face was). | Methods, Face game: "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"<br>Methods, Delayed memory tests: "Memory for the face game was tested by asking participants to place each individual face at their original location on the screen." |
 
+### Game model limits
+
+What is studied is a game played two days earlier, in which the participant was looking for a target and not learning where the faces were, and the model can only say this as a judgment about each item, the nearest value (proposed value of the rule study_job: play_game). That the participant drags each face to its place on a grid, with credit for near places, is only in the procedure.
+
 ### Notes
 
 How the vocabulary handles the sleep: the sleep period can be modeled as what fills the retention interval of this waking memory test, with no separate task for the sleeper, but only with a new interval_filler value (proposed: sleep); the existing values nothing, distraction and interference_list do not cover it, and retention_interval hours_or_days gives only the length. The interval is not pure sleep: it also holds a break, a day awake and a second night. The recorded sleep session itself is a part of the visit-2 session with no task entry, because nothing is presented or asked; the paper's main measure (classifier output on the sleep fMRI) belongs to that part, so the vocabulary has no place to say that the face and maze games are replayed there except through these memory tests and the sessions list. Not stated: whether participants knew their memory would be tested, the device used to drag the faces, time limits, and how many participants were tested (the analyses use 13; the dataset participants.tsv has scores for 18). The dataset README says the memory test was performed the next day; the paper says two days after the scanning visit, after one recovery night. Supplementary Fig. 2 shows the test displays; the supplement was not read.
@@ -415,6 +427,10 @@ The source says who links the process to the task: the **authors** of the paper,
 ### Participants and recording
 
 **Participants:** n = 26. All participants came back for the memory tests; the correlations with reactivation use the 13 participants who reached N3 sleep. Twenty-six right-handed healthy participants were recruited (18 women, 8 men; mean age 22.0, SD 2.3 years); 18 were analysed. The dataset participants.tsv gives memory scores for all 18.
+
+### Game model limits
+
+The game type Navigate has no rule answers, so the model does not say that the participant is put at a new place and must go back to the starting point of the maze game, that the layout was learned two days earlier, or that only the distance left to the start after 30 s is measured; that is only in the procedure and the settings.
 
 ### Notes
 

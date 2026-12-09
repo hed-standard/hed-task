@@ -923,6 +923,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "Every 5 to 9 trials one of the three pictures is replaced by a never-seen one with a newly drawn reward probability, while each picture keeps its probability as long as it stays. The model says only that the probabilities are fixed, which is the nearest value (a proposed value, novel_option_insertion). The alcohol pictures are chosen as cues of the substance that the hazardous drinkers use, for their motivational significance; the model has no value for that (a proposed value of the facet emotional_aspect, substance_cues).",
       "notes": "Not stated: how long the choice display stays after the button press; whether the run was broken into blocks or had rest breaks; the response device (only 'buttons'); practice trials; whether the points were worth money or a bonus; whether the type of each novel picture (alcohol or not) was ordered at random; and whether the picture replaced was chosen at random among all three (the paper says 'randomly replaced one of the existing options'). The no-win feedback symbol is extracted from the PDF as '~' and may be a different glyph in the figure. The dataset README defers to the paper and to a BEH_EXPLAIN.m file in the dataset's code folder, which was not read; the events sidecar of the derivative dataset on005907 (task-ThreeArmedBandit_events.json) is empty. Participant demographics are in Supplemental Table 1, not read."
     },
     {
@@ -1305,6 +1306,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "",
       "notes": "Not stated: when in the session the task was given; whether EEG was recorded during it; how long each picture was shown; how the rating was entered; the order of the pictures; and the wording of the instruction. The paper says 'five categories' but lists six and 36 images (six per category), so six categories are coded. The procedure is said to follow Brown et al. (2022), which was not read."
     }
   ]

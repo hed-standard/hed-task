@@ -129,6 +129,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | rule payoff_structure | `zero_sum` | A rule question for interact_with_agent on how the players' payoffs are related. Here one player's win is the other's loss (a pure competition, with three moves in a cycle), as against the mixed motives of the Prisoner's Dilemma or the shared payoff of a cooperative game. The present rules (exit, move order, partner, players, repetition, transfer) cannot tell Rock-Paper-Scissors from an iterated simultaneous Prisoner's Dilemma. | Methods, Stimuli and experiment: "Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie. For each player, wins, losses, or draws therefore have equal probability." |
 
+### Game model limits
+
+The rule answers do not say that one player's win is the other's loss, with three moves in a cycle, so the model cannot tell this game from an iterated Prisoner's Dilemma with simultaneous moves (proposed value of the rule payoff_structure: zero_sum). The model also does not say that the participant first thinks about the move and only then presses the button, which is only in the procedure and the phases.
+
 ### Notes
 
 Not stated in the paper: the instructions beyond the rules display and the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read.

@@ -122,6 +122,10 @@ The source says who links the process to the task: the **authors** of the paper,
 |---|---|---|---|
 | facet population | `expert_practitioners` | A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups. | Materials and Methods, Participants: "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."<br>Table 1 |
 
+### Game model limits
+
+The model does not say that the participants are long-term practitioners of a named tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the switch after 10 minutes from the breath to the practice of the participant's own tradition is only in the procedure and the phases.
+
 ### Notes
 
 The paper does not give the exact instructions for the tradition-specific meditation, the age range, or what was said over the intercom beyond its content. Whether participants were told to keep still or to stay awake is not stated. The dataset README describes the session as four blocks with a breath counting meditation first, where the paper describes two 20-minute blocks with breath focus (noticing the breath, not counting) in the first 10 minutes; the paper is followed. The dataset lists 98 participants, including 4 in a group labeled tm that the paper does not mention; the paper analyzes 64.
@@ -202,6 +206,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | facet population | `expert_practitioners` | A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups. | Materials and Methods, Participants: "We collected data on 20 meditators from the Vipassana tradition, 27 meditators from Himalayan Yoga Tradition, 20 meditators from Isha Shoonya Yoga tradition and 32 controls."<br>Table 1 |
+
+### Game model limits
+
+The model does not say that the participants are long-term practitioners of a meditation tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the instruction to recall non-emotional events of one's own life for the whole block is only in the procedure.
 
 ### Notes
 

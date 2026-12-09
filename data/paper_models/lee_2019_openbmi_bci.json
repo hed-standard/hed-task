@@ -673,6 +673,7 @@
         "EMG (4 channels, both forearms)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent."
     },
     {
@@ -1560,6 +1561,7 @@
           "reasoning": "The flashes come every 215 ms at different groups of a 6 by 6 grid."
         }
       ],
+      "game_model_limits": "The participant makes no overt response on any flash: the target flashes are counted silently and the count is never reported, and the decision is read from the brain response. The model can only say this as withholding on some trials, the nearest value (proposed value of the rule response_demand: no_overt_response). The flashes come at changing groups of a fixed grid of symbols and not at one place, so the model's rapid stream is also only the nearest value (proposed value of the rule stream: rapid_flashes_in_array).",
       "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
     },
     {
@@ -2296,6 +2298,7 @@
         "EMG (4 channels, both forearms)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Whether all four patches flicker on every trial or only the highlighted one is not stated in the text; Fig. 2C, not available in the extracted text, may show it. The form, size, color and eccentricity of the patches are not given, nor how long the highlight precedes or overlaps the flicker. The paper says CCA needs no calibration, so how the online decoder was set up is not stated; the reported accuracies use all data. Gaze was not tracked. The paper mentions no payment. The SSVEP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
     }
   ]

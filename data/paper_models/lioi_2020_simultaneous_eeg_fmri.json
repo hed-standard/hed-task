@@ -618,6 +618,7 @@
         "structural MRI (T1 MPRAGE)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "The game type Make a movement has no rule answers, so the model does not say that the whole right hand is clenched once a second in 20-s blocks that alternate with rest, or that the cue is a sentence on the screen; that is only in the procedure and the settings. The movement itself is not recorded, only watched on a camera.",
       "notes": "Not stated: whether anything paced the clenching (no metronome is mentioned), the exact cue text of this run (inferred from the cue sentence for XP1), and practice. The paper gives no measure of the movement; it was only watched by camera. The dataset README of XP1 agrees with the paper on this run (8 blocks of 20 s rest and 20 s task)."
     },
     {
@@ -1286,6 +1287,7 @@
           "reasoning": ""
         }
       ],
+      "game_model_limits": "The run before the feedback runs is a baseline for the run after them, and the model has no phase value for a baseline before training (proposed value of phases: pre_test). One entry covers five kinds of run: without a ball, and with a ball driven by the EEG (up and down), by the fMRI (left and right) or by both, so the model does not say which run has which feedback.",
       "notes": "Not stated: the wording of the instructions beyond what is quoted, any practice, any payment, and what the participant saw during MIpre and MIpost task blocks beyond the cue (the dataset lists an instruction image). The cue imagine right is in a sentence that names the XP1 cues together. The abstract's 'five training sessions' does not match the protocol (one session of six runs in XP1); it is read as runs. The detailed methods are referred to an earlier paper (Perronnet et al. 2017), which was not read. The dataset README of XP1 agrees with the paper on the runs, the blocks and the random order of the feedback runs. One sentence of the XP1 real-time methods says the fMRI laterality index was translated in the ordinate of the ball, which conflicts with two statements that fMRI drives the horizontal axis (the ball abscissa); it is read as a slip."
     },
     {
@@ -1927,6 +1929,7 @@
         "structural MRI (T1 MPRAGE)"
       ],
       "not_in_vocabulary": [],
+      "game_model_limits": "One entry covers two groups of participants and four kinds of run: a ball on a vertical gauge that mixes the EEG and fMRI activity (with a target at the top), a ball in a plane with the EEG on one axis and the fMRI on the other (no target named), and the runs before and after without a ball. The model does not say which group sees which display.",
       "notes": "Not stated in the paper for XP2: the rest and task block lengths (from the dataset README), the cue text, the length of MIpost, practice and payment. The paper says participants in the 1d group imagined moving their left hand, but the target is the left motor cortex (C3), the XP1 instruction is the right hand, and the dataset README says right-hand imagery; the left hand is probably a slip. How the 1d gauge combines EEG and fMRI is not said in the paper; the dataset README says it shows the mean of the two scores. Group assignment is called random only in the README. Detailed methods are referred to Perronnet et al. (preprint, ref. 16), not read. Dataset differences: the README of XP2 says 16 subjects (line 15) where the paper says 20 volunteers and 17 public; participants.tsv lists 23; the NF events files end with a ninth rest block (onset 322 s), so the run is 340 s from the first onset against 5 min 20 s in the paper; the README gives an 8-mm smoothing kernel and background slice 3 of 16 for the offline fMRI scores where the paper says 6 mm and slice 6. participants.tsv and the NF events files of on002338 were read but are not cited."
     }
   ]

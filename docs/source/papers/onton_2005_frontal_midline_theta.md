@@ -49,7 +49,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | inferred | Methods, Subjects and task: "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial." |
+| Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | inferred | Methods, Subjects and task: "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."<br>Letters are shown to be held in mind and, after a few seconds, a probe letter is judged as one of them or not, which is Study, then be tested. |
 | Rule: *How many study-test rounds?* | <a href="../tasks/vocabulary.html#rule-study-then-test-cycles-one">one</a> (default) | one | inferred | Each trial has one letter series and one probe. |
 | Rule: *Is a judgment about one's own memory added?* | <a href="../tasks/vocabulary.html#rule-study-then-test-inserted-judgment-none">none</a> (default) | none | inferred | No judgment about memory is described. |
 | Rule: *What fills the interval?* | <a href="../tasks/vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a> (default) | nothing | stated | Methods, Subjects and task: "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters." |
@@ -131,6 +131,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule study_instruction | `remember_cued_subset` | A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored: here the color of each letter says, as it appears, whether it is to be memorized or ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item (directed forgetting). The Vogel and Machizawa (2004) paper model proposes the same value for a side cued by an arrow. | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
+
+### Game model limits
+
+The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).
 
 ### Notes
 

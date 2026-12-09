@@ -168,6 +168,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** Behavior: responses, response times and test choices, UPDRS motor examination, videotaped in each patient visit, EEG and a hand accelerometer, according to the dataset README (not reported in this paper)
 
+### Game model limits
+
+The rule answers describe only the press for the color of the shape. They do not say that each shape is rewarded on its own schedule, and for two shapes only when its side does or does not match the button, so that reward is tied to conflict; that is only in the manipulations. The choices between shapes after each block are a second, inserted game, and that they test what was learned during the first is only in its note.
+
 ### Notes
 
 Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made faster and easier for the patients (more discriminating probabilities, fewer blocks). Dataset on003509 holds this task (its README: Simon conflict task with cost of conflict reinforcement manipulation). Not stated in the paper: whether the test phase gave feedback (Fig. 1c and the methods do not mention any; assumed none); the stimulus duration and screen positions; how the four stimuli and congruency were ordered within a block; what the practice consisted of; the order of the two tasks within a visit. The test has 48 trials with each pair 4 times; four stimuli make 6 unordered pairs (24 trials), so the 48 presumably counts each pair in both left-right orders (12 ordered pairs); the paper does not say. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files give 28 patients and 28 controls, 17 men and 11 women in each group, mean ages 69.75 and 69.21, and 14 patients ON first and 14 OFF first, all matching the paper. The READMEs add EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read.
@@ -277,6 +281,10 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 56. 28 Parkinson's patients (17 M, 11 F, mean age 69.75), each tested ON and OFF dopaminergic medication, and 28 age- and sex-matched controls (mean age 69.21), all with MMSE above 26.
 
 **Recorded:** Behavior: choices and response times, UPDRS motor examination, videotaped in each patient visit, EEG and a hand accelerometer, according to the dataset README (not reported in this paper)
+
+### Game model limits
+
+On half of the trials the participant does not choose: a box marks the shape to select, and what it pays is copied from a free choice. The rules of a choice game cannot say that some choices are instructed and their outcomes tied to the free ones, so these trials are given as a second, interleaved game and the link between the two is only in its note.
 
 ### Notes
 

@@ -139,6 +139,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | rule rule_asks | `question_per_target_kind` | One trial holds two or more kinds of target, each with its own fixed question, and the kind of item says which question applies: here the digit string is classified (odd or even) and the red word is compared with the context word (related or unrelated), both answered at the end of the stream. rule_asks takes one value, so one of the questions is lost. The class: tasks where several targets in one trial or stream are each judged by a different rule that does not change during play. Another task in it: the catalog's RSVP with Task Switch variant (name the first target, say whether the second was present), which the catalog codes with rule_stability switches_on_cue. No candidate in data/vocabulary_candidates.json is the same idea. | Main text, design paragraph (Fig. 1): "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial." |
 | setting serial_position | `serial_position` | The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea. | Main text, design paragraph (Fig. 1): "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)." |
 
+### Game model limits
+
+Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind). The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
+
 ### Notes
 
 The paper is a short letter; its Methods give only stimulus size, block structure and participants. Not stated: the instructions' wording, practice, the response device, whether responses were timed, the intertrial interval, how word pairs were chosen and how many there were, whether each word appeared once, the display and its refresh rate, payment, and any exclusion of participants or trials. The durations of the context word, blanks and response cue are read from the Fig. 1 timeline, whose numbers are only partly readable in the extracted text. The issue number 6601 of the citation is not in the extracted text; volume, pages, journal and date are.
@@ -248,6 +252,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | setting serial_position | `serial_position` | The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea. | Main text, design paragraph (Fig. 1): "Either the seventh or the tenth string served as the first target on a given trial, and this string consisted of a randomly selected digit, repeated seven times (to create a sevencharacter string)." |
+
+### Game model limits
+
+The model's rule answers say only that the red word is compared with the first word. They do not say that the digit string is shown but not to be answered, which is what separates this entry from the one in which both targets are reported. The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
 
 ### Notes
 

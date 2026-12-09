@@ -71,6 +71,20 @@ class EegManyLabsPageTestCase(unittest.TestCase):
     def test_a_later_task_of_the_same_game_type_is_shown_as_differences(self):
         self.assertIn("- Differs from *Cued Go/Nogo letter task, experiment I* in:", self.page)
 
+    def test_game_model_limits_are_shown_under_the_task(self):
+        stem = next(iter(self.data["papers"]))
+        model = next(m for m in self.models if m["stem"] == stem)
+        entry = model["model"]["tasks"][0]
+        before = entry.get("game_model_limits", "")
+        entry["game_model_limits"] = "A limit written by this test."
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                eeg_many_labs_page.generate(Path(tmp), DATA_DIR, self.models)
+                page = (Path(tmp) / "papers" / eeg_many_labs_page.PAGE).read_text(encoding="utf-8")
+        finally:
+            entry["game_model_limits"] = before
+        self.assertIn("- Game model limits: A limit written by this test.", page)
+
     def test_a_paper_not_on_the_project_list_says_so(self):
         section = self.page.split("### Donkers and van Boxtel (2004)")[1].split("### ")[0]
         self.assertIn("not on the project's list of replications", section)

@@ -120,6 +120,27 @@ class TestChecker(PaperModelTestCase):
         self.assertEqual(problems, [])
         self.assertTrue(any("1 answers use the nearest value" in n for n in notes))
 
+    def test_game_type_without_reasoning_is_noted(self):
+        self.entry["game_type"]["reasoning"] = ""
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("game_type has no reasoning" in n for n in notes))
+        self.entry["game_type"]["reasoning"] = "The answer depends only on the stimulus just shown."
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_type has no reasoning" in n for n in notes))
+
+    def test_empty_game_model_limits_is_noted_when_an_answer_does_not_fit(self):
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_model_limits" in n for n in notes))
+        self.entry["rules"][self.rule]["fit"] = "nearest"
+        self.entry["not_in_vocabulary"] = [
+            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+        ]
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("game_model_limits is empty" in n for n in notes))
+        self.entry["game_model_limits"] = "The rule has no value for what this task asks."
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("game_model_limits" in n for n in notes))
+
     def test_empty_rule_is_a_problem_unless_its_fit_is_none(self):
         self.entry["rules"][self.rule]["value"] = ""
         problems, _notes = self.check(self.model)

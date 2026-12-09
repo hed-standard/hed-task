@@ -112,6 +112,10 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)
 
+### Game model limits
+
+The game type Solve a problem has no rule answers here, so the model does not say that a 4-digit number and a 2-digit number are told once, that the second is subtracted from the running result for 4 minutes at the participant's own pace, or that only the final result is reported; that is only in the procedure and the settings.
+
 ### Notes
 
 Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task.

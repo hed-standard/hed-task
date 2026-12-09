@@ -50,7 +50,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | stated | Introduction: "asking participants to simply listen passively to a 12 minute audiobook story"<br>Abstract: "recorded from human participants who listen passively to an audiobook story" |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | stated | Introduction: "asking participants to simply listen passively to a 12 minute audiobook story"<br>Abstract: "recorded from human participants who listen passively to an audiobook story"<br>The participant listens to the story with nothing else to do; no judgment is made and nothing is chosen while it plays, and the EEG response to the words is the measure. That is Experience passively. The questions come only after the story and are recorded under the rule report_after. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | stated | Introduction: "asking participants to simply listen passively to a 12 minute audiobook story"<br>The rule note puts 'listen' under attend. The paper does not give the wording of the instruction given to participants. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-comprehension-question">comprehension question</a> (nearest value) | stated | Methods, Procedure: "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire"<br>Methods, Procedure: "asking about events in the story."<br>comprehension_question is the nearest value; it does not say that the questions only screen participants. See not_in_vocabulary. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | Methods, Participants: "$15/h for their participation"<br>Nothing is won or lost for listening or for the answers. The payment is for taking part, which is not a motivator. |
@@ -117,6 +117,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule report_after | `comprehension_check` | The vocabulary says that a report follows, not what it is for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG. | Methods, Procedure: "Under the binomial distribution, correctly answering at least 5 questions is required to exceed chance at"<br>Methods, Participants: "ten participants did not meet behavioral criteria"<br>The paper uses the score only to exclude participants, not as a measure analysed with the EEG. |
+
+### Game model limits
+
+The eight questions after the story are only a check, and a participant who gets fewer than 5 right is excluded; the questions are not a measure that is analysed. The model can say only that a comprehension question follows, which is the nearest value (a proposed value, comprehension_check). The study itself is about how well each word of a continuous natural story can be predicted, and that is in the analysis, not in the game model.
 
 ### Notes
 
