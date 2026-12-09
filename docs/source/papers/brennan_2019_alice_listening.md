@@ -10,7 +10,7 @@ Brennan, J. R., &amp; Hale, J. T. (2019). Hierarchical structure guides rapid li
 
 **Datasets:** NEMAR [nm000180](https://nemar.org/dataexplorer/detail?dataset_id=nm000180)
 
-**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.5)
+**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Brennan, J. R., &amp; Hale, J. T. (2019). Hierarchical structure guides rapid li
 The participant sits in a booth and listens through earphones to a recording of the first chapter of Alice's Adventures in Wonderland, slowed down a little, for about 12 minutes, with nothing else to do. Afterwards they answer eight multiple-choice questions about what happened in the story.
 
 **In the study:** The only task of the study.
+
+**In the dataset:** [nm000180](https://nemar.org/dataexplorer/detail?dataset_id=nm000180) `alicelistening`
 
 ### Relation to the catalog
 

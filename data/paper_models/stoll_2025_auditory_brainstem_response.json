@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C., & Maddox, R. K. (2025). The auditory brainstem response to natural speech is not affected by selective attention. PLoS Biology, 23(10), e3003407.",
     "doi": "10.1371/journal.pbio.3003407",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on006434",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006434"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006434",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds006434",
-        "url": "https://openneuro.org/datasets/ds006434"
+        "url": "https://openneuro.org/datasets/ds006434",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -146,7 +148,7 @@
     {
       "label": "Experiment 3 session",
       "description": "One EEG session, Rochester: 32 trials of passive listening while the participant watches videos or reads. Whether the subjects overlap with Experiment 1 is not stated.",
-      "order": "randomized",
+      "order": "fixed",
       "evidence": [
         {
           "source": "paper",
@@ -164,7 +166,7 @@
           "quote": "All subjects met the criteria described under the diotic experiment and were compensated in the same way."
         }
       ],
-      "reasoning": "The order of the story segments was randomized; the screening of Experiment 1 applied.",
+      "reasoning": "The session has one part, so the order of its parts is fixed; the randomized order is that of the story segments within the task, kept in the part's note. The screening of Experiment 1 applied.",
       "parts": [
         {
           "what": "passive listening to the stories of Forte and colleagues",
@@ -179,6 +181,18 @@
     {
       "task_label": "Experiment 1: attend one of two audiobooks mixed in both ears (diotic)",
       "experiment": "Experiment 1 (diotic stimuli), 28 subjects at the University of Rochester; dataset task exp1Diotic.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp1DioticCortex",
+          "note": ""
+        },
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp1DioticSubcortex",
+          "note": ""
+        }
+      ],
       "summary": "Two audiobooks, one read by a man and one by a woman, play at once, mixed into both ears. Before each 64-s trial the participant is told which narrator to follow, and a blue or magenta fixation dot keeps reminding them; after the trial they answer two multiple-choice questions about the story and are told whether they were right.",
       "game_type": {
         "value": "experience_passively",
@@ -397,7 +411,7 @@
               "quote": "The stories were ordered such that subjects could follow along, with each stimulus played twice (once attended, once ignored), so they would not miss sections of the story (see Table 1)."
             }
           ],
-          "reasoning": "The participant starts each trial with a key press. Which narrator is attended changes from trial to trial within the run (two trials in a row per narrator, Table 1), so the two conditions are interleaved rather than blocked. Within a trial the speech is continuous."
+          "reasoning": "The participant starts each trial with a key press. Which narrator is attended changes from trial to trial within the run (the cued narrator changes every four trials, with runs of two at the first and last trials, Table 1), so the two conditions are interleaved rather than blocked. Within a trial the speech is continuous."
         },
         "feedback": {
           "value": [
@@ -662,9 +676,14 @@
       ],
       "manipulations": [
         {
-          "text": "Attended narrator: male, female (cued on each trial; two trials in a row per narrator)",
+          "text": "Attended narrator: male, female (cued on each trial; the cued narrator changes every four trials, with runs of two at the first and last trials, Table 1)",
           "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Table 1. Stimulus presentation structure."
+            },
             {
               "source": "paper",
               "where": "Methods, Experiment 1, Experimental design",
@@ -829,6 +848,18 @@
     {
       "task_label": "Experiment 2: attend one of two audiobooks, one in each ear (dichotic)",
       "experiment": "Experiment 2 (dichotic stimuli), 24 subjects at the University of Washington; dataset task exp2Dichotic.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp2DichoticCortex",
+          "note": ""
+        },
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp2DichoticSubcortex",
+          "note": ""
+        }
+      ],
       "summary": "The same two audiobooks play at once, now one in each ear. Before each 64-s trial the participant is told which story to follow by the story name, the narrator's sex and the side; after the trial they answer three questions about it.",
       "game_type": {
         "value": "experience_passively",
@@ -1162,6 +1193,44 @@
             }
           ],
           "reasoning": "The paper gives no level for this experiment; the value is from the dataset README, which in the same sentence calls the presentation diotic."
+        },
+        {
+          "setting": "block_duration",
+          "value": "12",
+          "unit": "trials between longer breaks",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": "Carried over from Experiment 1, whose design this experiment is said to share."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2 (each story segment once attended, once ignored)",
+          "unit": "presentations",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Subcortical selective attention effects are still absent when stimuli are presented to separate ears",
+              "quote": "The same trial order was used so that subjects could follow the stories."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            }
+          ],
+          "reasoning": "The trial order of Experiment 1 (Table 1) plays every segment twice, once attended and once ignored; the same order was used here."
         }
       ],
       "material": "The same two audiobooks as Experiment 1, unprocessed (the female voice at its natural pitch), high-pass filtered gently at 1 kHz, cut into 64-s segments, one story to each ear.",
@@ -1231,6 +1300,40 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "text": "After the questions the participant is told whether the answers were right.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1, which gave right-or-wrong feedback after the questions."
+        },
+        {
+          "text": "Every 12 trials the participant sees their progress and score and takes a longer break.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+            }
+          ],
+          "reasoning": "The design is said to be the same as Experiment 1, which gave a progress update and a longer break every 12 trials."
         }
       ],
       "manipulations": [
@@ -1357,11 +1460,18 @@
         }
       ],
       "game_model_limits": "The rule answers say that the player follows one of two stories heard at once, but not that the two are separated by ear. The game type has no rule for the cue on each trial that names the story, the talker and the side; it is said only in the procedure.",
-      "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, whether the 60 trials repeat each segment once attended and once ignored as in Experiment 1, what the questions were about, and the form of the cue on the screen. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist)."
+      "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, what the questions were about, and the form of the cue on the screen. That each segment is played twice, once attended and once ignored, is not said directly but is implied by \"The same trial order was used\" (the Table 1 order of Experiment 1 plays every segment twice). The feedback and the break every 12 trials are carried over from Experiment 1 by the statement that the design was the same. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist)."
     },
     {
       "task_label": "Experiment 3: passive listening to the stimuli of Forte and colleagues",
       "experiment": "Experiment 3 (passive listening), 14 subjects at the University of Rochester; dataset task exp3Passive.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006434",
+          "task_label": "exp3Passive",
+          "note": ""
+        }
+      ],
       "summary": "Two audiobooks, one by a man and one by a woman, play at once while the participant ignores them and watches silent captioned videos of their own choice or reads a book they brought. Nothing is asked about the stories.",
       "game_type": {
         "value": "experience_passively",
@@ -1540,7 +1650,7 @@
               "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
             }
           ],
-          "reasoning": "The stimuli were padded to equal trial length and the participant does nothing to move the run on, so the program sets the pace."
+          "reasoning": "Trials were padded to equal length, so each runs for a set time; how a trial started is not stated."
         },
         "feedback": {
           "value": [],
@@ -1581,6 +1691,25 @@
         }
       },
       "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "about 170 (90 min over 32 equal trials; 10-130 s analysed)",
+          "unit": "s per trial",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "data from the first 10 s and after 130 s were discarded, leaving 64 min of data for analysis."
+            }
+          ],
+          "reasoning": "Just over 90 min spread over 32 trials of equal length is about 170 s per trial; the analysis window shows every trial lasts at least 130 s. The dataset README gives about 117 s (see notes)."
+        },
         {
           "setting": "number_of_trials",
           "value": "32",
@@ -1798,7 +1927,7 @@
         }
       ],
       "game_model_limits": "The videos or book the participant chooses to keep from listening are not coded as a second game, as in the catalog's Mismatch Negativity Task; they are said only in the procedure. The contrast the study measures, the 'target' against the 'distractor' stories of an earlier study, is a property of the material that no rule of the game type records.",
-      "notes": "Not stated in the paper: the length of each trial, whether trials were self-started, the earphone model, and the EEG recording (no section for this experiment; the README describes a passive FCz-to-earlobe channel). The paper does not say whether any subjects also took part in Experiment 1. Dataset differences: README.md:57-58 gives 32 trials of about 117 s, about 62 min in all, where the paper says just over 90 min of audio over 32 trials and analyses the EEG from 10 s to 130 s of each trial (64 min). participants.tsv (lines 54-67) agrees with the paper: 14 subjects, 3 male, 10 female, 1 U, ages 18-39."
+      "notes": "Not stated in the paper directly: the length of each trial (about 170 s can be computed from just over 90 min over 32 equal trials, and the analysis keeps 10-130 s of each), whether trials were self-started, the earphone model, whether the two stories were presented to both ears (the material says so from README.md:64-65, \"summed together to be presented diotically\"; the paper gives only the combined level), and the EEG recording (no section for this experiment; the README describes a passive FCz-to-earlobe channel). The paper does not say whether any subjects also took part in Experiment 1. Dataset differences: README.md:57-58 gives 32 trials of about 117 s, about 62 min in all, where the paper says just over 90 min of audio over 32 trials and analyses the EEG from 10 s to 130 s of each trial (64 min). participants.tsv (lines 54-67) agrees with the paper: 14 subjects, 3 male, 10 female, 1 U, ages 18-39."
     }
   ]
 }

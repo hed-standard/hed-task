@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Kaifosh, P., Reardon, T. R., & CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645, 702-711.",
     "doi": "10.1038/s41586-025-09255-w",
@@ -9,17 +9,20 @@
       {
         "repository": "NEMAR",
         "id": "nm000105",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000105"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000105",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "nm000106",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000106"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000106",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "nm000107",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000107"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000107",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -173,6 +176,13 @@
     {
       "task_label": "Discrete-gesture data collection (dataset label discretegestures)",
       "experiment": "Training-data collection for the discrete-gesture decoder (corpus of 4,900 participants; 100 released as nm000105). The closed-loop grid navigation task used to evaluate the decoder was run on 24 other, naive participants and is not in the dataset; it is not modeled here.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000105",
+          "task_label": "discretegestures",
+          "note": ""
+        }
+      ],
       "summary": "The participant wears an sEMG band on the dominant wrist and watches gesture prompts scroll from right to left across a laptop screen. When a prompt reaches a line, the participant makes that gesture: an index or middle finger pinch (held until the bar ends), a thumb tap, or a thumb swipe left, right, up or down, in different arm and hand postures.",
       "game_type": {
         "value": "produce_movement",
@@ -201,11 +211,22 @@
           "reasoning": "Each movement is one of a set of gestures defined by their form: a pinch, a thumb tap, a thumb swipe; the pinches are held."
         },
         "pacing": {
-          "value": "cued_start",
-          "basis": "inferred",
+          "value": "externally_paced",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Each gesture is made when its prompt reaches a line on the screen; the gaps between prompts vary, so no steady rate is set."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Extended Data Fig. 4 caption, d",
+              "quote": "Prompts scroll from the right of the screen to the left. Participants were instructed to perform each gesture when the corresponding prompt reached the indicator line (highlighted with an arrow)"
+            },
+            {
+              "source": "paper",
+              "where": "Extended Data Fig. 4 caption, d",
+              "quote": "Participants were instructed to release held gestures when the indicator line reached the end of the rectangle."
+            }
+          ],
+          "reasoning": "The scrolling prompter is a running prompt: it sets when each gesture is made and, for a hold, when it is released, so the participant does not move at their own speed. The rate need not be steady for the value to apply. In about one stage in ten the participant made short sequences at their own pace, which would be self_paced; the rule takes one value, and the prompted stages are the bulk."
         },
         "selection": {
           "value": "cued",
@@ -289,7 +310,7 @@
             "symbols",
             "words"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -308,7 +329,7 @@
               "quote": "with prompt timings above (for example, ‘middle’ indicates middle pinch, and the green left arrow indicates a leftward thumb swipe)"
             }
           ],
-          "reasoning": "The prompts are coloured lines and bars (shapes) with labels: a word such as middle for a pinch and an arrow (a symbol) for a swipe."
+          "reasoning": "The prompts are coloured lines and bars (shapes), which the caption of Extended Data Fig. 4 states, with labels whose form it does not give. That the labels are words such as middle for a pinch and arrows (symbols) for a swipe is inferred from the annotation above the EMG traces in Fig. 1d, which probably mirrors the prompter but is not the prompter screen."
         },
         "emotional_aspect": {
           "value": [],
@@ -352,7 +373,7 @@
             "self_paced_trials",
             "blocked_trials"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -371,7 +392,7 @@
               "quote": "Gestures were separated by blank intervals in which no gesture was to be performed."
             }
           ],
-          "reasoning": "In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials). Gesture subsets and postures are held for a stage (blocked_trials)."
+          "reasoning": "In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
         },
         "feedback": {
           "value": [],
@@ -523,7 +544,7 @@
           "reasoning": ""
         },
         {
-          "text": "Seated at a laptop, the participant holds the hand and arm in the posture set for the stage (hand in front, palm in, out or up, hand in lap, arm hanging, forearm turned inward), or moves the arm while gesturing.",
+          "text": "In front of a laptop, the participant holds the hand and arm in the posture set for the stage (hand in front, palm in, out or up, hand in lap, arm hanging, forearm turned inward), or moves the arm while gesturing.",
           "basis": "stated",
           "evidence": [
             {
@@ -719,12 +740,19 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers say that a cued gesture is made on a signal. They do not say that some gestures are held for the length of a bar while others are brief. The varied arm and hand postures, which are the main design factor for the decoder, appear only as a manipulation.",
+      "game_model_limits": "The rule answers say that a cued gesture is made when a running prompt calls for it, and do not show the self-paced sequences of about one stage in ten. They do not say that some gestures are held for the length of a bar while others are brief. The varied arm and hand postures, which are the main design factor for the decoder, appear only as a manipulation.",
       "notes": "The paper does not give the intergesture intervals, the scrolling speed, the number of stages or gestures per session, the order of the stages, or the length of the holds; the dataset README gives 16 stage boundaries per session. Ages are only in a histogram (Extended Data Fig. 3) and are not readable in the text. The closed-loop grid navigation task (24 naive participants, a cartoon character moved by thumb swipes, activation gestures prompted by coloured shapes) is reported in the paper but is not in nm000105 and is not modeled. Where the dataset files differ from the paper: README.md line 44-59 lists the nine gestures as four thumb swipes, four pinches (index, middle, ring and pinky to thumb) and a thumb tap, while the paper lists index and middle presses and releases, a thumb tap and four thumb swipes (the events sidecar, task-discretegestures_events.json line 17-25, agrees with the paper); README.md line 64 says the cue scrolls left to right, while the paper says the prompts scroll from right to left; README.md line 207 says age, sex and handedness were not collected, while the paper reports self-reported age, handedness and gender for all participants (Extended Data Fig. 3) - participants.tsv has n/a in every column, so they were collected but not released."
     },
     {
       "task_label": "Handwriting data collection (dataset label handwriting)",
       "experiment": "Training-data collection for the handwriting decoder (corpus of 6,627 participants; 100 released as nm000106). The closed-loop text-entry task used to evaluate the decoder was run on 20 other, naive participants and is not in the dataset; it is not modeled here.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000106",
+          "task_label": "handwriting",
+          "note": ""
+        }
+      ],
       "summary": "The participant wears an sEMG band on the dominant wrist, holds the fingers together as if holding a pen, and writes the letters, numbers, words, strings or phrases shown on a laptop screen, without a pen, on a table or on their leg, seated or standing.",
       "game_type": {
         "value": "produce_movement",
@@ -984,7 +1012,21 @@
         },
         {
           "setting": "block_duration",
-          "value": "about 11 min per session (dataset); about 1 h 15 min of data per participant in all (paper)",
+          "value": "short; length not given",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Handwriting corpus",
+              "quote": "The data were collected in short blocks"
+            }
+          ],
+          "reasoning": "The paper says only that the blocks were short."
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 11 min of recording per session (dataset README); about 1 h 15 min of data per participant over several sessions (paper); visits of 2-3 h including rests and briefing (paper)",
           "unit": "",
           "basis": "stated",
           "evidence": [
@@ -997,23 +1039,14 @@
               "source": "paper",
               "where": "Methods, Handwriting corpus",
               "quote": "Each participant contributed varying amounts of data, but approximately 1 h and 15 min each on average."
-            }
-          ],
-          "reasoning": "The paper says only that the blocks were short."
-        },
-        {
-          "setting": "session_duration",
-          "value": "2-3",
-          "unit": "h, including rests and briefing",
-          "basis": "stated",
-          "evidence": [
+            },
             {
               "source": "paper",
               "where": "Methods, Collection at scale",
               "quote": "Study sessions lasted around 2–3 h (including rests and briefing)."
             }
           ],
-          "reasoning": "Said of all studies, not of this task alone."
+          "reasoning": "The 11 min per session is from the dataset README only. The 2-3 h visit length is said of all studies, not of this task alone."
         }
       ],
       "material": "Prompts on a laptop screen, from single characters to full sentences: letters, numbers, punctuation, words, random alphanumeric strings and phrases from Simple English Wikipedia, a dialogue dataset and Reddit, sometimes with a dash after each word that calls for an index-finger swipe in place of a space.",
@@ -1217,6 +1250,13 @@
     {
       "task_label": "Wrist cursor control (dataset label wrist)",
       "experiment": "Training-data collection for the wrist-angle decoder (corpus of 162 participants, 96 with two sessions; 100 released as nm000107). The cursor is driven by the wrist angles from motion capture, not by a decoder. The closed-loop horizontal cursor task driven by the sEMG decoder was run on 17 other, naive participants and is not in the dataset; it is not modeled here.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000107",
+          "task_label": "wrist",
+          "note": ""
+        }
+      ],
       "summary": "Holding the hand in a loose fist like a laser pointer, the participant moves the wrist to steer a cursor whose position follows the wrist angles measured by motion capture. In the main part, one target at a time in a row, a column or a 5 x 5 grid lights up, and the participant brings the cursor to it and keeps it there for half a second; at the end, the participant follows a smoothly moving target for a minute at a time.",
       "game_type": {
         "value": "keep_control",

@@ -10,6 +10,7 @@ fits it, and the passage it rests on, so that it can be checked against the pape
 What the models could not say with the present vocabulary is collected under
 [Vocabulary gaps](vocabulary_gaps.md). The papers chosen for replication by the #EEGManyLabs
 project are taken together under [The #EEGManyLabs origin papers](eeg_many_labs.md).
+[NEMAR datasets](nemar_datasets.md) lists the modeled datasets by their NEMAR number.
 
 :::{warning}
 Models marked **draft** have not been reviewed against their papers.
@@ -120,7 +121,7 @@ Models marked **draft** have not been reviewed against their papers.
 | [Isbell et al. (2025)](isbell_2025_cognitive_electrophysiology_socioeconomic.md) | Simple visual search | [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018), [ds006018](https://openneuro.org/datasets/ds006018) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md) | 5 | 1 of 17 | 1 | 1 | draft |
 | [Isbell et al. (2025)](isbell_2025_cognitive_electrophysiology_socioeconomic.md) | Flanker | [on006018](https://nemar.org/dataexplorer/detail?dataset_id=on006018), [ds006018](https://openneuro.org/datasets/ds006018) | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Standard form of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | 3 | 1 of 18 | 0 | 0 | draft |
 | [Jacobsen and Ferris (2023)](jacobsen_2023_electrocortical_activity_correlated.md) | Split-belt treadmill walking | [on004475](https://nemar.org/dataset/on004475), [ds004475](https://doi.org/10.18112/openneuro.ds004475.v1.0.0) | <a href="../tasks/vocabulary.html#game-keep-control">Keep control</a> | New task | - | 0 of 13 | 1 | 1 | draft |
-| [Jacques et al. (2026)](jacques_2026_concurrent_category_selective.md) | Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces) | [nm000487](https://nemar.org/dataexplorer/detail?dataset_id=nm000487), [2qzym](https://osf.io/2qzym/) | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | New variant of [Face Processing Task](../tasks/hedtsk_face_processing.md) | 4 | 1 of 13 | 0 | 0 | draft |
+| [Jacques et al. (2026)](jacques_2026_concurrent_category_selective.md) | Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces) | [nm000487](https://nemar.org/dataexplorer/detail?dataset_id=nm000487), [2qzym](https://osf.io/2qzym/) | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | New variant of [Face Processing Task](../tasks/hedtsk_face_processing.md) | 4 | 0 of 13 | 0 | 0 | draft |
 | [Kaifosh et al. (2025)](kaifosh_2025_generic_non_invasive.md) | Discrete-gesture data collection (dataset label discretegestures) | [nm000105](https://nemar.org/dataexplorer/detail?dataset_id=nm000105), [nm000106](https://nemar.org/dataexplorer/detail?dataset_id=nm000106), [nm000107](https://nemar.org/dataexplorer/detail?dataset_id=nm000107) | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | New task | - | 1 of 14 | 0 | 0 | draft |
 | [Kaifosh et al. (2025)](kaifosh_2025_generic_non_invasive.md) | Handwriting data collection (dataset label handwriting) | [nm000105](https://nemar.org/dataexplorer/detail?dataset_id=nm000105), [nm000106](https://nemar.org/dataexplorer/detail?dataset_id=nm000106), [nm000107](https://nemar.org/dataexplorer/detail?dataset_id=nm000107) | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | New task | - | 1 of 14 | 0 | 0 | draft |
 | [Kaifosh et al. (2025)](kaifosh_2025_generic_non_invasive.md) | Wrist cursor control (dataset label wrist) | [nm000105](https://nemar.org/dataexplorer/detail?dataset_id=nm000105), [nm000106](https://nemar.org/dataexplorer/detail?dataset_id=nm000106), [nm000107](https://nemar.org/dataexplorer/detail?dataset_id=nm000107) | <a href="../tasks/vocabulary.html#game-keep-control">Keep control</a> | New task | - | 1 of 14 | 0 | 0 | draft |
@@ -295,5 +296,6 @@ Yücel et al. (2015) <yucel_2015_specificity_hemodynamic_brain>
 Zhang et al. (2024) <zhang_2024_fnirs_dataset_driving>
 Zyma et al. (2019) <zyma_2019_electroencephalograms_mental_arithmetic>
 vocabulary_gaps
+nemar_datasets
 eeg_many_labs
 ```

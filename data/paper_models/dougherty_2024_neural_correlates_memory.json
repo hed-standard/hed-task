@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004706",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004706"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004706",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004706",
-        "url": "https://openneuro.org/datasets/ds004706"
+        "url": "https://openneuro.org/datasets/ds004706",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -145,6 +147,18 @@
     {
       "task_label": "Town learning task",
       "experiment": "Done once, at the start of the first session, before the first delivery day.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierClosedLoop",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        },
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierReadOnly",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        }
+      ],
       "summary": "Riding a bicycle through a virtual town with a game controller, the participant goes to each of the 17 businesses in turn as on-screen instructions name them. Nothing is delivered and nothing is to be remembered; an arrow on the street shows the way if the participant takes longer than 12 s.",
       "game_type": {
         "value": "navigate",
@@ -476,6 +490,18 @@
     {
       "task_label": "Courier task delivery day with immediate free recall",
       "experiment": "The main task: 10 delivery days per session (two blocks of five), 8 in the first session (a first block of one practice and two test days); 27 to 77 test delivery days per participant over three to eight sessions. Each delivery day is followed by the cued recall task, and each block of five by cumulative free recall, modeled as separate entries.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierClosedLoop",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        },
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierReadOnly",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        }
+      ],
       "summary": "The participant rides a bicycle through a virtual town to a series of named businesses. On reaching each of the first 15, a word naming the item delivered there is shown and spoken. At the 16th business the screen goes black, a beep sounds, and the participant has 90 s to say aloud as many of the day's 15 items as possible, in any order.",
       "game_type": {
         "value": "study_then_test",
@@ -1252,6 +1278,18 @@
     {
       "task_label": "Cued recall task",
       "experiment": "After the immediate free recall of each delivery day.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierClosedLoop",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        },
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierReadOnly",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        }
+      ],
       "summary": "Each business of the day is shown on screen for 6 s, one at a time in random order, and the participant tries to say aloud the item delivered there.",
       "game_type": {
         "value": "study_then_test",
@@ -1778,6 +1816,18 @@
     {
       "task_label": "Cumulative free recall",
       "experiment": "After each block of five delivery days (after the first three in the first session), twice per session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierClosedLoop",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        },
+        {
+          "dataset_id": "on004706",
+          "task_label": "NiclsCourierReadOnly",
+          "note": "The label is a kind of session; a session of that kind runs this task among others."
+        }
+      ],
       "summary": "The participant is asked to recall the items from the previous five delivery days and has 2 minutes to say aloud as many as possible, in any order.",
       "game_type": {
         "value": "study_then_test",

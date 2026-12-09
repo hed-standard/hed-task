@@ -10,7 +10,7 @@ Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, 
 
 **Datasets:** NEMAR [on003620](https://nemar.org/dataexplorer/detail?dataset_id=on003620); OpenNeuro [ds003620](https://openneuro.org/datasets/ds003620)
 
-**Model file:** `data/paper_models/liebherr_2021_eeg_behavioral_correlates.json` (template version 0.5)
+**Model file:** `data/paper_models/liebherr_2021_eeg_behavioral_correlates.json` (template version 0.6)
 
 **Sources:**
 
@@ -41,6 +41,8 @@ Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, 
 The participant hears a run of two instrument notes through earphones, one frequent and one rare, and silently counts the rare notes, giving the count after each block. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.
 
 **In the study:** The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.
+
+**In the dataset:** [on003620](https://nemar.org/dataexplorer/detail?dataset_id=on003620) `oddball`
 
 ### Relation to the catalog
 
@@ -156,6 +158,8 @@ The paper calls Count and Ignore the task manipulation; they are modeled as two 
 The participant hears the same run of frequent and rare instrument notes through earphones but is told to ignore them. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.
 
 **In the study:** The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.
+
+**In the dataset:** [on003620](https://nemar.org/dataexplorer/detail?dataset_id=on003620) `oddball`
 
 ### Relation to the catalog
 

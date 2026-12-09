@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on006802",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006802"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006802",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds006802",
-        "url": "https://openneuro.org/datasets/ds006802"
+        "url": "https://openneuro.org/datasets/ds006802",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -101,6 +103,13 @@
     {
       "task_label": "Categorization task, Part 1: agree on four groups together",
       "experiment": "First part of the main categorization task; done once, by the two members of a pair together. The EEG of this part was not analyzed.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": ""
+        }
+      ],
       "summary": "The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.",
       "game_type": {
         "value": "",
@@ -532,6 +541,13 @@
     {
       "task_label": "Categorization task, Part 2: categorize by the agreed groups",
       "experiment": "Second and main part of the categorization task; both partners do it at the same time, sitting back to back. Its EEG is the main data of the paper.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": ""
+        }
+      ],
       "summary": "An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1321,6 +1337,13 @@
     {
       "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
       "experiment": "Transfer task run as a pre-test before the categorization task and again as a post-test after it, with the same stimuli; each partner does it at the same time in the same setup.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006802",
+          "task_label": "categorisation",
+          "note": "The pre-test and post-test are inside this recording: the events file marks them as parts 1 and 3 (task_part_number) and as fast streams (is_fast_stream)."
+        }
+      ],
       "summary": "The 16 images flash one after another at two per second. Each partner silently counts how many times an image is shown twice in a row, and reports the count at the end of each stream. The groups agreed on in the main task do not matter here.",
       "game_type": {
         "value": "respond_to_rule",

@@ -10,7 +10,7 @@ Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., &amp; Zhan
 
 **Datasets:** NEMAR [nm000166](https://nemar.org/dataset/nm000166)
 
-**Model file:** `data/paper_models/huang_2022_m3cv_multi_subject.json` (template version 0.5)
+**Model file:** `data/paper_models/huang_2022_m3cv_multi_subject.json` (template version 0.6)
 
 **Sources:**
 
@@ -48,6 +48,8 @@ Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., &amp; Zhan
 The participant sits with the eyes closed for one minute while EEG is recorded; nothing is presented and nothing is asked.
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 01 and 14 of each session, one minute each.
+
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `restEC`
 
 ### Relation to the catalog
 
@@ -93,7 +95,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | EEG power spectrum (Welch's method), compared between eyes closed and eyes open | stated | 2.5.2 Frequency domain analysis: "For frequency domain analysis of the resting-state EEG with EC and EO (Fig. 3A), the difference was concentrated on the occipital area." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -122,6 +124,8 @@ The paper does not quote the instruction for this run beyond eyes closed, and sa
 The participant keeps the eyes open and fixed on an unlit LED in front of them for one minute, blinking as little as possible, while EEG is recorded.
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 02 and 15 of each session, one minute each.
+
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `restEO`
 
 ### Relation to the catalog
 
@@ -167,7 +171,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | EEG power spectrum (Welch's method), compared between eyes closed and eyes open | stated | 2.5.2 Frequency domain analysis: "For frequency domain analysis of the resting-state EEG with EC and EO (Fig. 3A), the difference was concentrated on the occipital area." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -176,9 +180,12 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Process | Source | Evidence |
 |---|---|---|
-| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | catalog |  |
-| [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance) | catalog |  |
-| [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition) | catalog | Linked to the Fixate Task; here the instruction to blink as little as possible adds a second thing to hold back. |
+| [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering) | catalog |  |
+| [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing) | catalog |  |
+| [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory) | catalog |  |
+| [Consolidation](../processes/long_term_memory.md#hed-consolidation) | catalog |  |
+| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | coder | 2.2 Experimental paradigm, (1) Resting-state: "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."<br>Keeping the eyes on one point for the whole minute asks for attention to be held over the run, beyond what the Rest Task itself asks. |
+| [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition) | coder | 2.2 Experimental paradigm, (1) Resting-state: "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."<br>The instruction to blink as little as possible and keep the gaze fixed asks the participant to hold back blinks and eye movements. |
 
 ### Participants and recording
 
@@ -196,6 +203,8 @@ A 50-ms flash of an LED in front of the eyes, a 50-ms tone in headphones, or a 5
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 04 and 11 of each session, about 4.5 min each.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `vep`, [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `aep`, [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `sep`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task for evoked potentials to simple sensory stimuli delivered with no task. The nearest records, the Mismatch Negativity Task and the passive oddball, depend on rare deviants in a stream of standards, which this run does not have. The paper itself treats VEP, AEP and SEP as one condition, EP, because they share runs.
@@ -209,7 +218,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."<br>2.5.1 Time domain analysis: "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"<br>Brief stimuli are delivered and the evoked potentials are the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively. |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."<br>2.5.1 Time domain analysis: "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"<br>Brief stimuli are delivered and the evoked potentials are the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what the participant was told during these runs. Attend is the default; it would be none if the participant was told nothing about the stimuli. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."<br>No report after the run is described for this paradigm, while one is described for the oddball run. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | No payment or reward tied to the run is mentioned. |
@@ -251,7 +260,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Evoked potentials (VEP, AEP, SEP): grand-averaged waveforms and topographies at the peaks | stated | 2.5.1 Time domain analysis: "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2" |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -284,6 +293,8 @@ An LED in front of the eyes flickers at 10 Hz for one minute; the participant ma
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 05 of each session.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `ssvep`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not.
@@ -297,7 +308,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively. |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>No report after the run is described. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | No payment or reward tied to the run is mentioned. |
@@ -333,7 +344,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency | stated | 2.5.2 Frequency domain analysis: "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."<br>2.5.2 Frequency domain analysis: "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -360,6 +371,8 @@ A train of 1000-Hz tone bursts at 45.38 per second plays in headphones for two m
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 09 of each session.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `ssaep`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not.
@@ -373,7 +386,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively. |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>No report after the run is described. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | No payment or reward tied to the run is mentioned. |
@@ -408,7 +421,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency | stated | 2.5.2 Frequency domain analysis: "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."<br>2.5.2 Frequency domain analysis: "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -435,6 +448,8 @@ A vibration motor on the left hand delivers a train of vibration at 22.04 Hz for
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 12 of each session.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `sssep`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task for a steady-state response to stimulation delivered with no task. The SSVEP paradigms of other paper models are selection tasks with several flickering targets, which this run is not.
@@ -448,7 +463,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively. |
+| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation. |
 | Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>No report after the run is described. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | No payment or reward tied to the run is mentioned. |
@@ -467,13 +482,13 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-stimulus-frequency">stimulus frequency</a> | 22.04 | Hz | stated | 2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12." |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 2 | min | stated | 2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>1. Introduction, list of paradigms: "Paradigm 3: Steady-state sensory with steady-state visual, auditory, and somatosensory stimulation (SSVEP 1 min, SSAEP 2 min, and SSSEP 2 min)" |
-| <a href="../tasks/vocabulary.html#setting-stimulation-site">stimulation site</a> | left hand | - | stated | 2.5.1 Time domain analysis: "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."<br>The paper places the vibrator on the left hand when it discusses the SEP; it names no other site for the SSSEP. |
+| <a href="../tasks/vocabulary.html#setting-stimulation-site">stimulation site</a> | left hand | - | inferred | 2.5.1 Time domain analysis: "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."<br>2.3 Experimental platform: "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."<br>The same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself. |
 
 ### Procedure, manipulations and measurements
 
 | Step | What happens | Basis | Evidence |
 |---|---|---|---|
-| 1 | The vibration motor on the left hand vibrates at 22.04 Hz for two minutes while EEG is recorded (run 12). | stated | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12." |
+| 1 | The vibration motor on the left hand vibrates at 22.04 Hz for two minutes while EEG is recorded (run 12). | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>2.2 Experimental paradigm, (3) Steady-state sensory: "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."<br>2.3 Experimental platform: "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."<br>2.5.1 Time domain analysis: "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."<br>The rate and duration are stated. The site is inferred: the same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself. |
 | 2 | The participant makes no response. | inferred | 2.2 Experimental paradigm, (3) Steady-state sensory: "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."<br>No response or report is described for this paradigm. |
 
 | Manipulation | Basis | Evidence |
@@ -483,7 +498,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Amplitude spectrum (FFT) of the steady-state response at the stimulation frequency | stated | 2.5.2 Frequency domain analysis: "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."<br>2.5.2 Frequency domain analysis: "around 10 Hz at the occipital area for SSVEP, around 45 Hz at the frontal-central area for SSAEP, and around 22 Hz at the primary sensory area for SSSEP." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -509,6 +524,8 @@ Not stated: what the participant was told to do or where to look, and the vibrat
 Squares flash one after another at the centre of the screen, mostly white and now and then red; the participant silently counts the red ones and reports the count after the run.
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 07 of each session, 2 min.
+
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `p300`
 
 ### Relation to the catalog
 
@@ -571,7 +588,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | ERP to target and nontarget squares (P300 at POz around 300 ms) | stated | 2.5.1 Time domain analysis: "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"<br>2.5.1 Time domain analysis: "In the oddball experiment, the target P300 response was mainly concentrated on the channel POz at around 300 ms." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -603,6 +620,8 @@ A visual cue on the screen says which movement to make; for the 3 s the cue last
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 03, 06, 10 and 13 of each session, 20 trials of each movement per run.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `motorFoot`, [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `motorRHand`, [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `motorLHand`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task of cued, executed movements of several body parts. The Motor Imagery Task has the same cued structure but its movements are imagined, and the Finger Tapping Task repeats one finger's tap on a key in blocks; here whole-hand grips and ankle lifts are made at a set minimum rate and force in mixed 3-s trials.
@@ -617,9 +636,9 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | stated | 2.2 Experimental paradigm, (5) Motor Execution: "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."<br>2.2 Experimental paradigm, (5) Motor Execution: "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."<br>The movement is really made and the brain activity that goes with it is what is measured; the paper chose executed movement over motor imagery on purpose. The movement does not express a choice, so this is Make a movement. |
-| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a> (default) | inferred | A grip of one hand or a lift of the ankle is made over and over for the 3 s of the cue. |
-| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The cue starts each 3-s run; within it the participant sets the rate, at twice a second or faster, with no beat to follow. |
-| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The cue on each trial says which hand or the ankle. |
+| Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a> (default) | stated | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."<br>2.2 Experimental paradigm, (5) Motor Execution: "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster"<br>A grip of one hand or a lift of the ankle is made over and over for the 3 s of the cue. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."<br>2.2 Experimental paradigm, (5) Motor Execution: "There was no external tool, like a metronome or hint on the screen, to remind the subject, because it may have produced unnecessary evoked potential as an external stimulus."<br>The cue starts each 3-s run; within it the participant sets the rate, at twice a second or faster, with no beat to follow. |
+| Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | stated | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."<br>The cue on each trial says which hand or the ankle. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"<br>2.2 Experimental paradigm, (5) Motor Execution: "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."<br>Nothing is won or lost. The required rate of twice a second or faster is a criterion on the movement, recorded as a setting, not an instruction that puts speed before accuracy. |
 | Phases | none | inferred | No training phase was given; the practice trials after a corrected run are a repair, not a phase of the task. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | 2.2 Experimental paradigm, (5) Motor Execution: "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording." |
@@ -656,7 +675,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Time-frequency EEG (complex Morlet wavelet) at C3, Cz and C4: movement-related cortical potential, mu and beta desynchronization during the movement, and synchronization after it | stated | 2.5.3 Time-frequency domain analysis: "Time-frequency analysis was performed for the motor task because foot and hand movements led to rich neural oscillation changes in different time-frequency-spatial regions."<br>2.5.3 Time-frequency domain analysis, ROI #2: "By carefully comparing the responses of RH and LH, we found that the ERD phenomenon happened in motor areas of both left and right hemispheres." |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 
@@ -690,6 +709,8 @@ Six white squares on the screen flicker at six different rates for 10 s; one of 
 
 **In the study:** One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 08 of each session, 12 trials of 10 s.
 
+**In the dataset:** [nm000166](https://nemar.org/dataexplorer/detail?dataset_id=nm000166) `ssvepSA`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no task of covert attention to one of several flickering items with no response. The Posner Spatial Cueing Task also cues a location to attend while fixating, but asks for a response to a target; the SSVEP paradigms of other paper models are selection tasks run through a brain-computer interface.
@@ -711,7 +732,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s." |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-flickering-pattern">flickering pattern</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a> | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."<br>2.3 Experimental platform: "Six white squares flashed simultaneously at different frequencies to deliver the stimulus in SSVEP with selective attention paradigm."<br>The six squares flicker at set rates (flickering_pattern); the red square that marks the target is a shape used as a cue. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | stated | 2.3 Experimental platform: "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"<br>2.3 Experimental platform: "Six white squares flashed simultaneously at different frequencies to deliver the stimulus in SSVEP with selective attention paradigm." |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."<br>Each trial runs a fixed 10 s set by the program. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a> | inferred | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."<br>2.2 Experimental paradigm, (6) SSVEP with selective attention: "In total, there were 12 trials arranged in Run 08."<br>1. Introduction, list of paradigms: "Paradigm 6: SSVEP with selective attention (SSVEP-SA, six classes, each class having 12 trials, each trial lasting for 10 s)"<br>Each trial runs a fixed 10 s set by the program (stated). The attended square, one of six frequencies, is the condition that varies, and all six fall within the single run 08, so they are mixed trial by trial; the paper does not say the order of the targets (inferred). |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | stated | 2.1 Subjects: "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"<br>The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults. |
 
 ### Settings and material
@@ -744,7 +765,7 @@ and *no value fits* means the answer was left empty.
 | Measurement | Basis | Evidence |
 |---|---|---|
 | Amplitude spectrum (FFT) at the six flicker frequencies and their harmonics, target against nontarget frequencies | stated | 2.5.2 Frequency domain analysis: "FFT was applied instead of Welch's method to obtain a sharp frequency response for SSVEP, SSAEP, SSSEP, and six classes of SSVEP-SA signals."<br>2.5.2 Frequency domain analysis: "With selective attention, the target frequency (downward-pointing triangles) responses were larger than those at other nontarget frequencies" |
-| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>Testing within tasks: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
+| Accuracy of identifying and verifying the participant from single EEG epochs of this task, within and across sessions and tasks (the biometric competition) | stated | Abstract: "Two learning tasks (identification and verification), performance metrics, and baseline methods were introduced in the competition."<br>3.6.1 Offline evaluation, (1) Testing on increasing population sizes: "For each task, the data from the first session was used to train, and the data from the second session was used to test." |
 
 ### Cognitive processes
 

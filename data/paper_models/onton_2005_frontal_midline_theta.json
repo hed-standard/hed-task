@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.",
     "doi": "10.1016/j.neuroimage.2005.04.014",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004117",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004117"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004117",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004117",
-        "url": "https://openneuro.org/datasets/ds004117"
+        "url": "https://openneuro.org/datasets/ds004117",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -83,6 +85,13 @@
     {
       "task_label": "Modified Sternberg task (dataset label WorkingMemory)",
       "experiment": "The only task of the study. Eleven of the 23 subjects also did it with letters shown for 150 ms instead of 1200 ms, in alternating blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004117",
+          "task_label": "WorkingMemory",
+          "note": ""
+        }
+      ],
       "summary": "Eight letters appear one at a time. The black ones are to be remembered and the green ones ignored. After a few seconds a red letter appears and the participant presses one of two buttons to say whether it was among the black letters; a beep or a buzz says whether the answer was right.",
       "game_type": {
         "value": "study_then_test",

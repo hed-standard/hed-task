@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
     "doi": "10.7554/eLife.70270",
@@ -9,7 +9,8 @@
       {
         "repository": "NEMAR",
         "id": "nm000465",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000465"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000465",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -107,6 +108,13 @@
     {
       "task_label": "Stop-signal task (dataset label stopsignal)",
       "experiment": "The main experiment, run during awake DBS surgery after the leads were implanted; practiced in one 30-trial block before surgery.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000465",
+          "task_label": "stopsignal",
+          "note": ""
+        }
+      ],
       "summary": "The patient holds a button in each hand and wears earphones. Every 4 s a short low tone sounds in the left or the right ear, and the patient presses the button on that side as fast as possible. On one trial in three a higher tone sounds in both ears shortly after, and the patient tries to stop the press.",
       "game_type": {
         "value": "respond_to_rule",
@@ -858,6 +866,13 @@
     {
       "task_label": "Go-only localizer (dataset label localizer)",
       "experiment": "Run during surgery after the cortical strips were placed and before the DBS leads were implanted, to confirm the strip placement.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000465",
+          "task_label": "localizer",
+          "note": ""
+        }
+      ],
       "summary": "The same tones as the main task without any stop signals: a short tone sounds in the left or the right ear and the patient presses the button on that side as fast as possible.",
       "game_type": {
         "value": "respond_to_rule",

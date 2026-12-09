@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherence of gamma-band EEG activity as a basis for associative learning. Nature, 397(6718), 434-436.",
     "doi": "10.1038/17126",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -87,6 +88,7 @@
     {
       "task_label": "Pain threshold determination (method of limits)",
       "experiment": "The only experiment of the paper; run before the conditioning (training) phase in the same session, to set the shock intensity for each participant.",
+      "dataset_tasks": [],
       "summary": "Brief electrical pulses of rising and then falling strength are given to the skin, and after each one the participant says how painful it was on a scale from 1 (not painful at all) to 12 (unbearably painful). The current rated 5 is taken as the participant's pain threshold.",
       "game_type": {
         "value": "report_on_self",
@@ -485,6 +487,7 @@
     {
       "task_label": "Differential classical conditioning with colored room lights and painful shock",
       "experiment": "The only experiment of the paper: an acquisition phase of 120 trials followed by an extinction phase of 80 trials, with colour-preference questionnaires before, during and after each. Between subjects, the shock went to the dominant hand (8) or the non-dominant hand (8).",
+      "dataset_tasks": [],
       "summary": "The participant sits in a reclining chair, eyes open, while the room is lit for 3 s at a time in red or green. In acquisition one colour (CS+) ends with a brief painful shock to the tip of the middle finger and the other colour (CS-) never does; in extinction both colours come without shock. Now and then the participant fills in a questionnaire on how much they like each colour.",
       "game_type": {
         "value": "experience_passively",

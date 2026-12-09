@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., & Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.",
     "doi": "10.7554/elife.92938",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000375",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000375"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000375",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Dryad",
         "id": "10.5061/dryad.jdfn2z3k4",
-        "url": "https://doi.org/10.5061/dryad.jdfn2z3k4"
+        "url": "https://doi.org/10.5061/dryad.jdfn2z3k4",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -98,6 +100,13 @@
     {
       "task_label": "Probabilistic instrumental learning task (dataset label pblt)",
       "experiment": "The only task of the study; first reported by Gueguen et al. (2021), whose patients and recordings are reanalyzed here.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000375",
+          "task_label": "pblt",
+          "note": ""
+        }
+      ],
       "summary": "On each trial two abstract symbols appear left and right of a cross and the patient presses the left or right button to pick one. The chosen symbol turns red and then the outcome is shown: for two of the four pairs it is +1 euro or nothing, for the other two it is -1 euro or nothing. Within a pair one symbol gives the better outcome on 75% of trials, and the patient learns by trial and error which one to pick.",
       "game_type": {
         "value": "choose_for_payoff",

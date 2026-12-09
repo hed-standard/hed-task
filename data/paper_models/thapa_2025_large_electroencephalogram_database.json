@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Thapa, B. R., Boggess, J., & Bae, J. (2025). A large electroencephalogram database of freewill reaching and grasping tasks for brain machine interfaces. Scientific Data, 12, 1760.",
     "doi": "10.1038/s41597-025-06039-9",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000324",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000324"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000324",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Figshare",
         "id": "10.6084/m9.figshare.28632599",
-        "url": "https://doi.org/10.6084/m9.figshare.28632599"
+        "url": "https://doi.org/10.6084/m9.figshare.28632599",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -100,6 +102,13 @@
     {
       "task_label": "Freewill reaching and grasping task (dataset label reachingandgrasping)",
       "experiment": "The only task of the study, run on one to three days per participant.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000324",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "Four cups stand on the desk, two with water and two empty. After a 'start' audio cue the participant, whenever they like within 12 seconds, picks any one of the cups with the right hand; a water cup is sipped from and then set on a red square, an empty cup is set on the square directly. After the 'end' cue the participant puts the cup back and rests the hands until the next trial.",
       "game_type": {
         "value": "produce_movement",

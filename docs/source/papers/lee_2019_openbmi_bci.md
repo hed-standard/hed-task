@@ -10,7 +10,7 @@ Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Faz
 
 **Datasets:** NEMAR [nm000338](https://nemar.org/dataexplorer/detail?dataset_id=nm000338); GigaDB [100542](https://doi.org/10.5524/100542)
 
-**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.5)
+**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.6)
 
 **Sources:**
 
@@ -40,6 +40,8 @@ Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Faz
 A fixation cross is shown for 3 s, then an arrow pointing left or right. For 4 s the participant imagines grasping with the hand on that side, without moving. In the online run the cross moves left or right according to what a classifier reads from the EEG.
 
 **In the study:** The second of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days.
+
+**In the dataset:** [nm000338](https://nemar.org/dataexplorer/detail?dataset_id=nm000338) `imagery`
 
 ### Relation to the catalog
 

@@ -3,9 +3,11 @@
 Usage: python src/match_nemar_tasks.py [inventory.tsv] [output.tsv]
 
 Reads the inventory written by ``build_nemar_inventory.py`` and
-``data/task_details.json``. Writes ``data/mappings/nemar_task_to_hed.tsv`` with every
-automatic hit at confidence ``review`` and everything else ``unresolved``. The hand
-passes (``differs``, ``proposal``, final match types) are not done here.
+``data/task_details.json``. Writes a table with every automatic hit at confidence
+``review`` and everything else ``unresolved``. Its first run, of 2026-10, was the start
+of ``data/mappings/nemar_task_to_hed.tsv``, which has since been reshaped and is
+maintained by ``build_nemar_links.py`` and by hand; the default output is therefore a
+scratch file, not that table.
 """
 
 import csv
@@ -235,7 +237,7 @@ def main(argv):
         argv (list[str]): Optional inventory path and output path.
     """
     inv_path = Path(argv[0]) if argv else Path(".status/scratch/nemar_inventory.tsv")
-    out_path = Path(argv[1]) if len(argv) > 1 else Path("data/mappings/nemar_task_to_hed.tsv")
+    out_path = Path(argv[1]) if len(argv) > 1 else Path(".status/scratch/nemar_name_matches.tsv")
     catalog = json.loads(Path("data/task_details.json").read_text(encoding="utf8"))
     task_terms, variant_terms = load_terms(catalog)
     with inv_path.open(encoding="utf8", newline="") as handle:

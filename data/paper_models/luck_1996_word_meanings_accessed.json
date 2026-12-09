@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accessed but not reported during the attentional blink. Nature, 383(6601), 616-618.",
     "doi": "10.1038/383616a0",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -67,6 +68,7 @@
     {
       "task_label": "Attentional blink task with semantic probe, experimental condition (report both targets)",
       "experiment": "The single experiment of the letter. Experimental condition: six blocks of 60 trials in which both targets are reported.",
+      "dataset_tasks": [],
       "summary": "A word is shown, then a fast stream of letter strings at one place. Somewhere in it a digit string appears, and a little later a red word. At the end the participant presses one button to say whether the digit was odd or even and another to say whether the red word was related in meaning to the first word.",
       "game_type": {
         "value": "respond_to_rule",
@@ -979,6 +981,7 @@
     {
       "task_label": "Attentional blink task with semantic probe, control condition (ignore the first target)",
       "experiment": "The single experiment of the letter. Control condition: six blocks of 60 trials, the same streams, in which only the probe word is reported.",
+      "dataset_tasks": [],
       "summary": "The same trials as the experimental condition: a word, then a fast stream of letter strings with a digit string and a red word in it. The participant ignores the digit string and at the end presses one button to say whether the red word was related in meaning to the first word.",
       "game_type": {
         "value": "respond_to_rule",

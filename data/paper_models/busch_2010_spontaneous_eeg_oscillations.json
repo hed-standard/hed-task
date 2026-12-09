@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -66,6 +67,7 @@
     {
       "task_label": "Cued detection of threshold light flashes",
       "experiment": "The only experiment and the only task of the paper.",
+      "dataset_tasks": [],
       "summary": "At the start of each run a central arrow tells the participant to attend to the left or the right while keeping the eyes on a central cross. Over the next nine trials a tiny, very faint point of light flashes for 6 ms at the attended or the unattended side (or not at all), and the participant presses the space bar whenever they see one, wherever it is. The faintness is adjusted so that about half the flashes are seen.",
       "game_type": {
         "value": "respond_to_rule",

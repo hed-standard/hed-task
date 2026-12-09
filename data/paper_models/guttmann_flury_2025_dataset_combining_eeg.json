@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
     "doi": "10.1038/s41597-025-04861-9",
@@ -9,22 +9,26 @@
       {
         "repository": "NEMAR",
         "id": "nm000227",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000227"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000227",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "nm000136",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000136"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000136",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "nm000235",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000235"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000235",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Synapse",
         "id": "syn64005218",
-        "url": "https://doi.org/10.7303/syn64005218"
+        "url": "https://doi.org/10.7303/syn64005218",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -80,7 +84,7 @@
   "sessions": [
     {
       "label": "recording session",
-      "description": "Each of 63 sessions (one to three per participant) holds all five tasks, about 45 min of recording in all, in a random order drawn at the start of the session. A brief questionnaire on the participant's condition opens the session (in the first session also demographic and physiological questions and photographs for facial landmarks); scheduled breaks between tasks, during which the participant may move freely, include reports of alertness, errors and distractions.",
+      "description": "Each of 63 sessions (one to three per participant) holds all five tasks, about 45 min of recording in all, in a random order drawn at the start of the session. A brief questionnaire on the participant's condition opens the session (in the first session also demographic and physiological questions; photographs for facial landmarks were also taken, when is not stated); scheduled breaks between tasks, during which the participant may move freely, include reports of alertness, errors and distractions.",
       "order": "mixed",
       "evidence": [
         {
@@ -165,6 +169,13 @@
     {
       "task_label": "Motor imagery of hand grasping (MI)",
       "experiment": "One of five tasks run in random order in each of 63 recording sessions; the executed version (ME) uses the same screens and cues.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000235",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant imagines grasping with all fingers of the hand on that side three times, at about one grasp per second, without moving.",
       "game_type": {
         "value": "imagine_action",
@@ -616,6 +627,11 @@
               "source": "paper",
               "where": "Methods, Paradigms",
               "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed, until a thank-you message app at the end, during which a 300 trigger code was sent along with a Goodbye cue."
             }
           ],
           "reasoning": ""
@@ -642,13 +658,18 @@
       ],
       "measurements": [
         {
-          "text": "ERD/ERS of mu and beta power over sensorimotor cortex, left against right hand, and beta-band SNR topographies with source localization",
+          "text": "ERD/ERS by frequency band over motor-cortex electrodes, left against right hand, and beta-band SNR topographies with source localization",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Technical Validation, SNR plots and data quality validation",
               "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 9 caption",
+              "quote": "average ERDS with their corresponding confidence intervals on motor cortex-related electrodes, and (C) mean ERDS as a function of frequency band"
             },
             {
               "source": "paper",
@@ -746,6 +767,13 @@
     {
       "task_label": "Motor execution of hand grasping (ME)",
       "experiment": "One of five tasks run in random order in each of 63 recording sessions; the same screens, cues and timing as the motor imagery task, with the grasps really made.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000227",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant grasps with all fingers of the hand on that side three times, at about one grasp per second.",
       "game_type": {
         "value": "produce_movement",
@@ -1263,6 +1291,11 @@
               "source": "paper",
               "where": "Methods, Paradigms",
               "quote": "The P3005L paradigm consisted of 50 trials, while the other tasks had 40 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigms",
+              "quote": "Then instructions specific to the task were displayed, until a thank-you message app at the end, during which a 300 trigger code was sent along with a Goodbye cue."
             }
           ],
           "reasoning": ""
@@ -1294,16 +1327,33 @@
       ],
       "measurements": [
         {
-          "text": "ERD/ERS of mu and beta power over sensorimotor cortex, left against right hand",
+          "text": "ERD/ERS by frequency band over motor-cortex electrodes, left against right hand",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Technical Validation, SNR plots and data quality validation",
               "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 9 caption",
+              "quote": "Time-frequency decomposition of Left and Right Event-Related Desynchronization/Synchronization (ERDS) for hand grasping Motor Execution (ME), (B) average ERDS with their corresponding confidence intervals on motor cortex-related electrodes"
             }
           ],
           "reasoning": ""
+        },
+        {
+          "text": "Accuracy of classifying left against right grasps from the EEG",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Accuracy",
+              "quote": "Comparable accuracies were observed across additional paradigms, though these are beyond the scope of the current paper."
+            }
+          ],
+          "reasoning": "The paper says only that accuracies comparable to those of MI were found for the other paradigms, without giving them; that left and right grasps were the classes is taken from the MI analysis."
         },
         {
           "text": "Pupil size of each eye, left-hand against right-hand trials",
@@ -1399,6 +1449,7 @@
     {
       "task_label": "Steady-state visual evoked potentials (SSVEP)",
       "experiment": "One of five tasks run in random order in each of 63 recording sessions.",
+      "dataset_tasks": [],
       "summary": "Four black-and-white checkerboards, one in each quadrant of the screen, flicker at 10, 11, 12 and 13 Hz. A red arrow shows which one to look at, and after a short black screen the participant fixates that checkerboard for 4.5 s.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1416,7 +1467,7 @@
             "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
           }
         ],
-        "reasoning": "On each trial an arrow says where to look and the participant applies the instructed rule (fixate the checkerboard the arrow points to); the response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also Respond under a rule. The decoded target is scored against the cued one, so Experience passively does not fit, and the arrow calls for a response, so Hold a state does not either. The same reading was used for the SSVEP task of Lee et al. (2019)."
+        "reasoning": "On each trial an arrow says where to look and the participant applies the instructed rule (fixate the checkerboard the arrow points to); the response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also Respond under a rule. The arrow calls for a response, so Hold a state does not fit. The same reading was used for the SSVEP task of Lee et al. (2019). Experience passively with attention to one of several sources is also defensible: four checkerboards flicker at once, the participant is told to look at one, and this paper reports no decoding accuracy for the task."
       },
       "rules": {
         "competitor": {
@@ -1433,8 +1484,8 @@
           "reasoning": "The other three checkerboards flicker at other rates but call for no different response."
         },
         "cue": {
-          "value": "location_cue",
-          "basis": "stated",
+          "value": "none",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -1443,7 +1494,7 @@
               "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
             }
           ],
-          "reasoning": "A red arrow shown for 2 s before the fixation period says which quadrant holds the checkerboard to look at."
+          "reasoning": "The red arrow is the stimulus the rule is applied to: it says where to look, and looking there is the response. Nothing comes before it as a cue. The SSVEP task of Lee et al. (2019) is coded the same way."
         },
         "reference": {
           "value": "none",
@@ -1708,14 +1759,9 @@
               "source": "paper",
               "where": "Methods, Paradigms",
               "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
-            },
-            {
-              "source": "readme_me",
-              "where": "Experimental Protocol",
-              "quote": "**Feedback type**: none"
             }
           ],
-          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. The MOABB README of the dataset says there was no feedback."
+          "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. No dataset of this paradigm was read."
         },
         "experimental_environment": {
           "value": [],
@@ -2027,7 +2073,7 @@
         },
         {
           "text": "Accuracy of classifying the target from the EEG",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -2107,6 +2153,13 @@
     {
       "task_label": "P300 speller with four-letter and five-letter words (P3004L, P3005L)",
       "experiment": "Two of the five tasks run in random order in each of 63 recording sessions: P3004L (10 four-letter words) and P3005L (10 five-letter words), which differ only in the words. One entry covers both.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000136",
+          "task_label": "p300",
+          "note": ""
+        }
+      ],
       "summary": "A matrix of 36 gray letters, digits and a hyphen is on the screen. For each letter of a word, a green ellipse marks the target letter for 1 s; then groups of six symbols turn white in turn, and the participant silently counts the three times the target letter lights up.",
       "game_type": {
         "value": "respond_to_rule",
@@ -2242,6 +2295,11 @@
               "source": "paper",
               "where": "Methods, Paradigm #4: P3004L",
               "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
             }
           ],
           "reasoning": "Three sequences of six images each, 18 highlights in all, unfold in 4 s, about one every 0.22 s, at changing groups of places across the matrix: faster than one response per item. The value covers a stream at one place or several."
@@ -2436,9 +2494,9 @@
               "quote": "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."
             },
             {
-              "source": "readme_me",
-              "where": "Experimental Protocol",
-              "quote": "**Feedback type**: none"
+              "source": "readme_p300",
+              "where": "README.md line 47",
+              "quote": "Feedback type: none"
             }
           ],
           "reasoning": "The paper describes every screen of a trial and none of them shows the participant how the trial came out; the recording was used offline. The MOABB README of the dataset says there was no feedback."
@@ -2534,9 +2592,19 @@
               "source": "paper",
               "where": "Methods, Paradigm #4: P3004L",
               "quote": "A trial usually consists of three consecutive sequences."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "Once all 36 symbols have been divided into six groups, this algorithm is repeated 120 times."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
             }
           ],
-          "reasoning": "Three sequences of six images in 4 s. The paper gives no flash or gap duration; the six images per sequence are stated for the speller in general and assumed for this one, which the 36 symbols in six groups support."
+          "reasoning": "Three sequences of six images (stated for this speller) in 4 s. The paper gives no flash or gap duration."
         },
         {
           "setting": "set_size",
@@ -2581,6 +2649,11 @@
               "source": "paper",
               "where": "Methods, Paradigm #4: P3004L",
               "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #4: P3004L",
+              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
             }
           ],
           "reasoning": "Each symbol is in one of the six images of a sequence."
@@ -2828,7 +2901,7 @@
         },
         {
           "text": "Accuracy of classifying the target from the EEG",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -2921,7 +2994,7 @@
         }
       ],
       "game_model_limits": "One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.",
-      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters; the six images per sequence are stated for spellers in general. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm."
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm."
     }
   ]
 }

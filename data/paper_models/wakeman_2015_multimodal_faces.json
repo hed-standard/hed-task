@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003645",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003645"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003645",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003645",
-        "url": "https://openneuro.org/datasets/ds003645"
+        "url": "https://openneuro.org/datasets/ds003645",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -114,6 +116,13 @@
     {
       "task_label": "FacePerception",
       "experiment": "The M/EEG session (the fMRI session of the paper ran the same task with another stimulus set and is not in this dataset).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003645",
+          "task_label": "FacePerception",
+          "note": ""
+        }
+      ],
       "summary": "A photograph of a famous face, an unfamiliar face, or a scrambled face appears for about a second, followed by a white circle. On each image the participant presses one of two keys to say whether it looks more or less symmetric than average. Each image is shown twice, either straight away or after 5 to 15 other images.",
       "game_type": {
         "value": "experience_passively",
@@ -769,6 +778,13 @@
     {
       "task_label": "FaceRecognition",
       "experiment": "After the M/EEG recording, in the same visit.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003645",
+          "task_label": "FaceRecognition",
+          "note": ""
+        }
+      ],
       "summary": "The participant sees each of the 300 faces from the session again and presses one of three buttons: had not seen the face before the experiment, it looks familiar but they cannot say from where, or they know who it is.",
       "game_type": {
         "value": "report_on_self",

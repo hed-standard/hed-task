@@ -10,7 +10,7 @@ Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., &amp; Ba
 
 **Datasets:** NEMAR [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336); OpenNeuro [ds002336](https://openneuro.org/datasets/ds002336); NEMAR [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338); OpenNeuro [ds002338](https://openneuro.org/datasets/ds002338)
 
-**Model file:** `data/paper_models/lioi_2020_simultaneous_eeg_fmri.json` (template version 0.5)
+**Model file:** `data/paper_models/lioi_2020_simultaneous_eeg_fmri.json` (template version 0.6)
 
 **Sources:**
 
@@ -53,6 +53,8 @@ Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., &amp; Ba
 In alternating 20 s blocks the participant rests, looking at a fixation cross, or clenches the right hand once a second while a cue on the screen says to move the right hand. Eight rest and eight movement blocks.
 
 **In the study:** XP1 (10 participants), first run of the session, before the motor imagery runs. Its fMRI data set the regions of interest for the fMRI feedback.
+
+**In the dataset:** [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `motorloc`
 
 ### Relation to the catalog
 
@@ -142,6 +144,8 @@ Not stated: whether anything paced the clenching (no metronome is mentioned), th
 In alternating 20 s blocks the participant rests, looking at a fixation cross, or imagines moving the right hand without moving it. In the three feedback runs a white ball on the screen moves with the participant's brain activity (up-down for EEG, left-right for fMRI, or both) and the job is to bring it to a square target; the runs before and after have no ball.
 
 **In the study:** XP1 (10 participants): unimodal versus bimodal neurofeedback. Five runs after the motor localizer: motor imagery without feedback, three feedback runs (EEG only, fMRI only, EEG and fMRI) in random order, and motor imagery without feedback again.
+
+**In the dataset:** [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `MIpre`, [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `eegNF`, [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `fmriNF`, [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `eegfmriNF`, [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336) `MIpost`
 
 ### Relation to the catalog
 
@@ -245,6 +249,8 @@ Not stated: the wording of the instructions beyond what is quoted, any practice,
 In alternating 20 s blocks the participant rests or imagines moving one hand without moving it. In three feedback runs a ball moves with the participant's EEG and fMRI activity, on a vertical gauge (1d group), where the job is to bring it to the target at the top, or in a plane whose two axes are EEG and fMRI (2d group), where the paper names no target; a run before and a run after have no ball.
 
 **In the study:** XP2 (20 participants, 17 in the public dataset): bimodal EEG-fMRI neurofeedback shown as a one-dimensional gauge (1d group) or a two-dimensional plot (2d group). Five runs: motor imagery without feedback (used for calibration), three feedback runs, motor imagery without feedback.
+
+**In the dataset:** [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338) `MIpre`, [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338) `1dNF`, [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338) `2dNF`, [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338) `MIpost`
 
 ### Relation to the catalog
 

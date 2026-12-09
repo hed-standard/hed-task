@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., &amp; Varlet, M. (2025). Co
 
 **Datasets:** NEMAR [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802); OpenNeuro [ds006802](https://openneuro.org/datasets/ds006802)
 
-**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.5)
+**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., &amp; Varlet, M. (2025). Co
 The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.
 
 **In the study:** First part of the main categorization task; done once, by the two members of a pair together. The EEG of this part was not analyzed.
+
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
 
 ### Relation to the catalog
 
@@ -124,6 +126,8 @@ The paper does not say how long the sorting took, what the partners were told be
 An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.
 
 **In the study:** Second and main part of the categorization task; both partners do it at the same time, sitting back to back. Its EEG is the main data of the paper.
+
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
 
 ### Relation to the catalog
 
@@ -238,6 +242,8 @@ Not stated: the instructions on speed or accuracy, any practice trials, and how 
 The 16 images flash one after another at two per second. Each partner silently counts how many times an image is shown twice in a row, and reports the count at the end of each stream. The groups agreed on in the main task do not matter here.
 
 **In the study:** Transfer task run as a pre-test before the categorization task and again as a post-test after it, with the same stimuli; each partner does it at the same time in the same setup.
+
+**In the dataset:** [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802) `categorisation`
 
 ### Relation to the catalog
 

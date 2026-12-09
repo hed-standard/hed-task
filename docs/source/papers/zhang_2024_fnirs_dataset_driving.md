@@ -10,7 +10,7 @@ Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang,
 
 **Datasets:** NEMAR [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973); OpenNeuro [ds004973](https://openneuro.org/datasets/ds004973)
 
-**Model file:** `data/paper_models/zhang_2024_fnirs_dataset_driving.json` (template version 0.5)
+**Model file:** `data/paper_models/zhang_2024_fnirs_dataset_driving.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang,
 The participant sits in a driving simulator as a passenger and watches a simulated car drive itself along a three-lane road for about 13 minutes, without touching the controls. Now and then a vehicle ahead or alongside cuts in, cuts out or brakes, or a pedestrian crosses or stands at the roadside; the participant presses the keyboard on sensing danger, and also whenever an occasional sound is heard.
 
 **In the study:** The only task of the study, done twelve times (twelve different VTD segments, called tasks in the paper). The dataset files in the local mirror do not give the BIDS task label.
+
+**In the dataset:** [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `1`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `2`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `3`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `4`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `5`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `6`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `7`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `8`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `9`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `10`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `11`, [on004973](https://nemar.org/dataexplorer/detail?dataset_id=on004973) `12`
 
 ### Relation to the catalog
 

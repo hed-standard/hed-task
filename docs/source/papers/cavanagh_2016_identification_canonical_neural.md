@@ -10,7 +10,7 @@ Cavanagh, J. F., &amp; Castellanos, J. (2016). Identification of canonical neura
 
 **Datasets:** NEMAR [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517); OpenNeuro [ds003517](https://openneuro.org/datasets/ds003517)
 
-**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.5)
+**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Cavanagh, J. F., &amp; Castellanos, J. (2016). Identification of canonical neura
 Pictures of two spaceships from the video game appear one at a time in the center of the screen: the player's own ship often, an enemy ship rarely. The participant silently counts the enemy ships and makes no response.
 
 **In the study:** The first of two short exemplar tasks run before the video game; its EEG trained classifiers whose weights were applied to the game EEG.
+
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
 
 ### Relation to the catalog
 
@@ -130,6 +132,8 @@ Not stated: how and when the count was reported, whether it was checked, whether
 Two doors appear and the participant picks one with the left or right trigger of a gamepad. The door then shows a win of 75 credits or a loss of 60 credits; the outcome is drawn at random, whatever door is picked.
 
 **In the study:** The second short exemplar task, run after the oddball task and before the video game; its EEG trained classifiers whose weights were applied to the game EEG.
+
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
 
 ### Relation to the catalog
 
@@ -233,6 +237,8 @@ Not stated: what the door and outcome screens look like beyond Fig. 2A, what hap
 The participant flies a spaceship through a continuous 8-bit style space environment with a gamepad: steering with the left thumb stick, firing missiles with a right index-finger button, picking up stars (health) and ammo boxes (missiles), and avoiding walls and three kinds of enemy ships that cost health. When health runs out the round ends and the participant presses the fire button to start a new one; play goes on for 30 minutes with no trials.
 
 **In the study:** The main task, played for 30 minutes after the two exemplar tasks. Game events (crashes, missile hits, collecting stars and ammo boxes) are compared with the oddball and gambling EEG by transfer of classifier weights.
+
+**In the dataset:** [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517) `ContinuousVideoGamePlay`
 
 ### Relation to the catalog
 

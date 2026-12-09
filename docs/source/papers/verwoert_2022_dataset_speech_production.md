@@ -10,7 +10,7 @@ Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, 
 
 **Datasets:** NEMAR [nm000371](https://nemar.org/dataset/nm000371); OSF [nrgx6](https://doi.org/10.17605/OSF.IO/NRGX6)
 
-**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.5)
+**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.6)
 
 **Sources:**
 
@@ -34,6 +34,8 @@ Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, 
 A Dutch word appears on a laptop screen for 2 seconds and the participant reads it aloud once; a fixation cross follows for 1 second. This is repeated for 100 words while the brain activity and the participant's voice are recorded.
 
 **In the study:** The only task of the study, run once by each of the 10 patients with implanted sEEG electrodes.
+
+**In the dataset:** [nm000371](https://nemar.org/dataexplorer/detail?dataset_id=nm000371) `wordProduction`
 
 ### Relation to the catalog
 

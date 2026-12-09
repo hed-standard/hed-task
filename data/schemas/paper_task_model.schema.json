@@ -52,7 +52,8 @@
             "required": [
               "repository",
               "id",
-              "url"
+              "url",
+              "tasks_not_modeled"
             ],
             "properties": {
               "repository": {
@@ -64,6 +65,26 @@
               },
               "url": {
                 "type": "string"
+              },
+              "tasks_not_modeled": {
+                "type": "array",
+                "description": "For a NEMAR dataset: the task labels of the dataset that no task entry of this model covers, each with the reason. Empty for other repositories.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "task_label",
+                    "why"
+                  ],
+                  "properties": {
+                    "task_label": {
+                      "type": "string"
+                    },
+                    "why": {
+                      "type": "string"
+                    }
+                  }
+                }
               }
             }
           }
@@ -308,6 +329,7 @@
       "required": [
         "task_label",
         "experiment",
+        "dataset_tasks",
         "summary",
         "game_type",
         "rules",
@@ -336,6 +358,33 @@
         "experiment": {
           "type": "string",
           "description": "Which experiment or session of the paper, when it has several."
+        },
+        "dataset_tasks": {
+          "type": "array",
+          "description": "The task labels of the paper's NEMAR datasets that this entry models. Empty when the task is in no dataset.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "dataset_id",
+              "task_label",
+              "note"
+            ],
+            "properties": {
+              "dataset_id": {
+                "type": "string",
+                "description": "A NEMAR number listed under paper.datasets."
+              },
+              "task_label": {
+                "type": "string",
+                "description": "The BIDS task label, exactly as in the dataset; empty when the dataset has none."
+              },
+              "note": {
+                "type": "string",
+                "description": "What is not plain about the link, or empty."
+              }
+            }
+          }
         },
         "summary": {
           "type": "string",

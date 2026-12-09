@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., & Langer, N. (2018). ZuCo, a simultaneous EEG and eye-tracking resource for natural sentence reading. Scientific Data, 5, 180291.",
     "doi": "10.1038/sdata.2018.291",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000278",
-        "url": "https://doi.org/10.82901/nemar.nm000278"
+        "url": "https://doi.org/10.82901/nemar.nm000278",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OSF",
         "id": "q3zws",
-        "url": "https://doi.org/10.17605/OSF.IO/Q3ZWS"
+        "url": "https://doi.org/10.17605/OSF.IO/Q3ZWS",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -186,6 +188,13 @@
     {
       "task_label": "Task 1: Normal reading (Sentiment) (dataset label sr)",
       "experiment": "The first of the two normal reading tasks. Half of it was read at the end of each of the two sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000278",
+          "task_label": "sr",
+          "note": ""
+        }
+      ],
       "summary": "Sentences from movie reviews - positive, negative or neutral - appear one at a time on the screen. The participant reads each at their own pace and presses a key to go on. After 47 of the 400 sentences a question asks them to rate the movie from 1 (very bad) to 5 (very good) on the strength of the sentence just read.",
       "game_type": {
         "value": "experience_passively",
@@ -772,6 +781,13 @@
     {
       "task_label": "Task 2: Normal reading (Wikipedia) (dataset label nr)",
       "experiment": "The second normal reading task, read first in session 1. It is the passive-reading comparison for Task 3, which uses the same kind of sentences.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000278",
+          "task_label": "nr",
+          "note": ""
+        }
+      ],
       "summary": "Sentences about notable people from Wikipedia appear one at a time. The participant reads each at their own pace and presses a key to go on. After 68 of the 300 sentences a multiple-choice question about the sentence just read is answered with the number keys.",
       "game_type": {
         "value": "experience_passively",
@@ -1335,6 +1351,13 @@
     {
       "task_label": "Task 3: Task-specific reading (Wikipedia) (dataset label tsr)",
       "experiment": "The task-specific reading task, read first in session 2. It uses the same kind of sentences as Task 2 so that reading with a relation in mind can be compared with passive reading.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000278",
+          "task_label": "tsr",
+          "note": ""
+        }
+      ],
       "summary": "Sentences about notable people from Wikipedia appear one at a time, in blocks that each go with one relation type, such as award or political affiliation. A block starts with a definition of the relation and three practice sentences. Under each sentence a question asks whether it contains that relation, and the participant presses 1 for yes or 2 for no.",
       "game_type": {
         "value": "respond_to_rule",

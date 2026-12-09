@@ -10,7 +10,7 @@ Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., &amp; McDowell
 
 **Datasets:** NEMAR [on004118](https://nemar.org/dataexplorer/detail?dataset_id=on004118); OpenNeuro [ds004118](https://openneuro.org/datasets/ds004118); NEMAR [on004120](https://nemar.org/dataexplorer/detail?dataset_id=on004120); OpenNeuro [ds004120](https://openneuro.org/datasets/ds004120)
 
-**Model file:** `data/paper_models/touryan_2014_estimating_endogenous_changes.json` (template version 0.5)
+**Model file:** `data/paper_models/touryan_2014_estimating_endogenous_changes.json` (template version 0.6)
 
 **Sources:**
 
@@ -46,6 +46,8 @@ Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., &amp; McDowell
 The participant sits at a driving simulator with a steering wheel and pedals; the car drives itself at a constant speed along a straight, empty highway in the right-hand lane. At random times the car is pushed to the left or the right, harder and harder until the participant steers against it, and the participant steers it back to the centre of the lane.
 
 **In the study:** The first task of the single session, always performed first; 15 minutes.
+
+**In the dataset:** [on004118](https://nemar.org/dataexplorer/detail?dataset_id=on004118) `Drive`
 
 ### Relation to the catalog
 
@@ -138,6 +140,8 @@ Not stated in the paper: the vehicle's speed, the size and rate of the perturbat
 The same simulated drive as the calibration task, but the participant now also controls the speed with the accelerator and brake, keeping to speed-limit signs of 25 or 45 mph shown along the road and reading a digital speedometer, while steering the car back into the lane after each random push. Six 10-minute blocks with short breaks.
 
 **In the study:** The second or third task of the session (order of driving and RSVP alternated across participants); 6 blocks of 10 minutes.
+
+**In the dataset:** [on004120](https://nemar.org/dataexplorer/detail?dataset_id=on004120) `DriveWithSpeedChange`
 
 ### Relation to the catalog
 

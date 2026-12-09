@@ -10,7 +10,7 @@ Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., F
 
 **Datasets:** NEMAR [on004917](https://nemar.org/dataexplorer/detail?dataset_id=on004917); OpenNeuro [ds004917](https://openneuro.org/datasets/ds004917)
 
-**Model file:** `data/paper_models/valdebenito_oyarzo_2024_ambiguity.json` (template version 0.5)
+**Model file:** `data/paper_models/valdebenito_oyarzo_2024_ambiguity.json` (template version 0.6)
 
 **Sources:**
 
@@ -43,6 +43,8 @@ Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., F
 Two options, left and right, each shown as a colored bar whose length gives its chance of paying and a number above it that gives the money it pays; the likelier option always pays less. On ambiguity trials a gray mask hides part of both bars. The participant picks one, waits, and a circle appears at the option that was rewarded: green if it was the one chosen, red otherwise; a win is paid in real money.
 
 **In the study:** The only task of the study, run in an fMRI session (40 trials) and in a TMS-EEG session (240 trials, with TMS over the right IPS, the right PPC or the vertex). A behavioral replication sample of 20 people did a changed version that is not in the dataset (see notes).
+
+**In the dataset:** [on004917](https://nemar.org/dataexplorer/detail?dataset_id=on004917) `pdm`
 
 ### Relation to the catalog
 

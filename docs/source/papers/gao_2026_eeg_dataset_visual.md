@@ -10,7 +10,7 @@ Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; F
 
 **Datasets:** NEMAR [nm000242](https://nemar.org/dataexplorer/detail?dataset_id=nm000242); Figshare [30227503](https://doi.org/10.6084/m9.figshare.30227503)
 
-**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.5)
+**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.6)
 
 **Sources:**
 
@@ -37,6 +37,8 @@ Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; F
 After a fixation cross, a color picture (a geometric figure, an animal or an everyday object) is shown for 4 s and the participant looks at it and memorizes it. After a brief mask the screen turns black and for 4 s the participant imagines the picture; a 'Rest' cue then tells them to stop and rest for 4 s. Nothing is responded and there is no feedback.
 
 **In the study:** The single paradigm of the paper, recorded in two sessions per participant. The paper speaks of three VI tasks (figure, animal and object imagery), one per image category, run in separate blocks with the same trial; they are modeled as one entry with the category as a manipulation.
+
+**In the dataset:** [nm000242](https://nemar.org/dataexplorer/detail?dataset_id=nm000242) `imagery`
 
 ### Relation to the catalog
 

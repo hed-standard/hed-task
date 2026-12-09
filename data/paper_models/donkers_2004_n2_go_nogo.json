@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks reflects conflict monitoring not response inhibition. Brain and Cognition, 56(2), 165-176.",
     "doi": "10.1016/j.bandc.2004.04.005",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -120,6 +121,7 @@
     {
       "task_label": "Go/no-go task (white go arrows, red no-go arrows)",
       "experiment": "The only experiment; one of its two tasks, run as seven consecutive blocks before or after the go/GO task, with the order randomised between participants.",
+      "dataset_tasks": [],
       "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is red the participant does not press. A plot of the force appears after a correct press, a black screen after an error.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1037,6 +1039,7 @@
     {
       "task_label": "Go/GO task (white go arrows, green GO arrows answered with maximal force)",
       "experiment": "The only experiment; the other of its two tasks, run as seven consecutive blocks before or after the go/no-go task, with the order randomised between participants. It was designed as a control with response conflict but no withholding.",
+      "dataset_tasks": [],
       "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is green the participant presses with that finger as hard as possible. A plot of the force appears after a correct press, a black screen after an error.",
       "game_type": {
         "value": "respond_to_rule",

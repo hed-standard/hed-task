@@ -10,7 +10,7 @@ Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Brusch
 
 **Datasets:** NEMAR [nm000322](https://nemar.org/dataexplorer/detail?dataset_id=nm000322); Figshare [10.6084/m9.figshare.27301629](https://doi.org/10.6084/m9.figshare.27301629)
 
-**Model file:** `data/paper_models/garro_2025_eeg_emg_dataset.json` (template version 0.5)
+**Model file:** `data/paper_models/garro_2025_eeg_emg_dataset.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Brusch
 The participant sits facing a panel of targets with the right hand resting on the knee. When one of three central targets lights up, the participant reaches out at a normal pace and touches it; the light goes off at contact, and the participant brings the hand back to the knee. The experimenter starts the next trial when the participant is ready. This is done without and with an arm exoskeleton that supports the arm against gravity at a low or a high level.
 
 **In the study:** The only task of the study, run in three assistance conditions (unassisted, low and high exoskeleton assistance) in a randomized order.
+
+**In the dataset:** [nm000322](https://nemar.org/dataexplorer/detail?dataset_id=nm000322) `imagery`
 
 ### Relation to the catalog
 

@@ -10,7 +10,7 @@ He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., &amp; Li, H. (202
 
 **Datasets:** NEMAR [nm000251](https://nemar.org/dataset/nm000251); Zenodo [14696348](https://doi.org/10.5281/zenodo.14696348)
 
-**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.5)
+**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.6)
 
 **Sources:**
 
@@ -39,6 +39,8 @@ He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., &amp; Li, H. (202
 A Mandarin word or sentence appears on the screen and the participant reads it aloud, slowly and clearly, while his voice is recorded. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he reads it within 5 s.
 
 **In the study:** One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.
+
+**In the dataset:** [nm000251](https://nemar.org/dataexplorer/detail?dataset_id=nm000251) `vocalized`
 
 ### Relation to the catalog
 
@@ -131,6 +133,8 @@ A Mandarin word or sentence appears on the screen and the participant mouths it:
 
 **In the study:** One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.
 
+**In the dataset:** [nm000251](https://nemar.org/dataexplorer/detail?dataset_id=nm000251) `mimed`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no speech articulation task. Mimed speech has the same game type (Make a movement) as vocalized speech and differs only in that the voice is not used; the two could be one task with voicing as a condition. It is kept as its own entry because the paper and the dataset (task-mimed) treat it as a separate task run in separate rounds, and because its measurements differ (no audio). The paper also calls it covert or silently attempted speech; it is not imagined speech.
@@ -218,6 +222,8 @@ Not stated: the order of the speech modes and of the rounds, whether the partici
 A Mandarin word or sentence appears on the screen and the participant imagines saying it, without any sound or movement of the mouth or face. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he imagines saying it within 5 s.
 
 **In the study:** One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.
+
+**In the dataset:** [nm000251](https://nemar.org/dataexplorer/detail?dataset_id=nm000251) `imagined`
 
 ### Relation to the catalog
 

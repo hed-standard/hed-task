@@ -10,7 +10,7 @@ Wimmer, G. E., Liu, Y., McNamee, D. C., &amp; Dolan, R. J. (2023). Distinct repl
 
 **Datasets:** NEMAR [on004398](https://nemar.org/dataexplorer/detail?dataset_id=on004398); OpenNeuro [ds004398](https://openneuro.org/datasets/ds004398)
 
-**Model file:** `data/paper_models/wimmer_2023_distinct_replay_signatures.json` (template version 0.5)
+**Model file:** `data/paper_models/wimmer_2023_distinct_replay_signatures.json` (template version 0.6)
 
 **Sources:**
 
@@ -53,6 +53,8 @@ Wimmer, G. E., Liu, Y., McNamee, D. C., &amp; Dolan, R. J. (2023). Distinct repl
 A picture is shown in the centre of the screen. After it disappears the participant picks its correct name from two alternatives. Each of the 12 path pictures is shown many times.
 
 **In the study:** Session 2 (MEG), first task, before the structure learning task. Its recordings train the classifiers for the 12 path pictures used in the replay analyses.
+
+**In the dataset:** [on004398](https://nemar.org/dataexplorer/detail?dataset_id=on004398) `loc`
 
 ### Relation to the catalog
 
@@ -143,6 +145,8 @@ The localizer is described in two sentences; its timing, the number of presentat
 On each trial the participant chooses one of two shapes and then sees the three pictures of the path that shape leads to, pressing a button for the side of the screen each picture is on; there are no reward points. The goal is to learn which three pictures, in which order, follow each of the eight shapes. After each block of 20 trials, each shape is shown in turn and the participant picks the first, second and third picture of its path from four choices each, then rates confidence.
 
 **In the study:** Run in both sessions: in session 1 with training pictures, in session 2 (MEG) after the localizer with the localizer pictures. Each run is two blocks of 20 exploration trials, each followed by eight memory test trials.
+
+**In the dataset:** [on004398](https://nemar.org/dataexplorer/detail?dataset_id=on004398) `struct`
 
 ### Relation to the catalog
 
@@ -255,6 +259,8 @@ The session 2 run is said to be the same as the session 1 run, with the new pict
 Each trial shows a pair of shapes from one of two worlds, with 1x or 5x above them for the stakes. After a delay the participant chooses a shape, sees the three pictures of its path one after another, pressing a button for the side of the screen each picture is on, and then the reward points (0 to 9) at the end of that path. Each world has two pairs of shapes that lead to the same two paths, and the points at the end of each path drift over trials, so the participant must track which path pays more and choose the shape that leads to it from whichever pair is shown.
 
 **In the study:** The primary task, in session 2 (MEG): 6 blocks of 24 trials after the structure learning task, with path memory tests after each block. A short version (mean 50 trials) with other pictures ended session 1.
+
+**In the dataset:** [on004398](https://nemar.org/dataexplorer/detail?dataset_id=on004398) `rew`
 
 ### Relation to the catalog
 

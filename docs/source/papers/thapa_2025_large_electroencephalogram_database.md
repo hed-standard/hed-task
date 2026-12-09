@@ -10,7 +10,7 @@ Thapa, B. R., Boggess, J., &amp; Bae, J. (2025). A large electroencephalogram da
 
 **Datasets:** NEMAR [nm000324](https://nemar.org/dataexplorer/detail?dataset_id=nm000324); Figshare [10.6084/m9.figshare.28632599](https://doi.org/10.6084/m9.figshare.28632599)
 
-**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.5)
+**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.6)
 
 **Sources:**
 
@@ -35,6 +35,8 @@ Thapa, B. R., Boggess, J., &amp; Bae, J. (2025). A large electroencephalogram da
 Four cups stand on the desk, two with water and two empty. After a 'start' audio cue the participant, whenever they like within 12 seconds, picks any one of the cups with the right hand; a water cup is sipped from and then set on a red square, an empty cup is set on the square directly. After the 'end' cue the participant puts the cup back and rests the hands until the next trial.
 
 **In the study:** The only task of the study, run on one to three days per participant.
+
+**In the dataset:** [nm000324](https://nemar.org/dataexplorer/detail?dataset_id=nm000324) `imagery`
 
 ### Relation to the catalog
 

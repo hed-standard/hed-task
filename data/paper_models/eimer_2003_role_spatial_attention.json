@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in the processing of facial expression: An ERP study of rapid brain responses to six basic emotions. Cognitive, Affective, & Behavioral Neuroscience, 3(2), 97-110.",
     "doi": "10.3758/CABN.3.2.97",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -70,6 +71,7 @@
     {
       "task_label": "Emotion task",
       "experiment": "The only experiment; one of its two halves (12 blocks). Physically identical displays to the lines task.",
+      "dataset_tasks": [],
       "summary": "Two identical faces appear briefly left and right of fixation, with two small lines near fixation. The participant presses a left-hand or right-hand button to say whether the faces show an emotional or a neutral expression, ignoring the lines.",
       "game_type": {
         "value": "respond_to_rule",
@@ -852,6 +854,7 @@
     {
       "task_label": "Lines task",
       "experiment": "The only experiment; the other of its two halves (12 blocks). Physically identical displays to the emotion task.",
+      "dataset_tasks": [],
       "summary": "The same displays of two faces and two small lines appear. The participant attends to the two lines near fixation and presses a left-hand or right-hand button to say whether they are the same length or different, ignoring the faces.",
       "game_type": {
         "value": "respond_to_rule",

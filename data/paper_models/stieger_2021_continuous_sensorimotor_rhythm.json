@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Stieger, J. R., Engel, S. A., & He, B. (2021). Continuous sensorimotor rhythm based brain computer interface learning in a large population. Scientific Data, 8, 98.",
     "doi": "10.1038/s41597-021-00883-1",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000339",
-        "url": "https://nemar.org/dataset/nm000339"
+        "url": "https://nemar.org/dataset/nm000339",
+        "tasks_not_modeled": []
       },
       {
         "repository": "figshare",
         "id": "10.6084/m9.figshare.13123148",
-        "url": "https://doi.org/10.6084/m9.figshare.13123148"
+        "url": "https://doi.org/10.6084/m9.figshare.13123148",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -162,6 +164,13 @@
     {
       "task_label": "Left/right cursor control (LR)",
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000339",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A yellow bar appears at the left or right edge of the screen; then a pink ball appears in the centre. The participant imagines the left or the right hand opening and closing, and the ball moves sideways under the control of their EEG until it touches an edge or 6 s pass.",
       "game_type": {
         "value": "imagine_action",
@@ -826,6 +835,13 @@
     {
       "task_label": "Up/down cursor control (UD)",
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000339",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A yellow bar appears at the top or bottom edge of the screen; then a pink ball appears in the centre. The participant imagines both hands opening and closing to move the ball up, or rests and clears the mind to move it down, until it touches an edge or 6 s pass.",
       "game_type": {
         "value": "imagine_action",
@@ -1490,6 +1506,13 @@
     {
       "task_label": "Two-dimensional cursor control (2D)",
       "experiment": "One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000339",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A yellow bar appears at one of the four edges of the screen; then a pink ball appears in the centre. The participant uses the four instructed imageries (left hand, right hand, both hands, rest) to steer the ball in two dimensions until it touches an edge or 6 s pass.",
       "game_type": {
         "value": "imagine_action",

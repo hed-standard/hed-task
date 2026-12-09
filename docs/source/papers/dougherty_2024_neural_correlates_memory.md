@@ -10,7 +10,7 @@ Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Br
 
 **Datasets:** NEMAR [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706); OpenNeuro [ds004706](https://openneuro.org/datasets/ds004706)
 
-**Model file:** `data/paper_models/dougherty_2024_neural_correlates_memory.json` (template version 0.5)
+**Model file:** `data/paper_models/dougherty_2024_neural_correlates_memory.json` (template version 0.6)
 
 **Sources:**
 
@@ -50,6 +50,8 @@ Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Br
 Riding a bicycle through a virtual town with a game controller, the participant goes to each of the 17 businesses in turn as on-screen instructions name them. Nothing is delivered and nothing is to be remembered; an arrow on the street shows the way if the participant takes longer than 12 s.
 
 **In the study:** Done once, at the start of the first session, before the first delivery day.
+
+**In the dataset:** [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierClosedLoop`, [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierReadOnly`
 
 ### Relation to the catalog
 
@@ -123,6 +125,8 @@ The paper does not say whether EEG was analyzed or recorded in usable form durin
 The participant rides a bicycle through a virtual town to a series of named businesses. On reaching each of the first 15, a word naming the item delivered there is shown and spoken. At the 16th business the screen goes black, a beep sounds, and the participant has 90 s to say aloud as many of the day's 15 items as possible, in any order.
 
 **In the study:** The main task: 10 delivery days per session (two blocks of five), 8 in the first session (a first block of one practice and two test days); 27 to 77 test delivery days per participant over three to eight sessions. Each delivery day is followed by the cued recall task, and each block of five by cumulative free recall, modeled as separate entries.
+
+**In the dataset:** [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierClosedLoop`, [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierReadOnly`
 
 ### Relation to the catalog
 
@@ -238,6 +242,8 @@ Each business of the day is shown on screen for 6 s, one at a time in random ord
 
 **In the study:** After the immediate free recall of each delivery day.
 
+**In the dataset:** [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierClosedLoop`, [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierReadOnly`
+
 ### Relation to the catalog
 
 **New variant of [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md).** Cued recall of an item from the place where it was learned; nearest to the object-location pairs variant, but the pairs are a delivered word and a business in a navigated town, and the test follows a free recall of the same items.
@@ -331,6 +337,8 @@ The paper reports cued recall only as a way to sort items in cumulative recall; 
 The participant is asked to recall the items from the previous five delivery days and has 2 minutes to say aloud as many as possible, in any order.
 
 **In the study:** After each block of five delivery days (after the first three in the first session), twice per session.
+
+**In the dataset:** [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierClosedLoop`, [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706) `NiclsCourierReadOnly`
 
 ### Relation to the catalog
 

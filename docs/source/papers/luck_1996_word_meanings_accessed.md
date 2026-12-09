@@ -8,7 +8,7 @@ Luck, S. J., Vogel, E. K., &amp; Shapiro, K. L. (1996). Word meanings can be acc
 
 **Paper:** DOI [10.1038/383616a0](https://doi.org/10.1038/383616a0); [full text read](https://doi.org/10.1038/383616a0)
 
-**Model file:** `data/paper_models/luck_1996_word_meanings_accessed.json` (template version 0.5)
+**Model file:** `data/paper_models/luck_1996_word_meanings_accessed.json` (template version 0.6)
 
 **Sources:**
 

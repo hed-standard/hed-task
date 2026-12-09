@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., & Becerra, L. (2015). Specificity of hemodynamic brain responses to painful stimuli: a functional near-infrared spectroscopy study. Scientific Reports, 5, 9469.",
     "doi": "10.1038/srep09469",
@@ -9,12 +9,31 @@
       {
         "repository": "NEMAR",
         "id": "on005776",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005776"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005776",
+        "tasks_not_modeled": [
+          {
+            "task_label": "FingerTapping",
+            "why": "The paper does not describe a task of this name, so the model has no entry for it."
+          },
+          {
+            "task_label": "Imagery",
+            "why": "The paper does not describe a task of this name, so the model has no entry for it."
+          },
+          {
+            "task_label": "Resting",
+            "why": "The paper does not describe a task of this name, so the model has no entry for it."
+          },
+          {
+            "task_label": "Thermal",
+            "why": "The paper does not describe a task of this name, so the model has no entry for it."
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
         "id": "ds005776",
-        "url": "https://openneuro.org/datasets/ds005776"
+        "url": "https://openneuro.org/datasets/ds005776",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -141,6 +160,13 @@
     {
       "task_label": "Innocuous and noxious electrical stimulation of the left thumb",
       "experiment": "The only task the paper analyzes: the fNIRS run of electrical stimuli.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005776",
+          "task_label": "Electrical",
+          "note": ""
+        }
+      ],
       "summary": "Electrodes on the left thumb deliver 5-second trains of 5 Hz electrical current, half at a level the participant earlier rated 3 of 10 (not painful) and half at a level rated 7 of 10 (painful), in random order with 25 s of rest after each. No response is described: the participant receives the stimuli while fNIRS records over the sensorimotor and frontal cortex.",
       "game_type": {
         "value": "experience_passively",
@@ -642,6 +668,7 @@
     {
       "task_label": "Pain rating of rising electrical stimulation (current setting)",
       "experiment": "Before the fNIRS run, to set the two currents used in it.",
+      "dataset_tasks": [],
       "summary": "Electrical stimulation of the left thumb starts at 0.7 mA and is raised in 0.05 mA steps; the participant says when it reaches a pain level of 3 and then of 7 on a 0 to 10 scale. The two currents are used in the experiment.",
       "game_type": {
         "value": "report_on_self",

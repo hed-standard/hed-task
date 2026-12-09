@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Ghassemi, M. M., Moody, B. E., Lehman, L. H., Song, C., Li, Q., Sun, H., Mark, R. G., Westover, M. B., & Clifford, G. D. (2018). You Snooze, You Win: the PhysioNet/Computing in Cardiology Challenge 2018. Computing in Cardiology, 45, 1-4.",
     "doi": "10.22489/CinC.2018.049",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000225",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000225"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000225",
+        "tasks_not_modeled": []
       },
       {
         "repository": "PhysioNet",
         "id": "challenge-2018",
-        "url": "https://physionet.org/content/challenge-2018/1.0.0/"
+        "url": "https://physionet.org/content/challenge-2018/1.0.0/",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -69,7 +71,7 @@
           "what": "overnight sleep recording",
           "task_label": "Overnight polysomnographic sleep recording",
           "catalog_task": "",
-          "note": "Recording time 7.7 h (SD 0.7), time in bed 7.5 h, sleep time 6.2 h (Table 1)."
+          "note": "Recording time 7.7 h (SD 0.7), time in bed 7.5 h (SD 0.7), sleep time 6.2 h (SD 1.2) (Table 1)."
         }
       ]
     }
@@ -78,7 +80,14 @@
     {
       "task_label": "Overnight polysomnographic sleep recording",
       "experiment": "The only recording of the study: clinical overnight sleep studies at the MGH Sleep Lab, analysed retrospectively and released as the data of the PhysioNet/Computing in Cardiology Challenge 2018 on the detection of arousals during sleep.",
-      "summary": "A patient spends the night in the hospital sleep laboratory with sensors attached and sleeps; nothing is shown and nothing is asked. Afterwards a scorer labels each 30-second stretch with a sleep stage and marks arousals and breathing events.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000225",
+          "task_label": "sleep",
+          "note": ""
+        }
+      ],
+      "summary": "A patient spends the night in the hospital sleep laboratory with sensors attached and sleeps; nothing is shown and nothing is asked. Afterwards a scorer labels each 30-second stretch with a sleep stage and marks arousals, classed by cause (apneas and hypopneas among them).",
       "game_type": {
         "value": "be_observed",
         "basis": "inferred",
@@ -305,7 +314,7 @@
       "settings": [
         {
           "setting": "session_duration",
-          "value": "7.7 (SD 0.7); time in bed 7.5 (SD 0.7); sleep time 6.2 (SD 1.2)",
+          "value": "7.7 (SD 0.7)",
           "unit": "h",
           "basis": "stated",
           "evidence": [
@@ -313,14 +322,9 @@
               "source": "paper",
               "where": "Table 1",
               "quote": "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"
-            },
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "Time in bed (h)"
             }
           ],
-          "reasoning": "The length of a clinical overnight study; it is reported as measured, not set by the study."
+          "reasoning": "The length of a clinical overnight study, taken as the recording time; it is reported as measured, not set by the study. Time in bed and sleep time are results of the night, not its length, and are given in the note of the session part."
         }
       ],
       "material": "None presented: the patient sleeps through a night in the sleep laboratory while EEG, EOG, chin EMG, respiration, airflow, oxygen saturation and ECG are recorded; some patients wear CPAP for part or all of the night.",
@@ -335,7 +339,7 @@
       "procedure": [
         {
           "text": "The patient comes to the hospital sleep laboratory for an overnight study, either to diagnose a sleep disorder or to be treated with CPAP for part (split night) or all of the night.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -353,7 +357,7 @@
               "quote": "All night CPAP"
             }
           ],
-          "reasoning": ""
+          "reasoning": "Table 1 gives the reasons for visit only by name; that split night means CPAP for part of the night is the usual clinical meaning of the term."
         },
         {
           "text": "Technicians attach polysomnography sensors following the AASM standards: six EEG channels, one EOG channel, chin EMG, chest and abdominal respiration belts, airflow, oxygen saturation and one ECG lead.",
@@ -385,7 +389,7 @@
           "reasoning": "The paper describes clinical sleep studies and mentions no stimulus, task or instruction; that nothing was presented or asked is inferred from that silence and from the clinical purpose."
         },
         {
-          "text": "Afterwards one of seven scorers labels each 30-second epoch as wake, N1, N2, N3 or REM, and marks arousals by type (spontaneous, respiratory effort related, bruxism, snoring, periodic leg movement and others) and breathing events (apneas, hypopneas).",
+          "text": "Afterwards one of seven scorers labels each 30-second epoch as wake, N1, N2, N3 or REM, and marks arousals, each classed by cause: spontaneous, RERA, bruxism, hypoventilation, hypopnea, apnea (central, obstructive, mixed), vocalization, snore, periodic leg movement, Cheyne-Stokes breathing or partial airway obstruction.",
           "basis": "stated",
           "evidence": [
             {
@@ -436,13 +440,18 @@
           "reasoning": ""
         },
         {
-          "text": "Respiratory events: central, obstructive and mixed apneas, hypopneas",
+          "text": "Apnea and hypopnea arousals (central, obstructive and mixed apneas, hypopneas), counted by the Challenge as non-target arousals",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "2.2. Expert Labeling",
               "quote": "hypopneas, apneas (central, obstructive and mixed)"
+            },
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Number of non-target arousals"
             }
           ],
           "reasoning": ""
@@ -464,7 +473,7 @@
       ],
       "participants": {
         "n": 1983,
-        "description": "1,983 patients of the MGH Sleep Lab (994 in the training set, 989 in the test set); age 55 (SD 14.4) years; 65% male; BMI 33 (SD 7.6); apnea-hypopnea index 19 (SD 14.4). Reason for visit: diagnostic 41.8%, split-night CPAP 38.35%, all-night CPAP 19.85%. Many took medication (for example hypertension drugs 40.9%, sleep aids 28.3%, antidepressants 26.1%, benzodiazepines 16.1%)."
+        "description": "1,983 patients of the MGH Sleep Lab (994 in the training set, 989 in the test set); age 55 (SD 14.4) years; 65% male; BMI 33 (SD 7.6); apnea-hypopnea index 19 (SD 14.4); Epworth Sleepiness Scale 8.6 (SD 5.3). Reason for visit: diagnostic 41.8%, split-night CPAP 38.35%, all-night CPAP 19.85%. Many took medication (for example hypertension drugs 40.9%, sleep aids 28.3%, antidepressants 26.1%, benzodiazepines 16.1%)."
       },
       "recording": [
         "EEG (6 channels: F3-M2, F4-M1, C3-M2, C4-M1, O1-M2, O2-M1)",
@@ -485,7 +494,7 @@
         }
       ],
       "game_model_limits": "Be observed has no rule questions, so the model does not say what sets this recording apart from other Be observed recordings: a rule question would have had to ask how long the observed period is (a whole night here, as against minutes or days), whether the state is natural sleep, illness or a drug, and whether anything is applied to the participant that is not a stimulus to perceive, such as the CPAP worn for part or all of the night by about 58% of the patients. The environment value clinical_setting is defined by a ward or an operating room; a hospital sleep laboratory is taken to belong to it.",
-      "notes": "The paper is a Challenge report and says little about the recording night itself: it does not say what the patients were told, when lights went out, whether audio or video was recorded for these studies, or at what point of the night CPAP started in the split-night studies. Payment is not mentioned; these were clinical visits. The 30-second epochs are units of scoring, not trials. The arousal labels of the 989 test recordings are withheld. No process of data/process_details.json names sleep or arousal from sleep, so no process is listed. Dataset files that differ from the paper: (1) README.md line 21 says the EEG montage is referenced against the contralateral mastoids (M1/M2), and .nemar/metadata.json line 6 says a referential mastoid montage, while the paper (2.1) says EEG and EOG were referenced to the contralateral ear lobe (its channel names use M1/M2). (2) README.md lines 40-44 and participants.json lines 45-56 list only four arousal types (RERA, spontaneous, snore, PLM), while the paper (2.2, Table 2) also has bruxism (30), Cheyne-Stokes breathing (3), hypoventilation (4), noise (1), partial airway obstruction (11) and vocalizations. (3) participants.json lines 30-44 call n_wake, n_n1, n_n2, n_n3 and n_rem the number of 30-second epochs per stage, but the values cannot be epoch counts: participants.tsv line 2 (sub-tr030005, 7.15 h) has 29+37+26+5+3 = 100 epochs, 50 minutes; and the training means (wake 23.7, N1 43.4, N2 38.8, N3 12.0, REM 6.8) do not match the stage percentages of the paper's Table 2 (wake 28.0, N1 19.6, N2 51.0, N3 14.0, REM 15.5). The event counts of participants.tsv do match Table 2 (RERA 43,822; spontaneous 70; snore 28; PLM 36; hypopnea 56,936; central 22,763; mixed 2,641; obstructive 32,547). (4) README.md line 16 and .nemar/metadata.json line 5 describe the patients as having suspected (mainly obstructive) sleep apnea; the paper gives only the reason for visit (diagnostic, split-night CPAP, all-night CPAP) and does not name the suspected disorder. (5) dataset_description.json line 2 names the dataset Training although it holds the test set too, and lines 19-22 list NIBIB grants and MathWorks, while the paper names NIH grant R01-GM104987 (probably the funding of the BIDS conversion, a guess). Not in the paper but not contradicting it: the age range 18-93 (README.md line 15, consistent with participants.tsv), the hypopnea criterion of at least 30% flow reduction (README.md line 38), and that updated arousal annotations supersede the originals (README.md line 61)."
+      "notes": "The paper is a Challenge report and says little about the recording night itself: it does not say what the patients were told, when lights went out, whether audio or video was recorded for these studies, or at what point of the night CPAP started in the split-night studies. Payment is not mentioned; these were clinical visits. The patients completed the Epworth Sleepiness Scale (Table 1), a self-report questionnaire; when it was given is not stated, and as a clinical intake measure it is not modeled as a task. The 30-second epochs are units of scoring, not trials. The arousal labels of the 989 test recordings are withheld. No process of data/process_details.json names sleep or arousal from sleep, so no process is listed. Dataset files that differ from the paper: (1) README.md line 21 says the EEG montage is referenced against the contralateral mastoids (M1/M2), and .nemar/metadata.json line 6 says a referential mastoid montage, while the paper (2.1) says EEG and EOG were referenced to the contralateral ear lobe (its channel names use M1/M2). (2) README.md lines 40-44 and participants.json lines 45-56 list only four arousal types (RERA, spontaneous, snore, PLM), while the paper (2.2, Table 2) also has bruxism (30), Cheyne-Stokes breathing (3), hypoventilation (4), noise (1), partial airway obstruction (11) and vocalizations. (3) participants.json lines 30-44 call n_wake, n_n1, n_n2, n_n3 and n_rem the number of 30-second epochs per stage, but the values cannot be epoch counts: participants.tsv line 2 (sub-tr030005, 7.15 h) has 29+37+26+5+3 = 100 epochs, 50 minutes; and the training means (wake 23.7, N1 43.4, N2 38.8, N3 12.0, REM 6.8) do not match the stage percentages of the paper's Table 2 (wake 28.0, N1 19.6, N2 51.0, N3 14.0, REM 15.5). The event counts of participants.tsv do match Table 2 (RERA 43,822; spontaneous 70; snore 28; PLM 36; hypopnea 56,936; central 22,763; mixed 2,641; obstructive 32,547). (4) README.md line 16 and .nemar/metadata.json line 5 describe the patients as having suspected (mainly obstructive) sleep apnea; the paper gives only the reason for visit (diagnostic, split-night CPAP, all-night CPAP) and does not name the suspected disorder. (5) dataset_description.json line 2 names the dataset Training although it holds the test set too, and lines 19-22 list NIBIB grants and MathWorks, while the paper names NIH grant R01-GM104987 (probably the funding of the BIDS conversion, a guess). Not in the paper but not contradicting it: the age range 18-93 (README.md line 15, consistent with participants.tsv), the hypopnea criterion of at least 30% flow reduction (README.md line 38), and that updated arousal annotations supersede the originals (README.md line 61)."
     }
   ]
 }

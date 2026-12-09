@@ -10,7 +10,7 @@ Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi,
 
 **Datasets:** NEMAR [on006459](https://nemar.org/dataexplorer/detail?dataset_id=on006459); OpenNeuro [ds006459](https://openneuro.org/datasets/ds006459); NEMAR [on006460](https://nemar.org/dataexplorer/detail?dataset_id=on006460); OpenNeuro [ds006460](https://openneuro.org/datasets/ds006460)
 
-**Model file:** `data/paper_models/anderson_2025_high_density_multidistance.json` (template version 0.5)
+**Model file:** `data/paper_models/anderson_2025_high_density_multidistance.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi,
 Color words printed in colored letters appear on a black screen, in 18-s blocks of six 3-s trials. In congruent blocks two words appear and the participant presses the left or right arrow key for the word printed in the color it names. In incongruent blocks one word appears with three words above it, and the participant presses the left, up or right arrow key for the top word that names the print color of the lower word; every word is printed in a color other than the one it names.
 
 **In the study:** The only task of the study, run twice in one session, once with a sparse 30 mm grid fNIRS array and once with a high-density multidistance array over the prefrontal cortex.
+
+**In the dataset:** [on006459](https://nemar.org/dataexplorer/detail?dataset_id=on006459) `WordStroop`, [on006460](https://nemar.org/dataexplorer/detail?dataset_id=on006460) `WordStroop`
 
 ### Relation to the catalog
 

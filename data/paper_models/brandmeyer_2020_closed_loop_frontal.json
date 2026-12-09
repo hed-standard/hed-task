@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
     "doi": "10.3389/fnhum.2020.00246",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004350",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004350"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004350",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004350",
-        "url": "https://openneuro.org/datasets/ds004350"
+        "url": "https://openneuro.org/datasets/ds004350",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -257,6 +259,7 @@
     {
       "task_label": "Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback)",
       "experiment": "The training of the study: eight daily sessions over two weeks, each a 1-min start baseline, six 5-min feedback blocks and an end baseline. Half the participants saw feedback of their own frontal theta; the other half saw a replay of their matched partner's feedback (sham).",
+      "dataset_tasks": [],
       "summary": "The participant sits in front of a screen showing a square and keeps attention on the breath, using one of three taught strategies (sensations at the nostrils, the rise and fall of the abdomen, or silent counting of breaths to 10), and brings attention back to the breath when the mind wanders. The square turns a deeper blue as frontal theta at Fz rises and darker toward black as it falls; the participant tries to keep it saturated blue for as long as possible.",
       "game_type": {
         "value": "hold_state",
@@ -918,6 +921,23 @@
     {
       "task_label": "N-back task, 1- to 3-back (dataset label NB)",
       "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004350",
+          "task_label": "NB1",
+          "note": "The n-back task at 1-back: the number in the label is how many items back the item to match is."
+        },
+        {
+          "dataset_id": "on004350",
+          "task_label": "NB2",
+          "note": "The n-back task at 2-back: the number in the label is how many items back the item to match is."
+        },
+        {
+          "dataset_id": "on004350",
+          "task_label": "NB3",
+          "note": "The n-back task at 3-back: the number in the label is how many items back the item to match is."
+        }
+      ],
       "summary": "Letters (A, B, C or D) appear one at a time in the middle of the screen. The participant presses the space bar whenever the letter is the same as the one 1, 2 or 3 letters back, depending on the condition, and otherwise does nothing.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1560,6 +1580,13 @@
     {
       "task_label": "Sustained Attention to Response Task, SART (dataset label SART)",
       "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004350",
+          "task_label": "SART",
+          "note": ""
+        }
+      ],
       "summary": "Digits from 0 to 9 appear one at a time, every 2 s. The participant presses the space bar for every digit except 3, for which no key is pressed.",
       "game_type": {
         "value": "respond_to_rule",
@@ -2160,6 +2187,13 @@
     {
       "task_label": "Local-global task (dataset label LG)",
       "experiment": "Executive functioning battery, run on day 1 before training and on day 8 after it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004350",
+          "task_label": "LG",
+          "note": ""
+        }
+      ],
       "summary": "A large H or T made of small Hs or Ts appears on the screen. In some blocks the participant presses the H or T key for the large letter, in others for the small letters; the figure stays until the key is pressed.",
       "game_type": {
         "value": "respond_to_rule",

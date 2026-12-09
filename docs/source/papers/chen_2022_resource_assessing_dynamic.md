@@ -10,7 +10,7 @@ Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., &amp; Wu, H. (2022). A
 
 **Datasets:** NEMAR [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766); OpenNeuro [ds003766](https://openneuro.org/datasets/ds003766)
 
-**Model file:** `data/paper_models/chen_2022_resource_assessing_dynamic.json` (template version 0.5)
+**Model file:** `data/paper_models/chen_2022_resource_assessing_dynamic.json` (template version 0.6)
 
 **Sources:**
 
@@ -113,6 +113,8 @@ Two food pictures appear in the upper left and upper right corners of the screen
 
 **In the study:** Session 2 of the single experimental visit; preceded by ratings of the same food pictures.
 
+**In the dataset:** [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766) `foodchoice`
+
 ### Relation to the catalog
 
 **New task.** No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not.
@@ -199,6 +201,8 @@ Not stated in the paper: the wording of the instruction (beyond choosing the pre
 A picture of an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.
 
 **In the study:** Session 3 of the single experimental visit.
+
+**In the dataset:** [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766) `imagechoice`
 
 ### Relation to the catalog
 
@@ -292,6 +296,8 @@ Not stated in the paper: the wording of the instruction, any emphasis on speed o
 A written Chinese word naming an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.
 
 **In the study:** Session 4 of the single experimental visit.
+
+**In the dataset:** [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766) `wordchoice`
 
 ### Relation to the catalog
 

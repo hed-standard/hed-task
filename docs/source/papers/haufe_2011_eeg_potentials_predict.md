@@ -10,7 +10,7 @@ Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., &amp; Blankert
 
 **Datasets:** NEMAR [nm000243](https://nemar.org/dataexplorer/detail?dataset_id=nm000243); BNCI Horizon BNCI2016-002
 
-**Model file:** `data/paper_models/haufe_2011_eeg_potentials_predict.json` (template version 0.5)
+**Model file:** `data/paper_models/haufe_2011_eeg_potentials_predict.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., &amp; Blankert
 The participant sits in a driving simulator with a steering wheel and gas and brake pedals and drives a racing car on a three-monitor screen, keeping within 20 m of a computer-driven car ahead at 100 km/h on a road with sharp curves and oncoming traffic; a colored circle shows green when close enough and yellow otherwise. Every 20 to 40 s the car ahead brakes hard with flashing brake lights, and the participant has to brake at once to avoid hitting it.
 
 **In the study:** The only task of the study, driven in three blocks of 45 minutes.
+
+**In the dataset:** [nm000243](https://nemar.org/dataexplorer/detail?dataset_id=nm000243) `p300`
 
 ### Relation to the catalog
 

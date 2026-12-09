@@ -638,7 +638,7 @@ def main() -> None:
     print("Generating docs/source/papers/ ...")
     n = paper_pages.generate(docs_dir, data_dir, paper_models, processes_by_id)
     total += n
-    print(f"  Wrote {n} paper model files (index, vocabulary_gaps, {len(paper_models)} paper pages).")
+    print(f"  Wrote {n} paper model files (index, vocabulary_gaps, nemar_datasets, {len(paper_models)} paper pages).")
     n = eeg_many_labs_page.generate(docs_dir, data_dir, paper_models)
     total += n
     print(f"  Wrote {n} page of the #EEGManyLabs origin papers (eeg_many_labs).")

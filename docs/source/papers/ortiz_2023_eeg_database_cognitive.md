@@ -10,7 +10,7 @@ Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., &
 
 **Datasets:** NEMAR [nm000320](https://nemar.org/dataset/nm000320); figshare [10.6084/m9.figshare.21185362](https://doi.org/10.6084/m9.figshare.21185362)
 
-**Model file:** `data/paper_models/ortiz_2023_eeg_database_cognitive.json` (template version 0.5)
+**Model file:** `data/paper_models/ortiz_2023_eeg_database_cognitive.json` (template version 0.6)
 
 **Sources:**
 
@@ -51,6 +51,8 @@ Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., &
 The participant stands in a lower-limb exoskeleton with crutches. On the spoken command 'Imagine' the exoskeleton starts walking for them, and for about 20 seconds they concentrate on imagining, and feeling, the movement of their legs. Nothing is said or pressed; the EEG is recorded.
 
 **In the study:** Both scenarios: Experience (flat ground, 16 trials) and Slopes (ramp of 1 to 4 degrees, 8 of 16 trials). It is one of three mental tasks of each trial, with relax and regressive count.
+
+**In the dataset:** [nm000320](https://nemar.org/dataexplorer/detail?dataset_id=nm000320) `imagery`
 
 ### Relation to the catalog
 
@@ -152,6 +154,8 @@ Imagining and walking are modeled as one game: the exoskeleton walks for the par
 While the exoskeleton walks for them, the participant hears a spoken command and silently counts backwards from a large number, such as 900, in steps of 5 to 10, for about 20 seconds. The answers are not said or checked; the EEG is recorded.
 
 **In the study:** Both scenarios: Experience (flat ground, 16 trials, right after the motor imagery period of each trial) and Slopes (8 of 16 ramp trials). It is the distracting task against which attention to gait is assessed.
+
+**In the dataset:** [nm000320](https://nemar.org/dataexplorer/detail?dataset_id=nm000320) `imagery`
 
 ### Relation to the catalog
 

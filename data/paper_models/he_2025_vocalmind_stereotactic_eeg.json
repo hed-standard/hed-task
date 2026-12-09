@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000251",
-        "url": "https://nemar.org/dataset/nm000251"
+        "url": "https://nemar.org/dataset/nm000251",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Zenodo",
         "id": "14696348",
-        "url": "https://doi.org/10.5281/zenodo.14696348"
+        "url": "https://doi.org/10.5281/zenodo.14696348",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -123,6 +125,13 @@
     {
       "task_label": "Vocalized speech (dataset label vocalized)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "vocalized",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant reads it aloud, slowly and clearly, while his voice is recorded. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he reads it within 5 s.",
       "game_type": {
         "value": "produce_movement",
@@ -724,6 +733,13 @@
     {
       "task_label": "Mimed speech (dataset label mimed)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "mimed",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant mouths it: he moves his mouth and face as if speaking but makes no sound. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he mouths it within 5 s.",
       "game_type": {
         "value": "produce_movement",
@@ -1308,6 +1324,13 @@
     {
       "task_label": "Imagined speech (dataset label imagined)",
       "experiment": "One of three speech-mode tasks run with the same 20 words and 100 sentences, in rounds of words or sentences; the paper does not give the order of the rounds.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000251",
+          "task_label": "imagined",
+          "note": ""
+        }
+      ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant imagines saying it, without any sound or movement of the mouth or face. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he imagines saying it within 5 s.",
       "game_type": {
         "value": "imagine_action",

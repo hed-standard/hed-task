@@ -10,7 +10,7 @@ Stieger, J. R., Engel, S. A., &amp; He, B. (2021). Continuous sensorimotor rhyth
 
 **Datasets:** NEMAR [nm000339](https://nemar.org/dataset/nm000339); figshare [10.6084/m9.figshare.13123148](https://doi.org/10.6084/m9.figshare.13123148)
 
-**Model file:** `data/paper_models/stieger_2021_continuous_sensorimotor_rhythm.json` (template version 0.5)
+**Model file:** `data/paper_models/stieger_2021_continuous_sensorimotor_rhythm.json` (template version 0.6)
 
 **Sources:**
 
@@ -51,6 +51,8 @@ Stieger, J. R., Engel, S. A., &amp; He, B. (2021). Continuous sensorimotor rhyth
 A yellow bar appears at the left or right edge of the screen; then a pink ball appears in the centre. The participant imagines the left or the right hand opening and closing, and the ball moves sideways under the control of their EEG until it touches an edge or 6 s pass.
 
 **In the study:** One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.
+
+**In the dataset:** [nm000339](https://nemar.org/dataexplorer/detail?dataset_id=nm000339) `imagery`
 
 ### Relation to the catalog
 
@@ -140,6 +142,8 @@ Not stated in the paper: the order of targets within a run, how a hit or miss wa
 A yellow bar appears at the top or bottom edge of the screen; then a pink ball appears in the centre. The participant imagines both hands opening and closing to move the ball up, or rests and clears the mind to move it down, until it touches an edge or 6 s pass.
 
 **In the study:** One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.
+
+**In the dataset:** [nm000339](https://nemar.org/dataexplorer/detail?dataset_id=nm000339) `imagery`
 
 ### Relation to the catalog
 
@@ -233,6 +237,8 @@ Not stated in the paper: the order of targets within a run, how a hit or miss wa
 A yellow bar appears at one of the four edges of the screen; then a pink ball appears in the centre. The participant uses the four instructed imageries (left hand, right hand, both hands, rest) to steer the ball in two dimensions until it touches an edge or 6 s pass.
 
 **In the study:** One of the three BCI tasks run in every BCI session (baseline and 6-10 training sessions); LR, UD and 2D are run in separate blocks.
+
+**In the dataset:** [nm000339](https://nemar.org/dataexplorer/detail?dataset_id=nm000339) `imagery`
 
 ### Relation to the catalog
 

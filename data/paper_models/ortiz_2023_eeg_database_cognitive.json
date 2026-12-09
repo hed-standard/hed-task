@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000320",
-        "url": "https://nemar.org/dataset/nm000320"
+        "url": "https://nemar.org/dataset/nm000320",
+        "tasks_not_modeled": []
       },
       {
         "repository": "figshare",
         "id": "10.6084/m9.figshare.21185362",
-        "url": "https://doi.org/10.6084/m9.figshare.21185362"
+        "url": "https://doi.org/10.6084/m9.figshare.21185362",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -172,6 +174,13 @@
     {
       "task_label": "Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery)",
       "experiment": "Both scenarios: Experience (flat ground, 16 trials) and Slopes (ramp of 1 to 4 degrees, 8 of 16 trials). It is one of three mental tasks of each trial, with relax and regressive count.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000320",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "The participant stands in a lower-limb exoskeleton with crutches. On the spoken command 'Imagine' the exoskeleton starts walking for them, and for about 20 seconds they concentrate on imagining, and feeling, the movement of their legs. Nothing is said or pressed; the EEG is recorded.",
       "game_type": {
         "value": "imagine_action",
@@ -791,6 +800,13 @@
     {
       "task_label": "Regressive count while walking in the exoskeleton (dataset event regressive_count)",
       "experiment": "Both scenarios: Experience (flat ground, 16 trials, right after the motor imagery period of each trial) and Slopes (8 of 16 ramp trials). It is the distracting task against which attention to gait is assessed.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000320",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "While the exoskeleton walks for them, the participant hears a spoken command and silently counts backwards from a large number, such as 900, in steps of 5 to 10, for about 20 seconds. The answers are not said or checked; the EEG is recorded.",
       "game_type": {
         "value": "imagine_action",

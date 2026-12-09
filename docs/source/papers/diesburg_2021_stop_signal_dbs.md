@@ -10,7 +10,7 @@ Diesburg, D. A., Greenlee, J. D. W., &amp; Wessel, J. R. (2021). Cortico-subcort
 
 **Datasets:** NEMAR [nm000465](https://nemar.org/dataexplorer/detail?dataset_id=nm000465)
 
-**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.5)
+**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.6)
 
 **Sources:**
 
@@ -39,6 +39,8 @@ Diesburg, D. A., Greenlee, J. D. W., &amp; Wessel, J. R. (2021). Cortico-subcort
 The patient holds a button in each hand and wears earphones. Every 4 s a short low tone sounds in the left or the right ear, and the patient presses the button on that side as fast as possible. On one trial in three a higher tone sounds in both ears shortly after, and the patient tries to stop the press.
 
 **In the study:** The main experiment, run during awake DBS surgery after the leads were implanted; practiced in one 30-trial block before surgery.
+
+**In the dataset:** [nm000465](https://nemar.org/dataexplorer/detail?dataset_id=nm000465) `stopsignal`
 
 ### Relation to the catalog
 
@@ -143,6 +145,8 @@ Not stated in what was read: any reward or payment; what the between-block feedb
 The same tones as the main task without any stop signals: a short tone sounds in the left or the right ear and the patient presses the button on that side as fast as possible.
 
 **In the study:** Run during surgery after the cortical strips were placed and before the DBS leads were implanted, to confirm the strip placement.
+
+**In the dataset:** [nm000465](https://nemar.org/dataexplorer/detail?dataset_id=nm000465) `localizer`
 
 ### Relation to the catalog
 

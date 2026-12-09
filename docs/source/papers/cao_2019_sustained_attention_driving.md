@@ -10,7 +10,7 @@ Cao, Z., Chuang, C.-H., King, J.-K., &amp; Lin, C.-T. (2019). Multi-channel EEG 
 
 **Datasets:** NEMAR [nm000275](https://nemar.org/dataexplorer/detail?dataset_id=nm000275)
 
-**Model file:** `data/paper_models/cao_2019_sustained_attention_driving.json` (template version 0.5)
+**Model file:** `data/paper_models/cao_2019_sustained_attention_driving.json` (template version 0.6)
 
 **Sources:**
 
@@ -36,6 +36,8 @@ Cao, Z., Chuang, C.-H., King, J.-K., &amp; Lin, C.-T. (2019). Multi-channel EEG 
 The participant sits in a real car frame on a motion platform and drives at a constant 100 km/h along an empty, straight, night-time highway shown on screens all around, keeping the car in the centre of the lane. Every 5 to 10 s the car is made to drift to the left or the right, and the participant steers it back to the lane centre as quickly as possible; the time from the start of the drift to the start of steering is the measure of drowsiness.
 
 **In the study:** The only task of the study, run in 62 sessions by 27 participants (one to five sessions each).
+
+**In the dataset:** [nm000275](https://nemar.org/dataexplorer/detail?dataset_id=nm000275) `driving`
 
 ### Relation to the catalog
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Brennan, J. R., & Hale, J. T. (2019). Hierarchical structure guides rapid linguistic predictions during naturalistic listening. PLoS ONE, 14(1), e0207741.",
     "doi": "10.1371/journal.pone.0207741",
@@ -9,7 +9,8 @@
       {
         "repository": "NEMAR",
         "id": "nm000180",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000180"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000180",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -107,6 +108,13 @@
     {
       "task_label": "Story listening with comprehension questions (dataset label alicelistening)",
       "experiment": "The only task of the study.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000180",
+          "task_label": "alicelistening",
+          "note": ""
+        }
+      ],
       "summary": "The participant sits in a booth and listens through earphones to a recording of the first chapter of Alice's Adventures in Wonderland, slowed down a little, for about 12 minutes, with nothing else to do. Afterwards they answer eight multiple-choice questions about what happened in the story.",
       "game_type": {
         "value": "experience_passively",

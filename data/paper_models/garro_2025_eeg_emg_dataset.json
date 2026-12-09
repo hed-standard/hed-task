@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., & Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.",
     "doi": "10.1038/s41597-025-05042-4",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000322",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000322"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000322",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Figshare",
         "id": "10.6084/m9.figshare.27301629",
-        "url": "https://doi.org/10.6084/m9.figshare.27301629"
+        "url": "https://doi.org/10.6084/m9.figshare.27301629",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -102,6 +104,13 @@
     {
       "task_label": "Standardized reaching task, anterior reaching (dataset task labels Free, Low, High)",
       "experiment": "The only task of the study, run in three assistance conditions (unassisted, low and high exoskeleton assistance) in a randomized order.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000322",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "The participant sits facing a panel of targets with the right hand resting on the knee. When one of three central targets lights up, the participant reaches out at a normal pace and touches it; the light goes off at contact, and the participant brings the hand back to the knee. The experimenter starts the next trial when the participant is ready. This is done without and with an arm exoskeleton that supports the arm against gravity at a low or a high level.",
       "game_type": {
         "value": "produce_movement",

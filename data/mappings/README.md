@@ -70,16 +70,35 @@ Both tables were hand-checked on 2026-09-22 against the CogPO definitions. Every
 
 Of the 34 unmatched CogPO classes, 13 are task-shaped paradigms the Catalog lacks (Braille reading, deception, film viewing, visual imagery, music, olfactory discrimination, overt reading, recitation, video games, word-stem completion, divided auditory attention), 11 are physiological procedures, 6 are motor acts, 3 are broad perceptual classes and 1 is an imaging protocol. Three reverse rows resolve to a Catalog variant rather than a task (Visual Oddball, Saccades, Word Generation (Covert)); Auditory Oddball and Delayed Non Match To Sample are task rows, because their forms are now the Oddball Task's standard form and a manipulation of Delayed Match-to-Sample.
 
-## NEMAR task labels to HED tasks (preliminary)
+## NEMAR tasks to task models
 
-`nemar_task_to_hed.tsv` is **preliminary and unchecked**. Do not rely on it. It is the output of an automatic first pass, written by `src/match_nemar_tasks.py` from an inventory of the NEMAR dataset repositories (`src/build_nemar_inventory.py`), and is kept here as a starting point for curation. Nothing on the site is generated from it and `src/generate_docs.py` does not validate it.
+`nemar_task_to_hed.tsv` says, for each task of each dataset of [NEMAR](https://nemar.org), which task model covers it and how that is known. It has one row per dataset and BIDS task label (2946 rows over 900 datasets, mirror of 2026-10-13). The key is the NEMAR dataset number together with the task label; a dataset with several tasks has several rows, and each is answered on its own.
 
-It has one row per dataset and BIDS task label (2946 rows over 900 datasets, mirror of 2026-10-13). A row is matched when the label, the dataset title or a keyword coincides with a task name, an alias or a variant name in the Catalog; no match has been read by a person.
+| Column | Content |
+| --- | --- |
+| `dataset_id` | The NEMAR number (`on...` or `nm...`) |
+| `openneuro_id` | For an `on...` dataset, the OpenNeuro dataset of the same number (`ds...`); else empty |
+| `task_label` | The BIDS task label as it appears in the dataset's file names; empty when the dataset has none |
+| `game_type` | The game type of the task entry that models the row |
+| `paper_model` | File stem of the paper model in `data/paper_models/` |
+| `paper_task` | The `task_label` of the task entry in that model |
+| `hedtsk_id`, `hed_variant_id` | The catalog task and variant of that entry, when it has one |
+| `basis` | How the row is tied to a model or task; see below |
+| `checked` | `yes` once a person has confirmed the row, else `no` |
+| `notes` | What is not plain about the link, or why the label is not modeled |
 
-| `match_type` | Rows | Meaning at this stage                                      |
-| ------------ | ---- | ---------------------------------------------------------- |
-| `task`       | 382  | A name coincidence with a HED task, `confidence` `review`  |
-| `variant`    | 1    | A name coincidence with a variant, `confidence` `review`   |
-| `unresolved` | 2563 | No automatic match; says nothing about whether a task fits |
+When one label is modeled by several task entries (a recording that holds two tasks), `paper_task` lists them separated by `; `, and `game_type`, `hedtsk_id` and `hed_variant_id` list one value per entry in the same order, with `-` for an entry that has none; a value all entries share is written once.
 
-The columns `differs` and `proposal` are empty; they are reserved for curation. How the table will be curated, and whether task labels and short descriptions are enough evidence for it, is not yet decided.
+| `basis` | Rows | Datasets | Meaning |
+| --- | --- | --- | --- |
+| `own_paper` | 147 | 71 | A task entry of the model of the dataset's own paper lists this dataset and label under `dataset_tasks` |
+| `not_modeled` | 9 | 6 | The paper has a model, and the model lists this label under `tasks_not_modeled`: no task entry covers it |
+| `unmatched` | 0 | 0 | The paper has a model that says nothing about this label yet |
+| `same_battery` | 0 | 0 | The dataset runs the same tasks as a modeled dataset |
+| `same_kind` | 0 | 0 | A first-pass judgment that the task is of a kind that has a model |
+| `name_match` | 347 | 297 | The label, the dataset title or a keyword coincides with a name in the Catalog; automatic, read by nobody |
+| `none` | 2443 | 586 | Nothing covers the row yet |
+
+The first three bases are generated: `python src/build_nemar_links.py` reads every paper model and rewrites the rows of the datasets the models name, and never touches a row with the basis `same_battery` or `same_kind` of another dataset. Do not type such a row; edit `dataset_tasks` or `tasks_not_modeled` in the paper model and run the script. `python src/paper_models.py check data/paper_models/` reports a link to a label the dataset does not have and rows that are out of date, and notes a label that a model leaves unanswered; a unit test fails while the table is out of date. The page `papers/nemar_datasets.md` of the site is generated from the table.
+
+The links were made on 2026-12-09 from the task labels, the task entries and session descriptions of the models, and the dataset descriptions; every row is still `checked` `no`. The `name_match` rows come from the automatic first pass of `src/match_nemar_tasks.py` over an inventory written by `src/build_nemar_inventory.py`; that script no longer writes this table. That an `on...` number is the OpenNeuro dataset of the same number holds for every dataset the paper models name, and is assumed for the rest.

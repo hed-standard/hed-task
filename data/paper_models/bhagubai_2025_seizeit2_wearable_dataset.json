@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., & De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.",
     "doi": "10.1038/s41597-025-05580-x",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on005873",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005873"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005873",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds005873",
-        "url": "https://openneuro.org/datasets/ds005873"
+        "url": "https://openneuro.org/datasets/ds005873",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -85,6 +87,13 @@
     {
       "task_label": "Video-EEG monitoring with the wearable Sensor Dot (SeizeIT2)",
       "experiment": "The only recording of the study: patients admitted to one of five European epilepsy monitoring units for presurgical video-EEG monitoring wore the Sensor Dot device as an extra recording.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005873",
+          "task_label": "szMonitoring",
+          "note": ""
+        }
+      ],
       "summary": "A patient with focal epilepsy stays on the epilepsy monitoring unit for 24 hours or longer while video, scalp EEG and two small wearable modules (behind-the-ear EEG, chest ECG, arm EMG and movement) record continuously. The patient is given nothing to do and nothing is presented; afterwards clinicians mark the seizures from the video and the scalp EEG.",
       "game_type": {
         "value": "be_observed",
@@ -393,7 +402,7 @@
           "reasoning": ""
         },
         {
-          "text": "Two wearable modules are attached: one on the upper back wired to electrodes behind the ears (on the side of the suspected seizure onset, or both sides), and one on the left chest wired to ECG electrodes and to EMG electrodes on the left deltoid; both record movement.",
+          "text": "Two wearable modules are attached: one on the upper back wired to electrodes behind the ears (two behind the ear on the side of suspected seizure onset and one behind the other ear, or two behind each ear when generalized seizures were suspected), and one on the left chest wired to ECG electrodes and to EMG electrodes on the left deltoid; both record movement.",
           "basis": "stated",
           "evidence": [
             {
@@ -405,6 +414,16 @@
               "source": "paper",
               "where": "Methods, Recording Setup",
               "quote": "The EEG SD electrode placement depended on the patient’s medical history and is based on the seizure type and onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "When the seizures were suspected to originate from the left hemisphere, two electrodes were placed on the left side and one on the right side, forming one left same-side channel and one cross-head channel."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording Setup",
+              "quote": "the cross-head channel was non-existent and replaced by an additional lateral channel by using two electrodes on each ear."
             },
             {
               "source": "paper",
@@ -554,7 +573,7 @@
         }
       ],
       "game_model_limits": "Be observed has no rule questions, so the model does not say what is left to take its course and labelled (here seizures, as against sleep stages or daily activity), who labels it (clinicians from video and scalp EEG), how long the observation runs, or whether anything is done to bring the events on; these are only in the procedure and the settings. The device facet is nearest because no value names the video camera from whose film the seizures were labelled (proposed value of the facet task_io_device: video_camera).",
-      "notes": "Not stated in the paper: the patients' ages, any instructions given to them, how much of each recording was sleep, and whether the units used seizure provocation such as medication reduction, sleep deprivation, hyperventilation or photic stimulation as part of standard monitoring; if they did, parts of the recording would not be pure Be observed. The supplement (Table S1, per-patient characteristics) was not read. The dataset files differ from the paper: README.md line 27 says patients were admitted for long-term vEEG monitoring, the paper says routine 24 hour or long-term; README.md line 23 gives 2024 as the year the project ran, the paper says data collection ran from January 2020 to June 2022; README.md line 33 gives the wearable sampling rate as 250 Hz, the paper says the wearable data were matched to 256 Hz; README.md line 37 gives about 11 640 hours and 886 seizures (317 FA, 393 FIA, 12 focal of unclear awareness, 2 subclinical, 93 unknown onset), the paper about 11 600 hours and 883 seizures (316 FA, 391 FIA, 115 unclear awareness of which 17 subclinical, 6 unknown onset); participants.tsv (rows 2-126) lists 62 female and 63 male, the paper 51 female."
+      "notes": "Not stated in the paper: the patients' ages, any instructions given to them, how much of each recording was sleep, and whether the units used seizure provocation such as medication reduction, sleep deprivation, hyperventilation or photic stimulation as part of standard monitoring; if they did, parts of the recording would not be pure Be observed. The supplement (Table S1, per-patient characteristics) was not read. The dataset files differ from the paper: README.md line 27 says patients were admitted for long-term vEEG monitoring, the paper says routine 24 hour or long-term; README.md line 23 gives 2024 as the year the project ran, the paper says data collection ran from January 2020 to June 2022; README.md line 37 gives about 11 640 hours and 886 seizures (317 FA, 393 FIA, 12 focal of unclear awareness, 2 subclinical, 93 unknown onset), the paper about 11 600 hours and 883 seizures (316 FA, 391 FIA, 115 unclear awareness of which 17 subclinical, 6 unknown onset); participants.tsv (rows 2-126) lists 62 female and 63 male, the paper 51 female."
     }
   ]
 }

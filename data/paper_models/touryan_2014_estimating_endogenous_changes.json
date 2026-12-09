@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -9,22 +9,26 @@
       {
         "repository": "NEMAR",
         "id": "on004118",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004118"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004118",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004118",
-        "url": "https://openneuro.org/datasets/ds004118"
+        "url": "https://openneuro.org/datasets/ds004118",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "on004120",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004120"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004120",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004120",
-        "url": "https://openneuro.org/datasets/ds004120"
+        "url": "https://openneuro.org/datasets/ds004120",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -178,6 +182,13 @@
     {
       "task_label": "Calibration driving task (dataset BCIT Calibration Driving, label Drive)",
       "experiment": "The first task of the single session, always performed first; 15 minutes.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004118",
+          "task_label": "Drive",
+          "note": ""
+        }
+      ],
       "summary": "The participant sits at a driving simulator with a steering wheel and pedals; the car drives itself at a constant speed along a straight, empty highway in the right-hand lane. At random times the car is pushed to the left or the right, harder and harder until the participant steers against it, and the participant steers it back to the centre of the lane.",
       "game_type": {
         "value": "keep_control",
@@ -700,6 +711,13 @@
     {
       "task_label": "Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange)",
       "experiment": "The second or third task of the session (order of driving and RSVP alternated across participants); 6 blocks of 10 minutes.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004120",
+          "task_label": "DriveWithSpeedChange",
+          "note": ""
+        }
+      ],
       "summary": "The same simulated drive as the calibration task, but the participant now also controls the speed with the accelerator and brake, keeping to speed-limit signs of 25 or 45 mph shown along the road and reading a digital speedometer, while steering the car back into the lane after each random push. Six 10-minute blocks with short breaks.",
       "game_type": {
         "value": "keep_control",
@@ -1310,6 +1328,7 @@
     {
       "task_label": "RSVP image triage task",
       "experiment": "The second or third task of the session (order of driving and RSVP alternated across participants); 6 blocks of 10 minutes. Not in datasets on004118 or on004120.",
+      "dataset_tasks": [],
       "summary": "Colour photographs of indoor and outdoor scenes flash one after another at the same place, five per second, for 10 minutes at a time. Before each block the participant is told which kind of object to look for (stairs, containers, posters, chairs or doors) and presses a button only on seeing a scene that holds one; every 10 s a blank screen with the word 'blink' gives a chance to blink.",
       "game_type": {
         "value": "respond_to_rule",

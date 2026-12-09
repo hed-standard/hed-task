@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Hassall, C. D., Hunt, L. T., & Holroyd, C. B. (2022). Task-level value affects trial-level reward processing. NeuroImage, 260, 119456.",
     "doi": "10.1016/j.neuroimage.2022.119456",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004147",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004147"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004147",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004147",
-        "url": "https://openneuro.org/datasets/ds004147"
+        "url": "https://openneuro.org/datasets/ds004147",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -92,6 +94,13 @@
     {
       "task_label": "Casino slot-machine gambling task (low-, mid- and high-value casinos)",
       "experiment": "The only experiment of the paper. The paper calls the three casinos three tasks (low-value, mid-value and high-value task); they are modeled here as one game whose average value is varied by block.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004147",
+          "task_label": "casinos",
+          "note": ""
+        }
+      ],
       "summary": "In each of three casinos the participant meets six slot machines, each shown as a coloured shape, many times in random order. When a tone sounds the participant presses a left or right key to pull one of the machine's two arms and then sees a fruit that means a win (3 cents) or no win. Some machines pay off 80% of the time on one arm and 20% on the other; others pay 50% whatever is chosen, and the casinos differ in how many machines of each kind they hold.",
       "game_type": {
         "value": "choose_for_payoff",

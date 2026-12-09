@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
     "doi": "10.1093/gigascience/giz002",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000338",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000338"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000338",
+        "tasks_not_modeled": []
       },
       {
         "repository": "GigaDB",
         "id": "100542",
-        "url": "https://doi.org/10.5524/100542"
+        "url": "https://doi.org/10.5524/100542",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -107,6 +109,13 @@
     {
       "task_label": "MI paradigm (dataset label imagery)",
       "experiment": "The second of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000338",
+          "task_label": "imagery",
+          "note": ""
+        }
+      ],
       "summary": "A fixation cross is shown for 3 s, then an arrow pointing left or right. For 4 s the participant imagines grasping with the hand on that side, without moving. In the online run the cross moves left or right according to what a classifier reads from the EEG.",
       "game_type": {
         "value": "imagine_action",
@@ -679,6 +688,7 @@
     {
       "task_label": "ERP speller paradigm",
       "experiment": "The first of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days. The NEMAR dataset nm000338 holds only the motor imagery data; the ERP data are in the GigaDB release.",
+      "dataset_tasks": [],
       "summary": "A 6 by 6 grid of letters and digits is on the screen and the participant spells a given sentence one character at a time. For each character the participant looks at it while groups of symbols flash rapidly, with a familiar face shown in the flash, and silently counts how often the target flashes. In the online run the character the computer reads from the EEG is shown after each one.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1543,6 +1553,7 @@
     {
       "task_label": "SSVEP paradigm",
       "experiment": "The third of three BCI paradigms in a session (ERP speller, motor imagery, SSVEP, in that order), each with an offline training run and an online test run, one minute of rest before and after each run, and a questionnaire after each run. Two sessions on different days. The NEMAR dataset nm000338 holds only the motor imagery data; the SSVEP data are in the GigaDB release.",
+      "dataset_tasks": [],
       "summary": "Four patches flicker at different rates at the top, bottom, left and right of the screen. The participant looks at the center, then at whichever patch is highlighted in a different color, for 4 s. In the online run the patch the computer reads from the EEG is outlined in red at the end of the trial.",
       "game_type": {
         "value": "respond_to_rule",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentials associated with expected and unexpected good and bad outcomes. Psychophysiology, 42(2), 161-170.",
     "doi": "10.1111/j.1469-8986.2005.00278.x",
@@ -9,7 +9,8 @@
       {
         "repository": "",
         "id": "",
-        "url": ""
+        "url": "",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -124,6 +125,7 @@
     {
       "task_label": "Door guessing task with reward-probability cues (Experiment 1)",
       "experiment": "Experiment 1 (University of Delaware): the only task of the experiment, after a 40-trial practice block.",
+      "dataset_tasks": [],
       "summary": "Each trial starts with a white digit (1, 2 or 3) saying how many of four doors hide a prize. The four doors then appear and the participant presses one of four keys to guess a door; half a second later a green symbol says whether the guess was right (worth 10 cents) or wrong. Unknown to the participant, the feedback is set in advance: wrong on 75%, 50% and 25% of trials after the cues 1, 2 and 3.",
       "game_type": {
         "value": "choose_for_payoff",
@@ -988,6 +990,7 @@
     {
       "task_label": "Balloon guessing task with block-wise reward frequency (Experiment 2)",
       "experiment": "Experiment 2 (Princeton University): the reward expectancy task, three blocks; done before or after the oddball task, counterbalanced.",
+      "dataset_tasks": [],
       "summary": "Four blue circles, to be imagined as balloons, appear in a row; one is said to hold 3 cents. The participant presses one of four buttons to pick a balloon, an asterisk marks the choice for 1 s, and then a red symbol says whether the balloon held 3 cents or nothing. Unknown to the participant, the feedback is random, with 3 cents on 25%, 50% or 75% of the trials depending on the block.",
       "game_type": {
         "value": "choose_for_payoff",
@@ -1872,6 +1875,7 @@
     {
       "task_label": "Visual oddball counting task (Experiment 2 control, footnote 2)",
       "experiment": "Experiment 2 (Princeton University): a control task, two blocks, done before or after the balloon task (counterbalanced); described only in footnote 2.",
+      "dataset_tasks": [],
       "summary": "The two feedback symbols of the balloon task are shown one at a time for 1 s each, half a second apart. One of them is the target and appears on 10% of the trials; the participant counts the targets.",
       "game_type": {
         "value": "respond_to_rule",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q., & Beuter, A. (2023). Characterization of spatiotemporal dynamics in EEG data during picture naming with optical flow patterns. Mathematical Biosciences and Engineering, 20(6), 11429-11463.",
     "doi": "10.3934/mbe.2023507",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on004554",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004554"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004554",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds004554",
-        "url": "https://openneuro.org/datasets/ds004554"
+        "url": "https://openneuro.org/datasets/ds004554",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -89,6 +91,13 @@
     {
       "task_label": "Picture naming task (dataset label picturenaming)",
       "experiment": "The only task of the study; its EEG is used to test properties of optical flow patterns derived from simulations.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004554",
+          "task_label": "picturenaming",
+          "note": ""
+        }
+      ],
       "summary": "A black-and-white line drawing appears on a screen and, 1.5 s after it appears, a prompt tells the participant to say its name aloud; the voice is recorded. In 70 of the 270 trials the item to name is the same control word, chien (dog).",
       "game_type": {
         "value": "respond_to_rule",

@@ -10,7 +10,7 @@ Srisrisawang, N., &amp; Müller-Putz, G. R. (2024). Simultaneous encoding of spe
 
 **Datasets:** NEMAR [nm000162](https://nemar.org/dataexplorer/detail?dataset_id=nm000162)
 
-**Model file:** `data/paper_models/srisrisawang_2024_simultaneous_encoding_speed.json` (template version 0.5)
+**Model file:** `data/paper_models/srisrisawang_2024_simultaneous_encoding_speed.json` (template version 0.6)
 
 **Sources:**
 
@@ -40,6 +40,8 @@ Srisrisawang, N., &amp; Müller-Putz, G. R. (2024). Simultaneous encoding of spe
 A white cue at the center of a 5 x 5 grid of dots glides up, down, left or right, quickly or slowly, to a near or far dot while the participant follows it with the eyes. When it stops the participant waits at least a second and then, with the right hand hidden from view and the eyes still on the cue, makes one smooth whole-arm movement that copies it: the same direction, about 5 or 10 cm, at the cue's speed. The cue turns green or red for a second to say whether the direction was right, and then the same is done back toward the center.
 
 **In the study:** The only task of the study analysed with EEG, run between two eye blocks that serve the artifact correction.
+
+**In the dataset:** [nm000162](https://nemar.org/dataexplorer/detail?dataset_id=nm000162) `imagery`
 
 ### Relation to the catalog
 

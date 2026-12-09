@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003969",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003969"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003969",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003969",
-        "url": "https://openneuro.org/datasets/ds003969"
+        "url": "https://openneuro.org/datasets/ds003969",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -168,6 +170,13 @@
     {
       "task_label": "Meditation block (MED)",
       "experiment": "One of the two 20-minute eyes-closed blocks of the recording session; the other is the instructed mind wandering block, and their order was counterbalanced. Four groups of 16: Vipassana, Himalayan Yoga and Isha Shoonya meditators, and controls with no meditation practice.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003969",
+          "task_label": "",
+          "note": ""
+        }
+      ],
       "summary": "With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators do their usual practice (presumably scanning sensations through the body), Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.",
       "game_type": {
         "value": "hold_state",
@@ -704,6 +713,13 @@
     {
       "task_label": "Instructed mind wandering block (IMW)",
       "experiment": "The control block of the recording session: 20 minutes, eyes closed, order counterbalanced with the meditation block. The dataset calls it the thinking block.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003969",
+          "task_label": "",
+          "note": ""
+        }
+      ],
       "summary": "With eyes closed in a dark room, the participant spends 20 minutes deliberately remembering everyday events of their own life, from childhood to the recent past, avoiding emotionally charged ones. After 10 minutes they are told over the intercom to carry on. Nothing is said or reported during the block.",
       "game_type": {
         "value": "hold_state",

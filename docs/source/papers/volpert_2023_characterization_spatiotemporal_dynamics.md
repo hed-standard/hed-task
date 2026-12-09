@@ -10,7 +10,7 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 
 **Datasets:** NEMAR [on004554](https://nemar.org/dataexplorer/detail?dataset_id=on004554); OpenNeuro [ds004554](https://openneuro.org/datasets/ds004554)
 
-**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.5)
+**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.6)
 
 **Sources:**
 
@@ -34,6 +34,8 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 A black-and-white line drawing appears on a screen and, 1.5 s after it appears, a prompt tells the participant to say its name aloud; the voice is recorded. In 70 of the 270 trials the item to name is the same control word, chien (dog).
 
 **In the study:** The only task of the study; its EEG is used to test properties of optical flow patterns derived from simulations.
+
+**In the dataset:** [on004554](https://nemar.org/dataexplorer/detail?dataset_id=on004554) `picturenaming`
 
 ### Relation to the catalog
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, S., van Dijk, J. P., Kubben, P. L., & Herff, C. (2022). Dataset of Speech Production in intracranial Electroencephalography. Scientific Data, 9(1), 434.",
     "doi": "10.1038/s41597-022-01542-9",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000371",
-        "url": "https://nemar.org/dataset/nm000371"
+        "url": "https://nemar.org/dataset/nm000371",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OSF",
         "id": "nrgx6",
-        "url": "https://doi.org/10.17605/OSF.IO/NRGX6"
+        "url": "https://doi.org/10.17605/OSF.IO/NRGX6",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -80,6 +82,13 @@
     {
       "task_label": "Reading single words aloud (dataset label wordProduction)",
       "experiment": "The only task of the study, run once by each of the 10 patients with implanted sEEG electrodes.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000371",
+          "task_label": "wordProduction",
+          "note": ""
+        }
+      ],
       "summary": "A Dutch word appears on a laptop screen for 2 seconds and the participant reads it aloud once; a fixation cross follows for 1 second. This is repeated for 100 words while the brain activity and the participant's voice are recorded.",
       "game_type": {
         "value": "produce_movement",

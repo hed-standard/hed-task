@@ -10,7 +10,7 @@ Gregory, S. E. A., Wang, H., &amp; Kessler, K. (2022). EEG alpha and theta signa
 
 **Datasets:** NEMAR [on003702](https://nemar.org/dataexplorer/detail?dataset_id=on003702); OpenNeuro [ds003702](https://openneuro.org/datasets/ds003702)
 
-**Model file:** `data/paper_models/gregory_2021_eeg_alpha_theta.json` (template version 0.5)
+**Model file:** `data/paper_models/gregory_2021_eeg_alpha_theta.json` (template version 0.6)
 
 **Sources:**
 
@@ -57,6 +57,8 @@ Gregory, S. E. A., Wang, H., &amp; Kessler, K. (2022). EEG alpha and theta signa
 In a virtual environment seen through a headset, an avatar (or a stick) looks at the participant and then turns to one side of a table; four kitchen items appear briefly on that side or the other, and the participant, told to ignore the cue, remembers where each item was and what state it was in. After a short blank, one item reappears in grey at its old place or another item's place and the participant answers same or different; then a written question asks about one item's state, answered yes or no; feedback follows each answer.
 
 **In the study:** Experiment 1, the EEG study in virtual reality; the same task was run once with the avatar cue and once with the stick cue, in counterbalanced order.
+
+**In the dataset:** [on003702](https://nemar.org/dataexplorer/detail?dataset_id=on003702) (no task label)
 
 ### Relation to the catalog
 

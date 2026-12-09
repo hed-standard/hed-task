@@ -10,7 +10,7 @@ Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., &amp; S
 
 **Datasets:** NEMAR [nm000109](https://nemar.org/dataset/nm000109); PhysioNet [eegmat](https://physionet.org/content/eegmat/1.0.0/)
 
-**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.5)
+**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.6)
 
 **Sources:**
 
@@ -38,6 +38,8 @@ Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., &amp; S
 The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they report the number they reached.
 
 **In the study:** The task condition of the study, done once by each participant after a 3-min eyes-closed rest recording.
+
+**In the dataset:** [nm000109](https://nemar.org/dataexplorer/detail?dataset_id=nm000109) (no task label)
 
 ### Relation to the catalog
 
@@ -125,6 +127,8 @@ Section 3.1 of the provided text extraction is unreadable (two overlapping text 
 The participant reclines in an armchair in a dark soundproof chamber with eyes closed and tries to relax for 3 minutes.
 
 **In the study:** The reference recording of the study, made before the arithmetic task.
+
+**In the dataset:** [nm000109](https://nemar.org/dataexplorer/detail?dataset_id=nm000109) (no task label)
 
 ### Relation to the catalog
 

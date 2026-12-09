@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., & Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.",
     "doi": "10.1016/j.cortex.2017.02.021",
@@ -9,22 +9,26 @@
       {
         "repository": "NEMAR",
         "id": "on003506",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003506"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003506",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003506",
-        "url": "https://openneuro.org/datasets/ds003506"
+        "url": "https://openneuro.org/datasets/ds003506",
+        "tasks_not_modeled": []
       },
       {
         "repository": "NEMAR",
         "id": "on003509",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003509"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003509",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003509",
-        "url": "https://openneuro.org/datasets/ds003509"
+        "url": "https://openneuro.org/datasets/ds003509",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -268,6 +272,13 @@
     {
       "task_label": "Cost of conflict task",
       "experiment": "One of the two tasks of each visit; four train-test blocks. Done ON and OFF medication by each patient and once by each control.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003509",
+          "task_label": "SimonConflict",
+          "note": ""
+        }
+      ],
       "summary": "A colored shape appears on the left or right of the screen and the participant presses the left gamepad button for yellow and the right for blue, whatever the side. After a correct press a green +1 or a red 0 appears; which one depends on the shape, and for two of the shapes on whether its side matched the button. After each training block the participant sees pairs of the shapes and picks the one that was more rewarding, with no feedback stated.",
       "game_type": {
         "value": "respond_to_rule",
@@ -1305,6 +1316,13 @@
     {
       "task_label": "Value of volition task",
       "experiment": "One of the two tasks of each visit; three to five training blocks, then one test phase. Done ON and OFF medication by each patient and once by each control.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003506",
+          "task_label": "ReinforcementLearning",
+          "note": ""
+        }
+      ],
       "summary": "Each trial starts with the word Choose or Match. On Choose trials the participant picks one of two colored shapes and sees a green 1 or a red 0, with the better shape paying 90% or 70% of the time; on Match trials a box marks the shape to pick, and the outcomes copy those of earlier free choices. Afterwards all shapes are paired with each other and the participant picks the better one, with no feedback.",
       "game_type": {
         "value": "choose_for_payoff",

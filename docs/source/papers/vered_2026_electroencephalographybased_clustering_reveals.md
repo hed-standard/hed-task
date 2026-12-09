@@ -10,7 +10,7 @@ Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Ele
 
 **Datasets:** NEMAR [on007526](https://nemar.org/dataset/on007526); OpenNeuro [ds007526](https://doi.org/10.18112/openneuro.ds007526.v1.0.0)
 
-**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.5)
+**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.6)
 
 **Sources:**
 
@@ -30,16 +30,18 @@ Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Ele
 | Step | Part | Model | Note |
 |---|---|---|---|
 | 1 | clinical rating (MDS-UPDRS) and cognitive screening (MoCA) | not modeled here | Not modeled. The MoCA is a clinician-administered screening test, not a questionnaire. |
-| 2 | Color Trails Test, parts 1 and 2 | not modeled here; catalog task [Trail Making Task](../tasks/hedtsk_trail_making.md) | Not modeled; the Color Trails Test is the catalog variant hedvar_trail_making__color_trails. |
+| 2 | Color Trails Test, parts 1 and 2 | not modeled here; catalog task [Trail Making Task](../tasks/hedtsk_trail_making.md) | Not modeled; the Color Trails Test is the catalog variant hedvar_trail_making__color_trails. CTT1 and CTT2 are compared across the EEG clusters (Results, Clinical Profiles), but the test was not recorded with EEG and is outside the scope of this model. |
 | 3 | over-ground walking, 1 min normal and 1 min while doing serial-7 subtractions (dual task), along a 20-m corridor | not modeled here | Not modeled and not recorded with EEG; gait speed and the number of subtractions are used to describe the clusters. The subtraction alone is the catalog variant hedvar_mental_arithmetic__serial_subtraction. |
 | 4 | seated rest with eyes open, EEG | modeled below: **Seated resting state with eyes open (dataset label rest)** | 4 min. |
 | 5 | treadmill walking, EEG | modeled below: **Treadmill walking (dataset label walk)** | 4 min. |
 
 ## Seated resting state with eyes open (dataset label rest)
 
-The participant sits with eyes open for about 4 minutes and does nothing in particular while EEG is recorded.
+The participant sits with eyes open for about 4 minutes while EEG is recorded.
 
 **In the study:** One of the two EEG conditions, recorded from all participants (the dataset holds 144 rest recordings).
+
+**In the dataset:** [on007526](https://nemar.org/dataexplorer/detail?dataset_id=on007526) `rest`
 
 ### Relation to the catalog
 
@@ -59,7 +61,7 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 1: "Sitting" (source: dataset readme)<br>The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; the paper mentions no reward or payment. |
 | Phases | none | none | inferred | A single 4-minute recording with no parts. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>One unbroken 4-minute recording. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | Methods, Participants: "We enrolled 116 PD patients and 30 healthy controls (HC)"<br>Methods, Participants: "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"<br>Methods, Participants: "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."<br>Table 1<br>Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state. |
 
 ### Settings and material
@@ -74,7 +76,7 @@ and *no value fits* means the answer was left empty.
 
 | Step | What happens | Basis | Evidence |
 |---|---|---|---|
-| 1 | The participant sits with eyes open for about 4 minutes, doing nothing in particular, while EEG is recorded. | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 1: "Eyes open" (source: dataset readme) |
+| 1 | The participant sits with eyes open for about 4 minutes while EEG is recorded. | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 1: "Eyes open" (source: dataset readme) |
 
 | Manipulation | Basis | Evidence |
 |---|---|---|
@@ -113,6 +115,8 @@ The participant walks on a treadmill for about 4 minutes at a comfortable speed,
 
 **In the study:** The second of the two EEG conditions (the dataset holds 133 walking recordings against 144 rest recordings).
 
+**In the dataset:** [on007526](https://nemar.org/dataexplorer/detail?dataset_id=on007526) `walk`
+
 ### Relation to the catalog
 
 **New task.** The catalog has no walking or locomotion task. Its Make a movement tasks (hedtsk_finger_tapping, hedtsk_mirror_tracing, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded.
@@ -128,12 +132,12 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-produce-movement">Make a movement</a> | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Introduction: "Moreover, EEG can be recorded during naturalistic tasks such as walking, providing insight into the neural dynamics underlying both motor and cognitive impairments."<br>Experimental Design, item 2: "Walking on a treadmill at a comfortable speed while holding the handrails." (source: dataset readme)<br>The participant walks, and the brain activity that goes with the walking is what is measured and compared with rest; nothing is presented, and no response, target or score is involved. That is Make a movement, whose boundary names the brain activity that goes with the movement as a measure. Keep control was weighed, since walking on a moving belt means keeping pace and balance, but nothing is arranged to push the walker off course, the handrails are held, and the study measures neither how well gait is kept nor a reaction to a disturbance; the gait measures of the study come from separate over-ground walks without EEG. Hold a state was weighed and rejected because the participant moves throughout. |
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-locomotion">locomotion</a> | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>The participant walks for about 4 minutes. |
-| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> | inferred | The treadmill belt sets the rate of walking throughout; the speed is a comfortable one set beforehand. |
+| Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> | inferred | Methods, EEG Acquisition and Preprocessing: "4 min of walking on a treadmill"<br>Experimental Design, item 2: "Walking on a treadmill at a comfortable speed while holding the handrails." (source: dataset readme)<br>The treadmill belt sets the rate of walking throughout; the dataset README gives the speed only as comfortable, and neither source says when or by whom it was set. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-fixed">fixed</a> (default) | inferred | The same walking throughout. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost; the paper mentions no reward or payment. |
 | Phases | none | inferred | A single 4-minute recording with no parts. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stationary-movement-device">stationary movement device</a> | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 2: "Walking on a treadmill at a comfortable speed while holding the handrails." (source: dataset readme)<br>A treadmill is a stationary movement device. The handrails are part of it. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>One unbroken 4-minute recording. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | stated | Methods, Participants: "We enrolled 116 PD patients and 30 healthy controls (HC)"<br>Methods, Participants: "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"<br>Methods, Participants: "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."<br>Table 1<br>Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state. |
 
 ### Settings and material

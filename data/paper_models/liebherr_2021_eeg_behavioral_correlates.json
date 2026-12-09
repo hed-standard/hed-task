@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., & Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.",
     "doi": "10.1038/s41598-021-01772-8",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "on003620",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003620"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003620",
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
         "id": "ds003620",
-        "url": "https://openneuro.org/datasets/ds003620"
+        "url": "https://openneuro.org/datasets/ds003620",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -135,6 +137,13 @@
     {
       "task_label": "Auditory oddball, Count task (deviants counted, in Lab, Field and Campus)",
       "experiment": "The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003620",
+          "task_label": "oddball",
+          "note": ""
+        }
+      ],
       "summary": "The participant hears a run of two instrument notes through earphones, one frequent and one rare, and silently counts the rare notes, giving the count after each block. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.",
       "game_type": {
         "value": "respond_to_rule",
@@ -990,6 +999,13 @@
     {
       "task_label": "Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus)",
       "experiment": "The only experiment. The Count task and the Ignore task are run in each of three environments (Lab, Field, Campus); the paper calls Count and Ignore the task manipulation and the environments the environmental conditions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003620",
+          "task_label": "oddball",
+          "note": ""
+        }
+      ],
       "summary": "The participant hears the same run of frequent and rare instrument notes through earphones but is told to ignore them. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.",
       "game_type": {
         "value": "experience_passively",

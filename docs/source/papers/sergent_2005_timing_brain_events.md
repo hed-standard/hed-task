@@ -8,7 +8,7 @@ Sergent, C., Baillet, S., &amp; Dehaene, S. (2005). Timing of the brain events u
 
 **Paper:** DOI [10.1038/nn1549](https://doi.org/10.1038/nn1549); [full text read](https://doi.org/10.1038/nn1549)
 
-**Model file:** `data/paper_models/sergent_2005_timing_brain_events.json` (template version 0.5)
+**Model file:** `data/paper_models/sergent_2005_timing_brain_events.json` (template version 0.6)
 
 **Sources:**
 

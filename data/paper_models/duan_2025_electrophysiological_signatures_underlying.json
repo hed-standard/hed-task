@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
     "doi": "10.1038/s41467-025-57766-x",
@@ -9,12 +9,14 @@
       {
         "repository": "NEMAR",
         "id": "nm000374",
-        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000374"
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000374",
+        "tasks_not_modeled": []
       },
       {
         "repository": "Zenodo",
         "id": "14885382",
-        "url": "https://doi.org/10.5281/zenodo.14885382"
+        "url": "https://doi.org/10.5281/zenodo.14885382",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -114,6 +116,18 @@
     {
       "task_label": "Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr)",
       "experiment": "The only experiment: a preview, learning to criterion with feedback, a test about 40 minutes later, a night of sleep in which the sounds of half the objects were replayed, and a second test the next morning.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000374",
+          "task_label": "learning",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000374",
+          "task_label": "sleeptmr",
+          "note": ""
+        }
+      ],
       "summary": "Fifty objects, each with its own sound, are shown at places on a grid on a screen. In learning rounds each object appears in the middle of the screen with its sound, the participant moves it to where they think it belongs and confirms with a button press, and the object is then shown at its correct place for 3 s; rounds go on until every object has been placed close enough twice in a row. About 40 minutes later every object is placed once more with no feedback. The participant then sleeps; once NREM sleep (stage 2 or 3) is reached, the sounds of 25 of the objects and 25 guitar strums are played in random order, one about every 5.5 s, six times over. The next morning every object is placed once more with no feedback.",
       "game_type": {
         "value": "study_then_test",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.5",
+  "template_version": "0.6",
   "paper": {
     "citation": "Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., & Zhang, Z. (2022). M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage, 264, 119666.",
     "doi": "10.1016/j.neuroimage.2022.119666",
@@ -9,7 +9,8 @@
       {
         "repository": "NEMAR",
         "id": "nm000166",
-        "url": "https://nemar.org/dataset/nm000166"
+        "url": "https://nemar.org/dataset/nm000166",
+        "tasks_not_modeled": []
       }
     ]
   },
@@ -185,6 +186,13 @@
     {
       "task_label": "Resting state, eyes closed (dataset label restEC)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 01 and 14 of each session, one minute each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "restEC",
+          "note": ""
+        }
+      ],
       "summary": "The participant sits with the eyes closed for one minute while EEG is recorded; nothing is presented and nothing is asked.",
       "game_type": {
         "value": "hold_state",
@@ -457,7 +465,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -518,6 +526,13 @@
     {
       "task_label": "Resting state, eyes open (dataset label restEO)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 02 and 15 of each session, one minute each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "restEO",
+          "note": ""
+        }
+      ],
       "summary": "The participant keeps the eyes open and fixed on an unlit LED in front of them for one minute, blinking as little as possible, while EEG is recorded.",
       "game_type": {
         "value": "hold_state",
@@ -785,7 +800,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -800,22 +815,52 @@
       },
       "processes": [
         {
-          "process_id": "hed_sustained_attention",
+          "process_id": "hed_mind_wandering",
           "source": "catalog",
           "evidence": [],
           "reasoning": ""
         },
         {
-          "process_id": "hed_goal_maintenance",
+          "process_id": "hed_self_referential_processing",
           "source": "catalog",
           "evidence": [],
           "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+            }
+          ],
+          "reasoning": "Keeping the eyes on one point for the whole minute asks for attention to be held over the run, beyond what the Rest Task itself asks."
         },
         {
           "process_id": "hed_response_inhibition",
-          "source": "catalog",
-          "evidence": [],
-          "reasoning": "Linked to the Fixate Task; here the instruction to blink as little as possible adds a second thing to hold back."
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (1) Resting-state",
+              "quote": "In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
+            }
+          ],
+          "reasoning": "The instruction to blink as little as possible and keep the gaze fixed asks the participant to hold back blinks and eye movements."
         }
       ],
       "participants": {
@@ -840,6 +885,23 @@
     {
       "task_label": "Transient-state sensory stimulation (dataset labels vep, aep, sep)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 04 and 11 of each session, about 4.5 min each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "vep",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "aep",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "sep",
+          "note": ""
+        }
+      ],
       "summary": "A 50-ms flash of an LED in front of the eyes, a 50-ms tone in headphones, or a 50-ms vibration on the left hand comes every 2 to 4 s, in random order; the participant makes no response.",
       "game_type": {
         "value": "experience_passively",
@@ -857,7 +919,7 @@
             "quote": "The grand-averaged waveforms of VEP, AEP, SEP, and target- and nontarget-P300 are shown in Fig. 2"
           }
         ],
-        "reasoning": "Brief stimuli are delivered and the evoked potentials are the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively."
+        "reasoning": "Brief stimuli are delivered and the evoked potentials are the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
       },
       "rules": {
         "instruction": {
@@ -1312,7 +1374,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -1367,6 +1429,13 @@
     {
       "task_label": "Steady-state visual stimulation (dataset label ssvep)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 05 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssvep",
+          "note": ""
+        }
+      ],
       "summary": "An LED in front of the eyes flickers at 10 Hz for one minute; the participant makes no response.",
       "game_type": {
         "value": "experience_passively",
@@ -1384,7 +1453,7 @@
             "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
           }
         ],
-        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively."
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
       },
       "rules": {
         "instruction": {
@@ -1729,7 +1798,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -1772,6 +1841,13 @@
     {
       "task_label": "Steady-state auditory stimulation (dataset label ssaep)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 09 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssaep",
+          "note": ""
+        }
+      ],
       "summary": "A train of 1000-Hz tone bursts at 45.38 per second plays in headphones for two minutes; the participant makes no response.",
       "game_type": {
         "value": "experience_passively",
@@ -1789,7 +1865,7 @@
             "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
           }
         ],
-        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively."
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
       },
       "rules": {
         "instruction": {
@@ -2120,7 +2196,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -2163,6 +2239,13 @@
     {
       "task_label": "Steady-state somatosensory stimulation (dataset label sssep)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 12 of each session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "sssep",
+          "note": ""
+        }
+      ],
       "summary": "A vibration motor on the left hand delivers a train of vibration at 22.04 Hz for two minutes; the participant makes no response.",
       "game_type": {
         "value": "experience_passively",
@@ -2180,7 +2263,7 @@
             "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
           }
         ],
-        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is described. Stimulation delivered with no task is Experience passively."
+        "reasoning": "A train of stimuli at a set rate is delivered and the steady-state response is the measure; no judgment, response or report is asked. The paper does not say what the participant was told. Stimuli presented with nothing to judge, answer or report are Experience passively."
       },
       "rules": {
         "instruction": {
@@ -2417,15 +2500,20 @@
           "setting": "stimulation_site",
           "value": "left hand",
           "unit": "",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "2.5.1 Time domain analysis",
               "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
             }
           ],
-          "reasoning": "The paper places the vibrator on the left hand when it discusses the SEP; it names no other site for the SSSEP."
+          "reasoning": "The same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself."
         }
       ],
       "material": "A 1027 disk vibration motor (rated power 3 W) on the left hand, driven at 22.04 Hz.",
@@ -2440,7 +2528,7 @@
       "procedure": [
         {
           "text": "The vibration motor on the left hand vibrates at 22.04 Hz for two minutes while EEG is recorded (run 12).",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -2451,9 +2539,19 @@
               "source": "paper",
               "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
               "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Experimental platform",
+              "quote": "Somatosensory stimuli for SEP and SSSEP were generated by a 1027 disk vibration motor."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.1 Time domain analysis",
+              "quote": "As the vibrator was placed on the subject's left hand, the N2 response of SEP showed a response from the contralateral primary sensory area."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The rate and duration are stated. The site is inferred: the same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself."
         },
         {
           "text": "The participant makes no response.",
@@ -2511,7 +2609,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -2554,6 +2652,13 @@
     {
       "task_label": "Visual oddball, counting red squares (dataset label p300)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 07 of each session, 2 min.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "p300",
+          "note": ""
+        }
+      ],
       "summary": "Squares flash one after another at the centre of the screen, mostly white and now and then red; the participant silently counts the red ones and reports the count after the run.",
       "game_type": {
         "value": "respond_to_rule",
@@ -3056,7 +3161,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -3135,6 +3240,23 @@
     {
       "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Runs 03, 06, 10 and 13 of each session, 20 trials of each movement per run.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorFoot",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorRHand",
+          "note": ""
+        },
+        {
+          "dataset_id": "nm000166",
+          "task_label": "motorLHand",
+          "note": ""
+        }
+      ],
       "summary": "A visual cue on the screen says which movement to make; for the 3 s the cue lasts, the participant repeatedly grips the left or right hand, or lifts the right ankle, at twice a second or faster with about 80% of maximum force, keeping the upper body still.",
       "game_type": {
         "value": "produce_movement",
@@ -3157,23 +3279,51 @@
       "rules": {
         "movement": {
           "value": "repeated_movement",
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster"
+            }
+          ],
           "reasoning": "A grip of one hand or a lift of the ankle is made over and over for the 3 s of the cue."
         },
         "pacing": {
           "value": "cued_start",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "There was no external tool, like a metronome or hint on the screen, to remind the subject, because it may have produced unnecessary evoked potential as an external stimulus."
+            }
+          ],
           "reasoning": "The cue starts each 3-s run; within it the participant sets the rate, at twice a second or faster, with no beat to follow."
         },
         "selection": {
           "value": "cued",
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (5) Motor Execution",
+              "quote": "the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset."
+            }
+          ],
           "reasoning": "The cue on each trial says which hand or the ankle."
         }
       },
@@ -3577,7 +3727,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
@@ -3638,6 +3788,13 @@
     {
       "task_label": "SSVEP with selective attention (dataset label ssvepSA)",
       "experiment": "One of the 15 runs of each of the two sessions of the M3CV battery, recorded to build an EEG-based biometric (person identification) database. Run 08 of each session, 12 trials of 10 s.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000166",
+          "task_label": "ssvepSA",
+          "note": ""
+        }
+      ],
       "summary": "Six white squares on the screen flicker at six different rates for 10 s; one of them, shown red just before, is the target, and the participant keeps attention on it without moving the eyes from the centre of the screen. No response is made.",
       "game_type": {
         "value": "experience_passively",
@@ -3811,18 +3968,29 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "interleaved_trials"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
               "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
+              "quote": "In total, there were 12 trials arranged in Run 08."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction, list of paradigms",
+              "quote": "Paradigm 6: SSVEP with selective attention (SSVEP-SA, six classes, each class having 12 trials, each trial lasting for 10 s)"
             }
           ],
-          "reasoning": "Each trial runs a fixed 10 s set by the program."
+          "reasoning": "Each trial runs a fixed 10 s set by the program (stated). The attended square, one of six frequencies, is the condition that varies, and all six fall within the single run 08, so they are mixed trial by trial; the paper does not say the order of the targets (inferred)."
         },
         "feedback": {
           "value": [],
@@ -4066,7 +4234,7 @@
             },
             {
               "source": "paper",
-              "where": "Testing within tasks",
+              "where": "3.6.1 Offline evaluation, (1) Testing on increasing population sizes",
               "quote": "For each task, the data from the first session was used to train, and the data from the second session was used to test."
             }
           ],
