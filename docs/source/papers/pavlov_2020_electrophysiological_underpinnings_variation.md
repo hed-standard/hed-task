@@ -1,7 +1,7 @@
 # Pavlov and Kotchoubey (2020)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Pavlov, Y. G., &amp; Kotchoubey, B. (2020). The electrophysiological underpinnings of variation in verbal working memory capacity. Scientific Reports, 10, 16090.

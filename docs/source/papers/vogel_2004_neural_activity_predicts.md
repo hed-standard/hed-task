@@ -1,7 +1,7 @@
 # Vogel and Machizawa (2004)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Vogel, E. K., &amp; Machizawa, M. G. (2004). Neural activity predicts individual differences in visual working memory capacity. Nature, 428(6984), 748-751.

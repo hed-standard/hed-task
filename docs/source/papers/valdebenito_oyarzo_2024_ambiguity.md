@@ -1,7 +1,7 @@
 # Valdebenito-Oyarzo et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., &amp; Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.

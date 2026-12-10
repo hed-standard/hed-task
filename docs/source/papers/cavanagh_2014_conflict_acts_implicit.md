@@ -1,7 +1,7 @@
 # Cavanagh et al. (2014)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Cavanagh, J. F., Masters, S. E., Bath, K., &amp; Frank, M. J. (2014). Conflict acts as an implicit cost in reinforcement learning. Nature Communications, 5, 5394.

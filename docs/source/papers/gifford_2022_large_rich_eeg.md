@@ -1,7 +1,7 @@
 # Gifford et al. (2022)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Gifford, A. T., Dwivedi, K., Roig, G., &amp; Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.

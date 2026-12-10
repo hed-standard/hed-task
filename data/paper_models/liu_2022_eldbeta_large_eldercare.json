@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -522,7 +522,7 @@
         {
           "setting": "presentation_duration",
           "value": "1",
-          "unit": "s (red rectangle over the decoded square)",
+          "unit": "s (red rectangle over the selected square)",
           "basis": "stated",
           "evidence": [
             {
@@ -573,7 +573,7 @@
         },
         {
           "setting": "stimulus_phase",
-          "value": "0 for the first square, rising by 0.5 pi from one square to the next",
+          "value": "0 for the top-left square, rising by 0.5 pi in the same order as the frequency (down each column, then to the next column)",
           "unit": "rad",
           "basis": "stated",
           "evidence": [
@@ -638,7 +638,7 @@
           "reasoning": ""
         }
       ],
-      "material": "Nine squares in a 3 by 3 grid on a 60 Hz LCD monitor, each with a digit from 1 to 9 at its center, whose grayscale is modulated sinusoidally over the full luminance range at its own frequency (8 to 12 Hz in 0.5 Hz steps) and starting phase (0.5 pi apart); a green border marks the target, and a red rectangle shows the decoded square.",
+      "material": "Nine squares in a 3 by 3 grid on a 60 Hz LCD monitor, each with a digit from 1 to 9 at its center, whose grayscale is modulated sinusoidally over the full luminance range at its own frequency (8 to 12 Hz in 0.5 Hz steps) and starting phase (0.5 pi apart); a green border marks the target, and a red rectangle shows the selected square.",
       "combined_with": [
         {
           "game_type": "",
@@ -701,7 +701,7 @@
         },
         {
           "text": "The EEG is decoded in real time and the square the decoder picks is covered with a red rectangle for 1 s.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -714,7 +714,7 @@
               "quote": "In this study, each participant took part in seven blocks of online SSVEP-BCI task, in which multi-channel EEG were decoded in real time after a target was selected."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper says the red rectangle covers 'the target'; that it marks the square selected by the online decoder, not the cued square, is inferred from its being the online feedback and from 'after a target was selected'."
         },
         {
           "text": "The next trial starts with the next cue; each square is cued once per block, in random order, nine trials in all.",

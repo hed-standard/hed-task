@@ -1,7 +1,7 @@
 # Isbell et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Isbell, E., Rodas De León, N. E., &amp; Richardson, D. M. (2024). Childhood family socioeconomic status is linked to adult brain electrophysiology. PLoS ONE, 19(8), e0307406.

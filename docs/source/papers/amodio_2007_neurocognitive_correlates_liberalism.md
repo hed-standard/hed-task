@@ -1,7 +1,7 @@
 # Amodio et al. (2007)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Amodio, D. M., Jost, J. T., Master, S. L., &amp; Yee, C. M. (2007). Neurocognitive correlates of liberalism and conservatism. Nature Neuroscience, 10(10), 1246-1247.

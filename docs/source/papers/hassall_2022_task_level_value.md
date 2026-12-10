@@ -1,7 +1,7 @@
 # Hassall et al. (2022)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Hassall, C. D., Hunt, L. T., &amp; Holroyd, C. B. (2022). Task-level value affects trial-level reward processing. NeuroImage, 260, 119456.

@@ -1,7 +1,7 @@
 # Clayson et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Clayson, P. E., Rocha, H. A., McDonald, J. B., Baldwin, S. A., &amp; Larson, M. J. (2024). A registered report of a two-site study of variations of the flanker task: ERN experimental effects and data quality. Psychophysiology, 61(9), e14607.

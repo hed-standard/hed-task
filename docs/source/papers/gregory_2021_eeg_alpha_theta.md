@@ -1,7 +1,7 @@
 # Gregory et al. (2022)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Gregory, S. E. A., Wang, H., &amp; Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.

@@ -1,7 +1,7 @@
 # Chen et al. (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., &amp; Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.

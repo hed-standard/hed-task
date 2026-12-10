@@ -1,7 +1,7 @@
 # Cavanagh et al. (2019)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story Remer, J. H., Fratzke, V., Mayer, A. R., &amp; Quinn, D. K. (2019). ERPs predict symptomatic distress and recovery in sub-acute mild traumatic brain injury. Neuropsychologia, 132, 107125.

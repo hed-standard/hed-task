@@ -1,7 +1,7 @@
 # Accou et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Accou, B., Bollens, L., Gillis, M., Verheijen, W., Van hamme, H., &amp; Francart, T. (2024). SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants. Data, 9, 94.
@@ -33,7 +33,7 @@ Accou, B., Bollens, L., Gillis, M., Verheijen, W., Van hamme, H., &amp; Francart
 |---|---|---|---|
 | 1 | informed consent | not modeled here | 5 min. Not a task. |
 | 2 | questionnaire on demographics, hearing, neurological history and learning disabilities | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | 5 min; used to screen participants. |
-| 3 | pure-tone audiometry (air conduction, Hughson-Westlake, 125-8000 Hz) | not modeled here | 15 min; excludes thresholds above 30 dB HL. Not modeled: no dataset label, and no catalog task for audiometry was checked. |
+| 3 | pure-tone audiometry (air conduction, Hughson-Westlake, 125-8000 Hz) | not modeled here | 15 min; excludes thresholds above 30 dB HL. Not modeled: no dataset label and no catalog task for audiometry; the paper gives only the method, the frequencies and the exclusion criterion. |
 | 4 | Flemish matrix test | modeled below: **Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files)** | 25 min, three lists. |
 | 5 | fitting the EEG cap | not modeled here | 15 min. Not a task. |
 | 6 | silent rest recording (run-01) | modeled below: **Resting state at the start and end of the EEG part (dataset label restingState)** | Length not stated. |
@@ -102,11 +102,11 @@ and *no value fits* means the answer was left empty.
 
 | Manipulation | Basis | Evidence |
 |---|---|---|
-| Stimulus category: audiobook (children or adults), audiobook with speech-weighted noise (5 dB SNR), podcast, podcast with video of the speaker | stated | 2.2.2 EEG, list of stimulus categories: "Audiobooks made for children or adults."<br>2.2.2 EEG, list of stimulus categories: "Audiobooks with noise made for children, to which speech-weighted noise was added, as explained below, to obtain an SNR of 5 dB."<br>2.2.2 EEG, list of stimulus categories: "Each episode of this podcast answers a scientific question, lasts around 15 min, and is narrated by a single speaker."<br>2.2.2 EEG, list of stimulus categories: "while video material of the speaker was shown." |
+| Stimulus category: audiobook (children or adults), audiobook with speech-weighted noise (5 dB SNR), podcast, podcast with video of the speaker; the dynamic range of the podcasts (with or without video) was compressed by their producers and that of the audiobooks was not, so the two go together | stated | 2.2.2 EEG, list of stimulus categories: "Audiobooks made for children or adults."<br>2.2.2 EEG, list of stimulus categories: "Audiobooks with noise made for children, to which speech-weighted noise was added, as explained below, to obtain an SNR of 5 dB."<br>2.2.2 EEG, list of stimulus categories: "Each episode of this podcast answers a scientific question, lasts around 15 min, and is narrated by a single speaker."<br>2.2.2 EEG, list of stimulus categories: "while video material of the speaker was shown."<br>2.2.2 EEG: "The dynamic range of the podcasts and podcasts with video was compressed by the producers of the stimuli, while that of the audiobooks was not." |
 | Session type, between participants: ses-shortstories01 (ten parts of children's audiobooks, two of them in noise; 26 participants) or ses-varyingstories (reference audiobook, a 30-min audiobook in two parts, three to five podcasts; 59 participants) | stated | 2.2.2 EEG: "The dataset collection consisted of two main session types, ses-shortstories01 and ses-varyingstories, differing in the presented stimuli."<br>2.2.3 Ses-Shortstories01: "It includes ten different parts of audiobooks for children."<br>2.2.3 Ses-Shortstories01: "Two out of ten trials were randomly chosen for each participant and presented in speech-weighted noise (SNR = 5 dB)."<br>2.2.3 Ses-Shortstories01: "For this session type, data from 26 participants are available."<br>2.2.4 Ses-Varyingstories: "Ses-varyingstories had a fixed reference audiobook_1 (which was presented to all subjects), an audiobook of around 30 min split into two parts, and three to five different podcasts per participant, chosen to keep an even distribution of the sex of the speaker."<br>2.2.4 Ses-Varyingstories: "For the ses-varyingstories type, data from 59 participants are available." |
 | Speaker sex (male or female narrator), balanced across podcasts in ses-varyingstories | stated | 2.2.3 Ses-Shortstories01: "Two audiobooks, audiobook_1 and audiobook_4, were narrated by male speakers, the other by female speakers."<br>2.2.4 Ses-Varyingstories: "Ses-varyingstories had a fixed reference audiobook_1 (which was presented to all subjects), an audiobook of around 30 min split into two parts, and three to five different podcasts per participant, chosen to keep an even distribution of the sex of the speaker." |
 | Video of the speaker: present or absent (the same podcast heard with and without video is compared) | stated | 2.2.2 EEG, list of stimulus categories: "while video material of the speaker was shown."<br>2.6.1 Analysis: "No significant difference was found between the podcast presented with or without video." |
-| Pitch: the two halves of audiobook_1 heard also pitch-shifted, by 3 participants only | stated | 2.2.3 Ses-Shortstories01: "Additionally, 3 subjects listened to a different version of audiobook_1."<br>2.2.3 Ses-Shortstories01: "a pitch-shifted version was created and used for each half" |
+| Pitch: for 3 participants, audiobook_1 was cut in two halves and a pitch-shifted version of each half was used (whether they also heard the unshifted halves is not clear from the text) | stated | 2.2.3 Ses-Shortstories01: "Additionally, 3 subjects listened to a different version of audiobook_1."<br>2.2.3 Ses-Shortstories01: "a pitch-shifted version was created and used for each half" |
 | Control: the first 5 min of audiobook_1 played with no insert phones in the ears, for one participant | stated | 2.2.3 Ses-Shortstories01: "Finally, there was one control condition in which the first 5 min of audiobook_1 was presented to a subject who had no insert phones inserted (audiobook_1_artefact)." |
 
 | Measurement | Basis | Evidence |
@@ -152,7 +152,7 @@ With the insert earphones in and nothing playing, the participant sits still in 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Rest blocks at the start and end of a session as a baseline, eyes open; the length of the blocks is not given anywhere.
+**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Silent rest recordings at the start and end of the EEG part; eyes open by the general instruction; their length and purpose are not given in the paper.
 
 The model does not differ from the standard form on any answer.
 
@@ -165,7 +165,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."<br>2.3.1 EEG: "The subjects were told to keep their eyes open during the measurement."<br>2.3.1 EEG: "Participants were instructed to listen to the speech while seated and minimize muscle movements."<br>Instructions: "Sit quietly and relax. No action is required." (source: dataset sidecar rest)<br>Nothing is presented and nothing is asked: the participant sits through silence. The paper says the participants were told to keep their eyes open and keep still during the measurement, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold a state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."<br>2.3.1 EEG: "The participant was then instructed to sit still while EEG was recorded. The subjects were told to keep their eyes open during the measurement."<br>Instructions: "Sit quietly and relax. No action is required." (source: dataset sidecar rest)<br>Nothing is presented and nothing is asked: the participant sits through silence. The paper says, for the EEG measurement in general, that the participants were told to sit still and keep their eyes open, which is taken to cover the rest recordings, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold a state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Instructions: "Sit quietly and relax. No action is required." (source: dataset sidecar rest)<br>The participant is asked to sit quietly; nothing is won or lost. |
 | Phases | none | none | inferred | One silent block; no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."<br>One uninterrupted silent recording at each end of the EEG part. |
@@ -179,7 +179,7 @@ and *no value fits* means the answer was left empty.
 
 | Step | What happens | Basis | Evidence |
 |---|---|---|---|
-| 1 | Before the first listening recording, the participant sits still in the booth with the eyes open while nothing plays, and the EEG is recorded. | stated | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."<br>2.3.1 EEG: "The subjects were told to keep their eyes open during the measurement." |
+| 1 | Before the first listening recording, the participant sits still in the booth with the eyes open while nothing plays, and the EEG is recorded. | inferred | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."<br>2.3.1 EEG: "The participant was then instructed to sit still while EEG was recorded. The subjects were told to keep their eyes open during the measurement."<br>The paper states the silent recording at the start; the instruction to sit still with the eyes open is given for the EEG measurement in general and is taken to cover the rest recordings. |
 | 2 | After the last listening recording, the same silent recording is made again. | stated | 3.1 Raw Data: "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState." |
 
 | Manipulation | Basis | Evidence |
@@ -208,7 +208,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-The paper mentions these recordings only in 3.1 Raw Data, to explain the task label, and in its example file tree; it does not give their length, the instruction, or any analysis of them. The eyes-open instruction is stated in the paper for the measurement in general and is taken to apply here. The task description and instruction in task-restingState_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors. Dataset difference from the paper: task-restingState_events.json line 71 says the rest recordings were used as a baseline for the speech-evoked response analyses; the paper describes no analysis that uses them. The sidecar says no auditory stimulus was presented, the paper that the participant listened to silence; these agree.
+The paper mentions these recordings only in 3.1 Raw Data, to explain the task label, and in its example file tree; it does not give their length, the instruction, or any analysis of them. The eyes-open instruction is stated in the paper for the measurement in general and is taken to apply here. The task description and instruction in task-restingState_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors. Dataset difference from the paper: task-restingState_events.json line 30 says the rest recordings were used as a baseline for the speech-evoked response analyses; the paper describes no analysis that uses them. The sidecar says no auditory stimulus was presented, the paper that the participant listened to silence; these agree.
 
 ## Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files)
 

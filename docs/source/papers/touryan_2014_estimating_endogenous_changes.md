@@ -1,7 +1,7 @@
 # Touryan et al. (2014)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., &amp; McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.

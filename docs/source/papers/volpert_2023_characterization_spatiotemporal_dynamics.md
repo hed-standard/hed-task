@@ -1,7 +1,7 @@
 # Volpert et al. (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q., &amp; Beuter, A. (2023). Characterization of spatiotemporal dynamics in EEG data during picture naming with optical flow patterns. Mathematical Biosciences and Engineering, 20(6), 11429-11463.

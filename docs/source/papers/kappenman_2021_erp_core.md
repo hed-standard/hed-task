@@ -1,7 +1,7 @@
 # Kappenman et al. (2021)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude Fable 5.2 (flankers) and Claude Opus 5.5 (P3, MMN, N170, N2pc, N400), for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude Fable 5.2 (flankers) and Claude Opus 5.5 (P3, MMN, N170, N2pc, N400); not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., &amp; Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.

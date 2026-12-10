@@ -1,7 +1,7 @@
 # Duan et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., &amp; Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.

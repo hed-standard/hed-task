@@ -1,7 +1,7 @@
 # Vered et al. (2026)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Electroencephalography-Based Clustering Reveals Robust Neurophysiological Subtypes in Parkinson’s Disease. Movement Disorders, 41(8), 2107-2116.

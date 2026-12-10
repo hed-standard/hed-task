@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -238,8 +238,8 @@
           "reasoning": "What competes with the correct response on A-Y and B-X trials is the right-press habit built up by the frequent A-X sequence. It is not a neighbouring item, an irrelevant feature of the same item, a mask, a brief prime or a rule that was in force a moment ago, so no value fits; the gap is named under not_in_vocabulary."
         },
         "cue": {
-          "value": "rule_cue",
-          "basis": "stated",
+          "value": "none",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -249,16 +249,16 @@
             },
             {
               "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "On 17.5% of trials, the B cue can be used to proactively control probe responses, since a left button push is always required for probes after a B cue."
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
             },
             {
               "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "button press to the X or Y probe. The B cue is specifically designed to elicit proactive control, since participants can use the forewarning from the B cue to change their response habit to either X or Y probe."
+              "where": "Fig. 2 caption",
+              "quote": "In the current study, we were interested in the ability of sub-acute mTBI participants to proactively plan and maintain a controlled response plan following these B cues"
             }
           ],
-          "reasoning": "The cue (A or B) comes before the probe and says how the probe is to be answered: after a B every probe gets the left press, after an A the X gets the right press and the Y the left. The catalog record of the AX-CPT answers none and treats the first letter only as a reference held in mind; here the paper describes the B cue as forewarning that changes the response to the probe, which is what a rule cue says."
+          "reasoning": "The A or B is the first element of the cue-probe sequence that defines the target; the instructed mapping is one rule, and the cue is the context held over the delay, coded under reference (as in the catalog record of the AX-CPT). The B cue forewarns of the probe response only as part of that one mapping; it does not select one of several rules."
         },
         "reference": {
           "value": "held_in_mind",
@@ -358,7 +358,7 @@
               "quote": "Participants then completed 5 blocks with 50 trials per block."
             }
           ],
-          "reasoning": "One set of instructed cue-probe mappings holds in all five blocks; nothing in the paper says the mapping changed between blocks or during play. The cue selects how the probe is answered within this fixed rule set; it is coded as a rule cue, not as a switch to a new rule."
+          "reasoning": "One set of instructed cue-probe mappings holds in all five blocks; nothing in the paper says the mapping changed between blocks or during play. The cue is the first element of the target sequence within this one rule, held in mind over the delay; it does not switch to a new rule."
         },
         "stream": {
           "value": "discrete_trials",
@@ -647,9 +647,19 @@
               "source": "paper",
               "where": "Fig. 2 caption",
               "quote": "Cues and probes were presented as unique dot combinations, separated by an unpredictable delay."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2",
+              "quote": "Cue Delay Probe"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2",
+              "quote": "2.5 - 5 sec"
             }
           ],
-          "reasoning": "The paper calls it the cue-probe delay. It does not say whether the delay runs from cue onset or from the press that ends the cue; it is taken as the blank time between cue and probe."
+          "reasoning": "The paper calls it the cue-probe delay. Fig. 2 shows the delay as a period of its own between the cue and the probe; since the cue stays until the press, the delay is the blank time from the press to the probe."
         },
         {
           "setting": "intertrial_interval",
@@ -718,9 +728,9 @@
           "reasoning": ""
         },
         {
-          "setting": "session_duration",
-          "value": "about 36, instructions included",
-          "unit": "min (task)",
+          "setting": "block_duration",
+          "value": "about 36 for the whole run of 5 blocks, instructions and practice included",
+          "unit": "min",
           "basis": "stated",
           "evidence": [
             {
@@ -729,7 +739,7 @@
               "quote": "Including instructions, the task took about 36 min to complete."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The 36 min is the length of the DPX task, not of the whole session, which also held questionnaires, neuropsychological tests and (in session 1) MRI; it is filed as the length of the run of five blocks, with the instructions and practice inside it."
         },
         {
           "setting": "session_duration",
@@ -1027,7 +1037,7 @@
               "quote": "we aimed to leverage a wellcharacterized task that assesses specific abilities for planning and maintaining rules due to varying stimulus-response demands."
             }
           ],
-          "reasoning": "Maintaining the rule set by the cue is goal maintenance."
+          "reasoning": "Maintaining the context given by the cue over the delay is goal maintenance."
         },
         {
           "process_id": "hed_active_maintenance",
@@ -1095,8 +1105,8 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). The cue is coded as a rule cue under a fixed rule, which leaves unsaid that the rule is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is not modeled.",
-      "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. The paper says how the cue-probe delay is measured only as cue-probe delay, so it is unclear whether it runs from cue onset or from the press. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. Whether the cue should be modeled as a rule cue with a fixed rule (as here) or as a reference held in mind with no cue (as the catalog record does) is a judgement. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none."
+      "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). As in the catalog record of the AX-CPT, the cue is not coded as a cue of the game but as the reference held in mind, which leaves unsaid that the target is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is not modeled.",
+      "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. The cue is modeled as the catalog record of the AX-CPT models it, as a reference held in mind with no cue under the rules; the paper describes one instructed cue-probe mapping, not a cue that selects among rules. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none."
     }
   ]
 }

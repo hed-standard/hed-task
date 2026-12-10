@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -605,6 +605,20 @@
           "reasoning": "Fig. 1 gives 1 s for the instruction between the 0.5-s start signal and the 3-s baseline; the text gives no duration."
         },
         {
+          "setting": "interstimulus_interval",
+          "value": "3",
+          "unit": "s (instruction to first digit: the baseline with the fixation cross)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The instruction was followed by a three-second baseline period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
           "setting": "retention_interval",
           "value": "3",
           "unit": "s",
@@ -1049,7 +1063,7 @@
           "note": "The label names the whole working memory recording, which holds the memory trials and the passive-listening control trials in the same blocks; it is linked from both entries. The label is named for the memory condition."
         }
       ],
-      "summary": "After an exclamation mark with the spoken word 'begin' and the instruction to just listen, the participant hears 5, 9 or 13 spoken digits, one every 2 s, while looking at a fixation cross, without trying to remember them. Nothing is asked afterwards; after a 3-s pause the next trial follows.",
+      "summary": "After an exclamation mark with the spoken word 'begin' and the instruction to just listen, the participant hears 5, 9 or 13 spoken digits, one every 2 s, while looking at a fixation cross, without trying to remember them. Nothing is asked afterwards; a 3-s delay and a 5-s intertrial interval follow before the next trial.",
       "game_type": {
         "value": "experience_passively",
         "basis": "stated",
@@ -1172,7 +1186,7 @@
         "stimulus_type": {
           "value": [
             "numbers",
-            "words"
+            "text"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1193,7 +1207,7 @@
               "quote": "Just listen Memorize"
             }
           ],
-          "reasoning": "The material is spoken digits; the cue that says what to do on the trial is the phrase Just listen. The start signal and the fixation cross are left out."
+          "reasoning": "The material is spoken digits (numbers); the cue that says what to do on the trial is the two-word phrase Just listen, which is text rather than a single word. The wording is read from the English figure; the paper does not give the Russian screen text. The start signal and the fixation cross are left out."
         },
         "emotional_aspect": {
           "value": [],
@@ -1240,7 +1254,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "blocked_trials"
+            "blocked_trials",
+            "interleaved_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1256,7 +1271,7 @@
               "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
             }
           ],
-          "reasoning": "Each trial runs for a set time and the next follows after the intertrial interval. Control trials come in runs of three, one per load, apart from the memory trials; the paper does not say in what order the loads came within a run."
+          "reasoning": "Each trial runs for a set time and the next follows after the intertrial interval. Control trials come in runs of three, one per load, apart from the memory trials; the paper does not say in what order the loads came within a run. Because each run holds one trial of each load, the load changes from trial to trial within the run, so the loads are interleaved."
         },
         "feedback": {
           "value": [],
@@ -1365,6 +1380,20 @@
           "reasoning": ""
         },
         {
+          "setting": "interstimulus_interval",
+          "value": "3",
+          "unit": "s (instruction to first digit: the baseline with the fixation cross)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The instruction was followed by a three-second baseline period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
           "setting": "intertrial_interval",
           "value": "5.5",
           "unit": "s (the 5 s interval after the delay, then a 0.5 s exclamation mark with the spoken word 'begin')",
@@ -1381,7 +1410,7 @@
               "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
             }
           ],
-          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit. It is followed by the exclamation mark and the word 'begin', which only announce the trial; the instruction to listen comes next and is the first event that says something about the trial. The value is the sum of the two stated durations."
+          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit. It is followed by the exclamation mark and the word 'begin', which only announce the trial; the instruction to listen comes next and is the first event that says something about the trial. The value is the sum of the two stated durations. The 3-s delay after the last digit is counted as part of the trial, not of the interval, because the paper matches it to the retention interval of the memory trials; counted in the interval it would give 8.5 s."
         },
         {
           "setting": "number_of_trials",

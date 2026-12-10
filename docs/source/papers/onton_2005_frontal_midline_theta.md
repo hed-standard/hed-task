@@ -1,7 +1,7 @@
 # Onton et al. (2005)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude Fable 5.2, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude Fable 5.2; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.

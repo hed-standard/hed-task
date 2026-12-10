@@ -2,7 +2,7 @@
   "template_version": "0.6",
   "paper": {
     "citation": "Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., & Wolpaw, J. R. (2004). BCI2000: A general-purpose brain-computer interface (BCI) system. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.",
-    "doi": "",
+    "doi": "10.1109/TBME.2004.827072",
     "pmid": "",
     "url": "",
     "datasets": [
@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -116,7 +116,7 @@
   "tasks": [
     {
       "task_label": "Executed fist or feet movement, Tasks 1 and 3 (dataset label motion)",
-      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 1 and three of Task 3. The paper describes the BCI2000 application used for such recordings but not this experiment.",
+      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 1 and three of Task 3. The paper describes a BCI2000 application that matches these recordings but not this experiment.",
       "dataset_tasks": [
         {
           "dataset_id": "on004362",
@@ -351,7 +351,7 @@
         },
         "feedback": {
           "value": [],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -440,9 +440,9 @@
         },
         {
           "setting": "session_duration",
-          "value": "14 runs: two one-minute baseline runs and three two-minute runs of each of four tasks",
-          "unit": "runs",
-          "basis": "stated",
+          "value": "26",
+          "unit": "min of recording (2 x 1 min baseline + 12 x 2 min task runs), pauses between runs not stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "dataset_readme",
@@ -450,7 +450,7 @@
               "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The README gives 14 runs: two of one minute and twelve of two minutes, which add to 26 minutes of recording. It does not say how long the pauses between runs were, so the whole session was longer by an unknown amount."
         }
       ],
       "material": "A target at the left, right, top or bottom edge of the screen that says which fist, both fists or both feet to open and close.",
@@ -635,7 +635,7 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "Section IV-1, Sensorimotor Rhythms and Cursor Control",
+              "where": "Section IV-B1, Sensorimotor Rhythms and Cursor Control",
               "quote": "these sensorimotor rhythms show amplitude increases and decreases that are related to sensory input and/or movement or movement imagery"
             }
           ],
@@ -651,11 +651,11 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers say a simple movement is repeated, started and picked by a cue. They do not say that the cue picks a limb rather than a target to reach, or that both feet or both fists move together in Task 3; those are in the procedure.",
-      "notes": "Every answer about what the participant did rests on the dataset README and events sidecar alone: the paper does not describe this experiment. The paper is the source only for the general description of its user evaluation application (movements or imagery on a target, no feedback) and for the EEG being evaluated, and that this dataset was made with that application is an inference. Not stated anywhere read: how long a target stays on, how long the rest between targets lasts, how many targets a run holds, whether the opening and closing has an instructed rate, whether the participant fixates, and the instructions' wording. The target's form is assumed. The paper's DOI is not in the extracted text and is left empty. Dataset files that differ from the paper or from each other: the README (Acknowledgements) names NIH/NIBIB grants EB006356 and EB00856, while the paper's first-page footnote names grants HD30146 and EB00856 and German funders, which suggests the dataset was recorded under later funding than the paper (a guess); participants.tsv row sub-044 has n/a for Gender and M in the Age column."
+      "notes": "Every answer about what the participant did rests on the dataset README and events sidecar alone: the paper does not describe this experiment. The paper is the source only for the general description of its user evaluation application (movements or imagery on a target, no feedback) and for the EEG being evaluated, and that this dataset was made with that application is an inference. Not stated anywhere read: how long a target stays on, how long the rest between targets lasts, how many targets a run holds, whether the opening and closing has an instructed rate, whether the participant fixates, and the instructions' wording. The target's form is assumed. Dataset files that differ from the paper or from each other: the README (Acknowledgements) names NIH/NIBIB grants EB006356 and EB00856, while the paper's first-page footnote names grants HD30146 and EB00856 and German funders, which suggests the dataset was recorded under later funding than the paper (a guess); participants.tsv row sub-044 has n/a for Gender and M in the Age column."
     },
     {
       "task_label": "Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion)",
-      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 2 and three of Task 4. The paper describes the BCI2000 application used for such recordings but not this experiment.",
+      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 2 and three of Task 4. The paper describes a BCI2000 application that matches these recordings but not this experiment.",
       "dataset_tasks": [
         {
           "dataset_id": "on004362",
@@ -864,7 +864,7 @@
         },
         "feedback": {
           "value": [],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -953,9 +953,9 @@
         },
         {
           "setting": "session_duration",
-          "value": "14 runs: two one-minute baseline runs and three two-minute runs of each of four tasks",
-          "unit": "runs",
-          "basis": "stated",
+          "value": "26",
+          "unit": "min of recording (2 x 1 min baseline + 12 x 2 min task runs), pauses between runs not stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "dataset_readme",
@@ -963,7 +963,7 @@
               "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The README gives 14 runs: two of one minute and twelve of two minutes, which add to 26 minutes of recording. It does not say how long the pauses between runs were, so the whole session was longer by an unknown amount."
         }
       ],
       "material": "A target at the left, right, top or bottom edge of the screen that says which fist, both fists or both feet to open and close.",
@@ -1032,7 +1032,12 @@
             {
               "source": "dataset_sidecar",
               "where": "value, Levels",
-              "quote": "\"TASK1T0\": \"Task 1 rest \""
+              "quote": "\"TASK2T0\": \"Task 2 rest\""
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK4T0\": \"Task 4 rest\""
             }
           ],
           "reasoning": ""
@@ -1289,16 +1294,21 @@
           "value": [
             "continuous_recording"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "dataset_readme",
               "where": "Experiment Protocol",
               "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
             }
           ],
-          "reasoning": "Each baseline is one continuous minute with no trials."
+          "reasoning": "Each baseline is one continuous minute with no trials: the README names no target or event in it, and the sidecar has a single code for each baseline run."
         },
         "feedback": {
           "value": [],

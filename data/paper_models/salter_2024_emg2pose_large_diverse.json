@@ -15,7 +15,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -133,7 +133,7 @@
         "movement": {
           "value": "gesture_or_posture",
           "basis": "stated",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
@@ -144,9 +144,14 @@
               "source": "paper",
               "where": "Section 3.2, Dataset",
               "quote": "Stages can be viewed as a categorization of gestures. For example, the Counting stage categorizes Counting Up and Counting Down gestures (see Fig. 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-hand interactions (HandHandInteractions stage) consisted of sliding the fingers across the opposite palm, clapping the hands together, and wiggling the fingers such that the fingertips of opposite hands tap against one another."
             }
           ],
-          "reasoning": "Each stage holds 3 to 5 gestures of one kind, each defined by its form (a pinch, a count, a swipe, a claw, a salute). Stages that handle a cup or chess pieces or mime a throw or a doorknob are counted as gestures by the paper too."
+          "reasoning": "Each stage holds 3 to 5 gestures of one kind, each defined by its form (a pinch, a count, a swipe, a claw, a salute). Stages that handle a cup or chess pieces or mime a throw or a doorknob are counted as gestures by the paper too. The fit is nearest because the paper's word gesture is wider than the value: counting up and down is an ordered series of finger movements, the object and hand-hand stages are handling and contact, and a Draw stage mimes drawing, none of them a form taken from a set."
         },
         "pacing": {
           "value": "externally_paced",
@@ -302,7 +307,7 @@
             "motion_capture",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -321,7 +326,7 @@
               "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
             }
           ],
-          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
+          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed, and that assumption sets the basis of the facet as a whole, although motion_capture is stated. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
         },
         "trial_structure": {
           "value": [
@@ -406,17 +411,22 @@
         },
         {
           "setting": "number_of_distinct_items",
-          "value": "29",
-          "unit": "stages in the whole protocol, freeform stages included",
+          "value": "50",
+          "unit": "gesture categories in the whole protocol (Table 1); the paper does not say how many belong to freeform stages",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
-              "where": "Section 3.2, Dataset",
-              "quote": "In total, we collected data from 193 participants, spanning 370 hours, 751 sessions, 29 diverse stages"
+              "where": "Table 1",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Section 2, Related work",
+              "quote": "In Table 1, # gestures represents the number of pose classification categories."
             }
           ],
-          "reasoning": "The paper does not say how many of the 29 are freeform; by their names about four are."
+          "reasoning": "The demonstrated movements are drawn from the gestures; Table 1 gives 50 for this dataset. The 29 stages are the blocks of the design and are listed under manipulations."
         },
         {
           "setting": "block_duration",
@@ -458,14 +468,19 @@
         },
         {
           "setting": "session_duration",
-          "value": "4 band-placement sessions (3 for a few participants); about 1.9 h of single-hand data per participant, both hands counted separately",
+          "value": "4 band-placement sessions (3.9 on average; 3 for a few participants); about 1 h of recording per participant",
           "unit": "",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Section 3.2, Dataset",
               "quote": "During data collection, the majority of users donned on-and-off the device 4 times, with a small fraction only thrice."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "During data collection, users donned on-and-off the device on average 3.9 times in total, see Table 3."
             },
             {
               "source": "paper",
@@ -478,7 +493,7 @@
               "quote": ""
             }
           ],
-          "reasoning": "Table 3 gives 1.9 +/- 0.5 h per subject, counting the two hands, recorded at the same time, separately, so about an hour of recording per participant is inferred."
+          "reasoning": "The number of sessions is stated (3.9 on average in Table 3). Table 3 gives 1.9 +/- 0.5 h per subject, counting the two hands, recorded at the same time, separately, so about an hour of recording per participant is inferred; the time spent on fitting and calibration is not given."
         },
         {
           "setting": "movement_amplitude",
@@ -632,7 +647,7 @@
       ],
       "manipulations": [
         {
-          "text": "Stage (kind of gesture): 29 stages in all, such as FingerPinches, Counting, ThumbRotations, Gesture, Object, HandHandInteractions, WristFlex",
+          "text": "Stage (kind of gesture): 29 stages in all, including the freeform stages modeled in the second entry, such as FingerPinches, Counting, ThumbRotations, Gesture, Object, HandHandInteractions, WristFlex",
           "basis": "stated",
           "evidence": [
             {
@@ -781,14 +796,25 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "",
+          "part": "rule movement",
           "proposed": "",
-          "description": "",
-          "evidence": [],
-          "reasoning": ""
+          "description": "A protocol whose stages mix kinds of movement - forms taken from a set (pinches, swipes, hand shapes), ordered series (counting up and down), handling of objects, contact between the hands and mimed drawing - all called gestures by the paper. The rule takes one value, so gesture_or_posture, the kind most stages hold, is given as the nearest.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Users are prompted to perform a sequence of movement types (gestures), such as counting up and down."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-object interactions consisted of the Object1 and Object2 stages, in which participants interacted with a cup, a soft toy, blocks, and chess pieces."
+            }
+          ],
+          "reasoning": "No new value is proposed: each kind has a value of its own, and the gap is that one answer covers stages of different kinds."
         }
       ],
-      "game_model_limits": "The rule answers say that demonstrated gestures are copied in time with a video. They do not say that the whole hand is moved across the body at the same time to vary the posture, that some stages handle objects or bring the two hands together, or that one hand may be still while the other moves.",
+      "game_model_limits": "The rule answers say that demonstrated gestures are copied in time with a video. The movement answer gesture_or_posture is only the nearest value, since some stages hold counting sequences, object handling, hand-hand contact or mimed drawing. The answers do not say that the whole hand is moved across the body at the same time to vary the posture, or that one hand may be still while the other moves.",
       "notes": "The paper does not say on what the videos were shown, how fast the gestures came, whether the video ran alongside the movements or was shown first, whether both hands or one hand moved in each stage (Table 6 lists a StaticHands stage, the hand that is not prompted to move), in what order the stages came, or how the 29 stages fall into the two groups. Ages are only in Figure 8. Wrist angles were not recorded, although a WristFlex stage exists. The paper is not consistent on the stages: Section 3.2 gives stages of 45-120 s, Appendix A 30-120 s, and Appendix B.2.1 45-60 s for gesture stages and 60-120 s for freeform stages; Appendix A says two repetitions of two groups of 15 and 26 stages (41 stage slots) while there are 29 unique stages in all, so the split between groups and how often a stage recurs are unclear. Table 6 lost its row alignment in the text extraction, so which stage holds which movements can be read only roughly, and FingerPinches2 appears twice in the stage list. Where the dataset files differ from the paper: dataset_description.json line 21 (under Authors, line 6) lists Alexandre Gramfort among the authors, who is not an author of the paper (he wrote the conversion, as its Acknowledgements say); README.md line 8-10 cites the arXiv version (arXiv:2412.02725) where the text read is the NeurIPS 2024 proceedings version (doi 10.52202/079017-1770); participants.tsv holds only an anonymized user id for each of the 193 participants, while the paper shows participant demographics in Figure 8. No file contradicts the paper on what participants did."
     },
     {
@@ -945,7 +971,7 @@
           "value": [
             "video"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -982,7 +1008,7 @@
             "motion_capture",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -1001,7 +1027,7 @@
               "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
             }
           ],
-          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
+          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed, and that assumption sets the basis of the facet as a whole, although motion_capture is stated. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
         },
         "trial_structure": {
           "value": [
