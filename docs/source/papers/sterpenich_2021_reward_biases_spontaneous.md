@@ -511,7 +511,7 @@ Be observed has no rule questions, so the model does not say what sets this reco
 
 ### Notes
 
-The brief for this entry asked for a choice between hold_state (told to rest or to sleep) and be_observed (nothing asked). The vocabulary decides it: the definition of hold_state puts sleep under be_observed, and nothing_asked covers being told to go to sleep. If Kay reads an instruction to sleep as an instructed state, the game type becomes hold_state and the incentive instructions_only. Recording detail from the paper (MRI data acquisition): the run of sleep session, for the data used in the analyses reported in the main text, comprised on average 2789 scans (between 1459 and 3589 scans). Not stated: whether the lights were off, and how long participants were awake before sleep onset. The dataset README (line 8) calls the recording resting including wake and sleep.
+The brief for this entry asked for a choice between hold_state (told to rest or to sleep) and be_observed (nothing asked). The vocabulary decides it: the definition of hold_state puts sleep under be_observed, and nothing_asked covers being told to go to sleep. If an instruction to sleep is read as an instructed state, the game type becomes hold_state and the incentive instructions_only. Recording detail from the paper (MRI data acquisition): the run of sleep session, for the data used in the analyses reported in the main text, comprised on average 2789 scans (between 1459 and 3589 scans). Not stated: whether the lights were off, and how long participants were awake before sleep onset. The dataset README (line 8) calls the recording resting including wake and sleep.
 
 ## Checker notes
 

@@ -1283,7 +1283,7 @@
     },
     {
       "setting": "intertrial_interval",
-      "definition": "Time from the end of one trial to the start of the next, including a response-to-stimulus interval and a fixation mark that opens the trial. When each stimulus is answered or scored on its own (flanker, go/no-go, n-back), the time between stimuli is this, whatever the paper calls it. The gap between two stimuli of one trial is `interstimulus_interval`."
+      "definition": "The time from the end of one trial to the start of the next. A trial ends with its last event: the response, the feedback or outcome that follows it, or the end of the display when no response is made. A trial starts with its first informative event: the first event that tells the participant something about that trial, such as a cue, an instruction, or the material to be acted on. Events that only announce or prepare for a trial (a fixation mark, a warning signal, a countdown) and periods of rest lie within the interval. In a task where each item is answered or scored on its own, this is the time between items. The time between two stimuli within a trial is `interstimulus_interval`."
     },
     {
       "setting": "movement_amplitude",

@@ -366,17 +366,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "6 +/- 1.5",
-          "unit": "s (blank screen)",
-          "basis": "stated",
+          "value": "9 +/- 1.5",
+          "unit": "s (a blank screen of 6 +/- 1.5, then a 3 s fixation cross)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Experimental procedure, MI paradigm",
               "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The blank screen after each task is followed by the fixation cross that opens the next trial and prepares the participant; the arrow that follows is the first event that says which hand. The cross is counted in the time between trials. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_trials",

@@ -404,9 +404,9 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "1700",
-          "unit": "ms",
-          "basis": "stated",
+          "value": "2100-2300",
+          "unit": "ms (a central white circle for 1700, then a fixation cross for 400-600)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -419,7 +419,7 @@
               "quote": "The start of a trial was indicated by the appearance of a fixation cross for a random duration between 400 and 600 ms"
             }
           ],
-          "reasoning": "The fixation cross before each image lasts a further 400-600 ms. The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
+          "reasoning": "The paper calls the 1700 ms circle an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials. The fixation cross that the paper counts as the start of the trial only prepares the participant for the image, so it is counted too. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_repetitions",
