@@ -1,0 +1,638 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Babayan, A., Erbey, M., Kumral, D., Reinelt, J. D., Reiter, A. M. F., Röbbig, J., Schaare, H. L., Uhlig, M., Anwander, A., Bazin, P.-L., Horstmann, A., Lampe, L., Nikulin, V. V., Okon-Singer, H., Preusser, S., Pampel, A., Rohr, C. S., Sacher, J., Thöne-Otto, A., ... Villringer, A. (2019). A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults. Scientific Data, 6, 180308.",
+    "doi": "10.1038/sdata.2018.308",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/sdata.2018.308",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000179",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000179",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor (LEMON); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "The online supplementary information (Supplementary Table S1 on the participants shared with Mendes et al., Figures S1 and S2 on MRI coverage and questionnaire score densities). It holds no EEG methods and was not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000179 (a BIDS restructuring of the released LEMON resting EEG): overview, recording setup, task, known issues.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000179: 215 rows, every age, sex, handedness, weight and height value n/a.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_summary",
+      "kind": "other",
+      "description": "dataset_description.json and the NEMAR metadata summary of nm000179; the mirror holds no events file or task sidecar, and the task label resting comes from the NEMAR task table.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Assessment day 1 (cognition and MRI)",
+      "description": "About 4 hours: a battery of six cognitive tests, MRI scanning (with resting-state fMRI), blood pressure and anthropometric measurements, and a blood sample. Nothing of this day is in the EEG dataset and none of it is modeled.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "Participants completed two assessment days of approximately 4 hours duration each (Fig. 1)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "The ﬁrst assessment day (day 1) included a cognitive test battery, MRI scanning, blood pressure and anthropometric measurements as well as acquisition of a blood sample."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Psychological Assessment, Cognitive Test Battery",
+          "quote": "On day 1, participants underwent cognitive testing session of six cognitive tests in a ﬁxed order (cf. Table 5)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Physiological data, MRI",
+          "quote": "Before imaging started, participants ﬁlled out the ﬁrst MDBF questionnaire. Once imaging was completed, participants were asked to ﬁll out the New York Cognition Questionnaire (NYC-Q"
+        }
+      ],
+      "reasoning": "The cognitive tests run in a fixed order and the MRI scans in a fixed order, and the mood questionnaire comes before and the NYC-Q after imaging; the order of the cognitive session relative to the MRI and the body measurements is given only in Fig. 1, which the extracted text does not hold, so the order of the day as a whole is mixed. The order of the six tests is in Table 5, also not legible in the text, except that TAP fills the CVLT delay.",
+      "parts": [
+        {
+          "what": "California Verbal Learning Task (16 spoken words, recall and recognition, delayed recall after 20 min)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled. The TAP subtests fill the 20-min delay."
+        },
+        {
+          "what": "Test of Attentional Performance: Alertness, Incompatibility (Simon effect), Working Memory (2-back), on a computer",
+          "task_label": "",
+          "catalog_task": "hedtsk_simon",
+          "note": "Not modeled. Incompatibility is a Simon task (hedtsk_simon); Working Memory is a 2-back (hedtsk_n_back); Alertness is a reaction-time test."
+        },
+        {
+          "what": "Trail Making Test A and B (paper and pencil)",
+          "task_label": "",
+          "catalog_task": "hedtsk_trail_making",
+          "note": "Not modeled."
+        },
+        {
+          "what": "Wortschatztest (choose the real German word in each of 43 rows of 6)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled."
+        },
+        {
+          "what": "LPS-2 subtest 3 (find the symbol that breaks the rule of a series, 3 min)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled."
+        },
+        {
+          "what": "Regensburg word fluency test (S-words and animals, 2 min each)",
+          "task_label": "",
+          "catalog_task": "hedtsk_verbal_fluency",
+          "note": "Not modeled."
+        },
+        {
+          "what": "Mood questionnaire MDBF, first time",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Before imaging."
+        },
+        {
+          "what": "MRI, about 70 min, including 15.5 min of resting-state fMRI (eyes open, low-contrast fixation cross) with continuous blood pressure, ECG, pulse and respiration",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "Not modeled; the resting-state fMRI is a Rest task in the scanner."
+        },
+        {
+          "what": "New York Cognition Questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After imaging."
+        },
+        {
+          "what": "Blood pressure and anthropometric measurements, blood sample",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task; place in the day not stated in the text."
+        }
+      ]
+    },
+    {
+      "label": "Assessment day 2 (EEG and psychological assessment)",
+      "description": "About 4 hours: the mood questionnaire, a urine drug test and the 16-minute resting EEG within an EEG session of about 1.5 hours, and, at times the text does not give, the emotion and personality battery of questionnaires and a psychiatric interview.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Procedure",
+          "quote": "On the second assessment day (day 2), we acquired resting-state electroencephalogram (EEG) data and participants completed a psychological assessment including an emotion and personality test battery as well as a psychiatric interview."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG",
+          "quote": "Resting-state EEG (rs-EEG) was obtained in 216 participants who completed the second MDBF just before the EEG recording and underwent the Multi 8/2 drug strip test."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG",
+          "quote": "The whole experiment session took approximately 1.5 hours (including the 16-minute EEG recording)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Emotion and Personality Test Battery",
+          "quote": "On day 2, participants were asked to answer electronic version of 18 emotion-related questionnaires (cf. ﬁrst18 sections below) in a randomized sequence on a computer (LimeSurvey version 2.0)"
+        }
+      ],
+      "reasoning": "The mood questionnaire comes just before the EEG, and the 18 questionnaires of the battery are in a randomized order; where the drug test, the battery and the interview fall relative to the EEG is shown only in Fig. 1, which the extracted text does not hold. Hence mixed.",
+      "parts": [
+        {
+          "what": "Mood questionnaire MDBF, second time",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Just before the EEG recording."
+        },
+        {
+          "what": "Urine drug strip test (Multi 8/2)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task; its place relative to the EEG is not stated in the text."
+        },
+        {
+          "what": "Resting EEG, 16 alternating 1-minute blocks with eyes closed and eyes open",
+          "task_label": "Resting-state EEG with alternating eyes-closed and eyes-open blocks (dataset label resting)",
+          "catalog_task": "",
+          "note": "16 min within an EEG session of about 1.5 hours; the paper does not say what else the session held."
+        },
+        {
+          "what": "Emotion and personality battery: 18 questionnaires on a computer in a randomized sequence, 1.5 to 2.5 hours with a short break after 45 min",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Not modeled; place relative to the EEG not stated in the text."
+        },
+        {
+          "what": "Psychiatric interview (SCID-I) and clinician ratings (Hamilton Depression Scale), with the Borderline Symptoms List and AUDIT",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled; place relative to the EEG not stated in the text."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state EEG with alternating eyes-closed and eyes-open blocks (dataset label resting)",
+      "experiment": "LEMON assessment day 2; the only part of the study in NEMAR dataset nm000179.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000179",
+          "task_label": "resting",
+          "note": "One recording per participant holds all 16 blocks; markers S210 (eyes closed) and S200 (eyes open) mark the block onsets."
+        }
+      ],
+      "summary": "The participant sits in front of a computer screen in a shielded booth and stays awake, alternating 1-minute blocks with eyes closed and eyes open for 16 minutes, starting with eyes closed; in the eyes-open blocks the participant looks at a black cross on a white screen.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG, Resting-state EEG",
+            "quote": "Participants were seated in front of a computer screen and asked to stay awake while ﬁxating eyes on a black cross presented on a white background (during the eyes-open sessions)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, EEG, Resting-state EEG",
+            "quote": "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."
+          }
+        ],
+        "reasoning": "The participant is told to stay awake with the eyes closed or open; nothing calls for a response and nothing is reported, so keeping that state is the whole job, which is Hold a state. The cross of the eyes-open blocks only gives the eyes a place to rest; an eyes-open rest block with a fixation point is the Rest task, not Fixate, and nothing says that gaze was monitored."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recruitment and Exclusion Criteria",
+              "quote": "Participants received monetary compensation for volunteering in the study after the completion of all assessment days."
+            }
+          ],
+          "reasoning": "Nothing is won or lost during rest. The money paid was compensation for taking part in the whole study, which is not a motivator of the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG, Resting-state EEG",
+            "quote": "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."
+          }
+        ],
+        "reasoning": "Each block is one minute of one eye state with no parts within it; the alternation of eye states is a manipulation, not a phase of a trial."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "Participants were seated in front of a computer screen and asked to stay awake while ﬁxating eyes on a black cross presented on a white background (during the eyes-open sessions)."
+            }
+          ],
+          "reasoning": "Nothing is presented for processing; the cross of the eyes-open blocks is a fixation mark, which is left out. The paper says the blocks were introduced with Presentation software but not whether the signal to open or close the eyes was shown or spoken, so no modality is given for it."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "The blocks were introduced using Presentation software (version 16.5, Neurobehavioral Systems Inc., Berkeley, CA, USA)."
+            }
+          ],
+          "reasoning": "The only thing in view is the fixation cross, which is left out. The blocks were started by the stimulus program, so some signal told the participant to open or close the eyes, but the paper does not say what it was (text or a sound), so no cue type is listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is said that would mislead the participant about a result, a partner or the purpose; rest has no result to rig."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "Participants were seated in front of a computer screen and asked to stay awake while ﬁxating eyes on a black cross presented on a white background (during the eyes-open sessions)."
+            }
+          ],
+          "reasoning": "A computer screen shows the cross of the eyes-open blocks. No response device is used; the EEG cap is the recording, not the task's equipment. The dataset README speaks of an LED instead; the paper is followed (see notes)."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "A 16-min rs-EEG was recorded"
+            }
+          ],
+          "reasoning": "One continuous 16-minute recording with no trials; the eye-state blocks are conditions of a continuous recording."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "in an electrically shielded and sound-attenuated EEG booth"
+            }
+          ],
+          "reasoning": "A shielded, sound-attenuated booth in the laboratory; the laboratory is the default and gets no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The young age group was between 20–35 years old (N = 153, 45 females, median age = 24 years, mean age = 25.1 years, standard deviation (SD) = 3.1) and the older age group was between 59–77 years old (N = 74, 37 females, median age = 67 years, mean age = 67.6 years, SD = 4.7)."
+            }
+          ],
+          "reasoning": "Two healthy age groups, 20-35 and 59-77 years, with no one of middle age; the few aged 31-35 or 59 lie at the edges of the young-adult and older-adult ranges, which are approximate, so adults is not listed. The participants were screened to be free of psychiatric and neurological disease, so patients does not apply."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "60",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "The EEG session comprised a total of 16 blocks, each 60 s long"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "16 (8 eyes-closed and 8 eyes-open blocks)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "A 16-min rs-EEG was recorded"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "8 with eyes-closed (EC) and 8 with eyes-open (EO)"
+            }
+          ],
+          "reasoning": "The whole rest recording; the EEG session around it took about 1.5 hours."
+        }
+      ],
+      "material": "None for processing: a black cross on a white screen during the eyes-open blocks.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "After the mood questionnaire, the participant sits in front of a computer screen in a shielded, sound-attenuated EEG booth with a 62-channel cap fitted.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG",
+              "quote": "Resting-state EEG (rs-EEG) was obtained in 216 participants who completed the second MDBF just before the EEG recording"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "in an electrically shielded and sound-attenuated EEG booth using 62-channel (61 scalp electrodes plus 1 electrode recording the VEOG below the right eye) active ActiCAP electrodes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests awake with eyes closed for 1 minute, then with eyes open for 1 minute looking at a black cross on a white screen; the program starts each block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "The blocks were introduced using Presentation software (version 16.5, Neurobehavioral Systems Inc., Berkeley, CA, USA)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "Participants were seated in front of a computer screen and asked to stay awake while ﬁxating eyes on a black cross presented on a white background (during the eyes-open sessions)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The eyes-closed and eyes-open minutes alternate until 8 of each have been recorded, 16 minutes in all.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: closed, open (alternating 1-minute blocks, closed first)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."
+            },
+            {
+              "source": "paper",
+              "where": "Usage Notes, EEG Data",
+              "quote": "The marker codings are S200 for eyes open at rest and S210 for eyes closed at rest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Age group: young (20-35 years), older (59-77 years)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The young age group was between 20–35 years old"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "the older age group was between 59–77 years old"
+            }
+          ],
+          "reasoning": "A property of the participants, not of the task; the dataset is offered for studies of aging."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG, 62 channels (61 scalp, 1 VEOG), released raw and preprocessed (1-45 Hz, ICA-cleaned, split into eyes-closed and eyes-open data); no analysis in the paper",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-State EEG Data Preprocessing",
+              "quote": "The raw EEG data from 203 participants used for preprocessing was downsampled from 2500 Hz to 250 Hz, bandpass ﬁltered within 1-45 Hz (8th order, Butterworth ﬁlter) and split into EO and EC conditions for the subsequent analyses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG",
+              "quote": "The raw rs-EEG data with preprocessed rs-EEG and localizer ﬁles are openly available."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mood (MDBF: good-bad, awake-tired, calm-nervous) rated just before the recording",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG",
+              "quote": "completed the second MDBF just before the EEG recording"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Rest in which the eye state alternates in 1-minute blocks (8 closed, 8 open, closed first) over 16 minutes, instead of one block of 3 to 10 minutes in one eye state; a fixation cross is shown on a screen in the eyes-open blocks. The catalog has no variant for alternating short eye-state blocks."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 216,
+        "description": "Resting EEG was obtained in 216 of the 227 healthy LEMON participants (young group 20-35 years, N = 153, 45 female; older group 59-77 years, N = 74, 37 female, figures for the whole sample); 203 were kept for preprocessing. The NEMAR dataset holds 215 participants."
+      },
+      "recording": [
+        "EEG (62 active ActiCAP electrodes, 61 scalp plus VEOG below the right eye, 10-10 system, FCz reference, ground at the sternum, BrainAmp MR plus, 0.015 Hz-1 kHz, 2500 Hz, impedance below 5 kOhm)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "What the participants did around the EEG (none of it is in this dataset or modeled): LEMON had two assessment days of about 4 hours each. Day 1 held a fixed-order battery of six cognitive tests (California Verbal Learning Task with a 20-min delayed recall; Test of Attentional Performance subtests Alertness, Incompatibility (Simon effect) and Working Memory (2-back); Trail Making Test A and B; the Wortschatztest vocabulary test; LPS-2 subtest 3 of reasoning; the Regensburg word fluency test), about 70 min of MRI including 15.5 min of resting-state fMRI with eyes open on a low-contrast fixation cross and continuous blood pressure, ECG, pulse and respiration, the first mood questionnaire (MDBF) before imaging and the New York Cognition Questionnaire after, blood pressure and anthropometric measurements and a blood sample. Day 2 held the EEG session (about 1.5 hours with the 16-min recording), preceded just before by the second MDBF, and a Multi 8/2 urine drug test; on the same day an emotion and personality battery of 18 questionnaires on a computer in randomized order (1.5-2.5 hours, a break after 45 min), three paper questionnaires at other times, and a psychiatric interview (SCID-I) with the Hamilton Depression Scale, Borderline Symptoms List and AUDIT. Some participants also came for follow-up experiments, from which a third blood pressure measurement, the Future Time Perspective questionnaire, a further MDBF and resting-state fMRI are included; none of it is in the EEG dataset. Where the EEG falls on day 2 relative to the battery and the interview, and the order of the day-1 parts, are given only in Fig. 1, which the extracted text does not hold. Not stated in the paper: how the participant was told to open or close the eyes (the blocks were started by Presentation, but the signal is not described), the wording of the rest instruction beyond staying awake, whether drowsiness was checked, and what was in view during the eyes-closed blocks. Dataset files that differ from the paper (the model follows the paper): README.md line 19 names a BrainVision actiCHamp amplifier, the paper a BrainAmp MR plus; README.md line 22 gives the ground as AFz (inferred from BrainVision convention), the paper the sternum; README.md lines 30-31 say the participant fixates an LED (off state) with eyes open and with eyes closed, the paper a black cross on a white background on a computer screen during the eyes-open blocks; README.md line 8 counts 215 participants, the paper 216 with resting EEG; README.md lines 13-14 give the age-group sizes of the whole sample (153 and 74, 227 in all) and say all were right-handed with normal or corrected-to-normal vision, which the paper does not say; participants.tsv has 215 rows with every age, sex, handedness, weight and height value n/a, so it adds nothing. README.md line 32 gives about 60 s per block and line 33 the markers S200 (eyes open) and S210 (eyes closed), which agree with the paper. The dataset has a single task label, resting, linked to the one task entry."
+    }
+  ]
+}

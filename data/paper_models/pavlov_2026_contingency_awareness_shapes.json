@@ -1,0 +1,1233 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Pavlov, Y. G., Menger, N. S., Keil, A., & Kotchoubey, B. (2026). Contingency awareness shapes neural responses in fear conditioning. Neuroscience of Consciousness, 2026(1), niaf065.",
+    "doi": "10.1093/nc/niaf065",
+    "pmid": "",
+    "url": "https://doi.org/10.1093/nc/niaf065",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005410",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005410",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005410",
+        "url": "https://openneuro.org/datasets/ds005410",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary Materials of the paper: the pilot study and Supplementary Fig. S2. Not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-conditioning_events.json of the dataset on005410 (OpenNeuro ds005410): the trigger codes of the value column, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of the dataset on005410 (OpenNeuro ds005410), read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One visit: questionnaires and the familiarization with the loud noise and its first rating, the conditioning task (acquisition, then test, about 17 minutes, EEG recorded), then the state anxiety form, the awareness interview and the second rating of the noise.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Questionnaires",
+          "quote": "The STAI-S (state anxiety) portion of the questionnaire was administered before and after conditioning. Remaining questionnaires were administered before conditioning."
+        },
+        {
+          "source": "paper",
+          "where": "Stimuli and procedure, Stimuli",
+          "quote": "Before the experiment, participants familiarized themselves with the loud noise stimulus by listening to it three times with a 1-s stimulus-onset asynchrony."
+        },
+        {
+          "source": "paper",
+          "where": "Stimuli and procedure, Stimuli",
+          "quote": "These SAM ratings for the US+ were collected again after the experiment, subsequent to the contingency awareness interview."
+        },
+        {
+          "source": "paper",
+          "where": "Stimuli and procedure Task",
+          "quote": "The total duration of the experiment was ∼ 17 min."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Title",
+          "quote": "Semantic conditioning task"
+        }
+      ],
+      "reasoning": "The paper places the questionnaires and the familiarization before the task and the interview and second rating after it. It does not give the order among the parts before the task, or of the state anxiety form and the interview after it.",
+      "parts": [
+        {
+          "what": "questionnaires: harm avoidance, NEO-FFI, intolerance of uncertainty, STAI trait and state",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Before the task."
+        },
+        {
+          "what": "familiarization with the loud noise (three presentations) and its valence and arousal rating",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the task."
+        },
+        {
+          "what": "semantic fear conditioning",
+          "task_label": "Semantic fear conditioning (dataset label conditioning)",
+          "catalog_task": "",
+          "note": "Acquisition (30 trials) then test (220 trials); about 17 min."
+        },
+        {
+          "what": "state anxiety questionnaire (STAI-S) again",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After the task."
+        },
+        {
+          "what": "contingency awareness interview, then the second valence and arousal rating of the loud noise",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "After the task."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Semantic fear conditioning (dataset label conditioning)",
+      "experiment": "The only task of the study: an acquisition phase of 30 trials with only the neutral sound, then a test phase of 220 trials in which a broken word-hand pairing is followed by a loud noise.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005410",
+          "task_label": "conditioning",
+          "note": "One recording per participant holds both phases (acquisition and test); the sidecar has no code for the phase or for CS+ and CS-."
+        }
+      ],
+      "summary": "With eyes closed, the participant hears a spoken German word (an animal or a piece of clothing), feels a short vibration on the left or right middle finger, and then hears a sound. In the first phase the animal words always go with one hand and the clothing words with the other, and the sound is always a neutral one; in the second phase half the trials break that pairing and are followed by a loud noise. The participant only listens and feels and presses nothing; the participant is not told to look for any rule.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
+          },
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "No behavioral responses were required during the task."
+          },
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "Participants were not given explicit instructions to learn the associations between the stimuli."
+          }
+        ],
+        "reasoning": "The participant is asked only to listen to the sounds and feel the vibrations, makes no response and no choice during the task, and the measure is the brain's reaction to the words, vibrations and sounds. That is Experience passively; the awareness interview and the rating come after the task."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Participants were not given explicit instructions to learn the associations between the stimuli."
+            }
+          ],
+          "reasoning": "The participant is told to listen attentively to the sounds and to perceive the vibrations, which is the value attend. The participant is not told to learn or look for the relation between the stimuli."
+        },
+        "report_after": {
+          "value": "judgment",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "Contingency awareness was assessed with a structured, hierarchical post experiment interview following the approach of Weike et al. (2007)."
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "whether any words were predictive of the upcoming loud noise,"
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "whether a specific combination of words and vibration predicted the loud noise."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These SAM ratings for the US+ were collected again after the experiment, subsequent to the contingency awareness interview."
+            }
+          ],
+          "reasoning": "After the task a structured interview asks whether the words, the vibrations or their combination predicted the loud noise, a judgment about how one thing predicts another, and the answers sort the participants into aware and unaware groups. The rule takes one value; the valence and arousal rating of the loud noise, also given after the interview, is said in the procedure and the measurements."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            }
+          ],
+          "reasoning": "An unpleasant loud noise is delivered on half of the test trials, so something is delivered in the game. The payment of 10 euros or course credit is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            }
+          ],
+          "reasoning": "The only outcome is an unpleasant noise; nothing can be gained."
+        },
+        "earned_by": {
+          "value": "nothing",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "No behavioral responses were required during the task."
+            }
+          ],
+          "reasoning": "The noise follows the trials on which the word-hand pairing is broken, which the program sets; nothing the participant does changes it."
+        },
+        "what": {
+          "value": [
+            "aversive"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            }
+          ],
+          "reasoning": "The outcome is a loud noise, which the paper calls the aversive stimulus."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            }
+          ],
+          "reasoning": "The noise is actually played."
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "test"
+        ],
+        "basis": "stated",
+        "fit": "nearest",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "The experiment consisted of two phases: acquisition (Fig. 1, left panel) and test (Fig. 1, right panel)."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "During the acquisition phase, only CS− sequences were delivered to decrease the complexity of the paradigm and to facilitate learning while keeping the expected number of unaware participants high"
+          },
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+          },
+          {
+            "source": "paper",
+            "where": "Stimuli and procedure Task",
+            "quote": "This reversed pairing was always followed by a loud noise (US+)."
+          }
+        ],
+        "reasoning": "The paper names the two phases acquisition and test. In the acquisition phase the word category-hand relation is first presented, with only the neutral sound. The test phase is not only a measure of what was learned: the loud noise appears for the first time in it, tied to breaks of the earlier relation, so the aversive relation is learned during the phase that measures it. The value test, defined as a phase with no further learning intended, is therefore only the nearest; see not_in_vocabulary."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "tactile"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The words were presented auditorily in German, with the duration of the word sounds varying between 413 and 772 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Tactile stimulation was delivered by two vibration units"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "All auditory stimuli were presented through pneumatic earphones (3 M E-A-RTONE)."
+            }
+          ],
+          "reasoning": "Spoken words and sounds are heard; the vibration is felt through the skin of the finger."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "vibration",
+            "noise",
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The words were presented auditorily in German, with the duration of the word sounds varying between 413 and 772 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Tactile stimulation was delivered by two vibration units"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The US− was a neutral sound consisting of mixed frequencies (70 dB, 500 ms)."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "Levels of the value column",
+              "quote": "\"S50\": \"US+ - aversive sound\""
+            }
+          ],
+          "reasoning": "The cues are spoken words and vibrations on a finger. The loud noise is a burst of white noise with a 1000 Hz sine wave in it (noise and tones); the neutral sound is a sound of mixed frequencies with no meaning, which tones covers as a complex tone."
+        },
+        "emotional_aspect": {
+          "value": [
+            "emotion_induction"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: fear conditioning; anxiety; awareness; EEG; ERP"
+            }
+          ],
+          "reasoning": "The loud noise is aversive and the paper studies fear conditioning, so a state of threat is brought about during the test phase. The words themselves (animals, clothing) are not chosen for emotion."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Participants were not given explicit instructions to learn the associations between the stimuli."
+            }
+          ],
+          "reasoning": "The participant is not told about the relation between the stimuli, but is not told anything false either; leaving the contingency unsaid is not deception."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "All auditory stimuli were presented through pneumatic earphones (3 M E-A-RTONE)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Tactile stimulation was delivered by two vibration units"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These vibration units were attached to the distal phalanx of the middle fingers of both hands."
+            }
+          ],
+          "reasoning": "Sounds come through pneumatic insert earphones, a form of headphones; the vibrations are applied by small vibration motors on the fingers, a stimulator. There is no response device and, with eyes closed, no screen."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The US presentation was followed by a silent interstimulus interval lasting between 1950 and 2050 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The order of the trials was pseudo-randomized, with the same sequence repeated no more than twice consecutively during the test phase."
+            }
+          ],
+          "reasoning": "Every event comes at a set time and nothing waits for the participant. In the test phase CS+ and CS- trials are mixed in a pseudo-random order."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "No behavioral responses were required during the task."
+            }
+          ],
+          "reasoning": "There is no response, so there is nothing to give feedback on."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Throughout the experiment, participants were seated in a comfortable chair with armrests, placed in a soundproof, dimly lit EEG chamber."
+            }
+          ],
+          "reasoning": "A soundproof EEG chamber is the ordinary lab setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Participants",
+              "quote": "Eighty-one participants provided complete datasets (56 females, 23 males, and 2 others; mean ± SD, 28.5 ± 10.9 years)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, Participants",
+              "quote": "The inclusion criteria included being between 18 and 59 years old and a native German speaker."
+            }
+          ],
+          "reasoning": "Participants were 18 to 59 years old with a mean of 28.5 years, so both young adults and adults were tested."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "900",
+          "unit": "ms, word onset to vibration onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "1100",
+          "unit": "ms, vibration onset to sound onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1950-2050",
+          "unit": "ms of silence after the sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The US presentation was followed by a silent interstimulus interval lasting between 1950 and 2050 ms"
+            }
+          ],
+          "reasoning": "The paper calls the silent time after the sound an interstimulus interval; it runs from the end of one trial to the next word, which is the intertrial interval."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "413-772",
+          "unit": "ms, spoken words",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The words were presented auditorily in German, with the duration of the word sounds varying between 413 and 772 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "300",
+          "unit": "ms, vibration",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The duration of the vibrations was 300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms, loud noise and neutral sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The US− was a neutral sound consisting of mixed frequencies (70 dB, 500 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "words 60; neutral sound 70; loud noise 92",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The average loudness of the words was 60 dB sound pressure level."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The US− was a neutral sound consisting of mixed frequencies (70 dB, 500 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "1000",
+          "unit": "Hz, sine wave in the loud noise",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "distal phalanx of the middle finger, left or right hand",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These vibration units were attached to the distal phalanx of the middle fingers of both hands."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "30 in acquisition (15 per word category); 220 in test (110 CS+, 110 CS-)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Each compound [semantic category 1 + left-hand side] and [semantic category 2 + right-hand side] was presented 15 times during the acquisition phase."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the test phase, a total of 220 trials were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Of these, 110 trials replicated the sequences from the acquisition phase (55 starting with animal words and 55 with clothing words)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "there were 110 trials in the CS+ condition (55 featuring left-hand side vibrations and 55 featuring right-hand side vibrations)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% of test trials that are CS+ (pairing broken)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the test phase, a total of 220 trials were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Of these, 110 trials replicated the sequences from the acquisition phase (55 starting with animal words and 55 with clothing words)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+            }
+          ],
+          "reasoning": "110 of the 220 test trials break the pairing; the share of a trial type set by the design is proportion_congruent."
+        },
+        {
+          "setting": "reward_probability",
+          "value": "100 (CS+); 0 (CS-)",
+          "unit": "% of trials followed by the loud noise",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            }
+          ],
+          "reasoning": "Every broken pairing, and no kept pairing, is followed by the loud noise; the catalog task uses reward_probability for this reinforcement rate."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "22 (11 animal words, 11 clothing words)",
+          "unit": "words",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These words were recorded using a female voice and were selected from two semantic categories: animals"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Each word appeared no more than 12 times throughout the experiment, with no repetitions on consecutive trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 17",
+          "unit": "min for the conditioning task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The total duration of the experiment was ∼ 17 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Twenty-two spoken German nouns (11 animals, 11 pieces of clothing) in a female voice, 300-ms vibrations on the left or right middle finger, a neutral sound of mixed frequencies, and a loud burst of white noise with a 1000 Hz tone.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before the task the participant hears the loud noise three times and rates it on valence and arousal scales (Self-Assessment Manikins).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Before the experiment, participants familiarized themselves with the loud noise stimulus by listening to it three times with a 1-s stimulus-onset asynchrony."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Following the noise presentation, they were asked to rate the stimulus using Self-Assessment Manikins (SAM) on valence and arousal scales."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits with eyes closed in a dim, soundproof chamber and is told to listen to the sounds and feel the vibrations; no response is asked for.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "No behavioral responses were required during the task."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Throughout the experiment, participants were seated in a comfortable chair with armrests, placed in a soundproof, dimly lit EEG chamber."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each trial: a spoken word, then 900 ms after its onset a 300-ms vibration on one middle finger, then 1100 ms after the vibration onset a 500-ms sound, then about 2 s of silence.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "presentation of a word followed by tactile stimulation followed by an auditory stimulus. The word + tactile stimulus compounds served as CS, and the auditory stimulus served as US."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The US presentation was followed by a silent interstimulus interval lasting between 1950 and 2050 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "The duration of the vibrations was 300 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Acquisition phase: 30 trials in which words of one category are always followed by a vibration on the left hand and words of the other category by a vibration on the right hand, and every trial ends with the neutral sound.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "During the acquisition phase, words from the first semantic category (e.g. animals) were consistently followed by a vibration applied to the left hand, and then by a neutral sound"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Similarly, words from the second semantic category (e.g. pieces of clothing) were paired with a vibration applied to the right hand, followed by the same neutral sound."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Each compound [semantic category 1 + left-hand side] and [semantic category 2 + right-hand side] was presented 15 times during the acquisition phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test phase: 220 trials in pseudo-random order; on 110 the pairing is kept and the neutral sound follows (CS-), on 110 the word is followed by the vibration on the other hand and then by the loud noise (CS+).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the test phase, a total of 220 trials were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The order of the trials was pseudo-randomized, with the same sequence repeated no more than twice consecutively during the test phase."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the task, a structured interview asks, from open to specific questions, whether words, vibration sides or their combination predicted the loud noise; then the loud noise is rated again.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "Contingency awareness was assessed with a structured, hierarchical post experiment interview following the approach of Weike et al. (2007)."
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "whether any words were predictive of the upcoming loud noise,"
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "whether a specific combination of words and vibration predicted the loud noise."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These SAM ratings for the US+ were collected again after the experiment, subsequent to the contingency awareness interview."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type in the test phase: CS- (learned word-hand pairing, neutral sound), CS+ (pairing reversed, loud noise)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "Sequences containing the rule violation were designated as the CS+ condition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Phase: acquisition (CS- trials only), test (CS+ and CS-)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The experiment consisted of two phases: acquisition (Fig. 1, left panel) and test (Fig. 1, right panel)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During the acquisition phase, only CS− sequences were delivered to decrease the complexity of the paradigm and to facilitate learning while keeping the expected number of unaware participants high"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Side of the vibration: left hand, right hand",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "there were 110 trials in the CS+ condition (55 featuring left-hand side vibrations and 55 featuring right-hand side vibrations)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Word category: animals, clothing; which category goes with which hand is randomized between participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These words were recorded using a female voice and were selected from two semantic categories: animals"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The assignment of semantic categories to the side of the vibration was randomized between participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group (from the interview, not assigned): aware, unaware",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Participants",
+              "quote": "Based on structured interviews (described in detail below), participants were divided into two groups: aware (N = 50) and unaware (N = 31)."
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "if they could accurately describe the experimental design by the fourth question at the latest."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Stimulus-preceding negativity (SPN) before the vibration and before the sound (ERP)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related potentials",
+              "quote": "First, we assessed whether the SPN developed in anticipation of the vibrations (H1.3) would differentiate aware and unaware participants."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Event-related potentials",
+              "quote": "Second, the SPN preceding the US was also larger in the aware group (H1.1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Theta, alpha and beta power before and after the vibration and after the sound (time-frequency analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Statistics",
+              "quote": "and changes in spectral power in theta, alpha, and beta frequency bands at different time points"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N1-P2 amplitude to the sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related potentials",
+              "quote": "A supplementary analysis of sensory ERPs to US (quantified as the N1-P2 amplitude difference to account for the baseline drift due to SPN)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Contingency awareness from the post-task interview (aware or unaware)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "Contingency awareness was assessed with a structured, hierarchical post experiment interview following the approach of Weike et al. (2007)."
+            },
+            {
+              "source": "paper",
+              "where": "Definition of awareness",
+              "quote": "if they could accurately describe the experimental design by the fourth question at the latest."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Valence and arousal ratings of the loud noise before and after the task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "Following the noise presentation, they were asked to rate the stimulus using Self-Assessment Manikins (SAM) on valence and arousal scales."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These SAM ratings for the US+ were collected again after the experiment, subsequent to the contingency awareness interview."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Questionnaires: state anxiety before and after the task; trait anxiety, harm avoidance, intolerance of uncertainty and neuroticism before it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Questionnaires",
+              "quote": "We employed four questionnaires to elucidate the relationship between probability to become aware of the contingencies and personality traits"
+            },
+            {
+              "source": "paper",
+              "where": "Questionnaires",
+              "quote": "The STAI-S (state anxiety) portion of the questionnaire was administered before and after conditioning. Remaining questionnaires were administered before conditioning."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+        "hedvar_id": "",
+        "note": "A differential fear conditioning task in which the CS is a compound of a spoken word and a vibration, and only the combination predicts the noise: each word category and each hand is followed by the noise on half the test trials. A first phase presents only the non-reinforced combinations; there is no extinction phase. The variant Compound CS Conditioning has a compound CS but tests its elements afterwards and has a CS+ that is reinforced as a whole, so it is not this task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_pavlovian_conditioning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Keywords",
+              "quote": "Keywords: fear conditioning; anxiety; awareness; EEG; ERP"
+            }
+          ],
+          "reasoning": "The paper presents the task as fear conditioning."
+        },
+        {
+          "process_id": "hed_associative_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Conclusions",
+              "quote": "Our findings indicate that associative learning in humans requires contingency awareness."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "However, the implicit task involved learning the association between the semantic categories, the side of the somatosensory stimulation, and the US."
+            }
+          ],
+          "reasoning": "The relation to be learned depends on the meaning category of each word, so the words must be understood."
+        },
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "These vibration units were attached to the distal phalanx of the middle fingers of both hands."
+            }
+          ],
+          "reasoning": "Which hand is vibrated decides whether the noise follows."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure, Stimuli",
+              "quote": "All auditory stimuli were presented through pneumatic earphones (3 M E-A-RTONE)."
+            }
+          ],
+          "reasoning": "Words and the outcome sounds are heard."
+        }
+      ],
+      "participants": {
+        "n": 81,
+        "description": "Eighty-one participants with complete datasets (56 females, 23 males, 2 others; mean age 28.5, SD 10.9; inclusion 18-59 years, native German speakers); 50 classed as aware and 31 as unaware by the interview."
+      },
+      "recording": [
+        "EEG (64 channels, active electrodes, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "phases",
+          "proposed": "preexposure",
+          "description": "A phase in which the cues, alone or in their pairings with one another, are presented without the outcome before the outcome is introduced, so that what is learned about them then can shape the conditioning that follows. With it this task would be preexposure then acquisition, the aversive relation being learned and measured in the phase the paper calls test. Another task in the class: the pre-exposure phase of latent inhibition, or phase 1 of sensory preconditioning. No candidate in vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "During the acquisition phase, only CS− sequences were delivered to decrease the complexity of the paradigm and to facilitate learning while keeping the expected number of unaware participants high"
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "This reversed pairing was always followed by a loud noise (US+)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule cue_configuration",
+          "proposed": "cue_configuration (values single_cue, compound, configural)",
+          "description": "A rule of experience_passively saying how the cues that predict the outcome are built: one cue; a compound of cues that predicts as a whole; or a configuration in which no element predicts on its own and only the combination does (here each word category and each hand is followed by the noise on half the test trials, and only the mismatched combination predicts it). Negative patterning and biconditional discrimination are other tasks in the class. Related to the candidate cand_uncaptured__pavlovian_fear_conditioning_task__compound_cs_conditioning, which names compound CSs but not the configural case.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "there were 110 trials in the CS+ condition (55 featuring left-hand side vibrations and 55 featuring right-hand side vibrations)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game model says that the participant only takes in words, vibrations and sounds, but not that the noise is predicted only by a combination of word category and hand, with neither element predictive on its own; a rule for the structure of the cue is proposed (cue_configuration). The phase the paper calls test is also where the aversive relation is first learned, so the value test is only the nearest (proposed phase name preexposure for the first phase).",
+      "notes": "The participant has nothing to do but listen with eyes closed and feel the vibrations; no response is asked and the relation is not mentioned. The brief that assigned this paper described the task as words of one kind being followed by an unpleasant event; in fact no word category predicts the noise on its own: the noise follows a word whose category is paired with the wrong hand. Not stated in the paper: the exact wording of the instructions, the order of the questionnaires and the noise familiarization before the task, whether the post-task state anxiety form came before or after the interview, and the number of trials in which each word appeared beyond a maximum of 12. The pilot study and Supplementary Fig. S2 are in the supplement, which was not available. Dataset files: the README and dataset_description.json cite the 2024 bioRxiv preprint of this paper (doi 10.1101/2024.08.13.607803) rather than the 2026 journal article; participants.tsv agrees with the paper (81 rows; 56 Female, 23 Male, 2 Other; ages 18-59, mean 28.5); the events sidecar lists the 22 words of the paper, the two vibration sides and the two sounds, with no code for the phase or the trial type. No dataset file contradicts the paper on the task."
+    }
+  ]
+}

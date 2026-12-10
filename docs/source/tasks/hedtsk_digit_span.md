@@ -124,6 +124,10 @@ variant is `hedvar_<task>__<variant>`.
   - One list longer than span is repeated until recalled perfectly, so the study-test cycle repeats to a criterion and the number of repetitions is the score.
 ```
 
+## Studies compared with this task
+
+- [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: new variant; 4 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

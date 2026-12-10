@@ -177,7 +177,7 @@
             "quote": "During the resting-state EEG measurement, the subjects should sit quietly and relaxed."
           }
         ],
-        "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
+        "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing to answer, and no stimulus described; keeping that state is the whole job, which is Hold a state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
       "rules": {},
       "motivators": {
@@ -244,14 +244,14 @@
               "quote": "EC is suited more as a baseline measure of arousal (reflecting resting-state activity without external stimulation) and EO as a baseline measure of activation"
             }
           ],
-          "reasoning": "Nothing is presented; the authors describe the eyes-closed recording as activity without external stimulation."
+          "reasoning": "The authors describe the eyes-closed recording as activity without external stimulation. The quote covers only the eyes-closed recording; for the eyes-open recording neither the paper nor the README describes anything in view, so no modality is assumed there either."
         },
         "stimulus_type": {
           "value": [],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "Nothing is presented. Neither the paper nor the README says whether a fixation mark or a screen was in view in the eyes-open recording."
+          "reasoning": "No stimulus is described. Neither the paper nor the README says whether a fixation mark or a screen was in view in the eyes-open recording."
         },
         "emotional_aspect": {
           "value": [],
@@ -276,7 +276,7 @@
         },
         "task_io_device": {
           "value": [],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [],
           "reasoning": "No device delivers anything or collects a response; the EEG cap is the recording, not the task's equipment."
@@ -400,6 +400,11 @@
               "source": "dataset_readme",
               "where": "README.md, Task details",
               "quote": "During the resting-state EEG measurement, the subjects should sit quietly and relaxed."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Initial setup",
+              "quote": "In the next step the EEG cap was mounted, and the tasks explained."
             }
           ],
           "reasoning": ""

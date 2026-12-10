@@ -1,0 +1,1324 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Dreyer, P., Roc, A., Pillette, L., Rimbert, S., & Lotte, F. (2023). A large EEG database with users’ profile information for motor imagery brain-computer interface research. Scientific Data, 10, 580.",
+    "doi": "10.1038/s41597-023-02445-z",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-023-02445-z",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000250",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000250",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "Zenodo",
+        "id": "10.5281/zenodo.8089820",
+        "url": "https://doi.org/10.5281/zenodo.8089820",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000250 (a MOABB conversion of the Zenodo deposit).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000250.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "at home, before the lab session",
+      "description": "A couple of days before the session, two questionnaires on a computer at home: the 16PF5 personality questionnaire and the Index of Learning Styles.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "A couple of days before the BCI session, participants were asked to complete at home two of the six questionnaires collected in the experiment"
+        }
+      ],
+      "reasoning": "The paper does not say in which order the two questionnaires were done.",
+      "parts": [
+        {
+          "what": "16PF5 personality questionnaire (185 items, 35-50 min)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Online."
+        },
+        {
+          "what": "Index of Learning Styles (44 two-choice items)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Online."
+        }
+      ]
+    },
+    {
+      "label": "BCI session",
+      "description": "One session of about 2 hours, in a dimly lit room in front of a computer screen.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "Each participant attended one single session that lasted around 2 hours."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "followed by 3 questionnaires (see questionnaires section) (around 20 min): a mental rotation test on paper24, then a demographic information questionnaire on the computer"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "This was followed by the installation of the EEG cap (around 20 min)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "The experimenter showed the participant the different signals appearing on the screen"
+        },
+        {
+          "source": "paper",
+          "where": "Data Records, OV-Scenarios",
+          "quote": "Using this scenario, the experimenters checked the quality of the EEG signal and asked the participants to close their eyes to observe activity in the alpha band."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "The demonstration was followed by the MI-BCI session itself, which lasted around 60 min, including breaks between the runs."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Protocol",
+          "quote": "At the end of the session, participants filled-in the post-experiment NeXT questionnaire25 (around 5 min). Then, the cap was removed and participants were debriefed (around 8 min)."
+        }
+      ],
+      "reasoning": "The paper describes the steps of the session in one order for all participants.",
+      "parts": [
+        {
+          "what": "Informed consent",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Mental rotation test of Vandenberg and Kuse, on paper",
+          "task_label": "",
+          "catalog_task": "hedtsk_mental_rotation",
+          "note": "Two parts of at most 180 s each; the three questionnaires take about 20 min together."
+        },
+        {
+          "what": "Demographic questionnaire, on the computer",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Pre-experiment NeXT questionnaire on state, stimulants and sleep, on the computer",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Fitting of the EEG cap",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 20 min."
+        },
+        {
+          "what": "Signal check: the experimenter shows the signals on screen; the participant closes the eyes, clenches the teeth and blinks to see their effect",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "From the description of the monitoring scenario."
+        },
+        {
+          "what": "Eyes-open and eyes-closed rest",
+          "task_label": "Eyes-open and eyes-closed resting baselines",
+          "catalog_task": "",
+          "note": "3 min each, eyes open first."
+        },
+        {
+          "what": "Instructions and a demonstration BCI run",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Six motor imagery runs: two calibration runs, then four feedback runs",
+          "task_label": "Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery)",
+          "catalog_task": "",
+          "note": "About 60 min with breaks."
+        },
+        {
+          "what": "Post-experiment NeXT questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "About 5 min."
+        },
+        {
+          "what": "Cap removal and debriefing",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 8 min."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Eyes-open and eyes-closed resting baselines",
+      "experiment": "Two baseline recordings made after the cap was fitted and before the BCI instructions, in the same single session.",
+      "dataset_tasks": [],
+      "summary": "The participant sits in front of the screen, relaxes and keeps still for 3 min with the eyes open, then for 3 min with the eyes closed.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "During this task participants were instructed to relax and not to move."
+          }
+        ],
+        "reasoning": "The participant is told to relax and not to move while the recording runs; nothing calls for a response."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the participant rests as instructed."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Two rest blocks; no learning, calibration or test phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, OV-Scenarios",
+              "quote": "displays a fixation cross for a given duration (3 min in our experiment)"
+            }
+          ],
+          "reasoning": "Only a fixation cross is on the screen during the baseline, and fixation marks are not stimuli in this model."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, OV-Scenarios",
+              "quote": "displays a fixation cross for a given duration (3 min in our experiment)"
+            }
+          ],
+          "reasoning": "The fixation cross shown during the baseline is left out, as fixation marks are."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "Participants sat comfortably in a chair in front of a computer screen"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, OV-Scenarios",
+              "quote": "displays a fixation cross for a given duration (3 min in our experiment)"
+            }
+          ],
+          "reasoning": "The baseline scenario shows a fixation cross on the computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            }
+          ],
+          "reasoning": "Each eye state is one unbroken 3-min block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "The recording room was dimly-lit."
+            }
+          ],
+          "reasoning": "An ordinary, dimly lit laboratory room."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "60 participants (Dataset A; 29 women; age 19–59, M = 29, SD = 9.32)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Recruitment was limited to volunteer participants aged 18–60 years old, with no history of neurological or psychiatric disorders, normal vision (or corrected) and naive MI-BCI user"
+            }
+          ],
+          "reasoning": "Healthy volunteers aged 19 to 59."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "3 (eyes open), 3 (eyes closed)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, OV-Scenarios",
+              "quote": "displays a fixation cross for a given duration (3 min in our experiment)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A fixation cross on the screen during the eyes-open block; nothing during the eyes-closed block.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The experimenter reads the written instruction to relax and not move.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "During this task participants were instructed to relax and not to move."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "All the instructions were written down and read orally by the experimenter to the participant so that all the participants started with the same standardized information"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests for 3 min with the eyes open while a fixation cross is shown on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, OV-Scenarios",
+              "quote": "displays a fixation cross for a given duration (3 min in our experiment)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant then rests for 3 min with the eyes closed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, then closed (fixed order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG (with EMG and EOG) during each eye state; the paper reports no analysis of it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, Signals",
+              "quote": "eight raw EEG recordings in GDF format (General Data Format for Biomedical Signals)37 with the open and closed eyes (OE/CE) EEG baseline, the first two acquisition runs and the four online training runs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Two 3-min rest blocks, eyes open with a fixation cross and then eyes closed, as the catalog's standard form with its eye-state manipulation. The instruction is to relax, not to hold gaze, so it is not the Fixate Task. The differences the checker finds come only from naming the screen and from the two eye states being run as separate blocks."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 87,
+        "description": "87 healthy volunteers who had never used a motor imagery BCI: Dataset A, 60 (29 women, age 19-59, mean 29); Dataset B, 21 (8 women, age 19-37, mean 29); Dataset C, 6 (4 women, age 20-26, mean 22). Eight experimenters ran the sessions."
+      },
+      "recording": [
+        "EEG (27 channels)",
+        "EMG (2 channels, both wrists)",
+        "EOG (3 channels, one eye)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "Hold a state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.",
+      "notes": "The fixation cross comes from the paper's description of the baseline scenario, which displays a fixation cross for the 3 min; the paper does not say whether the cross stays on during the eyes-closed block. The paper does not analyse the baselines. The paper's data record has the two baselines as separate recordings; NEMAR dataset nm000250 has only the label imagery, and its README gives 6 runs per session (line 16), so the baselines appear not to be in it, although the README (line 54) lists resting_state among its tasks. The entry is therefore linked to no dataset label."
+    },
+    {
+      "task_label": "Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery)",
+      "experiment": "The BCI part of the single session, common to the two experiments the database gathers (Datasets A, B and C): two calibration runs with sham feedback, then four user-training runs with real online feedback.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000250",
+          "task_label": "imagery",
+          "note": "The label holds the six runs (two calibration runs with sham feedback, four online training runs); the dataset README gives 6 runs per session. The eyes-open and eyes-closed baselines are not under this label as far as the README shows."
+        }
+      ],
+      "summary": "On each trial a red arrow points left or right and the participant imagines moving that hand without moving. A blue bar on the side of the cued hand then grows with how sure the decoder is that the cued hand is being imagined, and the participant tries to make it as long as possible; in the first two runs the bar is a replay from another participant.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "encourage users to perform kinesthetic imagination"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "explained the importance of not generating any muscular activity during the MI task"
+          }
+        ],
+        "reasoning": "The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing an action."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "leave them free to choose their mental imagery strategy"
+            }
+          ],
+          "reasoning": "The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No payment or reward for performance is mentioned. The instruction to make the bar as long as possible is a goal shown through feedback, not an outcome that is won or lost; the trial-wise accuracy was shown only to the experimenters."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration",
+          "closed_loop_use"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "divided into two steps: (1) data acquisition, to train the system and (2) user-training, with real-time BCI feedback"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Protocol",
+            "quote": "The first two runs were used as calibration to provide the system with examples of EEG patterns associated with each of the MI tasks."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 4 caption",
+            "quote": "The classifier was trained after Run 2, on the data collected during the two first runs. Then the user training began with real online feedback."
+          }
+        ],
+        "reasoning": "Runs 1 and 2 record data on which the frequency band, the spatial filters and the classifier are trained, with a sham bar that does not follow the participant's signal: calibration. Runs 3 to 6 show a bar driven by the classifier as the EEG is recorded: closed_loop_use."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "From t = 4.25 s, the visual feedback was continuously provided (blue bar varying in length)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols",
+            "tones",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The arrow pointed towards the task to be performed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "The latter was continuously provided, under the form a blue bar varying in length."
+            }
+          ],
+          "reasoning": "The red arrow that says which hand to imagine is a symbol. The acoustic signal that announces the arrow is taken as a simple tone; the paper does not describe the sound further. The feedback bar is a simple shape. The green cross that opens each trial is a fixation mark and is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "In Dataset A, the design of the research question implied a particular balance in the gender of the participants and experimenters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "the experimenters were free to interact with the participants before, during and after the experiment."
+            }
+          ],
+          "reasoning": "The experimenter instructs and encourages the participant and, in Dataset A, the experimenter's gender is a between-subject factor, but the experimenter is not a partner in the task and the participant is not told that they are being judged, so no value applies. The gender factor is listed under manipulations."
+        },
+        "deception": {
+          "value": [
+            "result"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "However, the bar length was random for these two runs of data acquisition (based on previously recorded BCI training data from a different participant)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "the sham feedback was a blue bar of varying length appearing on the side associated with the task that the participant performed"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants were instructed to try to find the best strategy so that the system would show the longest possible feedback bar."
+            }
+          ],
+          "reasoning": "In the two calibration runs the bar the participant sees is built from another participant's recorded BCI data, not from the participant's own signal, and it appears on the side of the cued hand as if it were their result. The paper does not say whether participants were told that these runs had sham feedback; the value is inferred from the sham being shown as the same blue bar while the participant tries to lengthen it. It holds for runs 1 and 2 only."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "brain_computer_interface"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "Participants sat comfortably in a chair in front of a computer screen"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "The length of this blue bar varied according to the BCI classifier output during online BCI use, and reflected the BCI confidence in the recognized MI task"
+            }
+          ],
+          "reasoning": "Cues and bar are on a computer screen; the participant's EEG, decoded by the classifier, sets the length of the bar. The device that played the acoustic signal is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "Then the screen turned black again after 8 seconds until the next trial begin, starting randomly between 1.5 to 3.5 seconds later."
+            }
+          ],
+          "reasoning": "Every trial lasts 8 s whatever the participant does, and left and right trials are mixed in random order within each run."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Only positive feedback was provided, i.e., the feedback was provided only when the recognized task matched the instructed task."
+            }
+          ],
+          "reasoning": "The bar is updated 16 times a second during the 3.75 s feedback period of each trial. It is shown only when the classifier output agrees with the cued hand."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "The recording room was dimly-lit."
+            }
+          ],
+          "reasoning": "An ordinary, dimly lit laboratory room, which is the default."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "60 participants (Dataset A; 29 women; age 19–59, M = 29, SD = 9.32)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Recruitment was limited to volunteer participants aged 18–60 years old, with no history of neurological or psychiatric disorders, normal vision (or corrected) and naive MI-BCI user"
+            }
+          ],
+          "reasoning": "Healthy volunteers aged 19 to 59 who had never used a motor imagery BCI."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "1.25",
+          "unit": "s (red arrow cue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "and remained displayed for 1.25 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "3.75",
+          "unit": "s (feedback bar period, t = 4.25 to 8 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "2 (green cross to acoustic signal); 1 (acoustic signal to arrow)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1.5-3.5, random",
+          "unit": "s (black screen; the green cross then opens the next trial)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "Then the screen turned black again after 8 seconds until the next trial begin, starting randomly between 1.5 to 3.5 seconds later."
+            }
+          ],
+          "reasoning": "The 8-s trial runs from the green cross to the end of the feedback; the black screen between trials is the intertrial interval."
+        },
+        {
+          "setting": "display_update_interval",
+          "value": "1/16 (16 Hz), each update from a 1 s sliding window",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "hands (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "40 per run (20 per hand); 6 runs, 240 in all (80 calibration, 160 feedback)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants had to complete six runs (7-minutes each) during which they had to learn to perform the two MI-BCI tasks (imagine right or left hand movements)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "7",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants had to complete six runs (7-minutes each) during which they had to learn to perform the two MI-BCI tasks (imagine right or left hand movements)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 60 min for the six runs with breaks; about 2 h for the whole session",
+          "unit": "min; h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "The demonstration was followed by the MI-BCI session itself, which lasted around 60 min, including breaks between the runs."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Each participant attended one single session that lasted around 2 hours."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A green fixation cross, a warning sound, a red arrow pointing left or right, and a blue bar of varying length on the side of the cued hand.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "Before the runs, the experimenter reads the instructions: imagine moving the right or the left hand as the arrow says, by the feel of the movement and with any strategy the participant likes, without any muscle activity, and try to make the feedback bar as long as possible. A demonstration run shows the cues and the bar.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "encourage users to perform kinesthetic imagination"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "leave them free to choose their mental imagery strategy"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "explained the importance of not generating any muscular activity during the MI task"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants were instructed to try to find the best strategy so that the system would show the longest possible feedback bar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants had a demonstration of a BCI run to familiarize themselves with the interface"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A green cross appears on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two seconds later a sound announces the cue.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One second after the sound a red arrow points left or right for 1.25 s; the participant imagines moving that hand.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The arrow pointed towards the task to be performed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "and remained displayed for 1.25 s"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "From 4.25 s to 8 s a blue bar on the side of the cued hand changes in length with the decoder's confidence that the cued hand is being imagined, updated 16 times a second; it is shown only when the decoder agrees with the cue. In runs 1 and 2 the bar length comes from another participant's recorded data.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "From t = 4.25 s, the visual feedback was continuously provided (blue bar varying in length)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Only positive feedback was provided, i.e., the feedback was provided only when the recognized task matched the instructed task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "However, the bar length was random for these two runs of data acquisition (based on previously recorded BCI training data from a different participant)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The screen goes black for 1.5 to 3.5 s before the next trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "Then the screen turned black again after 8 seconds until the next trial begin, starting randomly between 1.5 to 3.5 seconds later."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each run has 40 trials, 20 per hand in random order, and lasts 7 min. After runs 1 and 2 the frequency band, spatial filters and classifier are trained on their data; runs 3 to 6 show the real decoder output. There are breaks between runs.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants had to complete six runs (7-minutes each) during which they had to learn to perform the two MI-BCI tasks (imagine right or left hand movements)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "The classifier was trained after Run 2, on the data collected during the two first runs. Then the user training began with real online feedback."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "The demonstration was followed by the MI-BCI session itself, which lasted around 60 min, including breaks between the runs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand to imagine: left, right (20 trials each per run, random order)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "The arrow pointed towards the task to be performed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback: sham bar from another participant's data (runs 1-2), real decoder output (runs 3-6)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Therefore, equivalent sham feedback was provided for the two calibration runs to limit bias and EEG changes due to differences in visual processing between runs."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "However, the bar length was random for these two runs of data acquisition (based on previously recorded BCI training data from a different participant)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4 caption",
+              "quote": "The classifier was trained after Run 2, on the data collected during the two first runs. Then the user training began with real online feedback."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Experimenter gender and participant gender, between participants (Dataset A only): 3 women and 3 men experimenters, each with 5 women and 5 men participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "In Dataset A, the design of the research question implied a particular balance in the gender of the participants and experimenters."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "As a results, 3 women and 3 men experimenters each ran the experiment with 5 women and 5 men participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Frequency band selection for the decoder, between participants: the Blankertz heuristic (Dataset A, and C83 and C85) or a variant constrained to a band wider than 3.5 Hz with a mean below 16 Hz (Dataset B and the other four of C)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, BCI performance metrics and signal processing",
+              "quote": "a variant of it proposed by Benaroch et al. (Algorithm 2 in that paper)11 for Dataset B and C."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI performance metrics and signal processing",
+              "quote": "For the variant algorithm, we added constraints11 to the algorithm by imposing a Most Discriminant Frequency Band (MDFB) width greater than 3.5 Hz and a MDFB mean below 16 Hz"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Online trial-wise accuracy (TAcc) per feedback run: share of trials whose summed LDA output over the feedback period has the sign of the cued hand",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Performances",
+              "quote": "The metric used for quantifying BCI performances is the online Trial-wise Accuracy (TAcc)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Performances",
+              "quote": "Only experimenters were seeing online this metric."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG event-related spectral perturbation (ERD/ERS) in 8-30 Hz for left and right hand imagery, in the calibration and training phases",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, ERSP analysis",
+              "quote": "We thus computed topographic event-related spectral perturbation (ERSP)"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, ERSP analysis",
+              "quote": "we computed the average topographic maps and ERSP analysis for each class (left hand and right hand MI) over the remaining 80 subjects."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EMG of both wrists and EOG of one eye, recorded with the EEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "The electromyographic (EMG) signals of both hands were recorded using two active electrodes located 2.5 cm below the skinfold on each wrist."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data acquisition",
+              "quote": "The electrooculography (EOG) signals of one eye was recorded using three active electrodes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
+        "note": "Cued left- or right-hand imagery in fixed 8-s trials with a bar that grows with the decoder output, after two calibration runs: the With Neurofeedback variant (Graz protocol). The differences the checker finds are small additions: a warning sound before the arrow, the bar as a shape, left and right mixed within runs, and a sham bar built from another participant's data in the calibration runs."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Participants were instructed to try to find the best strategy so that the system would show the longest possible feedback bar."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "leave them free to choose their mental imagery strategy"
+            }
+          ],
+          "reasoning": "Participants are free to choose and are told to search for the imagery strategy that lengthens the bar, so choosing and adjusting a strategy is part of the task."
+        }
+      ],
+      "participants": {
+        "n": 87,
+        "description": "87 healthy volunteers who had never used a motor imagery BCI: Dataset A, 60 (29 women, age 19-59, mean 29); Dataset B, 21 (8 women, age 19-37, mean 29); Dataset C, 6 (4 women, age 20-26, mean 22). Eight experimenters ran the sessions."
+      },
+      "recording": [
+        "EEG (27 channels)",
+        "EMG (2 channels, both wrists)",
+        "EOG (3 channels, one eye)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "Imagine performing an action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.",
+      "notes": "Not stated in the paper: what the acoustic signal sounds like and how it is played, whether participants were told that the calibration runs showed sham feedback (the deception value rests on this being withheld), how long the breaks between runs were, and any payment. Instructions are said to be in an instructions file of the Zenodo deposit, which was not read. Participant A59 did only runs 1-4. The trial-wise accuracy was seen online only by the experimenters. Dataset files that differ from the paper: the README (line 44) gives every participant as right-handed and participants.tsv (lines 2-88) gives every participant age 29.0 and hand R, where the paper gives age ranges of 19-59 and records self-reported laterality with codes for right, left and ambidextrous without saying all were right-handed; the README (line 17) lists session IDs calibration and online_training, where the paper describes one session; the README (line 36) lists a gsr auxiliary channel, which the paper does not mention; the README (line 104) gives a 5-35 Hz bandpass filter, where the paper filters each participant's EEG in a participant-specific band selected within 5-35 Hz."
+    }
+  ]
+}

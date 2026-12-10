@@ -111,11 +111,13 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Dreyer et al. (2023)](../papers/dreyer_2023_large_eeg_database.md), Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): the variant "With Neurofeedback"; 4 differences (draft model)
 - [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor imagery of hand grasping (MI): standard form; 3 differences (draft model)
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), MI paradigm (dataset label imagery): the variant "With Neurofeedback"; 0 differences (draft model)
 - [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): the variant "With Neurofeedback"; 4 differences (draft model)
 - [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): the variant "With Neurofeedback"; 4 differences (draft model)
 - [Ortiz et al. (2023)](../papers/ortiz_2023_eeg_database_cognitive.md), Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery): the variant "Imagined Walking with an Exoskeleton"; 3 differences (draft model)
+- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): the variant "Other Body Parts"; 3 differences (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Left/right cursor control (LR): the variant "Cursor Control"; 1 difference (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Up/down cursor control (UD): the variant "Cursor Control"; 1 difference (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Two-dimensional cursor control (2D): the variant "Cursor Control"; 1 difference (draft model)

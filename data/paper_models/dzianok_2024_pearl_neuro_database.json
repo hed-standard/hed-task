@@ -10,12 +10,7 @@
         "repository": "NEMAR",
         "id": "on004796",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004796",
-        "tasks_not_modeled": [
-          {
-            "task_label": "rest",
-            "why": "A resting-state recording; the model has no task entry for it."
-          }
-        ]
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
@@ -1758,6 +1753,400 @@
       "not_in_vocabulary": [],
       "game_model_limits": "",
       "notes": "Not stated in the text: how long the memory set, the retention period and each probe are shown (Fig. 5 shows a sample trial but its timings are not in the extracted text), whether a probe waits for the response, whether the 4-letter and 8-letter sets are blocked or mixed, whether a probe can repeat a letter or an earlier probe, whether feedback was given, and accuracy. The memory sets are written with a plus sign in the middle (K W + C F), read here as a string shown at once; this is inferred from the word string. Dataset disagreement: task-sternberg_events.json line 28 describes the trial_type level response as 'Response to the stimulus: 1, 2 or 3', while the paper (Methods, Sternberg memory task, and Table 5) gives two responses, true and not true; the sidecar's event_type levels (lines 14-20) agree with Table 5."
+    },
+    {
+      "task_label": "Resting state, eyes open then closed (EEG) and eyes closed (fMRI) (dataset label rest)",
+      "experiment": "Second phase: the EEG session (third item, after cap preparation) and the fMRI session (after the task training, before the MSIT and Sternberg recordings).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004796",
+          "task_label": "rest",
+          "note": "The EEG recording holds both eye conditions in one file (markers S 2 and S 4). The dataset also holds fMRI; that its fMRI rest run carries the same label is a guess, since the mirror holds no file list."
+        }
+      ],
+      "summary": "The participant stays still and quiet with the eyes open for 4 minutes and then with the eyes closed for 6 minutes during the EEG session, and with the eyes closed for 12 minutes in the scanner; each EEG condition starts when the participant presses Enter after reading its instruction.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Resting-state session",
+            "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Resting-state session",
+            "quote": "A resting-state protocol was used to study spontaneous brain activity when no specific task was given."
+          }
+        ],
+        "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold a state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during rest; the paper mentions no reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Resting-state session",
+            "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+          }
+        ],
+        "reasoning": "Each eye condition is one unbroken recording; no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "A resting-state protocol was used to study spontaneous brain activity when no specific task was given."
+            }
+          ],
+          "reasoning": "No stimulus is presented; the written instruction before each condition is not material of the task."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            }
+          ],
+          "reasoning": "Each eye condition is one unbroken recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "we invited participants between the age of 50 and 63"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, General information",
+              "quote": "79 participants continued the experiment through its second phase"
+            }
+          ],
+          "reasoning": "Participants were 50 to 63 years old, which spans the adults (31-59) and older_adults (60 and over) values. They are healthy carriers or non-carriers of risk alleles, not a diagnosed group, so patients is not listed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4 (EEG, eyes open)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "6 (EEG, eyes closed)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "12 (fMRI, eyes closed)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None; a written instruction before each condition and a sound at the end.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "In the EEG session, after the cap is prepared, the participant reads the instruction for the eyes-open condition and presses Enter to start it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": "Resting state protocol instruction and recording: eyes-open and then eyes-closed condition saved in 1 file ~10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant stays still and quiet with the eyes open for 4 minutes, then reads the next instruction, presses Enter and stays still and quiet with the eyes closed for 6 minutes; a sound marks the end.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "Both conditions were saved in one file."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the fMRI session, after an instruction of about 2-4 minutes, the participant rests with the eyes closed for 12 minutes; the experimenters can see the eyes through the goggles and check wakefulness.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 4",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task details",
+              "quote": "which also allowed researchers to see participants’ eyes and track their engagement in the task and their wakefulness"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, closed (EEG: open first, then closed; fMRI: closed only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording: EEG, fMRI (separate sessions, order balanced across participants)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG and resting-state fMRI (functional connectivity is named as a use; the paper only validates the data)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "A resting-state protocol was used to study spontaneous brain activity when no specific task was given."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "EEG: 4 min eyes open then 6 min eyes closed; fMRI: 12 min eyes closed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 79,
+        "description": "The 79 second-phase participants, healthy right-handed adults aged 50-63; fMRI data are missing for 9 of them. Some EEG files lacked start markers for a condition, which were added in release 1.1.0 (README.md lines 42-48)."
+      },
+      "recording": [
+        "EEG (128 channels, actiCHamp, 1000 Hz)",
+        "fMRI (3 T Siemens Prisma FIT, TR 0.8 s)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Dataset disagreement: README.md line 33 lists the resting-state protocol with two conditions, eyes open and eyes closed, under both EEG and fMRI; the paper (Methods, Resting-state session) says the fMRI rest was eyes closed only, for 12 minutes. The paper is followed. Table 4 gives about 15 minutes for the fMRI rest recording against 12 minutes in the text; the difference is not explained. Not stated: whether a fixation mark or anything else was on the monitor or in the goggles during the eyes-open condition."
     }
   ]
 }

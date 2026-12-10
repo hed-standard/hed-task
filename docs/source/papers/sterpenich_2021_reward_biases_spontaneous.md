@@ -20,7 +20,7 @@ Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Y
 - **dataset sidecar** (dataset file; full text, 2026-12-04): task-game_run-1_events.json and task-game_run-2_events.json of dataset on003574: trial_type levels of the game session.
 - **dataset participants** (dataset file; full text, 2026-12-04): participants.tsv and participants.json of dataset on003574: won game, whether N3 was reached, age, sex, memory scores.
 
-**Tasks modeled:** Face game, Maze game, Face location memory test, Maze start-point memory test
+**Tasks modeled:** Face game, Maze game, Face location memory test, Maze start-point memory test, Sleep session in the scanner (dataset label rest)
 
 ## Session structure
 
@@ -440,6 +440,79 @@ The game type Navigate has no rule answers, so the model does not say that the p
 
 Navigate has no rule questions, so the two-day interval and the sleep in it can be given only as the retention_interval setting and the test phase; the face location test, modeled as study_then_test, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later.
 
+## Sleep session in the scanner (dataset label rest)
+
+The participant lies in the scanner and is told to try to fall asleep; EEG and fMRI are recorded for about 50 minutes to 2 hours 40 minutes, and the sleep stages are scored afterwards from the EEG.
+
+**In the study:** Visit 2, from 10 pm, after the game session and a 15-min break; EEG-fMRI throughout.
+
+**In the dataset:** [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574) `rest`
+
+### Relation to the catalog
+
+**New task.** No catalog task has the game type Be observed. The nearest is hedtsk_rest, which is wakeful; here the participant is told to fall asleep and sleeps for up to 2 h 40 min.
+
+### Game model
+
+Each answer has a basis: **stated** by a source, **inferred** from what the sources say, or
+**assumed** because they are silent. The evidence is the passage, with its place, and then
+the coder's reasoning. A value marked *nearest value* is the closest the vocabulary has,
+and *no value fits* means the answer was left empty.
+
+| Part | This study | Basis | Evidence |
+|---|---|---|---|
+| Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Methods, Experimental design: "were then instructed to try to fall asleep."<br>Methods, EEG data analysis: "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"<br>The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold a state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods, Experimental design: "were then instructed to try to fall asleep."<br>Nothing is won or lost and nothing is to be done well; being told to try to fall asleep is, by the definition of the value, nothing_asked. |
+| Phases | none | inferred | Methods, Experimental design: "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."<br>The session is one continuous recording (with a short break for two participants); no phase of the vocabulary applies. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, Experimental design: "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."<br>One unbroken recording with no trials; the 20-s scoring windows are units of analysis, not trials. |
+| Facet: Participant state | <a href="../tasks/vocabulary.html#facet-participant-state-asleep">asleep</a>, <a href="../tasks/vocabulary.html#facet-participant-state-sleep-stage-n1">sleep stage n1</a>, <a href="../tasks/vocabulary.html#facet-participant-state-sleep-stage-n2">sleep stage n2</a>, <a href="../tasks/vocabulary.html#facet-participant-state-sleep-stage-n3">sleep stage n3</a> | stated | Methods, EEG data analysis: "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"<br>Methods, EEG data analysis: "Thirteen participants reached sustained N3 sleep stage. No REM sleep was obtained in the MRI."<br>Results: "Sleep stage (Wake, N1, N2, N3)"<br>The session was scored for wake and the stages N1, N2 and N3; thirteen participants reached N3 and nobody reached REM, so REM is not listed. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
+
+### Settings and material
+
+**Material:** None; the participant lies in the scanner with a button box for signalling discomfort.
+
+| Setting | Value | Unit | Basis | Evidence |
+|---|---|---|---|---|
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 51 to 160 (mean 103) | min | stated | Methods, Experimental design: "The sleep session lasted between 51 min and 2 h 40 min (mean: 1 h 43 min)." |
+
+### Procedure, manipulations and measurements
+
+| Step | What happens | Basis | Evidence |
+|---|---|---|---|
+| 1 | At 10 pm, after the games and a short break, the participant is placed back in the scanner, rates vigilance, attention and anxiety, and is given a button box to signal discomfort. | stated | Methods, Experimental design: "At 10.00 pm, they were placed back inside the scanner for the sleep session."<br>Methods, Experimental design: "which they could use to communicate with the experimenters, by pressing different buttons to tell whenever they felt too cold or too hot or uncomfortable, or whether they wanted to go out of the scanner." |
+| 2 | The participant is told to try to fall asleep and is recorded with EEG and fMRI for 51 minutes to 2 hours 40 minutes. | stated | Methods, Experimental design: "were then instructed to try to fall asleep."<br>Methods, Experimental design: "The sleep session lasted between 51 min and 2 h 40 min (mean: 1 h 43 min)." |
+| 3 | Afterwards two scorers stage the EEG in 20-s windows as wake, N1, N2 or N3. | stated | Methods, EEG data analysis: "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria" |
+
+| Measurement | Basis | Evidence |
+|---|---|---|
+| Sleep stages scored from EEG in 20-s windows | stated | Methods, EEG data analysis: "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria" |
+| Likelihood of each game-related brain state in each fMRI volume, from a classifier trained on the game session | stated | Results: "We then applied this classifier to the data from the sleep session, which provided, for each acquired fMRI brain volume, the likelihood of each brain state to be present (from 0 to 1)." |
+| EEG power by frequency band (low delta of main interest) over the session | stated | Methods, EEG data analysis: "We also conducted a power spectrum analysis of the EEG from the sleep session" |
+
+### Cognitive processes
+
+The source says who links the process to the task: the **authors** of the paper, the
+**catalog** task it matches, or the **coder** of this model.
+
+| Process | Source | Evidence |
+|---|---|---|
+| [Consolidation](../processes/long_term_memory.md#hed-consolidation) | coder | The study looks for reactivation of the patterns of a recent rewarded game during sleep, and relates it to later memory, which is memory consolidation. |
+
+### Participants and recording
+
+**Participants:** n = 26. Twenty-six young healthy participants were recruited; 2 were excluded because they did not sleep in the scanner, and 13 who reached sustained N3 were used for the sleep analysis.
+
+**Recorded:** fMRI (3 T Siemens Tim Trio, TR 2100 ms), one run of on average 2789 volumes, EEG (64-channel MRI-compatible cap) with ECG, EOG and chin EMG, recorded simultaneously with fMRI
+
+### Game model limits
+
+Be observed has no rule questions, so the model does not say what sets this recording apart: that it follows a learning session, that the participant was told to try to sleep, and that sleep in the scanner was short and reached no REM.
+
+### Notes
+
+The brief for this entry asked for a choice between hold_state (told to rest or to sleep) and be_observed (nothing asked). The vocabulary decides it: the definition of hold_state puts sleep under be_observed, and nothing_asked covers being told to go to sleep. If Kay reads an instruction to sleep as an instructed state, the game type becomes hold_state and the incentive instructions_only. Recording detail from the paper (MRI data acquisition): the run of sleep session, for the data used in the analyses reported in the main text, comprised on average 2789 scans (between 1459 and 3589 scans). Not stated: whether the lights were off, and how long participants were awake before sleep onset. The dataset README (line 8) calls the recording resting including wake and sleep.
+
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
@@ -471,3 +544,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Maze start-point memory test:   phases: ['test'], catalog []
 - Maze start-point memory test:   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'joystick', 'keys_or_buttons']
 - Maze start-point memory test:   facet trial_structure: [], catalog ['self_paced_trials']
+- Sleep session in the scanner (dataset label rest): no session places this task

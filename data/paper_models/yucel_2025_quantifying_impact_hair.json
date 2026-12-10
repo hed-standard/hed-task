@@ -1,0 +1,1069 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Y\u00fccel, M. A., Anderson, J. E., Rogers, D., Hajirahimi, P., Farzam, P., Gao, Y., Kaplan, R. I., Braun, E. J., Mukadam, N., Duwadi, S., Carlton, L., Beeler, D., Butler, L. K., Carpenter, E., Girnis, J., Wilson, J., Tripathi, V., Zhang, Y., Sorger, B., von L\u00fchmann, A., Somers, D. C., Cronin-Golomb, A., Kiran, S., Ellis, T. D., & Boas, D. A. (2025). Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity. Nature Human Behaviour, 9(12), 2651-2668.",
+    "doi": "10.1038/s41562-025-02274-7",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41562-025-02274-7",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006377",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006377",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006377",
+        "url": "https://openneuro.org/datasets/ds006377",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, including Methods and the Extended Data table captions.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "participants_tsv",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on006377 (OpenNeuro ds006377): the Age and Gender columns.",
+      "read": "fragments",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json and README.md of dataset on006377 (OpenNeuro ds006377): name, authors and the citation of the paper; the README holds only the NEMAR provenance note. The mirror holds no task-*_events.json files.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "nemar_task_table",
+      "kind": "other",
+      "description": "The rows of dataset on006377 in the hed-task NEMAR task-label table, used for the six task labels only.",
+      "read": "fragments",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "fNIRS session",
+      "description": "One session with two experimenters. The cap is fitted quickly and rest run 1 (3 min) is recorded; the cap and hair are then adjusted thoroughly for up to 20 min, the room lights are changed and a shower cap is put on (the paper describes these light changes after proper capping and does not say whether they were also made before rest run 1), and rest run 2 (3 min) is recorded; one 6-min ball-squeezing run follows. Skin pigmentation, skin type, head size and hair (trichoscopy photographs) were also measured; the paper does not say at what point in the session.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental paradigms",
+          "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental paradigms",
+          "quote": "The first resting-state data were collected after fast capping, and the second resting-state data were collected after proper capping."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, fNIRS measurements, Cap placement",
+          "quote": "Before the second resting run, the experimenters were instructed to make thorough adjustments of the cap and hair to improve signal quality (proper capping), which was guided by the continuous monitoring feature in Aurora."
+        }
+      ],
+      "reasoning": "The two rest runs are ordered by design: one after fast capping, the other after proper capping. The paper does not state where the ball-squeezing run falls; it is placed last from the numbering of the dataset labels (001 to 004 rest, 009 and 010 ball), which is an inference. The time of the skin and hair measurements is not stated.",
+      "parts": [
+        {
+          "what": "Fast capping (under 1 min)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Done by the experimenters."
+        },
+        {
+          "what": "Rest run 1",
+          "task_label": "Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH)",
+          "catalog_task": "",
+          "note": "3 min, after fast capping; labels 001RestingLH and 002RestingRH."
+        },
+        {
+          "what": "Proper capping (up to 20 min) and light adjustments",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Done by the experimenters. The light adjustments are described after proper capping; whether they also preceded rest run 1 is not stated."
+        },
+        {
+          "what": "Rest run 2",
+          "task_label": "Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH)",
+          "catalog_task": "",
+          "note": "3 min, after proper capping; labels 003RestingLH and 004RestingRH."
+        },
+        {
+          "what": "Ball-squeezing run",
+          "task_label": "Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH)",
+          "catalog_task": "",
+          "note": "6 min; position after the rest runs inferred from the label numbers."
+        },
+        {
+          "what": "Skin and hair measurements (melanometer, Fitzpatrick rating, trichoscopy photographs, head measurements)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Point in the session not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH)",
+      "experiment": "Two 3-min rest runs at the start of the single fNIRS session: run 1 after a brief (under 1 min) fitting of the cap (fast capping), run 2 after up to 20 min of thorough cap and hair adjustment (proper capping).",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006377",
+          "task_label": "001RestingLH",
+          "note": "Rest run 1 (after fast capping), recording of the left-hemisphere system; reading of the label inferred."
+        },
+        {
+          "dataset_id": "on006377",
+          "task_label": "002RestingRH",
+          "note": "Rest run 1 (after fast capping), recording of the right-hemisphere system; reading of the label inferred."
+        },
+        {
+          "dataset_id": "on006377",
+          "task_label": "003RestingLH",
+          "note": "Rest run 2 (after proper capping), recording of the left-hemisphere system; reading of the label inferred."
+        },
+        {
+          "dataset_id": "on006377",
+          "task_label": "004RestingRH",
+          "note": "Rest run 2 (after proper capping), recording of the right-hemisphere system; this is the run used for the signal-quality analyses of the paper. Reading of the label inferred."
+        }
+      ],
+      "summary": "The participant sits still for 3 minutes, keeping as still and mentally idle as possible, while fNIRS is recorded. This is done twice: once after the cap has only been put on quickly and once after the experimenters have adjusted the cap and moved hair from under the optodes.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental paradigms",
+            "quote": "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."
+          }
+        ],
+        "reasoning": "The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or payment tied to the rest runs; the participant rests because asked to."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Each run is one unbroken rest period."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."
+            }
+          ],
+          "reasoning": "Nothing is presented during the rest runs."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is presented during the rest runs."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No device is used by the participant; nothing is shown or played and no response is made. The fNIRS cap is the recording, not a task device."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+            }
+          ],
+          "reasoning": "Each rest run is a single 3-min recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "These adjustments involved turning off overhead lights (pulse-width modulated light-emitting diodes), turning on floor lamps (incandescent bulbs) and placing an opaque shower cap over the fNIRS cap to block additional light sources, such as light from the computer monitor."
+            }
+          ],
+          "reasoning": "The room lights were changed and a shower cap was put over the fNIRS cap to keep out ambient light. This is an ordinary lab setting with the lighting arranged for the recording, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study population",
+              "quote": "We recruited 115 participants (63 female, 51 male, 1 not reported; mean age = 26.4 years, s.d. = 10.3 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 (age bins)",
+              "quote": ""
+            },
+            {
+              "source": "participants_tsv",
+              "where": "column Age",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 26.4 years (s.d. 10.3), and the age bins of Fig. 3 run from 18 to 74 years. The Age column of participants.tsv runs from 18 to 74, with 12 participants aged 31 to 59 and 4 aged 60 or over, so all three adult groups were tested. Participants reported no neurological or psychiatric disorder, so patients does not apply."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "3",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Nothing is presented; the participant sits wearing the fNIRS cap, with overhead lights off, floor lamps on and an opaque shower cap over the fNIRS cap (certainly for run 2; for run 1 not stated).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The experimenters put on the cap and spend under a minute moving optodes to get a first contact with the scalp (fast capping).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "Before the first resting run, a brief (<1 min) initial optode"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits still and mentally idle for 3 minutes while fNIRS is recorded (rest run 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "The first resting-state data were collected after fast capping, and the second resting-state data were collected after proper capping."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The experimenters adjust the cap and push hair from under the optodes, applying gel where needed, for up to 20 minutes until every channel shows good signal quality (proper capping); room lights are then changed and a shower cap is put over the fNIRS cap.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "Before the second resting run, the experimenters were instructed to make thorough adjustments of the cap and hair to improve signal quality (proper capping), which was guided by the continuous monitoring feature in Aurora."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "Proper capping was considered complete when all source"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "These adjustments involved turning off overhead lights (pulse-width modulated light-emitting diodes), turning on floor lamps (incandescent bulbs) and placing an opaque shower cap over the fNIRS cap to block additional light sources, such as light from the computer monitor."
+            }
+          ],
+          "reasoning": "The paper places the light adjustments after optimal signal quality was reached; whether they were made before run 1 as well is not stated."
+        },
+        {
+          "text": "The participant again sits still and mentally idle for 3 minutes while fNIRS is recorded (rest run 2).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "The first resting-state data were collected after fast capping, and the second resting-state data were collected after proper capping."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "How well the cap was fitted before the run: fast capping (under 1 min) before run 1, proper capping (up to 20 min) before run 2. This is a manipulation of the recording, not of what the participant does.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "The rationale behind collecting resting-state data both after fast capping and proper capping was to enable a direct comparison of signal improvements resulting from thorough capping adjustments."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Optode-scalp coupling through intensive hair adjustment",
+              "quote": "Our study included two resting-state runs in order to evaluate the improvement obtained with thorough hair adjustment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "fNIRS signal quality of each channel: the scalp coupling index (SCI) and the signal mean, corrected and uncorrected, by region (forehead, side, back of the head).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "For signal quality assessments, we used the second resting-state data (the one after proper capping)."
+            },
+            {
+              "source": "paper",
+              "where": "Extended Data Table 5",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Relation of the signal-quality measures of run 2 to hair and skin characteristics, head size, sex and age, by correlation and multiple linear regression.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Multiple linear regression analysis",
+              "quote": "Multiple linear regression analysis was conducted to examine the relationship between participant-level factors and the signal quality metrics during the second resting-state run"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Change in signal quality from run 1 to run 2.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "To evaluate the signal improvement due to capping, we used the resting-state data after fast capping and the resting data after proper capping."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Two 3-min rest blocks, the participant still and mentally idle, nothing presented: the standard form of the Rest Task. Eye state is not stated. The runs serve to measure fNIRS signal quality, not brain activity at rest; that is a use of the recording, not a change to the task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Rest Task in the catalog. The paper makes no claim about cognitive processes during rest."
+        }
+      ],
+      "participants": {
+        "n": 115,
+        "description": "115 participants (63 female, 51 male, 1 not reported; mean age 26.4 years, s.d. 10.3), with no self-reported neurological trauma or neurological or psychiatric disorder; of Asian (45), European or Caucasian (37) and African (27) descent, more than one race (3), not reported (2) and other (1). participants.tsv of the dataset lists 63 F and 52 M, ages 18 to 74."
+      },
+      "recording": [
+        "fNIRS, continuous wave, two NIRSport2 systems (one per hemisphere), 760 and 850 nm, 10.2 Hz; long (about 30 mm) and short (about 8 mm) channels over forehead, side and back of the head; only the right-hemisphere system analysed in the paper"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not say whether the eyes were open or closed, whether anything was on the screen during rest, or where the participant was looking. What the dataset labels mean is inferred, not stated: the mirror of on006377 holds no task files, so the labels are taken from hed-task data/mappings/nemar_task_to_hed.tsv. LH and RH are read as left and right hemisphere: the paper says the data were taken with two NIRSport2 systems, one hemisphere with avalanche photodiode detectors and the other (right) with silicon photodiode detectors, and that the left-hemisphere data are in the shared dataset; each system seems to have written its own recording of each run. The leading numbers are read as the order of the recordings: 001/002 the first rest run (after fast capping), 003/004 the second (after proper capping), 009/010 the ball-squeezing run. Nothing read says what 005 to 008 were or why they are absent. Discrepancy with a dataset file: participants.tsv (column Gender) lists 63 F and 52 M for 115 participants, while the paper (Methods, Study population) gives 63 female, 51 male and 1 not reported."
+    },
+    {
+      "task_label": "Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH)",
+      "experiment": "One 6-min run, after the two rest runs, in the single fNIRS session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006377",
+          "task_label": "009BallLH",
+          "note": "The ball-squeezing run, recording of the left-hemisphere system; reading of the label inferred. LH names the recording system, not the hand: both hands are used in the run."
+        },
+        {
+          "dataset_id": "on006377",
+          "task_label": "010BallRH",
+          "note": "The ball-squeezing run, recording of the right-hemisphere system, the one analysed in the paper; reading of the label inferred. RH names the recording system, not the hand: both hands are used in the run."
+        }
+      ],
+      "summary": "The participant sits in front of a screen holding a rubber ball in each hand. A written word, with a sound, tells which hand to use; the participant squeezes the ball in that hand at their own pace for 5 seconds until told to stop, then rests for 5 to 15 seconds. Left and right trials come in random order, 15 of each.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental paradigms",
+            "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental paradigms",
+            "quote": "This is a widely used motor task in fNIRS research, typically eliciting an increase in oxyhemoglobin concentration (HbO2) and a decrease in deoxyhemoglobin concentration (HbR) in the motor cortex region corresponding to the hand"
+          }
+        ],
+        "reasoning": "The squeezing is the point of the task: it is made so that the brain response that goes with it can be measured. It does not express a choice or a judgment, so it is Make a movement."
+      },
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "They continued the squeezing motion until instructed to stop."
+            }
+          ],
+          "reasoning": "The same squeeze of a ball is made over and over through each 5-s period."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "They continued the squeezing motion until instructed to stop."
+            }
+          ],
+          "reasoning": "A cue on the screen starts each run of squeezes and an instruction stops it; within it the participant squeezes at a self-selected frequency."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": "The cue of each trial names the hand, left or right, in random order."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment tied to performance, or speed instruction is mentioned; the participant squeezes because asked to."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run is one series of cued squeezing periods and rests, with no separate part described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            }
+          ],
+          "reasoning": "The cues are written words on the screen with an accompanying audio signal."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "real_objects"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "participants sat in front of a computer screen, holding a rubber ball in each hand."
+            }
+          ],
+          "reasoning": "The cue that says which hand to use is a written word; the rubber balls are real objects held and squeezed. The paper does not say what the audio signal was (a spoken word or a tone), so no type is given for it."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "participants sat in front of a computer screen, holding a rubber ball in each hand."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "The stimulus presentation was created using PsychoPy software"
+            }
+          ],
+          "reasoning": "The cues are shown on a computer screen. The balls are plain rubber balls that measure nothing, so they are not a grip force device; they are listed under stimulus_type. The device that played the audio signal is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": "The program sets each 5-s squeezing period and the random 5-15 s rest, and left- and right-hand trials are mixed in a fully random order within the one run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on the squeezing is described."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, fNIRS measurements, Cap placement",
+              "quote": "These adjustments involved turning off overhead lights (pulse-width modulated light-emitting diodes), turning on floor lamps (incandescent bulbs) and placing an opaque shower cap over the fNIRS cap to block additional light sources, such as light from the computer monitor."
+            }
+          ],
+          "reasoning": "The room lights were changed and a shower cap was put over the fNIRS cap to keep out ambient light. This is an ordinary lab setting with the lighting arranged for the recording, which takes no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study population",
+              "quote": "We recruited 115 participants (63 female, 51 male, 1 not reported; mean age = 26.4 years, s.d. = 10.3 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 3 (age bins)",
+              "quote": ""
+            },
+            {
+              "source": "participants_tsv",
+              "where": "column Age",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 26.4 years (s.d. 10.3), and the age bins of Fig. 3 run from 18 to 74 years. The Age column of participants.tsv runs from 18 to 74, with 12 participants aged 31 to 59 and 4 aged 60 or over, so all three adult groups were tested. Participants reported no neurological or psychiatric disorder, so patients does not apply."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "5",
+          "unit": "s (cue period during which the ball is squeezed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "5-15",
+          "unit": "s, random (rest between squeezing periods)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            }
+          ],
+          "reasoning": "The paper calls this the rest interval between stimuli; it runs from the end of one squeezing period to the start of the next."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "30 (15 left hand, 15 right hand)",
+          "unit": "trials per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "hands (left, right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "movement_rate",
+          "value": "self-selected",
+          "unit": "squeezes per second, not given",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "6",
+          "unit": "min (one run)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A rubber ball in each hand, and written-word cues with an audio signal on a computer screen, run in PsychoPy.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in front of a computer screen holding a rubber ball in each hand.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "participants sat in front of a computer screen, holding a rubber ball in each hand."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A written word with an audio signal tells the participant to squeeze the ball in the left or the right hand.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant squeezes that ball repeatedly at a self-selected rate for 5 s, until told to stop.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "They continued the squeezing motion until instructed to stop."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests for a random 5 to 15 s before the next cue; 15 left-hand and 15 right-hand trials come in fully random order in one 6-min run.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand: left or right, randomized trial by trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Haemodynamic response (HbO2 and HbR) at motor cortex channels, estimated by a general linear model with short-separation regression.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, General linear model",
+              "quote": "The haemodynamic response function (HRF) was estimated by a general linear model that uses ordinary least squares estimation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "t statistic of the HbO2 beta, and the change in HbO2, related to hair and skin characteristics, head size, sex and age by multiple linear regression.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, General linear model",
+              "quote": "The t statistics for the beta value for the HbO2 fit were also obtained"
+            },
+            {
+              "source": "paper",
+              "where": "Extended Data Table 4",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "The ball-squeezing task was included to assess the effect of participant-level factors on actual haemoglobin changes and the resulting statistical outcomes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedvar_id": "",
+        "note": "The nearest catalog task is the Finger Tapping Task, the simple repeated motor task used to map motor cortex, which the paper calls a widely used motor task in fNIRS. Here the whole hand squeezes a rubber ball instead of a finger tapping a key, a word cue names the hand on each trial, and left and right trials are interleaved in fixed-time trials rather than blocks. The hand-grasping execution task of hed-task data/paper_models/guttmann_flury_2025_dataset_combining_eeg.json is matched the same way."
+      },
+      "processes": [
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Finger Tapping Task in the catalog; the squeezing is a hand movement of the same kind."
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "This is a widely used motor task in fNIRS research, typically eliciting an increase in oxyhemoglobin concentration (HbO2) and a decrease in deoxyhemoglobin concentration (HbR) in the motor cortex region corresponding to the hand"
+            }
+          ],
+          "reasoning": "Linked to the Finger Tapping Task in the catalog. The paper expects the squeezing to raise HbO2 in the motor cortex region of the hand, which fits the execution of the cued movement."
+        }
+      ],
+      "participants": {
+        "n": 115,
+        "description": "115 participants (63 female, 51 male, 1 not reported; mean age 26.4 years, s.d. 10.3), with no self-reported neurological trauma or neurological or psychiatric disorder; of Asian (45), European or Caucasian (37) and African (27) descent, more than one race (3), not reported (2) and other (1). participants.tsv of the dataset lists 63 F and 52 M, ages 18 to 74."
+      },
+      "recording": [
+        "fNIRS, continuous wave, two NIRSport2 systems (one per hemisphere), 760 and 850 nm, 10.2 Hz; long (about 30 mm) and short (about 8 mm) channels over forehead, side and back of the head; only the right-hemisphere system analysed in the paper"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not say what the audio signal with each cue was, how it was played, how the stop instruction was given (an end of the cue or a separate signal), or what was on the screen during rest. The squeezing rate and force were not measured. The paper's numbers do not quite agree: 30 trials of 5 s with rests of 5-15 s take about 7.5 min at a mean rest of 10 s, against the 6-min run of Methods, Experimental paradigms; the values are recorded as stated. The ball run is placed after the two rest runs from the numbering of the dataset labels only; the paper lists the rest runs first but does not state the order. What the dataset labels mean is inferred, not stated: the mirror of on006377 holds no task files, so the labels are taken from hed-task data/mappings/nemar_task_to_hed.tsv. LH and RH are read as left and right hemisphere: the paper says the data were taken with two NIRSport2 systems, one hemisphere with avalanche photodiode detectors and the other (right) with silicon photodiode detectors, and that the left-hemisphere data are in the shared dataset; each system seems to have written its own recording of each run. The leading numbers are read as the order of the recordings: 001/002 the first rest run (after fast capping), 003/004 the second (after proper capping), 009/010 the ball-squeezing run. Nothing read says what 005 to 008 were or why they are absent. Discrepancy with a dataset file: participants.tsv (column Gender) lists 63 F and 52 M for 115 participants, while the paper (Methods, Study population) gives 63 female, 51 male and 1 not reported."
+    }
+  ]
+}

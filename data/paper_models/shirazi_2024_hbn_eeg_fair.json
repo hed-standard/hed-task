@@ -1873,7 +1873,7 @@
           "setting": "block_duration",
           "value": "4:40 (Fun with Fractals), 2:00 (Diary of a Wimpy Kid), 2:50 (Despicable Me); The Present not given",
           "unit": "min:s per film",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "langer_2017",
@@ -1891,7 +1891,7 @@
               "quote": "Length: 2:50"
             }
           ],
-          "reasoning": "From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present."
+          "reasoning": "From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present. Langer 2017's clip lengths are assumed to hold for the three films the two papers share. Langer's listed lengths (with its fourth clip at 1:40) add up to 11:10, not the 12:50 it gives as the total, and 1:40 is under its stated minimum of 2 min, so the clip lengths are uncertain."
         }
       ],
       "material": "Four short films with sound: an excerpt of Despicable Me, the Diary of a Wimpy Kid trailer, the educational video Fun with Fractals, and the animated short The Present.",
@@ -3700,7 +3700,7 @@
               "quote": "to the next set of sequences once they responded to all 15 rows."
             }
           ],
-          "reasoning": "Every row calls for a yes or no click."
+          "reasoning": "Each row is a stimulus to be judged and is answered yes or no by its category, so every row counts as the target stimulus, as for Stroop or flanker in the rule's note. The proportion of rows that contain a matching symbol is not stated in either paper."
         }
       },
       "motivators": {
@@ -3776,15 +3776,25 @@
             "symbols"
           ],
           "basis": "stated",
-          "fit": "exact",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
               "where": "Symbol Search",
               "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6",
+              "quote": "High scores require rapid and accurate processing of visual symbols that have no a priori meaning"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6, Stimuli & Experimental Design",
+              "quote": "The visual geometric stimuli consisted of black symbols with a size of 1 cm width and 1 cm height"
             }
           ],
-          "reasoning": ""
+          "reasoning": "WISC-style geometric figures with no meaning (Langer 2017); the papers call them symbols, but the value symbols means signs that carry meaning, and no value names meaningless sign-like figures. abstract_patterns or shapes would also be defensible. See not_in_vocabulary."
         },
         "emotional_aspect": {
           "value": [],
@@ -4138,8 +4148,22 @@
         "EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed)",
         "Eye tracking (table-top eye tracker; not yet released in the datasets)"
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "",
+      "not_in_vocabulary": [
+        {
+          "part": "facet stimulus_type",
+          "proposed": "meaningless_figures",
+          "description": "Small sign-like figures drawn to carry no meaning, used as items to compare, match or code: the figures of WISC Symbol Search or the glyphs of Digit Symbol Substitution. They differ from symbols, which are signs with a meaning (arrows, plus signs), from shapes, which are named geometric forms, and from abstract_patterns, which are textures and gratings rather than discrete figures.",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #6",
+              "quote": "High scores require rapid and accurate processing of visual symbols that have no a priori meaning"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The figures to be matched are small geometric signs with no meaning; the model can only say symbols, the nearest value, which means signs that carry meaning (proposed stimulus_type value meaningless_figures).",
       "notes": "Shirazi 2024 gives the row format, the 15-row pages and the mouse responses; the two-minute limit, the training block, the four pages and the correction option are from Langer 2017. The proportion of target-present rows is not stated. The processing-speed construct has no process id."
     }
   ]

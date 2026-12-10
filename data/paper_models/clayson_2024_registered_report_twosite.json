@@ -1,0 +1,2325 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Clayson, P. E., Rocha, H. A., McDonald, J. B., Baldwin, S. A., & Larson, M. J. (2024). A registered report of a two-site study of variations of the flanker task: ERN experimental effects and data quality. Psychophysiology, 61(9), e14607.",
+    "doi": "10.1111/psyp.14607",
+    "pmid": "",
+    "url": "https://doi.org/10.1111/psyp.14607",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004883",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004883",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004883",
+        "url": "https://openneuro.org/datasets/ds004883",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published registered report; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material on OSF (osf.io/qt2zh): the identical study protocols of the two sites, the E-Prime task programs, site-wise statistics and cell means. Not downloaded.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004883 (OpenNeuro ds004883).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_ffa",
+      "kind": "dataset_file",
+      "description": "task-ffa_events.json of dataset on004883: trial_type levels and TaskDescription (flanker task version A).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_ffb",
+      "kind": "dataset_file",
+      "description": "task-ffb_events.json of dataset on004883: trial_type levels and TaskDescription (flanker task version B).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar_ffc",
+      "kind": "dataset_file",
+      "description": "task-ffc_events.json of dataset on004883: trial_type levels and TaskDescription (flanker task version C).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on004883: counts of sex, gender, site and the age range.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on004883: name, authors, references.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One EEG session in which each participant did all three flanker versions, each preceded by 24 practice trials, in an order counterbalanced across participants. Mean time on task, practice and breaks included: version A 28.6 min, B 9.6 min, C 12.9 min.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Method, 2.4 Experimental task",
+          "quote": "Each participant completed all three versions of the flanker task in a single recording session, and the order of the tasks was counterbalanced across participants."
+        },
+        {
+          "source": "paper",
+          "where": "Method, 2.4 Experimental task",
+          "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+        },
+        {
+          "source": "paper",
+          "where": "Discussion",
+          "quote": "Task B was the shortest (M = 9.6 min; SD = 0.7 min), Task C was about 3 minutes longer on average (M = 12.9 min; SD = 1.0 min), and Task A was the longest (M = 28.6 min;"
+        }
+      ],
+      "reasoning": "The order of the three versions is counterbalanced; the paper does not say how (full Latin square or otherwise) or whether there were breaks between versions.",
+      "parts": [
+        {
+          "what": "flanker task version A (24 practice trials, then 3 blocks of 300)",
+          "task_label": "Flanker task A",
+          "catalog_task": "",
+          "note": "Position counterbalanced; about 29 min."
+        },
+        {
+          "what": "flanker task version B (24 practice trials, then 11 blocks of 30)",
+          "task_label": "Flanker task B",
+          "catalog_task": "",
+          "note": "Position counterbalanced; about 10 min."
+        },
+        {
+          "what": "flanker task version C (24 practice trials, then 10 blocks of 40)",
+          "task_label": "Flanker task C",
+          "catalog_task": "",
+          "note": "Position counterbalanced; about 13 min."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Flanker task A",
+      "experiment": "Version A of three, after Clayson, Baldwin, et al. (2021); each participant did all three in one session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004883",
+          "task_label": "ffa",
+          "note": "The events sidecar task-ffa_events.json says flanker task version A."
+        }
+      ],
+      "summary": "A row of four arrows appears and 100 ms later a central arrow joins it, pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible. There is no feedback.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 2.4.1 Flanker task A",
+            "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand key press."
+          }
+        ],
+        "reasoning": "Each array calls for one response under an instructed rule, and the answer depends only on the array in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "On incongruent trials the flanking arrows point the other way from the central arrow and so call for the other response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The flanking arrows appear 100 ms before the central arrow, but they are part of the array and carry the competing response, not a cue about the target; no other signal before the array is described. The lead of the flankers is the setting stimulus_onset_asynchrony."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the arrow array on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Every trial is a congruent or an incongruent array, and each calls for a left or right response; no trial asks the participant to hold back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
+            },
+            {
+              "source": "dataset_sidecar_ffa",
+              "where": "TaskDescription",
+              "quote": "responding to the direction of a central target stimulus in congruent and incongruent arrays."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the central arrow, its direction. The paper gives the mapping (left or right response) and the dataset sidecars name the direction of the central target as what is judged."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": "Practice trials were given to make sure the instructions were understood, so the response mapping was instructed, not learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One mapping is described for the whole task; no change of rule between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Each trial is one array followed by an inter-trial interval and calls for one response."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.2 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task; nothing is won or lost on trials."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The 24 practice trials before the task are listed in the session, not as a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are arrows shown on a screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are rows of five arrows (arrowhead signs)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing misleads the participant about a result, a partner or the purpose of the task."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.7 Deviations from preregistration",
+              "quote": "Participants used a computer mouse to respond during all three versions of the flanker tasks to make for consistent motor responses across tasks."
+            }
+          ],
+          "reasoning": "Responses were made with a computer mouse in all three versions; the vocabulary assigns mouse buttons to the mouse. The paper's description of each version, copied from its source study, names keyboard keys or buttons instead (see notes). The screen is inferred from the visual arrays presented with E-Prime."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The response window was 1600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The inter-trial interval (ITI) varied pseudo-randomly between 800 ms, 1000 ms, and 1200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Three blocks of 300 trials (900 total trials) were presented; congruent and incongruent trials were randomly presented within each block (135 congruent trials and 165 incongruent trials per block)."
+            }
+          ],
+          "reasoning": "Each trial has a 1600-ms response window and a set inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Unlike Tasks B and C, performance-based feedback was not presented."
+            }
+          ],
+          "reasoning": "No performance feedback was given in this version."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The final sample size collapsed across sites was 172 participants with an average age of 20 years (SD: 4, range: 18 to 58)."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20 years (SD 4); the range reaches 58, so a few participants were older than the young-adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "100",
+          "unit": "ms (flankers to central target)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Flanker stimuli were presented for 100 ms prior to the onset of the target stimulus, which remained on the screen for 600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "The flankers to target stimulus asynchrony indicates the time between presentation of the flankers and the subsequent presentation of the target stimulus."
+            }
+          ],
+          "reasoning": "Table 1 calls it the flankers-target ISI and defines it as the time between the onset of the flankers and the onset of the target."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "600",
+          "unit": "ms (target with flankers)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Flanker stimuli were presented for 100 ms prior to the onset of the target stimulus, which remained on the screen for 600 ms."
+            }
+          ],
+          "reasoning": "The flankers are on the screen 100 ms longer, from 100 ms before the target."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "1600",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The response window was 1600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "If the participant responds after 1600 ms, the trial was counted as an error of omission."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "800, 1000 or 1200, pseudo-random",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The inter-trial interval (ITI) varied pseudo-randomly between 800 ms, 1000 ms, and 1200 ms."
+            }
+          ],
+          "reasoning": "The paper calls it the inter-trial interval; whether it runs from the response or from the end of the response window is not stated."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "45",
+          "unit": "% congruent trials per block (55% incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Three blocks of 300 trials (900 total trials) were presented; congruent and incongruent trials were randomly presented within each block (135 congruent trials and 165 incongruent trials per block)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "900, in 3 blocks of 300, after 24 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Three blocks of 300 trials (900 total trials) were presented; congruent and incongruent trials were randomly presented within each block (135 congruent trials and 165 incongruent trials per block)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "flanking arrows",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Each array is five arrows, of which the middle one is the target."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left, right)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
+            }
+          ],
+          "reasoning": "One response for each direction of the central arrow."
+        },
+        {
+          "setting": "block_duration",
+          "value": "28.6 (SD 0.7)",
+          "unit": "min for the whole task, practice and breaks included",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Task B was the shortest (M = 9.6 min; SD = 0.7 min), Task C was about 3 minutes longer on average (M = 12.9 min; SD = 1.0 min), and Task A was the longest (M = 28.6 min;"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "SD = 0.7 min)—Task A was about three times length of Task B"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Rows of five arrows, the central arrow pointing the same way as the four flankers or the opposite way; the flankers appear 100 ms before the central arrow.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does 24 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Four flanking arrows appear; 100 ms later the central arrow appears between them, and the whole row stays on for 600 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Flanker stimuli were presented for 100 ms prior to the onset of the target stimulus, which remained on the screen for 600 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the mouse button for the direction of the central arrow, as quickly and accurately as possible, within 1600 ms; a later response counts as a miss.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand key press."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The response window was 1600 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "An inter-trial interval of 800, 1000 or 1200 ms follows.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "The inter-trial interval (ITI) varied pseudo-randomly between 800 ms, 1000 ms, and 1200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Three blocks of 300 trials, with self-paced breaks between blocks and no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Three blocks of 300 trials (900 total trials) were presented; congruent and incongruent trials were randomly presented within each block (135 congruent trials and 165 incongruent trials per block)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Participants controlled the duration of breaks in between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "Unlike Tasks B and C, performance-based feedback was not presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent (<<<<< or >>>>>), incongruent (<<><< or >><>>)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response outcome (analysed, not manipulated): correct, error",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": "Correct and error trials are compared; whether a trial is an error is the participant's doing, so this is a sorting of trials, not a manipulation."
+        },
+        {
+          "text": "Task version: A, B, C, within participants, in counterbalanced order (the comparison of the study; each version is its own task entry)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each participant completed all three versions of the flanker task in a single recording session, and the order of the tasks was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERN: mean amplitude 0-100 ms after the response over fronto-medial sites (FCz, Cz, 7, 106), on error trials and (as CRN) on correct trials, and the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.5 Electrophysiological data recording and reduction",
+              "quote": "ERN was extracted as the average activity over fronto-medial sites (6 [FCz], 129 [Cz], 7, 106; for electrode configuration, see Clayson & Larson, 2013) and quantified using a time-window mean amplitude (average activity from 0 to 100 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Within-person (between-trial) variability of ERN scores, as data quality, from multilevel location-scale models; internal consistency (dependability, ICC) derived from it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pe (exploratory): mean amplitude 200-400 ms after the response over six centro-parietal sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Pe was scored as the average activity between 200 and 400 ms following a participant's response from six centro-parietal sites (Pz, 72, 67, 77,71, and 76)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task, from the first practice trial to the last experimental trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "An arrow flanker with the flankers shown 100 ms before the target and 45% congruent trials. The differences from the catalog are the mouse and the mixed trial types; the flanker lead and the proportion are settings."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "is a commonly used measure of early error monitoring"
+            },
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Whereas ERN indexes early error detection, Pe reflects later error awareness"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of early error monitoring and of error detection."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The general consensus among theoretical explanations of ERN is that it indexes a performance-monitoring process that supports adaptive adjustments in behavior"
+            }
+          ],
+          "reasoning": "The ERN is said to index performance monitoring, the evaluation of one's own performance."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 172,
+        "description": "172 undergraduates analysed (190 recorded; 18 excluded), from Brigham Young University and the University of South Florida; 97 female and 75 male; mean age 20 years (SD 4, range 18-58); 158 right-handed and 14 left-handed. Compensated with course credit. Every participant did all three versions."
+      },
+      "recording": [
+        "EEG (129-channel EGI HydroCel geodesic sensor net, 500 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not say whether a fixation mark is shown, or whether the inter-trial interval starts at the response or at the end of the 1600-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+    },
+    {
+      "task_label": "Flanker task B",
+      "experiment": "Version B of three, after the long version of Imburgio et al. (2020); each participant did all three in one session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004883",
+          "task_label": "ffb",
+          "note": "The events sidecar task-ffb_events.json says flanker task version B."
+        }
+      ],
+      "summary": "A row of five arrows flashes for 200 ms, the central arrow pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible. After each block a message asks for more accuracy or more speed, or praises the performance.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 2.4.2 Flanker task B",
+            "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+          }
+        ],
+        "reasoning": "Each array calls for one response under an instructed rule, and the answer depends only on the array in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "On incongruent trials the flanking arrows point the other way from the central arrow and so call for the other response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue or warning signal before the array is described; a white fixation cross fills the inter-trial interval, which is a fixation mark, not a cue."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the arrow array on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Every trial is a congruent or an incongruent array, and each calls for a left or right response; no trial asks the participant to hold back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_sidecar_ffb",
+              "where": "TaskDescription",
+              "quote": "responding to the direction of a central target stimulus in congruent and incongruent arrays."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the central arrow, its direction. The paper gives the mapping (left or right response) and the dataset sidecars name the direction of the central target as what is judged."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": "Practice trials were given to make sure the instructions were understood, so the response mapping was instructed, not learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One mapping is described for the whole task; no change of rule between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Each trial is one array followed by an inter-trial interval and calls for one response."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.2 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task; nothing is won or lost on trials."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The 24 practice trials before the task are listed in the session, not as a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are arrows shown on a screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are rows of five arrows (arrowhead signs)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing misleads the participant about a result, a partner or the purpose of the task."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.7 Deviations from preregistration",
+              "quote": "Participants used a computer mouse to respond during all three versions of the flanker tasks to make for consistent motor responses across tasks."
+            }
+          ],
+          "reasoning": "Responses were made with a computer mouse in all three versions; the vocabulary assigns mouse buttons to the mouse. The paper's description of each version, copied from its source study, names keyboard keys or buttons instead (see notes). The screen is inferred from the visual arrays presented with E-Prime."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The ITI varied randomly between 1000 and 2000 ms, and a white fixation cross was presented during the ITI."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "trials randomly and equiprobably presented within each block (15 congruent trials and 15 incongruent trials per block)."
+            }
+          ],
+          "reasoning": "Each trial has a 2000-ms response window and a random inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Performance-sensitive feedback was provided during the breaks between blocks: “Please try to be more accurate” was shown when performance is 75% correct or lower and “Please try to respond faster” when performance was above 90% correct; otherwise, “You are doing a great job” was presented."
+            }
+          ],
+          "reasoning": "A message after each block depends on the block's accuracy."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The final sample size collapsed across sites was 172 participants with an average age of 20 years (SD: 4, range: 18 to 58)."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20 years (SD 4); the range reaches 58, so a few participants were older than the young-adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (whole array)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "2000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "If the participant responded after 2000 ms, the trial was counted as an error of omission."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000-2000, random",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The ITI varied randomly between 1000 and 2000 ms, and a white fixation cross was presented during the ITI."
+            }
+          ],
+          "reasoning": "The paper calls it the ITI; a white fixation cross is shown during it. Whether it runs from the response or from the end of the response window is not stated."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials per block (50% incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "trials randomly and equiprobably presented within each block (15 congruent trials and 15 incongruent trials per block)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "330, in 11 blocks of 30, after 24 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Participants completed 11 blocks of 30 trials (330 total trials), with congruent and incongruent"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "flanking arrows",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Each array is five arrows, of which the middle one is the target."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left, right)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+            }
+          ],
+          "reasoning": "One response for each direction of the central arrow."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "75 or lower: 'Please try to be more accurate'; above 90: 'Please try to respond faster'; otherwise 'You are doing a great job'",
+          "unit": "percent correct per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Performance-sensitive feedback was provided during the breaks between blocks: “Please try to be more accurate” was shown when performance is 75% correct or lower and “Please try to respond faster” when performance was above 90% correct; otherwise, “You are doing a great job” was presented."
+            }
+          ],
+          "reasoning": "The accuracy band of the block decides which message is shown."
+        },
+        {
+          "setting": "block_duration",
+          "value": "9.6 (SD 0.7)",
+          "unit": "min for the whole task, practice and breaks included",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Task B was the shortest (M = 9.6 min; SD = 0.7 min), Task C was about 3 minutes longer on average (M = 12.9 min; SD = 1.0 min), and Task A was the longest (M = 28.6 min;"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Rows of five arrows, the central arrow pointing the same way as the four flankers or the opposite way, shown together for 200 ms.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does 24 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The row of five arrows is shown for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the mouse button for the direction of the central arrow, as quickly and accurately as possible, within 2000 ms; a later response counts as a miss.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "If the participant responded after 2000 ms, the trial was counted as an error of omission."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white fixation cross is shown for a random 1000-2000 ms before the next array.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "The ITI varied randomly between 1000 and 2000 ms, and a white fixation cross was presented during the ITI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Eleven blocks of 30 trials; after each block a message on accuracy or speed is shown and the participant takes a self-paced break.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Participants completed 11 blocks of 30 trials (330 total trials), with congruent and incongruent"
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Performance-sensitive feedback was provided during the breaks between blocks: “Please try to be more accurate” was shown when performance is 75% correct or lower and “Please try to respond faster” when performance was above 90% correct; otherwise, “You are doing a great job” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "Participants received self-paced breaks after each block. Trial order was random for each participant."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent (<<<<< or >>>>>), incongruent (<<><< or >><>>)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response outcome (analysed, not manipulated): correct, error",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": "Correct and error trials are compared; whether a trial is an error is the participant's doing, so this is a sorting of trials, not a manipulation."
+        },
+        {
+          "text": "Task version: A, B, C, within participants, in counterbalanced order (the comparison of the study; each version is its own task entry)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each participant completed all three versions of the flanker task in a single recording session, and the order of the tasks was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERN: mean amplitude 0-100 ms after the response over fronto-medial sites (FCz, Cz, 7, 106), on error trials and (as CRN) on correct trials, and the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.5 Electrophysiological data recording and reduction",
+              "quote": "ERN was extracted as the average activity over fronto-medial sites (6 [FCz], 129 [Cz], 7, 106; for electrode configuration, see Clayson & Larson, 2013) and quantified using a time-window mean amplitude (average activity from 0 to 100 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Within-person (between-trial) variability of ERN scores, as data quality, from multilevel location-scale models; internal consistency (dependability, ICC) derived from it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pe (exploratory): mean amplitude 200-400 ms after the response over six centro-parietal sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Pe was scored as the average activity between 200 and 400 ms following a participant's response from six centro-parietal sites (Pz, 72, 67, 77,71, and 76)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task, from the first practice trial to the last experimental trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "An arrow flanker with 50% congruent trials and block feedback. The differences from the catalog are the mouse, the mixed trial types and the block feedback, which are not differences of the task's form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "is a commonly used measure of early error monitoring"
+            },
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Whereas ERN indexes early error detection, Pe reflects later error awareness"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of early error monitoring and of error detection."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The general consensus among theoretical explanations of ERN is that it indexes a performance-monitoring process that supports adaptive adjustments in behavior"
+            }
+          ],
+          "reasoning": "The ERN is said to index performance monitoring, the evaluation of one's own performance."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 172,
+        "description": "172 undergraduates analysed (190 recorded; 18 excluded), from Brigham Young University and the University of South Florida; 97 female and 75 male; mean age 20 years (SD 4, range 18-58); 158 right-handed and 14 left-handed. Compensated with course credit. Every participant did all three versions."
+      },
+      "recording": [
+        "EEG (129-channel EGI HydroCel geodesic sensor net, 500 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Imburgio et al. (2020) used two trial lengths; this study used the long one, and the paper does not say what makes it long beyond the timings it gives. The paper does not say whether the inter-trial interval starts at the response or at the end of the 2000-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+    },
+    {
+      "task_label": "Flanker task C",
+      "experiment": "Version C of three, after the ERP CORE flanker of Kappenman et al. (2020); each participant did all three in one session.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004883",
+          "task_label": "ffc",
+          "note": "The events sidecar task-ffc_events.json says flanker task version C."
+        }
+      ],
+      "summary": "A row of five arrows flashes for 200 ms, the central arrow pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible, before the next array. Each block starts with Ready, Set, Go, and ends with a message asking for more speed or more accuracy, or praising the performance.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Method, 2.4.3 Flanker task C",
+            "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+          }
+        ],
+        "reasoning": "Each array calls for one response under an instructed rule, and the answer depends only on the array in front of the participant."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "On incongruent trials the flanking arrows point the other way from the central arrow and so call for the other response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue or warning signal before each array is described. The Ready, Set, Go sequence opens a block, not a trial, and is listed in the procedure."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The response depends only on the arrow array on the screen; nothing is held in mind from earlier trials."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Every trial is a congruent or an incongruent array, and each calls for a left or right response; no trial asks the participant to hold back."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_sidecar_ffc",
+              "where": "TaskDescription",
+              "quote": "responding to the direction of a central target stimulus in congruent and incongruent arrays."
+            }
+          ],
+          "reasoning": "The participant reports a feature of the central arrow, its direction. The paper gives the mapping (left or right response) and the dataset sidecars name the direction of the central target as what is judged."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": "Practice trials were given to make sure the instructions were understood, so the response mapping was instructed, not learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "One mapping is described for the whole task; no change of rule between or within blocks is mentioned."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Each trial is one array followed by an inter-trial interval and calls for one response."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.2 Participants",
+              "quote": "Participants were recruited from undergraduate courses at each university and were compensated with course credit."
+            }
+          ],
+          "reasoning": "Course credit is payment for taking part, not something won in the task; nothing is won or lost on trials."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The 24 practice trials before the task are listed in the session, not as a phase."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are arrows shown on a screen; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "The arrays are rows of five arrows (arrowhead signs)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing misleads the participant about a result, a partner or the purpose of the task."
+        },
+        "task_io_device": {
+          "value": [
+            "mouse",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.7 Deviations from preregistration",
+              "quote": "Participants used a computer mouse to respond during all three versions of the flanker tasks to make for consistent motor responses across tasks."
+            }
+          ],
+          "reasoning": "Responses were made with a computer mouse in all three versions; the vocabulary assigns mouse buttons to the mouse. The paper's description of each version, copied from its source study, names keyboard keys or buttons instead (see notes). The screen is inferred from the visual arrays presented with E-Prime."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Ten blocks of 40 trials (400 total trials) were presented. The distribution of congruent and incongruent trials was equal within each block (20 congruent trials and 20 incongruent trials per block), and trials were randomly presented within each block."
+            }
+          ],
+          "reasoning": "Each trial lasts the array plus a random interval during which the response is collected, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Performance feedback was provided at the end of a block. When the block-wise accuracy was above 90%, “Try to respond a bit faster” was presented. When the block-wise accuracy was below 80%, “Try to respond more accurately” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "When the block-wise accuracy was between 80% and 90%, “Good job!” was presented."
+            }
+          ],
+          "reasoning": "A message at the end of each block depends on the block's accuracy."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The final sample size collapsed across sites was 172 participants with an average age of 20 years (SD: 4, range: 18 to 58)."
+            }
+          ],
+          "reasoning": "Undergraduates with a mean age of 20 years (SD 4); the range reaches 58, so a few participants were older than the young-adult band."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (whole array)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1200-1400, random",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            }
+          ],
+          "reasoning": "The paper calls it the ITI and collects the response during it; it is not said whether it is counted from the onset or the offset of the array."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "the length of the inter-trial interval (1200-1400)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 gives the response window of this version as the ITI duration."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% congruent trials per block (50% incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Ten blocks of 40 trials (400 total trials) were presented. The distribution of congruent and incongruent trials was equal within each block (20 congruent trials and 20 incongruent trials per block), and trials were randomly presented within each block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "400, in 10 blocks of 40, after 24 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Ten blocks of 40 trials (400 total trials) were presented. The distribution of congruent and incongruent trials was equal within each block (20 congruent trials and 20 incongruent trials per block), and trials were randomly presented within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "flanking arrows",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": "Each array is five arrows, of which the middle one is the target."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left, right)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+            }
+          ],
+          "reasoning": "One response for each direction of the central arrow."
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "above 90: 'Try to respond a bit faster'; below 80: 'Try to respond more accurately'; 80-90: 'Good job!'",
+          "unit": "percent correct per block",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Performance feedback was provided at the end of a block. When the block-wise accuracy was above 90%, “Try to respond a bit faster” was presented. When the block-wise accuracy was below 80%, “Try to respond more accurately” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "When the block-wise accuracy was between 80% and 90%, “Good job!” was presented."
+            }
+          ],
+          "reasoning": "The accuracy band of the block decides which message is shown."
+        },
+        {
+          "setting": "block_duration",
+          "value": "12.9 (SD 1.0)",
+          "unit": "min for the whole task, practice and breaks included",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Task B was the shortest (M = 9.6 min; SD = 0.7 min), Task C was about 3 minutes longer on average (M = 12.9 min; SD = 1.0 min), and Task A was the longest (M = 28.6 min;"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Rows of five arrows, the central arrow pointing the same way as the four flankers or the opposite way, shown together for 200 ms.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does 24 practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Each block opens with the words Ready, Set and Go.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Each block of trials began with the sequence: “Ready”, “Set”, and “Go”. Participants controlled the length of the rest breaks between blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The row of five arrows is shown for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant clicks the mouse button for the direction of the central arrow, as quickly and accurately as possible, during the random 1200-1400 ms interval before the next array.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Participants completed 24 practice trials prior to beginning the experimental task to ensure adequate understanding of instructions and familiarity with each version, and participants responded using a computer mouse during each task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ten blocks of 40 trials; at the end of each block a message on accuracy or speed is shown, and the participant controls the length of the break.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Ten blocks of 40 trials (400 total trials) were presented. The distribution of congruent and incongruent trials was equal within each block (20 congruent trials and 20 incongruent trials per block), and trials were randomly presented within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Performance feedback was provided at the end of a block. When the block-wise accuracy was above 90%, “Try to respond a bit faster” was presented. When the block-wise accuracy was below 80%, “Try to respond more accurately” was presented."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.3 Flanker task C",
+              "quote": "Each block of trials began with the sequence: “Ready”, “Set”, and “Go”. Participants controlled the length of the rest breaks between blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent (<<<<< or >>>>>), incongruent (<<><< or >><>>)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each trial comprised a congruent (<<<<< or >>>>>) or an incongruent (<<><< or >><>>) stimulus."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Response outcome (analysed, not manipulated): correct, error",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": "Correct and error trials are compared; whether a trial is an error is the participant's doing, so this is a sorting of trials, not a manipulation."
+        },
+        {
+          "text": "Task version: A, B, C, within participants, in counterbalanced order (the comparison of the study; each version is its own task entry)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.4 Experimental task",
+              "quote": "Each participant completed all three versions of the flanker task in a single recording session, and the order of the tasks was counterbalanced across participants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "ERN: mean amplitude 0-100 ms after the response over fronto-medial sites (FCz, Cz, 7, 106), on error trials and (as CRN) on correct trials, and the error-minus-correct difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, 2.5 Electrophysiological data recording and reduction",
+              "quote": "ERN was extracted as the average activity over fronto-medial sites (6 [FCz], 129 [Cz], 7, 106; for electrode configuration, see Clayson & Larson, 2013) and quantified using a time-window mean amplitude (average activity from 0 to 100 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Within-person (between-trial) variability of ERN scores, as data quality, from multilevel location-scale models; internal consistency (dependability, ICC) derived from it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "ERN scores from each task were compared based on experimental effects (i.e., correct vs. error amplitude) and data quality (i.e., within-person variance)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pe (exploratory): mean amplitude 200-400 ms after the response over six centro-parietal sites",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Pe was scored as the average activity between 200 and 400 ms following a participant's response from six centro-parietal sites (Pz, 72, 67, 77,71, and 76)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time on task, from the first practice trial to the last experimental trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, footnote 5",
+              "quote": "Time on task was calculated for each task for each participant based on the amount of time between presentation of the first practice trial and the last experimental trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The ERP CORE arrow flanker with 50% congruent trials and block feedback. The differences from the catalog are the mouse, the mixed trial types and the block feedback, which are not differences of the task's form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "is a commonly used measure of early error monitoring"
+            },
+            {
+              "source": "paper",
+              "where": "Results, exploratory analyses of Pe",
+              "quote": "Whereas ERN indexes early error detection, Pe reflects later error awareness"
+            }
+          ],
+          "reasoning": "The ERN, the main measure, is introduced as an index of early error monitoring and of error detection."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The general consensus among theoretical explanations of ERN is that it indexes a performance-monitoring process that supports adaptive adjustments in behavior"
+            }
+          ],
+          "reasoning": "The ERN is said to index performance monitoring, the evaluation of one's own performance."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 172,
+        "description": "172 undergraduates analysed (190 recorded; 18 excluded), from Brigham Young University and the University of South Florida; 97 female and 75 male; mean age 20 years (SD 4, range 18-58); 158 right-handed and 14 left-handed. Compensated with course credit. Every participant did all three versions."
+      },
+      "recording": [
+        "EEG (129-channel EGI HydroCel geodesic sensor net, 500 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not say whether the 1200-1400 ms interval is counted from the onset or the offset of the array, nor what happens to a response after the next array appears. Kappenman et al. (2020) is the ERP CORE; whether this version kept its stimulus sizes and colors is not said. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+    }
+  ]
+}

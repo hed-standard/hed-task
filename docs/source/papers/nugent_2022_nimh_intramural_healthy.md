@@ -20,7 +20,7 @@ Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A
 - **dataset description** (dataset file; full text, 2026-12-09): dataset_description.json of dataset on005752, read whole.
 - **dataset participants** (dataset file; fragments, 2026-12-09): participants.tsv and participants.json of dataset on005752: the column definitions, the row count, and the count and ages of participants with MEG.
 
-**Tasks modeled:** Artifact recording (dataset label artifact), Modified Hariri Hammer task (dataset label haririhammer), Modified Sternberg task (dataset label sternberg), Somatosensory task (dataset label airpuff), Go/no-go task (dataset label gonogo), Three-stimulus oddball task (dataset label oddball), Naturalistic viewing task (dataset label movie)
+**Tasks modeled:** Artifact recording (dataset label artifact), Modified Hariri Hammer task (dataset label haririhammer), Modified Sternberg task (dataset label sternberg), Somatosensory task (dataset label airpuff), Go/no-go task (dataset label gonogo), Three-stimulus oddball task (dataset label oddball), Naturalistic viewing task (dataset label movie), Eyes-closed resting state (MEG)
 
 ## Session structure
 
@@ -39,7 +39,7 @@ Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A
 | Step | Part | Model | Note |
 |---|---|---|---|
 | 1 | SCID-5 diagnostic interview | not modeled here | Administered by a clinician. |
-| 2 | BDI-II and BAI (later GAD-7 and PHQ-9), FIGS, ACEs | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - |
+| 2 | BDI-II and BAI (later GAD-7 and PHQ-9), FIGS, ACEs | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | The paper names the BDI-II, BAI, FIGS and ACEs; the replacement of the BDI-II and BAI by the GAD-7 and PHQ-9 comes from the dataset README (release 2), not from the paper. |
 | 3 | KBIT-2 (verbal knowledge, riddles, matrices) | not modeled here | 20-30 minutes, given by a trained examiner. |
 | 4 | medical examination, blood and urine samples | not modeled here | - |
 
@@ -96,7 +96,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | stated | Table 5: "Please blink your eyes."<br>Table 5: "Please move your eyes up and down."<br>Table 5: "Please clench your jaw."<br>Table 5: "Please swallow."<br>Table 5: "Please take a deep breath."<br>The onscreen instruction says which movement to make. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | No reward or payment for the run is mentioned. |
 | Phases | none | inferred | The run is a series of instructed movements with no phases. |
-| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | inferred | Table 5: "Please blink your eyes."<br>The instructions are shown on the screen. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Table 5: "Onscreen Instruction: “Please blink your eyes.”"<br>Table 5 says the instructions are given onscreen. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a> | stated | Table 5: "Please move your eyes left and right."<br>The only thing presented is the written instruction that says which movement to make. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | inferred | Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>The onscreen instructions are projected; no response device is used, since the movements themselves are recorded by the MEG. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a> | inferred | Table 5: "Please blink your eyes."<br>Each instruction asks for one kind of movement, so each movement is made in its own stretch of the run. How long each stretch was is not stated. |
@@ -174,7 +174,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | pictures, abstract patterns (differs) | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."<br>Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>Faces are the main material. Table 5 also marks shape targets and shape probes, which the text does not describe; they are taken to be the shape-matching control trials of the Hariri task. |
 | Facet: Emotional aspect | **<a href="../tasks/vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="../tasks/vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>** | none (differs) | stated | Methods, MEG recording: "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."<br>Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>The faces show emotions (Table 5: happy and sad), and the match is to be made on the emotion, so the job is about the emotion. |
 | Facet: Social aspect | **<a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>** | none (differs) | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."<br>The stimuli are human faces. |
-| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>Table 5 marks a left and a right response button; the faces are projected. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>Table 5 marks a left and a right response button; the faces are projected. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | assumed | Methods, MEG recording: "In Supplemental Table 3, we give the number of trials per condition and timing for each task, with a summary of the tasks presented here."<br>The paper gives a timing for each task in Supplemental Table 3 (not read), which suggests that the program sets the pace; whether face and shape trials are blocked or mixed is not known. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
 
@@ -375,7 +375,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-stimulation-site">stimulation site</a> | right index finger | - | stated | Methods, MEG recording: "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane." |
-| <a href="../tasks/vocabulary.html#setting-proportion-congruent">proportion congruent</a> | 15 | % of stimuli omitted | stated | Methods, MEG recording: "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted." |
+| <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 15 | % of expected stimuli omitted (the rare event) | stated | Methods, MEG recording: "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted." |
 
 ### Procedure, manipulations and measurements
 
@@ -655,6 +655,70 @@ The source says who links the process to the task: the **authors** of the paper,
 
 Not stated in the paper: the instruction to the participant, the screen size and sound delivery, and any question about the film. The film's emotional content is not described, so no emotional aspect is coded.
 
+## Eyes-closed resting state (MEG)
+
+The participant keeps the eyes closed and stays still for 6 minutes while MEG is recorded, with no other instruction.
+
+**In the study:** MEG session, first half, always between the Hariri Hammer and the Sternberg tasks.
+
+### Relation to the catalog
+
+**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes closed, 6 minutes, between two tasks.
+
+The model does not differ from the standard form on any answer.
+
+### Game model
+
+Each answer has a basis: **stated** by a source, **inferred** from what the sources say, or
+**assumed** because they are silent. The evidence is the passage, with its place, and then
+the coder's reasoning. A value marked *nearest value* is the closest the vocabulary has,
+and *no value fits* means the answer was left empty.
+
+| Part | This study | Catalog form | Basis | Evidence |
+|---|---|---|---|---|
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Methods, MEG task battery: "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."<br>The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during rest; the paper mentions no reward. |
+| Phases | none | none | inferred | Methods, MEG task battery: "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."<br>One unbroken 6-minute recording; no phase of the vocabulary applies. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, MEG task battery: "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."<br>One unbroken 6-minute recording with no trials. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
+
+### Settings and material
+
+**Material:** None; eyes closed.
+
+| Setting | Value | Unit | Basis | Evidence |
+|---|---|---|---|---|
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 6 | min | stated | Methods, MEG task battery: "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still." |
+
+### Procedure, manipulations and measurements
+
+| Step | What happens | Basis | Evidence |
+|---|---|---|---|
+| 1 | Between the Hariri Hammer task and the Sternberg task, the participant closes the eyes and stays still for 6 minutes, with no other instruction. | stated | Methods, MEG task battery: "The first half of the MEG session consists of a modified Hariri Hammer task, a modified Sternberg task, and a resting state acquisition. The order is counterbalanced across subjects, with either the Hariri Hammer or Sternberg occurring first or last, and the resting state acquisition always acquired between the two tasks."<br>Methods, MEG task battery: "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still." |
+
+| Measurement | Basis | Evidence |
+|---|---|---|
+| Resting MEG (no analysis in this paper) | stated | Table 4<br>Table 4 lists the recording among the MEG recordings; the paper describes the data and does not analyse them. |
+
+### Cognitive processes
+
+The source says who links the process to the task: the **authors** of the paper, the
+**catalog** task it matches, or the **coder** of this model.
+
+| Process | Source | Evidence |
+|---|---|---|
+| [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering) | catalog |  |
+
+### Participants and recording
+
+**Participants:** n = 67. Healthy research volunteers who chose the optional MEG session; Table 4 gives 67 eyes-closed resting-state recordings.
+
+**Recorded:** MEG (275-channel CTF system, 1200 Hz)
+
+### Notes
+
+No task label of dataset on005752 names this recording (the labels are airpuff, airpuffAltVer, artifact, gonogo, haririhammer, movie, oddball and sternberg), so dataset_tasks is empty. Not stated: whether the lights were dimmed. The eyes-open resting-state fMRI of the MRI visit is a separate recording and is not modeled here.
+
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
@@ -680,3 +744,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Three-stimulus oddball task (dataset label oddball):   facet stimulus_type: ['noise', 'tones'], catalog ['tones']
 - Three-stimulus oddball task (dataset label oddball):   facet task_io_device: ['keys_or_buttons'], catalog ['headphones', 'keys_or_buttons']
 - Naturalistic viewing task (dataset label movie): 3 answers are still `assumed`
+- Eyes-closed resting state (MEG): 1 answers are still `assumed`
+- Eyes-closed resting state (MEG): 0 differences from the standard form of hedtsk_rest
+- Eyes-closed resting state (MEG): no session places this task

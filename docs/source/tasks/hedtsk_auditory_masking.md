@@ -87,6 +87,10 @@ variant is `hedvar_<task>__<variant>`.
   - Target and masker are played from different directions and the threshold is compared with the co-located case.
 ```
 
+## Studies compared with this task
+
+- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): the variant "Speech-in-noise"; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

@@ -91,12 +91,12 @@ When one label is modeled by several task entries (a recording that holds two ta
 
 | `basis` | Rows | Datasets | Meaning |
 | --- | --- | --- | --- |
-| `own_paper` | 278 | 94 | A task entry of the model of the dataset's own paper lists this dataset and label under `dataset_tasks` |
-| `not_modeled` | 32 | 10 | The paper has a model, and the model lists this label under `tasks_not_modeled`: no task entry covers it |
+| `own_paper` | 320 | 116 | A task entry of the model of the dataset's own paper lists this dataset and label under `dataset_tasks` |
+| `not_modeled` | 28 | 6 | The paper has a model, and the model lists this label under `tasks_not_modeled`: no task entry covers it |
 | `unmatched` | 0 | 0 | The paper has a model that says nothing about this label yet |
 | `same_battery` | 6 | 6 | The dataset ran the tasks of a modeled dataset; the row carries the task entry of the label named in `nemar_same_battery.tsv` |
-| `same_kind` | 205 | 185 | First pass: the game type, with a paper model or a catalog task of the same kind of task. No task entry is matched, so `paper_task` is empty |
-| `first_pass` | 2326 | 619 | First pass: a game type only |
+| `same_kind` | 194 | 177 | First pass: the game type, with a paper model or a catalog task of the same kind of task. No task entry is matched, so `paper_task` is empty |
+| `first_pass` | 2301 | 601 | First pass: a game type only |
 | `none` | 99 | 38 | No game type: the dataset's files do not say what the participant does, or the recording is not a task |
 
 The first four bases are generated: `python src/build_nemar_links.py` reads every paper model and `nemar_same_battery.tsv` and rewrites the rows they name; it never touches a row with another basis. Do not type such a row; edit `dataset_tasks` or `tasks_not_modeled` in the paper model, or the same-battery list, and run the script. `python src/paper_models.py check data/paper_models/` and the unit tests fail when the table is out of date.

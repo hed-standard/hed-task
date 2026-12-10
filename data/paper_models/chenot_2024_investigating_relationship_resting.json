@@ -1,0 +1,700 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., & Scannella, S. (2024). Investigating the relationship between resting-state EEG microstates and executive functions: A null finding. Cortex, 178, 1-17.",
+    "doi": "10.1016/j.cortex.2024.05.019",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.cortex.2024.05.019",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005305",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005305",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005305",
+        "url": "https://openneuro.org/datasets/ds005305",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Registered Report (Stage 2); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material, not available here; the paper refers to it for excluded trials, score and EEG-length distributions, correlations and the nested-factor model.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on005305 (OpenNeuro ds005305): overview, subjects, material, sessions and the session dates of each participant.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset on005305: 165 rows with gender, age, native language, education, handedness, inclusion and a comment.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-restingstate_events.json of NEMAR dataset on005305: generic column descriptions only, no levels and no HED.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "session 1 (EEG)",
+      "description": "About 1 h 30 in a windowless laboratory room: EEG preparation with a demographic questionnaire, a 5-min rest recording, 30 minutes of the video game Space Fortress, and a second 5-min rest recording.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2.1 Overview",
+          "quote": "The experimental protocol included two laboratory sessions."
+        },
+        {
+          "source": "paper",
+          "where": "2.2.2 First laboratory session",
+          "quote": "During the preparation of the EEG acquisition, participants answered a demographic questionnaire"
+        },
+        {
+          "source": "paper",
+          "where": "2.2.2 First laboratory session",
+          "quote": "which included a 5-min RS (see below for a more detailed description), thirty minutes of video game playing, and a second 5-min RS."
+        }
+      ],
+      "reasoning": "The paper lists the parts of session 1 in this order and gives no variation.",
+      "parts": [
+        {
+          "what": "demographic questionnaire, answered while the EEG is prepared",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Age, gender, education, handedness, native language."
+        },
+        {
+          "what": "first rest recording, eyes open and closed alternating, EEG",
+          "task_label": "Resting-state EEG alternating eyes open and eyes closed (dataset label restingstate)",
+          "catalog_task": "",
+          "note": "5 min; the recording analyzed in the paper."
+        },
+        {
+          "what": "video game Space Fortress, 30 min",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Part of the larger study; not described in the paper, not in this dataset, not modeled."
+        },
+        {
+          "what": "second rest recording, same procedure, EEG",
+          "task_label": "Resting-state EEG alternating eyes open and eyes closed (dataset label restingstate)",
+          "catalog_task": "",
+          "note": "5 min; not analyzed in the paper; whether the dataset holds it is not stated."
+        }
+      ]
+    },
+    {
+      "label": "session 2 (behavioral)",
+      "description": "About 1 h 30 within the week after session 1, in the same room: nine executive function tasks from the Inquisit library in three runs of three tasks, with a 5-min break after the first and second runs.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2.3 Second laboratory session",
+          "quote": "The participants came back to the laboratory (same experimental room) for a second session in the week following the"
+        },
+        {
+          "source": "paper",
+          "where": "2.2.3 Second laboratory session",
+          "quote": "During this second session, participants performed the cognitive tasks, which consisted of approximately three 30-min runs made of three cognitive tasks each."
+        },
+        {
+          "source": "paper",
+          "where": "2.2.3 Second laboratory session",
+          "quote": "ﬁxed as follow: antisaccade, letter-memory, coloreshape, 5-min break, numbereletter, Stroop, keep track, 5-min break, dual 2-back, category switch, stop-signal."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md line 39, Material",
+          "quote": "session 2: behavioral measures, with the nine cognitive tasks in the following order"
+        }
+      ],
+      "reasoning": "The paper gives a fixed task order following Friedman et al. (2008); stimuli within tasks were randomized. Whether EEG was recorded is not stated; the README calls the session behavioral measures.",
+      "parts": [
+        {
+          "what": "antisaccade (respond to the direction of an arrow on the side opposite a flash)",
+          "task_label": "",
+          "catalog_task": "hedtsk_anti_saccade",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. Eye movements were not measured; keyboard response."
+        },
+        {
+          "what": "letter memory (recall the last four letters of a series)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "color-shape switching",
+          "task_label": "",
+          "catalog_task": "hedtsk_task_switching",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "5-min break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "number-letter switching",
+          "task_label": "",
+          "catalog_task": "hedtsk_task_switching",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "Stroop with keyboard responses",
+          "task_label": "",
+          "catalog_task": "hedtsk_stroop_color_word",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "keep track (update the last word of each of several categories)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "5-min break",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "dual 2-back (square positions and spoken letters)",
+          "task_label": "",
+          "catalog_task": "hedtsk_dual_n_back",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "category switch (living or size judgment by cue)",
+          "task_label": "",
+          "catalog_task": "hedtsk_task_switching",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        },
+        {
+          "what": "stop signal (arrow keys, auditory stop signal)",
+          "task_label": "",
+          "catalog_task": "hedtsk_stop_signal",
+          "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state EEG alternating eyes open and eyes closed (dataset label restingstate)",
+      "experiment": "First laboratory session: a 5-min rest recording before 30 minutes of video game playing (Space Fortress) and a second 5-min rest recording; the executive function battery followed in a second session within a week.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005305",
+          "task_label": "restingstate",
+          "note": "The only task label of the dataset: the session-1 rest recording. The README describes one 5-min rest in session 1; which of the paper's two rest recordings of session 1 the files hold is not stated (probably the first, which is the one analyzed; a guess)."
+        }
+      ],
+      "summary": "The participant sits facing the screen, relaxed and still, and lets the mind wander while staying awake for 5 minutes, opening and closing the eyes every 30 seconds when a sound signals the switch.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3.1 Resting-state",
+            "quote": "relax, refrain from moving, and let your mind wander while staying awake"
+          },
+          {
+            "source": "paper",
+            "where": "2.3.1 Resting-state",
+            "quote": "Spontaneous brain activity was recorded during a RS."
+          },
+          {
+            "source": "paper",
+            "where": "2.3.1 Resting-state",
+            "quote": "An auditory cue was used to announce the switching between eyes open and eyes closed."
+          }
+        ],
+        "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Overview",
+              "quote": "Participants received a ﬁnancial compensation of 30 euros once they completed both sessions."
+            }
+          ],
+          "reasoning": "Nothing is won or lost during rest; the 30-euro compensation is payment for taking part, not a motivator, and the paper names no other reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3.1 Resting-state",
+            "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+          }
+        ],
+        "reasoning": "The recording is one run of alternating eye-state blocks with nothing else inside it; the eye-state blocks are a manipulation, not phases of a trial."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "An auditory cue was used to announce the switching between eyes open and eyes closed."
+            }
+          ],
+          "reasoning": "The only thing presented is the auditory cue that announces each switch between eyes open and eyes closed."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "An auditory cue was used to announce the switching between eyes open and eyes closed."
+            }
+          ],
+          "reasoning": "The cue says when to switch eye state, so it is listed. The paper calls it only an auditory cue; whether it was a tone or a spoken word is not said. A tone is assumed; if it was a recorded voice the value would be words."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "The participants faced a 2400-inch screen with a keyboard and a mouse on the table."
+            }
+          ],
+          "reasoning": "No response is collected. The paper does not say whether the auditory cue came from a loudspeaker or headphones, nor whether anything was on the screen the participant faced during eyes-open blocks, so no device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+            },
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
+            }
+          ],
+          "reasoning": "One continuous 5-min recording made of alternating 30-s blocks of eyes open and eyes closed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "The experiment took place in an experimental room with no window and with a stable temperature."
+            }
+          ],
+          "reasoning": "A windowless laboratory room at stable temperature; the laboratory is the default and gets no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1.2 Inclusion criteria and exclusion criteria",
+              "quote": "Inclusion criteria were: age (18e35 years)"
+            },
+            {
+              "source": "paper",
+              "where": "2.1.4 Final sample",
+              "quote": "Therefore, the ﬁnal sample is constituted of 140 participants (66 women), including"
+            },
+            {
+              "source": "paper",
+              "where": "2.1.2 Inclusion criteria and exclusion criteria",
+              "quote": "Exclusion criteria were: addiction (alcohol, drugs); major hearing loss; major visual deﬁcit; including hemianopsia and color blindness; neurological or psychiatric pathology"
+            }
+          ],
+          "reasoning": "Healthy adults aged 18 to 35 (mean 24.72); neurological or psychiatric pathology was an exclusion criterion, so no group is defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "30 per eye-state block",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "5 (whole recording)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "which included a 5-min RS (see below for a more detailed description), thirty minutes of video game playing, and a second 5-min RS."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "5 per eye state",
+          "unit": "blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None to process: an auditory cue announces each switch between eyes open and eyes closed.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "After the EEG cap is fitted (during which a demographic questionnaire is answered), the participant sits facing the screen and is told to relax, refrain from moving and let the mind wander while staying awake.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "During the preparation of the EEG acquisition, participants answered a demographic questionnaire"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "relax, refrain from moving, and let your mind wander while staying awake"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md line 37, Material",
+              "quote": "Participants performed the experiment in a windowless room at a stable temperature, seated and facing a 24' inches screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 5 minutes the participant alternates 30 s with eyes open and 30 s with eyes closed, five blocks of each, switching each time an auditory cue sounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "An auditory cue was used to announce the switching between eyes open and eyes closed."
+            },
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the same session the participant then plays a video game (Space Fortress) for 30 minutes and does a second 5-min rest recording in the same way.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "which included a 5-min RS (see below for a more detailed description), thirty minutes of video game playing, and a second 5-min RS."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "Note that this Registered Report is a part of a larger study, which will investigate the links between executive functions, a video game (Space Fortress, Mane & Donchin, 1989) and microstates."
+            }
+          ],
+          "reasoning": "Only the first rest recording is analyzed in the paper; the second is part of the larger study."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, closed (30-s blocks alternating, five of each)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The alternating order of eyes closed and eyes open blocks is intended to avoid fatigue and maintain vigilance (Langer et al., 2012)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Position relative to the video game: before (analyzed), after (second recording, not analyzed here)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 First laboratory session",
+              "quote": "which included a 5-min RS (see below for a more detailed description), thirty minutes of video game playing, and a second 5-min RS."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 EEG data pre-processing",
+              "quote": "EEG Data from the entire ﬁrst RS was selected and pre-processed with the Automagic toolbox"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG, 64 channels, Biosemi Active-two, 512 Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "EEG raw data were recorded during the laboratory session with a Biosemi Active-two"
+            },
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Microstate metrics (mean duration, occurrence, coverage, global explained variance of four microstate classes) from the concatenated eyes-closed blocks of the first rest recording, correlated with a composite score of nine executive function tasks done in a second session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.2 EEG data pre-processing",
+              "quote": "EEG Data from the entire ﬁrst RS was selected and pre-processed with the Automagic toolbox"
+            },
+            {
+              "source": "paper",
+              "where": "2.5.3 EEG microstates data analysis",
+              "quote": "microstate analyses (Fig. 1) was performed on the preprocessed eyes closed RS data that was concatenated"
+            },
+            {
+              "source": "paper",
+              "where": "2.5.3.6 Microstate metrics",
+              "quote": "four metrics were computed (for details, see Poulsen et al., 2018): microstate mean duration, microstate occurrence, microstate coverage, global explained variance (GEV)."
+            },
+            {
+              "source": "paper",
+              "where": "4.1 Summary of findings",
+              "quote": "measured prior to the tasks"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Rest with eye state alternated on an auditory cue in short 30-s blocks (five eyes open, five eyes closed, 5 min in all) instead of one block of minutes; the same design as the rest recording of Langer et al. that the authors cite, modeled in langer_2017_hbn_eeg as a new variant of the Rest task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 140,
+        "description": "140 healthy native French speakers aged 18-35 (66 women, 13 left-handed; mean age 24.72, SD 4.37; mean education 15.9 years), of 165 recruited at the Toulouse University campus between February 2022 and October 2023."
+      },
+      "recording": [
+        "EEG (64 gel electrodes, 10-20 system, Biosemi Active-two, 512 Hz, recorded with lab streaming layer)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate every 30 s on an auditory cue, five times each; that is only in the procedure and the settings.",
+      "notes": "Only the rest recording has a task label in the dataset and is modeled; the dataset README (line 17) lists the nine session-2 tasks as available tasks, but the dataset's metadata holds no task label for them. The nine executive function tasks of session 2 (antisaccade, stop signal, Stroop, keep track, letter memory, dual 2-back, number-letter, color-shape, category switch) were probably done without EEG (a guess: the paper says EEG was recorded during the laboratory session and gives only the rest recording's duration; the README calls session 2 behavioral measures); they are listed as session parts and not modeled. The Space Fortress video game and the second rest recording of session 1 are part of a larger study and are not described here. Not stated in the paper: whether the recording began with eyes open or eyes closed (the paper lists open first, the README closed first, neither says which came first), what the auditory cue was (tone or voice) and how it was played, whether anything was on the screen during eyes-open blocks, and whether the participant was seated (the README says seated). Dataset files compared with the paper: (1) README.md line 38 describes session 1 as only a 5-min rest recording; the paper (2.2.2) says session 1 held a 5-min rest, 30 minutes of video game playing and a second 5-min rest. (2) README.md line 42 gives the acquisition period as February 2022 to July 2023 (the last session-1 date in README.md line 236 is 17/07/2023); the paper (2.1.4) says participants were recruited between February 2022 and October 2023. (3) participants.tsv has 165 rows with 141 marked Inclusion 1 (66 women, 75 men, 13 left-handed); the paper's final sample is 140 (66 women, 13 left-handed). participants.tsv line 164 (sub-163) is marked Inclusion 1 although README.md line 234 says sub-163 had no session 2. (4) README.md lines 177 and 234 list two participants with no session 2 (sub-106, sub-163); the paper (2.1.4) says one participant was not included for not being able to attend the second session. (5) participants.tsv line 162 (sub-161) is excluded with the comment Panic attack during rest, a reason the paper does not list. (6) README.md line 38 lists the eye states as eyes closed and eyes open, the paper (2.3.1) as eyes open and eyes closed; neither says which came first. README.md line 34 adds refusal to sign the consent form to the exclusion criteria; this does not contradict the paper. The entry rests on the paper for every answer; the dataset README is cited only for the seated position."
+    }
+  ]
+}
