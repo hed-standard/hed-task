@@ -21,6 +21,8 @@ Cavanagh, J. F., Bismark, A. W., Frank, M. J., &amp; Allen, J. J. B. (2019). Mul
 - **dataset description** (dataset file; full text, 2026-12-09): dataset_description.json of datasets on003474 and on003478, which give the PMID of the paper.
 - **dataset participants** (dataset file; full text, 2026-12-09): participants.tsv and participants.json of datasets on003474 and on003478: original id, sex, age, BDI and trait anxiety, and in on003478 also the clinical interview outcome.
 
+**Tasks modeled:** Probabilistic learning task, Rest with eyes open and closed in one-minute spans (dataset label Rest)
+
 ## Session structure
 
 **experimental visit.** Questionnaires, then EEG: a 6-minute rest recording right after hook-up, the probabilistic learning task, and a second 6-minute rest recording about an hour later.
@@ -32,7 +34,7 @@ Cavanagh, J. F., Bismark, A. W., Frank, M. J., &amp; Allen, J. J. B. (2019). Mul
 | 1 | Beck Depression Inventory and Spielberger Trait Anxiety Inventory | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | First in the visit. |
 | 2 | rest 1: eyes open and closed in instructed one-minute spans | not modeled here; catalog task [Rest Task](../tasks/hedtsk_rest.md) | 6 minutes, right after EEG hook-up (dataset on003478, label Rest); not in the paper. |
 | 3 | probabilistic learning task: training, then test | modeled below: **Probabilistic learning task** | - |
-| 4 | rest 2: eyes open and closed in instructed one-minute spans | not modeled here; catalog task [Rest Task](../tasks/hedtsk_rest.md) | 6 minutes, after the task, about an hour after the first (dataset on003478, label Rest); not in the paper. |
+| 4 | rest 2: eyes open and closed in instructed one-minute spans | not modeled here; catalog task [Rest Task](../tasks/hedtsk_rest.md) | 6 minutes, after the task, about an hour after the first (dataset on003478, label Rest); participant 516 has no second rest run (README); not in the paper. |
 
 ## Probabilistic learning task
 
@@ -66,10 +68,10 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-outcome">outcome</a> | outcome | inferred | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>Figure 1 caption: "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."<br>In this game the feedback is the payoff of the choice: each character is followed by correct or incorrect feedback with a set probability, and the participant tries to maximize accuracy. No money or points are mentioned for the task; the paid interview is not part of it. |
 | Motivator: *Can the player gain, lose, or both?* | <a href="../tasks/vocabulary.html#motivator-sign-both">both</a> | both | stated | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>A choice is followed by correct (positive) or incorrect (negative) feedback; the paper treats them as reward and punishment. |
 | Motivator: *What earns the outcome, as the task is presented to the player?* | <a href="../tasks/vocabulary.html#motivator-earned-by-choice">choice</a> | choice | inferred | Material and methods, Task: "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."<br>The feedback depends on which character the participant chooses. |
-| Motivator: *What is the outcome?* | <a href="../tasks/vocabulary.html#motivator-what-signal-only">signal only</a> | signal only | stated | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>The words correct or incorrect, with nothing behind them. |
+| Motivator: *What is the outcome?* | <a href="../tasks/vocabulary.html#motivator-what-signal-only">signal only</a> | signal only | inferred | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>The words correct or incorrect; the paper mentions no money or points for the task. |
 | Phases | <a href="../tasks/vocabulary.html#phase-acquisition">acquisition</a>, <a href="../tasks/vocabulary.html#phase-transfer">transfer</a> | acquisition, transfer | stated | Material and methods, Task: "This task included a forced choice training phase followed by a subsequent testing phase (Frank, Seeberger, &amp; O’Reilly, 2004), as shown in Figure 1."<br>Figure 1 caption: "During the testing phase, each stimulus is paired with all other stimuli, and participants must choose the best one, without the aid of feedback."<br>Material and methods, Task: "No feedback was provided in the testing phase."<br>Training with feedback on three pairs, then a test without feedback in which each character is paired with every other one. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Material and methods, Task: "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."<br>Material and methods, Task: "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."<br>Characters and feedback words are shown; nothing else is presented. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-asian-characters">asian characters</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>** | symbols (differs) | stated | Material and methods, Task: "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."<br>Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>The options are Japanese Hiragana characters. The feedback is the word correct or incorrect; the paper puts both in quotation marks, which suggests they were shown as words, though it does not say so in so many words. The no-response message is an error message, not task material, and is left out. |
+| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-asian-characters">asian characters</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>** | symbols (differs) | stated | Material and methods, Task: "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."<br>Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>The options are Japanese Hiragana characters. The feedback presented is the word correct or incorrect, given in quotation marks as the text that was presented. The no-response message is an error message, not task material, and is left out. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>Material and methods, Task: "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."<br>The response is a button press. The stimuli appear and disappear on a display, which is taken to be a computer screen; the paper does not name the display, the response device or the hand used. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | inferred | Material and methods, Task: "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."<br>Material and methods, Task: "If the participant failed to make a choice within the 4,000 ms, “no response detected” was presented."<br>Material and methods, Task: "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."<br>A trial ends at the choice or at the 4,000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or blocked, so neither value is given. |
 | Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | trial feedback | stated | Material and methods, Task: "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."<br>Material and methods, Task: "No feedback was provided in the testing phase."<br>Feedback follows every training trial; the test has none. |
@@ -141,6 +143,79 @@ The source says who links the process to the task: the **authors** of the paper,
 
 Not stated in the paper: how training ended (Table 1 gives a number of trials that varies between participants, which suggests a performance criterion, but no criterion, block length or maximum is given), whether the training pairs were mixed or blocked and whether the better character's side was randomized, what was shown during the intertrial interval, the response device and hand, the display, practice, the instructions and what participants were told about the feedback, payment for the visit, and the length of the session. The phrase different pseudo-randomly assigned character sets is not explained; it is read as the characters differing between participants. The paper reanalyzes the data of Cavanagh, Bismark et al. (2011) and does not mention the two 6-minute rest recordings; they are known only from the README of dataset on003478, which says one was recorded right after EEG hook-up and one after the task, about an hour later, in instructed one-minute spans of eyes open or closed. They are placed in the session from that file and are not modeled. When the structured clinical interview of the high-BDI group took place, relative to the EEG visit, is not stated. The PMID is taken from the dataset_description.json of the datasets. Where the dataset files differ from the paper: (1) on003478 README.md line 3 says the excluded participant 544 had unstable BDI between mass assessment and lab assessment over 1-4 months, while the paper gives 2-14 weeks between mass survey and experimental assessment; (2) participants.tsv line 4 of both datasets (sub-003, Original_ID 509) has BDI 7 in a participant who by BDI and sex belongs to the control group, while the paper says controls had BDI below 7; (3) on003474 README.md line 3 says 122 participants against the paper's 121, but the same line says participant 544 was not used, which accounts for the difference. The README also warns that HEOG and VEOG may be swapped and that some channels were already interpolated; the paper does not mention EOG channels.
 
+## Rest with eyes open and closed in one-minute spans (dataset label Rest)
+
+The participant sits at rest for 6 minutes, keeping the eyes open or closed as an on-screen instruction says for each one-minute span, while EEG is recorded; this is done once before and once after the learning task.
+
+**In the study:** Two resting recordings of the experimental visit, one right after EEG hook-up and one after the probabilistic learning task; known only from the README of dataset on003478.
+
+**In the dataset:** [on003478](https://nemar.org/dataexplorer/detail?dataset_id=on003478) `Rest`
+
+### Relation to the catalog
+
+**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes open and closed alternating in one-minute spans, 6 minutes, before and after the task.
+
+The model does not differ from the standard form on any answer.
+
+### Game model
+
+Each answer has a basis: **stated** by a source, **inferred** from what the sources say, or
+**assumed** because they are silent. The evidence is the passage, with its place, and then
+the coder's reasoning. A value marked *nearest value* is the closest the vocabulary has,
+and *no value fits* means the answer was left empty.
+
+| Part | This study | Catalog form | Basis | Evidence |
+|---|---|---|---|---|
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | README.md, line 3: "Task included in DMDX programming language, with instructions for eyes open &amp; eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC" (source: dataset readme on003478)<br>The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold a state. There is an instruction, so it is not Be observed. The source is the dataset README only. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during the recording; the README mentions no reward. |
+| Phases | none | none | assumed | No phases are described; each recording is a run of one-minute spans of one eye state or the other. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | README.md, line 3: "Task included in DMDX programming language, with instructions for eyes open &amp; eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC" (source: dataset readme on003478)<br>Each recording is one unbroken 6-minute run with no trials; the one-minute spans change the eye state, not a trial. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Material and methods, Participants: "Recruitment criteria included (a) age 18–25 years, (b) no history of head trauma or seizures, and (c) no current psychoactive medication use."<br>Material and methods, Participants: "Participants in the high depressive symptomatology group (DEP) needed to have a stable high BDI (≥13) between mass testing and experimental assessment."<br>College students aged 18 to 25. The high-BDI group is defined by a questionnaire score, not by a diagnosis; only some of its members were interviewed and 23 met criteria for current or past MDD, so patients is not coded. |
+
+### Settings and material
+
+**Material:** None; on-screen instructions (DMDX) say when to open or close the eyes.
+
+| Setting | Value | Unit | Basis | Evidence |
+|---|---|---|---|---|
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 6 per recording | min | stated | README.md, line 3: "The first 6 mins happened immedately after EEG hook-up." (source: dataset readme on003478)<br>README.md, line 3: "The second 6 minutes came after task performance (about 1 hour later)" (source: dataset readme on003478) |
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 1 per eye-state span | min | stated | README.md, line 3: "Task included in DMDX programming language, with instructions for eyes open &amp; eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC" (source: dataset readme on003478) |
+
+### Procedure, manipulations and measurements
+
+| Step | What happens | Basis | Evidence |
+|---|---|---|---|
+| 1 | Right after the EEG cap is fitted, the participant sits at rest for 6 minutes, opening or closing the eyes for each one-minute span as instructed, in an order such as open-closed-closed-open-closed-open or closed-open-open-closed-open-closed. | stated | README.md, line 3: "The first 6 mins happened immedately after EEG hook-up." (source: dataset readme on003478)<br>README.md, line 3: "Task included in DMDX programming language, with instructions for eyes open &amp; eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC" (source: dataset readme on003478) |
+| 2 | After the probabilistic learning task, about an hour later, the 6-minute recording is repeated. | stated | README.md, line 3: "The second 6 minutes came after task performance (about 1 hour later)" (source: dataset readme on003478) |
+
+| Manipulation | Basis | Evidence |
+|---|---|---|
+| Eye state: open, closed (alternated in one-minute spans, in orders such as OCCOCO or COOCOC) | stated | README.md, line 3: "Task included in DMDX programming language, with instructions for eyes open &amp; eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC" (source: dataset readme on003478) |
+| Position relative to the task: before, after | stated | README.md, line 3: "The first 6 mins happened immedately after EEG hook-up." (source: dataset readme on003478)<br>README.md, line 3: "The second 6 minutes came after task performance (about 1 hour later)" (source: dataset readme on003478) |
+
+| Measurement | Basis | Evidence |
+|---|---|---|
+| Resting EEG (not analysed in the paper) | inferred | README.md, line 3: "Resting EEG data with 122 college-age participants. These are the same participants as the Openneuro prob selection task." (source: dataset readme on003478)<br>The paper analyses only the probabilistic learning task and does not mention a rest recording. |
+
+### Cognitive processes
+
+The source says who links the process to the task: the **authors** of the paper, the
+**catalog** task it matches, or the **coder** of this model.
+
+| Process | Source | Evidence |
+|---|---|---|
+| [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering) | catalog |  |
+
+### Participants and recording
+
+**Participants:** n = 122. 122 college-age participants per the dataset README, the same as those of the probabilistic selection task; the paper reports 121 (75 controls, 46 with stable high BDI). Participant 516 has no second rest recording.
+
+**Recorded:** EEG (64 Ag/AgCl electrodes, Synamps2, 500 Hz, band-pass 0.5-100 Hz, online reference between Cz and CPz)
+
+### Notes
+
+The paper does not mention this recording; the entry rests on the dataset files alone. Everything comes from README.md line 3 of dataset on003478. Not stated: what the instructions said beyond opening or closing the eyes, whether a fixation mark was shown in the eyes-open spans, and how the order of spans was chosen for each participant. The README (line 3) counts 122 participants where the paper counts 121. The population answer is copied from the probabilistic learning task entry, because the README says the participants are the same.
+
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
@@ -149,3 +224,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Probabilistic learning task: 1 differences from the standard form of hedtsk_probabilistic_selection
 - Probabilistic learning task:   facet stimulus_type: ['asian_characters', 'words'], catalog ['symbols']
 - Probabilistic learning task: relation is 'standard_form' but the model differs; see the lines above
+- Rest with eyes open and closed in one-minute spans (dataset label Rest): 2 answers are still `assumed`
+- Rest with eyes open and closed in one-minute spans (dataset label Rest): 0 differences from the standard form of hedtsk_rest
+- Rest with eyes open and closed in one-minute spans (dataset label Rest): no session places this task

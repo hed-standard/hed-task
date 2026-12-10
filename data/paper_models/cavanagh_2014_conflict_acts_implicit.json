@@ -165,7 +165,7 @@
           "quote": "The task was identical to Study I with one exception: the training RT deadline was diminished to 500 ms instead of 1,000 ms with the aim of boosting the effect of conﬂict during the training phase"
         }
       ],
-      "reasoning": "The side-effect ratings are placed by time, the resting recording comes before all tasks, and the third rating is just before this task. Only the place of the other, unnamed experiment relative to this task is not stated.",
+      "reasoning": "The side-effect ratings are placed by time, the resting recording comes before all tasks, and the third rating is just before this task. The place of the other, unnamed experiment is not stated but follows by inference: rating 3 comes immediately before this task and rating 4 after this task and the other experiment, so the other experiment comes after this task.",
       "parts": [
         {
           "what": "drug or placebo, side-effect and feelings rating (time points 1 to 3)",
@@ -189,7 +189,7 @@
           "what": "another experiment, not described in the paper",
           "task_label": "",
           "catalog_task": "",
-          "note": "Order relative to this task not stated."
+          "note": "Not named; follows this task by inference: rating 3 is immediately before this task and rating 4 comes after both."
         },
         {
           "what": "final rating, with confidence of having had the drug (time point 4)",
@@ -374,7 +374,7 @@
           "value": [
             "outcome"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -804,8 +804,8 @@
           "reasoning": ""
         },
         {
-          "setting": "session_duration",
-          "value": "37 (range 31 to 50), mean, Study II",
+          "setting": "block_duration",
+          "value": "37 (range 31 to 50), mean, the whole task, Study II",
           "unit": "min",
           "basis": "stated",
           "evidence": [
@@ -815,7 +815,7 @@
               "quote": "This task took an average of 37 min (range: 31 to 50 min) to complete."
             }
           ],
-          "reasoning": "Duration of this task, not of the whole session; the paper gives it in the Study II context of drug administration."
+          "reasoning": "Duration of this task as one run, not of the whole session, so it is coded as the length of a run; the paper gives it in the Study II context of drug administration."
         }
       ],
       "material": "Four shapes (A, B, C, D, randomly assigned) shown in yellow or blue on the left or right of the screen, with +1 or 0 points as feedback.",

@@ -1,0 +1,1102 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, E., & Mayer, A. R. (2020). Joint analysis of frontal theta synchrony and white matter following mild traumatic brain injury. Brain Imaging and Behavior, 14, 2210-2223.",
+    "doi": "10.1007/s11682-019-00171-y",
+    "pmid": "",
+    "url": "https://doi.org/10.1007/s11682-019-00171-y",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005114",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005114",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005114",
+        "url": "https://openneuro.org/datasets/ds005114",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Electronic supplementary material: recruitment flow (Supplemental Figs. 1-3), behavioral shift index (Supplemental Table 1), ERPs and hemisphere comparison; not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on005114 (OpenNeuro ds005114), DPX task.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on005114, which names this paper's DOI.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on005114: group, age and sex of 91 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "session 1 (3-14 days after injury)",
+      "description": "Injury interview (patients), demographic and neuropsychological tests, symptom questionnaires, the DPX task with EEG, and MRI.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and method, Experimental design",
+          "quote": "Sub-acute mTBI and control participants were invited to three assessment sessions, where symptoms, behavioral performance, and EEG were assessed. Session 1 was from 3 to 14 days post-injury and was the only session with MRI. Session 2 was ~2 months (1.5 to 3) and Session 3 was ~4 months (3 to 5) following Session 1."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Experimental design",
+          "quote": "Injury history was assessed with a modified version of the Rivermead semi-structured interview"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Questionnaires and neuropsychological assessments",
+          "quote": "All participants completed demographic and neuropsychological assessments in their first session."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Questionnaires and neuropsychological assessments",
+          "quote": "Other assessments included the Test of Premorbid Functioning (TOPF), the Wechsler Adult Intelligence ScaleFourth Edition (WAIS-IV) Digit Span and Coding subtests, and the Hopkins Verbal Learning Test-Revised (HVLT-R)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Questionnaires and neuropsychological assessments",
+          "quote": "All participants scored 45 or above on the Test of Memory Malingering (TOMM)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Questionnaires and neuropsychological assessments",
+          "quote": "Symptom-related questionnaires were administered in each session, including the Neurobehavioral Symptom Inventory (NSI), the Beck Depression Inventory-Second Edition (BDI), the Frontal"
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 3",
+          "quote": "For CTL and sub-acute mTBI: Session 1 was from 3 to 14 days post-injury and was the only session with MRI."
+        }
+      ],
+      "reasoning": "The paper lists what was done in session 1 but not in what order.",
+      "parts": [
+        {
+          "what": "Rivermead semi-structured injury interview (mTBI group only)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Neuropsychological tests: TOMM, TOPF, WAIS-IV Digit Span",
+          "task_label": "",
+          "catalog_task": "hedtsk_digit_span",
+          "note": "Digit Span is the only one with a catalog task; TOMM and TOPF have none."
+        },
+        {
+          "what": "WAIS-IV Coding",
+          "task_label": "",
+          "catalog_task": "hedtsk_digit_symbol_substitution",
+          "note": ""
+        },
+        {
+          "what": "Hopkins Verbal Learning Test-Revised",
+          "task_label": "",
+          "catalog_task": "hedtsk_rey_auditory_verbal_learning",
+          "note": "Nearest catalog task; the HVLT-R is a shorter list-learning test of the same kind."
+        },
+        {
+          "what": "Symptom questionnaires: NSI, BDI-II, FrSBe, Rivermead (mTBI group)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "DPX task with EEG",
+          "task_label": "DPX",
+          "catalog_task": "",
+          "note": "About 36 min with instructions."
+        },
+        {
+          "what": "MRI (diffusion imaging)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Session 1 only."
+        }
+      ]
+    },
+    {
+      "label": "sessions 2 and 3 (about 2 and 4 months after session 1)",
+      "description": "Symptom questionnaires and the DPX task with EEG; no MRI and no neuropsychological tests.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and method, Experimental design",
+          "quote": "Sub-acute mTBI and control participants were invited to three assessment sessions, where symptoms, behavioral performance, and EEG were assessed. Session 1 was from 3 to 14 days post-injury and was the only session with MRI. Session 2 was ~2 months (1.5 to 3) and Session 3 was ~4 months (3 to 5) following Session 1."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and method, Questionnaires and neuropsychological assessments",
+          "quote": "Symptom-related questionnaires were administered in each session, including the Neurobehavioral Symptom Inventory (NSI), the Beck Depression Inventory-Second Edition (BDI), the Frontal"
+        }
+      ],
+      "reasoning": "Symptoms, behavior and EEG were assessed in each session; the order is not given.",
+      "parts": [
+        {
+          "what": "Symptom questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "DPX task with EEG",
+          "task_label": "DPX",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "DPX",
+      "experiment": "Dot pattern expectancy task, run with EEG in each of three sessions",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005114",
+          "task_label": "DPX",
+          "note": ""
+        }
+      ],
+      "summary": "On each trial a dot pattern (cue A or B) appears and the participant presses the left trigger; after a delay of 2.5 to 5 s a second dot pattern (probe X or Y) appears and the participant presses the right trigger only if it is an X after an A, and the left trigger for every other pairing.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and method, Dot pattern expectancy task",
+            "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and method, Dot pattern expectancy task",
+            "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+          }
+        ],
+        "reasoning": "Each stimulus is answered by an instructed rule that maps the cue-probe pairing to a left or right press; nothing studied earlier is tested and nothing is won, so the game is to respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the A-Y sequence (12.5% of trials), participants were required to break this expectancy by responding with a left button press to the Y probe. This A-Y probe is thus designed to elicit reactive control."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "On 70% of trials, the standard (A-X) sequence fostered habitual responding of left then right button pushes. Rare (A-Y) trials require participants to break this response with a left button push to the probe"
+            }
+          ],
+          "reasoning": "What competes with the correct response on A-Y and B-X trials is the right-press habit built up by the frequent A-X sequence. It is not a neighbouring item, an irrelevant feature of the same item, a mask, a brief prime or a rule that was in force a moment ago, so no value fits; the gap is named under not_in_vocabulary."
+        },
+        "cue": {
+          "value": "rule_cue",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "These patterns are described with single letter terms: a cue stimulus (A or B) is presented before a probe stimulus (X or Y)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "On 17.5% of trials, the B cue can be used to proactively control probe responses, since a left button push is always required for probes after a B cue."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "button press to the X or Y probe. The B cue is specifically designed to elicit proactive control, since participants can use the forewarning from the B cue to change their response habit to either X or Y probe."
+            }
+          ],
+          "reasoning": "The cue (A or B) comes before the probe and says how the probe is to be answered: after a B every probe gets the left press, after an A the X gets the right press and the Y the left. The catalog record of the AX-CPT answers none and treats the first letter only as a reference held in mind; here the paper describes the B cue as forewarning that changes the response to the probe, which is what a rule cue says."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "The cue-probe delay was selected from a random distribution of 2500 to 5000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "was performance on the bX probes as an index of proactive control following B cues."
+            }
+          ],
+          "reasoning": "The cue is gone by the time the probe appears (it stays only until the button press, and a 2.5 to 5 s delay follows), so the correct probe response depends on the cue kept in memory over the delay."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            }
+          ],
+          "reasoning": "Every cue gets a left press and every probe a left or right press; no trial asks the participant to hold back."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the B-X (12.5% of trials) and B-Y (5% of trials) sequence, participants were also required to respond with a left"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "button press to the X or Y probe. The B cue is specifically designed to elicit proactive control, since participants can use the forewarning from the B cue to change their response habit to either X or Y probe."
+            }
+          ],
+          "reasoning": "The right press is given only for the target sequence (an X after an A) and the left press for every other probe, so each probe response says whether the target sequence is there. The paper calls it a two-alternative forced choice, which is the form of the response, not what the rule asks."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+            }
+          ],
+          "reasoning": "The participants were told the response for each cue-probe pairing and practised each rule before the blocks."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants then completed 5 blocks with 50 trials per block."
+            }
+          ],
+          "reasoning": "One set of instructed cue-probe mappings holds in all five blocks; nothing in the paper says the mapping changed between blocks or during play. The cue selects how the probe is answered within this fixed rule set; it is coded as a rule cue, not as a switch to a new rule."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Trials were separated by an inter-trial interval (ITI) selected from a uniform distribution of 750-1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants then completed 5 blocks with 50 trials per block."
+            }
+          ],
+          "reasoning": "Each trial is a cue-probe pair with its own start and end, separated from the next by an inter-trial interval."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            }
+          ],
+          "reasoning": "The target sequence, an X after an A that calls for the right press, is the most common trial type at 70% of trials."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Experimental design",
+              "quote": "Participants were paid $20, $25, or $30 per hour for participation in each respective session."
+            }
+          ],
+          "reasoning": "The only payment is hourly payment for taking part, which is not a motivator of the game; the paper describes no reward, points or speed or accuracy emphasis in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and method, Dot pattern expectancy task",
+            "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+          }
+        ],
+        "reasoning": "Practice comes before the five blocks, but it is practice of an instructed rule, not a learning phase followed by a test, so no phase applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            }
+          ],
+          "reasoning": "The cues and probes are dot patterns shown on the screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "abstract_patterns"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "cues and probes were depicted as combinations of dots (akin to a braille pattern)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Cues and probes were presented as unique dot combinations, separated by an unpredictable delay."
+            }
+          ],
+          "reasoning": "The cues and probes are arrangements of a few dots with no meaning of their own, like braille cells seen on a screen; they are not letters as in the letter AX-CPT, and not fields of many moving dots (random_dots) or braille read by touch (braille_dots)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "joystick",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            }
+          ],
+          "reasoning": "The responses were the left and right trigger buttons of a joystick, and the buttons of a controller belong to the controller's own value; the dot patterns were shown on a screen by Psychtoolbox, which is a computer screen."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants then completed 5 blocks with 50 trials per block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            }
+          ],
+          "reasoning": "Cue and probe stay up until the participant presses, so the run waits for the participant (stated). The four trial types are given as shares of the trials of five identical blocks, so they are mixed trial by trial within a block (inferred; the paper does not say how the order was set)."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback during the task; none is assumed."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Experimental design",
+              "quote": "All participants were aged 18-55 years"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Sub-acute stage (< 2 weeks) mTBI patients (N = 52) and healthy matched controls (N = 32) completed a control-demanding task with concurrent EEG."
+            }
+          ],
+          "reasoning": "Participants were aged 18 to 55, spanning young adults and adults, and the sub-acute mild TBI group is a group defined by a diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "70",
+          "unit": "% of trials (A-X)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "A-Y 12.5, B-X 12.5, B-Y 5",
+          "unit": "% of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the A-Y sequence (12.5% of trials), participants were required to break this expectancy by responding with a left button press to the Y probe. This A-Y probe is thus designed to elicit reactive control."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the B-X (12.5% of trials) and B-Y (5% of trials) sequence, participants were also required to respond with a left"
+            }
+          ],
+          "reasoning": "The shares of the three non-target trial types are set by the design."
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "2500-5000 (random)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "The cue-probe delay was selected from a random distribution of 2500 to 5000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Cues and probes were presented as unique dot combinations, separated by an unpredictable delay."
+            }
+          ],
+          "reasoning": "The paper calls it the cue-probe delay. It does not say whether the delay runs from cue onset or from the press that ends the cue; it is taken as the blank time between cue and probe."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "750-1000 (uniform)",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Trials were separated by an inter-trial interval (ITI) selected from a uniform distribution of 750-1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "5 blocks of 50 (250), after 25 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants then completed 5 blocks with 50 trials per block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "5 B cues and 5 Y probes",
+          "unit": "dot patterns",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Following convention, there were 5 unique B cues and 5 unique Y cues."
+            }
+          ],
+          "reasoning": "The paper writes 5 unique Y cues; Y is a probe, so this is read as 5 unique Y probes. The A cue and X probe are each taken to be a single pattern, which the paper does not state."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "responses (left or right trigger)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In this two-alternative-forced choice task"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 36, instructions included",
+          "unit": "min (task)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Including instructions, the task took about 36 min to complete."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "3 (3-14 days after injury, about 2 months and about 4 months after session 1)",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Experimental design",
+              "quote": "Sub-acute mTBI and control participants were invited to three assessment sessions, where symptoms, behavioral performance, and EEG were assessed. Session 1 was from 3 to 14 days post-injury and was the only session with MRI. Session 2 was ~2 months (1.5 to 3) and Session 3 was ~4 months (3 to 5) following Session 1."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "more than 25% correct on B-X probe trials",
+          "unit": "accuracy for a session to be kept",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Session data were excluded if participants failed to achieve >25% accuracy on bX probe trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Braille-like dot patterns shown on a screen: an A cue or one of five B cues, followed by an X probe or one of five Y probes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is instructed in each cue-probe rule with practice, then does 25 full practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A cue dot pattern (A or B) appears and stays on the screen until the participant presses the left trigger of the joystick.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a random delay of 2.5 to 5 s, a probe dot pattern (X or Y) appears and stays until a press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "The cue-probe delay was selected from a random distribution of 2500 to 5000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Cues and probes remained on the screen until a button press was made."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the right trigger for an X after an A, and the left trigger for a Y after an A and for any probe after a B.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the A-Y sequence (12.5% of trials), participants were required to break this expectancy by responding with a left button press to the Y probe. This A-Y probe is thus designed to elicit reactive control."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the B-X (12.5% of trials) and B-Y (5% of trials) sequence, participants were also required to respond with a left"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "button press to the X or Y probe. The B cue is specifically designed to elicit proactive control, since participants can use the forewarning from the B cue to change their response habit to either X or Y probe."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next trial follows after 750 to 1000 ms; five blocks of 50 trials are run, about 36 min with instructions.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Trials were separated by an inter-trial interval (ITI) selected from a uniform distribution of 750-1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Participants then completed 5 blocks with 50 trials per block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Including instructions, the task took about 36 min to complete."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: A-X (70%), A-Y (12.5%), B-X (12.5%), B-Y (5%).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the A-Y sequence (12.5% of trials), participants were required to break this expectancy by responding with a left button press to the Y probe. This A-Y probe is thus designed to elicit reactive control."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the B-X (12.5% of trials) and B-Y (5% of trials) sequence, participants were also required to respond with a left"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Session: 3-14 days after injury, about 2 months later, about 4 months later.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Experimental design",
+              "quote": "Sub-acute mTBI and control participants were invited to three assessment sessions, where symptoms, behavioral performance, and EEG were assessed. Session 1 was from 3 to 14 days post-injury and was the only session with MRI. Session 2 was ~2 months (1.5 to 3) and Session 3 was ~4 months (3 to 5) following Session 1."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group: sub-acute mild TBI patients vs matched controls.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Sub-acute stage (< 2 weeks) mTBI patients (N = 52) and healthy matched controls (N = 32) completed a control-demanding task with concurrent EEG."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "RT on correct probe trials by trial type.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Only correct trials were used for assessment of response time (RT)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Task performance",
+              "quote": "Figure 3 shows the performance on the probe trials of the DPX task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy on probe trials by trial type; B-X performance as the index of proactive control (B-X minus A-X).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "was performance on the bX probes as an index of proactive control following B cues."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Task performance",
+              "quote": "Figure 3 shows the performance on the probe trials of the DPX task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Behavioral shift index (B-X vs A-Y), reported in the supplement.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "Analysis of the behavioral shift index is provided in Supplemental Table 1."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cue-locked frontal midline (FCz) theta power and medio-lateral theta phase synchrony (FCz-F5, FCz-F6), B cues vs A cues.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, EEG recording and preprocessing",
+              "quote": "The full time-frequency spectrum of EEG data was analyzed using t-tests on the B vs. A contrast for both FCz power and medio-lateral ISPC"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Joint independent components of medio-lateral phase synchrony and white-matter FA (session 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Joint independent component analysis (jICA)",
+              "quote": "The JHU-masked FA and the full time-course of medio-lateral ISPC (-500 to 1000 ms for FCzF5 and FCz-F6) of each participant were submitted to jICA."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_ax_continuous_performance",
+        "hedvar_id": "",
+        "note": "The Dot Pattern Expectancy form of the AX-CPT: braille-like dot patterns instead of letters, a response to the cue as well as to the probe, cue and probe shown until a press, and a long variable cue-probe delay. The catalog record has no variant for it."
+      },
+      "processes": [
+        {
+          "process_id": "hed_proactive_control",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "button press to the X or Y probe. The B cue is specifically designed to elicit proactive control, since participants can use the forewarning from the B cue to change their response habit to either X or Y probe."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_reactive_control",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the A-Y sequence (12.5% of trials), participants were required to break this expectancy by responding with a left button press to the Y probe. This A-Y probe is thus designed to elicit reactive control."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_goal_maintenance",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we aimed to leverage a wellcharacterized task that assesses specific abilities for planning and maintaining rules due to varying stimulus-response demands."
+            }
+          ],
+          "reasoning": "Maintaining the rule set by the cue is goal maintenance."
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_alerting",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 84,
+        "description": "Session 1: 52 sub-acute mild TBI patients (19 female; 3-14 days after injury) and 32 sex- and age-matched controls (16 female); session 2: 41 mTBI and 31 controls; session 3: 30 mTBI and 27 controls. Ages 18-55. The dataset participants.tsv lists 91 participants (57 with Group 0, mTBI; 34 with Group 1, control)."
+      },
+      "recording": [
+        "EEG (64 channels, Brain Vision)",
+        "vertical EOG",
+        "MRI (diffusion; session 1 only)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule competitor",
+          "proposed": "prepotent_response",
+          "description": "A response made habitual by how often it is given in the task competes with the correct one: the class is defined by a competitor that the trial frequencies build up, not by anything in the display. Here the right press of the frequent A-X sequence competes on A-Y and B-X trials; the letter AX-CPT has the same competitor, and so does a stop or go/no-go task in which frequent go trials build up the press. No candidate in data/vocabulary_candidates.json covers it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and method, Dot pattern expectancy task",
+              "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "On 70% of trials, the standard (A-X) sequence fostered habitual responding of left then right button pushes. Rare (A-Y) trials require participants to break this response with a left button push to the probe"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). The cue is coded as a rule cue under a fixed rule, which leaves unsaid that the rule is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is not modeled.",
+      "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. The paper says how the cue-probe delay is measured only as cue-probe delay, so it is unclear whether it runs from cue onset or from the press. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. Whether the cue should be modeled as a rule cue with a fixed rule (as here) or as a reference held in mind with no cue (as the catalog record does) is a judgement. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none."
+    }
+  ]
+}

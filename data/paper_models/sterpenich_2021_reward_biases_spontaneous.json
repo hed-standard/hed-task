@@ -10,12 +10,7 @@
         "repository": "NEMAR",
         "id": "on003574",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003574",
-        "tasks_not_modeled": [
-          {
-            "task_label": "rest",
-            "why": "The rest and sleep session in the scanner; the model has it as a part of the session with no task entry, because nothing is presented or asked."
-          }
-        ]
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
@@ -2418,6 +2413,368 @@
       "not_in_vocabulary": [],
       "game_model_limits": "The game type Navigate has no rule answers, so the model does not say that the participant is put at a new place and must go back to the starting point of the maze game, that the layout was learned two days earlier, or that only the distance left to the start after 30 s is measured; that is only in the procedure and the settings.",
       "notes": "Navigate has no rule questions, so the two-day interval and the sleep in it can be given only as the retention_interval setting and the test phase; the face location test, modeled as study_then_test, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later."
+    },
+    {
+      "task_label": "Sleep session in the scanner (dataset label rest)",
+      "experiment": "Visit 2, from 10 pm, after the game session and a 15-min break; EEG-fMRI throughout.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003574",
+          "task_label": "rest",
+          "note": "The dataset README (line 8) calls it the EPI session during resting including wake and sleep; the paper calls it the sleep session."
+        }
+      ],
+      "summary": "The participant lies in the scanner and is told to try to fall asleep; EEG and fMRI are recorded for about 50 minutes to 2 hours 40 minutes, and the sleep stages are scored afterwards from the EEG.",
+      "game_type": {
+        "value": "be_observed",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "were then instructed to try to fall asleep."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, EEG data analysis",
+            "quote": "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"
+          }
+        ],
+        "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold a state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "were then instructed to try to fall asleep."
+            }
+          ],
+          "reasoning": "Nothing is won or lost and nothing is to be done well; being told to try to fall asleep is, by the definition of the value, nothing_asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."
+          }
+        ],
+        "reasoning": "The session is one continuous recording (with a short break for two participants); no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "were then instructed to try to fall asleep."
+            }
+          ],
+          "reasoning": "Nothing is presented during the sleep session."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "which they could use to communicate with the experimenters, by pressing different buttons to tell whenever they felt too cold or too hot or uncomfortable, or whether they wanted to go out of the scanner."
+            }
+          ],
+          "reasoning": "The button box was only for telling the experimenters about discomfort, not part of the task, so it gets no value."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."
+            }
+          ],
+          "reasoning": "One unbroken recording with no trials; the 20-s scoring windows are units of analysis, not trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [
+            "asleep",
+            "sleep_stage_n1",
+            "sleep_stage_n2",
+            "sleep_stage_n3"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data analysis",
+              "quote": "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data analysis",
+              "quote": "Thirteen participants reached sustained N3 sleep stage. No REM sleep was obtained in the MRI."
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Sleep stage (Wake, N1, N2, N3)"
+            }
+          ],
+          "reasoning": "The session was scored for wake and the stages N1, N2 and N3; thirteen participants reached N3 and nobody reached REM, so REM is not listed."
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Population",
+              "quote": "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."
+            }
+          ],
+          "reasoning": "Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "51 to 160 (mean 103)",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The sleep session lasted between 51 min and 2 h 40 min (mean: 1 h 43 min)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None; the participant lies in the scanner with a button box for signalling discomfort.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "At 10 pm, after the games and a short break, the participant is placed back in the scanner, rates vigilance, attention and anxiety, and is given a button box to signal discomfort.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "At 10.00 pm, they were placed back inside the scanner for the sleep session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "which they could use to communicate with the experimenters, by pressing different buttons to tell whenever they felt too cold or too hot or uncomfortable, or whether they wanted to go out of the scanner."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant is told to try to fall asleep and is recorded with EEG and fMRI for 51 minutes to 2 hours 40 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "were then instructed to try to fall asleep."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The sleep session lasted between 51 min and 2 h 40 min (mean: 1 h 43 min)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Afterwards two scorers stage the EEG in 20-s windows as wake, N1, N2 or N3.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data analysis",
+              "quote": "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "Sleep stages scored from EEG in 20-s windows",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data analysis",
+              "quote": "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Likelihood of each game-related brain state in each fMRI volume, from a classifier trained on the game session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "We then applied this classifier to the data from the sleep session, which provided, for each acquired fMRI brain volume, the likelihood of each brain state to be present (from 0 to 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG power by frequency band (low delta of main interest) over the session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data analysis",
+              "quote": "We also conducted a power spectrum analysis of the EEG from the sleep session"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Be observed. The nearest is hedtsk_rest, which is wakeful; here the participant is told to fall asleep and sleeps for up to 2 h 40 min."
+      },
+      "processes": [
+        {
+          "process_id": "hed_consolidation",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The study looks for reactivation of the patterns of a recent rewarded game during sleep, and relates it to later memory, which is memory consolidation."
+        }
+      ],
+      "participants": {
+        "n": 26,
+        "description": "Twenty-six young healthy participants were recruited; 2 were excluded because they did not sleep in the scanner, and 13 who reached sustained N3 were used for the sleep analysis."
+      },
+      "recording": [
+        "fMRI (3 T Siemens Tim Trio, TR 2100 ms), one run of on average 2789 volumes",
+        "EEG (64-channel MRI-compatible cap) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Be observed has no rule questions, so the model does not say what sets this recording apart: that it follows a learning session, that the participant was told to try to sleep, and that sleep in the scanner was short and reached no REM.",
+      "notes": "The brief for this entry asked for a choice between hold_state (told to rest or to sleep) and be_observed (nothing asked). The vocabulary decides it: the definition of hold_state puts sleep under be_observed, and nothing_asked covers being told to go to sleep. If Kay reads an instruction to sleep as an instructed state, the game type becomes hold_state and the incentive instructions_only. Recording detail from the paper (MRI data acquisition): the run of sleep session, for the data used in the analyses reported in the main text, comprised on average 2789 scans (between 1459 and 3589 scans). Not stated: whether the lights were off, and how long participants were awake before sleep onset. The dataset README (line 8) calls the recording resting including wake and sleep."
     }
   ]
 }

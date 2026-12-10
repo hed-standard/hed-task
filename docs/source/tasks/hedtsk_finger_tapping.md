@@ -110,6 +110,8 @@ variant is `hedvar_<task>__<variant>`.
 
 - [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor execution of hand grasping (ME): new variant; 7 differences (draft model)
 - [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 6 differences (draft model)
+- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): new variant; 7 differences (draft model)
+- [Yücel et al. (2025)](../papers/yucel_2025_quantifying_impact_hair.md), Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

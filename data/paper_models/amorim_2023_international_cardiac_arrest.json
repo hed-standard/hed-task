@@ -309,9 +309,14 @@
               "source": "paper",
               "where": "Table 1",
               "quote": "Age (years, mean, median, std, iqr)"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, column age: sub-0761 is 16 and sub-0737 is 17; 30 of 606 patients with an age are 18-30, 353 are 60 or older, the highest value is 90",
+              "quote": ""
             }
           ],
-          "reasoning": "Patients aged 16 or older were included, and ages above 89 occur (encoded as 90); the mean ages in Table 1 run from 53 to 66 years. participants.tsv of the dataset has one patient of 16 and one of 17, so adolescents are in fact present. The participants are a group defined by a diagnosis (coma after cardiac arrest), so patients applies."
+          "reasoning": "The paper itself gives only the eligibility rule (16 or older), the encoding of ages above 89 as 90, and the Table 1 means (53 to 66 years); it never says that a patient under 18 or aged 18-30 was included. The adolescents and young adults rest on participants.tsv of the dataset, which has one patient of 16, one of 17 and 30 aged 18-30; the paper does not contradict it. The participants are a group defined by a diagnosis (coma after cardiac arrest), so patients applies."
         }
       },
       "settings": [
@@ -375,12 +380,17 @@
               "source": "paper",
               "where": "Methods, EEG data",
               "quote": "Patients may need to have brain monitoring interrupted transiently while in the ICU, so gaps in the data can be present."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "gaps in data due to patient disconnection for transport for procedures and testing"
             }
           ],
           "reasoning": ""
         },
         {
-          "text": "Meanwhile the patient receives usual care: in most, body temperature is held at 33 or 36 degrees Celsius by a closed-loop device, and sedatives, analgesics and neuromuscular blockade are given as the clinicians decide. Nothing is presented and nothing is asked of the patient.",
+          "text": "Meanwhile the patient receives usual care: in most, body temperature is held at 33 or 36 degrees Celsius by a closed-loop device, and sedatives, analgesics and neuromuscular blockade are given as the clinicians decide.",
           "basis": "stated",
           "evidence": [
             {
@@ -399,10 +409,27 @@
               "quote": "Neuromuscular blockade during TTM initiation was only systematically used in one institution, with the remaining hospitals using neuromuscular blockade as needed."
             }
           ],
+          "reasoning": ""
+        },
+        {
+          "text": "Nothing is presented and nothing is asked of the patient.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Interventions: not applicable."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "The EEG recordings included in this study were obtained during routine clinical care"
+            }
+          ],
           "reasoning": "That nothing is presented or asked is inferred from the clinical purpose and from the paper's silence about any stimulus or instruction."
         },
         {
-          "text": "The recording ends when the patient regains consciousness, dies, has life-sustaining therapy withdrawn, or the clinicians stop it, routinely after 24-72 hours.",
+          "text": "The recording routinely runs 24-72 hours; it is cut short or prolonged when the patient regains consciousness, has life-sustaining therapy withdrawn, dies, or develops seizures.",
           "basis": "stated",
           "evidence": [
             {

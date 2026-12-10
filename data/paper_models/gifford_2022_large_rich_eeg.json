@@ -10,12 +10,7 @@
         "repository": "NEMAR",
         "id": "nm000232",
         "url": "https://nemar.org/dataset/nm000232",
-        "tasks_not_modeled": [
-          {
-            "task_label": "rest",
-            "why": "A resting-state recording; the model has no task entry for it."
-          }
-        ]
+        "tasks_not_modeled": []
       },
       {
         "repository": "OSF",
@@ -801,6 +796,325 @@
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers describe only the viewing of the object images. The job of reporting after each stream whether a target picture was in it is a second game run throughout, and that game's own answers, a rare target in a rapid stream, are only in its note.",
       "notes": "Not stated in the paper: the wording of the instructions, whether the keypress after a stream is made on every stream (two keys, yes or no) or only when a target was seen, the response device, how many target images a target sequence holds and where in the stream, what is on the screen in the 100 ms between images, whether a keypress ends the 2-s window, practice, breaks between runs, and feedback. The supplement (figures only, by its citations) was not read. Dataset files that differ from the paper: README.md lines 14-16 give 5 training runs of about 3,360 trials and 1 test run of about 4,080 trials per session, where the paper has 15 training runs of 1120 image trials and 4 test runs of 1020 (the totals agree, so the dataset probably joins the runs); README.md line 15 says the training runs of a session cover about 16,540 unique images, where the paper shows half of them (8270) per session; README.md line 19 gives about 32,540 training trials per subject, where the paper has 16,540 x 4 = 66,160 kept (67,200 shown); README.md line 28 gives an online band-pass of 0.01-100 Hz, where the paper has 0.1-100 Hz; README.md line 36 describes rest with a fixation cross, where the paper has a bull's eye on a gray background; README.md line 58 describes a target as a random catch trial on which the subject must press a button, where the paper has a keypress report after every stream of whether the target appeared. .nemar/metadata.json line 6 repeats the run counts and the 0.01-100 Hz band-pass of the README. participants.tsv agrees with the paper (mean 28.5, 8 F and 2 M)."
+    },
+    {
+      "task_label": "Resting state with central fixation (dataset label rest)",
+      "experiment": "Five minutes at the beginning and at the end of each of the four recording sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000232",
+          "task_label": "rest",
+          "note": "run-01 is the recording before the main experiment and run-02 the one after (README.md line 42)."
+        }
+      ],
+      "summary": "The participant looks at a bull's eye in the middle of a gray screen for five minutes, blinking as little as possible and keeping still, while EEG is recorded; this is done at the start and at the end of each session.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Experimental paradigm",
+            "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+          }
+        ],
+        "reasoning": "The participants were instructed to fixate the target, blink little and not move, and had nothing to answer; keeping that state is the whole job, which is Hold a state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; payment for taking part is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Experimental paradigm",
+            "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+          }
+        ],
+        "reasoning": "One unbroken five-minute recording; no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": "The participant looks at a fixation target presented on a gray background."
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": "The bull's eye is the target the participant is told to fixate, so it is the material of the task, as in the catalog's Fixate Task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": "The target is presented on a gray background, which is taken to be the screen used for the image streams."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": "One unbroken five-minute recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Participants",
+              "quote": "Ten healthy adults (mean age 28.5 years, SD = 4; 8 female, 2 male) participated"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, 4.8 Dataset limitations",
+              "quote": "our participants’ sample is biased towards young adults"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, age column",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean of 28.5 years with SD 4 and no range. participants.tsv gives ages 24 to 34, so five of the ten are over 30; adults is taken from the dataset file only."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A central bull's eye fixation target on a gray background.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "At the start of the session, the participant fixates a central bull's eye on a gray background for five minutes, blinking as little as possible and making no facial or bodily movements.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The same recording is made again at the end of the session.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Position in the session: beginning, end",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Resting EEG (not analysed in the paper)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "We did not further preprocess or analyze this data."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_fixate",
+        "hedvar_id": "",
+        "note": "The paper calls it resting state, but the instruction is to fixate the target, which the catalog makes the Fixate Task; five minutes, at the start and end of each session."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 10,
+        "description": "Ten healthy adults (8 female, 2 male), mean age 28.5 years (SD 4), with normal or corrected-to-normal vision; paid for taking part. participants.tsv gives ages 24-34."
+      },
+      "recording": [
+        "EEG (64 channels, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The session in this model lists the recording as a part with catalog task hedtsk_rest; the entry is matched to hedtsk_fixate because the participants were instructed to fixate the target. Kay may prefer hedtsk_rest; the game type is Hold a state either way. Dataset disagreement: README.md line 36 describes task-rest as eyes open with a fixation cross; the paper says a bull's eye fixation target. The paper is followed. Not stated: whether gaze was monitored."
     }
   ]
 }

@@ -55,6 +55,10 @@ least one of the listed variables, and it records at least one of the listed mea
     - RT by trial type
 ```
 
+## Studies compared with this task
+
+- [Cavanagh et al. (2020)](../papers/cavanagh_2019_joint_analysis_frontal.md), DPX: new variant; 5 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

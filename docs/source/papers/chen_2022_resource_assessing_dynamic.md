@@ -17,7 +17,7 @@ Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., &amp; Wu, H. (2022). A
 - **paper** (paper; full text, 2026-12-04): The published Data Descriptor; full text extracted from the PDF. It has no supplement.
 - **dataset readme** (dataset file; full text, 2026-12-04): README.md, participants.tsv and .nemar/metadata.json of dataset on003766 (OpenNeuro ds003766). The mirror holds no events sidecar.
 
-**Tasks modeled:** Food pre-rating, Food choice task, Image choice task, Word choice task
+**Tasks modeled:** Food pre-rating, Food choice task, Image choice task, Word choice task, Resting state with a timed fixation cross (dataset label resting)
 
 ## Session structure
 
@@ -387,6 +387,79 @@ The source says who links the process to the task: the **authors** of the paper,
 
 The paper describes this task only as almost identical to the image choice task with the pictures replaced by their Chinese names, so most of the procedure and settings are inferred from the image task. Not stated: the font and size of the words, the wording of the instruction, any emphasis on speed or accuracy, a response deadline, and practice trials. Game type: Keep control (challenge reach_target) was weighed and rejected; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders.
 
+## Resting state with a timed fixation cross (dataset label resting)
+
+The participant looks at a fixation cross in the middle of the screen for 7 seconds, then at a blank screen for 1 second, 50 times in each of two blocks with a 2-minute break between them, while EEG is recorded.
+
+**In the study:** Session 1 of the single experimental visit, before the food rating and the three choice tasks.
+
+**In the dataset:** [on003766](https://nemar.org/dataexplorer/detail?dataset_id=on003766) `resting`
+
+### Relation to the catalog
+
+**New variant of [Fixate Task](../tasks/hedtsk_fixate.md).** Matched to the Fixate Task, not the Rest Task, because the instruction is to look at the cross (the catalog's own distinction between the two). It differs from the standard form in that the cross is shown in 7-s trials separated by 1-s blanks rather than throughout a block.
+
+The model differs from the standard form on 1 answer; they are marked in the table below.
+
+### Game model
+
+Each answer has a basis: **stated** by a source, **inferred** from what the sources say, or
+**assumed** because they are silent. The evidence is the passage, with its place, and then
+the coder's reasoning. A value marked *nearest value* is the closest the vocabulary has,
+and *no value fits* means the answer was left empty.
+
+| Part | This study | Catalog form | Basis | Evidence |
+|---|---|---|---|---|
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state. |
+| Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; payment for taking part is not a motivator. |
+| Phases | none | none | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Each trial is a cross and a blank with nothing to do in either; no phase of the vocabulary applies. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The fixation cross on the screen is what the participant looks at. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a> | symbols | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Here the cross is not an aid to another task but the target the participant is asked to look at, so it is the material of the task, as in the catalog's Fixate Task. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | computer screen | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The cross is shown at the center of the screen. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | continuous recording (differs) | stated | Methods, Session 1: Resting-state: "Session 1: Resting-state. The resting-state session consisted of two blocks, with 50 trials in each block."<br>Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The paper divides each block into 50 trials of a 7-s cross and a 1-s blank, paced by the program; there is no response. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants and task overview: "Thirty-one college students (18–33 years old, average: 20.68 years old;"<br>Ages 18 to 33 cover the young-adult range and, at the top, the adult range. |
+
+### Settings and material
+
+**Material:** A fixation cross at the center of the screen, alternating with a blank screen.
+
+| Setting | Value | Unit | Basis | Evidence |
+|---|---|---|---|---|
+| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 7 | s | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s." |
+| <a href="../tasks/vocabulary.html#setting-intertrial-interval">intertrial interval</a> | 1 | s | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The 1-s blank after each cross is the time between trials. |
+| <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 50 per block, 2 blocks | trials | stated | Methods, Session 1: Resting-state: "Session 1: Resting-state. The resting-state session consisted of two blocks, with 50 trials in each block." |
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | about 6.7 | min | inferred | Methods, Session 1: Resting-state: "Session 1: Resting-state. The resting-state session consisted of two blocks, with 50 trials in each block."<br>Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>50 trials of 7 s plus 1 s each make 400 s per block. |
+
+### Procedure, manipulations and measurements
+
+| Step | What happens | Basis | Evidence |
+|---|---|---|---|
+| 1 | The participant looks at a fixation cross at the center of the screen for 7 s; the screen then goes blank for 1 s. | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s." |
+| 2 | This repeats 50 times in a block; there are two blocks with a 2-minute break between them. | stated | Methods, Session 1: Resting-state: "Session 1: Resting-state. The resting-state session consisted of two blocks, with 50 trials in each block."<br>Methods, Session 1: Resting-state: "There was a 2-min break between the two blocks." |
+
+| Measurement | Basis | Evidence |
+|---|---|---|
+| EEG microstates of the first 6 s after each cross onset, in 2-s epochs | stated | Methods, EEG preprocessing: "we extracted the first 6-second data after fixation onset and segmented it into 2000 ms epochs"<br>Technical Validation, Resting-state EEG: "We conducted the microstate analysis and identified four topography states" |
+
+### Cognitive processes
+
+The source says who links the process to the task: the **authors** of the paper, the
+**catalog** task it matches, or the **coder** of this model.
+
+| Process | Source | Evidence |
+|---|---|---|
+| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | catalog |  |
+
+### Participants and recording
+
+**Participants:** n = 31. Thirty-one right-handed college students, 18-33 years old (mean 20.68), 14 male, with normal or corrected-to-normal vision and no reported neurological or psychiatric history. Four were excluded from the authors' validation analyses (one for accuracy below 90% on the semantic tasks, two for 20 Hz EEG noise, one for too few clean epochs).
+
+**Recorded:** EEG (128 channels, EGI, 1000 Hz)
+
+### Notes
+
+The paper and the dataset call this resting state, and the session in this model lists it as a part with catalog task hedtsk_rest; the entry is matched to hedtsk_fixate instead because the participants were asked to look at the cross. Kay may prefer hedtsk_rest; the game type is Hold a state either way. Not stated: whether gaze was monitored, the exact instruction beyond looking at the cross, and whether the eyes were to stay open during the 1-s blanks. The dataset files say nothing about this recording beyond its label and the word resting-state.
+
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
@@ -395,3 +468,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Food choice task: 1 answers are still `assumed`
 - Image choice task: 1 answers are still `assumed`
 - Word choice task: 1 answers are still `assumed`
+- Resting state with a timed fixation cross (dataset label resting): 1 answers are still `assumed`
+- Resting state with a timed fixation cross (dataset label resting): 1 differences from the standard form of hedtsk_fixate
+- Resting state with a timed fixation cross (dataset label resting):   facet trial_structure: ['fixed_time_trials'], catalog ['continuous_recording']
+- Resting state with a timed fixation cross (dataset label resting): no session places this task

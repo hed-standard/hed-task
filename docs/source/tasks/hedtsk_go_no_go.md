@@ -125,6 +125,7 @@ variant is `hedvar_<task>__<variant>`.
 
 - [Amodio et al. (2007)](../papers/amodio_2007_neurocognitive_correlates_liberalism.md), Go/No-Go task: standard form; 4 differences (draft model)
 - [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Go/No-Go task: standard form; 4 differences (draft model)
+- [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: new variant of the variant "Emotional Go/No-Go"; 3 differences (draft model)
 - [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: standard form; 4 differences (draft model)
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant of the variant "Probabilistic Go/No-Go"; 3 differences (draft model)
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the standard form; 5 differences (draft model)

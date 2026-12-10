@@ -251,7 +251,7 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 4:40 (Fun with Fractals), 2:00 (Diary of a Wimpy Kid), 2:50 (Despicable Me); The Present not given | min:s per film | stated | Paradigm #3, list of clips: "Length: 4:40" (source: langer 2017)<br>Paradigm #3, list of clips: "Length: 2:00" (source: langer 2017)<br>Paradigm #3, list of clips: "Length: 2:50" (source: langer 2017)<br>From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present. |
+| <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 4:40 (Fun with Fractals), 2:00 (Diary of a Wimpy Kid), 2:50 (Despicable Me); The Present not given | min:s per film | inferred | Paradigm #3, list of clips: "Length: 4:40" (source: langer 2017)<br>Paradigm #3, list of clips: "Length: 2:00" (source: langer 2017)<br>Paradigm #3, list of clips: "Length: 2:50" (source: langer 2017)<br>From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present. Langer 2017's clip lengths are assumed to hold for the three films the two papers share. Langer's listed lengths (with its fourth clip at 1:40) add up to 11:10, not the 12:50 it gives as the total, and 1:40 is under its stated minimum of 2 min, so the clip lengths are uncertain. |
 
 ### Procedure, manipulations and measurements
 
@@ -527,11 +527,11 @@ and *no value fits* means the answer was left empty.
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Symbol Search: "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the" |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | One rule throughout. |
 | Rule: *How do the stimuli arrive?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (default) | discrete trials | inferred | Symbol Search: "The test was presented to the participants in 15-row sequences"<br>The rows of a page are on the screen together, but each is answered on its own. |
-| Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (default) | frequent | inferred | Symbol Search: "to the next set of sequences once they responded to all 15 rows."<br>Every row calls for a yes or no click. |
+| Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (default) | frequent | inferred | Symbol Search: "to the next set of sequences once they responded to all 15 rows."<br>Each row is a stimulus to be judged and is answered yes or no by its category, so every row counts as the target stimulus, as for Stroop or flanker in the rule's note. The proportion of rows that contain a matching symbol is not stated in either paper. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>** | instructions only (differs) | inferred | Paradigm #6, Stimuli &amp; Experimental Design: "Participants were instructed to solve as many rows, or trials, as possible within two minutes." (source: langer 2017)<br>From Langer 2017: speed is put first within a time limit. No reward is described. |
 | Phases | none | none | inferred | One kind of block throughout; no learning, extinction or transfer phase. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Symbol Search: "on the computer screen, in which participants" |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a>** | shapes, letters (differs) | stated | Symbol Search: "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the" |
+| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a> (nearest value)** | shapes, letters (differs) | stated | Symbol Search: "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"<br>Paradigm #6: "High scores require rapid and accurate processing of visual symbols that have no a priori meaning" (source: langer 2017)<br>Paradigm #6, Stimuli &amp; Experimental Design: "The visual geometric stimuli consisted of black symbols with a size of 1 cm width and 1 cm height" (source: langer 2017)<br>WISC-style geometric figures with no meaning (Langer 2017); the papers call them symbols, but the value symbols means signs that carry meaning, and no value names meaningless sign-like figures. abstract_patterns or shapes would also be defensible. See not_in_vocabulary. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>** | keys or buttons, computer screen (differs) | stated | Symbol Search: "only the times participants pressed the mouse button to respond were recorded."<br>Background &amp; Summary: "high-density EEG (128 channels; GSN200, Magnetism-EGI,"<br>Background &amp; Summary: "and concurrent eye-tracking recordings" |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>** | fixed time trials, interleaved trials (differs) | inferred | Symbol Search: "to the next set of sequences once they responded to all 15 rows."<br>The participant moves from row to row and page to page at their own pace within the time limit. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Background &amp; Summary: "children and adolescents (5-21 years)"<br>Background &amp; Summary: "were 35% female, with a median age of 10.38 years"<br>The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed. |
@@ -583,6 +583,16 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (128-channel, EGI GSN 200 net; data runs resampled to 500 Hz where needed), Eye tracking (table-top eye tracker; not yet released in the datasets)
 
+### What the vocabulary could not say
+
+| Part of the model | Proposed | What it means | Evidence |
+|---|---|---|---|
+| facet stimulus_type | `meaningless_figures` | Small sign-like figures drawn to carry no meaning, used as items to compare, match or code: the figures of WISC Symbol Search or the glyphs of Digit Symbol Substitution. They differ from symbols, which are signs with a meaning (arrows, plus signs), from shapes, which are named geometric forms, and from abstract_patterns, which are textures and gratings rather than discrete figures. | Paradigm #6: "High scores require rapid and accurate processing of visual symbols that have no a priori meaning" (source: langer 2017) |
+
+### Game model limits
+
+The figures to be matched are small geometric signs with no meaning; the model can only say symbols, the nearest value, which means signs that carry meaning (proposed stimulus_type value meaningless_figures).
+
 ### Notes
 
 Shirazi 2024 gives the row format, the 15-row pages and the mouse responses; the two-minute limit, the training block, the four pages and the correction option are from Langer 2017. The proportion of target-present rows is not stated. The processing-speed construct has no process id.
@@ -607,6 +617,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_type: ['shapes'], catalog ['game_objects']
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet task_io_device: ['computer_screen', 'eye_tracker', 'mouse'], catalog ['examiner']
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet trial_structure: ['fixed_time_trials', 'self_paced_trials'], catalog ['self_paced_trials']
+- Symbol Search (dataset label symbolSearch): 1 answers use the nearest value
 - Symbol Search (dataset label symbolSearch): 5 differences from the standard form of hedtsk_visual_search
 - Symbol Search (dataset label symbolSearch):   rule competitor: 'none', catalog 'neighbouring_items'
 - Symbol Search (dataset label symbolSearch):   motivator incentive: ['instructed_emphasis'], catalog ['instructions_only']

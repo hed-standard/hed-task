@@ -1,0 +1,1281 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story Remer, J. H., Fratzke, V., Mayer, A. R., & Quinn, D. K. (2019). ERPs predict symptomatic distress and recovery in sub-acute mild traumatic brain injury. Neuropsychologia, 132, 107125.",
+    "doi": "10.1016/j.neuropsychologia.2019.107125",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.neuropsychologia.2019.107125",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003522",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003522",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003522",
+        "url": "https://openneuro.org/datasets/ds003522",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on003523",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003523",
+        "tasks_not_modeled": [
+          {
+            "task_label": "VisualWorkingMemory",
+            "why": "A visual working memory task with mind-wandering probes, run on the same sub-acute mTBI and control samples; this paper does not describe it, and the README says its data were never published. The dataset names this paper only as one reporting the same samples."
+          }
+        ]
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003523",
+        "url": "https://openneuro.org/datasets/ds003523",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary figures S1-S3 (counts reported, clean epochs, ERPs by group); not available.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_on003522",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003522 (OpenNeuro ds003522).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description_on003522",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on003522 (OpenNeuro ds003522).",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "participants_on003522",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on003522: group, age and sex of 96 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme_on003523",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003523 (OpenNeuro ds003523), visual working memory.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme_on005114",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on005114 (OpenNeuro ds005114), DPX task.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "session 1 (sub-acute mTBI and controls)",
+      "description": "3-14 days after injury: injury interview (patients), demographic and neuropsychological tests, symptom questionnaires, and EEG with the auditory oddball task. The dataset adds a rest recording and, in separate datasets of the same samples, a visual working memory task and the DPX task.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Sub-acute mTBI and control participants were invited to three assessment sessions. Session 1 was from 3 to 14 days post-injury."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Injury history was assessed with a modified version of the Rivermead semi-structured interview"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.2 Questionnaires and neuropsychological assessments",
+          "quote": "All participants completed demographic and neuropsychological assessments in their first session only. Symptom-related questionnaires were administered in each session (see Fig. 1), including the NSI, the Beck Depression Inventory (BDI), and the Frontal Systems Behavior scale (FrSBe)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.2 Questionnaires and neuropsychological assessments",
+          "quote": "Other assessments included the Test of Premorbid Functioning (TOPF), the Wechsler Adult Intelligence Scale (WAIS IV) digit span and coding, the Hopkins Verbal Learning Test-Revised (HVLT-R)."
+        },
+        {
+          "source": "dataset_readme_on003522",
+          "where": "README.md, line 3",
+          "quote": "Rest data is also included."
+        },
+        {
+          "source": "dataset_readme_on003523",
+          "where": "README.md, line 3",
+          "quote": "Visual working memory in control & sub-acute mild TBI.   Mind wandering probes were inserted between trials."
+        },
+        {
+          "source": "dataset_readme_on005114",
+          "where": "README.md, line 3",
+          "quote": "Dot Probe Continuous Performance Task in control & sub-acute mild TBI.   Published here: https://pubmed.ncbi.nlm.nih.gov/31368085/"
+        }
+      ],
+      "reasoning": "The paper lists what was done in session 1 but not in what order; the rest, working memory and DPX recordings are known only from the dataset READMEs, which do not place them.",
+      "parts": [
+        {
+          "what": "modified Rivermead semi-structured interview on injury history",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Sub-acute mTBI only."
+        },
+        {
+          "what": "demographic and neuropsychological tests: TOMM, TOPF, WAIS IV digit span and coding, HVLT-R",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "First session only."
+        },
+        {
+          "what": "symptom questionnaires: NSI, BDI, FrSBe",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Every session."
+        },
+        {
+          "what": "rest recording",
+          "task_label": "Rest recording (dataset label ThreeStimAuditoryOddball)",
+          "catalog_task": "",
+          "note": "From the dataset README only; duration and position not known."
+        },
+        {
+          "what": "three-stimulus auditory oddball with silent counting",
+          "task_label": "Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball)",
+          "catalog_task": "",
+          "note": "About 16 min with instructions."
+        },
+        {
+          "what": "visual working memory task with mind-wandering probes",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Dataset on003523 only; not in the paper."
+        },
+        {
+          "what": "DPX cognitive control task",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Dataset on005114 only; not in the paper."
+        }
+      ]
+    },
+    {
+      "label": "session 2 and session 3 (sub-acute mTBI and controls)",
+      "description": "About 2 months (1.5-3) and about 4 months (3-5) after session 1: symptom questionnaires and the oddball task again. The paper reports session 2 only, because of attrition by session 3.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.2 Questionnaires and neuropsychological assessments",
+          "quote": "All participants completed demographic and neuropsychological assessments in their first session only. Symptom-related questionnaires were administered in each session (see Fig. 1), including the NSI, the Beck Depression Inventory (BDI), and the Frontal Systems Behavior scale (FrSBe)."
+        },
+        {
+          "source": "paper",
+          "where": "Abstract",
+          "quote": "Sub-acute (<2 weeks) mTBI participants (N = 38) and healthy controls (N = 24) were assessed at an initial session as well as a two-month follow-up (sessions 1 and 2)."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.2 Questionnaires and neuropsychological assessments",
+          "quote": "Due to this high attrition at the third time point, we only report on the first two sessions here."
+        }
+      ],
+      "reasoning": "That the oddball task was repeated in session 2 is stated (ERPs are reported for session 2); its repetition in session 3 is inferred from the paper saying all data of the third time point are available.",
+      "parts": [
+        {
+          "what": "symptom questionnaires: NSI, BDI, FrSBe",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "three-stimulus auditory oddball with silent counting",
+          "task_label": "Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball)",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "label": "single session (chronic TBI)",
+      "description": "The pre-treatment session of a parallel treatment study: the same assessments and the oddball task, once.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and methods, 2.1 Experimental design",
+          "quote": "Chronic TBI participants were taken from a parallel treatment study and we only report on their first (pre-treatment) session here."
+        },
+        {
+          "source": "dataset_readme_on003522",
+          "where": "README.md, line 3",
+          "quote": "For Chronic TBI, there was only one session for this study."
+        }
+      ],
+      "reasoning": "The paper reports only this first session of the chronic participants; the dataset README says they had only one session for this study.",
+      "parts": [
+        {
+          "what": "demographic and neuropsychological tests and symptom questionnaires",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "rest recording",
+          "task_label": "Rest recording (dataset label ThreeStimAuditoryOddball)",
+          "catalog_task": "",
+          "note": "From the dataset README only."
+        },
+        {
+          "what": "three-stimulus auditory oddball with silent counting",
+          "task_label": "Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball)",
+          "catalog_task": "",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball)",
+      "experiment": "The only task the paper reports; run in session 1 and session 2 for sub-acute mTBI and control participants and once for chronic TBI participants.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003522",
+          "task_label": "ThreeStimAuditoryOddball",
+          "note": "The task the label is named for. The only task label of on003522 (from data/mappings/nemar_task_to_hed.tsv; the local mirror holds no task-* files). The label is named for the oddball task; the dataset title and README say rest data are also included, and with no second label the rest recording is taken to be in the same files. Not checked against the data files."
+        }
+      ],
+      "summary": "Sounds play one at a time from loudspeakers: mostly low tones, now and then a high tone, and now and then an odd natural sound. The participant silently counts the high tones and ignores the rest; nothing is pressed.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and methods, 2.3 Auditory oddball task",
+            "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+          }
+        ],
+        "reasoning": "Each sound is judged against an instructed rule (high tone or not) and the targets are counted; the answer depends only on the present sound and the rule, which is Respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": "The novel sounds are rare distractors to be ignored, but with no overt response they favour no response, and the catalog's three-stimulus variant does not code them as a competitor."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": "No cue precedes the sounds; each sound is the stimulus itself."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": "Whether a sound is a target depends on its pitch alone; the running count is the report, not a reference the sound is compared with."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "This paradigm removes potential confounding influences of motor system activity and decision making on P3 amplitudes"
+            }
+          ],
+          "reasoning": "Targets are counted silently and no single sound is answered; the paper chose counting to remove motor activity from the P3."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": "One instruction for the whole task; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
+            }
+          ],
+          "reasoning": "The paper describes trials, each a 200-ms sound followed by a random 1000-1500 ms interval."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": "Targets were 15% of trials."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "Participants were paid $20, $25, or $30/hr for participation in each respective session."
+            }
+          ],
+          "reasoning": "The hourly payment is for taking part in the session, not earned by performance, so it is not a motivator; nothing else is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One run of trials split into blocks; no phase structure is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Sounds were played on stereo speakers."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "tones",
+            "nonvocal_sounds"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The P3a is elicited with novel distractor stimuli embedded in the stimulus sequence (e.g. a dog bark randomly embedded in the auditory stream of pure tones described above) and is thought to reflect the operations of the central nervous system orienting response"
+            }
+          ],
+          "reasoning": "Standards and targets are sinusoidal tones. The novels are sections of naturalistic sounds from the IADS set; the paper's example of a novel is a dog bark, so nonvocal_sounds is taken. The paper does not say whether any human vocal sounds of that set were used."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": "The novels come from an affective sound set, but the paper does not say they were chosen for emotional content or analyse them that way, so no value is given."
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Sounds were played on stereo speakers."
+            }
+          ],
+          "reasoning": "Sounds came from stereo speakers. The count is not entered on any device, and the paper does not say how it was reported."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "1000–1500 ms. Sounds were played on stereo speakers."
+            }
+          ],
+          "reasoning": "With no response, each 200-ms sound is followed by a program-set random interval, so the program sets the pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "All participants were aged 18–55, were fluent in English"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Sub-acute (<2 weeks) mTBI participants (N = 38) and healthy controls (N = 24) were assessed at an initial session as well as a two-month follow-up (sessions 1 and 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We contrasted the initial assessment to a comparison group of participants with chronic symptomatology following brain injury (N = 23)."
+            }
+          ],
+          "reasoning": "Ages were 18 to 55 (group means 27 to 36, Table 1), which spans young_adults and adults. Two of the three groups are defined by a brain injury (sub-acute mild TBI and chronic mild or moderate TBI), so patients applies."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "15 targets; 15 novels; 70 standards",
+          "unit": "% of trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "260 (184 standard, 38 target, 38 novel), in blocks with a rest break between",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."
+            }
+          ],
+          "reasoning": "The paper does not say how many blocks there were."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "All sounds were presented for 200 ms, tones were presented at 80 dB and naturalistic novel sounds had a mean of 65 dB"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "1000-1500, random from a uniform distribution",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "1000–1500 ms. Sounds were played on stereo speakers."
+            }
+          ],
+          "reasoning": "The paper calls this the inter-trial interval. The sounds are counted, not answered one by one, so the time between them is the interstimulus interval of a stream; whether it runs from sound onset or offset is not stated."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "tones 80; novels mean 65 (inter-quartile range 6.5)",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "All sounds were presented for 200 ms, tones were presented at 80 dB and naturalistic novel sounds had a mean of 65 dB"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "standard 440; target 660",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": "The pitch of the two sinusoidal tones, the feature that defines the target."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "38 (each novel a unique sound section)",
+          "unit": "novel sounds",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."
+            }
+          ],
+          "reasoning": "Novels were unique sections of the sound set and there were 38 novel trials, so no novel repeats within a run."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 16, including instructions",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Including instructions, the task took about 16 min to complete."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "440-Hz standard tones, 660-Hz target tones and unique naturalistic novel sounds from the IADS set, 200 ms each, from stereo loudspeakers.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told to count the high tones and to ignore the low tones and the odd (weird) sounds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sounds play one at a time from stereo speakers, each for 200 ms, with a random gap of 1 to 1.5 s: mostly low tones, about one in seven a high tone, about one in seven a natural sound.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "All sounds were presented for 200 ms, tones were presented at 80 dB and naturalistic novel sounds had a mean of 65 dB"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "1000–1500 ms. Sounds were played on stereo speakers."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant counts the high tones silently and presses nothing.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "This paradigm removes potential confounding influences of motor system activity and decision making on P3 amplitudes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "There is a rest break between blocks; 260 sounds in all, about 16 minutes with instructions.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Including instructions, the task took about 16 min to complete."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant reports the number of high tones counted.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+              "quote": "There were no significant group differences in the number of oddball targets reported"
+            }
+          ],
+          "reasoning": "The paper analyses the number of targets reported, so a count was reported; when (after each block or at the end) and how are not stated."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sound type: standard (440-Hz tone, 70%), target (660-Hz tone, 15%), novel (naturalistic sound, 15%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "P3a: mean amplitude 300-450 ms at FCz to novel sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+              "quote": "The P3a was defined as the average amplitude from 300 to 450 ms at FCz in the novelty condition, and the P3b was defined as the average amplitude from 400 to 700 ms at the Pz electrode in the target condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3b: mean amplitude 400-700 ms at Pz to target tones",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+              "quote": "The P3a was defined as the average amplitude from 300 to 450 ms at FCz in the novelty condition, and the P3b was defined as the average amplitude from 400 to 700 ms at the Pz electrode in the target condition."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Number of targets reported (the count)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+              "quote": "There were no significant group differences in the number of oddball targets reported"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "sLORETA source estimates of the P3a and P3b windows, against the standard condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.5 Source estimation",
+              "quote": "The windows for novelty and target conditions were contrasted to the average over the 300"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__three_stimulus_novelty_oddball",
+        "note": "A three-stimulus novelty oddball (hedvar_oddball__three_stimulus_novelty_oddball) with the silent count of hedvar_oddball__active_counting_vs_button_press_response, so no response device, and sounds played from loudspeakers rather than headphones. Combines two catalog variants, so new_variant, as in the model of cavanagh_2016_identification_canonical_neural."
+      },
+      "processes": [
+        {
+          "process_id": "hed_orienting",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The P3a is elicited with novel distractor stimuli embedded in the stimulus sequence (e.g. a dog bark randomly embedded in the auditory stream of pure tones described above) and is thought to reflect the operations of the central nervous system orienting response"
+            }
+          ],
+          "reasoning": "The authors take the P3a to novels as the orienting response."
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The P3a and P3b components reflect bottom-up and top-down processes driving engagement with exogenous stimuli."
+            }
+          ],
+          "reasoning": "Bottom-up engagement with the novel sounds; also linked to the catalog task."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The P3b is thought to reflect the top-down accumulation of evidence leading to cognitive categorization and context updating"
+            }
+          ],
+          "reasoning": "Context updating; also linked to the catalog task."
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "The P3b is thought to reflect the top-down accumulation of evidence leading to cognitive categorization and context updating"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Auditory oddball task",
+              "quote": "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."
+            }
+          ],
+          "reasoning": "Targets differ from standards only in pitch (660 against 440 Hz)."
+        }
+      ],
+      "participants": {
+        "n": 85,
+        "description": "Session 1: 38 sub-acute mild TBI participants (12 female; 3-14 days after injury), 24 controls (11 female) and 23 chronic mild or moderate TBI participants (10 female); session 2: 30 sub-acute mTBI and 23 controls. Ages 18-55. The dataset participants.tsv lists 96 participants (44 mTBI, 27 controls, 25 chronic TBI)."
+      },
+      "recording": [
+        "EEG (64 channels, Brain Vision)",
+        "vertical EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The model does not say how or when the count was reported.",
+      "notes": "Not stated in the paper: how many blocks there were, when and how the count was reported, whether practice was given, whether the 1000-1500 ms interval runs from sound onset or offset, and which kinds of IADS sound were used as novels (nonvocal_sounds is inferred from the dog-bark example). The supplement (Figs. S1-S3) was not available. The idea of novel non-target deviants as a rule is candidate cand_census__respond_under_a_rule__novel_deviants; it was not proposed here because the catalog variant already covers it. Dataset files against the paper: on003522 participants.tsv (lines 2-97) lists 96 participants, 44 in group 0 (mTBI), 27 in group 1 (Control) and 25 in group 2 (Chronic TBI), where the paper reports 38, 24 and 23 at session 1 (one chronic participant removed for the TOMM; other exclusions are not described). The on003522 README (line 3) and dataset title (dataset_description.json line 2) say rest data are included; the paper does not mention a rest recording. dataset_description.json line 4 gives PMID 31228481, which is probably this paper but no source says so, so pmid is left empty. No existing model in data/paper_models/ links on003522, on003523 or on005114 (grep, 2026-12-09)."
+    },
+    {
+      "task_label": "Rest recording (dataset label ThreeStimAuditoryOddball)",
+      "experiment": "A rest recording held in dataset on003522; the paper does not mention it. Modeled from the dataset files only.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003522",
+          "task_label": "ThreeStimAuditoryOddball",
+          "note": "The only task label of on003522 (from data/mappings/nemar_task_to_hed.tsv; the local mirror holds no task-* files). The label is named for the oddball task; the dataset title and README say rest data are also included, and with no second label the rest recording is taken to be in the same files. Not checked against the data files."
+        }
+      ],
+      "summary": "The participant rests while EEG is recorded. Known only from the dataset README and title, which say no more than that rest data are included.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme_on003522",
+            "where": "README.md, line 3",
+            "quote": "Rest data is also included."
+          },
+          {
+            "source": "dataset_description_on003522",
+            "where": "dataset_description.json, line 2",
+            "quote": "\"Name\": \"EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI\","
+          }
+        ],
+        "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold a state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost in a rest recording; the sources say nothing about it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phases are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003522",
+              "where": "README.md, line 3",
+              "quote": "Rest data is also included."
+            }
+          ],
+          "reasoning": "A rest recording has no trials; the README gives no detail."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.1 Experimental design",
+              "quote": "All participants were aged 18–55, were fluent in English"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Sub-acute (<2 weeks) mTBI participants (N = 38) and healthy controls (N = 24) were assessed at an initial session as well as a two-month follow-up (sessions 1 and 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We contrasted the initial assessment to a comparison group of participants with chronic symptomatology following brain injury (N = 23)."
+            },
+            {
+              "source": "dataset_readme_on003522",
+              "where": "README.md, line 3",
+              "quote": "3 stimulus auditory oddball data in control, sub-acute mild TBI, and chronic TBI."
+            }
+          ],
+          "reasoning": "Taken to be the same participants as the oddball task, since the dataset holds both. Ages were 18 to 55 (group means 27 to 36, Table 1), which spans young_adults and adults. Two of the three groups are defined by a brain injury (sub-acute mild TBI and chronic mild or moderate TBI), so patients applies."
+        }
+      },
+      "settings": [
+        {
+          "setting": "",
+          "value": "",
+          "unit": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "material": "",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant rests while EEG is recorded.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003522",
+              "where": "README.md, line 3",
+              "quote": "Rest data is also included."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Resting EEG (no analysis reported)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003522",
+              "where": "README.md, line 3",
+              "quote": "Rest data is also included."
+            }
+          ],
+          "reasoning": "The paper reports no analysis of the rest data."
+        }
+      ],
+      "catalog_match": {
+        "relation": "unclear",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "The sources say only that rest data are included: not the eye state, duration, instruction or place in the session, so whether this is the standard form of the Rest task cannot be checked."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": null,
+        "description": "Not stated for the rest recording; presumably the participants of the oddball task (participants.tsv of on003522 lists 96)."
+      },
+      "recording": [
+        "EEG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not mention a rest recording. This entry is modeled from the dataset files only, by the rule decided on 2026-12-09 for a rest recording that only the dataset describes; every answer of this entry rests on the dataset files. The on003522 README says only that rest data are included: eye state, duration, instruction, and whether rest came before or after the oddball are not stated. The README of the related dataset on003490 (same oddball task, Parkinson's sample) describes instructed one-minute eyes-open and eyes-closed spans before the task; that this dataset followed the same protocol is a guess and is not used as evidence. That the rest data are in the ThreeStimAuditoryOddball files was inferred from the dataset having no other label; the data files were not checked."
+    }
+  ]
+}

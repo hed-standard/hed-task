@@ -65,13 +65,13 @@
   "sessions": [
     {
       "label": "field visit",
-      "description": "One visit of about an hour at a field site. A 3-minute session information questionnaire on the participant's current physical and mental state comes before the EEG. The EEG protocol is 3 minutes of rest with eyes closed, 3 minutes with eyes open and two to five minutes of Raven's matrices. The Mental Health Quotient and demographic, life-context and lifestyle questions (30 minutes to 1 hour, on a tablet or read out by the researcher) are given along with the EEG protocol.",
+      "description": "One visit of about an hour at a field site. An approximately 3-minute session information questionnaire on the participant's current physical and mental state comes before the EEG. The EEG protocol is 3 minutes of rest with eyes closed, 3 minutes with eyes open and two to five minutes of Raven's matrices. The Mental Health Quotient and demographic, life-context and lifestyle questions (30 minutes to 1 hour, on a tablet or read out by the researcher) are given along with the EEG protocol.",
       "order": "not_stated",
       "evidence": [
         {
           "source": "paper",
           "where": "Methods, Questionnaires and survey administration",
-          "quote": "A session form taking 3 min to complete was also administered prior to the start of EEG recording"
+          "quote": "A session form taking ∼3 min to complete was also administered prior to the start of EEG recording"
         },
         {
           "source": "paper",
@@ -642,7 +642,7 @@
           "value": [
             "abstract_patterns"
           ],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -805,7 +805,7 @@
         },
         {
           "text": "The participant views matrix patterns with a missing element and chooses the completion, for two to five minutes, while EEG is recorded.",
-          "basis": "inferred",
+          "basis": "assumed",
           "evidence": [
             {
               "source": "paper",
@@ -858,7 +858,7 @@
         "relation": "standard_form",
         "hedtsk_id": "hedtsk_ravens_progressive_matrices",
         "hedvar_id": "",
-        "note": "Named Raven's progressive matrix task, citing Raven (2000); the paper gives only its duration (two to five minutes), not the version, items, answer format or device, so the match rests on the name. The device facet is empty because the paper does not say it, not because none was used. No score of the task is reported; the recording serves as a task condition for EEG data quality."
+        "note": "Named Raven's progressive matrix task, citing Raven (2000); the paper gives only its duration (two to five minutes), not the version, items, answer format or device, so the match rests on the name. The device facet is empty because the paper does not say it, not because none was used. No score of the task is reported; the recording serves as a task condition for EEG data quality. The recording lasts only two to five minutes, so at most a few items can have been given: a reduced item set whose size and selection the paper does not state."
       },
       "processes": [
         {
@@ -894,7 +894,7 @@
       ],
       "participants": {
         "n": 5831,
-        "description": "The analyses use the first 5,831 records: 3,413 participants in India (age 13 and over; Tamil Nadu and the National Capital Region) and 2,418 in Tanzania (age 18 and over; Arusha and Manyara regions), sampled across income groups, ages, sexes and settlement types, from Hadzabe hunter-gatherers to office workers. The program had recorded 7,933 participants by the time of writing. Dataset on007358 holds a subset of 2,000 (participants.tsv)."
+        "description": "The analyses use the first 5,831 records: 3,413 participants in India (age 13 and over; Tamil Nadu and the National Capital Region) and 2,418 in Tanzania (age 18 and over; Arusha and Manyara regions), sampled across income groups, ages, sexes and settlement types, from Hadzabe hunter-gatherers to office workers. The Raven's analyses use 5,622 Raven's recordings of these participants (India 3,241, Tanzania 2,381); the paper says all participants completed the task, and the N of each analysis counts the records acquired up to the day the analysis began. The program had recorded 7,933 participants by the time of writing. Dataset on007358 holds a subset of 2,000 (participants.tsv)."
       },
       "recording": [
         "EEG (16 channels, Emotiv FLEX 2 Gel, wireless)"
@@ -915,7 +915,7 @@
         }
       ],
       "game_model_limits": "Solve a puzzle has no rule questions, so the model does not say how the items were built or answered. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).",
-      "notes": "The paper does not say which version of the matrices was used, how many items, how many options, whether there was a time limit, on what device the items were shown and answered, what instructions were given, or where the task fell relative to the rest recordings. No Raven's score is reported. The dataset label pc is explained nowhere: the README, dataset_description.json, participants.json and CHANGES of on007358 do not mention it, and the local mirror holds no task sidecar or events file; the link of pc to this task is inferred from there being three labels and three recordings in the paper. The dataset participants.tsv lists Tanzanian participants older than the oldest group in the paper's peak alpha analysis (Fig. 5 ends at 65-74): 19 rows in the age group 75-84 and one 85+ (participants.tsv line 1762); the paper gives no upper age limit, so this is a difference of detail, not a contradiction."
+      "notes": "The paper does not say which version of the matrices was used, how many items, how many options, whether there was a time limit, on what device the items were shown and answered, what instructions were given, or where the task fell relative to the rest recordings. No Raven's score is reported. The dataset label pc is explained nowhere: the README, dataset_description.json, participants.json and CHANGES of on007358 do not mention it, and the local mirror holds no task sidecar or events file (the repository listing in nemar-metadata shows one events file per recording, but every one, pc included, holds only the header row onset, duration, trial_type); the link of pc to this task is inferred from there being three labels and three recordings in the paper. The dataset participants.tsv lists Tanzanian participants older than the oldest group in the paper's peak alpha analysis (Fig. 5 ends at 65-74): 19 rows in the age group 75-84 and one 85+ (participants.tsv line 1762); the paper gives no upper age limit, so this is a difference of detail, not a contradiction."
     }
   ]
 }

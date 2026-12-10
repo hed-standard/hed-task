@@ -1,0 +1,1321 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., Walkington, P., Bolarinwa, A., Wang, R., Danielson, N., Merel, J., Pnevmatikakis, E., & Marshall, J. (2024). emg2pose: A large and diverse benchmark for surface electromyographic hand pose estimation. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track, 55703-55728.",
+    "doi": "10.52202/079017-1770",
+    "pmid": "",
+    "url": "https://doi.org/10.52202/079017-1770",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000281",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000281",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The NeurIPS 2024 Datasets and Benchmarks paper with its checklist and appendices (datasheet, dataset details, stage descriptions in Table 6); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000281: source, conversion notes and limitations.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of NEMAR dataset nm000281: authors, license, source dataset.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000281: an anonymized user id for each of 193 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "emg2pose data-collection visit",
+      "description": "The participant is fitted with motion capture markers on both hands and an sEMG band on each wrist, makes 17 calibration gestures with each hand, then performs the stages, prompted gesture stages and freeform stages, in four band-placement sessions: two groups of stages, each run twice, with the bands taken off and put back on between sessions.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Appendix B.2, Motion Capture",
+          "quote": "Before collection, participants were asked to perform a series of 17 calibration gestures with each hand."
+        },
+        {
+          "source": "paper",
+          "where": "Appendix B.2.1, Data Collection Protocol",
+          "quote": "Data collection was divided into 4 different sessions (band placements). Participants performed two repetitions of two different groups of prompted stages."
+        },
+        {
+          "source": "paper",
+          "where": "Appendix A, Collection Process",
+          "quote": "We organized the data collection into two repetitions of two different groups of 15 and 26 stages with a different band placement for each."
+        },
+        {
+          "source": "paper",
+          "where": "Section 3.2, Dataset",
+          "quote": "Each group of stages with a single band placement is referred to as a session."
+        }
+      ],
+      "reasoning": "Fitting and calibration come before collection. The paper does not say in what order the stages came within a group, or how gesture and freeform stages were mixed; the gestures within a stage came in random order.",
+      "parts": [
+        {
+          "what": "fitting of markers and wristbands, and 17 calibration gestures with each hand",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "The calibration fits a hand model for the motion capture."
+        },
+        {
+          "what": "prompted gesture stages",
+          "task_label": "Prompted gesture stages (dataset label emg2pose)",
+          "catalog_task": "",
+          "note": "45-60 s each; spread over the four band-placement sessions."
+        },
+        {
+          "what": "freeform movement stages",
+          "task_label": "Freeform movement stages (dataset label emg2pose)",
+          "catalog_task": "",
+          "note": "60-120 s each; where they fall among the gesture stages is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Prompted gesture stages (dataset label emg2pose)",
+      "experiment": "emg2pose data collection: 29 stages of hand movement recorded with sEMG at both wrists and motion capture of both hands, over four band placements.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000281",
+          "task_label": "emg2pose",
+          "note": "The label names the whole recording, every stage of the protocol; this entry models its prompted gesture stages, which are most of them."
+        }
+      ],
+      "summary": "Standing in a motion capture array with an sEMG band on each wrist, the participant follows a video of example hand movements, making a mix of 3 to 5 similar gestures in random order (finger pinches, counting up and down on the fingers, thumb swipes, a vulcan salute, mimed throws, handling a cup or chess pieces) while moving the hands across the body between waist and shoulders.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.2, Dataset",
+            "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+          },
+          {
+            "source": "paper",
+            "where": "Section 3.2, Dataset",
+            "quote": "All sEMG and motion capture data were streamed to a real-time data acquisition system at 2kHz and 60 Hz, respectively."
+          }
+        ],
+        "reasoning": "The prompted hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to train decoders of hand pose; nothing is chosen, judged or scored. That is Make a movement."
+      },
+      "rules": {
+        "movement": {
+          "value": "gesture_or_posture",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Stages can be viewed as a categorization of gestures. For example, the Counting stage categorizes Counting Up and Counting Down gestures (see Fig. 2)."
+            }
+          ],
+          "reasoning": "Each stage holds 3 to 5 gestures of one kind, each defined by its form (a pinch, a count, a swipe, a claw, a salute). Stages that handle a cup or chess pieces or mime a throw or a doorknob are counted as gestures by the paper too."
+        },
+        "pacing": {
+          "value": "externally_paced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            }
+          ],
+          "reasoning": "The participant follows along with a video of example movements, so the video sets when each gesture is made throughout the stage. The paper does not say whether the video is played first and then copied, which would be cued_start."
+        },
+        "selection": {
+          "value": "demonstrated",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            }
+          ],
+          "reasoning": "The gesture to make is shown as a movement in the video and copied, with verbal instructions from the research assistant; it is not named by a symbol or chosen by the participant."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix A, Collection Process",
+              "quote": "We recruited participants through a third-party vendor, who compensated participants at market rates."
+            }
+          ],
+          "reasoning": "Payment by the recruiting vendor was for taking part, which is not a motivator; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.2, Dataset",
+            "quote": "an offline inverse kinematics (IK) solver to reconstruct the joint angles of the hand"
+          }
+        ],
+        "reasoning": "No system acts on the recorded signals during collection: the joint angles are reconstructed offline afterwards, and the decoders are trained later. The 17 calibration gestures before collection fit a hand model for the motion capture; they are a session part, not a phase of the task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            }
+          ],
+          "reasoning": "The movements are shown in videos and the research assistant also gives verbal instructions."
+        },
+        "stimulus_type": {
+          "value": [
+            "video",
+            "real_objects"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-object interactions consisted of the Object1 and Object2 stages, in which participants interacted with a cup, a soft toy, blocks, and chess pieces."
+            }
+          ],
+          "reasoning": "The movements to make are shown in videos (stated). In the object stages the participant handles a cup, a soft toy, blocks and chess pieces, which are real objects; whether the Object2 stage (blocks, chess pieces) was a prompted gesture stage or a freer one is not clear."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The research assistant instructs and the participant copies videos of hands, but no other person takes part in the task and the participant is not judged; nothing social is in the design."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant."
+        },
+        "task_io_device": {
+          "value": [
+            "motion_capture",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Consenting participants (see Appendix A) stood in a 26 camera motion capture array (Appendix B.2)."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
+            }
+          ],
+          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            }
+          ],
+          "reasoning": "Each stage is an unbroken recording of 45 to 60 s in which the gestures follow one another with no trials marked; one kind of gesture is held for a stage, so the stages are blocks."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "an offline inverse kinematics (IK) solver to reconstruct the joint angles of the hand"
+            }
+          ],
+          "reasoning": "The pose is reconstructed offline after collection and no decoder runs during it, so the participant is not told how a movement came out."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "All motion capture data were collected using a 26 camera motion camera array at 60 Hz (Prime13W Optitrack) in an external data collection facility."
+            }
+          ],
+          "reasoning": "An external data-collection facility with a motion capture array: the ordinary lab setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B, Figure 8 caption",
+              "quote": "Figure 8: Participant demographic information."
+            }
+          ],
+          "reasoning": "Ages are given only in Figure 8, whose values did not survive the text extraction; adult volunteers recruited by a vendor are assumed. No patient group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "3-5",
+          "unit": "gestures per stage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            }
+          ],
+          "reasoning": "The gestures of one stage, made in random order."
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "29",
+          "unit": "stages in the whole protocol, freeform stages included",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "In total, we collected data from 193 participants, spanning 370 hours, 751 sessions, 29 diverse stages"
+            }
+          ],
+          "reasoning": "The paper does not say how many of the 29 are freeform; by their names about four are."
+        },
+        {
+          "setting": "block_duration",
+          "value": "45-60",
+          "unit": "s per gesture stage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            },
+            {
+              "source": "paper",
+              "where": "Appendix A, Collection Process",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 30-120 s stages in which participants were prompted to perform a mix of 3-5 gestures."
+            }
+          ],
+          "reasoning": "Appendix B.2.1 gives 45-60 s for gesture stages; Section 3.2 gives 45-120 s and Appendix A 30-120 s for all stages."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2",
+          "unit": "repetitions of each group of stages, each with a new band placement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Data collection was divided into 4 different sessions (band placements). Participants performed two repetitions of two different groups of prompted stages."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "4 band-placement sessions (3 for a few participants); about 1.9 h of single-hand data per participant, both hands counted separately",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During data collection, the majority of users donned on-and-off the device 4 times, with a small fraction only thrice."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Note that the number of hours counts the right-handed and left-handed data separately for each participant, although they were collected simultaneously."
+            },
+            {
+              "source": "paper",
+              "where": "Table 3",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 3 gives 1.9 +/- 0.5 h per subject, counting the two hands, recorded at the same time, separately, so about an hour of recording per participant is inferred."
+        },
+        {
+          "setting": "movement_amplitude",
+          "value": "across the body, between waist and shoulders",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants were instructed to move their hands across their body and between their waist and shoulders to ensure a range of different postures were sampled."
+            }
+          ],
+          "reasoning": "The hand as a whole is moved through this range while gesturing, to sample many postures."
+        }
+      ],
+      "material": "Videos of example hand movements with verbal instructions from a research assistant; for the object stages a cup, a soft toy, blocks and chess pieces.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant stands in a 26-camera motion capture array; a research assistant puts 19 small markers on each hand and an sEMG wristband on each wrist, and the participant also wears an empty XR headset frame.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "A research assistant placed 19 motion capture markers on each of the participants’ hands (Han et al. [2018]) and an sEMG-RD band on each wrist"
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before collection the participant makes 17 calibration gestures with each hand, used to fit a hand model for the motion capture.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Before collection, participants were asked to perform a series of 17 calibration gestures with each hand."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In each stage of 45 to 60 s the participant, standing or sitting on a tall stool, follows along with a video of a set of example movements and makes a mix of 3 to 5 similar gestures in random order, guided also by verbal instructions from the research assistant.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Participants performed all movements while standing or sitting on a tall stool."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "While gesturing, the participant moves the hands from right to left and up and down, across the body between waist and shoulders.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "During each stage participants were asked to move their hand from right to left and up and down to ensure a broad range of postures."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants were instructed to move their hands across their body and between their waist and shoulders to ensure a range of different postures were sampled."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stages differ in the gestures: finger pinches, counting up and down, thumb swipes and rotations, wiggling and spreading the fingers, pointing, snapping, hand shapes such as a vulcan salute or a peace sign, mimed actions (throwing a ball, opening a doorknob, punching), wrist flexion, handling objects, and hand-hand contact (clapping, sliding the fingers along the other palm).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Single and multiple finger pinches (multiple fingers touching the thumb simultaneously)"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Mimic throwing a ball"
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-object interactions consisted of the Object1 and Object2 stages, in which participants interacted with a cup, a soft toy, blocks, and chess pieces."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-hand interactions (HandHandInteractions stage) consisted of sliding the fingers across the opposite palm, clapping the hands together, and wiggling the fingers such that the fingertips of opposite hands tap against one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Some stages repeat another with the hands held very close to or far from the body, or occluding each other, so that a headset camera could not see them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Each subject performed the CountingWiggling and FingerPinches stages under two conditions: with the hands in front them - such that they would be visible to a headset based CV tracking system - and with the hands very close to or very far away from the body - such that they would be occluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The stages are grouped into sessions; after each group the wristbands are taken off and put back on, about four times in all, and each group is run twice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During data collection, the majority of users donned on-and-off the device 4 times, with a small fraction only thrice."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Data collection was divided into 4 different sessions (band placements). Participants performed two repetitions of two different groups of prompted stages."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stage (kind of gesture): 29 stages in all, such as FingerPinches, Counting, ThumbRotations, Gesture, Object, HandHandInteractions, WristFlex",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "In total, we collected data from 193 participants, spanning 370 hours, 751 sessions, 29 diverse stages"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Table 6: Stage descriptions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Gesture within a stage: 3 to 5 similar gestures in random order (for Counting: counting up, counting down)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Stages can be viewed as a categorization of gestures. For example, the Counting stage categorizes Counting Up and Counting Down gestures (see Fig. 2)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Hand position relative to a headset view: in front of the body, very close to or far from the body (occluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Each subject performed the CountingWiggling and FingerPinches stages under two conditions: with the hands in front them - such that they would be visible to a headset based CV tracking system - and with the hands very close to or very far away from the body - such that they would be occluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Interaction: none, hand-object, hand-hand",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-object interactions consisted of the Object1 and Object2 stages, in which participants interacted with a cup, a soft toy, blocks, and chess pieces."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix D.1",
+              "quote": "Hand-hand interactions (HandHandInteractions stage) consisted of sliding the fingers across the opposite palm, clapping the hands together, and wiggling the fingers such that the fingertips of opposite hands tap against one another."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Band placement: four sessions, the bands taken off and put back on between them",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During data collection, the majority of users donned on-and-off the device 4 times, with a small fraction only thrice."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Surface EMG at both wrists (16 channels each) through each stage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "All sEMG and motion capture data were streamed to a real-time data acquisition system at 2kHz and 60 Hz, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Joint angles of each hand (20 per hand: flexion of the finger and thumb joints, abduction at the MCP joints), reconstructed offline from the motion capture by inverse kinematics; wrist angles were not recorded",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix A, Preprocessing",
+              "quote": "This model produced an estimate of joint angles for the MCP, PIP and DIP joints for each finger as well as the IP, MCP and CMC joints of the thumb."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.3, Evaluation",
+              "quote": "We do not regress to wrist angles, which were not recorded for this dataset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Joint angle error and landmark distance of pose decoders trained on the recordings, on held-out users and stages",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Evaluation",
+              "quote": "We evaluate on 5 second trajectories and report test set mean absolute joint angular error"
+            }
+          ],
+          "reasoning": "A measure of the decoders, not of the participant's performance."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog's Make a movement tasks are finger tapping, mirror tracing and motor sequence learning. None has the participant copy a demonstrated mix of varied hand gestures; finger tapping repeats one tap and motor sequence learning repeats a fixed sequence to be learned."
+      },
+      "processes": [
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Finger pinches, counts, swipes and hand shapes are the whole task."
+        },
+        {
+          "process_id": "hed_imitation",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The gestures are copied from a video of example movements."
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The movements to make are taken in from the video."
+        }
+      ],
+      "participants": {
+        "n": 193,
+        "description": "193 participants recruited through a third-party vendor and paid at market rates; 751 band-placement sessions in all, mostly 4 per participant. Demographics are shown only in Figure 8."
+      },
+      "recording": [
+        "Surface EMG at both wrists (sEMG-RD band on each wrist, 16 bipolar channels, 2 kHz)",
+        "Motion capture of 19 markers on each hand (26 OptiTrack Prime13W cameras, 60 Hz), turned offline into 20 joint angles per hand"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say that demonstrated gestures are copied in time with a video. They do not say that the whole hand is moved across the body at the same time to vary the posture, that some stages handle objects or bring the two hands together, or that one hand may be still while the other moves.",
+      "notes": "The paper does not say on what the videos were shown, how fast the gestures came, whether the video ran alongside the movements or was shown first, whether both hands or one hand moved in each stage (Table 6 lists a StaticHands stage, the hand that is not prompted to move), in what order the stages came, or how the 29 stages fall into the two groups. Ages are only in Figure 8. Wrist angles were not recorded, although a WristFlex stage exists. The paper is not consistent on the stages: Section 3.2 gives stages of 45-120 s, Appendix A 30-120 s, and Appendix B.2.1 45-60 s for gesture stages and 60-120 s for freeform stages; Appendix A says two repetitions of two groups of 15 and 26 stages (41 stage slots) while there are 29 unique stages in all, so the split between groups and how often a stage recurs are unclear. Table 6 lost its row alignment in the text extraction, so which stage holds which movements can be read only roughly, and FingerPinches2 appears twice in the stage list. Where the dataset files differ from the paper: dataset_description.json line 21 (under Authors, line 6) lists Alexandre Gramfort among the authors, who is not an author of the paper (he wrote the conversion, as its Acknowledgements say); README.md line 8-10 cites the arXiv version (arXiv:2412.02725) where the text read is the NeurIPS 2024 proceedings version (doi 10.52202/079017-1770); participants.tsv holds only an anonymized user id for each of the 193 participants, while the paper shows participant demographics in Figure 8. No file contradicts the paper on what participants did."
+    },
+    {
+      "task_label": "Freeform movement stages (dataset label emg2pose)",
+      "experiment": "emg2pose data collection: the freeform stages among the 29 stages of hand movement recorded with sEMG at both wrists and motion capture of both hands.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000281",
+          "task_label": "emg2pose",
+          "note": "The label names the whole recording, every stage of the protocol; this entry models its freeform stages (FingerFreeform, Unconstrained, Freestyle1, Freestyle2 by their names)."
+        }
+      ],
+      "summary": "Standing in a motion capture array with an sEMG band on each wrist, the participant moves the fingers, one hand, or both hands freely for 60 to 120 s, in any way they like, while moving the hands across the body between waist and shoulders.",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.2, Dataset",
+            "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+          }
+        ],
+        "reasoning": "The free hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to give the decoders a wide range of hand poses; nothing is chosen for a payoff, judged or scored. That is Make a movement."
+      },
+      "rules": {
+        "movement": {
+          "value": "",
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Freeform movements of fingers"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Free style movements with one hand"
+            }
+          ],
+          "reasoning": "The movements are unconstrained: their form is left to the participant and they are not taken from a set, not repeated, not aimed and not a sequence or a path. No value of the rule says a free movement."
+        },
+        "pacing": {
+          "value": "self_paced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            }
+          ],
+          "reasoning": "In freeform, unprompted movement the participant sets the timing. The paper says that in each stage, freeform ones included, participants followed a video; if the freeform video was also followed in time, the pacing would be externally_paced."
+        },
+        "selection": {
+          "value": "free_choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            }
+          ],
+          "reasoning": "The movements are freeform and unprompted: the participant chooses them."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix A, Collection Process",
+              "quote": "We recruited participants through a third-party vendor, who compensated participants at market rates."
+            }
+          ],
+          "reasoning": "Payment by the recruiting vendor was for taking part, which is not a motivator; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 3.2, Dataset",
+            "quote": "an offline inverse kinematics (IK) solver to reconstruct the joint angles of the hand"
+          }
+        ],
+        "reasoning": "No system acts on the recorded signals during collection: the joint angles are reconstructed offline afterwards, and the decoders are trained later. The 17 calibration gestures before collection fit a hand model for the motion capture; they are a session part, not a phase of the task."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            }
+          ],
+          "reasoning": "The movements are shown in videos and the research assistant also gives verbal instructions."
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            }
+          ],
+          "reasoning": "The paper says that in each stage, freeform stages included, participants followed a video of example movements; what the freeform video showed is not said."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The research assistant instructs and the participant copies videos of hands, but no other person takes part in the task and the participant is not judged; nothing social is in the design."
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the task misleads the participant."
+        },
+        "task_io_device": {
+          "value": [
+            "motion_capture",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Consenting participants (see Appendix A) stood in a 26 camera motion capture array (Appendix B.2)."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During each stage, we prompted participants using videos and verbal instructions by the research assistant."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
+            }
+          ],
+          "reasoning": "The hand movements are what the task collects, and a 26-camera motion capture system records them (stated). The example videos must be shown on a display, which the paper does not describe; a flat screen is assumed. The XR headset frame was a dummy with no display and is not an immersive display. The sEMG wristbands record muscle activity and are listed under recording."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            }
+          ],
+          "reasoning": "Each freeform stage is an unbroken recording of 60 to 120 s with no trials; each stage is a block of its own."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "an offline inverse kinematics (IK) solver to reconstruct the joint angles of the hand"
+            }
+          ],
+          "reasoning": "The pose is reconstructed offline after collection and no decoder runs during it, so the participant is not told how a movement came out."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "All motion capture data were collected using a 26 camera motion camera array at 60 Hz (Prime13W Optitrack) in an external data collection facility."
+            }
+          ],
+          "reasoning": "An external data-collection facility with a motion capture array: the ordinary lab setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B, Figure 8 caption",
+              "quote": "Figure 8: Participant demographic information."
+            }
+          ],
+          "reasoning": "Ages are given only in Figure 8, whose values did not survive the text extraction; adult volunteers recruited by a vendor are assumed. No patient group is described."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "60-120",
+          "unit": "s per freeform stage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2",
+          "unit": "repetitions of each group of stages, each with a new band placement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Data collection was divided into 4 different sessions (band placements). Participants performed two repetitions of two different groups of prompted stages."
+            }
+          ],
+          "reasoning": "Said of all stages; which group holds the freeform stages is not stated."
+        },
+        {
+          "setting": "movement_amplitude",
+          "value": "across the body, between waist and shoulders",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants were instructed to move their hands across their body and between their waist and shoulders to ensure a range of different postures were sampled."
+            }
+          ],
+          "reasoning": "Said of all stages."
+        }
+      ],
+      "material": "A video of example freeform movements, by the paper's general statement, and verbal instructions from a research assistant.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant stands in a 26-camera motion capture array; a research assistant puts 19 small markers on each hand and an sEMG wristband on each wrist, and the participant also wears an empty XR headset frame.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "A research assistant placed 19 motion capture markers on each of the participants’ hands (Han et al. [2018]) and an sEMG-RD band on each wrist"
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Participants additionally wore a 3D printed frame of an XR headset, tethered to a PC, that was not relevant to the present data collection."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before collection the participant makes 17 calibration gestures with each hand, used to fit a hand model for the motion capture.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2, Motion Capture",
+              "quote": "Before collection, participants were asked to perform a series of 17 calibration gestures with each hand."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In a freeform stage of 60 to 120 s the participant, standing or sitting on a tall stool, moves the fingers, one hand, or both hands freely, after a video and verbal instructions.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            },
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "In each stage participants were asked to follow along a video of a set of example movements, either a mix of discrete gestures or freeform unprompted movements."
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Freeform movements of fingers"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Free style movement with both hands"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "While moving, the participant moves the hands from right to left and up and down, across the body between waist and shoulders.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "During each stage participants were asked to move their hand from right to left and up and down to ensure a broad range of postures."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Freeform stage: fingers only (FingerFreeform), one hand (Freestyle1), both hands (Freestyle2), unconstrained (Unconstrained)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Freeform movements of fingers"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Free style movements with one hand"
+            },
+            {
+              "source": "paper",
+              "where": "Table 6",
+              "quote": "Free style movement with both hands"
+            }
+          ],
+          "reasoning": "Table 6 lost its row alignment in the text extraction; the pairing of stage names and descriptions is read from the names and the order of the lists."
+        },
+        {
+          "text": "Band placement: four sessions, the bands taken off and put back on between them",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "During data collection, the majority of users donned on-and-off the device 4 times, with a small fraction only thrice."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Surface EMG at both wrists (16 channels each) through each stage",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "All sEMG and motion capture data were streamed to a real-time data acquisition system at 2kHz and 60 Hz, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Joint angles of each hand (20 per hand: flexion of the finger and thumb joints, abduction at the MCP joints), reconstructed offline from the motion capture by inverse kinematics; wrist angles were not recorded",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix A, Preprocessing",
+              "quote": "This model produced an estimate of joint angles for the MCP, PIP and DIP joints for each finger as well as the IP, MCP and CMC joints of the thumb."
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.3, Evaluation",
+              "quote": "We do not regress to wrist angles, which were not recorded for this dataset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Joint angle error and landmark distance of pose decoders trained on the recordings, on held-out users and stages",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Evaluation",
+              "quote": "We evaluate on 5 second trajectories and report test set mean absolute joint angular error"
+            }
+          ],
+          "reasoning": "A measure of the decoders, not of the participant's performance."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task records free, unconstrained hand movement; the catalog's Make a movement tasks (finger tapping, mirror tracing, motor sequence learning) all set the movement."
+      },
+      "processes": [
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Free movements of the fingers and hands are the whole task."
+        },
+        {
+          "process_id": "hed_motor_planning",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant generates the movements without a model to copy."
+        }
+      ],
+      "participants": {
+        "n": 193,
+        "description": "193 participants recruited through a third-party vendor and paid at market rates; 751 band-placement sessions in all, mostly 4 per participant. Demographics are shown only in Figure 8."
+      },
+      "recording": [
+        "Surface EMG at both wrists (sEMG-RD band on each wrist, 16 bipolar channels, 2 kHz)",
+        "Motion capture of 19 markers on each hand (26 OptiTrack Prime13W cameras, 60 Hz), turned offline into 20 joint angles per hand"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule movement",
+          "proposed": "unconstrained_movement",
+          "description": "Movement whose form the player chooses within a broad instruction (move the fingers or hands freely), made to sample the range of movement rather than to produce a set form. Another task in the class: a spontaneous or free-movement block in a motor decoding corpus, or improvised dance. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "No value of the rule movement says a free, unconstrained movement, so that answer is empty (proposed value unconstrained_movement). The rule answers do not say that the hands are also moved across the body to vary the posture.",
+      "notes": "The paper names the freeform stages only in Table 6 and says that freeform stages lasted 60 to 120 s; which stages are freeform is read from their names (FingerFreeform, Unconstrained, Freestyle1, Freestyle2), and whether the Object2 stage (play with blocks, move chess pieces) and the Draw stage were freeform is unclear. The paper says that in each stage participants followed a video, freeform stages included, but not what the freeform video showed or whether it was followed in time. Ages are only in Figure 8. The paper is not consistent on the stages: Section 3.2 gives stages of 45-120 s, Appendix A 30-120 s, and Appendix B.2.1 45-60 s for gesture stages and 60-120 s for freeform stages; Appendix A says two repetitions of two groups of 15 and 26 stages (41 stage slots) while there are 29 unique stages in all, so the split between groups and how often a stage recurs are unclear. Table 6 lost its row alignment in the text extraction, so which stage holds which movements can be read only roughly, and FingerPinches2 appears twice in the stage list. Where the dataset files differ from the paper: dataset_description.json line 21 (under Authors, line 6) lists Alexandre Gramfort among the authors, who is not an author of the paper (he wrote the conversion, as its Acknowledgements say); README.md line 8-10 cites the arXiv version (arXiv:2412.02725) where the text read is the NeurIPS 2024 proceedings version (doi 10.52202/079017-1770); participants.tsv holds only an anonymized user id for each of the 193 participants, while the paper shows participant demographics in Figure 8. No file contradicts the paper on what participants did."
+    }
+  ]
+}

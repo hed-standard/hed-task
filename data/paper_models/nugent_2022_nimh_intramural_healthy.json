@@ -117,7 +117,7 @@
           "what": "BDI-II and BAI (later GAD-7 and PHQ-9), FIGS, ACEs",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": ""
+          "note": "The paper names the BDI-II, BAI, FIGS and ACEs; the replacement of the BDI-II and BAI by the GAD-7 and PHQ-9 comes from the dataset README (release 2), not from the paper."
         },
         {
           "what": "KBIT-2 (verbal knowledge, riddles, matrices)",
@@ -398,16 +398,16 @@
           "value": [
             "visual"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Table 5",
-              "quote": "Please blink your eyes."
+              "quote": "Onscreen Instruction: “Please blink your eyes.”"
             }
           ],
-          "reasoning": "The instructions are shown on the screen."
+          "reasoning": "Table 5 says the instructions are given onscreen."
         },
         "stimulus_type": {
           "value": [
@@ -891,7 +891,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
@@ -1932,9 +1932,9 @@
           "reasoning": ""
         },
         {
-          "setting": "proportion_congruent",
+          "setting": "target_probability",
           "value": "15",
-          "unit": "% of stimuli omitted",
+          "unit": "% of expected stimuli omitted (the rare event)",
           "basis": "stated",
           "evidence": [
             {
@@ -3258,6 +3258,272 @@
       "not_in_vocabulary": [],
       "game_model_limits": "",
       "notes": "Not stated in the paper: the instruction to the participant, the screen size and sound delivery, and any question about the film. The film's emotional content is not described, so no emotional aspect is coded."
+    },
+    {
+      "task_label": "Eyes-closed resting state (MEG)",
+      "experiment": "MEG session, first half, always between the Hariri Hammer and the Sternberg tasks.",
+      "dataset_tasks": [],
+      "summary": "The participant keeps the eyes closed and stays still for 6 minutes while MEG is recorded, with no other instruction.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG task battery",
+            "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+          }
+        ],
+        "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during rest; the paper mentions no reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG task battery",
+            "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+          }
+        ],
+        "reasoning": "One unbroken 6-minute recording; no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": "The eyes are closed and nothing is presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": "One unbroken 6-minute recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1, MEG row",
+              "quote": "11.97 20–64 68.66% 31.34%"
+            }
+          ],
+          "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "6",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None; eyes closed.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Between the Hariri Hammer task and the Sternberg task, the participant closes the eyes and stays still for 6 minutes, with no other instruction.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The first half of the MEG session consists of a modified Hariri Hammer task, a modified Sternberg task, and a resting state acquisition. The order is counterbalanced across subjects, with either the Hariri Hammer or Sternberg occurring first or last, and the resting state acquisition always acquired between the two tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "Resting MEG (no analysis in this paper)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 4",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 4 lists the recording among the MEG recordings; the paper describes the data and does not analyse them."
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes closed, 6 minutes, between two tasks."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 67,
+        "description": "Healthy research volunteers who chose the optional MEG session; Table 4 gives 67 eyes-closed resting-state recordings."
+      },
+      "recording": [
+        "MEG (275-channel CTF system, 1200 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "No task label of dataset on005752 names this recording (the labels are airpuff, airpuffAltVer, artifact, gonogo, haririhammer, movie, oddball and sternberg), so dataset_tasks is empty. Not stated: whether the lights were dimmed. The eyes-open resting-state fMRI of the MRI visit is a separate recording and is not modeled here."
     }
   ]
 }

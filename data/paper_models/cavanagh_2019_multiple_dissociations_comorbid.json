@@ -22,12 +22,7 @@
         "repository": "NEMAR",
         "id": "on003478",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003478",
-        "tasks_not_modeled": [
-          {
-            "task_label": "Rest",
-            "why": "The two 6-minute rest recordings (eyes open and closed in instructed one-minute spans), one before and one after the task; the paper does not describe them, and the model has them only as parts of the session, from the dataset README."
-          }
-        ]
+        "tasks_not_modeled": []
       },
       {
         "repository": "OpenNeuro",
@@ -137,7 +132,7 @@
           "what": "rest 2: eyes open and closed in instructed one-minute spans",
           "task_label": "",
           "catalog_task": "hedtsk_rest",
-          "note": "6 minutes, after the task, about an hour after the first (dataset on003478, label Rest); not in the paper."
+          "note": "6 minutes, after the task, about an hour after the first (dataset on003478, label Rest); participant 516 has no second rest run (README); not in the paper."
         }
       ]
     }
@@ -305,7 +300,7 @@
           "value": [
             "signal_only"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -314,7 +309,7 @@
               "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
             }
           ],
-          "reasoning": "The words correct or incorrect, with nothing behind them."
+          "reasoning": "The words correct or incorrect; the paper mentions no money or points for the task."
         },
         "real": {
           "value": [],
@@ -390,7 +385,7 @@
               "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
             }
           ],
-          "reasoning": "The options are Japanese Hiragana characters. The feedback is the word correct or incorrect; the paper puts both in quotation marks, which suggests they were shown as words, though it does not say so in so many words. The no-response message is an error message, not task material, and is left out."
+          "reasoning": "The options are Japanese Hiragana characters. The feedback presented is the word correct or incorrect, given in quotation marks as the text that was presented. The no-response message is an error message, not task material, and is left out."
         },
         "emotional_aspect": {
           "value": [],
@@ -1032,6 +1027,330 @@
       ],
       "game_model_limits": "",
       "notes": "Not stated in the paper: how training ended (Table 1 gives a number of trials that varies between participants, which suggests a performance criterion, but no criterion, block length or maximum is given), whether the training pairs were mixed or blocked and whether the better character's side was randomized, what was shown during the intertrial interval, the response device and hand, the display, practice, the instructions and what participants were told about the feedback, payment for the visit, and the length of the session. The phrase different pseudo-randomly assigned character sets is not explained; it is read as the characters differing between participants. The paper reanalyzes the data of Cavanagh, Bismark et al. (2011) and does not mention the two 6-minute rest recordings; they are known only from the README of dataset on003478, which says one was recorded right after EEG hook-up and one after the task, about an hour later, in instructed one-minute spans of eyes open or closed. They are placed in the session from that file and are not modeled. When the structured clinical interview of the high-BDI group took place, relative to the EEG visit, is not stated. The PMID is taken from the dataset_description.json of the datasets. Where the dataset files differ from the paper: (1) on003478 README.md line 3 says the excluded participant 544 had unstable BDI between mass assessment and lab assessment over 1-4 months, while the paper gives 2-14 weeks between mass survey and experimental assessment; (2) participants.tsv line 4 of both datasets (sub-003, Original_ID 509) has BDI 7 in a participant who by BDI and sex belongs to the control group, while the paper says controls had BDI below 7; (3) on003474 README.md line 3 says 122 participants against the paper's 121, but the same line says participant 544 was not used, which accounts for the difference. The README also warns that HEOG and VEOG may be swapped and that some channels were already interpolated; the paper does not mention EOG channels."
+    },
+    {
+      "task_label": "Rest with eyes open and closed in one-minute spans (dataset label Rest)",
+      "experiment": "Two resting recordings of the experimental visit, one right after EEG hook-up and one after the probabilistic learning task; known only from the README of dataset on003478.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003478",
+          "task_label": "Rest",
+          "note": "Both recordings, before and after the task (README: rest1 and rest2); participant 516 has no second recording."
+        }
+      ],
+      "summary": "The participant sits at rest for 6 minutes, keeping the eyes open or closed as an on-screen instruction says for each one-minute span, while EEG is recorded; this is done once before and once after the learning task.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme_on003478",
+            "where": "README.md, line 3",
+            "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+          }
+        ],
+        "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold a state. There is an instruction, so it is not Be observed. The source is the dataset README only."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during the recording; the README mentions no reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No phases are described; each recording is a run of one-minute spans of one eye state or the other."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+            }
+          ],
+          "reasoning": "Each recording is one unbroken 6-minute run with no trials; the one-minute spans change the eye state, not a trial."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Recruitment criteria included (a) age 18–25 years, (b) no history of head trauma or seizures, and (c) no current psychoactive medication use."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Participants",
+              "quote": "Participants in the high depressive symptomatology group (DEP) needed to have a stable high BDI (≥13) between mass testing and experimental assessment."
+            }
+          ],
+          "reasoning": "College students aged 18 to 25. The high-BDI group is defined by a questionnaire score, not by a diagnosis; only some of its members were interviewed and 23 met criteria for current or past MDD, so patients is not coded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "6 per recording",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The first 6 mins happened immedately after EEG hook-up."
+            },
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The second 6 minutes came after task performance (about 1 hour later)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "1 per eye-state span",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None; on-screen instructions (DMDX) say when to open or close the eyes.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Right after the EEG cap is fitted, the participant sits at rest for 6 minutes, opening or closing the eyes for each one-minute span as instructed, in an order such as open-closed-closed-open-closed-open or closed-open-open-closed-open-closed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The first 6 mins happened immedately after EEG hook-up."
+            },
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the probabilistic learning task, about an hour later, the 6-minute recording is repeated.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The second 6 minutes came after task performance (about 1 hour later)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, closed (alternated in one-minute spans, in orders such as OCCOCO or COOCOC)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Position relative to the task: before, after",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The first 6 mins happened immedately after EEG hook-up."
+            },
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "The second 6 minutes came after task performance (about 1 hour later)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Resting EEG (not analysed in the paper)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Resting EEG data with 122 college-age participants. These are the same participants as the Openneuro prob selection task."
+            }
+          ],
+          "reasoning": "The paper analyses only the probabilistic learning task and does not mention a rest recording."
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes open and closed alternating in one-minute spans, 6 minutes, before and after the task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 122,
+        "description": "122 college-age participants per the dataset README, the same as those of the probabilistic selection task; the paper reports 121 (75 controls, 46 with stable high BDI). Participant 516 has no second rest recording."
+      },
+      "recording": [
+        "EEG (64 Ag/AgCl electrodes, Synamps2, 500 Hz, band-pass 0.5-100 Hz, online reference between Cz and CPz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not mention this recording; the entry rests on the dataset files alone. Everything comes from README.md line 3 of dataset on003478. Not stated: what the instructions said beyond opening or closing the eyes, whether a fixation mark was shown in the eyes-open spans, and how the order of spans was chosen for each participant. The README (line 3) counts 122 participants where the paper counts 121. The population answer is copied from the probabilistic learning task entry, because the README says the participants are the same."
     }
   ]
 }

@@ -1,0 +1,1472 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., & Wolpaw, J. R. (2004). BCI2000: A general-purpose brain-computer interface (BCI) system. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.",
+    "doi": "",
+    "pmid": "",
+    "url": "",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004362",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004362",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004362",
+        "url": "https://openneuro.org/datasets/ds004362",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF. It describes the BCI2000 system and its applications, not the experiment of the dataset.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004362 (OpenNeuro ds004362), the EEG Motor Movement/Imagery Dataset, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-motion_events.json of dataset on004362: the levels of the value column, with HED.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on004362: Gender, Age and Handedness of 109 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One session of 14 runs: two one-minute baseline runs, then the four tasks in turn (executed fist, imagined fist, executed fists or feet, imagined fists or feet), the cycle of four repeated three times.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "dataset_readme",
+          "where": "Experiment Protocol",
+          "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+        },
+        {
+          "source": "dataset_readme",
+          "where": "Experiment Protocol, summary of runs",
+          "quote": "1. Baseline, eyes open ... 2. Baseline, eyes closed ... 3. Task 1 (open and close left or right fist) ... 4. Task 2 (imagine opening and closing left or right fist) ... 5. Task 3 (open and close both fists or both feet) ... 6. Task 4 (imagine opening and closing both fists or both feet)"
+        }
+      ],
+      "reasoning": "The README lists the runs in one order for every subject. That they were all in one sitting is an inference; the README does not say.",
+      "parts": [
+        {
+          "what": "Run 1, baseline with eyes open",
+          "task_label": "Baseline runs, eyes open and eyes closed (dataset label motion)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "Run 2, baseline with eyes closed",
+          "task_label": "Baseline runs, eyes open and eyes closed (dataset label motion)",
+          "catalog_task": "",
+          "note": "1 min"
+        },
+        {
+          "what": "Task 1, open and close the left or right fist",
+          "task_label": "Executed fist or feet movement, Tasks 1 and 3 (dataset label motion)",
+          "catalog_task": "",
+          "note": "Runs 3, 7 and 11; 2 min each"
+        },
+        {
+          "what": "Task 2, imagine opening and closing the left or right fist",
+          "task_label": "Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion)",
+          "catalog_task": "",
+          "note": "Runs 4, 8 and 12; 2 min each"
+        },
+        {
+          "what": "Task 3, open and close both fists or both feet",
+          "task_label": "Executed fist or feet movement, Tasks 1 and 3 (dataset label motion)",
+          "catalog_task": "",
+          "note": "Runs 5, 9 and 13; 2 min each"
+        },
+        {
+          "what": "Task 4, imagine opening and closing both fists or both feet",
+          "task_label": "Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion)",
+          "catalog_task": "",
+          "note": "Runs 6, 10 and 14; 2 min each"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Executed fist or feet movement, Tasks 1 and 3 (dataset label motion)",
+      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 1 and three of Task 3. The paper describes the BCI2000 application used for such recordings but not this experiment.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004362",
+          "task_label": "motion",
+          "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 3, 7 and 11 (Task 1) and 5, 9 and 13 (Task 3); event codes TASK1T0-T2 and TASK3T0-T2."
+        }
+      ],
+      "summary": "A target appears at the left or right edge of the screen, and the participant opens and closes the fist on that side until it disappears, then relaxes. In other runs the target appears at the top or bottom, and the participant opens and closes both fists (top) or both feet (bottom).",
+      "game_type": {
+        "value": "produce_movement",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme",
+            "where": "Experiment Protocol, Task 1",
+            "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Experiment Protocol, Task 3",
+            "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+          },
+          {
+            "source": "paper",
+            "where": "Section III-B3, User Application Module",
+            "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+          },
+          {
+            "source": "paper",
+            "where": "Section III-B3, User Application Module",
+            "quote": "an application for evaluating prospective users [37]"
+          },
+          {
+            "source": "paper",
+            "where": "References, [37]",
+            "quote": "Mu and beta rhythm topographies during motor imagery and actual movements"
+          }
+        ],
+        "reasoning": "The participant really makes the movement on a cue and the EEG that goes with it is what is recorded; the movement does not express a choice. The paper says only that the user evaluation application asks for specific movements or imagery on a target; the movements themselves are from the README."
+      },
+      "rules": {
+        "movement": {
+          "value": "repeated_movement",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "Opening and closing a fist, or the feet, over and over until the target goes is the same simple movement repeated."
+        },
+        "pacing": {
+          "value": "cued_start",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The target's appearance starts the movement and its disappearance ends it; nothing sets the rate of opening and closing, so the participant moves at their own speed. The README does not say whether a rate was instructed."
+        },
+        "selection": {
+          "value": "cued",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The side of the target picks the fist (left or right), or its place picks both fists or both feet (top or bottom)."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No practice, calibration or other phase is described in either source."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The cue is a target on the screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The README calls the cue a target at one edge of the screen and does not say what it looks like; a target drawn at the edge of a BCI2000 screen is taken to be a simple shape. The paper does not describe it either."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the sources suggests the participants were misled about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In most present-day BCIs, the user application is presented visually on a computer screen"
+            }
+          ],
+          "reasoning": "The target appears on the screen. No response device is used: the movement itself, or its imagery, is what is recorded. The recording is not turned into anything the participant sees, so brain_computer_interface is not listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "The movement lasts until the target disappears, so the program sets the time of each trial. Within a run the two targets (left or right; top or bottom) are mixed, and each kind of run (fists left or right; both fists or both feet) is a run of its own."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "No feedback based on these features is provided to the user."
+            }
+          ],
+          "reasoning": "The paper's user evaluation application, the application for movements or imagery on a target cue, gives no feedback based on the signal features. That this dataset was recorded with that application is an inference from the match of the descriptions."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_participants",
+              "where": "Age column",
+              "quote": ""
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "This data set consists of over 1500 one- and two-minute EEG recordings, obtained from 109 volunteers, as described below."
+            }
+          ],
+          "reasoning": "The Age column of participants.tsv runs from 19 to 67 years for the 95 participants with a numeric age, so all three adult groups were tested. The README calls them volunteers and names no diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 per run (left or right fist in Task 1 and Task 2; both fists or both feet in Task 3 and Task 4)",
+          "unit": "targets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "14 runs: two one-minute baseline runs and three two-minute runs of each of four tasks",
+          "unit": "runs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A target at the left, right, top or bottom edge of the screen that says which fist, both fists or both feet to open and close.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A target appears at the left or right edge of the screen (Task 1) or at the top or bottom (Task 3).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant opens and closes the fist on the target's side (Task 1), or both fists for a top target and both feet for a bottom target (Task 3), until the target disappears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK1T1\": \"onset of the real motion of opening and closing the left fist when target appears on left side of screen\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant relaxes until the next target.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Event codes",
+              "quote": "corresponds to rest"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK1T0\": \"Task 1 rest \""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Nothing on the screen reflects the recorded EEG.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "No feedback based on these features is provided to the user."
+            }
+          ],
+          "reasoning": "The paper says the user evaluation application, which asks for movements or imagery on a target, gives no feedback; the README does not mention feedback."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand moved: left fist, right fist (Task 1)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Limbs moved: both fists, both feet (Task 3)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 3",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run type: one fist at a time (Task 1), both fists or both feet (Task 3)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, summary of runs",
+              "quote": "1. Baseline, eyes open ... 2. Baseline, eyes closed ... 3. Task 1 (open and close left or right fist) ... 4. Task 2 (imagine opening and closing left or right fist) ... 5. Task 3 (open and close both fists or both feet) ... 6. Task 4 (imagine opening and closing both fists or both feet)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG during movement and rest, from which the signal features of the movement are evaluated",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Subjects performed different motor/imagery tasks while 64-channel EEG were recorded using the BCI2000 system"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedvar_id": "",
+        "note": "The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make a movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_execution",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_fine_motor_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_planning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section IV-1, Sensorimotor Rhythms and Cursor Control",
+              "quote": "these sensorimotor rhythms show amplitude increases and decreases that are related to sensory input and/or movement or movement imagery"
+            }
+          ],
+          "reasoning": "Each cue calls for a choice of limb and the start of its movement; the paper ties sensorimotor rhythms to movement."
+        }
+      ],
+      "participants": {
+        "n": 109,
+        "description": "109 volunteers (dataset README). participants.tsv: 59 female, 42 male, 8 not given; 88 right-handed, 11 left-handed, 10 not given; ages 19 to 67 for the 95 with a numeric age. The paper does not describe these participants."
+      },
+      "recording": [
+        "EEG (64 channels, international 10-10 system, BCI2000)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers say a simple movement is repeated, started and picked by a cue. They do not say that the cue picks a limb rather than a target to reach, or that both feet or both fists move together in Task 3; those are in the procedure.",
+      "notes": "Every answer about what the participant did rests on the dataset README and events sidecar alone: the paper does not describe this experiment. The paper is the source only for the general description of its user evaluation application (movements or imagery on a target, no feedback) and for the EEG being evaluated, and that this dataset was made with that application is an inference. Not stated anywhere read: how long a target stays on, how long the rest between targets lasts, how many targets a run holds, whether the opening and closing has an instructed rate, whether the participant fixates, and the instructions' wording. The target's form is assumed. The paper's DOI is not in the extracted text and is left empty. Dataset files that differ from the paper or from each other: the README (Acknowledgements) names NIH/NIBIB grants EB006356 and EB00856, while the paper's first-page footnote names grants HD30146 and EB00856 and German funders, which suggests the dataset was recorded under later funding than the paper (a guess); participants.tsv row sub-044 has n/a for Gender and M in the Age column."
+    },
+    {
+      "task_label": "Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion)",
+      "experiment": "The EEG Motor Movement/Imagery Dataset recorded with BCI2000 (dataset on004362): six of the 14 runs, three of Task 2 and three of Task 4. The paper describes the BCI2000 application used for such recordings but not this experiment.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004362",
+          "task_label": "motion",
+          "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 4, 8 and 12 (Task 2) and 6, 10 and 14 (Task 4); event codes TASK2T0-T2 and TASK4T0-T2."
+        }
+      ],
+      "summary": "A target appears at the left or right edge of the screen, and the participant imagines opening and closing the fist on that side until it disappears, then relaxes. In other runs the target appears at the top or bottom, and the participant imagines opening and closing both fists (top) or both feet (bottom).",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme",
+            "where": "Experiment Protocol, Task 2",
+            "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "Experiment Protocol, Task 4",
+            "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+          },
+          {
+            "source": "paper",
+            "where": "Section III-B3, User Application Module",
+            "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+          },
+          {
+            "source": "paper",
+            "where": "Section III-B3, User Application Module",
+            "quote": "an application for evaluating prospective users [37]"
+          },
+          {
+            "source": "paper",
+            "where": "References, [37]",
+            "quote": "Mu and beta rhythm topographies during motor imagery and actual movements"
+          }
+        ],
+        "reasoning": "The participant imagines a movement on a cue without making it, and the EEG during the imagery is what is recorded. The paper says only that the user evaluation application asks for movements or movement imagery on a target; the imagined movements are from the README."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "moving",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 4",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK2T1\": \"onset of the imagined motion of opening and closing the left fist when target appears on left side of screen\""
+            }
+          ],
+          "reasoning": "The imagined action is opening and closing a fist, both fists or both feet."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No practice, calibration or other phase is described in either source."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The cue is a target on the screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "The README calls the cue a target at one edge of the screen and does not say what it looks like; a target drawn at the edge of a BCI2000 screen is taken to be a simple shape. The paper does not describe it either."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the sources suggests the participants were misled about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In most present-day BCIs, the user application is presented visually on a computer screen"
+            }
+          ],
+          "reasoning": "The target appears on the screen. No response device is used: the movement itself, or its imagery, is what is recorded. The recording is not turned into anything the participant sees, so brain_computer_interface is not listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "The movement lasts until the target disappears, so the program sets the time of each trial. Within a run the two targets (left or right; top or bottom) are mixed, and each kind of run (fists left or right; both fists or both feet) is a run of its own."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "No feedback based on these features is provided to the user."
+            }
+          ],
+          "reasoning": "The paper's user evaluation application, the application for movements or imagery on a target cue, gives no feedback based on the signal features. That this dataset was recorded with that application is an inference from the match of the descriptions."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_participants",
+              "where": "Age column",
+              "quote": ""
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "This data set consists of over 1500 one- and two-minute EEG recordings, obtained from 109 volunteers, as described below."
+            }
+          ],
+          "reasoning": "The Age column of participants.tsv runs from 19 to 67 years for the 95 participants with a numeric age, so all three adult groups were tested. The README calls them volunteers and names no diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_alternatives",
+          "value": "2 per run (left or right fist in Task 1 and Task 2; both fists or both feet in Task 3 and Task 4)",
+          "unit": "targets",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 4",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "14 runs: two one-minute baseline runs and three two-minute runs of each of four tasks",
+          "unit": "runs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A target at the left, right, top or bottom edge of the screen that says which fist, both fists or both feet to open and close.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A target appears at the left or right edge of the screen (Task 2) or at the top or bottom (Task 4).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 4",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant imagines opening and closing the fist on the target's side (Task 2), or both fists for a top target and both feet for a bottom target (Task 4), until the target disappears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 4",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK2T1\": \"onset of the imagined motion of opening and closing the left fist when target appears on left side of screen\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant relaxes until the next target.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Event codes",
+              "quote": "corresponds to rest"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"TASK1T0\": \"Task 1 rest \""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Nothing on the screen reflects the recorded EEG.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "No feedback based on these features is provided to the user."
+            }
+          ],
+          "reasoning": "The paper says the user evaluation application, which asks for movements or imagery on a target, gives no feedback; the README does not mention feedback."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Hand imagined: left fist, right fist (Task 2)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Limbs imagined: both fists, both feet (Task 4)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 4",
+              "quote": "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Run type: one fist at a time (Task 2), both fists or both feet (Task 4)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, summary of runs",
+              "quote": "1. Baseline, eyes open ... 2. Baseline, eyes closed ... 3. Task 1 (open and close left or right fist) ... 4. Task 2 (imagine opening and closing left or right fist) ... 5. Task 3 (open and close both fists or both feet) ... 6. Task 4 (imagine opening and closing both fists or both feet)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG during imagery and rest, from which the signal features of the imagery are evaluated",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section III-B3, User Application Module",
+              "quote": "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Subjects performed different motor/imagery tasks while 64-channel EEG were recorded using the BCI2000 system"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_motor_imagery",
+        "hedvar_id": "hedvar_motor_imagery__other_body_parts",
+        "note": "Cued imagery of opening and closing a hand with no feedback is the standard form; the Task 4 runs add imagery of both feet and of both fists, and several body parts are cued across the runs, which is the variant Other Body Parts. The cue is a target at a screen edge rather than an arrow, and the imagery runs alternate with runs where the same movements are really made (the comparison condition the catalog names). The differences the checker finds are in the facets only: the target is taken as a shape, not a symbol; the screen is named; and the two targets are mixed within a run while the kinds of run are blocked."
+      },
+      "processes": [
+        {
+          "process_id": "hed_motor_planning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 109,
+        "description": "109 volunteers (dataset README). participants.tsv: 59 female, 42 male, 8 not given; 88 right-handed, 11 left-handed, 10 not given; ages 19 to 67 for the 95 with a numeric age. The paper does not describe these participants."
+      },
+      "recording": [
+        "EEG (64 channels, international 10-10 system, BCI2000)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Every answer about what the participant did rests on the dataset README and events sidecar alone: the paper does not describe this experiment. The paper is the source only for the general description of its user evaluation application (movements or imagery on a target, no feedback), and that this dataset was made with that application is an inference. Not stated anywhere read: how long a target stays on, how long the rest between targets lasts, how many targets a run holds, whether imagery was to be kinesthetic or visual, whether muscle activity was checked for movement, whether the participant fixates, and the instructions' wording. The target's form is assumed. Dataset files that differ from the paper or from each other: the README (Acknowledgements) names NIH/NIBIB grants EB006356 and EB00856, while the paper's first-page footnote names grants HD30146 and EB00856 and German funders; participants.tsv row sub-044 has n/a for Gender and M in the Age column."
+    },
+    {
+      "task_label": "Baseline runs, eyes open and eyes closed (dataset label motion)",
+      "experiment": "The first two of the 14 runs of the EEG Motor Movement/Imagery Dataset (dataset on004362): one minute with eyes open, then one minute with eyes closed. The paper does not mention them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004362",
+          "task_label": "motion",
+          "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 1 and 2; event codes BASE1T0 and BASE2T0."
+        }
+      ],
+      "summary": "The participant sits for one minute with eyes open and then one minute with eyes closed while the EEG is recorded, with nothing to do.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme",
+            "where": "Experiment Protocol",
+            "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+          },
+          {
+            "source": "dataset_sidecar",
+            "where": "value, Levels",
+            "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
+          }
+        ],
+        "reasoning": "Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Nothing beyond the two runs is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "No stimulus is described for the baseline runs."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "No stimulus is described for the baseline runs; whether a fixation mark was shown is not said."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the sources suggests the participants were misled."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "No device is used by the participant in the baseline runs."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": "Each baseline is one continuous minute with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "There is nothing to give feedback on."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participants are awake."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_participants",
+              "where": "Age column",
+              "quote": ""
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "This data set consists of over 1500 one- and two-minute EEG recordings, obtained from 109 volunteers, as described below."
+            }
+          ],
+          "reasoning": "The Age column of participants.tsv runs from 19 to 67 years for the 95 participants with a numeric age, so all three adult groups were tested. The README calls them volunteers and names no diagnosis."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "1",
+          "unit": "min per run (one eyes-open, one eyes-closed run)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the participant rests with eyes open, then with eyes closed.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant rests with eyes open for one minute.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests with eyes closed for one minute.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, closed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_sidecar",
+              "where": "value, Levels",
+              "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG at rest, as a baseline for the movement runs",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol",
+              "quote": "Subjects performed different motor/imagery tasks while 64-channel EEG were recorded using the BCI2000 system"
+            }
+          ],
+          "reasoning": "The README calls the runs baseline runs; it does not say how they were analysed."
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes-open and eyes-closed baselines at the start of the session. Each is one minute, shorter than the three to ten minutes the catalog names as typical."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 109,
+        "description": "109 volunteers (dataset README). participants.tsv: 59 female, 42 male, 8 not given; 88 right-handed, 11 left-handed, 10 not given; ages 19 to 67 for the 95 with a numeric age. The paper does not describe these participants."
+      },
+      "recording": [
+        "EEG (64 channels, international 10-10 system, BCI2000)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The paper does not mention the baseline runs; this entry is modeled from the dataset README and events sidecar alone, and every answer rests on them. Not stated: the instruction given, whether a fixation mark was shown in the eyes-open run, and whether the participant sat or lay. Dataset files that differ from the paper or from each other: the README names NIH/NIBIB grants EB006356 and EB00856, the paper's footnote HD30146 and EB00856; the events sidecar tags both baseline codes with Participant-response although nothing is done in them; participants.tsv row sub-044 has M in the Age column."
+    }
+  ]
+}

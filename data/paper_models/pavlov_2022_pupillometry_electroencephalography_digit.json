@@ -1,0 +1,1952 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Pavlov, Y. G., Kasanov, D., Kosachenko, A. I., Kotyusov, A. I., & Busch, N. A. (2022). Pupillometry and electroencephalography in the digit span task. Scientific Data, 9, 325.",
+    "doi": "10.1038/s41597-022-01414-2",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-022-01414-2",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003838",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003838",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003838",
+        "url": "https://openneuro.org/datasets/ds003838",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor; full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on003838 (OpenNeuro ds003838): the task in one paragraph and the participants missing each kind of data.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on003838: age, sex, handedness, dominant eye, NASA-TLX scores and which data are missing, for 86 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on003838: name, authors and references.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Single session",
+      "description": "4 minutes of eyes-closed rest, instructions, 6 practice trials, then 9 blocks of 18 trials (3 control, 12 memory, 3 control) with a self-paced break after each block and a longer break with the NASA-TLX after every third block.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "After the resting state recording, the participants were given instructions and proceeded with the WM task (see Fig. 1)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "Before the main WM task, each participant completed 6 practice trials (3 passive listening and 3 memory trials)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "After each block, the participant had a self-paced break."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task and procedure",
+          "quote": "After every 3 blocks, the participants took a longer break when they could take a snack and filled out a NASA-TLX questionnaire to self-assess the level of mental, physical, and temporal demand they experienced"
+        }
+      ],
+      "reasoning": "The order of the parts and of the runs within each block is fixed; only the order of the loads within the memory run is random.",
+      "parts": [
+        {
+          "what": "Rest, eyes closed",
+          "task_label": "Resting state, eyes closed",
+          "catalog_task": "",
+          "note": "4 minutes, first."
+        },
+        {
+          "what": "Instructions and practice: 3 passive-listening and 3 memory trials",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the main task."
+        },
+        {
+          "what": "Control trials",
+          "task_label": "Digit span task, control condition (passive listening)",
+          "catalog_task": "",
+          "note": "Runs of 3 at the start and end of each of the 9 blocks; 54 in all."
+        },
+        {
+          "what": "Memory trials",
+          "task_label": "Digit span task, memory condition",
+          "catalog_task": "",
+          "note": "A run of 12 in the middle of each of the 9 blocks; 108 in all."
+        },
+        {
+          "what": "NASA-TLX questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "During a longer break after blocks 3, 6 and 9, rating the preceding three blocks; self-paced breaks after every block."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Digit span task, memory condition",
+      "experiment": "The working memory task of the single session, after the rest recording: in each of 9 blocks, 12 memory trials come between two runs of 3 passive-listening control trials.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003838",
+          "task_label": "memory",
+          "note": "The label names the whole working memory recording, which holds the memory trials and the passive-listening control trials in the same blocks; it is linked from both entries. The label is named for the memory condition."
+        }
+      ],
+      "summary": "After an exclamation mark with the spoken word 'begin' and the instruction to memorize, the participant hears 5, 9 or 13 spoken digits, one every 2 s, while looking at a fixation cross. After a 3-s pause the participant says the digits aloud in the order heard, within 7, 11 or 15 s.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "the first one (i.e., serial recall)."
+          }
+        ],
+        "reasoning": "A sequence of digits is taken in, held over a 3-s retention interval, and then recalled aloud in order and scored, which is Study, then be tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
+            }
+          ],
+          "reasoning": "Each trial presents a sequence that is recalled once. The paper does not say how the sequences were drawn or whether any sequence was repeated; a new sequence on each trial is assumed."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is described during the trials; the NASA-TLX after every three blocks is a separate questionnaire."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "During the baseline, encoding, and retention intervals, participants were fixating a cross (1.2 cm in diameter) on the screen."
+            }
+          ],
+          "reasoning": "The 3-s retention interval holds only the fixation cross."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+            }
+          ],
+          "reasoning": "Recall starts after the whole sequence and the retention interval."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            }
+          ],
+          "reasoning": "The retention interval is 3 s."
+        },
+        "studied_material": {
+          "value": "sequence_order",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            }
+          ],
+          "reasoning": "The participant is told to memorize the digits in the correct order."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The participants were instructed to either memorize or just listen to sequences of 5, 9, or 13 digits, and then in the memory condition, they recalled the whole sequence in the serial order."
+            }
+          ],
+          "reasoning": "The whole sequence is to be memorized and recalled."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "During the baseline, encoding, and retention intervals, participants were fixating a cross (1.2 cm in diameter) on the screen."
+            }
+          ],
+          "reasoning": "The participant listens to the digits while fixating a cross; no other job is given during study."
+        },
+        "test_form": {
+          "value": "serial_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "the first one (i.e., serial recall)."
+            }
+          ],
+          "reasoning": "The digits are recalled aloud in the order of presentation."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment, reward, or emphasis on speed or accuracy."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Every trial has the same parts; the practice trials before the main task are not a phase of the game."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The digits are spoken. The instruction that says whether to memorize or just listen is shown on the screen, as Fig. 1 shows the words; the text does not say in which sense the instruction was given."
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers",
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The digits were presented with a female voice in Russian."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The material is spoken digits. The cue that says what to do on the trial is a word or phrase (Memorize, Just listen), shown on the screen according to Fig. 1. The exclamation mark and spoken word 'begin' that open the trial only announce its start and are left out, as is the fixation cross."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker",
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "Two loudspeakers were placed on the sides of the monitor with 84 cm between them"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The distance to the monitor was 80 cm."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was recorded by a computer microphone controlled by PsychoPy"
+            }
+          ],
+          "reasoning": "The digits come from two loudspeakers beside the monitor, the instruction and fixation cross are on the monitor, and the spoken recall is recorded by a computer microphone. The wearable eye tracker only records pupil size and gaze and takes no part in the task, so it is listed under recording, not here."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants had 7, 11, and 15 seconds for 5, 9, and 13 digit sequences, respectively, to recall the digits."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            }
+          ],
+          "reasoning": "The recall window has a fixed length for each load and is followed by a 5-s intertrial interval, so the program sets the pace. Memory and control trials are kept apart in runs within each block (3 control, 12 memory, 3 control), and the three loads are mixed in random order within the run of memory trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The luminance in the room was set to 380 lux."
+            }
+          ],
+          "reasoning": "A laboratory room with controlled light; the laboratory is the default and gets no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "3 ambidextrous, 6 left-, 77 right-handed 25 left, 61 right 74 females, 12 males"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, age column (rows sub-017, sub-021, sub-061)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 20.5 years with a standard deviation of 3.9 and no range, so most participants are young adults. The age column of participants.tsv runs from 18 to 44, and three participants are older than 30 (44, 36 and 37), so adults are listed as well. No group is defined by a diagnosis: neurological, psychiatric and hearing disorders were excluded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "5, 9 or 13",
+          "unit": "digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "2",
+          "unit": "s (digit to digit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "664 mean (462-813)",
+          "unit": "ms (spoken digit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (exclamation mark with the spoken word 'begin')",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s (instruction)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Fig. 1 gives 1 s for the instruction between the 0.5-s start signal and the 3-s baseline; the text gives no duration."
+        },
+        {
+          "setting": "retention_interval",
+          "value": "3",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "7, 11 or 15 (for 5, 9 or 13 digits)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants had 7, 11, and 15 seconds for 5, 9, and 13 digit sequences, respectively, to recall the digits."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "5",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "108 (12 per block, 36 per load); 3 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "There were 9 blocks in total with 54 passive listening and 108 memory trials overall."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the main WM task, each participant completed 6 practice trials (3 passive listening and 3 memory trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "10",
+          "unit": "digits (0 to 9)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "70",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The measured loudness of the digit sounds was 70 dB SPL."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Digits 0 to 9 spoken in Russian by a recorded female voice from two loudspeakers beside the monitor; the instruction 'Memorize' on the screen; a fixation cross.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "An exclamation mark appears for 0.5 s while a recorded voice says 'begin'.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "indicating the start of the trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The instruction to memorize the digits in the correct order appears (1 s in Fig. 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The duration and the on-screen form come from Fig. 1."
+        },
+        {
+          "text": "A 3-s baseline follows, with a fixation cross on the screen that the participant looks at until recall.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The instruction was followed by a three-second baseline period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "During the baseline, encoding, and retention intervals, participants were fixating a cross (1.2 cm in diameter) on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "5, 9 or 13 digits are spoken, one every 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The digits were presented with a female voice in Russian."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 3-s retention interval follows the last digit.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant says the digits aloud in the order heard, starting from the first, within 7, 11 or 15 s for 5, 9 or 13 digits; a microphone records the answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "the first one (i.e., serial recall)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was recorded by a computer microphone controlled by PsychoPy"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants had 7, 11, and 15 seconds for 5, 9, and 13 digit sequences, respectively, to recall the digits."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 5-s intertrial interval follows.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Load: 5, 9 or 13 digits (4 trials of each in random order in every block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: memorize or just listen; this entry is the memory level (runs of 12 memory trials between runs of 3 control trials in each block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Number of digits recalled in the correct order for each list length, transcribed from the recorded speech",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Behavior",
+              "quote": "The average number of recalled digits in the correct order was"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "The behavioral responses were manually transcribed from the recorded speech by at least two scorers and the mismatching trials were then checked by one of the coauthors."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correctness of each digit's recall, coded in the event codes of the physiological recordings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "the digit is the second in a sequence of nine digits, and the digit was correctly recalled"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pupil size over the trial, baseline-corrected, against the control condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Pupillometry",
+              "quote": "we observed an increase in pupil size in the active memory condition, and a sustained downward trend during passive listening"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG: frontal midline theta and posterior alpha power, and N1-P2 event-related potentials to the digits, against the control condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG",
+              "quote": "we observed an increase in frontal midline theta activity at around 6 Hz in the memory condition compared to the control condition"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG",
+              "quote": "Event-related potentials in response to the verbal material demonstrated clearly visible early N1-P2 components with near zero baseline amplitude"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Heart rate from ECG and PPG during the task, against rest",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, ECG and PPG",
+              "quote": "fell within the normal range in the resting state"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "NASA-TLX ratings after every three blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "After every 3 blocks, the participants took a longer break when they could take a snack and filled out a NASA-TLX questionnaire to self-assess the level of mental, physical, and temporal demand they experienced"
+            }
+          ],
+          "reasoning": "The questionnaire covers the preceding three blocks, memory and control trials together."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_digit_span",
+        "hedvar_id": "",
+        "note": "Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits."
+      },
+      "processes": [
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "verbal working memory in simple span paradigms"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "during performance of a classic working memory task"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "studying neural (event-related potentials and brain oscillations) and peripheral (electrocardiography, photoplethysmography, and pupillometry) physiological signals during encoding and maintenance of each sequentially presented memory item"
+            }
+          ],
+          "reasoning": "The authors name encoding and maintenance of each item as what the data are for."
+        },
+        {
+          "process_id": "hed_rehearsal",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_chunking",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+            }
+          ],
+          "reasoning": "The digits are recalled out loud; the process id is the coder's choice."
+        }
+      ],
+      "participants": {
+        "n": 86,
+        "description": "86 healthy Russian native speakers (74 female, 12 male; mean age 20.5, SD 3.9; 77 right-handed) with no neurological, psychiatric or hearing disorder and no medication. Behavioral data exist for all 86; EEG for 65, ECG and PPG for 83, pupillometry for 84."
+      },
+      "recording": [
+        "EEG (64 channels, active electrodes, actiCHamp, 1000 Hz, FCz reference)",
+        "ECG (one channel, wrist electrodes) and finger PPG through the auxiliary inputs",
+        "Pupillometry and gaze (Pupil Labs wearable eye tracker, 120 Hz)",
+        "Spoken recall (computer microphone)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The game model does not say that the list lengths are fixed at 5, 9 and 13 and mixed at random, most of them beyond span, rather than increased until recall fails; that is in the settings and manipulations. Nor does it say that the memory trials share their blocks with passive-listening trials of the same digits, which are modeled as a separate entry.",
+      "notes": "Not stated in the paper: how the digit sequences were drawn and whether digits could repeat within a sequence, whether any sequence was used twice, the wording and sense of the instruction (Fig. 1 shows it as words on the screen), any emphasis on speed or accuracy, payment, feedback, and what happened when recall ended before the window closed. The instruction duration (1 s) is read from Fig. 1. Dataset files against the paper: the paper (Data Records) says three EEG recordings were lost to technical failure and 19 to a misplaced cap, which makes 22 and would leave 64, yet it gives 65 EEG recordings; README.md line 14 and the EEG_excluded column of participants.tsv list 21 participants without EEG, which agrees with 65. dataset_description.json lines 8-13 list four authors, without Niko A. Busch, who is the fifth author of the paper. participants.tsv ages run from 18 to 44 (mean 20.53, SD 3.90), which agrees with the paper's 20.5 and 3.9; the paper gives no range. Sex, handedness and dominant eye counts in participants.tsv match Table 1. The paper cites OpenNeuro version 1.0.2; the mirror holds 1.0.6, whose CHANGES add references and the behavioral file of sub-094."
+    },
+    {
+      "task_label": "Digit span task, control condition (passive listening)",
+      "experiment": "The control condition of the working memory task: in each of 9 blocks, a run of 3 control trials (one per load) comes before and after the 12 memory trials.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003838",
+          "task_label": "memory",
+          "note": "The label names the whole working memory recording, which holds the memory trials and the passive-listening control trials in the same blocks; it is linked from both entries. The label is named for the memory condition."
+        }
+      ],
+      "summary": "After an exclamation mark with the spoken word 'begin' and the instruction to just listen, the participant hears 5, 9 or 13 spoken digits, one every 2 s, while looking at a fixation cross, without trying to remember them. Nothing is asked afterwards; after a 3-s pause the next trial follows.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "Moreover, we introduced a control condition with passive listening to differentiate pure WM processes from auditory perceptual processes."
+          }
+        ],
+        "reasoning": "The participant only listens to the digits, is told not to memorize them, and gives no response or report; the measures are the physiological reactions. That is Experience passively."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            }
+          ],
+          "reasoning": "The participant is told to just listen to the digits; listening is covered by attend."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            }
+          ],
+          "reasoning": "The delay after the digits is followed at once by the intertrial interval; nothing is asked."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no payment or reward, and nothing is asked of the participant to be scored."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Every control trial has the same parts."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The digits are spoken; the instruction to just listen is shown on the screen according to Fig. 1."
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers",
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The digits were presented with a female voice in Russian."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The material is spoken digits; the cue that says what to do on the trial is the phrase Just listen. The start signal and the fixation cross are left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "Two loudspeakers were placed on the sides of the monitor with 84 cm between them"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The distance to the monitor was 80 cm."
+            }
+          ],
+          "reasoning": "The digits come from two loudspeakers beside the monitor; the instruction and fixation cross are on the monitor. No response is collected."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            }
+          ],
+          "reasoning": "Each trial runs for a set time and the next follows after the intertrial interval. Control trials come in runs of three, one per load, apart from the memory trials; the paper does not say in what order the loads came within a run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is answered, so there is nothing to give feedback on."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The luminance in the room was set to 380 lux."
+            }
+          ],
+          "reasoning": "A laboratory room with controlled light; the laboratory is the default and gets no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "3 ambidextrous, 6 left-, 77 right-handed 25 left, 61 right 74 females, 12 males"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, age column (rows sub-017, sub-021, sub-061)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 20.5 years with a standard deviation of 3.9 and no range, so most participants are young adults. The age column of participants.tsv runs from 18 to 44, and three participants are older than 30 (44, 36 and 37), so adults are listed as well. No group is defined by a diagnosis: neurological, psychiatric and hearing disorders were excluded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "5, 9 or 13",
+          "unit": "digits",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_onset_asynchrony",
+          "value": "2",
+          "unit": "s (digit to digit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "664 mean (462-813)",
+          "unit": "ms (spoken digit)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "500",
+          "unit": "ms (exclamation mark with the spoken word 'begin')",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "5",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            }
+          ],
+          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "54 (6 per block, 18 per load); 3 practice trials",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "There were 9 blocks in total with 54 passive listening and 108 memory trials overall."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the main WM task, each participant completed 6 practice trials (3 passive listening and 3 memory trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "10",
+          "unit": "digits (0 to 9)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "70",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The measured loudness of the digit sounds was 70 dB SPL."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Digits 0 to 9 spoken in Russian by a recorded female voice from two loudspeakers beside the monitor; the instruction 'Just listen' on the screen; a fixation cross.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "An exclamation mark appears for 0.5 s while a recorded voice says 'begin'.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "indicating the start of the trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The instruction to just listen, without trying to memorize, appears (1 s in Fig. 1).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": "Just listen Memorize"
+            }
+          ],
+          "reasoning": "The duration and the on-screen form come from Fig. 1."
+        },
+        {
+          "text": "A 3-s baseline follows, with a fixation cross on the screen that the participant looks at.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The instruction was followed by a three-second baseline period."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "During the baseline, encoding, and retention intervals, participants were fixating a cross (1.2 cm in diameter) on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "5, 9 or 13 digits are spoken, one every 2 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 3-s delay follows the last digit, then at once a 5-s intertrial interval; nothing is recalled.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Load: 5, 9 or 13 digits (one of each in every run of 3 control trials)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Condition: memorize or just listen; this entry is the control level",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "Moreover, we introduced a control condition with passive listening to differentiate pure WM processes from auditory perceptual processes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Pupil size over the trial, against the memory condition (a sustained downward trend in passive listening)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Pupillometry",
+              "quote": "we observed an increase in pupil size in the active memory condition, and a sustained downward trend during passive listening"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG: frontal midline theta and N1-P2 event-related potentials to the digits, against the memory condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG",
+              "quote": "we observed an increase in frontal midline theta activity at around 6 Hz in the memory condition compared to the control condition"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG",
+              "quote": "Event-related potentials in response to the verbal material demonstrated clearly visible early N1-P2 components with near zero baseline amplitude"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is listening to digit lists without a test. It is the control condition of the Digit Span task (hedtsk_digit_span) here, with the same material and timing, but with no study instruction and no recall it is a different game."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "Moreover, we introduced a control condition with passive listening to differentiate pure WM processes from auditory perceptual processes."
+            }
+          ],
+          "reasoning": "The authors introduced the condition to capture auditory perceptual processes."
+        },
+        {
+          "process_id": "hed_speech_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The digits were presented with a female voice in Russian."
+            }
+          ],
+          "reasoning": "The digits are spoken words; the process id is the coder's choice."
+        }
+      ],
+      "participants": {
+        "n": 86,
+        "description": "86 healthy Russian native speakers (74 female, 12 male; mean age 20.5, SD 3.9; 77 right-handed) with no neurological, psychiatric or hearing disorder and no medication. Behavioral data exist for all 86; EEG for 65, ECG and PPG for 83, pupillometry for 84."
+      },
+      "recording": [
+        "EEG (64 channels, active electrodes, actiCHamp, 1000 Hz, FCz reference)",
+        "ECG (one channel, wrist electrodes) and finger PPG through the auxiliary inputs",
+        "Pupillometry and gaze (Pupil Labs wearable eye tracker, 120 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "This control condition is modeled as its own game, Experience passively, with no catalog task; the model does not tie it to the memory trials it controls for beyond the shared dataset label and session.",
+      "notes": "Not stated in the paper: in what order the three loads came within a run of control trials, whether the participants were checked for not memorizing, and the wording and sense of the instruction (Fig. 1 shows it as words on the screen). The behavioral files hold only memory trials (Data Records; README.md line 6). Dataset files against the paper: see the notes of the memory condition (EEG count; author list); nothing differs for the control trials themselves."
+    },
+    {
+      "task_label": "Resting state, eyes closed",
+      "experiment": "The first part of the single session, before the instructions for the working memory task.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003838",
+          "task_label": "rest",
+          "note": ""
+        }
+      ],
+      "summary": "The participant sits in a comfortable chair with the eyes closed and sits still for 4 minutes while EEG, ECG and PPG are recorded.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task and procedure",
+            "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
+          }
+        ],
+        "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost; the participant rests because asked to."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "One unbroken recording."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
+            }
+          ],
+          "reasoning": "Nothing is presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
+            }
+          ],
+          "reasoning": "Nothing is presented."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
+            }
+          ],
+          "reasoning": "Nothing is presented and no response is collected."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+            }
+          ],
+          "reasoning": "One 4-minute recording with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is answered."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Recording setup",
+              "quote": "The luminance in the room was set to 380 lux."
+            }
+          ],
+          "reasoning": "A laboratory room; the default, no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "3 ambidextrous, 6 left-, 77 right-handed 25 left, 61 right 74 females, 12 males"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv, age column (rows sub-017, sub-021, sub-061)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives a mean age of 20.5 years with a standard deviation of 3.9 and no range, so most participants are young adults. The age column of participants.tsv runs from 18 to 44, and three participants are older than 30 (44, 36 and 37), so adults are listed as well. No group is defined by a diagnosis: neurological, psychiatric and hearing disorders were excluded."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "recorded during 4 minutes of eyes-closed resting"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the eyes are closed and nothing is presented.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a comfortable chair, closes the eyes and sits still for 4 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "Heart rate from ECG and PPG at rest, against the task",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, ECG and PPG",
+              "quote": "fell within the normal range in the resting state"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Resting EEG, ECG and PPG are shared; there is no resting pupillometry",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "data are available during resting state with eyes closed (“rest” task) and during the working memory task (“memory” task)."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "There is no resting state data for pupillometry."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes-closed rest for 4 minutes before the task, as a baseline; eye state is a manipulation of the standard form."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 86,
+        "description": "86 healthy Russian native speakers (74 female, 12 male; mean age 20.5, SD 3.9; 77 right-handed) with no neurological, psychiatric or hearing disorder and no medication. Behavioral data exist for all 86; EEG for 65, ECG and PPG for 83, pupillometry for 84."
+      },
+      "recording": [
+        "EEG (64 channels, active electrodes, actiCHamp, 1000 Hz, FCz reference)",
+        "ECG (one channel, wrist electrodes) and finger PPG through the auxiliary inputs"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: whether anything was on the screen during the rest, whether the participants were told to stay awake or what to think about, and whether drowsiness was checked. Dataset files against the paper: README.md line 3 and the paper agree on 4 minutes of eyes-closed rest; no contradiction found."
+    }
+  ]
+}

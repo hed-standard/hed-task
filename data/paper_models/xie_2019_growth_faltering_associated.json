@@ -1,0 +1,530 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Xie, W., Jensen, S. K. G., Wade, M., Kumar, S., Westerlund, A., Kakon, S. H., Haque, R., Petri, W. A., & Nelson, C. A. (2019). Growth faltering is associated with altered brain functional connectivity and cognitive outcomes in urban Bangladeshi children exposed to early adversity. BMC Medicine, 17(1), 199.",
+    "doi": "10.1186/s12916-019-1431-5",
+    "pmid": "",
+    "url": "https://doi.org/10.1186/s12916-019-1431-5",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on002181",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on002181",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds002181",
+        "url": "https://openneuro.org/datasets/ds002181",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_on": "2026-12-09",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (BMC Medicine 2019); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Additional file 1 of the paper: supplemental methods (EEG artifact processing, FC pipeline) and results. Not available as text; the task itself is described in the main paper.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on002181 (OpenNeuro ds002181): cohorts by participant number and the screensaver viewing.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on002181: participant_id, age in months, sex.",
+      "read": "full_text",
+      "read_on": "2026-12-09"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG visit",
+      "description": "One EEG visit per child, at 6 months for the infant cohort and at 36 months for the toddler cohort. The only task is the 2-minute screensaver recording; at the same visit the mother was interviewed (Family Care Indicators) and the child's head circumference was measured. Length or height was measured at 3, 4.5 and 6 months (infants) or 24, 30 and 36 months (toddlers), the last at the EEG age; the paper does not say whether at the same visit. Cognition was tested later (MSEL at 27 months, WPPSI-III at 48 months); none of these is modeled.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, EEG data collection and processing",
+          "quote": "The EEG data were collected at 6 months (M = 6.09, SD = .13) for the infant cohort and at 36 months for the toddler cohort (M = 36.88, SD = .19)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Cognitive assessment",
+          "quote": "Cognitive outcome of the infant cohort was assessed with the Mullen Scales of Early Learning (MSEL) at 27 months"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Cognitive assessment",
+          "quote": "The cognitive outcome of the toddler cohort was assessed with the Wechsler Preschool and Primary Scale of Intelligence (WPPSI-III) at 48 months"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Covariates",
+          "quote": "Family caregiving activities were also assessed at the time of the EEG assessment via maternal interviews using the Family Care Indicators (FCI)"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Covariates",
+          "quote": "Finally, head circumference was measured in centimeters at the time of the EEG data collection."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "The final infant sample consisted of 92 (40M/52F) children whose growth data were collected at 3, 4.5, and 6 months. The final toddler sample consisted of 118 (65M/53F) children whose growth data were collected at 24, 30, and 36 months."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README",
+          "quote": "The children were watching screen savers for 2 minutes."
+        }
+      ],
+      "reasoning": "Only one task is recorded, so there is no order of parts to set.",
+      "parts": [
+        {
+          "what": "screensaver viewing during EEG",
+          "task_label": "Screensaver viewing (dataset label Baseline)",
+          "catalog_task": "",
+          "note": "2 minutes."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Screensaver viewing (dataset label Baseline)",
+      "experiment": "The only EEG recording of the study: infants of the infant cohort at 6 months and children of the toddler cohort at 36 months, one recording each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on002181",
+          "task_label": "Baseline",
+          "note": "One label for both cohorts; the participant number says the cohort (below 2000 the 36-month cohort, above 2000 the 6-month cohort)."
+        }
+      ],
+      "summary": "Infants of 6 months and children of 36 months watch a screensaver of abstract shapes with soothing sounds for 2 minutes while EEG is recorded. Nothing is asked of them.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG data collection and processing",
+            "quote": "EEG was recorded from a 128-channel HydroCel Geodesic Sensor Net (HGSN) that was connected to a NetAmps 300 amplifier (Electrical Geodesic Inc., Eugene, OR) while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+          },
+          {
+            "source": "paper",
+            "where": "Background",
+            "quote": "resting-state (baseline) EEG data were collected at 6 months"
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README",
+            "quote": "These are the EEG baseline data used in the study on the association between stunting and EEG brain functional connectivity in Bangladeshi children (https://doi.org/10.1101/447722)."
+          }
+        ],
+        "reasoning": "A display with sound is presented and the children only watch it; no judgment, choice or response is asked and the measure is the EEG during it. The paper calls the recording resting-state (baseline), but something is presented, so it is Experience passively, not Hold a state (Rest)."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "No instruction is reported. Infants of 6 months cannot be instructed, and the screensaver serves to keep the child looking and still rather than to set a job. The 36-month-olds may have been told to watch, which would be attend, but the paper does not say so; the inference holds for the infant cohort only, and for the toddler cohort the answer is an assumption from the paper's silence."
+        },
+        "report_after": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No question or rating after the recording is described, and the infants could not give one."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "Nothing is asked of the children and nothing is won or lost; they only watch the screensaver."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG data collection and processing",
+            "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+          }
+        ],
+        "reasoning": "One continuous 2-minute display; no parts are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "The screensaver is seen and its sounds are heard."
+        },
+        "stimulus_type": {
+          "value": [
+            "video",
+            "abstract_patterns"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "A screensaver is a moving animated display, which video covers, and its content is abstract shapes with no meaning, which abstract_patterns covers (shapes is for simple geometric forms, which the paper does not say they were). The paper does not say what the soothing sounds were, so no sound type is listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nobody is misled; nothing is asked or reported."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "A screensaver runs on a computer display. The device that played the sounds is not stated, so none is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "The filtered data were then segmented into 1-s epochs"
+            }
+          ],
+          "reasoning": "One unbroken 2-minute recording; the 1-s epochs are cut in the analysis, not trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "infants",
+            "children"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "The EEG data were collected at 6 months (M = 6.09, SD = .13) for the infant cohort and at 36 months for the toddler cohort (M = 36.88, SD = .19)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final infant sample consisted of 92 (40M/52F) children whose growth data were collected at 3, 4.5, and 6 months."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "The final toddler sample consisted of 118 (65M/53F) children whose growth data were collected at 24, 30, and 36 months."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README",
+              "quote": "Data with an ID <  2000 were collected for a cohort of  36-month-old toddlers, and those with an ID > 2000 were collected for a cohort of 6-month-old infants."
+            }
+          ],
+          "reasoning": "The infant cohort was recorded at 6 months (infants) and the toddler cohort at 36 months (children, about 2 to 12 years). Both groups were children from an urban slum in Dhaka, Bangladesh, screened for neurological and sensory problems; they are not a patient group."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "their EEG data were excluded due to insufficient (< 60s out of 120s) clean data (N = 16) after artifact rejection"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A computer screensaver of moving abstract shapes with soothing sounds.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The child is fitted with a 128-channel EEG net.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "EEG was recorded from a 128-channel HydroCel Geodesic Sensor Net (HGSN) that was connected to a NetAmps 300 amplifier (Electrical Geodesic Inc., Eugene, OR) while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The child watches a screensaver of abstract shapes with soothing sounds for 2 minutes while EEG is recorded; nothing is asked of the child.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Age cohort: 6 months (infant cohort), 36 months (toddler cohort)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "The EEG data were collected at 6 months (M = 6.09, SD = .13) for the infant cohort and at 36 months for the toddler cohort (M = 36.88, SD = .19)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whole-brain functional connectivity between 48 cortical regions (weighted phase lag index) in source space, in the theta, alpha, beta and gamma bands",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG FC analysis in the source space",
+              "quote": "Whole-brain FC between the 48 ROIs was estimated using the weighted phase lag index (wPLI [36])"
+            },
+            {
+              "source": "paper",
+              "where": "Background",
+              "quote": "Brain FC in the theta, alpha, and beta frequency bands were examined because activation in these bands is commonly used to study the neural correlates of cognitive development"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Peak frequency of the whole-brain functional connectivity spectrum",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Child growth and brain FC",
+              "quote": "The peak frequency picked up by the “findpeaks.m” function in MATLAB was analyzed as a function of HAZ for the two cohorts"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Functional connectivity within and between the frontal, temporal, parietal and occipital lobes in the theta and beta bands (exploratory)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG FC analysis in the source space",
+              "quote": "The 48 ROIs were further categorized into four different lobes—frontal (F), temporal (T), parietal (P), and occipital (O), and the FC within and between the four lobes (i.e., FF, FT, FP, FO, TT, TP, TO, PP, PO, OO) were calculated"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Child growth and FC within/between brain lobes",
+              "quote": "Exploratory analyses were conducted to examine whether FC in the theta and beta bands within and between the four brain lobes varied as a function of HAZ."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The paper calls the recording resting-state (baseline), but a screensaver with sounds is shown, so it is not the catalog Rest Task (Hold a state, nothing presented). No catalog task is free watching of a non-task display with no instruction, no judgment and no report; the Langer 2017 model treats movie watching the same way."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            }
+          ],
+          "reasoning": "The children take in a moving visual display; the paper names no process for the recording."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "synchronization in this band was suppressed during the experiment when children were watching (attending to) a screensaver with abstract shapes"
+            }
+          ],
+          "reasoning": "The authors describe the children as attending to the screensaver throughout, which is why they expect alpha to be suppressed; they do not name the process."
+        }
+      ],
+      "participants": {
+        "n": 210,
+        "description": "Final samples: 92 infants (40M/52F) recorded at 6 months and 118 children (65M/53F) recorded at 36 months, from an urban slum in Dhaka, Bangladesh; each cohort originally held 130. The dataset participants.tsv lists 103 infants and 123 toddlers."
+      },
+      "recording": [
+        "EEG (128 channels)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game model has no way to say that the display is there to keep a young child looking and still rather than to be processed; Experience passively with no instruction is the closest it comes, and the paper itself treats the recording as a resting baseline.",
+      "notes": "Not stated in the paper: what the soothing sounds were, how they were played, the screen and viewing distance, whether the child sat on a caregiver's lap, any instruction to the 36-month-olds, and whether the screensaver was the same for both cohorts. The instruction answer none rests on the age of the infants; for the toddlers it may have been attend. The dataset names the preprint (doi 10.1101/447722); this model cites the published paper. Dataset files that differ from the paper: participants.tsv lists 226 participants (123 with IDs below 2000, the 36-month cohort, and 103 above 2000, the 6-month cohort), where the paper's final samples are 118 and 92 out of 130 each; the paper excluded 16 children for too little clean EEG and 34 for missing growth or EEG data, so the dataset seems to hold recordings of children later excluded (a guess). participants.tsv gives sex as n/a for all 226 participants, where the paper gives sex counts. The local dataset mirror holds no task-* files; the label Baseline is taken from the NEMAR task table."
+    }
+  ]
+}
