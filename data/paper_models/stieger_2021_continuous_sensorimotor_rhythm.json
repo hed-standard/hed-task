@@ -486,9 +486,9 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s blank screen between trials",
-          "basis": "stated",
+          "value": "3",
+          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -499,9 +499,14 @@
               "source": "paper",
               "where": "Methods, BCI recordings",
               "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_alternatives",
@@ -1157,9 +1162,9 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s blank screen between trials",
-          "basis": "stated",
+          "value": "3",
+          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1170,9 +1175,14 @@
               "source": "paper",
               "where": "Methods, BCI recordings",
               "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_alternatives",
@@ -1828,9 +1838,9 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s blank screen between trials",
-          "basis": "stated",
+          "value": "3",
+          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1841,9 +1851,14 @@
               "source": "paper",
               "where": "Methods, BCI recordings",
               "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_alternatives",

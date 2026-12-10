@@ -947,6 +947,20 @@
           "reasoning": ""
         },
         {
+          "setting": "presentation_duration",
+          "value": "1",
+          "unit": "s (feedback, shown only after a slow or wrong response)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
+            }
+          ],
+          "reasoning": "The duration is printed in Figure 1; the text of the paper does not give it."
+        },
+        {
           "setting": "response_deadline",
           "value": "500 from target onset (responses recorded up to 1000)",
           "unit": "ms",
@@ -967,17 +981,27 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
+          "value": "1.5",
+          "unit": "s (a blank screen of 1, then the 500 ms fixation point)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Go/No-Go task",
               "quote": "The intertrial interval was 1 s."
+            },
+            {
+              "source": "paper",
+              "where": "Go/No-Go task",
+              "quote": "trial began with a fixation point that was presented for 500 ms in the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
             }
           ],
-          "reasoning": "The paper calls it the intertrial interval. It does not say whether the 1 s runs from the end of the 1-s response window or includes the 500-ms fixation point."
+          "reasoning": "The paper's intertrial interval of 1 s is a blank screen that follows the response, or the 1 s of feedback when a response is slow or wrong; the fixation point then opens the next trial. Figure 1 shows the sequence: fixation point 500 ms, letter 100 ms, response, feedback for 1 s (only after a slow or wrong response), blank screen 1 s. The fixation point only prepares for the letter, so it is counted in the time between trials. The value is the sum of the two stated durations."
         },
         {
           "setting": "block_duration",
@@ -1085,7 +1109,7 @@
           "reasoning": ""
         },
         {
-          "text": "A response later than 500 ms brings a 'Too slow!' message; an error brings feedback. Correct responses get no feedback in the critical trials.",
+          "text": "A response later than 500 ms brings a 'Too slow!' message; an error brings feedback. The feedback is shown for 1 s. Correct responses get no feedback in the critical trials.",
           "basis": "stated",
           "evidence": [
             {
@@ -1102,12 +1126,17 @@
               "source": "paper",
               "where": "Go/No-Go task",
               "quote": "Feedback on correct responses was provided during practice trials, but not critical trials."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The 1 s length of the feedback is from Figure 1."
         },
         {
-          "text": "The next trial follows after a 1-s intertrial interval; 500 trials, 80% go and 20% no-go, with a 2-min break halfway (about 15 min).",
+          "text": "A blank screen follows for 1 s (the paper's intertrial interval), then the fixation point of the next trial; 500 trials, 80% go and 20% no-go, with a 2-min break halfway (about 15 min).",
           "basis": "stated",
           "evidence": [
             {
@@ -1124,9 +1153,14 @@
               "source": "paper",
               "where": "Go/No-Go task",
               "quote": "Participants received a 2-min break halfway through the task, and the entire task took approximately 15 min to complete."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
             }
           ],
-          "reasoning": ""
+          "reasoning": "Figure 1 shows the sequence: fixation point 500 ms, letter 100 ms, response, feedback for 1 s (only after a slow or wrong response), blank screen 1 s."
         }
       ],
       "manipulations": [

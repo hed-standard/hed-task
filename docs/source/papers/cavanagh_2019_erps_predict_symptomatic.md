@@ -176,7 +176,7 @@ The participant rests while EEG is recorded. Known only from the dataset README 
 
 ### Relation to the catalog
 
-**Unclear; compared with [Rest Task](../tasks/hedtsk_rest.md).** The sources say only that rest data are included: not the eye state, duration, instruction or place in the session, so whether this is the standard form of the Rest task cannot be checked.
+**Unclear; compared with [Rest Task](../tasks/hedtsk_rest.md).** The README says only that rest data are included; the events files show eyes-open and eyes-closed periods interspersed (the NEMAR copy of on003522, seen 2026-12-10). Their duration and the instruction are not known, so whether this is the standard form of the Rest task cannot be checked.
 
 The model does not differ from the standard form on any answer.
 
@@ -213,7 +213,7 @@ and *no value fits* means the answer was left empty.
 
 ### Notes
 
-The paper does not mention a rest recording. This entry is modeled from the dataset files only, by the rule decided on 2026-12-09 for a rest recording that only the dataset describes; every answer of this entry rests on the dataset files. The on003522 README says only that rest data are included: eye state, duration, instruction, and whether rest came before or after the oddball are not stated. The README of the related dataset on003490 (same oddball task, Parkinson's sample) describes instructed one-minute eyes-open and eyes-closed spans before the task; that this dataset followed the same protocol is a guess and is not used as evidence. That the rest data are in the ThreeStimAuditoryOddball files was inferred from the dataset having no other label; the data files were not checked.
+The paper does not mention a rest recording. This entry is modeled from the dataset files only, by the rule decided on 2026-12-09 for a rest recording that only the dataset describes; every answer of this entry rests on the dataset files. The on003522 README says only that rest data are included: the duration of the periods, the instruction, and where the periods fall in the session are not stated. The README of the related dataset on003490 (same oddball task, Parkinson's sample) describes instructed one-minute eyes-open and eyes-closed spans before the task; that this dataset followed the same protocol is a guess and is not used as evidence. That the rest data are in the ThreeStimAuditoryOddball files is confirmed: The events.tsv files of the NEMAR copy of the dataset (on003522) carry the oddball label and hold eyes-open and eyes-closed rest periods interspersed (seen 2026-12-10).
 
 ## Checker notes
 

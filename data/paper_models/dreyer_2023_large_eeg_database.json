@@ -896,17 +896,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "1.5-3.5, random",
-          "unit": "s (black screen; the green cross then opens the next trial)",
-          "basis": "stated",
+          "value": "4.5-6.5",
+          "unit": "s (a black screen of 1.5-3.5, random, then a green cross for 2 and an acoustic signal 1 before the arrow)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Run procedure",
               "quote": "Then the screen turned black again after 8 seconds until the next trial begin, starting randomly between 1.5 to 3.5 seconds later."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
             }
           ],
-          "reasoning": "The 8-s trial runs from the green cross to the end of the feedback; the black screen between trials is the intertrial interval."
+          "reasoning": "The paper's 8-s trial starts at the green cross, and it gives 1.5-3.5 s of black screen between trials. The cross and the acoustic signal only prepare for the trial; the arrow, 3 s after the cross appears, is the first event that says what to do, so those 3 s are counted in the time between trials. The value is the sum of the stated parts."
         },
         {
           "setting": "display_update_interval",

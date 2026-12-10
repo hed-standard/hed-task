@@ -958,17 +958,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
+          "value": "1000",
+          "unit": "ms (an interval of 500, then the fixation spot alone for 500)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Paradigm #2, Stimuli & Experimental Design",
               "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper gives an inter-trial interval of 500 ms and, separately, 500 ms of the fixation spot alone at the start of each trial. The spot only prepares for the gratings, so it is counted in the time between trials. The value is the sum of the two stated durations."
         }
       ],
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",

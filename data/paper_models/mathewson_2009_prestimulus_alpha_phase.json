@@ -523,17 +523,37 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "1500",
-          "unit": "ms (response window from the mask to the next fixation cross)",
+          "value": "2147",
+          "unit": "ms (1500 from the mask to the next fixation cross, the cross for 247, then a blank screen for 400)",
           "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Stimuli and procedures",
               "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The dark gray target disk was then centrally presented for 11.7 ms with a 47.0 ms interstimulus interval (ISI) before the dark gray annulus mask appeared for 23.4 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "these timings represent multiples of 11.7 ms, which is the duration of one frame at an 85Hz refresh rate"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and procedures",
+              "quote": "The fixation cross was followed by a blank screen lasting 400 ms."
             }
           ],
-          "reasoning": "The next fixation cross comes at a fixed time after the mask, independent of the response, so the response window is the time between trials."
+          "reasoning": "The next fixation cross comes at a fixed 1500 ms after the mask, whenever the response is made, so the time between trials is given from the mask. The fixation cross and the blank screen before the target only prepare for the target (the cross does not predict whether a target comes), so they are counted. The value is the sum of the stated durations."
         },
         {
           "setting": "proportion_congruent",

@@ -634,17 +634,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "5",
-          "unit": "s",
-          "basis": "stated",
+          "value": "5.5",
+          "unit": "s (the 5 s interval after retrieval, then a 0.5 s exclamation mark with the spoken word 'begin')",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task and procedure",
               "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper's ITI of 5 s is followed by the exclamation mark and the word 'begin', which only announce the trial. The instruction to memorize or to listen comes next and is the first event that says something about the trial, so the 3-s baseline after it belongs to the trial. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_trials",
@@ -1361,17 +1366,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "5",
-          "unit": "s",
-          "basis": "stated",
+          "value": "5.5",
+          "unit": "s (the 5 s interval after the delay, then a 0.5 s exclamation mark with the spoken word 'begin')",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task and procedure",
               "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
             }
           ],
-          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit."
+          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit. It is followed by the exclamation mark and the word 'begin', which only announce the trial; the instruction to listen comes next and is the first event that says something about the trial. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_trials",

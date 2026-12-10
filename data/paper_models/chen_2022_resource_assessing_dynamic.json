@@ -2323,7 +2323,7 @@
         {
           "dataset_id": "on003766",
           "task_label": "resting",
-          "note": "The paper and the dataset call it resting state; the instruction is to look at a fixation cross, so the entry is matched to the Fixate Task."
+          "note": "The paper and the dataset call it resting state; the participants were asked to look at a fixation cross."
         }
       ],
       "summary": "The participant looks at a fixation cross in the middle of the screen for 7 seconds, then at a blank screen for 1 second, 50 times in each of two blocks with a 2-minute break between them, while EEG is recorded.",
@@ -2643,9 +2643,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_fixate",
+        "hedtsk_id": "hedtsk_rest",
         "hedvar_id": "",
-        "note": "Matched to the Fixate Task, not the Rest Task, because the instruction is to look at the cross (the catalog's own distinction between the two). It differs from the standard form in that the cross is shown in 7-s trials separated by 1-s blanks rather than throughout a block."
+        "note": "The paper calls the recording resting state and gaze is not monitored, so it is the Rest Task and not the Fixate Task, although the participants were asked to look at the cross. It differs from the standard form in that the cross is shown in 7-s trials separated by 1-s blanks rather than throughout a block."
       },
       "processes": [
         {
@@ -2672,7 +2672,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper and the dataset call this resting state, and the session in this model lists it as a part with catalog task hedtsk_rest; the entry is matched to hedtsk_fixate instead because the participants were asked to look at the cross. Kay may prefer hedtsk_rest; the game type is Hold a state either way. Not stated: whether gaze was monitored, the exact instruction beyond looking at the cross, and whether the eyes were to stay open during the 1-s blanks. The dataset files say nothing about this recording beyond its label and the word resting-state."
+      "notes": "The paper and the dataset call this resting state. It is matched to hedtsk_rest although the participants were asked to look at the cross: an eyes-open rest with a fixation mark, called resting state and with gaze not monitored, is the Rest Task. Not stated: whether gaze was monitored, the exact instruction beyond looking at the cross, and whether the eyes were to stay open during the 1-s blanks. The dataset files say nothing about this recording beyond its label and the word resting-state."
     }
   ]
 }

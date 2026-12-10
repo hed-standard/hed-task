@@ -56,11 +56,6 @@ least one of the listed variables, and it records at least one of the listed mea
     - Fixation breaks during the other task's trials
 ```
 
-## Studies compared with this task
-
-- [Chen et al. (2022)](../papers/chen_2022_resource_assessing_dynamic.md), Resting state with a timed fixation cross (dataset label resting): new variant; 1 difference (draft model)
-- [Gifford et al. (2022)](../papers/gifford_2022_large_rich_eeg.md), Resting state with central fixation (dataset label rest): standard form; 0 differences (draft model)
-
 ## Cognitive processes
 
 This task is designed to engage the following processes:

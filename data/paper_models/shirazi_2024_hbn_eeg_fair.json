@@ -1172,17 +1172,22 @@
         },
         {
           "setting": "intertrial_interval",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
+          "value": "1000",
+          "unit": "ms (an interval of 500, then the fixation spot alone for 500)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "langer_2017",
               "where": "Paradigm #2, Stimuli & Experimental Design",
               "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
             }
           ],
-          "reasoning": "From Langer 2017. The 500 ms fixation spot that opens each trial is part of the trial."
+          "reasoning": "From Langer 2017, which gives an inter-trial interval of 500 ms and, separately, 500 ms of the fixation spot alone at the start of each trial. The spot only prepares for the gratings, so it is counted in the time between trials. The value is the sum of the two stated durations."
         },
         {
           "setting": "eccentricity",
