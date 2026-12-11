@@ -1,7 +1,7 @@
 # Brandmeyer and Delorme (2020)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Brandmeyer, T., &amp; Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.

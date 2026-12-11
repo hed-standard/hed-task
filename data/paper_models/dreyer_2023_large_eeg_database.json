@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -418,7 +418,7 @@
           "reasoning": ""
         }
       ],
-      "material": "A fixation cross on the screen during the eyes-open block; nothing during the eyes-closed block.",
+      "material": "A fixation cross on the screen during the baselines (the paper does not say whether it stays on during the eyes-closed block).",
       "combined_with": [],
       "procedure": [
         {
@@ -527,7 +527,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "Hold a state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.",
-      "notes": "The fixation cross comes from the paper's description of the baseline scenario, which displays a fixation cross for the 3 min; the paper does not say whether the cross stays on during the eyes-closed block. The paper does not analyse the baselines. The paper's data record has the two baselines as separate recordings; NEMAR dataset nm000250 has only the label imagery, and its README gives 6 runs per session (line 16), so the baselines appear not to be in it, although the README (line 54) lists resting_state among its tasks. The entry is therefore linked to no dataset label."
+      "notes": "The fixation cross comes from the paper's description of the baseline scenario, which displays a fixation cross for the 3 min; the paper does not say whether the cross stays on during the eyes-closed block. The paper does not analyse the baselines. The paper's data record has the two baselines as separate recordings; NEMAR dataset nm000250 has only the label imagery and holds only the six task runs: its file listing has events files with the acquisition labels R1acquisition, R2acquisition, R3online, R4online, R5online and R6online, six per subject (four for sub-59, who left before runs 5 and 6), and no file with an eyes-open, eyes-closed, baseline or rest label; its README gives 6 runs per session (line 16) of 420 s each (lines 96-97). The eyes-open and eyes-closed baselines of the Zenodo deposit were not converted. The resting_state in the README task list (line 54) is a generated field and names no recording. The entry is therefore linked to no dataset label."
     },
     {
       "task_label": "Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery)",
@@ -536,7 +536,7 @@
         {
           "dataset_id": "nm000250",
           "task_label": "imagery",
-          "note": "The label holds the six runs (two calibration runs with sham feedback, four online training runs); the dataset README gives 6 runs per session. The eyes-open and eyes-closed baselines are not under this label as far as the README shows."
+          "note": "The label holds the six runs (two calibration runs with sham feedback, four online training runs); the dataset README gives 6 runs per session. The NEMAR conversion holds only these six runs (acquisition labels R1acquisition to R6online, six per subject, four for sub-59); the eyes-open and eyes-closed baselines of the Zenodo deposit were not converted, and the resting_state in the README task list (line 54) names no recording."
         }
       ],
       "summary": "On each trial a red arrow points left or right and the participant imagines moving that hand without moving. A blue bar on the side of the cued hand then grows with how sure the decoder is that the cued hand is being imagined, and the participant tries to make it as long as possible; in the first two runs the bar is a replay from another participant.",
@@ -676,7 +676,7 @@
             "tones",
             "shapes"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -882,7 +882,7 @@
         },
         {
           "setting": "stimulus_onset_asynchrony",
-          "value": "2 (green cross to acoustic signal); 1 (acoustic signal to arrow)",
+          "value": "1 (acoustic signal to arrow); 1.25 (arrow to feedback bar)",
           "unit": "s",
           "basis": "stated",
           "evidence": [
@@ -890,9 +890,14 @@
               "source": "paper",
               "where": "Methods, Run procedure",
               "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "From t = 4.25 s, the visual feedback was continuously provided (blue bar varying in length)."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The green cross is a fixation mark, not a stimulus, so the 2 s from cross to sound is not counted here; it is part of the intertrial interval."
         },
         {
           "setting": "intertrial_interval",
@@ -1205,7 +1210,7 @@
           "reasoning": ""
         },
         {
-          "text": "Frequency band selection for the decoder, between participants: the Blankertz heuristic (Dataset A, and C83 and C85) or a variant constrained to a band wider than 3.5 Hz with a mean below 16 Hz (Dataset B and the other four of C)",
+          "text": "Frequency band selection for the decoder, between participants: the Blankertz heuristic (Dataset A) or the Benaroch variant, constrained to a band wider than 3.5 Hz with a mean below 16 Hz (Datasets B and C)",
           "basis": "stated",
           "evidence": [
             {
@@ -1219,7 +1224,7 @@
               "quote": "For the variant algorithm, we added constraints11 to the algorithm by imposing a Most Discriminant Frequency Band (MDFB) width greater than 3.5 Hz and a MDFB mean below 16 Hz"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper gives the split by dataset. Participants C83 and C85 of Dataset C ran the Dataset A study (Pillette et al.) and were recorded with the Dataset A software, so they may have had the Blankertz heuristic, but the paper assigns the variant to all of Dataset C; the per-participant .cfg files of the Zenodo deposit would settle it."
         }
       ],
       "measurements": [

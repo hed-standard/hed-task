@@ -1,7 +1,7 @@
 # Kaifosh et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Kaifosh, P., Reardon, T. R., &amp; CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645, 702-711.

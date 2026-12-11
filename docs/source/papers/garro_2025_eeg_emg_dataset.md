@@ -1,7 +1,7 @@
 # Garro et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., &amp; Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.

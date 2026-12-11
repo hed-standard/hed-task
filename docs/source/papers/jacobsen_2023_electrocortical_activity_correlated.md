@@ -1,7 +1,7 @@
 # Jacobsen and Ferris (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-06 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-06 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Jacobsen, N. A., &amp; Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.

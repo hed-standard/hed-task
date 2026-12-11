@@ -1,7 +1,7 @@
 # Frank et al. (2005)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Frank, M. J., Woroch, B. S., &amp; Curran, T. (2005). Error-related negativity predicts reinforcement learning and conflict biases. Neuron, 47(4), 495-501.

@@ -1,7 +1,7 @@
 # Inzlicht et al. (2009)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Inzlicht, M., McGregor, I., Hirsh, J. B., &amp; Nash, K. (2009). Neural markers of religious conviction. Psychological Science, 20(3), 385-392.

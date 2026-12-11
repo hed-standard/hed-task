@@ -1,7 +1,7 @@
 # Dzianok and Kublik (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Dzianok, P., &amp; Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health and lifestyle data of middle-aged people at risk of dementia. Scientific Data, 11(1), 276.

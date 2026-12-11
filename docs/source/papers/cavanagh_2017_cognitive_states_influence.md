@@ -1,7 +1,7 @@
 # Cavanagh et al. (2017)
 
 :::{warning}
-**Draft model.** Coded 2026-12-06 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-06 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., &amp; Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.

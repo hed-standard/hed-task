@@ -1,7 +1,7 @@
 # Campbell et al. (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., &amp; Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.

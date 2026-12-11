@@ -1,7 +1,7 @@
 # Keles et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., &amp; Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.

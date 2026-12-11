@@ -1,0 +1,527 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N. S., & Dasgupta, S. (2025). Linear predictive coding electroencephalography algorithms predict mortality in Parkinson’s disease. Clinical Parkinsonism & Related Disorders, 13, 100409.",
+    "doi": "10.1016/j.prdoa.2025.100409",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.prdoa.2025.100409",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007020",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007020",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007020",
+        "url": "https://openneuro.org/datasets/ds007020",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published article (Clinical Parkinsonism & Related Disorders 2025); full text extracted from the PDF, and Figure 1 viewed in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on007020 (OpenNeuro ds007020): purpose, participants, acquisition, file layout.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset on007020: 94 rows with survival_status only.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_summary",
+      "kind": "other",
+      "description": "dataset_description.json, CHANGES and the NEMAR metadata summary of dataset on007020; the mirror holds no subject folder, task sidecar or events file.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "resting-state EEG visit",
+      "description": "One resting-state EEG per patient, in the medication ON state.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.1. Participants",
+          "quote": "All EEG recordings of PD patients were performed in the medication “ON” state to enhance clinical applicability."
+        },
+        {
+          "source": "paper",
+          "where": "Abstract, Methods",
+          "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+        }
+      ],
+      "reasoning": "The paper describes one rest recording per patient and nothing else recorded at the visit, so the session has one part. Whether the visit had other parts is not said; the clinical scores of Table 1 come from the clinic, at a time the paper does not give.",
+      "parts": [
+        {
+          "what": "rest with eyes open, EEG",
+          "task_label": "Resting-state EEG, eyes open, of patients with Parkinson's disease (dataset label rest)",
+          "catalog_task": "",
+          "note": "The paper calls the recordings 2 min long (Introduction) and analyses all of it; it does not mention a longer recording."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state EEG, eyes open, of patients with Parkinson's disease (dataset label rest)",
+      "experiment": "Resting-state EEG of 94 outpatients with Parkinson's disease at the University of Iowa, 2017 to 2021, used to classify 3-year mortality; one recording per patient.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007020",
+          "task_label": "rest",
+          "note": "Every recording of the dataset is this one eyes-open rest recording (README.md lines 13, 18 and 25)."
+        }
+      ],
+      "summary": "The patient rests with eyes open while EEG is recorded; nothing is presented and nothing is asked. Two minutes of each recording were analysed.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. EEG data collection and preprocessing",
+            "quote": "Resting-state EEG signals were recorded using a 64-channel actiCAP system, (Brain Products GmbH, Gilching, Germany), sampled at 500 Hz."
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README.md, EEG Acquisition Details (line 13)",
+            "quote": "Recording type: Resting-state EEG (eyes open)"
+          },
+          {
+            "source": "dataset_readme",
+            "where": "README.md, EEG Acquisition Details (line 18)",
+            "quote": "Recording condition: “task-rest” (no task)"
+          }
+        ],
+        "reasoning": "The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold a state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during a rest recording; neither the paper nor the README mentions a reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Abstract, Methods",
+            "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+          }
+        ],
+        "reasoning": "Each patient gives one unbroken rest recording with no parts within it."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, EEG Acquisition Details (line 18)",
+              "quote": "Recording condition: “task-rest” (no task)"
+            }
+          ],
+          "reasoning": "No stimulus is described in the paper or the README; the eyes are open but nothing is shown."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, EEG Acquisition Details (line 18)",
+              "quote": "Recording condition: “task-rest” (no task)"
+            }
+          ],
+          "reasoning": "No stimulus is presented in a rest recording with no task."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No device delivers anything or collects a response; the EEG system is the recording, not the task's equipment."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Study design",
+              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
+            }
+          ],
+          "reasoning": "Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "We recruited 94 PD patients from the University of Iowa Movement Disorders Clinic between 2017 and 2021."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md (line 3)",
+              "quote": "All EEG data were recorded using standard clinical EEG systems at Neurology Clinic."
+            }
+          ],
+          "reasoning": "The patients were recruited from an outpatient movement disorders clinic. The paper does not say where the EEG was recorded; the dataset README (line 3) places it at the Neurology Clinic, an outpatient clinic, which is not the ward bedside or operating room that clinical_setting means, so no value is given."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The patients are taken to be awake; neither the paper nor the README mentions sleep or drowsiness."
+        },
+        "population": {
+          "value": [
+            "adults",
+            "older_adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "We recruited 94 PD patients from the University of Iowa Movement Disorders Clinic between 2017 and 2021."
+            },
+            {
+              "source": "paper",
+              "where": "3.1. Patient characteristics",
+              "quote": "On average, the deceased group was older (median [range]: 72 [64–82] vs. 68 [57–82] years, p = 0.004)"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Clinical and demographic comparisons between Living (n = 72) and Deceased (n = 22) PD patients in this study."
+            }
+          ],
+          "reasoning": "All participants have Parkinson's disease, so patients applies. Ages range from 57 to 82 (medians 68 and 72), so adults and older adults were tested."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min (the recordings, as the paper describes them; all of it analysed)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "using resting-state EEG recordings (2 min, 64 channels; 59 retained for analysis after artifact rejection)"
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Study design",
+              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. LOOCV classification",
+              "quote": "EEG data were truncated from the recording end to 90 %, 66 %, and 50 % of their original duration."
+            }
+          ],
+          "reasoning": "The Introduction calls the recordings 2 min long, and the truncation is made from the recording end as a share of the original duration, so the 2 minutes are the whole recording as the paper describes it; the paper never says a longer recording was cut down."
+        }
+      ],
+      "material": "None: the patient rests with eyes open.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "With a 64-channel EEG cap in place and on their usual Parkinson medication, the patient rests with eyes open, with no task, while the EEG is recorded; two minutes of the recording are analysed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. EEG data collection and preprocessing",
+              "quote": "Resting-state EEG signals were recorded using a 64-channel actiCAP system, (Brain Products GmbH, Gilching, Germany), sampled at 500 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "All EEG recordings of PD patients were performed in the medication “ON” state to enhance clinical applicability."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, EEG Acquisition Details (line 13)",
+              "quote": "Recording type: Resting-state EEG (eyes open)"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, EEG Acquisition Details (line 18)",
+              "quote": "Recording condition: “task-rest” (no task)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Mortality status as the paper labels it ('3-year mortality'): deceased (22) or living (72) at chart review in 2023 to 2024",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Clinical and demographic comparisons between Living (n = 72) and Deceased (n = 22) PD patients in this study."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1, row Time to death (months), deceased group",
+              "quote": "45 [9–79]"
+            },
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "chart review from 2023 to 2024, and data analyses were completed in 2025."
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv (94 rows: 22 deceased, 72 living)",
+              "quote": ""
+            }
+          ],
+          "reasoning": "A property of the patient, determined afterwards from the chart, not a manipulation of the task. The paper calls the label 3-year mortality (Abstract; 2.4; 2.5), but Table 1 gives the deceased group's time from EEG to death as median 45 months, range 9 to 79, so not every deceased patient died within 3 years; the dataset's participants.tsv holds only living or deceased."
+        },
+        {
+          "text": "Length of the analysed segment: 100, 90, 66 or 50 percent of the two minutes (truncated from the end)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Study design",
+              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
+            }
+          ],
+          "reasoning": "An analysis choice applied to the recorded data, not something the patient experienced."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG, 64 channels (59 analysed), 500 Hz, Pz reference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. EEG data collection and preprocessing",
+              "quote": "Resting-state EEG signals were recorded using a 64-channel actiCAP system, (Brain Products GmbH, Gilching, Germany), sampled at 500 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. EEG data collection and preprocessing",
+              "quote": "The Pz electrode was used as a reference and excluded from analysis."
+            },
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "using resting-state EEG recordings (2 min, 64 channels; 59 retained for analysis after artifact rejection)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "LEAPD index from linear predictive coding of each channel, used to classify 3-year mortality (accuracy, sensitivity, specificity, AUC) and correlated with the days from EEG to death",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4. LEAPD and Feature Extraction to determine the LEAPD index",
+              "quote": "Filtered EEG data from each of the 94 PD patients were encoded into LPC vectors using linear predictive coding."
+            },
+            {
+              "source": "paper",
+              "where": "2.8. Performance metrics",
+              "quote": "Classification performance was evaluated using accuracy, sensitivity, specificity, and the area under the receiver operating characteristic curve (AUC)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Study design",
+              "quote": "We then correlated the resulting LEAPD indices with the number of days between EEG acquisition and death."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Eyes-open rest (eye state from the dataset README); the two-minute recording is shorter than the 3 to 10 minutes of the standard form, and the participants are patients with Parkinson's disease."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 94,
+        "description": "94 patients with Parkinson's disease from the University of Iowa Movement Disorders Clinic, recorded 2017 to 2021 in the medication ON state; 72 living and 22 deceased at chart review (median age 68 and 72, range 57 to 82)."
+      },
+      "recording": [
+        "EEG (64-channel actiCAP, Brain Products, 500 Hz, Pz reference; TP9, TP10, FT9 and FT10 removed as noisy, 59 channels analysed)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper (2.3) says only that resting-state EEG was recorded; it does not say whether the eyes were open or closed, the posture, the instruction given, where the participant looked, or where the EEG was recorded. The eye state (open) is taken from the dataset README (README.md line 13), which also calls the recording task-rest with no task (line 18). The paper calls the recordings 2 min long (Introduction) and truncates them from the recording end (2.5); it does not mention a longer recording, so the 2 minutes are taken as the whole recording. The patients were outpatients of the University of Iowa Movement Disorders Clinic, recorded in the medication ON state. The paper's Figure 1 (page 3) is the analysis workflow, not a task schematic, and prints no timing of the recording. The paper has no questionnaire or behavioural task in the dataset; the clinical measures of Table 1 (age, sex, disease duration, Hoehn-Yahr, UPDRS III, LEDD, MoCA, time to death) are reported by the paper but are not in the dataset, whose participants.tsv holds only survival_status. Inside the paper, Table 1 gives LEDD medians of 750 (living) and 950 (deceased) mg/day while 3.1 gives 935.7 and 798.8; this is a discrepancy within the paper, not with the dataset. The paper calls the label 3-year mortality (Abstract; 2.4; 2.5), but Table 1 gives the deceased group's time from EEG to death as median 45 months, range 9 to 79, so not every deceased patient died within 3 years; the dataset's participants.tsv holds only living or deceased. Link between paper and dataset (link likely): the paper (2.9) promises the data on OpenNeuro without a number. What agrees: dataset_description.json names four of the paper's seven authors (Jamshidi, Espinoza, Dasgupta, Narayanan) and the title EEG Mortality Dataset in Parkinson's Disease; participants.tsv has 94 rows, all with sub-PD identifiers, 22 deceased and 72 living, the same counts as the paper (Table 1); the sampling rate (500 Hz, README.md line 16) and the site (University of Iowa, README.md line 34) agree; the recording is resting-state EEG in both; CHANGES dates version 1.0.0 to 2025-12-02, three days after the article went online on 29 November 2025, which fits the paper's promise (2.9) to release the data post-publication; README.md lines 22 to 27 give one session (ses-01) and one task-rest recording per subject, as the paper has one recording per patient. Differences between the dataset files and the paper: (1) README.md line 3 says the dataset holds recordings of people with Parkinson's disease and age-matched healthy control subjects; the paper has 94 PD patients and no controls, and participants.tsv has 94 rows, every one a sub-PD identifier labelled living or deceased, so no control appears in the files. (2) README.md line 13 says eyes open; the paper does not give the eye state (not a contradiction, but the answer rests on the README). (3) README.md line 3 says standard clinical EEG systems at Neurology Clinic and line 14 a Clinical BrainVision EEG system; the paper (2.3) names a 64-channel actiCAP system by Brain Products, a research system (BrainVision is the Brain Products brand, so these may be the same equipment). (4) README.md line 17 gives the montage as the standard 10-20 system; the paper has 64 channels, Pz as reference. (5) README.md line 5 says the dataset was used to tell subjects later deceased from those who remained living; the paper classifies 3-year mortality status. These agree in substance. The mirror holds no subject folders, so the channel count and recording length in the files could not be checked."
+    }
+  ]
+}

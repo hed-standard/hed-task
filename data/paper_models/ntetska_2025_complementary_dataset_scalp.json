@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -153,11 +153,6 @@
               "source": "paper",
               "where": "2.1 EEG Recordings",
               "quote": "Participants were exposed to photic stimulation while sitting with their eyes open during the recordings."
-            },
-            {
-              "source": "paper",
-              "where": "3.1 Recordings",
-              "quote": "Each stimulation frequency was presented for a standard interval of time"
             }
           ],
           "reasoning": "No question, rating or report after the stimulation is described anywhere in the paper; the recording is a step of a routine clinical EEG."
@@ -227,6 +222,11 @@
               "source": "paper",
               "where": "3.1 Recordings",
               "quote": "Based on this protocol, the same group of participants was exposed to intermittent photic stimulation at a series of increasingly higher frequencies, beginning at 5 Hz and advancing in increments of 5 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "This new dataset enables the study of brain responses to visual stimulation across different cognitive states"
             }
           ],
           "reasoning": "Photic stimulation is light delivered to the eyes."
@@ -656,7 +656,7 @@
         }
       ],
       "game_model_limits": "Experience passively says only that a flashing light was presented with nothing to judge or answer; the fixed ascending series of frequencies, which is the design, appears only as a setting and a manipulation. The one thing asked of the participant, to keep the eyes open, has no rule in this game type and is said in the procedure, and the spontaneous eye closures of the patients are not part of the model at all.",
-      "notes": "The paper is a data descriptor. Not stated: the stimulator (a photic stimulation lamp is inferred), its distance, intensity and flash duration, how long each frequency was presented ('a standard interval of time'), whether there were unstimulated pauses between the frequency trains, what decided whether a participant went beyond 20 Hz, and whether the participant was told to look at the lamp. Rest: the brief asked whether the photomark recordings hold a rest part. The paper describes the recordings only as eyes-open photic stimulation and puts the eyes-closed rest in the companion dataset (on004504, modeled in miltiadous_2023_dataset_scalp_eeg); the events sidecar defines no level for a rest or no-stimulation period, only the frequency onsets, a 'Photo/HV mark' sync pulse and annotated eye opening, eye closing and eye movement. The local mirror holds no per-recording events.tsv, so whether stretches without flashing occur between trains (usual in clinical photic stimulation) could not be checked; no rest entry is modeled. Hyperventilation: the paper says the routine EEG had eyes-open hyperventilation and photo-stimulation after the eyes-closed recording; nothing says the hyperventilation is in this dataset, and the sidecar's 'Photo/HV mark' level is described as a hardware synchronization pulse. It is listed as a session part only. Dataset files that differ from the paper: (1) README.md line 6 says each recording was made with the participants sitting with their eyes closed, and line 8 says the recording was performed in a resting state, eyes-closed condition; the paper says eyes open under photic stimulation. Both README sentences appear to be copied from the companion dataset. (2) README.md line 8 says a Butterworth band-pass filter 0.5-45 Hz was applied; the paper (3.2) says a FIR band-pass filter. (3) task-photomark_events.json lines 17-20 define onsets only for 5, 10, 15 and 20 Hz; the paper and README line 4 say up to 30 Hz, and Table A1 gives 25 or 30 Hz as the highest frequency for five participants. (4) participants.tsv has no column for the highest stimulation frequency, which the caption of Table A1 says the table has. The highest-frequency counts are read from the extracted text of Table A1 and may be off if a value was lost in extraction. The paper and the dataset's participants.tsv agree in group counts (36 A, 23 F, 29 C) and sex (44 F, 44 M)."
+      "notes": "The paper is a data descriptor. Not stated: the stimulator (a photic stimulation lamp is inferred), its distance, intensity and flash duration, how long each frequency was presented ('a standard interval of time'), whether there were unstimulated pauses between the frequency trains, what decided whether a participant went beyond 20 Hz, and whether the participant was told to look at the lamp. Rest: the brief asked whether the photomark recordings hold a rest part. The paper describes the recordings only as eyes-open photic stimulation and puts the eyes-closed rest in the companion dataset (on004504, modeled in miltiadous_2023_dataset_scalp_eeg); the events sidecar defines no level for a rest or no-stimulation period, only the frequency onsets, a 'Photo/HV mark' sync pulse and annotated eye opening, eye closing and eye movement. The local mirror holds no per-recording events.tsv, so whether stretches without flashing occur between trains (usual in clinical photic stimulation) could not be checked; no rest entry is modeled. Hyperventilation: the paper says the routine EEG had eyes-open hyperventilation and photo-stimulation after the eyes-closed recording; nothing says the hyperventilation is in this dataset, and the sidecar's 'Photo/HV mark' level is described as a hardware synchronization pulse. It is listed as a session part only. Dataset files that differ from the paper: (1) README.md line 6 says each recording was made with the participants sitting with their eyes closed, and line 8 says the recording was performed in a resting state, eyes-closed condition; the paper says eyes open under photic stimulation. Both README sentences appear to be copied from the companion dataset; README.md line 4 itself agrees with the paper ('During the recordings, participants were seated with their eyes open while being exposed to photic stimulation.'), so the eyes-closed sentences of lines 6 and 8 are the odd ones out. (2) README.md line 8 says a Butterworth band-pass filter 0.5-45 Hz was applied; the paper (3.2) says a FIR band-pass filter. (3) task-photomark_events.json lines 17-20 define onsets only for 5, 10, 15 and 20 Hz; the paper and README line 4 say up to 30 Hz, and Table A1 gives 25 or 30 Hz as the highest frequency for five participants. (4) participants.tsv has no column for the highest stimulation frequency, which the caption of Table A1 says the table has. The highest-frequency counts are read from the extracted text of Table A1 and may be off if a value was lost in extraction. The paper and the dataset's participants.tsv agree in group counts (36 A, 23 F, 29 C) and sex (44 F, 44 M)."
     }
   ]
 }

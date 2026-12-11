@@ -1,0 +1,869 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Yoder, K. J., & Decety, J. (2022). Moral conviction and metacognitive ability shape multiple stages of information processing during social decision-making. Cortex, 151, 162-175.",
+    "doi": "10.1016/j.cortex.2022.03.008",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.cortex.2022.03.008",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004067",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004067",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004067",
+        "url": "https://openneuro.org/datasets/ds004067",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-11",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Figure 1 viewed in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-11"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supporting Information of the paper (model tables and figures); it holds results, and the methods are in the paper.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004067 (OpenNeuro ds004067), with participants.tsv and dataset_description.json of the same dataset.",
+      "read": "full_text",
+      "read_on": "2026-12-11"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "online survey",
+      "description": "At least a week before the lab visit, an online survey of demographics and of support for, and moral conviction about, 33 sociopolitical issues; its answers choose the 30 issues of the EEG task and set the consensus and protester-view mapping.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods 2.2.1, Issue attitudes and demographics",
+          "quote": "The initial questionnaire was completed at least 1 week prior to the EEG recording using the online survey platform Qualtrics."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.2.1, Issue attitudes and demographics",
+          "quote": "For each issue, participants indicated the extent to which they supported or opposed the issue using a 7-point scale."
+        }
+      ],
+      "reasoning": "One part only.",
+      "parts": [
+        {
+          "what": "online questionnaire of issue support and moral conviction (not in the dataset)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "170 participants; at least 1 week before the EEG session."
+        }
+      ]
+    },
+    {
+      "label": "lab and EEG session",
+      "description": "In the lab: a perceptual confidence task to measure metacognition, then EEG with a 10-minute eyes-closed rest recording and the sociopolitical judgment task (three practice trials, then six runs).",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods 2.2.2, Metacognitive sensitivity",
+          "quote": "In each trial of the task, random displays of dots appeared within two circles, and participants indicated whether the circle on the right or left contained more dots."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.6, Spectral power analysis",
+          "quote": "Prior to the sociopolitical judgment task, participants also completed a 10-min eyes-closed resting state EEG session."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.2.3, Sociopolitical judgment task",
+          "quote": "Participants completed three practice trials beforehand, during which time they were told that each of the protests eventually became violent, even if the photograph had failed to capture the violence."
+        }
+      ],
+      "reasoning": "The paper places the confidence task before the EEG recording and the rest recording before the judgment task.",
+      "parts": [
+        {
+          "what": "perceptual confidence task with dot displays (metacognition; not in the dataset)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Calibration by staircase, 10 practice trials, 50 trials with confidence ratings; done before the EEG recording."
+        },
+        {
+          "what": "eyes-closed rest",
+          "task_label": "",
+          "catalog_task": "hedtsk_rest",
+          "note": "10 minutes; whether the dataset's recordings hold it is not known."
+        },
+        {
+          "what": "sociopolitical judgment task",
+          "task_label": "Sociopolitical judgment task",
+          "catalog_task": "",
+          "note": "Three practice trials, then six runs of 30 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Sociopolitical judgment task",
+      "experiment": "The task of the EEG session; recorded in six runs of 30 trials after a 10-minute eyes-closed rest recording. The online survey of views and moral convictions and the perceptual confidence task that measured metacognition were done outside the EEG recording and have no entry.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004067",
+          "task_label": "",
+          "note": "The dataset's files carry no task label; the README describes only this task. The mirror holds no events sidecar; the NEMAR metadata gives 254 files in BrainVision format, about one recording per participant, so whether the recordings also hold the 10-minute eyes-closed rest the paper describes is not known."
+        }
+      ],
+      "summary": "On each trial the participant sees the name of a sociopolitical issue they rated in an earlier survey, then a pie chart said to show how many students at their university support the issue, then a photograph of a protest marked as for or against the issue. They then rate on a seven-point scale how much they support those protesters.",
+      "game_type": {
+        "value": "report_on_self",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 2.2.3, Sociopolitical judgment task",
+            "quote": "Lastly, participants indicated how much they supported those protesters"
+          },
+          {
+            "source": "paper",
+            "where": "Methods 2.2.3, Sociopolitical judgment task",
+            "quote": "using a seven-point scale."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 2.4, Behavioral analysis",
+            "quote": "was operationalized as a change in support for protesters relative to previous support for the same issue."
+          }
+        ],
+        "reasoning": "The response on every trial is a rating of how much the participant supports the protesters: a report of the participant's own attitude, which no answer can be checked against. The paper scores it only against the participant's own earlier survey rating (the change, read as conformity to the shown consensus). Experience passively with a rating afterwards was considered and not taken: the rating of the protesters is the judgment the task is built around and the main behavioural measure, not a report after material that is only taken in. Nothing is paid by the choice, so it is not choose_for_payoff, and the protesters have no stake in the rating, so it is not interact_with_agent."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "Participants were compensated $10 for completing the online portion and an additional $50 for completing the EEG experiment."
+            }
+          ],
+          "reasoning": "The payment is for taking part, which is not a motivator; nothing is won or lost by the ratings."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 2.2.3, Sociopolitical judgment task",
+            "quote": "Participants completed a total of six runs, responding to protests about each of their 30 issues once per run, for a total of 180 trials."
+          }
+        ],
+        "reasoning": "Six runs of the same trials; three practice trials precede them. No learning, extinction or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3.1, EEG measurement",
+              "quote": "Participants viewed stimuli while seated in a chair approximately 80 cm from the monitor."
+            }
+          ],
+          "reasoning": "All material is shown on the monitor; no sound is described."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "words",
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "During EEG data collection, participants completed a sociopolitical judgment task (Fig. 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "On a third screen, participants were shown a photo taken from a protest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "A colored border and word above the photograph indicated whether the protesters were ostensibly in support of, or opposition to, the"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "The issue is a short phrase (text; Figure 1B shows 'Remove Confederate Monuments'); the word above the photograph (Figure 1B shows SUPPORT) says the protesters' stance (words); the protest photographs are pictures. The pie chart that shows the share of students who support the issue has no value in the vocabulary, so the facet fit is nearest; the gap is under not_in_vocabulary. The rating question with its seven boxes is part of the response display and is not listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli",
+            "explicit_social_task"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "On a third screen, participants were shown a photo taken from a protest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "investigate third-party evaluations of others engaged in real-world motivated behaviors about issues one could feasibly moralize."
+            }
+          ],
+          "reasoning": "The photographs show protesters, and the participant's job is to say how much they support those people. The social consensus chart is information about other people's views, not a partner, so social_interaction is not listed."
+        },
+        "deception": {
+          "value": [],
+          "basis": "stated",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed three practice trials beforehand, during which time they were told that each of the protests eventually became violent, even if the photograph had failed to capture the violence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Issues were then assigned ostensible social consensus values that were evenly distributed between high (~80%), medium (~50%), and low (~20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Photos were scrubbed of identifying details, and signage was digitally altered so that photographs could be randomly paired with issues"
+            }
+          ],
+          "reasoning": "The participant is misled about the material: the share of students said to support each issue is assigned by the design (about 80, 50 or 20 percent), the protest photographs are randomly paired with issues and their signs altered so that the protesters appear to be for or against the issue, and the participant is told that every protest became violent. The paper calls the consensus values and the protesters' stance ostensible but does not say that the violence statement was false; that it was is inferred, since the photographs were paired with issues at random and their signs altered. None of these is a result of what the participant does, a partner, or the purpose of the task, so no value of the facet fits; the gap is under not_in_vocabulary. The paper does not say whether participants were debriefed."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3.1, EEG measurement",
+              "quote": "Participants viewed stimuli while seated in a chair approximately 80 cm from the monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Stimuli were presented using E-Prime 2.0"
+            }
+          ],
+          "reasoning": "The monitor is stated. The device used to give the seven-point rating is not stated; keys or buttons are assumed, as usual with E-Prime, and Figure 1B shows a row of seven boxes with one highlighted."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed a total of six runs, responding to protests about each of their 30 issues once per run, for a total of 180 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Once an issue-support-protester view mapping was established for a participant, it did not change across runs."
+            }
+          ],
+          "reasoning": "Figure 1B gives fixed display times (about 2.5 s for the issue and the chart, 2 s for the photograph) and at most 5 s for the rating, so the program sets the pace. Each run holds all 30 issues with their fixed consensus level and protester view, so the conditions are mixed within a run; the order of trials within a run is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "One hundred and seventy adults from the Chicagoland area completed a political attitudes survey"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "consisted of 68 adults (41 female, Mage"
+            }
+          ],
+          "reasoning": "The final sample had a mean age of 24.4 years (SD 7.5), so it holds young adults and some older adults; the age range is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "2.5 +- 0.15",
+          "unit": "s, issue name",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "Figure 1B prints 2.5 +- .15 s for the issue screen."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2.5 +- 0.15",
+          "unit": "s, social consensus pie chart",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "Figure 1B prints 2.5 +- .15 s for the pie chart."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "2",
+          "unit": "s, protest photograph",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "Figure 1B prints 2 s for the photograph."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "5",
+          "unit": "s, rating screen",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "Figure 1B prints max 5 s for the rating screen."
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "7",
+          "unit": "points of the support rating scale",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "using a seven-point scale."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "180 (6 runs of 30)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed a total of six runs, responding to protests about each of their 30 issues once per run, for a total of 180 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "6",
+          "unit": "presentations of each issue (once per run)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed a total of six runs, responding to protests about each of their 30 issues once per run, for a total of 180 trials."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "30",
+          "unit": "issues per participant, chosen from 33 with at least six moralized",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "For each participant 30 issues were selected, with at least six being measures as moralized."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "90",
+          "unit": "protest photographs, each also shown left-right flipped on the other 90 trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Ninety photographs were randomly assigned to trials"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "1/3 each",
+          "unit": "share of issues assigned high (~80%), medium (~50%) or low (~20%) social consensus",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Issues were then assigned ostensible social consensus values that were evenly distributed between high (~80%), medium (~50%), and low (~20%)."
+            }
+          ],
+          "reasoning": "The design sets the share of each consensus level."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "0.5",
+          "unit": "share of trials on which the protesters hold the participant's own view",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Finally, protester views were assigned so that half of all protesters held views that were the same as participant's views, and half did not."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The names of 30 sociopolitical issues of US college campuses chosen from the participant's earlier survey, a pie chart of the share of students said to support each issue, and 90 protest photographs (and their mirror images) with identifying details removed and signs altered, each framed by a colored border and the word for or against.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant does three practice trials and is told that each of the protests later became violent, even if the photograph does not show it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed three practice trials beforehand, during which time they were told that each of the protests eventually became violent, even if the photograph had failed to capture the violence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The name of one of the issues the participant rated in the earlier survey is shown for about 2.5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "During EEG data collection, participants completed a sociopolitical judgment task (Fig. 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A pie chart, under the issue name and with a Support/Oppose legend, shows what share of the university's students support the issue, for about 2.5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A photograph of a protest is shown for 2 s, with a colored border and a word above it that say whether the protesters are for or against the issue.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "On a third screen, participants were shown a photo taken from a protest."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "A colored border and word above the photograph indicated whether the protesters were ostensibly in support of, or opposition to, the"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates how much they support these protesters on a seven-point scale from 'Not at all' to 'Completely', within 5 s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "using a seven-point scale."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1B (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Moralization ratings and EEG example trial."
+            }
+          ],
+          "reasoning": "The labels of the scale and the 5 s limit are printed in Figure 1B."
+        },
+        {
+          "text": "Six runs are done; each run presents all 30 issues once, with the same consensus level and protester view each time.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed a total of six runs, responding to protests about each of their 30 issues once per run, for a total of 180 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Once an issue-support-protester view mapping was established for a participant, it did not change across runs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Social consensus shown in the pie chart: high (~80%), medium (~50%), low (~20%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Issues were then assigned ostensible social consensus values that were evenly distributed between high (~80%), medium (~50%), and low (~20%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Protesters' view: the same as the participant's view of the issue, the opposite",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Finally, protester views were assigned so that half of all protesters held views that were the same as participant's views, and half did not."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Issue: moralized (moral conviction rating 4.0 or higher in the survey), not moralized",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.1, Issue attitudes and demographics",
+              "quote": "an issue was operationalized as “moralized” if the rating was 4.0 or higher."
+            }
+          ],
+          "reasoning": "Set by the participant's own survey ratings, not assigned by the experimenters."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Support rating for the protesters (seven points), and conformity: its change from the participant's earlier support rating of the issue, signed by the direction of the shown consensus",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Behavioral analysis",
+              "quote": "was operationalized as a change in support for protesters relative to previous support for the same issue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "ERP amplitudes (EPN, MFN, LPP or P3) time-locked to the issue name, the consensus chart and the photograph",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, ERP analysis",
+              "quote": "Windows were determined based on previous literature and visual inspection of the overall grand mean time-locked to issue frames"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Alpha and high-beta power during the task, relative to the eyes-closed rest recording",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Spectral power analysis",
+              "quote": "Power density values were calculated within the alpha (8e13 Hz) and high beta (25e35 Hz) frequency bands using the fast Fourier transform."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Spectral power analysis",
+              "quote": "Power density during rest was subtracted from values calculated during the task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task presents an issue, the share of peers who support it and a photograph of people taking a side, and asks for a rating of support for those people. The catalog's report_on_self tasks (hedtsk_take_questionnaire, hedtsk_heartbeat_detection, hedtsk_autobiographical_memory, hedtsk_intentional_binding) do not have this trial structure or a manipulation of social consensus. Proposed new task: a social-influence attitude rating task, in which a rating of one's own attitude is given after information about what others think."
+      },
+      "processes": [
+        {
+          "process_id": "hed_social_decision_making",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Title",
+              "quote": "Moral conviction and metacognitive ability shape multiple stages of information processing during social decision-making"
+            }
+          ],
+          "reasoning": "The title places the task in social decision-making."
+        },
+        {
+          "process_id": "hed_valuation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "high beta (25e35 Hz) power appears to capture important aspects of valuation"
+            }
+          ],
+          "reasoning": "The authors read high-beta power during the task as a sign of valuation."
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "They also support the role of attention capture as a potential mechanism for the spread of moralized content online"
+            }
+          ],
+          "reasoning": "The authors read the early posterior negativity to moralized content as attention capture."
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "Each rating weighs the protesters against the participant's own view of the issue; this is the coder's inference, not the authors'."
+        }
+      ],
+      "participants": {
+        "n": 81,
+        "description": "81 adults from the Chicago area, chosen from 170 who did the online survey, took part in the lab and EEG session (the abstract says 81 completed the confidence task and then the EEG); 5 were excluded for too few clean trials and 8 as outliers, leaving 68 (41 female, mean age 24.4, SD 7.5). The dataset holds 80 participants with no age or sex."
+      },
+      "recording": [
+        "EEG (32 channels as stated in Methods 2.3.1; other passages point to 64)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet stimulus_type",
+          "proposed": "data_graphics",
+          "description": "A chart or graph that shows a quantity or a proportion: a pie chart, a bar chart, a gauge of a share. Defined by showing a number in graphic form rather than as digits or as a picture of a thing; here a pie chart of the share of students who support an issue. A gamble whose odds are shown as a pie or wheel would also fall in it. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "facet deception",
+          "proposed": "information",
+          "description": "The participant is misled about facts the task material presents as true: figures, labels or accounts made up by the experimenters (here, a share of peers said to support an issue that the design assigns, protest photographs relabeled as for or against an issue, and the statement that every protest became violent, probably false though the paper does not say so). Differs from result (what the participant's own action produced), partner and purpose. Fabricated group ratings in a social conformity rating task would also fall in it. No candidate in the register.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Issues were then assigned ostensible social consensus values that were evenly distributed between high (~80%), medium (~50%), and low (~20%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Photos were scrubbed of identifying details, and signage was digitally altered so that photographs could be randomly paired with issues"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Participants completed three practice trials beforehand, during which time they were told that each of the protests eventually became violent, even if the photograph had failed to capture the violence."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Report on oneself has no rule questions, so the structure of each trial (issue, consensus chart, photograph, rating) and the social-influence design are said only in the procedure and the manipulations. The pie chart of social consensus has no stimulus type (proposed: data_graphics), and the made-up consensus figures, relabeled photographs and the statement that the protests became violent fit no value of deception (proposed: information).",
+      "notes": "What happens where: the views on 33 issues (support or opposition on a 7-point scale) and two moral conviction items per issue were collected in an online survey at least a week before; a perceptual confidence task with dot displays, used to estimate metacognitive sensitivity (meta-d'), was done in the lab before the EEG recording; a 10-minute eyes-closed rest recording came before this task. Only this task is modeled; the survey and the confidence task are not in the dataset. Whether the dataset's recordings hold the rest recording is not known: the files in the mirror (README, dataset_description.json, participants.tsv) do not say, there is no events sidecar, and the NEMAR metadata gives only 254 files in BrainVision format, about one recording per participant. Not stated in the paper: the response device, the time between trials, the order of trials within a run, whether a fixation mark is shown, the wording of the instructions, the timing of the practice, and whether participants were debriefed about the made-up consensus figures and protest labels. The timings are from Figure 1B only. The paper gives the participant counts as 170 surveyed, 81 invited to the EEG study (the abstract says all 81 completed the confidence task and the EEG) and 68 analysed, and Figure 1A shows moral conviction ratings across 118 participants, a number the text does not explain. The paper describes a 32-channel system but also ICA giving 63 components, which a 32-channel recording cannot give; it also calls its EEG high-density (Introduction) and names electrodes such as F1, F2, C1, C2, P1, P2, PO3, PO4, AF3 and FC4 (Methods 2.5, Results 3.5) that a standard 32-channel layout does not hold, so 64 channels is likely; the dataset files in the mirror do not give the channel count. Dataset files compared with the paper: the dataset README (line 5) says 80 participants, where the paper tested 81 in the EEG study and analysed 68; the dataset holds one participant fewer than were tested, and the paper does not say why; participants.tsv has 80 rows with age and sex n/a, where the paper reports the age and sex of the analysed sample. The README's account of the task (attitudes first, a pie chart of low, medium or high support, a protest photograph, a rating of support for the protesters) agrees with the paper. The link is confirmed: the paper names OpenNeuro ds004067."
+    }
+  ]
+}

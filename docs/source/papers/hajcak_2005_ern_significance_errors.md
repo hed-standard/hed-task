@@ -1,7 +1,7 @@
 # Hajcak et al. (2005)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Hajcak, G., Moser, J. S., Yeung, N., &amp; Simons, R. F. (2005). On the ERN and the significance of errors. Psychophysiology, 42(2), 151-160.

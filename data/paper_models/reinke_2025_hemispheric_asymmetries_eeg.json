@@ -21,7 +21,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -420,20 +420,6 @@
             }
           ],
           "reasoning": "The paper gives eight 63-s segments; the README gives the total of about eight minutes."
-        },
-        {
-          "setting": "number_of_repetitions",
-          "value": "4 per eye state",
-          "unit": "periods",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG processing",
-              "quote": "RS data were segmented into eight segments of 63 s length, with half of the epochs reflecting the eyes-open condition (four epochs) and the other half the eyes-closed condition."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "None to process: spoken instructions to open or close the eyes, and a grey screen with a white fixation cross in the eyes-open periods.",
@@ -1248,6 +1234,18 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "text": "Errors (misses and false alarms), reported as the median count per task; not used to select trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related asymmetries",
+              "quote": "Throughout the experiment, the median number of errors (misses and false alarms) was two in the words task, and one in the emotions and faces tasks. However, during the houses task, the median error was higher (median = 22), with most of these errors resulting from false alarms"
+            }
+          ],
+          "reasoning": ""
         }
       ],
       "catalog_match": {
@@ -1935,13 +1933,23 @@
           "reasoning": ""
         },
         {
-          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (130-220 ms), and its asymmetry index",
+          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (observed at 130-220 ms; the paper's analysis window, 130-250 ms, was widened for the delayed peaks of the words task, and the paper does not say whether it was used for every task), and its asymmetry index",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, EEG processing",
               "quote": "while the VPP was defined as the peak-to-peak differences over frontocentral electrodes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "between 130 and 220 ms was observed, which was preceded by a smaller"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "Therefore, we opted to investigate the VPP between 130 and 250 ms."
             }
           ],
           "reasoning": ""
@@ -1969,6 +1977,18 @@
               "source": "paper",
               "where": "Methods, Statistical analysis",
               "quote": "As beta-power is known to be related to cognitive processes, we exploratorily added beta-power-asymmetries to our model"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Errors (misses and false alarms), reported as the median count per task; not used to select trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related asymmetries",
+              "quote": "Throughout the experiment, the median number of errors (misses and false alarms) was two in the words task, and one in the emotions and faces tasks. However, during the houses task, the median error was higher (median = 22), with most of these errors resulting from false alarms"
             }
           ],
           "reasoning": ""
@@ -2683,13 +2703,23 @@
           "reasoning": ""
         },
         {
-          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (130-220 ms), and its asymmetry index",
+          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (observed at 130-220 ms; the paper's analysis window, 130-250 ms, was widened for the delayed peaks of the words task, and the paper does not say whether it was used for every task), and its asymmetry index",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, EEG processing",
               "quote": "while the VPP was defined as the peak-to-peak differences over frontocentral electrodes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "between 130 and 220 ms was observed, which was preceded by a smaller"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "Therefore, we opted to investigate the VPP between 130 and 250 ms."
             }
           ],
           "reasoning": ""
@@ -2717,6 +2747,18 @@
               "source": "paper",
               "where": "Methods, Statistical analysis",
               "quote": "As beta-power is known to be related to cognitive processes, we exploratorily added beta-power-asymmetries to our model"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Errors (misses and false alarms), reported as the median count per task; not used to select trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related asymmetries",
+              "quote": "Throughout the experiment, the median number of errors (misses and false alarms) was two in the words task, and one in the emotions and faces tasks. However, during the houses task, the median error was higher (median = 22), with most of these errors resulting from false alarms"
             }
           ],
           "reasoning": ""
@@ -3389,13 +3431,23 @@
           "reasoning": ""
         },
         {
-          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (130-220 ms), and its asymmetry index",
+          "text": "VPP (vertex positive potential) peak-to-peak amplitude over frontocentral electrodes (observed at 130-220 ms; the paper's analysis window, 130-250 ms, was widened for the delayed peaks of the words task, and the paper does not say whether it was used for every task), and its asymmetry index",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, EEG processing",
               "quote": "while the VPP was defined as the peak-to-peak differences over frontocentral electrodes"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "between 130 and 220 ms was observed, which was preceded by a smaller"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "Therefore, we opted to investigate the VPP between 130 and 250 ms."
             }
           ],
           "reasoning": ""
@@ -3423,6 +3475,18 @@
               "source": "paper",
               "where": "Methods, Statistical analysis",
               "quote": "As beta-power is known to be related to cognitive processes, we exploratorily added beta-power-asymmetries to our model"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Errors (misses and false alarms), reported as the median count per task; not used to select trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Event-related asymmetries",
+              "quote": "Throughout the experiment, the median number of errors (misses and false alarms) was two in the words task, and one in the emotions and faces tasks. However, during the houses task, the median error was higher (median = 22), with most of these errors resulting from false alarms"
             }
           ],
           "reasoning": ""

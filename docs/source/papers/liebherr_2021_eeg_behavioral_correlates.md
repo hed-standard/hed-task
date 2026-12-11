@@ -1,7 +1,7 @@
 # Liebherr et al. (2021)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., &amp; Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.
@@ -275,4 +275,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet stimulus_type: ['music'], catalog ['tones']
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet trial_structure: ['blocked_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet experimental_environment: ['outdoors', 'real_world'], catalog []
-- Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   combined_with: [('navigate', 'throughout'), ('produce_movement', 'throughout')], catalog []
+- Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   combined_with: [('navigate', 'throughout'), ('produce_movement', 'throughout')], catalog [('experience_passively', 'throughout')]

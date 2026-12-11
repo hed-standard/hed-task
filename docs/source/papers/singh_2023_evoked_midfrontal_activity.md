@@ -1,7 +1,7 @@
 # Singh et al. (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Singh, A., Cole, R. C., Espinoza, A. I., Wessel, J. R., Cavanagh, J. F., &amp; Narayanan, N. S. (2023). Evoked mid-frontal activity predicts cognitive dysfunction in Parkinson’s disease. Journal of Neurology, Neurosurgery &amp; Psychiatry, 94, 945-953.

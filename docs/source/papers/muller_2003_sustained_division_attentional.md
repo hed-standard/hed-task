@@ -1,7 +1,7 @@
 # Müller et al. (2003)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Müller, M. M., Malinowski, P., Gruber, T., &amp; Hillyard, S. A. (2003). Sustained division of the attentional spotlight. Nature, 424(6946), 309-312.

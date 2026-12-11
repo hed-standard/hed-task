@@ -1,7 +1,7 @@
 # Yücel et al. (2015)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Becerra, L. (2015). Specificity of hemodynamic brain responses to painful stimuli: a functional near-infrared spectroscopy study. Scientific Reports, 5, 9469.

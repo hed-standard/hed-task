@@ -110,6 +110,10 @@ variant is `hedvar_<task>__<variant>`.
 
 - [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory descriptive naming (no dataset task label): new variant; 5 differences (draft model)
 - [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory questions during electrical stimulation mapping: new variant; 5 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Picture naming: standard form; 2 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Auditory naming: new variant; 5 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Auditory naming: new variant; 5 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Picture naming: standard form; 2 differences (draft model)
 - [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): standard form; 0 differences (draft model)
 - [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): new variant; 7 differences (draft model)
 

@@ -111,6 +111,7 @@ variant is `hedvar_<task>__<variant>`.
 - [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task A: standard form; 2 differences (draft model)
 - [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task B: standard form; 3 differences (draft model)
 - [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task C: standard form; 3 differences (draft model)
+- [Folivi et al. (2025)](../papers/folivi_2025_cognitive_instability_aspect.md), Visual flanker task: standard form; 2 differences (draft model)
 - [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task with 5- or 100-point cues: new variant; 9 differences (draft model)
 - [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task under evaluation and control conditions: new variant; 10 differences (draft model)
 - [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task with startle probes: new variant; 6 differences (draft model)

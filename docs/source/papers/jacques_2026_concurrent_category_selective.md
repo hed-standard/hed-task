@@ -1,7 +1,7 @@
 # Jacques et al. (2026)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Jacques, C., Jonas, J., Colnat-Coulbois, S., &amp; Rossion, B. (2026). Concurrent category-selective neural activity across the ventral occipitotemporal cortex supports a nonhierarchical view of human visual recognition. eLife, 15, RP109640 (Reviewed Preprint v1).

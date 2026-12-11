@@ -1,7 +1,7 @@
 # Cao et al. (2019)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Cao, Z., Chuang, C.-H., King, J.-K., &amp; Lin, C.-T. (2019). Multi-channel EEG recordings during a sustained-attention driving task. Scientific Data, 6, 19.

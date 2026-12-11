@@ -1,7 +1,7 @@
 # Kanno et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Kanno, A., Kochi, R., Sakakura, K., Kitazawa, Y., Uda, H., Ueda, R., Sonoda, M., Lee, M.-H., Jeong, J.-W., Rothermel, R., Luat, A. F., &amp; Asano, E. (2025). Dynamic Causal Tractography Analysis of Auditory Descriptive Naming: An Intracranial Study of 106 Patients. NeuroImage, 317, 121319.

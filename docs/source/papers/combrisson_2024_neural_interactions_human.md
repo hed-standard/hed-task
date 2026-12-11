@@ -1,7 +1,7 @@
 # Combrisson et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., &amp; Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.

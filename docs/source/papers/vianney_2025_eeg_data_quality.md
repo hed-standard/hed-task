@@ -1,7 +1,7 @@
 # Vianney et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam, N. P., Roy, S. S., Machunda, R., Sapuli, A., Pramanik, S., Kumar, J. V. A., Tiwari, P., Mathuram, G. N. M., Bembeleza, L. B., Laiser, J. P., Luhwago, W. J., Maduka, T. P., Mollel, J. O., Mollel, N. G., Mugizi, A. A., Mwamakula, I. L., Rweyemamu, R. E., Samweli, U. F., Simpito, J. I., Shirima, K. E., Anbalagan, A., Arumugam, S. K., Dhanapal, V., Gunasekaran, K., Kashyap, N., Kumar, D., Pandey, D., Pandey, P., Panneerselvam, A., Rai, S., Rajendran, P., Sekar, S., Sivalingam, O., Soni, P., Soni, P., &amp; Thiagarajan, T. C. (2025). EEG Data Quality in Large-Scale Field Studies in India and Tanzania. eNeuro, 12(7), ENEURO.0006-25.2025.

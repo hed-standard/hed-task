@@ -1,7 +1,7 @@
 # Bhagubai et al. (2025)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., &amp; De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.

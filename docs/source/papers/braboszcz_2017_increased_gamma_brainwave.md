@@ -1,7 +1,7 @@
 # Braboszcz et al. (2017)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., &amp; Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.

@@ -15,7 +15,7 @@
     ]
   },
   "coding": {
-    "coded_by": "Claude, for Kay Robbins; not reviewed",
+    "coded_by": "Claude; not reviewed",
     "coded_on": "2026-12-09",
     "status": "draft"
   },
@@ -128,7 +128,7 @@
           "what": "pure-tone audiometry (air conduction, Hughson-Westlake, 125-8000 Hz)",
           "task_label": "",
           "catalog_task": "",
-          "note": "15 min; excludes thresholds above 30 dB HL. Not modeled: no dataset label, and no catalog task for audiometry was checked."
+          "note": "15 min; excludes thresholds above 30 dB HL. Not modeled: no dataset label and no catalog task for audiometry; the paper gives only the method, the frequencies and the exclusion criterion."
         },
         {
           "what": "Flemish matrix test",
@@ -723,7 +723,7 @@
       ],
       "manipulations": [
         {
-          "text": "Stimulus category: audiobook (children or adults), audiobook with speech-weighted noise (5 dB SNR), podcast, podcast with video of the speaker",
+          "text": "Stimulus category: audiobook (children or adults), audiobook with speech-weighted noise (5 dB SNR), podcast, podcast with video of the speaker; the dynamic range of the podcasts (with or without video) was compressed by their producers and that of the audiobooks was not, so the two go together",
           "basis": "stated",
           "evidence": [
             {
@@ -745,6 +745,11 @@
               "source": "paper",
               "where": "2.2.2 EEG, list of stimulus categories",
               "quote": "while video material of the speaker was shown."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "The dynamic range of the podcasts and podcasts with video was compressed by the producers of the stimuli, while that of the audiobooks was not."
             }
           ],
           "reasoning": ""
@@ -821,7 +826,7 @@
           "reasoning": ""
         },
         {
-          "text": "Pitch: the two halves of audiobook_1 heard also pitch-shifted, by 3 participants only",
+          "text": "Pitch: for 3 participants, audiobook_1 was cut in two halves and a pitch-shifted version of each half was used (whether they also heard the unshifted halves is not clear from the text)",
           "basis": "stated",
           "evidence": [
             {
@@ -990,12 +995,7 @@
           {
             "source": "paper",
             "where": "2.3.1 EEG",
-            "quote": "The subjects were told to keep their eyes open during the measurement."
-          },
-          {
-            "source": "paper",
-            "where": "2.3.1 EEG",
-            "quote": "Participants were instructed to listen to the speech while seated and minimize muscle movements."
+            "quote": "The participant was then instructed to sit still while EEG was recorded. The subjects were told to keep their eyes open during the measurement."
           },
           {
             "source": "dataset_sidecar_rest",
@@ -1003,7 +1003,7 @@
             "quote": "Sit quietly and relax. No action is required."
           }
         ],
-        "reasoning": "Nothing is presented and nothing is asked: the participant sits through silence. The paper says the participants were told to keep their eyes open and keep still during the measurement, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold a state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host."
+        "reasoning": "Nothing is presented and nothing is asked: the participant sits through silence. The paper says, for the EEG measurement in general, that the participants were told to sit still and keep their eyes open, which is taken to cover the rest recordings, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold a state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host."
       },
       "rules": {},
       "motivators": {
@@ -1194,7 +1194,7 @@
       "procedure": [
         {
           "text": "Before the first listening recording, the participant sits still in the booth with the eyes open while nothing plays, and the EEG is recorded.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1204,10 +1204,10 @@
             {
               "source": "paper",
               "where": "2.3.1 EEG",
-              "quote": "The subjects were told to keep their eyes open during the measurement."
+              "quote": "The participant was then instructed to sit still while EEG was recorded. The subjects were told to keep their eyes open during the measurement."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The paper states the silent recording at the start; the instruction to sit still with the eyes open is given for the EEG measurement in general and is taken to cover the rest recordings."
         },
         {
           "text": "After the last listening recording, the same silent recording is made again.",
@@ -1254,7 +1254,7 @@
         "relation": "standard_form",
         "hedtsk_id": "hedtsk_rest",
         "hedvar_id": "",
-        "note": "Rest blocks at the start and end of a session as a baseline, eyes open; the length of the blocks is not given anywhere."
+        "note": "Silent rest recordings at the start and end of the EEG part; eyes open by the general instruction; their length and purpose are not given in the paper."
       },
       "processes": [
         {
@@ -1279,7 +1279,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The paper mentions these recordings only in 3.1 Raw Data, to explain the task label, and in its example file tree; it does not give their length, the instruction, or any analysis of them. The eyes-open instruction is stated in the paper for the measurement in general and is taken to apply here. The task description and instruction in task-restingState_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors. Dataset difference from the paper: task-restingState_events.json line 71 says the rest recordings were used as a baseline for the speech-evoked response analyses; the paper describes no analysis that uses them. The sidecar says no auditory stimulus was presented, the paper that the participant listened to silence; these agree."
+      "notes": "The paper mentions these recordings only in 3.1 Raw Data, to explain the task label, and in its example file tree; it does not give their length, the instruction, or any analysis of them. The eyes-open instruction is stated in the paper for the measurement in general and is taken to apply here. The task description and instruction in task-restingState_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors. Dataset difference from the paper: task-restingState_events.json line 30 says the rest recordings were used as a baseline for the speech-evoked response analyses; the paper describes no analysis that uses them. The sidecar says no auditory stimulus was presented, the paper that the participant listened to silence; these agree."
     },
     {
       "task_label": "Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files)",

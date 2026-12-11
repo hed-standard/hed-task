@@ -1,7 +1,7 @@
 # Hajcak et al. (2003)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Hajcak, G., McDonald, N., &amp; Simons, R. F. (2003). Anxiety and error-related brain activity. Biological Psychology, 64(1-2), 77-90.

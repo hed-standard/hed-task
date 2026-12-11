@@ -97,6 +97,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Bukach et al. (2021)](../papers/bukach_2021_open_science_path.md), N170 face perception (dataset label FacePerception): new variant; 1 difference (draft model)
 - [Jacques et al. (2026)](../papers/jacques_2026_concurrent_category_selective.md), Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces): new variant; 4 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 1 difference (draft model)
 - [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 3 differences (draft model)

@@ -1,7 +1,7 @@
 # Verwoert et al. (2022)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, S., van Dijk, J. P., Kubben, P. L., &amp; Herff, C. (2022). Dataset of Speech Production in intracranial Electroencephalography. Scientific Data, 9(1), 434.

@@ -1,7 +1,7 @@
 # Hajcak and Foti (2008)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Hajcak, G., &amp; Foti, D. (2008). Errors are aversive: Defensive motivation and the error-related negativity. Psychological Science, 19(2), 103-108.

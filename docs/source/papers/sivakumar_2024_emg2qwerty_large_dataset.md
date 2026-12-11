@@ -1,7 +1,7 @@
 # Sivakumar et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Sivakumar, V., Seely, J., Du, A., Bittner, S. R., Berenzweig, A., Bolarinwa, A., Gramfort, A., &amp; Mandel, M. I. (2024). emg2qwerty: A large dataset with baselines for touch typing using surface electromyography. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track.

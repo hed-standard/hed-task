@@ -1,7 +1,7 @@
 # Vidal et al. (2000)
 
 :::{warning}
-**Draft model.** Coded 2026-12-08 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-08 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Vidal, F., Hasbroucq, T., Grapperon, J., &amp; Bonnet, M. (2000). Is the ‘error negativity’ specific to errors? Biological Psychology, 51(2-3), 109-128.

@@ -1,7 +1,7 @@
 # Brennan and Hale (2019)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Brennan, J. R., &amp; Hale, J. T. (2019). Hierarchical structure guides rapid linguistic predictions during naturalistic listening. PLoS ONE, 14(1), e0207741.

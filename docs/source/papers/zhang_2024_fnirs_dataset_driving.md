@@ -1,7 +1,7 @@
 # Zhang et al. (2024)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang, Y., &amp; Wang, H. (2024). An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios. Scientific Data, 11, 546.

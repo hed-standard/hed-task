@@ -1,0 +1,1324 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-brain millisecond-scale effective connectivity of auditory and visual naming. NeuroImage, 340, 122236.",
+    "doi": "10.1016/j.neuroimage.2026.122236",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.neuroimage.2026.122236",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006910",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006910",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006910",
+        "url": "https://openneuro.org/datasets/ds006910",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on006914",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006914",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006914",
+        "url": "https://openneuro.org/datasets/ds006914",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (NeuroImage 2026); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material of the published paper (eFigure 1 flow of patients, eTable 1 patient profiles, eResults); not available here.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme_on006910",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on006910 (OpenNeuro ds006910): the auditory naming task, its event codes and the reference.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme_on006914",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on006914 (OpenNeuro ds006914): the visual naming task, its event codes and the reference.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of on006910 ('Auditory Naming EC') and on006914 ('Visual Naming EC'): names and author lists, checked against the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of on006910 (121 rows) and on006914 (110 rows): age, sex and handedness, checked against the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "kochi_2026_dynamic",
+      "kind": "other",
+      "description": "A companion paper on the same naming tasks and patient cohort, the 'Kochi et al., 2026' this paper refers to for the paradigms: Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-Brain Dynamic Causal Tractography Atlas of Auditory and Visual Speech Networks Derived From Intracranial Neurophysiologic Data. Neurology, 106(2), e214448. https://doi.org/10.1212/WNL.0000000000214448. Full text extracted from the PDF; read for how long the picture stayed up.",
+      "read": "full_text",
+      "read_on": "2026-12-11"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "extraoperative iEEG monitoring stay",
+      "description": "Each patient is monitored with implanted electrodes and video-iEEG. During the stay the patient does the auditory naming task, the picture naming task, or both (104 of 127 did both), and clinical electrical stimulation mapping is done.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods 2.1, Participants",
+          "quote": "Eligible participants were native English speakers, four years of age or older, who completed auditory or visual naming tasks during extraoperative iEEG at the Detroit Medical Center (eFigure 1)."
+        },
+        {
+          "source": "paper",
+          "where": "Results 3.1, Impact of patient profiles on response time and neural measures",
+          "quote": "We found 127 eligible patients (age 5-49 years; 61 females; eTable 1); 121 completed the auditory task, 110 the visual task, and 104 completed both."
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.11, Electrical stimulation",
+          "quote": "Electrical stimulation mapping was performed in all patients."
+        }
+      ],
+      "reasoning": "The paper does not say in which order the two tasks and stimulation mapping were done, or on which days.",
+      "parts": [
+        {
+          "what": "auditory naming task, recorded with iEEG",
+          "task_label": "Auditory naming",
+          "catalog_task": "",
+          "note": "Up to 100 questions; 121 patients."
+        },
+        {
+          "what": "picture naming task, recorded with iEEG",
+          "task_label": "Picture naming",
+          "catalog_task": "",
+          "note": "Up to 60 pictures; 110 patients."
+        },
+        {
+          "what": "electrical stimulation mapping: 50-Hz stimulation of neighboring electrode pairs while the patient answers wh-questions or names objects",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Clinical procedure done in all patients; not in the datasets and not modeled."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Auditory naming",
+      "experiment": "One of the two naming tasks recorded with intracranial EEG during extraoperative monitoring; 121 of the 127 patients did it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006910",
+          "task_label": "",
+          "note": "The dataset's files carry no task label; its README and dataset_description.json (Name 'Auditory Naming EC') say every EDF file holds the auditory naming task, with events 401 (stimulus onset), 402 (stimulus offset) and 501 (response onset), from 121 individuals."
+        }
+      ],
+      "summary": "The patient hears a short spoken question, such as 'What flies in the sky?', and answers aloud with a noun naming the thing described. Up to 100 questions are given.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 2.5, Tasks",
+            "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+          }
+        ],
+        "reasoning": "Each spoken question is a stimulus and the patient applies one instructed job to it, name what is described, with no material studied earlier and nothing to work out over several steps; that is Respond under a rule, as picture naming is in the catalog."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "Each trial is one spoken question with nothing presented that favours another answer."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no cue or warning before a question; it is silent, so the default is taken."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The answer depends on the question just heard and the patient's general knowledge, not on anything studied earlier in the task."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Trials lacking valid responses were excluded from analysis."
+            }
+          ],
+          "reasoning": "Every question calls for a spoken noun; trials without a valid answer were dropped from analysis, not designed as no-response trials."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The question describes a thing and the patient answers with a noun that names it, as a picture is named in picture naming; the spoken description stands in for the picture."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The questions required noun answers, which implies the patients were told to answer; the instruction itself is not quoted."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The same job, answer the question with a noun, holds for every trial."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
+            }
+          ],
+          "reasoning": "The questions come one at a time, each with its own onset, offset and response, to which the recordings are aligned."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "Every question calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or emphasis on speed or accuracy is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single run of question-answer trials; no practice or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The questions are spoken and heard."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "Each stimulus is a spoken question, a short sentence, which is text in its spoken form."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "Nothing in the task misleads the patient about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker",
+            "microphone"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Stimulus and response onsets were tracked with a photosensor and microphone, and response latency was calculated from the end of the auditory cue to the response onset."
+            }
+          ],
+          "reasoning": "The microphone that recorded the spoken answers is stated. How the questions were played is not stated in this paper; a loudspeaker is assumed as the usual way to present recorded speech at the bedside, so the answer as a whole is assumed. The paper does not say what the photosensor tracked in the auditory task."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what started each question: a fixed schedule, the patient's answer, or the examiner. No value is coded."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on answers is described."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "Eligible participants were native English speakers, four years of age or older, who completed auditory or visual naming tasks during extraoperative iEEG at the Detroit Medical Center (eFigure 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, iEEG",
+              "quote": "Patients were monitored with video-iEEG with signals digitized at 1000 Hz (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": "The task was done during extraoperative intracranial monitoring of patients at a hospital, with video-iEEG running, which is a clinical setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Impact of patient profiles on response time and neural measures",
+              "quote": "We found 127 eligible patients (age 5-49 years; 61 females; eTable 1); 121 completed the auditory task, 110 the visual task, and 104 completed both."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "From January 2007 through December 2024, we recruited individuals with focal seizures who fulfilled the eligibility criteria (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": "The patients were 5 to 49 years old, which spans the children, adolescent, young adult and adult ranges, and all were patients with focal seizures undergoing intracranial monitoring."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "up to 100",
+          "unit": "spoken questions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Up to 100 spoken questions, each describing a thing and answered with a brief noun (for example 'What flies in the sky?').",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient, with intracranial electrodes implanted, is monitored with video-iEEG at the hospital.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "Eligible participants were native English speakers, four years of age or older, who completed auditory or visual naming tasks during extraoperative iEEG at the Detroit Medical Center (eFigure 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, iEEG",
+              "quote": "Patients were monitored with video-iEEG with signals digitized at 1000 Hz (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A spoken question that describes a thing, such as 'What flies in the sky?', is played.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient answers aloud with a brief noun naming what was described; a microphone records the answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Stimulus and response onsets were tracked with a photosensor and microphone, and response latency was calculated from the end of the auditory cue to the response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next question follows; up to 100 questions are given.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None within the task.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The paper compares no conditions of the task; its analyses relate brain activity to time points in the trial, to response times and to stimulation results."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time, from the end of the spoken question to the onset of the spoken answer (median across patients 1.46 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Stimulus and response onsets were tracked with a photosensor and microphone, and response latency was calculated from the end of the auditory cue to the response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Results 3.1, Impact of patient profiles on response time and neural measures",
+              "quote": "The median response times, averaged across patients, were 1.46 and 1.38 s for auditory and visual naming, respectively (eTable 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whether the answer was valid (trials without a valid answer were excluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Trials lacking valid responses were excluded from analysis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Intracranial high-gamma (70-110 Hz) amplitude aligned to question onset, question offset and response onset, and the transfer-entropy information flow between connected regions derived from it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "High-gamma amplitude in the 70-110 Hz range was extracted using a bipolar montage between adjacent electrode contacts."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.8, Accelerating and decelerating flows",
+              "quote": "This binary time series served as input to the 'Delayed Transfer Entropy' algorithm (Ito et al., 2011) to estimate directional information flow between ROI pairs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_picture_naming",
+        "hedvar_id": "",
+        "note": "Naming to a spoken description instead of to a picture: the same job of naming a thing with a noun, reached through an auditory question. No variant of the catalog task has spoken descriptions, and the catalog has no separate auditory or descriptive naming task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name perception as the first phase; for spoken questions this is perception of speech."
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name semantic access."
+        },
+        {
+          "process_id": "hed_lexical_access",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name lexical retrieval."
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name response planning and articulatory execution."
+        },
+        {
+          "process_id": "hed_sentence_comprehension",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+            }
+          ],
+          "reasoning": "The patient must understand a spoken question, a sentence, before naming what it describes."
+        },
+        {
+          "process_id": "hed_naming",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_production",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 121,
+        "description": "121 of 127 patients with focal seizures undergoing extraoperative intracranial EEG at the Detroit Medical Center (whole cohort: ages 5-49, 61 female), native English speakers; patients with sensory deficits, earlier epilepsy surgery, major malformations or right-hemisphere language dominance were excluded."
+      },
+      "recording": [
+        "Intracranial EEG from platinum disk (subdural) or depth electrodes, 1000 Hz sampling, with video; 9178 artifact-free nonepileptic sites analyzed for auditory naming",
+        "Microphone recording of the spoken answers to mark response onset"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule value identify says that the patient names the thing; it does not say that the thing is reached through a spoken description rather than seen, which only the stimulus facets (auditory, text) carry.",
+      "notes": "The paper says the onsets were tracked with a photosensor and microphone in one sentence for both tasks; the photosensor presumably marks the picture onset of the visual task, and how the spoken questions were played and marked is not said. The question offset event (402) in the dataset matches the paper's response latency measured from the end of the question. The paper gives the tasks in two sentences each and refers to earlier papers (Kochi et al., 2026; Sonoda et al., 2022), which were not read; the supplement (eFigure 1, eTable 1, eResults) was not available. Not stated: the instructions' wording, how the stimuli were played or timed, how long a stimulus stayed up, the time between trials and what started the next trial, any practice, the order of the two tasks for the 104 patients who did both, and the order of the tasks and stimulation mapping in the monitoring stay. The main text has no task figure (the PDF's figures are all results). Electrical stimulation mapping (50 Hz, answering wh-questions or naming objects) was done in all patients and its symptoms are related to the information flows; it is not in the datasets, so it has no entry and is only a session part. Dataset files against the paper: the README (line 3 and lines 10-11) cites 'Kochi et al., (2025)' with the title 'Whole-Brain Millisecond-Scale Effective Connectivity Atlases of Speech', while the published paper is 2026 and titled 'Whole-brain millisecond-scale effective connectivity of auditory and visual naming'. Otherwise the files agree with the paper: 121 rows in on006910 and 110 in on006914 participants.tsv, 127 distinct participants, 104 in both, ages 5-49, 61 female; the authors in dataset_description.json match the paper's ten authors."
+    },
+    {
+      "task_label": "Picture naming",
+      "experiment": "One of the two naming tasks recorded with intracranial EEG during extraoperative monitoring; the paper also calls it visual naming. 110 of the 127 patients did it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006914",
+          "task_label": "",
+          "note": "The dataset's files carry no task label; its README and dataset_description.json (Name 'Visual Naming EC') say every EDF file holds the visual naming task, with events 401 (stimulus onset) and 501 (response onset), from 110 individuals."
+        }
+      ],
+      "summary": "The patient sees a grayscale picture of a thing, such as a dog, on a screen and names it aloud. Up to 60 pictures are shown.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 2.5, Tasks",
+            "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+          }
+        ],
+        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with nothing studied earlier; that is Respond under a rule, the game type of picture naming in the catalog."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "Each trial is one picture with nothing presented that favours another name."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no cue or warning before a picture; it is silent, so the default is taken."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The name depends on the picture in front of the patient, not on anything studied earlier."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Trials lacking valid responses were excluded from analysis."
+            }
+          ],
+          "reasoning": "Every picture is to be named aloud; trials without a valid answer were dropped from analysis."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The patient says the name of the object pictured."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "Pictures were presented for overt naming, which implies the patients were told to name them."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The same job, name the picture, holds for every trial."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
+            }
+          ],
+          "reasoning": "Pictures come one at a time, each with its own onset and response, to which the recordings are aligned."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "Every picture calls for the main response."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or emphasis on speed or accuracy is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "A single run of naming trials; no practice or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The pictures are seen on a screen."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The stimuli are grayscale pictures of things, such as a dog."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "Nothing in the task misleads the patient about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Stimulus and response onsets were tracked with a photosensor and microphone, and response latency was calculated from the end of the auditory cue to the response onset."
+            }
+          ],
+          "reasoning": "The pictures are shown on a screen and the spoken names are recorded with a microphone; a photosensor on the screen marks stimulus onset."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Persistent occipital coactivation near response onset may obscure such associations, whereas transient accelerating flows more precisely index motor initiation."
+            },
+            {
+              "source": "dataset_readme_on006914",
+              "where": "README.md, lines 5-7, event codes",
+              "quote": "Each EDF file is tagged for the visual naming task with the following event codes: ... 401 – stimulus onset ... 501 – response onset"
+            },
+            {
+              "source": "kochi_2026_dynamic",
+              "where": "Discussion",
+              "quote": "In picture naming, visual stimuli remained present until response onset, producing sustained high-gamma activity in bilateral occipital regions."
+            }
+          ],
+          "reasoning": "This paper aligns the picture recordings only to stimulus onset and response onset, while the auditory recordings also have a stimulus offset; the visual dataset likewise marks no picture offset, and the authors attribute occipital activity near response onset to the picture. The companion paper on the same task and cohort, to which this paper refers for the paradigms, states that the picture stayed up until the patient began to answer, so a trial lasts until the patient responds. What started the next picture, and after how long, is not stated in either paper."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on answers is described."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "Eligible participants were native English speakers, four years of age or older, who completed auditory or visual naming tasks during extraoperative iEEG at the Detroit Medical Center (eFigure 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, iEEG",
+              "quote": "Patients were monitored with video-iEEG with signals digitized at 1000 Hz (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": "The task was done during extraoperative intracranial monitoring of patients at a hospital, with video-iEEG running, which is a clinical setting."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1, Impact of patient profiles on response time and neural measures",
+              "quote": "We found 127 eligible patients (age 5-49 years; 61 females; eTable 1); 121 completed the auditory task, 110 the visual task, and 104 completed both."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "From January 2007 through December 2024, we recruited individuals with focal seizures who fulfilled the eligibility criteria (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": "The patients were 5 to 49 years old, which spans the children, adolescent, young adult and adult ranges, and all were patients with focal seizures undergoing intracranial monitoring."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "up to 60",
+          "unit": "pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Up to 60 grayscale pictures of nameable things (for example a dog).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient, with intracranial electrodes implanted, is monitored with video-iEEG at the hospital.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "Eligible participants were native English speakers, four years of age or older, who completed auditory or visual naming tasks during extraoperative iEEG at the Detroit Medical Center (eFigure 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, iEEG",
+              "quote": "Patients were monitored with video-iEEG with signals digitized at 1000 Hz (Kochi et al., 2026)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A grayscale picture of a thing, such as a dog, appears on a screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient names it aloud; a microphone records the answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Stimulus and response onsets were tracked with a photosensor and microphone, and response latency was calculated from the end of the auditory cue to the response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next picture follows; up to 60 pictures are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None within the task.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            }
+          ],
+          "reasoning": "The paper compares no conditions of the task; its analyses relate brain activity to time points in the trial, to response times and to stimulation results."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Naming latency, from picture onset to the onset of the spoken name (median across patients 1.38 s)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+            },
+            {
+              "source": "paper",
+              "where": "Results 3.1, Impact of patient profiles on response time and neural measures",
+              "quote": "The median response times, averaged across patients, were 1.46 and 1.38 s for auditory and visual naming, respectively (eTable 1)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whether the answer was valid (trials without a valid answer were excluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.5, Tasks",
+              "quote": "Trials lacking valid responses were excluded from analysis."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Intracranial high-gamma (70-110 Hz) amplitude aligned to picture onset and response onset, and the transfer-entropy information flow between connected regions derived from it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "High-gamma amplitude in the 70-110 Hz range was extracted using a bipolar montage between adjacent electrode contacts."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.6, Time-frequency analysis",
+              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.8, Accelerating and decelerating flows",
+              "quote": "This binary time series served as input to the 'Delayed Transfer Entropy' algorithm (Ito et al., 2011) to estimate directional information flow between ROI pairs."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_picture_naming",
+        "hedvar_id": "",
+        "note": "Pictures named aloud one at a time, the standard form. The trial pacing, fixed_time_trials in the catalog record, is not stated in the paper and is left uncoded, and the recording was made in a clinical setting (the catalog lists no environment); the checker lists both as differences, neither of which changes what the patient does."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name perception as the first phase; for pictures this is recognizing the object."
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name semantic access."
+        },
+        {
+          "process_id": "hed_lexical_access",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name lexical retrieval."
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "we delineated distinct phases of modality-specific speech processing ... including perception, semantic access, lexical retrieval, response planning, and articulatory execution."
+            }
+          ],
+          "reasoning": "The authors name response planning and articulatory execution."
+        },
+        {
+          "process_id": "hed_naming",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_production",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 110,
+        "description": "110 of 127 patients with focal seizures undergoing extraoperative intracranial EEG at the Detroit Medical Center (whole cohort: ages 5-49, 61 female), native English speakers; 104 patients did both naming tasks."
+      },
+      "recording": [
+        "Intracranial EEG from platinum disk (subdural) or depth electrodes, 1000 Hz sampling, with video; 8585 artifact-free nonepileptic sites analyzed for visual naming",
+        "Photosensor for picture onset and microphone for response onset"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper calls the task visual naming and picture naming; the dataset calls it visual naming. Its events (401 stimulus onset, 501 response onset) match the paper's alignment to stimulus and response onsets. The paper gives the tasks in two sentences each and refers to earlier papers (Kochi et al., 2026; Sonoda et al., 2022), which were not read when the model was first coded; the supplement (eFigure 1, eTable 1, eResults) was not available. This paper only hints that the picture stayed up until the answer (it aligns the picture recordings to stimulus and response onsets only, and the visual dataset marks no picture offset); the companion paper on the same tasks (Kochi et al., 2026, Neurology), read later for this point, states it. Not stated: the instructions' wording, how the stimuli were played or timed, the time between trials and what started the next trial, any practice, the order of the two tasks for the 104 patients who did both, and the order of the tasks and stimulation mapping in the monitoring stay. The main text has no task figure (the PDF's figures are all results). Electrical stimulation mapping (50 Hz, answering wh-questions or naming objects) was done in all patients and its symptoms are related to the information flows; it is not in the datasets, so it has no entry and is only a session part. Dataset files against the paper: the README (line 3 and lines 10-11) cites 'Kochi et al., (2025)' with the title 'Whole-Brain Millisecond-Scale Effective Connectivity Atlases of Speech', while the published paper is 2026 and titled 'Whole-brain millisecond-scale effective connectivity of auditory and visual naming'. Otherwise the files agree with the paper: 121 rows in on006910 and 110 in on006914 participants.tsv, 127 distinct participants, 104 in both, ages 5-49, 61 female; the authors in dataset_description.json match the paper's ten authors."
+    }
+  ]
+}

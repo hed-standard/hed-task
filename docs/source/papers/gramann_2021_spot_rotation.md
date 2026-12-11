@@ -1,7 +1,7 @@
 # Gramann et al. (2021)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Gramann, K., Hohlefeld, F. U., Gehrke, L., &amp; Klug, M. (2021). Human cortical dynamics during full-body heading changes. Scientific Reports, 11, 18186.

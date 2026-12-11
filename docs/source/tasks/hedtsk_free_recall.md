@@ -85,7 +85,7 @@ variant is `hedvar_<task>__<variant>`.
 * - Final Free Recall
 
     `hedvar_free_recall__final_free_recall`
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>; interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+  - retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>; interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
   - -
   - After many lists have each been studied and recalled, the participant is unexpectedly asked to recall every word from every list.
 * - Externalized Free Recall
@@ -98,8 +98,14 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of unrelated word lists (FR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
+- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of categorized word lists (catFR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
 - [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 10 differences (draft model)
 - [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 11 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 8 differences (draft model)
 
 ## Cognitive processes
 

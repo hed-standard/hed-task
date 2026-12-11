@@ -1,7 +1,7 @@
 # Lee et al. (2019)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude Fable 5.2, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude Fable 5.2; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., &amp; Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.

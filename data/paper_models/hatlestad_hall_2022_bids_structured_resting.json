@@ -1,0 +1,613 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Hatlestad-Hall, C., Rygvold, T. W., & Andersson, S. (2022). BIDS-structured resting-state electroencephalography (EEG) data extracted from an experimental paradigm. Data in Brief, 45, 108647.",
+    "doi": "10.1016/j.dib.2022.108647",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.dib.2022.108647",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on003775",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on003775",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds003775",
+        "url": "https://openneuro.org/datasets/ds003775",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor (Data in Brief 2022); full text extracted from the PDF, page 1 of the PDF checked for the abstract.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset on003775 (OpenNeuro ds003775): the recordings, derived data and test scores.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset on003775: 111 rows with age, sex and the neuropsychological test scores.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_summary",
+      "kind": "other",
+      "description": "dataset_description.json, CHANGES and the NEMAR metadata summary of dataset on003775; the mirror holds no subject folder, task sidecar or events file.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "first timepoint (t1)",
+      "description": "One EEG session of the SRM experiment: three ERP paradigms, with four minutes of eyes-closed rest towards the end of the acquisition, about 45 minutes in; neuropsychological testing at the same timepoint.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2. Experimental protocol outline",
+          "quote": "The complete EEG data acquisition included three experimental paradigms; a visual evoked potentials (VEP) paradigm, an auditory evoked potentials (AEP) paradigm, and a loudness-dependent AEP paradigm."
+        },
+        {
+          "source": "paper",
+          "where": "2.2. Experimental protocol outline",
+          "quote": "The resting-state (eyes closed) EEG was acquired towards the end of the above-described data acquisition, approximately 45 minutes into the session."
+        },
+        {
+          "source": "paper",
+          "where": "2.4. Neuropsychological tests",
+          "quote": "All subjects underwent neuropsychological testing at the ﬁrst timepoint."
+        }
+      ],
+      "reasoning": "The rest segment is placed towards the end of the session's data acquisition, but the paper does not say that all three paradigms were finished before it, and does not give the order of the three paradigms, whether anything followed the rest segment, or when the neuropsychological tests were given relative to the EEG, so the order is not stated.",
+      "parts": [
+        {
+          "what": "visual evoked potentials (VEP) paradigm of the SRM experiment, EEG (not in the dataset)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Order among the three paradigms not stated; described in the paper's reference 10."
+        },
+        {
+          "what": "auditory evoked potentials (AEP) paradigm of the SRM experiment, EEG (not in the dataset)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Order among the three paradigms not stated; described in the paper's reference 10."
+        },
+        {
+          "what": "loudness-dependent auditory evoked potentials paradigm, EEG (not in the dataset)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Order among the three paradigms not stated."
+        },
+        {
+          "what": "eyes-closed rest, introduced by written instructions on the screen",
+          "task_label": "Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper)",
+          "catalog_task": "",
+          "note": "Four minutes, towards the end of the session, about 45 minutes in."
+        },
+        {
+          "what": "Rey Auditory Verbal Learning Test (scores in participants.tsv; not an EEG recording)",
+          "task_label": "",
+          "catalog_task": "hedtsk_rey_auditory_verbal_learning",
+          "note": "Given by a clinical psychologist at the first timepoint; when relative to the EEG is not stated."
+        },
+        {
+          "what": "WAIS-IV Digit Span, forward, backward and sequencing (scores in participants.tsv)",
+          "task_label": "",
+          "catalog_task": "hedtsk_digit_span",
+          "note": "First timepoint; when relative to the EEG is not stated."
+        },
+        {
+          "what": "D-KEFS Trail Making Test (scores in participants.tsv)",
+          "task_label": "",
+          "catalog_task": "hedtsk_trail_making",
+          "note": "First timepoint; when relative to the EEG is not stated."
+        },
+        {
+          "what": "D-KEFS Colour-Word Interference Test (scores in participants.tsv)",
+          "task_label": "",
+          "catalog_task": "hedtsk_stroop_color_word",
+          "note": "First timepoint; when relative to the EEG is not stated."
+        },
+        {
+          "what": "D-KEFS Verbal Fluency, phonemic, semantic and switching (scores in participants.tsv)",
+          "task_label": "",
+          "catalog_task": "hedtsk_verbal_fluency",
+          "note": "First timepoint; when relative to the EEG is not stated."
+        }
+      ]
+    },
+    {
+      "label": "second timepoint (t2)",
+      "description": "A second EEG recording for 42 of the 111 participants, 2-3 months after the first, from which a second four-minute eyes-closed rest segment was extracted.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Specifications Table, Data format",
+          "quote": "A subset of the subjects (n = 42) underwent a second EEG recording, 2-3 months after the initial."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, Introduction (lines 15-17)",
+          "quote": "of which a number underwent an additional EEG recording at a later date (the \"t2\" session)."
+        }
+      ],
+      "reasoning": "The paper says only that a second EEG recording was made; it does not say whether the ERP paradigms were run again before the rest segment, so only the rest segment is listed.",
+      "parts": [
+        {
+          "what": "eyes-closed rest, second recording",
+          "task_label": "Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper)",
+          "catalog_task": "",
+          "note": "Four minutes; 42 participants; whether the session repeated the full protocol is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper)",
+      "experiment": "SRM (sensory response modulation) ERP experiment, Department of Psychology, University of Oslo; first session for 111 participants, second session 2-3 months later for 42 of them.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on003775",
+          "task_label": "",
+          "note": "The NEMAR task table has no task label for this dataset; the paper names the files task-resteyesc (section 1.2 and Figure 1, which shows the file names), but the NEMAR mirror holds no subject files, so the label could not be checked there. Every recording of the dataset (sessions t1 and t2) is this eyes-closed rest segment."
+        }
+      ],
+      "summary": "After reading written instructions on the screen, the participant sits with eyes closed for about four minutes; nothing is shown or played and nothing is to be pressed.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2. Experimental protocol outline",
+            "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+          },
+          {
+            "source": "paper",
+            "where": "Specifications Table, Description of data collection",
+            "quote": "111 participants underwent an experimental, non-invasive long-term potentiation-like stimulation paradigm including a segment of four minutes of resting-state (with eyes closed) recording, from which the current data were extracted."
+          }
+        ],
+        "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold a state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "The participant is only told what to do; nothing is won or lost, and the paper mentions no reward."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "dataset_readme",
+            "where": "README.md, Introduction (lines 13-14)",
+            "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
+          },
+          {
+            "source": "paper",
+            "where": "1.2. Subject directories and raw data",
+            "quote": "all raw EEG ﬁles are of equal length and sample frequency"
+          }
+        ],
+        "reasoning": "Each recording is one uninterrupted four-minute eyes-closed segment with no parts within it. The written instruction that opens it is not a phase of the rest itself."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "The instruction tells the participant that no patterns will be seen and no sounds heard during the segment."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "Nothing is presented during the segment. The written instruction shown before it is a general instruction and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "The participant is told truthfully what the segment holds; nothing misleads."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "The segment was introduced with standardised written introductions presented on a 24” LCD screen (BenQ, model ID: XL2420-B)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "The 24-inch LCD screen shows only the instruction before the segment; during the segment no device presents anything or takes a response, and no button is pressed."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Introduction (lines 13-14)",
+              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Raw data files (lines 33-34)",
+              "quote": "The files contain no events; the whole continuous segment is resting-state data."
+            },
+            {
+              "source": "paper",
+              "where": "1.2. Subject directories and raw data",
+              "quote": "all raw EEG ﬁles are of equal length and sample frequency"
+            }
+          ],
+          "reasoning": "One continuous four-minute recording with no trials or events."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Specifications Table, Description of data collection",
+              "quote": "During acquisition, the participants were seated in a dimly lit room isolated from environmental noise."
+            }
+          ],
+          "reasoning": "A dimly lit, sound-isolated laboratory room at the Department of Psychology is the ordinary lab setting, which gets no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": "The participant is awake and told to remain seated with eyes closed; sleep is not part of the task. Whether drowsiness was checked is not said."
+        },
+        "population": {
+          "value": [
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Subjects",
+              "quote": "111 healthy control subjects (mean age = 37.6 years; range = 1771; SD = 14.0)"
+            }
+          ],
+          "reasoning": "Healthy volunteers aged 17 to 71 (the extracted text prints the range as 1771), mean 37.6; participants.tsv has one participant aged 17 and six aged 65 or over, so adolescents, young adults, adults and older adults were all tested. No patient group."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "4",
+          "unit": "min (one uninterrupted eyes-closed segment)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Specifications Table, Description of data collection",
+              "quote": "111 participants underwent an experimental, non-invasive long-term potentiation-like stimulation paradigm including a segment of four minutes of resting-state (with eyes closed) recording, from which the current data were extracted."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Introduction (lines 13-14)",
+              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: the participant sits with eyes closed; a written instruction on the screen opens the segment.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Towards the end of the EEG data acquisition of the session (visual, auditory and loudness-dependent auditory evoked potential paradigms), about 45 minutes in, written instructions on a 24-inch screen tell the participant to close the eyes and remain seated for about four minutes, and that nothing will be seen or heard and no button pressed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "The resting-state (eyes closed) EEG was acquired towards the end of the above-described data acquisition, approximately 45 minutes into the session."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "The segment was introduced with standardised written introductions presented on a 24” LCD screen (BenQ, model ID: XL2420-B)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Experimental protocol outline",
+              "quote": "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant sits with eyes closed in a dimly lit, sound-isolated room while four minutes of EEG are recorded without interruption, with the cap left in place from the earlier paradigms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Specifications Table, Description of data collection",
+              "quote": "During acquisition, the participants were seated in a dimly lit room isolated from environmental noise."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. EEG acquisition",
+              "quote": "resting-state data were collected without interruption from the same recording sessions (no removal or modiﬁcation of the cap or individual electrodes)"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Introduction (lines 13-14)",
+              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "42 of the participants repeat the recording in a second session 2-3 months later.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Specifications Table, Data format",
+              "quote": "A subset of the subjects (n = 42) underwent a second EEG recording, 2-3 months after the initial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first (t1, 111 participants) vs. second (t2, 42 participants, 2-3 months later)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Specifications Table, Data format",
+              "quote": "A subset of the subjects (n = 42) underwent a second EEG recording, 2-3 months after the initial."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "allowing measurement stability to be assessed"
+            }
+          ],
+          "reasoning": "A repeat of the same recording for test-retest stability, as the abstract says; the task itself does not change. Eye state is not varied: every recording is eyes closed."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Spontaneous EEG, 64 channels, 1024 Hz, raw (average reference) and an automatically cleaned derivative in 4-s epochs",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. EEG acquisition",
+              "quote": "The EEG data were recorded using a 64-channel (Ag-AgCl electrodes) BioSemi ActiveTwo system (BioSemi B.V., Amsterdam)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. EEG acquisition",
+              "quote": "Data acquisition was done at a sampling rate of 1024 Hz without online ﬁlters, except for the default hardware anti-aliasing ﬁlter."
+            },
+            {
+              "source": "paper",
+              "where": "1.3. Derived data and code",
+              "quote": "After the preprocessing and cleaning, the continuous data were segmented into non-overlapping 4seconds epochs."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Raw data files (line 32)",
+              "quote": "The raw EEG data signals are rereferenced to the average reference."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Neuropsychological test scores (RAVLT, Digit Span, Trail Making, Colour-Word Interference, Verbal Fluency) at the first timepoint, for brain-behaviour analyses",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4. Neuropsychological tests",
+              "quote": "All subjects underwent neuropsychological testing at the ﬁrst timepoint."
+            },
+            {
+              "source": "paper",
+              "where": "2.4. Neuropsychological tests",
+              "quote": "The test battery included Rey Auditory Verbal Learning Test [14] (verbal learning and memory), Wechsler Adult Intelligence Scale-IV [15] Digit Span (attention span and working memory), and the Delis-Kaplan Executive Function System (D-KEFS) [16,17] tests Trail Making Test (psychomotor speed and executive functioning), Colour-Word Interference Test (reading speed and executive functioning), and Verbal Fluency (phonemic and semantic processing)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Seated eyes-closed rest of four minutes, within the 3 to 10 minutes of the standard form; recorded at the end of a longer ERP session, with healthy participants aged 17 to 71."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 111,
+        "description": "111 healthy control subjects (mean age 37.6, range 17-71, SD 14.0), normal or corrected-to-normal vision and normal hearing, recruited through social media and local advertisement; 42 of them recorded a second time 2-3 months later."
+      },
+      "recording": [
+        "EEG (64 Ag-AgCl electrodes, extended 10-20 system, BioSemi ActiveTwo, ActiView 7.07, 1024 Hz, no online filters)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper is a data descriptor for the eyes-closed rest segment only; the rest recording is the one task of the dataset and the one entry here. What came before and after it: the rest segment was recorded towards the end of one EEG session, about 45 minutes in, towards the end of the data acquisition of three ERP paradigms of the SRM (sensory response modulation, LTP-like plasticity) experiment - a visual evoked potential paradigm, an auditory evoked potential paradigm and a loudness-dependent auditory evoked potential paradigm - whose data are not in the dataset and are described in Rygvold et al. 2021 (the paper's reference 10). The paper does not say the order of the three paradigms, what if anything came after the rest segment, how the session ended, or whether the rest segment was the last recording. The neuropsychological battery (RAVLT, WAIS-IV Digit Span, D-KEFS Trail Making, Colour-Word Interference and Verbal Fluency) was given at the first timepoint by a clinical psychologist; the paper does not say whether it was on the same day as the EEG or before or after it. Its scores are in participants.tsv, but the tests themselves are not recordings of the dataset, so they get no task entry. For the second session (42 participants, 2-3 months later) the paper does not say whether the ERP paradigms were repeated before the rest segment; only the rest segment is listed for t2. Not stated: whether participants were told to stay awake or were checked for drowsiness, the exact recording length beyond four minutes, whether the room lights were changed for the segment, and how the segment was ended. The paper has no task figure: Figure 1 is the directory structure of the dataset. The extracted text gives the abstract's interval as '23 months' (line 17 of the extracted text); the PDF, page 1, prints '2-3 months' broken across a line, matching the Specifications Table, so 2-3 months is used. Dataset files compared with the paper: participants.tsv has 111 rows with ages 17 to 71, which agrees with the paper's 111 subjects and range 17-71 (printed '1771' in the extracted text); README.md lines 69-70 say the test scores were collected in connection with the t1 session, which agrees with Section 2.4. Differences: (1) the paper (1.2. Subject directories and raw data) names the files sub-###_ses-t#_task-resteyesc_eeg.edf, so the dataset as published carries the task label resteyesc, while the NEMAR task table (hed-task data/mappings/nemar_task_to_hed.tsv line 2013) lists dataset on003775 with an empty task label; the mirror holds no subject folders, so the file names could not be checked. (2) README.md line 8 names the project Stimulus-Selective Response Modulation (SRM); the paper (2.2. Experimental protocol outline) calls the phenomenon sensory response modulation (SRM). (3) README.md lines 15-17 say only that a number of subjects had a second recording at a later date; the paper gives n = 42 and 2-3 months. This is less specific, not contradictory. No other difference was found."
+    }
+  ]
+}

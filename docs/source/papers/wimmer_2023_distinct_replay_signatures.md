@@ -1,7 +1,7 @@
 # Wimmer et al. (2023)
 
 :::{warning}
-**Draft model.** Coded 2026-12-07 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-07 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Wimmer, G. E., Liu, Y., McNamee, D. C., &amp; Dolan, R. J. (2023). Distinct replay signatures for prospective decision-making and memory preservation. Proceedings of the National Academy of Sciences, 120(6), e2205211120.

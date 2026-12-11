@@ -1,7 +1,7 @@
 # Kappenman et al. (2021)
 
 :::{warning}
-**Draft model.** Coded 2026-12-02 by Claude Fable 5.2 (flankers) and Claude Opus 5.5 (P3, MMN, N170, N2pc, N400), for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-02 by Claude Fable 5.2 (flankers) and Claude Opus 5.5 (P3, MMN, N170, N2pc, N400); not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., &amp; Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.
@@ -247,9 +247,9 @@ The participant watches a silent film of sand drawings while tones play over spe
 
 ### Relation to the catalog
 
-**Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant, with the tones ignored during a silent video, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video'). The computed differences are the speakers (catalog: headphones) and the video coded as a combined game and in the facets, which the catalog's standard form mentions in its procedure but does not code.
+**Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant, with the tones ignored during a silent video, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video') and its standard form codes as a combined passive game. The computed differences are facets: the speakers (catalog: headphones) and the video's modality, type and screen.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the standard form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -653,11 +653,10 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - P3:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']
 - P3:   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - MMN: 1 answers are still `assumed`
-- MMN: 4 differences from the standard form of hedtsk_mismatch_negativity
+- MMN: 3 differences from the standard form of hedtsk_mismatch_negativity
 - MMN:   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - MMN:   facet stimulus_type: ['tones', 'video'], catalog ['tones']
 - MMN:   facet task_io_device: ['computer_screen', 'loudspeaker'], catalog ['headphones']
-- MMN:   combined_with: [('experience_passively', 'throughout')], catalog []
 - MMN: relation is 'standard_form' but the model differs; see the lines above
 - N170: 1 answers are still `assumed`
 - N170: 1 differences from the standard form of hedtsk_face_processing

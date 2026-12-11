@@ -1,7 +1,7 @@
 # Chae et al. (2026)
 
 :::{warning}
-**Draft model.** Coded 2026-12-09 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-09 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Chae, V. J., Grootswagers, T., Bode, S., &amp; Feuerriegel, D. (2026). An open dataset of human electroencephalographic and behavioural responses to food images. Scientific Data, 13, 1562.

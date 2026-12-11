@@ -1,7 +1,7 @@
 # Gao et al. (2026)
 
 :::{warning}
-**Draft model.** Coded 2026-12-04 by Claude, for Kay Robbins; not reviewed. Every answer may change when the model is checked against the paper.
+**Draft model.** Coded 2026-12-04 by Claude; not reviewed. Every answer may change when the model is checked against the paper.
 :::
 
 Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; Fu, Y. (2026). An EEG Dataset for Visual Imagery-Based Brain–Computer Interface. Scientific Data, 13, 194.
