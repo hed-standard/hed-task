@@ -39,7 +39,7 @@ Two letter strings flash briefly at the centre of the screen, each followed by a
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** The attentional blink (an alias of the catalog RSVP task) in a short masked five-item sequence instead of a long stream, with T2 present or absent and its visibility rated on a continuous scale while T1 is discriminated. Nearest variants are RSVP with Task Switch and Detection vs. Identification, but neither has a graded visibility rating or T2-absent trials.
 
-The model differs from the standard form on 6 answers; they are marked in the table below.
+The model differs from the base form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -155,7 +155,7 @@ The same flashed and masked sequence as the dual task: XOOX or OXXO, then, on ha
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** The single-task control of the same new variant: the identical sequence with T1 shown but not reported, so only T2 visibility is rated. The catalog has no single-target control variant of RSVP. The game type here is Report on yourself, not the catalog's Respond under a rule, because the first target is not asked about and the rating is the only response.
 
-The model differs from the standard form on 1 answer; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -246,7 +246,7 @@ Not stated: as for the dual task, plus whether ERPs to T2 in the single task wer
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): 1 answers are still `assumed`
-- Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): 6 differences from the standard form of hedtsk_rapid_serial_visual_presentation
+- Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): 6 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2):   rule competitor: 'noise_or_mask', catalog 'neighbouring_items'
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2):   rule rule_asks: 'classify', catalog 'identify'
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2):   rule target_stimulus_rate: 'frequent', catalog 'rare'
@@ -254,5 +254,5 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2):   facet trial_structure: ['blocked_trials', 'interleaved_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
 - Attentional blink with subjective visibility rating, dual task (report T1 and rate T2):   combined_with: [('report_on_self', 'inserted')], catalog []
 - Attentional blink with subjective visibility rating, single task (rate T2 only): 1 answers are still `assumed`
-- Attentional blink with subjective visibility rating, single task (rate T2 only): 1 differences from the standard form of hedtsk_rapid_serial_visual_presentation
+- Attentional blink with subjective visibility rating, single task (rate T2 only): 1 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Attentional blink with subjective visibility rating, single task (rate T2 only):   game_type: 'report_on_self', catalog 'respond_to_rule'

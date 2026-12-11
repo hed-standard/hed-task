@@ -92,7 +92,7 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
             ],
         ),
         "game_phases_table.md": table(
-            ["Phase", "Definition", "Tasks whose standard form names it"],
+            ["Phase", "Definition", "Tasks whose base form names it"],
             [
                 [
                     _vocab(f"`{p['phase']}`", vocab_anchor("phase", p["phase"])),

@@ -145,9 +145,9 @@ A face is shown alone in the centre, then a fixation cross, then two faces side 
 
 ### Relation to the catalog
 
-**New variant of [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md).** Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_facial_emotion_recognition__expression_matching); the delay added here makes it a memory game.
+**Base form of [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md).** Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_facial_emotion_recognition__expression_matching); the delay added here makes it a memory game.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -172,8 +172,8 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | No phase beyond the run of trials is described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair." |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | pictures, abstract patterns (differs) | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."<br>Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>Faces are the main material. Table 5 also marks shape targets and shape probes, which the text does not describe; they are taken to be the shape-matching control trials of the Hariri task. |
-| Facet: Emotional aspect | **<a href="../tasks/vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="../tasks/vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>** | none (differs) | stated | Methods, MEG recording: "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."<br>Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>The faces show emotions (Table 5: happy and sad), and the match is to be made on the emotion, so the job is about the emotion. |
-| Facet: Social aspect | **<a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>** | none (differs) | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."<br>The stimuli are human faces. |
+| Facet: Emotional aspect | <a href="../tasks/vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="../tasks/vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a> | open (not compared) | stated | Methods, MEG recording: "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."<br>Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>The faces show emotions (Table 5: happy and sad), and the match is to be made on the emotion, so the job is about the emotion. |
+| Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | open (not compared) | stated | Methods, MEG recording: "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."<br>The stimuli are human faces. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Table 5: "Shape target Shape probe Face target Face target – Happy emotion Face target – Sad emotion Male face stimulus Female face stimulus Face probe Face probe – Happy emotion match Face probe – Sad emotion match Correct match Incorrect match Left response button Right response button"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>Table 5 marks a left and a right response button; the faces are projected. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | assumed | Methods, MEG recording: "In Supplemental Table 3, we give the number of trials per condition and timing for each task, with a summary of the tasks presented here."<br>The paper gives a timing for each task in Supplemental Table 3 (not read), which suggests that the program sets the pace; whether face and shape trials are blocked or mixed is not known. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
@@ -252,9 +252,9 @@ A string of four or six letters is shown all at once; after it a single letter a
 
 ### Relation to the catalog
 
-**Standard form of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md).** The memory set is shown all at once rather than one item at a time, to save time; the catalog's inclusion test does not require serial presentation, and no rule records it.
+**Base form of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md).** The memory set is shown all at once rather than one item at a time, to save time; the catalog's inclusion test does not require serial presentation, and no rule records it.
 
-The model differs from the standard form on 1 answer; they are marked in the table below.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -277,9 +277,9 @@ and *no value fits* means the answer was left empty.
 | Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> | old new | stated | Methods, MEG recording: "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."<br>Table 5: "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press" |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No reward or payment for the task is mentioned. |
 | Phases | none | none | inferred | No phase beyond the run of trials is described. |
-| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | inferred | Methods, MEG recording: "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>The strings are shown on the projected screen. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-letters">letters</a>** | numbers, letters (differs) | stated | Methods, MEG recording: "We present two conditions: four-letter strings and six-letter strings." |
-| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Table 5: "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"<br>Table 5: "Right button press"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>Left and right button presses are marked; the display is projected. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | open (not compared) | inferred | Methods, MEG recording: "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>The strings are shown on the projected screen. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-letters">letters</a> | open (not compared) | stated | Methods, MEG recording: "We present two conditions: four-letter strings and six-letter strings." |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | Table 5: "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"<br>Table 5: "Right button press"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation"<br>Left and right button presses are marked; the display is projected. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | assumed | Methods, MEG recording: "In Supplemental Table 3, we give the number of trials per condition and timing for each task, with a summary of the tasks presented here."<br>The paper gives a timing for each task in Supplemental Table 3 (not read), which suggests that the program sets the pace; whether the four- and six-letter conditions are blocked or mixed is not known. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
 
@@ -422,9 +422,9 @@ Outlines of shapes appear one after another in quick succession; the participant
 
 ### Relation to the catalog
 
-**Standard form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** Shape outlines replace the catalog's example letters; stimulus type is one of the catalog's listed manipulations of the standard form.
+**Base form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** Shape outlines replace the catalog's example letters; stimulus type is one of the catalog's listed manipulations of the base form.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -506,9 +506,9 @@ The participant hears a stream of sounds: a common 1 kHz tone, a rare higher 1.5
 
 ### Relation to the catalog
 
-**New variant of [Oddball Task](../tasks/hedtsk_oddball.md).** Classic three-stimulus oddball: one white noise as the rare non-target. The nearest variant, the Three-Stimulus Novelty Oddball (hedvar_oddball__three_stimulus_novelty_oddball), uses varied novel sounds as the third event; a single repeated white noise is not that.
+**Base form of [Oddball Task](../tasks/hedtsk_oddball.md).** Classic three-stimulus oddball: one white noise as the rare non-target. The nearest variant, the Three-Stimulus Novelty Oddball (hedvar_oddball__three_stimulus_novelty_oddball), uses varied novel sounds as the third event; a single repeated white noise is not that.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -531,9 +531,9 @@ and *no value fits* means the answer was left empty.
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a> | rare | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>The target is the higher-pitched rare tone. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No reward or payment for the task is mentioned. |
 | Phases | none | none | inferred | No phase beyond the run of trials is described. |
-| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | auditory | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone." |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-noise">noise</a>** | tones (differs) | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>Table 5: "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response" |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>** | headphones, keys or buttons (differs) | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>The device that played the sounds (earphones or tubes, as is usual in MEG) is not stated. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone." |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-noise">noise</a> | open (not compared) | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>Table 5: "Standard (1 kHz tone) Target (1.5 kHz tone) Distractor (White noise) Response" |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a> | open (not compared) | stated | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>The device that played the sounds (earphones or tubes, as is usual in MEG) is not stated. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | inferred | Methods, MEG recording: "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."<br>The sounds come in a preset order set by the program. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
 
@@ -663,9 +663,9 @@ The participant keeps the eyes closed and stays still for 6 minutes while MEG is
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes closed, 6 minutes, between two tasks.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes closed, 6 minutes, between two tasks.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -726,25 +726,18 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Artifact recording (dataset label artifact): 1 answers are still `assumed`
 - Modified Hariri Hammer task (dataset label haririhammer): 3 answers are still `assumed`
 - Modified Hariri Hammer task (dataset label haririhammer): 1 answers use the nearest value
-- Modified Hariri Hammer task (dataset label haririhammer): 3 differences from the standard form of hedtsk_delayed_match_to_sample
+- Modified Hariri Hammer task (dataset label haririhammer): 1 differences from the base form of hedtsk_delayed_match_to_sample
 - Modified Hariri Hammer task (dataset label haririhammer):   facet stimulus_type: ['faces', 'shapes'], catalog ['abstract_patterns', 'pictures']
-- Modified Hariri Hammer task (dataset label haririhammer):   facet emotional_aspect: ['emotional_stimuli', 'explicit_emotion_task'], catalog []
-- Modified Hariri Hammer task (dataset label haririhammer):   facet social_aspect: ['social_stimuli'], catalog []
 - Modified Sternberg task (dataset label sternberg): 4 answers are still `assumed`
-- Modified Sternberg task (dataset label sternberg): 1 differences from the standard form of hedtsk_sternberg_item_recognition
-- Modified Sternberg task (dataset label sternberg):   facet stimulus_type: ['letters'], catalog ['letters', 'numbers']
-- Modified Sternberg task (dataset label sternberg): relation is 'standard_form' but the model differs; see the lines above
+- Modified Sternberg task (dataset label sternberg): 0 differences from the base form of hedtsk_sternberg_item_recognition
 - Somatosensory task (dataset label airpuff): 3 answers are still `assumed`
 - Go/no-go task (dataset label gonogo): 2 answers are still `assumed`
-- Go/no-go task (dataset label gonogo): 2 differences from the standard form of hedtsk_go_no_go
+- Go/no-go task (dataset label gonogo): 2 differences from the base form of hedtsk_go_no_go
 - Go/no-go task (dataset label gonogo):   facet stimulus_type: ['letters', 'shapes'], catalog ['letters']
 - Go/no-go task (dataset label gonogo):   facet trial_structure: ['fixed_time_trials'], catalog ['deadline_trials', 'fixed_time_trials']
-- Go/no-go task (dataset label gonogo): relation is 'standard_form' but the model differs; see the lines above
 - Three-stimulus oddball task (dataset label oddball): 1 answers are still `assumed`
-- Three-stimulus oddball task (dataset label oddball): 2 differences from the standard form of hedtsk_oddball
-- Three-stimulus oddball task (dataset label oddball):   facet stimulus_type: ['noise', 'tones'], catalog ['tones']
-- Three-stimulus oddball task (dataset label oddball):   facet task_io_device: ['keys_or_buttons'], catalog ['headphones', 'keys_or_buttons']
+- Three-stimulus oddball task (dataset label oddball): 0 differences from the base form of hedtsk_oddball
 - Naturalistic viewing task (dataset label movie): 3 answers are still `assumed`
 - Eyes-closed resting state (MEG): 1 answers are still `assumed`
-- Eyes-closed resting state (MEG): 0 differences from the standard form of hedtsk_rest
+- Eyes-closed resting state (MEG): 0 differences from the base form of hedtsk_rest
 - Eyes-closed resting state (MEG): no session places this task

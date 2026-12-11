@@ -15,7 +15,7 @@ In the Virtual Morris Water Maze, participants navigate a virtual environment to
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -63,15 +63,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -81,6 +82,23 @@ variant is `hedvar_<task>__<variant>`.
   - named form
   - -
   - After moving along a path the landmarks vanish or the scene goes dark, and the participant must return to or point to the start using self-motion alone, remembering the path just taken.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
 * - Boundary-Based vs. Landmark-Based Navigation
 
     `hedvar_virtual_morris_water_maze__boundary_based_vs_landmark_based_navigation`
@@ -91,7 +109,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze game: new variant; 10 differences (draft model)
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze game: base form; 8 differences (draft model)
 - [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze start-point memory test: new variant; 3 differences (draft model)
 
 ## Cognitive processes

@@ -53,7 +53,7 @@ With eyes closed in a dark room, the participant first pays attention to the bre
 
 ### Relation to the catalog
 
-**Variant "Practitioner's Own Practice" of [Meditation Task](../tasks/hedtsk_meditation.md).** The Meditation Task was added to the catalog on 2026-12-04 after this paper was modeled. The first 10 minutes (attention on the breath) are its standard form; in the second 10 minutes the practitioners do the practice of their own tradition, which is this variant, while the controls keep to the breath. The authors chose a non-rest comparison because meditators slip into meditation at rest.
+**Variant "Practitioner's Own Practice" of [Meditation Task](../tasks/hedtsk_meditation.md).** The Meditation Task was added to the catalog on 2026-12-04 after this paper was modeled. The first 10 minutes (attention on the breath) are its base form; in the second 10 minutes the practitioners do the practice of their own tradition, which is this variant, while the controls keep to the breath. The authors chose a non-rest comparison because meditators slip into meditation at rest.
 
 The model does not differ from that variant on any answer.
 
@@ -144,7 +144,7 @@ With eyes closed in a dark room, the participant spends 20 minutes deliberately 
 
 **New variant of [Rest Task](../tasks/hedtsk_rest.md).** Rest with the eyes closed in which the content of thought is instructed: recall non-emotional autobiographical events. The catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it precisely because plain rest instructions let meditators slip into meditation. Not hedtsk_autobiographical_memory: there the memories are cued and reported, here nothing is reported.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -226,4 +226,5 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Meditation block (MED): 1 answers use the nearest value
 - Meditation block (MED): 0 differences from hedvar_meditation__own_practice
 - Instructed mind wandering block (IMW): 1 answers use the nearest value
-- Instructed mind wandering block (IMW): 0 differences from the standard form of hedtsk_rest
+- Instructed mind wandering block (IMW): 0 differences from the base form of hedtsk_rest
+- Instructed mind wandering block (IMW): relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note

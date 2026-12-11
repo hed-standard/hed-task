@@ -34,7 +34,7 @@ On each trial two colored cards appear, one left and one right of fixation, and 
 
 **New variant of [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md).** Four decks, two paying large and two paying small wins and losses, chosen for real money, as in the Iowa Gambling Task. It differs in that the decks have equal expected value (none is advantageous), only two of the four are offered on a trial, every draw is a win or a loss set pseudorandomly, and the unchosen card's outcome is shown; no catalog variant has these.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -148,7 +148,8 @@ Not stated in the paper: any practice, the full instructions (only one quoted se
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Gambling game with two colored cards (chosen and alternative outcomes): 1 answers use the nearest value
-- Gambling game with two colored cards (chosen and alternative outcomes): 3 differences from the standard form of hedtsk_iowa_gambling
+- Gambling game with two colored cards (chosen and alternative outcomes): 3 differences from the base form of hedtsk_iowa_gambling
 - Gambling game with two colored cards (chosen and alternative outcomes):   motivator real: ['paid'], catalog ['hypothetical', 'paid']
 - Gambling game with two colored cards (chosen and alternative outcomes):   facet trial_structure: ['interleaved_trials', 'self_paced_trials'], catalog ['self_paced_trials']
 - Gambling game with two colored cards (chosen and alternative outcomes):   facet feedback: ['block_feedback', 'trial_feedback'], catalog ['trial_feedback']
+- Gambling game with two colored cards (chosen and alternative outcomes): relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note

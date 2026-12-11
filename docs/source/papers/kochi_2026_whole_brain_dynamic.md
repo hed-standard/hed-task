@@ -44,9 +44,9 @@ The patient, a person with epilepsy and implanted electrodes, sees a grayscale p
 
 ### Relation to the catalog
 
-**Standard form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** The job is the standard one: name a pictured object aloud, with naming latency measured. The computed differences are the pacing (the picture stays on until the patient answers, where the catalog's standard form is coded as fixed-time trials) and the clinical setting of an intracranial recording; neither changes what the patient does, so the task is not taken as a variant.
+**Base form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** The job is the standard one: name a pictured object aloud, with naming latency measured. The computed differences are the pacing (the picture stays on until the patient answers, where the catalog's base form is coded as fixed-time trials) and the clinical setting of an intracranial recording; neither changes what the patient does, so the task is not taken as a variant.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -73,7 +73,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a> | pictures | stated | Methods, Tasks: "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."<br>The material is grayscale images of nameable things. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a> | computer screen, microphone | stated | Methods, Tasks: "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."<br>Methods, Tasks: "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."<br>The images are shown on a monitor and the spoken answers are recorded with a microphone, which marks response onset. The photosensor only marks stimulus timing for the recording and is not part of what the patient uses. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>** | fixed time trials (differs) | inferred | Discussion: "In picture naming, visual stimuli remained present until response onset, producing sustained high-gamma activity in bilateral occipital regions."<br>Methods, Tasks: "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."<br>The picture stays on until the patient starts to answer, so a trial lasts until the patient responds. How the next picture is started, and after how long, is not stated. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | inferred | Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>Methods, iEEG: "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"<br>The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | open (not compared) | inferred | Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>Methods, iEEG: "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"<br>The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | Results, Patient profiles on response time: "We found 125 eligible patients (age 5–49 years; 61 female patients"<br>Methods, Participants: "native English speakers aged 4 years or older completing"<br>Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>The paper gives ages 5 to 49 years for all 125 patients, which spans the children, adolescent, young adult and adult ranges; every participant is a patient with focal epilepsy. The paper does not give the age range of the subset who did this task. |
 
 ### Settings and material
@@ -136,9 +136,9 @@ The patient hears a short spoken question, such as 'What flies in the sky?', and
 
 ### Relation to the catalog
 
-**New variant of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Naming to a spoken description instead of to a picture, as in hed-task data/paper_models/kanno_2025_dynamic_causal_tractography.json for the same laboratory's task; no variant of the catalog task has spoken descriptions, and the catalog has no separate auditory naming task.
+**Base form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Naming to a spoken description instead of to a picture, as in hed-task data/paper_models/kanno_2025_dynamic_causal_tractography.json for the same laboratory's task; no variant of the catalog task has spoken descriptions, and the catalog has no separate auditory naming task.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -165,7 +165,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a>** | pictures (differs) | stated | Methods, Tasks: "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."<br>Each prompt is a spoken question, a short sentence, which is text in its spoken form. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a>** | computer screen, microphone (differs) | assumed | Methods, Tasks: "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."<br>Methods, Tasks: "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."<br>The spoken answers are recorded with a microphone, which the paper states. How the prompts were played is not stated in this paper, and timed playback with marked onset and offset fits headphones as well as a loudspeaker; the loudspeaker is assumed from the same laboratory's task as modeled in kanno_2025_dynamic_causal_tractography.json, not from a statement here. |
 | Facet: Trial structure | **none** | fixed time trials (differs) | assumed | This paper does not say how the next prompt was started or how long the gap was; no value is given rather than guessing. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | inferred | Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>Methods, iEEG: "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"<br>The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | open (not compared) | inferred | Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>Methods, iEEG: "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"<br>The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | Results, Patient profiles on response time: "We found 125 eligible patients (age 5–49 years; 61 female patients"<br>Methods, Participants: "native English speakers aged 4 years or older completing"<br>Methods, Participants: "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"<br>The paper gives ages 5 to 49 years for all 125 patients, which spans the children, adolescent, young adult and adult ranges; every participant is a patient with focal epilepsy. The paper does not give the age range of the subset who did this task. |
 
 ### Settings and material
@@ -228,14 +228,11 @@ Modeled from the paper alone: the paper's data-availability statement names Open
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Picture naming: 4 answers are still `assumed`
-- Picture naming: 2 differences from the standard form of hedtsk_picture_naming
+- Picture naming: 1 differences from the base form of hedtsk_picture_naming
 - Picture naming:   facet trial_structure: ['self_paced_trials'], catalog ['fixed_time_trials']
-- Picture naming:   facet experimental_environment: ['clinical_setting'], catalog []
-- Picture naming: relation is 'standard_form' but the model differs; see the lines above
 - Auditory naming: 6 answers are still `assumed`
-- Auditory naming: 5 differences from the standard form of hedtsk_picture_naming
+- Auditory naming: 4 differences from the base form of hedtsk_picture_naming
 - Auditory naming:   facet stimulus_modality: ['auditory'], catalog ['visual']
 - Auditory naming:   facet stimulus_type: ['text'], catalog ['pictures']
 - Auditory naming:   facet task_io_device: ['loudspeaker', 'microphone'], catalog ['computer_screen', 'microphone']
 - Auditory naming:   facet trial_structure: [], catalog ['fixed_time_trials']
-- Auditory naming:   facet experimental_environment: ['clinical_setting'], catalog []

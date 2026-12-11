@@ -152,9 +152,9 @@ With the insert earphones in and nothing playing, the participant sits still in 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Silent rest recordings at the start and end of the EEG part; eyes open by the general instruction; their length and purpose are not given in the paper.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Silent rest recordings at the start and end of the EEG part; eyes open by the general instruction; their length and purpose are not given in the paper.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -305,10 +305,9 @@ Modeled because the paper describes it and its behavioral files carry the datase
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Listening to stories and podcasts with a question after each (dataset label listeningActive): 1 answers are still `assumed`
-- Resting state at the start and end of the EEG part (dataset label restingState): 0 differences from the standard form of hedtsk_rest
+- Resting state at the start and end of the EEG part (dataset label restingState): 0 differences from the base form of hedtsk_rest
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): 3 answers are still `assumed`
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): 3 differences from hedvar_auditory_masking__speech_in_noise
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet stimulus_type: ['noise', 'text'], catalog ['noise', 'text', 'words']
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet task_io_device: ['headphones'], catalog ['computer_screen', 'headphones', 'keys_or_buttons', 'microphone']
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet trial_structure: ['adaptive_trials', 'self_paced_trials'], catalog ['adaptive_trials', 'fixed_time_trials']
-- Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): relation is 'variant' but the model differs; see the lines above

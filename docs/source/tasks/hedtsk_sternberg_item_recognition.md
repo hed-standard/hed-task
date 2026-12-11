@@ -15,7 +15,7 @@ The Sternberg task measures the speed of short-term memory scanning. On each tri
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -27,13 +27,10 @@ parts. A variant states only what it changes.
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
-- **Material:** A memory set of 1-6 digits or letters followed by a single probe item.
+- **Material:** A memory set of 1-6 digits or letters, shown or spoken, followed by a single probe item.
 
 ## Inclusion test
 
@@ -59,42 +56,60 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Sternberg with Ignored Items
+
+    `hedvar_sternberg_item_recognition__sternberg_with_ignored_items`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+  - Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.
+* - Sternberg with Delay Distractors
+
+    `hedvar_sternberg_item_recognition__sternberg_with_delay_distractors`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+  - Extra items that are not to be remembered are shown during the delay, and some probes match them.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
 * - Auditory Sternberg
 
     `hedvar_sternberg_item_recognition__auditory_sternberg`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The set and the probe are spoken through headphones instead of displayed.
 * - Cross-Modal Sternberg
 
     `hedvar_sternberg_item_recognition__cross_modal_sternberg`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The set is presented in one modality and the probe in the other, so the match is made on identity rather than on the item's look or sound.
-* - Sternberg with Ignored Items
-
-    `hedvar_sternberg_item_recognition__sternberg_with_ignored_items`
-  - study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
-  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-  - Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.
-* - Sternberg with Delay Distractors
-
-    `hedvar_sternberg_item_recognition__sternberg_with_delay_distractors`
-  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
-  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-  - Extra items that are not to be remembered are shown during the delay, and some probes match them.
 * - Recent-Probes Sternberg
 
     `hedvar_sternberg_item_recognition__recent_probes_sternberg`
@@ -107,12 +122,12 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Sternberg memory task (dataset label sternberg): new variant; 2 differences (draft model)
-- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued item-presence memory task (online): new variant; 4 differences (draft model)
-- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Sternberg task (dataset label sternberg): standard form; 1 difference (draft model)
-- [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 5 differences (draft model)
-- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Retention task: new variant; 5 differences (draft model)
-- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Manipulation task: new variant; 6 differences (draft model)
+- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Sternberg memory task (dataset label sternberg): new variant; 1 difference (draft model)
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued item-presence memory task (online): new variant; 1 difference (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Sternberg task (dataset label sternberg): base form; 0 differences (draft model)
+- [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 3 differences (draft model)
+- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Retention task: new variant; 2 differences (draft model)
+- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Manipulation task: new variant; 2 differences (draft model)
 
 ## Cognitive processes
 

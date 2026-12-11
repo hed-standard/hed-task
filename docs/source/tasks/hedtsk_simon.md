@@ -15,7 +15,7 @@ The Simon Task measures the effect of spatial stimulus-response correspondence o
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -26,13 +26,10 @@ parts. A variant states only what it changes.
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - **Settings:** <a href="vocabulary.html#setting-eccentricity">eccentricity</a>, <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
-- **Material:** Stimuli that differ in color or shape and appear on the left or the right of the screen.
+- **Material:** Stimuli that differ in color, shape or pitch and appear on the left or the right of the screen, or sound in the left or the right ear.
 
 ## Inclusion test
 
@@ -65,24 +62,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Auditory Simon Task
-
-    `hedvar_simon__auditory_simon`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-  - A tone in the left or right ear is classified by pitch, so the irrelevant location is the ear of presentation.
 * - Simon Task with Accessory Stimuli
 
     `hedvar_simon__simon_task_with_accessory_stimuli`
@@ -92,36 +84,59 @@ variant is `hedvar_<task>__<variant>`.
 * - Joint Simon Task
 
     `hedvar_simon__joint_simon`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
   - [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
   - Two people sit side by side, each owning one key and one color, so each performs a go/no-go task while the position conflict reappears.
 * - Hybrid Simon-Flanker Task
 
     `hedvar_simon__hybrid_simon_flanker`
-  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
   - -
   - The lateral stimulus is also surrounded by flankers, so its irrelevant location and the neighbouring items both compete with the response on the same trial.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Auditory Simon Task
+
+    `hedvar_simon__auditory_simon`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+  - A tone in the left or right ear is classified by pitch, so the irrelevant location is the ear of presentation.
 * - Emotional Simon Task
 
     `hedvar_simon__emotional_simon`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
   - Emotional faces or words appear left or right and the response is based on their emotion, or the keys carry positive and negative meanings so emotional content conflicts with the response.
 * - Mouse-Tracking Simon
 
     `hedvar_simon__mouse_tracking_simon`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
   - -
   - The response is a mouse movement to an upper-left or upper-right target and the cursor path is the measure; the trial design is unchanged.
 ```
 
 ## Studies compared with this task
 
-- [Boksem et al. (2006)](../papers/boksem_2006_mental_fatigue_motivation.md), Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min: new variant; 10 differences (draft model)
-- [Cavanagh et al. (2014)](../papers/cavanagh_2014_conflict_acts_implicit.md), Cost of conflict task (dataset label SimonConflict): new variant; 10 differences (draft model)
-- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 10 differences (draft model)
-- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Multi-source interference task (dataset label msit): new variant; 4 differences (draft model)
-- [Singh et al. (2023)](../papers/singh_2023_evoked_midfrontal_activity.md), Simon task (dataset label Simon): standard form; 1 difference (draft model)
+- [Boksem et al. (2006)](../papers/boksem_2006_mental_fatigue_motivation.md), Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min: new variant; 7 differences (draft model)
+- [Cavanagh et al. (2014)](../papers/cavanagh_2014_conflict_acts_implicit.md), Cost of conflict task (dataset label SimonConflict): new variant; 7 differences (draft model)
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Cost of conflict task: new variant; 7 differences (draft model)
+- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Multi-source interference task (dataset label msit): new variant; 3 differences (draft model)
+- [Singh et al. (2023)](../papers/singh_2023_evoked_midfrontal_activity.md), Simon task (dataset label Simon): base form; 1 difference (draft model)
 
 ## Cognitive processes
 

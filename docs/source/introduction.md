@@ -79,11 +79,12 @@ named paradigms of the field, such as the Stroop Color-Word Task, the N-Back Tas
 the Iowa Gambling Task. Each task in the catalog has
 
 - a canonical name, its aliases, a definition and a description;
-- a **game model** of its standard form, in the five parts above;
+- a **game model** of its base form, in the five parts above;
 - an **inclusion test**, three lists (procedure, manipulations, measurements) that
   decide whether a particular experiment is an instance of the task;
-- its **variants**, the other forms of the task that whole studies run, each stating
-  only how it differs from the standard form;
+- its **variants**, the forms of the task that change the participant's job, and its
+  **versions**, the named ways of running it with the same job, each stating only how
+  it differs from the base form;
 - its links to **cognitive processes**; and
 - references, and the corresponding Cognitive Atlas entry where there is one.
 

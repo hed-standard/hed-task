@@ -41,9 +41,9 @@ The participant watches a silent sand-art video while tones play through earbuds
 
 ### Relation to the catalog
 
-**Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant in a passive oddball through earphones, with a silent video watched meanwhile, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video') and its standard form codes as a combined passive game. The computed differences are facets of the video: its modality, type and the monitor that shows it.
+**Base form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant in a passive oddball through earphones, with a silent video watched meanwhile, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video') and its base form codes as a combined passive game. The computed differences are facets of the video: its modality, type and the monitor that shows it.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -127,8 +127,7 @@ Not stated in the paper: what the participant was told about the tones (ignore t
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - passive auditory oddball (MMN): 1 answers are still `assumed`
-- passive auditory oddball (MMN): 3 differences from the standard form of hedtsk_mismatch_negativity
+- passive auditory oddball (MMN): 3 differences from the base form of hedtsk_mismatch_negativity
 - passive auditory oddball (MMN):   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - passive auditory oddball (MMN):   facet stimulus_type: ['tones', 'video'], catalog ['tones']
 - passive auditory oddball (MMN):   facet task_io_device: ['computer_screen', 'headphones'], catalog ['headphones']
-- passive auditory oddball (MMN): relation is 'standard_form' but the model differs; see the lines above

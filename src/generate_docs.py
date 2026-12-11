@@ -229,7 +229,7 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
 
 
 def _check_game_layer(
-    label: str, rec: dict, game_type: str | None, vocab: dict, ctx: dict, problems: list[str], standard: dict | None = None
+    label: str, rec: dict, game_type: str | None, vocab: dict, ctx: dict, problems: list[str], base: dict | None = None
 ) -> None:
     """Check the game-model keys that a task and a variant share.
 
@@ -241,15 +241,15 @@ def _check_game_layer(
         vocab: The tables from `load_vocabularies`.
         ctx: `task_ids` and `process_ids`, the known identifiers.
         problems: The list to append messages to.
-        standard: For a variant, the standard form (the task record). A task may not state a
-            rule with its default; a variant may (to undo a standard-form answer), but may
-            not repeat the standard form's answer. A variant may not repeat the standard
+        base: For a variant, the base form (the task record). A task may not state a
+            rule with its default; a variant may (to undo a base-form answer), but may
+            not repeat the base form's answer. A variant may not repeat the base
             form's list for a facet or its answer to a motivator question, and may give an
-            empty facet list only for a facet the standard form carries (the facet does not
+            empty facet list only for a facet the base form carries (the facet does not
             apply to this form).
     """
-    std_facets = (standard or {}).get("task_facets") or {}
-    std_motivators = (standard or {}).get("motivators") or {}
+    std_facets = (base or {}).get("task_facets") or {}
+    std_motivators = (base or {}).get("motivators") or {}
     for facet, values in (rec.get("task_facets") or {}).items():
         if facet not in vocab["facets"]:
             problems.append(f"{label}: task_facets names unknown facet {facet!r}")
@@ -257,15 +257,15 @@ def _check_game_layer(
         for v in values:
             if v not in vocab["facets"][facet]:
                 problems.append(f"{label}: task_facets {facet} has unknown value {v!r}")
-        if standard is not None:
+        if base is not None:
             if not values and facet not in std_facets:
                 problems.append(
-                    f"{label}: task_facets {facet} is empty, but the standard form does not carry the facet; leave it out"
+                    f"{label}: task_facets {facet} is empty, but the base form does not carry the facet; leave it out"
                 )
             elif values and facet in std_facets and set(values) == set(std_facets[facet]):
-                problems.append(f"{label}: task_facets {facet} repeats the standard form's list {values}; leave it out")
+                problems.append(f"{label}: task_facets {facet} repeats the base form's list {values}; leave it out")
 
-    std_rules = (standard or {}).get("rules") or {}
+    std_rules = (base or {}).get("rules") or {}
     rules = rec.get("rules") or {}
     if rules and game_type is not None:
         known_rules = vocab["game_types"][game_type]
@@ -279,10 +279,10 @@ def _check_game_layer(
                 default, values = known_rules[rule]
                 if value not in values:
                     problems.append(f"{label}: rule {rule} has unknown value {value!r}")
-                elif standard is None and value == default:
+                elif base is None and value == default:
                     problems.append(f"{label}: rule {rule} is stated with its default {value!r}; leave it out")
-                elif standard is not None and value == std_rules.get(rule, default):
-                    problems.append(f"{label}: rule {rule} repeats the standard form's answer {value!r}; leave it out")
+                elif base is not None and value == std_rules.get(rule, default):
+                    problems.append(f"{label}: rule {rule} repeats the base form's answer {value!r}; leave it out")
 
     for question, answer in (rec.get("motivators") or {}).items():
         if question not in vocab["motivators"]:
@@ -294,7 +294,7 @@ def _check_game_layer(
         if question in std_motivators and set(answer if isinstance(answer, list) else [answer]) == set(
             std_motivators[question] if isinstance(std_motivators[question], list) else [std_motivators[question]]
         ):
-            problems.append(f"{label}: motivators {question} repeats the standard form's answer {answer!r}; leave it out")
+            problems.append(f"{label}: motivators {question} repeats the base form's answer {answer!r}; leave it out")
 
     for phase in rec.get("phases") or []:
         if phase not in vocab["phases"]:
@@ -328,7 +328,7 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
         problems: The list to append messages to.
 
     Returns:
-        Candidate id -> the tasks (standard form or a variant) that cite it, for every
+        Candidate id -> the tasks (base form or a variant) that cite it, for every
         candidate cited by two or more tasks. This is a report, not a failure.
     """
     ctx = {"task_ids": {t["hedtsk_id"] for t in tasks}, "process_ids": process_ids}
@@ -364,7 +364,11 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
             if vid in seen_variant_ids:
                 problems.append(f"{label}: duplicate variant_id")
             seen_variant_ids.add(vid)
-            _check_game_layer(label, v, game_type, vocab, ctx, problems, standard=t)
+            _check_game_layer(label, v, game_type, vocab, ctx, problems, base=t)
+            if v.get("kind") == "version":
+                job = [k for k in ("rules", "motivators", "phases", "combined_with") if v.get(k)]
+                if job:
+                    problems.append(f"{label}: a version changes no part of the job, but it sets {', '.join(job)}")
             for pid in v.get("hed_process_ids") or []:
                 if pid not in process_ids:
                     problems.append(f"{label}: hed_process_ids names unknown process {pid!r}")

@@ -45,9 +45,9 @@ The participant sits still and relaxed for 3 minutes with eyes closed and then f
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Seated rest with eyes closed and with eyes open, 3 minutes each, the low end of the 3 to 10 minutes of the standard form; eye state and position relative to task blocks (before and after a battery) are catalog manipulations.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Seated rest with eyes closed and with eyes open, 3 minutes each, the low end of the 3 to 10 minutes of the base form; eye state and position relative to task blocks (before and after a battery) are catalog manipulations.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -120,4 +120,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen): 3 answers are still `assumed`
 - Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen): 1 answers are `stated` only by a dataset file, not by the paper
-- Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen): 0 differences from the standard form of hedtsk_rest
+- Resting-state EEG with eyes closed and eyes open, before and after the cognitive test battery (dataset labels EyesClosed, EyesOpen): 0 differences from the base form of hedtsk_rest

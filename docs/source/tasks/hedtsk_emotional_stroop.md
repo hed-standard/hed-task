@@ -15,7 +15,7 @@ A variant of the classic Stroop in which participants name the ink color of word
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -58,15 +58,39 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Subliminal Emotional Stroop
+
+    `hedvar_emotional_stroop__subliminal_emotional_stroop`
+  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
+  - -
+  - The word is flashed below awareness and then covered by a colored mask whose color is named, so the emotional word acts as a masked prime before the judged item rather than as part of it.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -82,12 +106,6 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
   - -
   - Emotional and neutral pictures carry a colored border or tint and the participant names that color while ignoring the picture.
-* - Subliminal Emotional Stroop
-
-    `hedvar_emotional_stroop__subliminal_emotional_stroop`
-  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-  - -
-  - The word is flashed below awareness and then covered by a colored mask whose color is named, so the emotional word acts as a masked prime before the judged item rather than as part of it.
 * - Face-Word Emotional Stroop
 
     `hedvar_emotional_stroop__face_word_emotional_stroop`

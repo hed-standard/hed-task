@@ -15,7 +15,7 @@ The Probabilistic Selection Task, developed by Frank and colleagues, assesses th
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -66,15 +66,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -95,10 +96,10 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
-- [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: standard form; 2 differences (draft model)
-- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 7 differences (draft model)
-- [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): standard form; 2 differences (draft model)
-- [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): standard form; 2 differences (draft model)
+- [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: base form; 2 differences (draft model)
+- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 6 differences (draft model)
+- [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): base form; 2 differences (draft model)
+- [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): base form; 2 differences (draft model)
 
 ## Cognitive processes
 

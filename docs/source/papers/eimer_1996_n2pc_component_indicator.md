@@ -58,7 +58,7 @@ Four items flash for 150 ms above, below, left and right of fixation: one letter
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A target among distractors as in Visual Search, but with a fixed set size of 4, the target always present and its identity (M or W) reported with the two hands, so that the irrelevant target side gives a Simon-like compatibility effect; no catalog variant has an always-present target with an identity report.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -159,7 +159,7 @@ Four squares flash for 150 ms above, below, left and right of fixation: one blue
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A color feature (pop-out) search with a fixed set size of 4 and the target always present, its color reported with the two hands; the same new variant as the form task of experiment 1 with a color-defined target.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -259,7 +259,7 @@ Two items flash for 150 ms, one left and one right of fixation: either the lette
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** Reduced to a target and one non-target in opposite hemifields, mixed with arrays of two identical targets, so that the target cannot pop out from a uniform background; no catalog variant has a set size of 2 with target-only arrays.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -359,7 +359,7 @@ Two squares flash for 150 ms, one left and one right of fixation: either a blue 
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** Reduced to a target and one non-target in opposite hemifields, mixed with arrays of two identical targets, so that the target cannot pop out from a uniform background; no catalog variant has a set size of 2 with target-only arrays.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -458,7 +458,7 @@ Two German words flash for 150 ms, one left and one right of fixation: a locatio
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A target word told from one non-target word by meaning, with the response set by the word's meaning while its side varies (a Simon-like arrangement with spatial words); no catalog variant of Visual Search has word targets defined semantically.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -557,7 +557,7 @@ Two German words flash for 150 ms, one left and one right of fixation: a locatio
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A target word told from one non-target word by meaning, with its side reported and its meaning to be ignored (a spatial-Stroop-like arrangement); no catalog variant of Visual Search has a semantically defined target whose location is reported.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -651,30 +651,30 @@ Not stated: whether the subjects were native German speakers, whether they took 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Form discrimination task, experiment 1 (experiment 1a): 1 answers are still `assumed`
-- Form discrimination task, experiment 1 (experiment 1a): 2 differences from the standard form of hedtsk_visual_search
+- Form discrimination task, experiment 1 (experiment 1a): 2 differences from the base form of hedtsk_visual_search
 - Form discrimination task, experiment 1 (experiment 1a):   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Form discrimination task, experiment 1 (experiment 1a):   rule rule_asks: 'classify', catalog 'detect'
 - Color discrimination task, experiment 1 (experiment 1b): 1 answers are still `assumed`
-- Color discrimination task, experiment 1 (experiment 1b): 3 differences from the standard form of hedtsk_visual_search
+- Color discrimination task, experiment 1 (experiment 1b): 3 differences from the base form of hedtsk_visual_search
 - Color discrimination task, experiment 1 (experiment 1b):   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Color discrimination task, experiment 1 (experiment 1b):   rule rule_asks: 'classify', catalog 'detect'
 - Color discrimination task, experiment 1 (experiment 1b):   facet stimulus_type: ['shapes'], catalog ['letters', 'shapes']
 - Form discrimination task, experiment 2: 1 answers are still `assumed`
-- Form discrimination task, experiment 2: 2 differences from the standard form of hedtsk_visual_search
+- Form discrimination task, experiment 2: 2 differences from the base form of hedtsk_visual_search
 - Form discrimination task, experiment 2:   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Form discrimination task, experiment 2:   rule rule_asks: 'classify', catalog 'detect'
 - Color discrimination task, experiment 2: 1 answers are still `assumed`
-- Color discrimination task, experiment 2: 3 differences from the standard form of hedtsk_visual_search
+- Color discrimination task, experiment 2: 3 differences from the base form of hedtsk_visual_search
 - Color discrimination task, experiment 2:   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Color discrimination task, experiment 2:   rule rule_asks: 'classify', catalog 'detect'
 - Color discrimination task, experiment 2:   facet stimulus_type: ['shapes'], catalog ['letters', 'shapes']
 - Word discrimination task, target content condition, experiment 3: 1 answers are still `assumed`
-- Word discrimination task, target content condition, experiment 3: 3 differences from the standard form of hedtsk_visual_search
+- Word discrimination task, target content condition, experiment 3: 3 differences from the base form of hedtsk_visual_search
 - Word discrimination task, target content condition, experiment 3:   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Word discrimination task, target content condition, experiment 3:   rule rule_asks: 'classify', catalog 'detect'
 - Word discrimination task, target content condition, experiment 3:   facet stimulus_type: ['words'], catalog ['letters', 'shapes']
 - Word discrimination task, target location condition, experiment 3: 1 answers are still `assumed`
-- Word discrimination task, target location condition, experiment 3: 3 differences from the standard form of hedtsk_visual_search
+- Word discrimination task, target location condition, experiment 3: 3 differences from the base form of hedtsk_visual_search
 - Word discrimination task, target location condition, experiment 3:   rule competitor: 'irrelevant_dimension', catalog 'neighbouring_items'
 - Word discrimination task, target location condition, experiment 3:   rule rule_asks: 'localize', catalog 'detect'
 - Word discrimination task, target location condition, experiment 3:   facet stimulus_type: ['words'], catalog ['letters', 'shapes']

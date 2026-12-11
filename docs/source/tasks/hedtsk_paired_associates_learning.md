@@ -15,7 +15,7 @@ Participants learn arbitrary associations between stimuli and their locations (o
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -62,15 +62,53 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Multi-Trial Learning Curves
+
+    `hedvar_paired_associates_learning__multi_trial_learning_curves`
+  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+  - -
+  - The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
+* - Retroactive/Proactive Interference Variants
+
+    `hedvar_paired_associates_learning__retroactive_proactive_interference_variants`
+  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>; cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+  - [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
+  - A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.
+* - Incidental vs. Intentional Encoding
+
+    `hedvar_paired_associates_learning__incidental_vs_intentional_encoding`
+
+    Cognitive Atlas: [Incidental encoding task](https://www.cognitiveatlas.org/task/id/trm_50df0dd9d0b6f) (close match)
+  - study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
+  - -
+  - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -98,33 +136,13 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The two members of a pair arrive through different senses or formats, such as a sound with a picture.
-* - Multi-Trial Learning Curves
-
-    `hedvar_paired_associates_learning__multi_trial_learning_curves`
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-  - -
-  - The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
-* - Retroactive/Proactive Interference Variants
-
-    `hedvar_paired_associates_learning__retroactive_proactive_interference_variants`
-  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>; cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-  - [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
-  - A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.
-* - Incidental vs. Intentional Encoding
-
-    `hedvar_paired_associates_learning__incidental_vs_intentional_encoding`
-
-    Cognitive Atlas: [Incidental encoding task](https://www.cognitiveatlas.org/task/id/trm_50df0dd9d0b6f) (close match)
-  - study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
-  - -
-  - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
 ```
 
 ## Studies compared with this task
 
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 8 differences (draft model)
-- [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr): new variant; 11 differences (draft model)
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Structure learning with path memory tests (dataset label struct): new variant; 10 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 6 differences (draft model)
+- [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr): new variant; 8 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Structure learning with path memory tests (dataset label struct): new variant; 9 differences (draft model)
 
 ## Cognitive processes
 

@@ -39,9 +39,9 @@ The patient rests with eyes open while EEG is recorded; nothing is presented and
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest (eye state from the dataset README); the two-minute recording is shorter than the 3 to 10 minutes of the standard form, and the participants are patients with Parkinson's disease.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest (eye state from the dataset README); the two-minute recording is shorter than the 3 to 10 minutes of the base form, and the participants are patients with Parkinson's disease.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -109,4 +109,4 @@ The paper (2.3) says only that resting-state EEG was recorded; it does not say w
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Resting-state EEG, eyes open, of patients with Parkinson's disease (dataset label rest): 2 answers are still `assumed`
-- Resting-state EEG, eyes open, of patients with Parkinson's disease (dataset label rest): 0 differences from the standard form of hedtsk_rest
+- Resting-state EEG, eyes open, of patients with Parkinson's disease (dataset label rest): 0 differences from the base form of hedtsk_rest

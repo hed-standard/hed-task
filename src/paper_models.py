@@ -16,7 +16,7 @@ Two commands:
 
 `new` prints a blank file with one task entry. With GAME_TYPE the entry lists every rule
 question of that game type, answered with its default. With `--from` the answers are
-those of the standard form of that catalog task (GAME_TYPE may then be left out). Every
+those of the base form of that catalog task (GAME_TYPE may then be left out). Every
 answer written by `new` has the basis `assumed`: nobody has checked it against the paper
 yet. A list of objects starts with one blank row that shows its keys; `check` skips a row
 left blank. Without either argument the result is data/paper_models/template.json.
@@ -53,7 +53,12 @@ FITS = ("exact", "nearest", "none")
 # Source kinds whose quotations `check --texts` looks up, with the suffix of the text file.
 TEXT_SUFFIX = {"paper": "", "supplement": "_supplement"}
 STATEMENT_LISTS = ("procedure", "manipulations", "measurements")
-RELATIONS = ("standard_form", "variant", "new_variant", "new_task", "unclear")
+RELATIONS = ("base_form", "variant", "new_variant", "new_task", "unclear")
+# Relations that name a catalog task and are compared with it.
+COMPARED_RELATIONS = ("base_form", "variant", "new_variant")
+# The parts of a difference line (from `_differences`) that are the participant's job; they
+# decide the relation. Motivator and facet differences are listed but do not.
+JOB_PARTS = ("game_type", "rule ", "phases", "combined_with")
 PROCESS_SOURCES = ("authors", "catalog", "coder")
 # Motivator questions whose answer is a single value; the others take a list.
 SINGLE_MOTIVATORS = ("sign", "earned_by")
@@ -89,12 +94,12 @@ class Vocabulary:
         """Return the full game model of a catalog task, or of one of its variants.
 
         Rules the record does not state are filled with their defaults, and a variant's
-        answers replace those of the standard form, so the result can be compared with
+        answers replace those of the base form, so the result can be compared with
         a paper's model answer by answer.
 
         Parameters:
             hedtsk_id: The catalog task.
-            hedvar_id: One of its variants, or "" for the standard form.
+            hedvar_id: One of its records, or "" for the base form.
         """
         task = self.tasks[hedtsk_id]
         variant = next((v for v in task.get("variants", []) if v["variant_id"] == hedvar_id), {})
@@ -137,7 +142,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
     Parameters:
         vocab: The vocabulary and catalog.
         game_type: The game type of the entry, or "" for the generic template.
-        hedtsk_id: A catalog task whose standard form fills in the answers, or "".
+        hedtsk_id: A catalog task whose base form fills in the answers, or "".
     """
     form = vocab.catalog_form(hedtsk_id) if hedtsk_id else None
     if form:
@@ -291,7 +296,10 @@ def _check_answer(
 def _differences(entry: dict, form: dict) -> list[str]:
     """Return the parts on which a paper's task differs from a catalog form.
 
-    The facets in `NOT_COMPARED_FACETS` are skipped.
+    Not compared: the facets in `NOT_COMPARED_FACETS`, a facet the catalog form leaves
+    unset (it may be anything), and a rule left empty with fit `none` (no value fits, and
+    the gap is named under not_in_vocabulary). Each line starts with its part; the lines
+    for which `is_job_difference` is true decide the relation.
 
     Parameters:
         entry: One task entry of a paper model.
@@ -301,6 +309,8 @@ def _differences(entry: dict, form: dict) -> list[str]:
     if entry["game_type"]["value"] != form["game_type"]:
         return [f"game_type: {entry['game_type']['value']!r}, catalog {form['game_type']!r}"]
     for rule, answer in entry["rules"].items():
+        if not answer["value"] and answer["fit"] == "none":
+            continue
         if rule in form["rules"] and answer["value"] != form["rules"][rule]:
             out.append(f"rule {rule}: {answer['value']!r}, catalog {form['rules'][rule]!r}")
     for key, answer in entry["motivators"].items():
@@ -313,13 +323,23 @@ def _differences(entry: dict, form: dict) -> list[str]:
         if facet in NOT_COMPARED_FACETS:
             continue
         ours, theirs = _as_set(answer["value"]), _as_set(form["task_facets"].get(facet))
-        if ours != theirs:
+        if theirs and ours != theirs:
             out.append(f"facet {facet}: {sorted(ours)}, catalog {sorted(theirs)}")
     ours = {(c.get("task") or c.get("game_type"), c.get("how")) for c in entry["combined_with"] if any(c.values())}
     theirs = {(c.get("task") or c.get("game_type"), c.get("how")) for c in form["combined_with"]}
     if ours != theirs:
         out.append(f"combined_with: {sorted(ours)}, catalog {sorted(theirs)}")
     return out
+
+
+def is_job_difference(line: str) -> bool:
+    """Return whether a line of `_differences` is a difference in the participant's job."""
+    return line.startswith(JOB_PARTS)
+
+
+def _record(task: dict, record_id: str) -> dict | None:
+    """Return the variant or version of a catalog task with this id, or None."""
+    return next((v for v in task.get("variants", []) if v["variant_id"] == record_id), None)
 
 
 def catalog_differences(vocab: Vocabulary, entry: dict) -> list[str] | None:
@@ -337,7 +357,7 @@ def catalog_differences(vocab: Vocabulary, entry: dict) -> list[str] | None:
     task = vocab.tasks.get(match["hedtsk_id"])
     if task is None or not entry["game_type"]["value"]:
         return None
-    if match["hedvar_id"] and match["hedvar_id"] not in {v["variant_id"] for v in task.get("variants", [])}:
+    if match["hedvar_id"] and _record(task, match["hedvar_id"]) is None:
         return None
     return _differences(entry, vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]))
 
@@ -386,7 +406,7 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
         notes.append(f"{label}: no game type fits; proposed {proposed!r}")
         if entry["rules"]:
             problems.append(f"{label}: rules are answered but there is no game type to ask them")
-        if entry["catalog_match"]["relation"] in ("standard_form", "variant", "new_variant"):
+        if entry["catalog_match"]["relation"] in COMPARED_RELATIONS:
             relation = entry["catalog_match"]["relation"]
             problems.append(f"{label}: relation {relation!r} needs a game type; use `new_task` or `unclear`")
     else:
@@ -481,18 +501,60 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
         task = vocab.tasks.get(match["hedtsk_id"])
         if task is None:
             problems.append(f"{label}: catalog task {match['hedtsk_id']!r} is not in the catalog")
-        elif match["hedvar_id"] and match["hedvar_id"] not in {v["variant_id"] for v in task.get("variants", [])}:
-            problems.append(f"{label}: {match['hedvar_id']!r} is not a variant of {match['hedtsk_id']}")
-        elif game_type:
-            diffs = _differences(entry, vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]))
-            against = match["hedvar_id"] or f"the standard form of {match['hedtsk_id']}"
-            notes.append(f"{label}: {len(diffs)} differences from {against}")
-            notes.extend(f"{label}:   {d}" for d in diffs)
-            if diffs and match["relation"] in ("standard_form", "variant"):
-                notes.append(f"{label}: relation is {match['relation']!r} but the model differs; see the lines above")
-    elif match["relation"] in ("standard_form", "variant", "new_variant"):
+        else:
+            _check_match_ids(label, entry, task, vocab, game_type, problems, notes)
+    elif match["relation"] in COMPARED_RELATIONS:
         problems.append(f"{label}: relation {match['relation']!r} needs a hedtsk_id")
     return problems, notes
+
+
+def _check_match_ids(label, entry, task, vocab, game_type, problems, notes) -> None:
+    """Check `hedvar_id` of a catalog match, and the relation against the job.
+
+    `hedvar_id` must name a record of kind `variant`, not with relation `base_form` (with
+    `new_variant`, `new_task` or `unclear` it is the variant compared with); relation
+    `variant` needs one. A record of kind `version` is not named; a note may mention it.
+    The relation is decided by the job: `base_form` and `variant` with a job
+    difference, and `new_variant` without one, are noted.
+
+    Parameters:
+        label: The entry's name in messages.
+        entry: One task entry of a paper model.
+        task: The catalog task it names.
+        vocab: The vocabulary and the catalog.
+        game_type: The entry's game type, or "".
+        problems: The list to append problems to.
+        notes: The list to append notes to.
+    """
+    match = entry["catalog_match"]
+    relation, tid = match["relation"], match["hedtsk_id"]
+    hedvar_id = match["hedvar_id"]
+    variant = _record(task, hedvar_id) if hedvar_id else None
+    ok = True
+    if hedvar_id and variant is None:
+        problems.append(f"{label}: {hedvar_id!r} is not a variant of {tid}")
+        ok = False
+    elif variant is not None and variant.get("kind") != "variant":
+        problems.append(f"{label}: {hedvar_id!r} is a version, not a variant; a version is not named here")
+        ok = False
+    elif variant is not None and relation == "base_form":
+        problems.append(f"{label}: hedvar_id is given with relation `base_form`; use `variant`, or leave it empty")
+    if relation == "variant" and not hedvar_id:
+        problems.append(f"{label}: relation `variant` needs a hedvar_id")
+    if not ok or not game_type:
+        return
+    diffs = _differences(entry, vocab.catalog_form(tid, hedvar_id))
+    against = hedvar_id or f"the base form of {tid}"
+    notes.append(f"{label}: {len(diffs)} differences from {against}")
+    notes.extend(f"{label}:   {d}" for d in diffs)
+    job = [d for d in diffs if is_job_difference(d)]
+    if job and relation in ("base_form", "variant"):
+        notes.append(f"{label}: relation is {relation!r} but the job differs ({len(job)} of the lines above)")
+    if not job and relation == "new_variant":
+        notes.append(
+            f"{label}: relation is `new_variant` but no coded part of the job differs; keep it only for a "
+            "change of job the vocabulary cannot code, said in the note"
+        )
 
 
 def _squash(text: str) -> str:
@@ -703,7 +765,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     new = sub.add_parser("new", help="print a blank paper model")
     new.add_argument("game_type", nargs="?", default="", help="game type of the task entry")
-    new.add_argument("--from", dest="hedtsk_id", default="", help="catalog task whose standard form fills in the answers")
+    new.add_argument("--from", dest="hedtsk_id", default="", help="catalog task whose base form fills in the answers")
     new.add_argument("--out", type=Path, help="write to this file instead of standard output")
     check = sub.add_parser("check", help="check paper model files")
     check.add_argument("paths", nargs="+", type=Path, help="files, or directories of *.json files")

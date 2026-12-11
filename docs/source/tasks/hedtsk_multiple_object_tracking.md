@@ -15,7 +15,7 @@ In the Multiple Object Tracking task, participants view a set of identical objec
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -65,15 +65,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -83,18 +84,35 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>; test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
   - -
   - Each object carries a hidden identity (letter, picture, or color) and at the end the participant reports which identity is at each target position, so identities bound to tracked positions are studied and recalled to a position cue.
-* - 3D MOT (NeuroTracker)
-
-    `hedvar_multiple_object_tracking__3d_mot_neurotracker`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
-  - The spheres move in a simulated three-dimensional volume seen through a stereoscopic display and a staircase adjusts speed to find the fastest trackable rate.
 * - Probe-Based MOT
 
     `hedvar_multiple_object_tracking__probe_based_mot`
   - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
   - -
   - One object is highlighted during or after movement and the participant answers yes or no to whether it is a target, a single old/new judgment instead of selecting all targets.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - 3D MOT (NeuroTracker)
+
+    `hedvar_multiple_object_tracking__3d_mot_neurotracker`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+  - -
+  - The spheres move in a simulated three-dimensional volume seen through a stereoscopic display and a staircase adjusts speed to find the fastest trackable rate.
 * - Auditory MOT Analogs
 
     `hedvar_multiple_object_tracking__auditory_mot_analogs`

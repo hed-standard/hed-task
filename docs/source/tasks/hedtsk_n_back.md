@@ -15,7 +15,7 @@ The N-Back task is a continuous performance paradigm in which participants view 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -29,12 +29,9 @@ parts. A variant states only what it changes.
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** A stream of letters (or numbers or spatial locations), some of which match the item n back.
+- **Material:** A stream of letters (or numbers, spatial locations or sounds), some of which match the item n back.
 
 ## Inclusion test
 
@@ -60,17 +57,18 @@ least one of the listed variables, and it records at least one of the listed mea
     - Load-dependent accuracy decline
 ```
 
-## Variants
+## Versions
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -79,13 +77,13 @@ variant is `hedvar_<task>__<variant>`.
     `hedvar_n_back__spatial_n_back`
 
     Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
   - A square appears at grid positions and the match is on position n back rather than identity.
 * - Emotional N-Back
 
     `hedvar_n_back__emotional_n_back`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
   - The items are emotional faces or words and the match n back is on identity or on expression.
 * - Fractal/Object N-Back
@@ -93,7 +91,7 @@ variant is `hedvar_<task>__<variant>`.
     `hedvar_n_back__fractal_object_n_back`
 
     Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
   - The items are unnameable patterns so they cannot be rehearsed verbally.
 * - Adaptive N-Back
@@ -114,8 +112,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): standard form; 1 difference (draft model)
-- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 7 differences (draft model)
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): base form; 1 difference (draft model)
+- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 4 differences (draft model)
 
 ## Cognitive processes
 

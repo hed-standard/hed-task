@@ -60,7 +60,7 @@ In alternating 20 s blocks the participant rests, looking at a fixation cross, o
 
 **New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named.
 
-The model differs from the standard form on 6 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -77,8 +77,8 @@ and *no value fits* means the answer was left empty.
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-fixed">fixed</a> (default) | fixed | inferred | It is always the right hand and the same clench. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | No payment, reward or speed emphasis is mentioned. |
 | Phases | none | none | inferred | One run of identical blocks; nothing is learned or tested across parts. |
-| Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | none (differs) | inferred | Methods, Real-Time Data processing and NF computation, XP1: "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."<br>Methods, Real-Time Data processing and NF computation, XP1: "During rest blocks, a fixation cross was displayed and participants were asked to rest."<br>The cue and the fixation cross are on the screen; nothing else is presented. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a>** | none (differs) | inferred | Methods, Real-Time Data processing and NF computation, XP1: "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."<br>The paper gives the task cue of XP1 as the words move right or imagine right; move right is taken to be the cue of the localizer, the only run where the hand really moves. The fixation cross of the rest blocks belongs to the interleaved rest. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | open (not compared) | inferred | Methods, Real-Time Data processing and NF computation, XP1: "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."<br>Methods, Real-Time Data processing and NF computation, XP1: "During rest blocks, a fixation cross was displayed and participants were asked to rest."<br>The cue and the fixation cross are on the screen; nothing else is presented. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a> | open (not compared) | inferred | Methods, Real-Time Data processing and NF computation, XP1: "During task, the screen displayed a cue (“move right”/“imagine right”) as well as the NF metaphor consisting in a ball moving along the horizontal (fmriNF) axis, along the vertical (eegNF) axes or along both axes (Fig. 1)."<br>The paper gives the task cue of XP1 as the words move right or imagine right; move right is taken to be the cue of the localizer, the only run where the hand really moves. The fixation cross of the rest blocks belongs to the interleaved rest. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | keys or buttons (differs) | stated | Methods, Data acquisition: "a rear-facing mirror fixed on the top of the head coil allowed the subjects to view the screen."<br>An LCD screen at the back of the scanner, seen through a mirror on the head coil. No response device: the clenching is only watched on a camera. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a> | continuous recording, blocked trials | stated | Methods, Experimental Paradigm, XP1: "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."<br>Methods, Experimental Paradigm, XP1: "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."<br>Within a 20 s block the movement goes on with no trials; task and rest blocks alternate at fixed times. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "Thirty right-handed NF-naïve healthy subjects were involved, of which 12 were female (mean age 33.7 ± 9.9 years old)."<br>Table 2<br>Healthy right-handed adults; XP1 participants were 19 to 39 years old (Table 2). |
@@ -149,7 +149,7 @@ In alternating 20 s blocks the participant rests, looking at a fixation cross, o
 
 ### Relation to the catalog
 
-**Variant "With Neurofeedback" of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone.
+**New variant of the variant "With Neurofeedback" of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is the With Neurofeedback variant. The imagery is done in 20 s blocks that alternate with rest, coded as rest combined interleaved, and the runs without feedback before and after are a transfer phase; both change the job, so new_variant of that variant.
 
 The model differs from that variant on 4 answers; they are marked in the table below.
 
@@ -254,7 +254,7 @@ In alternating 20 s blocks the participant rests or imagines moving one hand wit
 
 ### Relation to the catalog
 
-**Variant "With Neurofeedback" of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is this variant. The imagery is also done in 20 s blocks that alternate with rest, which is the Blocked Imagery variant; the runs without feedback are blocked imagery alone.
+**New variant of the variant "With Neurofeedback" of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. A ball moves with the EEG and fMRI recorded during the imagery, which is the With Neurofeedback variant. The imagery is done in 20 s blocks that alternate with rest, coded as rest combined interleaved, and the runs without feedback before and after are a transfer phase; both change the job, so new_variant of that variant.
 
 The model differs from that variant on 4 answers; they are marked in the table below.
 
@@ -344,11 +344,9 @@ Not stated in the paper for XP2: the rest and task block lengths (from the datas
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Motor localizer, XP1 (dataset label motorloc): 1 answers are still `assumed`
-- Motor localizer, XP1 (dataset label motorloc): 6 differences from the standard form of hedtsk_finger_tapping
+- Motor localizer, XP1 (dataset label motorloc): 4 differences from the base form of hedtsk_finger_tapping
 - Motor localizer, XP1 (dataset label motorloc):   rule pacing: 'cued_start', catalog 'self_paced'
 - Motor localizer, XP1 (dataset label motorloc):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']
-- Motor localizer, XP1 (dataset label motorloc):   facet stimulus_modality: ['visual'], catalog []
-- Motor localizer, XP1 (dataset label motorloc):   facet stimulus_type: ['text'], catalog []
 - Motor localizer, XP1 (dataset label motorloc):   facet task_io_device: ['computer_screen'], catalog ['keys_or_buttons']
 - Motor localizer, XP1 (dataset label motorloc):   combined_with: [('hedtsk_rest', 'interleaved')], catalog []
 - Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): 1 answers are still `assumed`
@@ -358,11 +356,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost):   facet stimulus_type: ['shapes', 'text'], catalog ['symbols']
 - Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost):   facet trial_structure: ['blocked_trials', 'continuous_recording'], catalog ['fixed_time_trials']
 - Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost):   combined_with: [('hedtsk_rest', 'interleaved')], catalog []
-- Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): relation is 'variant' but the model differs; see the lines above
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): 1 answers are still `assumed`
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): 4 differences from hedvar_motor_imagery__with_neurofeedback
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost):   phases: ['calibration', 'closed_loop_use', 'transfer'], catalog ['calibration', 'closed_loop_use']
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost):   facet stimulus_type: ['shapes', 'text'], catalog ['symbols']
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost):   facet trial_structure: ['blocked_trials', 'continuous_recording'], catalog ['fixed_time_trials']
 - Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost):   combined_with: [('hedtsk_rest', 'interleaved')], catalog []
-- Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): relation is 'variant' but the model differs; see the lines above

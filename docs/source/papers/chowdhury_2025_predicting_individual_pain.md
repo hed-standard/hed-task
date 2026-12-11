@@ -45,9 +45,9 @@ The participant rests with eyes closed for 5 minutes while EEG is recorded from 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Rest with eyes closed for 5 minutes, inside the 3 to 10 minutes of the standard form; eye state and block duration are catalog manipulations. Repeating it across days of experimentally induced pain is a feature of the study, not of the task.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Rest with eyes closed for 5 minutes, inside the 3 to 10 minutes of the base form; eye state and block duration are catalog manipulations. Repeating it across days of experimentally induced pain is a feature of the study, not of the task.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -128,4 +128,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Five-minute eyes-closed resting-state EEG on days 0, 2 and 5 of NGF-induced jaw pain: 2 answers are still `assumed`
 - Five-minute eyes-closed resting-state EEG on days 0, 2 and 5 of NGF-induced jaw pain: 1 answers use the nearest value
-- Five-minute eyes-closed resting-state EEG on days 0, 2 and 5 of NGF-induced jaw pain: 0 differences from the standard form of hedtsk_rest
+- Five-minute eyes-closed resting-state EEG on days 0, 2 and 5 of NGF-induced jaw pain: 0 differences from the base form of hedtsk_rest

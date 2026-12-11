@@ -12,12 +12,12 @@ last section describes the template that is filled in for a paper.
 ## Two things that are modeled
 
 - **A traditional task.** A named paradigm that many laboratories run, such as the
-  Stroop Color-Word Task. Its model describes a standard form and lists the variants
-  that whole studies use. The {{ n_tasks }} tasks of the [task catalog](tasks/index.md)
+  Stroop Color-Word Task. Its model describes a base form and lists the variants and
+  versions that whole studies use. The {{ n_tasks }} tasks of the [task catalog](tasks/index.md)
   are modeled this way, and they are where the vocabulary came from.
 - **The task in a paper.** What the participants of one study actually did. Its model
   describes one game exactly, with the values the study chose, and says how that game
-  relates to the catalog: the standard form of a catalog task, one of its variants, a
+  relates to the catalog: the base form of a catalog task, one of its variants, a
   form the catalog does not have, or a task the catalog does not have.
 
 The catalog is the reference that models of papers are compared with. Models of papers
@@ -106,14 +106,19 @@ are what the next step compares with the catalog.
 ### 8. Compare with the catalog
 
 For a paper, find the catalog task whose inclusion test the procedure matches, if there
-is one, and compare the two models part by part. The result is one of four relations.
+is one, and compare the two models part by part. The relation is decided by the
+participant's job - the game type, rules, phases and combined games - and is one of
+four.
 
 | Relation | When | What it tells the catalog |
 |---|---|---|
-| Standard form | The procedure matches and every part has the standard form's answer | Nothing new; another instance |
-| Variant | The procedure matches and the differences are those of a variant the catalog lists | Another instance of that variant |
-| New variant | The procedure matches and the paper differs in a way no listed variant records | A candidate variant |
+| Base form | The procedure matches and the job is the base form's | Nothing new; another instance |
+| Variant | The procedure matches and the job is that of a variant the catalog lists | Another instance of that variant |
+| New variant | The procedure matches and the job differs in a way no listed variant records | A candidate variant |
 | New task | No catalog task has this procedure | A candidate task, already modeled |
+
+Differences in delivery (the facets) and in motivators are listed but do not change the
+relation; the paper's own facets record the delivery.
 
 A difference in a setting's value, such as a larger set size, is not a
 difference of form: settings are what studies are expected to choose.
@@ -149,12 +154,13 @@ The traditional tasks were modeled in four passes.
    by entry.
 2. **Inclusion tests.** Each task was given its procedure, manipulations and
    measurements.
-3. **Games.** Each task's standard form was modeled as a game. The game types, the rule
+3. **Games.** Each task's base form was modeled as a game. The game types, the rule
    questions and the facet values were drawn up from the tasks themselves and then cut
    back to the values that two or more tasks need.
 4. **Variants.** The many named versions of each task were sorted into variants,
    manipulations and optional procedure steps, and each variant was restated as its
-   differences from the standard form.
+   differences from the base form. On 2026-12-11 the records that change only delivery
+   or name an instrument were marked as versions.
 
 The models in the catalog were written from the literature on each task, with the
 assistance of Claude. They are a first pass under review, not a finished reference.
@@ -197,7 +203,7 @@ order, with the modeled tasks and whatever comes between them, such as rest, pra
 or a questionnaire.
 
 A model of a paper differs from a model in the catalog in three ways. It describes one
-game, not a standard form with variants. Every answer is written out, defaults
+game, not a base form with variants and versions. Every answer is written out, defaults
 included, so that a reader can see that each question was asked. And each answer
 carries its evidence, so that it can be checked against the paper.
 
@@ -214,9 +220,9 @@ python src/paper_models.py check data/paper_models/
 ```
 
 The first writes a blank entry for a game type, with every rule question of that type
-listed and, when a catalog task is named, the answers of its standard form filled in as
+listed and, when a catalog task is named, the answers of its base form filled in as
 assumptions to confirm or change. The second checks filled-in files against the schema
-and the vocabulary, and reports how each task differs from the standard form of the
+and the vocabulary, and reports how each task differs from the base form of the
 catalog task it names. Given a folder with the text of the sources (`--texts`), it also
 looks up every quotation from the paper or its supplement and reports the ones it does
 not find.

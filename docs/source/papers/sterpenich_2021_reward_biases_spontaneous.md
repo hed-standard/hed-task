@@ -167,9 +167,9 @@ The participant steers with a trackball through a virtual maze (built on the gam
 
 ### Relation to the catalog
 
-**New variant of [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Finding a fixed goal from the same start over repeated trials in a virtual environment; the catalog lists maze layouts and large-scale environments as manipulations of this task. Here it is a corridor maze with arrows added each block, the goal is reachable only at the end, and the outcome is rigged. No path measure is reported.
+**Base form of [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Finding a fixed goal from the same start over repeated trials in a virtual environment; the catalog lists maze layouts and large-scale environments as manipulations of this task. Here it is a corridor maze with arrows added each block, the goal is reachable only at the end, and the outcome is rigged. No path measure is reported.
 
-The model differs from the standard form on 10 answers; they are marked in the table below.
+The model differs from the base form on 8 answers; they are marked in the table below.
 
 ### Game model
 
@@ -189,10 +189,10 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | The blocks are all of one kind; the three training blocks with a simpler map are practice, placed in sessions. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, MRI data acquisition: "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."<br>The maze, the arrows and the feedback are shown on the screen. |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a>** | scenes (differs) | stated | Methods, Maze game: "The maze game also integrated portions of the commercial game Duke Nukem 3D (3D Realms Entertainment, Inc. Garland, Texas, US), with a homemade map."<br>Methods, Maze game: "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"<br>Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>A rendered 3-D maze, arrows placed in it, and written feedback messages; the exit is marked by an Exit sign. |
-| Facet: Deception | **<a href="../tasks/vocabulary.html#facet-deception-result">result</a>** | none (differs) | stated | Methods, Tasks: "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."<br>Results, Brain decoding approach to revealing reactivation in sleep: "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."<br>The player is led to believe that the win comes from their own ability, while the experimenters arrange which game can still be won: misled about the result of what they do. |
+| Facet: Deception | <a href="../tasks/vocabulary.html#facet-deception-result">result</a> | open (not compared) | stated | Methods, Tasks: "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."<br>Results, Brain decoding approach to revealing reactivation in sleep: "As soon as the participant found the solution for one game (i.e., discovering the target face or the exit of the maze), the remaining blocks of the other game were rigged to make it unsolvable."<br>The player is led to believe that the win comes from their own ability, while the experimenters arrange which game can still be won: misled about the result of what they do. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | joystick, keys or buttons, computer screen (differs) | stated | Methods, MRI data acquisition: "Participants responses were recorded via an MRIcompatible trackball (HH-TRK-1, Current Designs Inc., USA) during the game session"<br>Methods, MRI data acquisition: "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."<br>The response device is a trackball, which mouse covers. The display is a back-projection screen seen in a mirror, which computer_screen covers. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | self paced trials (differs) | stated | Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>Each block is one trial of 55 s of play and 5 s of feedback, starting from the same point. |
-| Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>** | none (differs) | stated | Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>A message after each block says whether the exit was reached. |
+| Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | open (not compared) | stated | Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>A message after each block says whether the exit was reached. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | virtual world | inferred | Methods, Maze game: "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."<br>Methods, MRI data acquisition: "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."<br>A computer-generated maze moved through with a first-person game engine, on a projection screen. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
 
@@ -266,7 +266,7 @@ The participant sees a grid of 18 empty rectangles where the faces of the face g
 
 **New variant of [Source Memory Task](../tasks/hedtsk_source_memory.md).** Closest to the variant hedvar_source_memory__spatial_source_monitoring (report where each item was studied), but the study was a game played two days earlier, with no stated instruction to learn the places, the interval holds sleep, and placement is reconstructed on a grid with partial credit.
 
-The model differs from the standard form on 8 answers; they are marked in the table below.
+The model differs from the base form on 7 answers; they are marked in the table below.
 
 ### Game model
 
@@ -291,7 +291,7 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | The study_then_test game type already holds the study (the face game) and the test; no other phase. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | visual, auditory (differs) | stated | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location." |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | words (differs) | stated | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>The faces of the game and a grid of empty rectangles. |
-| Facet: Social aspect | **<a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>** | none (differs) | inferred | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>The items are faces; the job is about their places, not the people. |
+| Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | open (not compared) | inferred | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>The items are faces; the job is about their places, not the people. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | headphones, keys or buttons, computer screen (differs) | inferred | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>Faces are dragged on a screen; the pointing device is not named (it may be a mouse or the trackball of the games). |
 | Facet: Trial structure | **none** | fixed time trials (differs) | inferred | The pacing of the placements is not stated. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
@@ -364,7 +364,7 @@ The participant is put at a new place in the maze of the maze game and asked to 
 
 **New variant of [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Like a probe of a learned goal location from a new start, but in a corridor maze, two days after learning, with the goal being the old start point and a single 30-s distance measure.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -512,30 +512,27 @@ The brief for this entry asked for a choice between hold_state (told to rest or 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Maze game: 10 differences from the standard form of hedtsk_virtual_morris_water_maze
+- Maze game: 8 differences from the base form of hedtsk_virtual_morris_water_maze
 - Maze game:   motivator incentive: ['outcome'], catalog ['instructions_only']
 - Maze game:   motivator sign: ['gain'], catalog []
 - Maze game:   motivator earned_by: ['performance'], catalog []
 - Maze game:   motivator what: ['signal_only'], catalog []
 - Maze game:   motivator real: ['paid'], catalog []
 - Maze game:   facet stimulus_type: ['scenes', 'symbols', 'text'], catalog ['scenes']
-- Maze game:   facet deception: ['result'], catalog []
 - Maze game:   facet task_io_device: ['computer_screen', 'mouse'], catalog ['computer_screen', 'joystick', 'keys_or_buttons']
 - Maze game:   facet trial_structure: ['fixed_time_trials'], catalog ['self_paced_trials']
-- Maze game:   facet feedback: ['trial_feedback'], catalog []
 - Face location memory test: 3 answers are still `assumed`
 - Face location memory test: 1 answers use the nearest value
-- Face location memory test: 8 differences from the standard form of hedtsk_source_memory
+- Face location memory test: 7 differences from the base form of hedtsk_source_memory
 - Face location memory test:   rule interval_filler: 'sleep', catalog 'nothing'
 - Face location memory test:   rule retention_interval: 'hours_or_days', catalog 'minutes'
 - Face location memory test:   rule study_job: 'incidental_judgment', catalog 'view'
 - Face location memory test:   facet stimulus_modality: ['visual'], catalog ['auditory', 'visual']
 - Face location memory test:   facet stimulus_type: ['faces', 'shapes'], catalog ['words']
-- Face location memory test:   facet social_aspect: ['social_stimuli'], catalog []
 - Face location memory test:   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'headphones', 'keys_or_buttons']
 - Face location memory test:   facet trial_structure: [], catalog ['fixed_time_trials']
 - Maze start-point memory test: 3 answers are still `assumed`
-- Maze start-point memory test: 3 differences from the standard form of hedtsk_virtual_morris_water_maze
+- Maze start-point memory test: 3 differences from the base form of hedtsk_virtual_morris_water_maze
 - Maze start-point memory test:   phases: ['test'], catalog []
 - Maze start-point memory test:   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'joystick', 'keys_or_buttons']
 - Maze start-point memory test:   facet trial_structure: [], catalog ['self_paced_trials']

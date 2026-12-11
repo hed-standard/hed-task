@@ -48,9 +48,9 @@ A French colour word (red, blue or green) printed in red, blue or green appears 
 
 ### Relation to the catalog
 
-**New variant of the variant "Manual (Button-Press) Stroop" of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual colour-word Stroop (hedvar_stroop_color_word__manual_button_press_stroop) in which one of the three ink colours means no response; no catalog variant adds a no-go colour. The authors call it a variant of a go/no-go task with Stroop-like stimuli, but hedtsk_go_no_go has frequent go and rare no-go items, whereas here no-go is one equiprobable third, and the word's irrelevant colour name is the Stroop competitor.
+**New variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual colour-word Stroop (hedvar_stroop_color_word__manual_button_press_stroop) in which one of the three ink colours means no response; no catalog variant adds a no-go colour. The authors call it a variant of a go/no-go task with Stroop-like stimuli, but hedtsk_go_no_go has frequent go and rare no-go items, whereas here no-go is one equiprobable third, and the word's irrelevant colour name is the Stroop competitor.
 
-The model differs from that variant on 2 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -75,7 +75,7 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | Experiment I, 2.1.4.2 No go trials: "Each subject was run for 12 blocks of 72 trials. A 72 trials practice block was given before the subjects perform the 12 experimental blocks."<br>One practice block and then 12 experimental blocks of the same task; the practice block is not a phase in the vocabulary's sense. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Experiment I, 2.1.2 Stimuli: "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan©; total visual angle: 0.7°)."<br>Printed words on a video monitor. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a> | words | stated | Experiment I, 2.1.2 Stimuli: "The stimuli consisted of the coloured words: ‘rouge’, ‘bleu’ and ‘vert’ (red, blue and green in French, respectively)."<br>Colour words in French; the ink colour is a feature of the word, not a separate stimulus. |
-| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | computer screen, keys or buttons | stated | Experiment I, 2.1.2 Stimuli: "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan©; total visual angle: 0.7°)."<br>Experiment I, 2.1.3 Experimental design: "Responses consisted of right or left button presses on a response pad (Stim system of Neuroscan©), and had to be given as soon as possible after the response signal."<br>A video monitor and the two buttons of a response pad pressed with the thumbs. |
+| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | computer screen, microphone (differs) | stated | Experiment I, 2.1.2 Stimuli: "The stimuli were presented at the centre of a faradised video monitor (Stim system of Neuroscan©; total visual angle: 0.7°)."<br>Experiment I, 2.1.3 Experimental design: "Responses consisted of right or left button presses on a response pad (Stim system of Neuroscan©), and had to be given as soon as possible after the response signal."<br>A video monitor and the two buttons of a response pad pressed with the thumbs. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Experiment I, 2.1.4.1 Go trials: "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."<br>Experiment I, 2.1.4.1 Go trials: "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."<br>Experiment I, 2.1.4.2 No go trials: "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."<br>Experiment I, 2.1.4.2 No go trials: "Each block contained an equal number of congruent and incongruent trials mixed in pseudo random order."<br>The program sets the pace: a word that gets no response is taken off at the 800 ms deadline, a no-go word moves on at a set 1300 ms, and after a press the next word follows 500 ms later. The run never waits for the participant, which is the test for fixed_time_trials; that a response must come before the deadline is deadline_trials. Congruent and incongruent, go and no-go trials are mixed in each block. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Experiment I, 2.1.1 Subjects: "There were 12 subjects (10 men, and two women, ranging in age from 23 to 48 years)."<br>Ages 23 to 48. |
 
@@ -159,7 +159,7 @@ A French word meaning right, left or all appears in white at the centre of the s
 
 **New task; compared with [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A plain three-choice reaction time task with spatially compatible word-to-hand mapping, no competitor and a two-hand response; the catalog has no choice reaction time task. It is compared with the Stroop task because it replaces the Stroop-like task of Experiment I, but without an irrelevant dimension it is not a Stroop variant.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -255,7 +255,7 @@ In each pair of blocks the participant always makes the same response - right th
 
 **New variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** Procedurally a go/no-go task with 90% go and 10% no-go (catch) words, which is the catalog's procedure; what is new is that the single go response changes by pair of blocks (right, left, both thumbs) and that the go word names the response. The authors call it a simple RT task with catch trials; its role is a control condition in which errors are nearly impossible.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -344,14 +344,15 @@ Not stated: the timing of response trials (deadline, interval after the response
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Colour-word go/no-go choice reaction time task (Experiment I): 2 differences from hedvar_stroop_color_word__manual_button_press_stroop
+- Colour-word go/no-go choice reaction time task (Experiment I): 3 differences from the base form of hedtsk_stroop_color_word
 - Colour-word go/no-go choice reaction time task (Experiment I):   rule response_demand: 'withhold_on_some', catalog 'always_respond'
+- Colour-word go/no-go choice reaction time task (Experiment I):   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Colour-word go/no-go choice reaction time task (Experiment I):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Three-choice word-meaning reaction time task (Experiment II, choice RT task): 3 differences from the standard form of hedtsk_stroop_color_word
+- Three-choice word-meaning reaction time task (Experiment II, choice RT task): 3 differences from the base form of hedtsk_stroop_color_word
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   rule competitor: 'none', catalog 'irrelevant_dimension'
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Simple reaction time task with 10% catch trials (Experiment II, simple RT task): 3 differences from the standard form of hedtsk_go_no_go
+- Simple reaction time task with 10% catch trials (Experiment II, simple RT task): 3 differences from the base form of hedtsk_go_no_go
 - Simple reaction time task with 10% catch trials (Experiment II, simple RT task):   rule rule_stability: 'changes_by_block', catalog 'fixed'
 - Simple reaction time task with 10% catch trials (Experiment II, simple RT task):   facet stimulus_type: ['words'], catalog ['letters']
 - Simple reaction time task with 10% catch trials (Experiment II, simple RT task):   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['deadline_trials', 'fixed_time_trials']

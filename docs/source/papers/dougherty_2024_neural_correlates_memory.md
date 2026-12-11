@@ -132,7 +132,7 @@ The participant rides a bicycle through a virtual town to a series of named busi
 
 **New variant of [Free Recall Task](../tasks/hedtsk_free_recall.md).** Free recall of a list, with each item delivered at a place in a virtual town after a self-guided journey; no catalog variant has a navigation job between study items. The delayed free recall variant fills only the interval before recall.
 
-The model differs from the standard form on 10 answers; they are marked in the table below.
+The model differs from the base form on 9 answers; they are marked in the table below.
 
 ### Game model
 
@@ -159,7 +159,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>** | words (differs) | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Method, Courier task, Game Play: "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."<br>Words for the items and the rendered town. The beep that starts recall is a simple signal sound, which tones covers. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a>** | computer screen, microphone (differs) | inferred | Method, Courier task, Game Play: "Subjects navigated using the joystick and buttons on a video game controller."<br>Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The controller and screen are stated; a microphone is inferred from the recorded vocal responses. The device that played the spoken words and the beep is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Method, Courier task, Game Play: "Immediately following word presentation, the next onscreen navigation instruction appeared"<br>Method, Courier task, Game Play: "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."<br>Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock. A response counts only within a set time (given in the notes), which is deadline_trials. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | open (not compared) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
 ### Settings and material
@@ -246,7 +246,7 @@ Each business of the day is shown on screen for 6 s, one at a time in random ord
 
 **New variant of [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md).** Cued recall of an item from the place where it was learned; nearest to the object-location pairs variant, but the pairs are a delivered word and a business in a navigated town, and the test follows a free recall of the same items.
 
-The model differs from the standard form on 8 answers; they are marked in the table below.
+The model differs from the base form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -260,7 +260,7 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>A test of the items delivered during the day, cued by the place of delivery. |
 | Rule: *How many study-test rounds?* | <a href="../tasks/vocabulary.html#rule-study-then-test-cycles-one">one</a> (default) | one | inferred | Method, Courier task, Game Play: "These words, aka delivered items, are never repeated within a session."<br>The items of the delivery day were studied once; this is a second test of them. |
 | Rule: *Is a judgment about one's own memory added?* | <a href="../tasks/vocabulary.html#rule-study-then-test-inserted-judgment-none">none</a> (default) | none | inferred | No judgment about the participant's own memory is described. |
-| Rule: *What fills the interval?* | **no value fits** | nothing (differs) | inferred | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>The interval holds the ride to the 16th business and the 90-s free recall of the same items. An earlier test of the same material is neither an unrelated job nor another list, so no value fits; see not_in_vocabulary. |
+| Rule: *What fills the interval?* | no value fits | nothing | inferred | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>The interval holds the ride to the 16th business and the 90-s free recall of the same items. An earlier test of the same material is neither an unrelated job nor another list, so no value fits; see not_in_vocabulary. |
 | Rule: *Are study and test separate?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a> (default) | separate | stated | Method, Courier task, Game Play: "Each delivery day consisted of a navigation phase followed by two recall tasks"<br>All items of a delivery day are delivered before any test. |
 | Rule: *How long is it held?* | <a href="../tasks/vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (default) | minutes | inferred | The test follows the delivery day and its 90-s free recall, so items are held for minutes. |
 | Rule: *What is studied?* | **<a href="../tasks/vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>** | pairs (differs) | inferred | Introduction: "Upon arrival at each location, subjects learned what item they delivered."<br>Method, Courier task, Game Play: "Each delivered item was semantically related to its target business. However, items within a delivery day bore no particular semantic relation to one another."<br>Each item is learned at a particular business in a place in the town, and the paper analyzes recall by the spatial distance between delivery locations as well as by order; the item comes with where it was delivered. |
@@ -273,7 +273,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>** | words (differs) | assumed | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Items studied as words in the town (inferred); the cue is a business shown on screen, assumed to be a rendered view of it (scenes). The paper does not say whether the cue showed the building or only its name; if only the name, the value would be words alone. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a>** | keys or buttons, computer screen (differs) | inferred | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The cue is on screen; spoken answers were recorded. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Each cue stays 6 s. A response counts only within a set time (given in the notes), which is deadline_trials. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | open (not compared) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
 ### Settings and material
@@ -340,7 +340,7 @@ The participant is asked to recall the items from the previous five delivery day
 
 **New variant of [Free Recall Task](../tasks/hedtsk_free_recall.md).** Closest to the final free recall variant (hedvar_free_recall__final_free_recall), but the paper does not say the test was unannounced, it comes after each block of five lists rather than once at the end, and the items were not studied again.
 
-The model differs from the standard form on 7 answers; they are marked in the table below.
+The model differs from the base form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -367,7 +367,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a> | words | inferred | Results, Cued and Cumulative Recall: "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"<br>Items studied as words; the recall prompt is text on screen. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a> | computer screen, microphone | inferred | Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The prompt is shown on screen (Figure 1B); spoken answers were recorded. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Method, Courier task, Game Play: "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."<br>A single 2-min recall period; there is no run of trials. A response counts only within a set time (given in the notes), which is deadline_trials. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | open (not compared) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
 ### Settings and material
@@ -424,7 +424,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Town learning task: 2 answers are still `assumed`
 - Courier task delivery day with immediate free recall: 2 answers are still `assumed`
-- Courier task delivery day with immediate free recall: 10 differences from the standard form of hedtsk_free_recall
+- Courier task delivery day with immediate free recall: 9 differences from the base form of hedtsk_free_recall
 - Courier task delivery day with immediate free recall:   rule interval_filler: 'distraction', catalog 'nothing'
 - Courier task delivery day with immediate free recall:   rule retention_interval: 'minutes', catalog 'seconds'
 - Courier task delivery day with immediate free recall:   rule studied_material: 'items_with_context', catalog 'items'
@@ -433,25 +433,21 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Courier task delivery day with immediate free recall:   facet stimulus_type: ['scenes', 'tones', 'words'], catalog ['words']
 - Courier task delivery day with immediate free recall:   facet task_io_device: ['computer_screen', 'handheld_controller', 'microphone'], catalog ['computer_screen', 'microphone']
 - Courier task delivery day with immediate free recall:   facet trial_structure: ['deadline_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
-- Courier task delivery day with immediate free recall:   facet experimental_environment: ['virtual_world'], catalog []
 - Courier task delivery day with immediate free recall:   combined_with: [('navigate', 'inserted')], catalog []
 - Cued recall task: 3 answers are still `assumed`
 - Cued recall task: 1 answers have no value that fits
-- Cued recall task: 8 differences from the standard form of hedtsk_paired_associates_learning
-- Cued recall task:   rule interval_filler: '', catalog 'nothing'
+- Cued recall task: 6 differences from the base form of hedtsk_paired_associates_learning
 - Cued recall task:   rule studied_material: 'items_with_context', catalog 'pairs'
 - Cued recall task:   phases: ['calibration'], catalog []
 - Cued recall task:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Cued recall task:   facet stimulus_type: ['scenes', 'words'], catalog ['words']
 - Cued recall task:   facet task_io_device: ['computer_screen', 'microphone'], catalog ['computer_screen', 'keys_or_buttons']
 - Cued recall task:   facet trial_structure: ['deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
-- Cued recall task:   facet experimental_environment: ['virtual_world'], catalog []
 - Cumulative free recall: 2 answers are still `assumed`
-- Cumulative free recall: 7 differences from the standard form of hedtsk_free_recall
+- Cumulative free recall: 6 differences from the base form of hedtsk_free_recall
 - Cumulative free recall:   rule interval_filler: 'interference_list', catalog 'nothing'
 - Cumulative free recall:   rule retention_interval: 'minutes', catalog 'seconds'
 - Cumulative free recall:   rule studied_material: 'items_with_context', catalog 'items'
 - Cumulative free recall:   phases: ['calibration'], catalog []
 - Cumulative free recall:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Cumulative free recall:   facet trial_structure: ['deadline_trials'], catalog ['fixed_time_trials']
-- Cumulative free recall:   facet experimental_environment: ['virtual_world'], catalog []

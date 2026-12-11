@@ -15,7 +15,7 @@ The Eriksen Flanker Task measures selective attention and the ability to inhibit
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -27,7 +27,6 @@ parts. A variant states only what it changes.
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
@@ -61,15 +60,39 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Combined Flanker + Go/No-Go
+
+    `hedvar_eriksen_flanker__combined_flanker_go_no_go`
+  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+  - On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -97,28 +120,22 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
   - -
   - Digits replace arrows and the participant classifies the central digit against a boundary (larger or smaller than 5) while flanking digits fall on the same or the other side.
-* - Combined Flanker + Go/No-Go
-
-    `hedvar_eriksen_flanker__combined_flanker_go_no_go`
-  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-  - On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.
 ```
 
 ## Studies compared with this task
 
-- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Flanker task: standard form; 3 differences (draft model)
-- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task A: standard form; 2 differences (draft model)
-- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task B: standard form; 3 differences (draft model)
-- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task C: standard form; 3 differences (draft model)
-- [Folivi et al. (2025)](../papers/folivi_2025_cognitive_instability_aspect.md), Visual flanker task: standard form; 2 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task with 5- or 100-point cues: new variant; 9 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task under evaluation and control conditions: new variant; 10 differences (draft model)
-- [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task with startle probes: new variant; 6 differences (draft model)
-- [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task without startle probes (comparison sample, footnote 1): standard form; 4 differences (draft model)
-- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Flanker: standard form; 3 differences (draft model)
-- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Flanker: standard form; 3 differences (draft model)
-- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), flankers: standard form; 3 differences (draft model)
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Flanker task: base form; 2 differences (draft model)
+- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task A: base form; 2 differences (draft model)
+- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task B: base form; 2 differences (draft model)
+- [Clayson et al. (2024)](../papers/clayson_2024_registered_report_twosite.md), Flanker task C: base form; 2 differences (draft model)
+- [Folivi et al. (2025)](../papers/folivi_2025_cognitive_instability_aspect.md), Visual flanker task: base form; 1 difference (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task with 5- or 100-point cues: new variant; 8 differences (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_ern_significance_errors.md), Arrowhead flanker task under evaluation and control conditions: base form; 7 differences (draft model)
+- [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task with startle probes: new variant; 4 differences (draft model)
+- [Hajcak and Foti (2008)](../papers/hajcak_2008_errors_aversive_defensive.md), Arrow flanker task without startle probes (comparison sample, footnote 1): base form; 2 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Flanker: base form; 2 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Flanker: base form; 2 differences (draft model)
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), flankers: base form; 2 differences (draft model)
 
 ## Cognitive processes
 

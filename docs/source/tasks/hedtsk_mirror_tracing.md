@@ -15,7 +15,7 @@ The Mirror Tracing Task measures procedural motor learning and sensorimotor adap
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -61,15 +61,45 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Prism Adaptation Analog
+
+    `hedvar_mirror_tracing__prism_adaptation_analog`
+  - task I/O device: none; movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
+  - [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
+  - The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.
+* - Dual-Hand Mirror Tracing
+
+    `hedvar_mirror_tracing__dual_hand_mirror_tracing`
+  - named form
+  - -
+  - Both hands trace at once, each with mirror-reversed feedback.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -85,23 +115,11 @@ variant is `hedvar_<task>__<variant>`.
   - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a>
   - -
   - The cursor moves in a direction rotated by a fixed angle from the hand's movement instead of mirrored. This is the visuomotor rotation paradigm, which could stand as a task of its own.
-* - Prism Adaptation Analog
-
-    `hedvar_mirror_tracing__prism_adaptation_analog`
-  - task I/O device: none; movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
-  - [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
-  - The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.
-* - Dual-Hand Mirror Tracing
-
-    `hedvar_mirror_tracing__dual_hand_mirror_tracing`
-  - named form
-  - -
-  - Both hands trace at once, each with mirror-reversed feedback.
 ```
 
 ## Studies compared with this task
 
-- [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 5 differences (draft model)
+- [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 3 differences (draft model)
 
 ## Cognitive processes
 

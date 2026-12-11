@@ -51,9 +51,9 @@ A patient sent for a routine EEG has 19 scalp electrodes and two ear electrodes 
 
 ### Relation to the catalog
 
-**Unclear; compared with [Rest Task](../tasks/hedtsk_rest.md).** If the routine recording is plain rest, it is the Rest Task (hedtsk_rest) in its standard form, about 15 minutes long and longer than the usual 3 to 10. The paper does not say what patients did; a clinical routine EEG often adds eyes opening and closing, hyperventilation and flashing light, which would make it a Rest Task with activation procedures, a form the catalog does not have.
+**Unclear; compared with [Rest Task](../tasks/hedtsk_rest.md).** If the routine recording is plain rest, it is the Rest Task (hedtsk_rest) in its base form, about 15 minutes long and longer than the usual 3 to 10. The paper does not say what patients did; a clinical routine EEG often adds eyes opening and closing, hyperventilation and flashing light, which would make it a Rest Task with activation procedures, a form the catalog does not have.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -175,5 +175,5 @@ The paper says in one sentence that children aged 2 years or less were recorded 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Routine clinical EEG, awake: 5 answers are still `assumed`
-- Routine clinical EEG, awake: 0 differences from the standard form of hedtsk_rest
+- Routine clinical EEG, awake: 0 differences from the base form of hedtsk_rest
 - Routine clinical EEG, asleep (children aged 2 years or less): 2 answers are still `assumed`

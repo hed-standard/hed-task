@@ -15,7 +15,7 @@ Participants view letter strings and must rapidly determine whether each string 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -25,12 +25,9 @@ parts. A variant states only what it changes.
   - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - **Game phases:** none beyond the game's own structure
 - **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Letter strings that are real words, varying in frequency, length and orthographic neighborhood, or nonwords that are pronounceable or random.
+- **Material:** Real words, varying in frequency, length and orthographic neighborhood, and nonwords that are pronounceable or random, usually printed as letter strings, sometimes spoken.
 
 ## Inclusion test
 
@@ -42,7 +39,7 @@ least one of the listed variables, and it records at least one of the listed mea
 :header-rows: 0
 
 * - **Procedure**
-  - 1. Letter strings are presented one at a time.
+  - 1. Letter strings, or spoken items, are presented one at a time.
     2. Participants classify each as a real word or a nonword as quickly and accurately as possible.
 * - **Manipulations**
   - - Word frequency
@@ -62,28 +59,23 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Auditory LDT
-
-    `hedvar_lexical_decision__auditory_ldt`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-  - The items are spoken through headphones instead of printed; the word/nonword decision is unchanged.
 * - Masked Priming LDT
 
     `hedvar_lexical_decision__masked_priming_ldt`
-  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
   - -
   - A prime word is flashed for about 50 ms between masks before each target, adding a preceding prime whose relatedness to the target is varied.
 * - Cross-Modal LDT
@@ -92,10 +84,39 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - A spoken prime (word or sentence) is played before or during a printed target, or the reverse, adding a prime in a second modality.
+* - Go/No-Go LDT
+
+    `hedvar_lexical_decision__go_no_go_ldt`
+  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+  - The participant presses for one class (words) and withholds for the other, instead of having a key for each.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Auditory LDT
+
+    `hedvar_lexical_decision__auditory_ldt`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+  - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+  - The items are spoken through headphones instead of printed; the word/nonword decision is unchanged.
 * - LDT with Different Nonword Types
 
     `hedvar_lexical_decision__ldt_with_different_nonword_types`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - -
   - The nonwords are made more or less word-like (pseudohomophones, transposed-letter strings, consonant strings); the decision is unchanged and nonword type is the difficulty factor.
 * - Bilingual LDT
@@ -104,12 +125,6 @@ variant is `hedvar_<task>__<variant>`.
   - population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
   - -
   - Words from two of the participant's languages are mixed in one list and the decision is "a word in either language" or "a word in the named language"; the classification structure is unchanged.
-* - Go/No-Go LDT
-
-    `hedvar_lexical_decision__go_no_go_ldt`
-  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-  - The participant presses for one class (words) and withholds for the other, instead of having a key for each.
 ```
 
 ## Cognitive processes

@@ -45,9 +45,9 @@ The participant sits with eyes open for about 4 minutes while EEG is recorded.
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Seated rest with the eyes open for 4 minutes, within the 3 to 10 minutes of the standard form; eye state is one of the catalog manipulations and only one state was recorded.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Seated rest with the eyes open for 4 minutes, within the 3 to 10 minutes of the base form; eye state is one of the catalog manipulations and only one state was recorded.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -195,5 +195,5 @@ The paper says only that the walking was 4 minutes on a treadmill; the comfortab
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Seated resting state with eyes open (dataset label rest): 1 answers are still `assumed`
-- Seated resting state with eyes open (dataset label rest): 0 differences from the standard form of hedtsk_rest
+- Seated resting state with eyes open (dataset label rest): 0 differences from the base form of hedtsk_rest
 - Treadmill walking (dataset label walk): 1 answers are still `assumed`

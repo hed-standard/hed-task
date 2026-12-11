@@ -15,7 +15,7 @@ Participants rapidly classify stimuli from four categories using two response ke
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -63,15 +63,45 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Go/No-Go Association Task (GNAT)
+
+    `hedvar_implicit_association__go_no_go_association_task_gnat`
+  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+  - The participant presses one key for items in the target pairing and withholds for everything else, so detection sensitivity replaces the two-key sort.
+* - Recoding-Free IAT (IAT-RF)
+
+    `hedvar_implicit_association__recoding_free_iat_iat_rf`
+  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+  - [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+  - Four keys, one per category, and a per-trial instruction says which keys are relevant, so the mapping is cued trial by trial instead of fixed for a block.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -93,18 +123,6 @@ variant is `hedvar_<task>__<variant>`.
   - named form
   - -
   - A named shorter instrument in which each block has two focal categories on one key and everything else on the other.
-* - Go/No-Go Association Task (GNAT)
-
-    `hedvar_implicit_association__go_no_go_association_task_gnat`
-  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-  - The participant presses one key for items in the target pairing and withholds for everything else, so detection sensitivity replaces the two-key sort.
-* - Recoding-Free IAT (IAT-RF)
-
-    `hedvar_implicit_association__recoding_free_iat_iat_rf`
-  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-  - [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-  - Four keys, one per category, and a per-trial instruction says which keys are relevant, so the mapping is cued trial by trial instead of fixed for a block.
 * - Developmental / Child IAT
 
     `hedvar_implicit_association__developmental_child_iat`

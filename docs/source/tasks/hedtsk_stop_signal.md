@@ -15,7 +15,7 @@ The Stop-Signal Task measures the ability to inhibit a prepotent motor response 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -61,24 +61,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Fixed SSD Procedure
-
-    `hedvar_stop_signal__fixed_ssd_procedure`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - -
-  - The stop signal comes at a few preset delays instead of a delay adjusted to the participant's performance.
 * - Stop-Change Task
 
     `hedvar_stop_signal__stop_change`
@@ -93,12 +88,6 @@ variant is `hedvar_<task>__<variant>`.
   - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
   - [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
   - A cue or block instruction announces how likely a stop signal is on coming trials, the same demand-probability cue proposed for Cued Go/No-Go.
-* - Stop-Signal in Reaching/Saccade Tasks
-
-    `hedvar_stop_signal__stop_signal_in_reaching_saccade_tasks`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-  - -
-  - The response to be cancelled is an arm reach or a saccade rather than a key press; only effector and recording change.
 * - Context-Dependent Stop-Signal
 
     `hedvar_stop_signal__context_dependent_stop_signal`
@@ -107,9 +96,38 @@ variant is `hedvar_<task>__<variant>`.
   - A display feature such as background color is paired with a stop probability, and the participant learns the pairing rather than being told it.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Fixed SSD Procedure
+
+    `hedvar_stop_signal__fixed_ssd_procedure`
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+  - -
+  - The stop signal comes at a few preset delays instead of a delay adjusted to the participant's performance.
+* - Stop-Signal in Reaching/Saccade Tasks
+
+    `hedvar_stop_signal__stop_signal_in_reaching_saccade_tasks`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
+  - -
+  - The response to be cancelled is an arm reach or a saccade rather than a key press; only effector and recording change.
+```
+
 ## Studies compared with this task
 
-- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 7 differences (draft model)
+- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

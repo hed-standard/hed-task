@@ -45,7 +45,7 @@ On each trial three pictures of drinks appear and the participant presses the bu
 
 **New variant of [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md).** A three-armed bandit with fixed reward probabilities in which one option is replaced every 5 to 9 trials by a never-seen option (a novelty bandit, after Costa, Djamshidian and Wittmann), with the novel options split between alcohol and non-alcohol drink pictures. No catalog variant has option insertion.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -70,7 +70,7 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | One run of 350 trials is described, with no separate learning or test phase. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, Procedure: "participants chose between three images"<br>No sounds are described. |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>** | value amounts, game objects (differs) | stated | Methods, Procedure: "the three-armed bandit task with alcohol and non-alcohol beverage stimuli"<br>Methods, Procedure: "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"<br>The options are pictures of alcoholic and non-alcoholic drinks; the feedback shows a point amount (+1). |
-| Facet: Emotional aspect | no value fits | none | inferred | Introduction: "Additionally, we hypothesized that P3b amplitudes would be higher to novel alcohol cues in hazardous drinkers, given their intrinsic motivational significance relative to nonalcohol cues."<br>Methods, Beverage image set and participant ratings: "Both controls and hazardous drinkers rated all classes of affective imagery similarly except for the alcohol images, which were rated more pleasant in hazardous drinkers (p &lt; .001)."<br>The alcohol pictures are chosen because they are cues of the substance the hazardous drinkers use, for their motivational significance; emotional_stimuli is not quite that, so no value is given. See not_in_vocabulary. The authors do, however, count the alcohol pictures among the affective imagery of the image rating task, and that entry codes them as emotional stimuli, so emotional_stimuli with fit nearest would also be defensible here. |
+| Facet: Emotional aspect | no value fits | open (not compared) | inferred | Introduction: "Additionally, we hypothesized that P3b amplitudes would be higher to novel alcohol cues in hazardous drinkers, given their intrinsic motivational significance relative to nonalcohol cues."<br>Methods, Beverage image set and participant ratings: "Both controls and hazardous drinkers rated all classes of affective imagery similarly except for the alcohol images, which were rated more pleasant in hazardous drinkers (p &lt; .001)."<br>The alcohol pictures are chosen because they are cues of the substance the hazardous drinkers use, for their motivational significance; emotional_stimuli is not quite that, so no value is given. See not_in_vocabulary. The authors do, however, count the alcohol pictures among the affective imagery of the image rating task, and that entry codes them as emotional stimuli, so emotional_stimuli with fit nearest would also be defensible here. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Methods, Procedure: "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"<br>The screen is inferred from the computerized task. The paper says the choice was made by pressing buttons, which keys_or_buttons covers whatever the device. One answer carries one basis, so the answer as a whole is inferred. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Methods, Procedure: "During the experiment, 50 images (split evenly between alcohol and non-alcohol stimuli) were introduced which randomly replaced one of the existing options"<br>Methods, Procedure: "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"<br>Methods, Procedure: "If the participant failed to respond in time, a null signal (“No Response Detected”) was displayed"<br>Methods, Procedure: "participants had 1500 ms to select one of the images"<br>Each event has a set or jittered duration and a response deadline; the participant does not start the trials. Blocks are not mentioned: the alcohol and non-alcohol insertions come in one run of 350 trials, so the two kinds of novel picture are mixed trial by trial. A response counts only within a set time (given in the notes), which is deadline_trials. |
 | Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | trial feedback | stated | Methods, Procedure: "iv) a feedback event (+1 or ~ ; 1000 ms; Figure 1a)"<br>Win or no win is shown after every choice. |
@@ -159,9 +159,9 @@ Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects an
 
 ### Relation to the catalog
 
-**Standard form of [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as standard_form on that ground; a reviewer may prefer unclear.
+**Base form of [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -235,13 +235,13 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): 1 answers use the nearest value
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): 1 answers have no value that fits
-- Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): 3 differences from the standard form of hedtsk_multi_armed_bandit
+- Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): 3 differences from the base form of hedtsk_multi_armed_bandit
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit):   motivator what: ['points'], catalog ['money', 'points']
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit):   facet stimulus_type: ['pictures', 'value_amounts'], catalog ['game_objects', 'value_amounts']
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
+- Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note
 - Image rating task: 3 answers are still `assumed`
-- Image rating task: 3 differences from the standard form of hedtsk_affective_picture_viewing
+- Image rating task: 3 differences from the base form of hedtsk_affective_picture_viewing
 - Image rating task:   facet stimulus_type: ['pictures', 'scenes'], catalog ['pictures']
 - Image rating task:   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'keys_or_buttons']
 - Image rating task:   facet trial_structure: [], catalog ['fixed_time_trials']
-- Image rating task: relation is 'standard_form' but the model differs; see the lines above

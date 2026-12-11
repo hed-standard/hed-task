@@ -15,7 +15,7 @@ Participants view pairs of 3D objects (block figures, letters, or geometric form
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -61,15 +61,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -97,18 +98,35 @@ variant is `hedvar_<task>__<variant>`.
   - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (A hand movement is made while the rotation judgment is formed)
   - -
   - While judging, the participant turns a handle or rotates the hand in the same or the opposite direction as the imagined rotation; whether the two directions agree is the factor of interest.
-* - Virtual Reality Mental Rotation
-
-    `hedvar_mental_rotation__virtual_reality_mental_rotation`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-  - -
-  - The objects are rendered in stereoscopic 3D through a head-mounted display and may be walked around or handled; the same-or-mirror judgment is unchanged.
 * - Egocentric vs. Allocentric Rotation
 
     `hedvar_mental_rotation__egocentric_vs_allocentric_rotation`
   - named form
   - [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
   - In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while staying still.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Virtual Reality Mental Rotation
+
+    `hedvar_mental_rotation__virtual_reality_mental_rotation`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
+  - -
+  - The objects are rendered in stereoscopic 3D through a head-mounted display and may be walked around or handled; the same-or-mirror judgment is unchanged.
 ```
 
 ## Cognitive processes

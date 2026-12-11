@@ -46,7 +46,7 @@ The patient holds a button in each hand and wears earphones. Every 4 s a short l
 
 **New variant of [Stop-Signal Task](../tasks/hedtsk_stop_signal.md).** The standard stop-signal procedure with a staircase SSD, run entirely by ear: the go stimulus is a tone whose side (ear) chooses the hand. No listed variant records an auditory, lateralized go stimulus; the listed ones are fixed SSD, stop-change, proactive manipulation, reaching or saccade, and context-dependent. Patients in the operating room are a population and setting, not a different procedure.
 
-The model differs from the standard form on 7 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -73,8 +73,8 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>** | symbols, tones (differs) | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "a second, 1500 Hz tone"<br>The go tone is a 500 Hz sine tone; the stop signal is a second, higher tone. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>** | headphones, keys or buttons, computer screen (differs) | stated | Methods, Behavioral paradigm: "Task stimuli were played through in-ear headphones"<br>Methods, Behavioral paradigm: "Participants responded using two USB response buttons held in the hands"<br>Two buttons held in the hands, which keys_or_buttons covers. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials, adaptive trials (differs) | stated | Methods, Behavioral paradigm: "Participants heard a 100ms long, 500 Hz sine wave tone cuing a response (the go signal) every 4 s."<br>Methods, Behavioral paradigm: "was adjusted throughout the task to ideally converge on a stopping accuracy of 50%."<br>Methods, Behavioral paradigm: "Participants had 2 s to respond to the tone"<br>Methods, Behavioral paradigm: "Initial SSD was set to 250ms and adjusted in 50ms increments for each hand"<br>Methods, Behavioral paradigm: "subtracting 50ms following failed stops and adding 50ms following successful stops."<br>Methods, Behavioral paradigm: "a 100ms long, 500 Hz sine wave tone"<br>Fixed timing (a tone every 4 s) together with a stop-signal delay that adapts to performance. A response counts only within a set time (given in the notes), which is deadline_trials. |
-| Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-block-feedback">block feedback</a>** | none (differs) | inferred | Methods, Data collection procedure: "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."<br>What the feedback was, and how often it was given, is not stated. |
-| Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a>** | none (differs) | stated | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery."<br>The task was done in the operating room during awake surgery to implant stimulation leads. |
+| Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-block-feedback">block feedback</a> | open (not compared) | inferred | Methods, Data collection procedure: "Between each block of the main task, the participants rested as needed and received feedback on their performance if necessary."<br>What the feedback was, and how often it was given, is not stated. |
+| Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | open (not compared) | stated | Methods, Data collection procedure: "Data collection for this study took place during awake bilateral DBS lead implantation surgery."<br>The task was done in the operating room during awake surgery to implant stimulation leads. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | inferred | Methods, Participants: "STN DBS patients had a diagnosis of idiopathic PD and thalamic DBS patients had a diagnosis of essential tremor."<br>Methods, Participants: "21 participants (nine female, mean age: 67 years, age range: 52–78)"<br>The ages (adults, older_adults) are stated; patients is inferred: the participants were patients, but the paper does not say the task was adapted for them. |
 
 ### Settings and material
@@ -221,18 +221,16 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Most of this entry is inferred from 'identical to the main stop-signal task but did not contain stop signals'; the localizer's own instructions, timing, deadline and feedback are not described. Its purpose is technical (checking electrode placement), which no field records. The catalog has no choice reaction time task to match; a catalog entry for a two-choice reaction time task would make this a standard form. Timing: response deadline 2 s; stimulus duration 100 ms (go tone).
+Most of this entry is inferred from 'identical to the main stop-signal task but did not contain stop signals'; the localizer's own instructions, timing, deadline and feedback are not described. Its purpose is technical (checking electrode placement), which no field records. The catalog has no choice reaction time task to match; a catalog entry for a two-choice reaction time task would make this a base form. Timing: response deadline 2 s; stimulus duration 100 ms (go tone).
 
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Stop-signal task (dataset label stopsignal): 7 differences from the standard form of hedtsk_stop_signal
+- Stop-signal task (dataset label stopsignal): 5 differences from the base form of hedtsk_stop_signal
 - Stop-signal task (dataset label stopsignal):   rule rule_asks: 'localize', catalog 'classify'
 - Stop-signal task (dataset label stopsignal):   facet stimulus_modality: ['auditory'], catalog ['auditory', 'visual']
 - Stop-signal task (dataset label stopsignal):   facet stimulus_type: ['tones'], catalog ['symbols', 'tones']
 - Stop-signal task (dataset label stopsignal):   facet task_io_device: ['headphones', 'keys_or_buttons'], catalog ['computer_screen', 'headphones', 'keys_or_buttons']
 - Stop-signal task (dataset label stopsignal):   facet trial_structure: ['adaptive_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['adaptive_trials', 'fixed_time_trials']
-- Stop-signal task (dataset label stopsignal):   facet feedback: ['block_feedback'], catalog []
-- Stop-signal task (dataset label stopsignal):   facet experimental_environment: ['clinical_setting'], catalog []
 - Go-only localizer (dataset label localizer): 1 answers are still `assumed`

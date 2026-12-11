@@ -19,7 +19,7 @@ python src/paper_models.py new --out data/paper_models/<name>.json
 # With every rule question of a game type, answered with its default:
 python src/paper_models.py new respond_to_rule --out data/paper_models/<name>.json
 
-# With the answers of the standard form of a catalog task, to confirm or change:
+# With the answers of the base form of a catalog task, to confirm or change:
 python src/paper_models.py new --from hedtsk_stroop_color_word --out data/paper_models/<name>.json
 ```
 
@@ -39,7 +39,7 @@ Then work through the entry in the order of the steps on the site.
 06. `task_facets` - for each of the eleven facets, the values that are present. An empty list means the facet has nothing to say. `trial_structure` has `deadline_trials` when a response counts only within a set time; how long that time is goes in `notes`. `population` is read differently here than in the catalog: in a paper model it says who was tested (the age groups, and `patients` when the participants are patients - a group defined by a diagnosis counts, whether or not it is in treatment), where a catalog record says which versions of the task exist. `stimulus_type` lists the material of the task and any cue that says what to do on a trial; fixation marks and general instructions are left out.
 07. `settings` - each quantity the study chose, with its `value` and `unit` as the paper gives them, and its `basis` and `evidence`. A time within a trial or between study and test (how long a stimulus is shown, a gap between events or between trials, a response deadline, a delay before feedback, a retention interval) is not a setting: say it under `notes` in the paper's words, without converting between the paper's terms; a time the study varies is also an item under `manipulations`. `material` - one sentence. `combined_with` - a second job, as a `game_type` or a catalog `task`, with `how` it is combined. An instruction to keep the eyes on a fixation mark during a task is not a second job: it is said in the procedure and not coded as a combined `hold_state` game.
 08. `procedure`, `manipulations`, `measurements` - in the form of a catalog inclusion test: ordered steps; one variable per item with its levels; one measure per item. Each item has its `text`, a `basis`, its `evidence` and, when it is inferred, the `reasoning`.
-09. `catalog_match` - `hedtsk_id` of the catalog task whose procedure this matches, `hedvar_id` if it is one of its variants, and the `relation`: `standard_form`, `variant`, `new_variant`, `new_task` or `unclear`.
+09. `catalog_match` - `hedtsk_id` of the catalog task whose procedure this matches, the `relation` - `base_form`, `variant`, `new_variant`, `new_task` or `unclear`, decided by the participant's job (game type, rules, phases, `combined_with`), not by delivery or motivators - `hedvar_id` of the catalog variant matched or compared with (empty with `base_form`). A catalog record of kind `version` is not named; the note may mention it.
 10. `processes` - a process id of `data/process_details.json` and its `source`: `authors` (the paper says so), `catalog` (linked to the matched catalog task) or `coder` (your inference).
 11. `participants`, `recording` - in the paper's own words.
 12. `not_in_vocabulary` - anything the vocabulary could not say: the `part` it belongs to (`game_type`, `rule <name>`, `motivator <question>`, `phases`, `facet <name>`, `setting`, `combined_with`), a `proposed` name, a `description` and the passage. Do not force the nearest value.
@@ -80,6 +80,6 @@ The checker validates each file against the schema and the vocabulary, and repor
 - **problems**, which make the file invalid: a value that is not in the vocabulary, a rule question left out, an unknown task or process id, an evidence entry naming a source that is not listed, an answer with a basis and no `fit`, a `nearest` or `none` whose gap is not named;
 - **notes**: a game type with no reasoning, an empty `game_model_limits` although an answer does not fit or a value is proposed, how many answers are still `assumed`, how many use the nearest value or have none, how many are `stated` only by a dataset file, a `stated` answer with no evidence, a setting that is not in the vocabulary, a quotation not found in the text;
 - **the sessions**: a part that names a task entry or a catalog task that does not exist is a problem; a task entry that no session places is a note;
-- **the differences from the catalog**: each part on which the task differs from the standard form of the catalog task it names, or from the variant it names. A `standard_form` or `variant` relation with differences is flagged. `population` is not compared, because here it says who was tested.
+- **the differences from the catalog**: each part on which the task differs from the base form of the catalog task it names, or from the variant it names. A `base_form` or `variant` relation whose job differs, and a `new_variant` whose job does not, are flagged; delivery and motivator differences are listed only. `population` is not compared, because here it says who was tested.
 
 The differences are computed, so they are never typed into the file.

@@ -10,7 +10,7 @@ Files written:
 - docs/tasks/tasks_alphabetically.md   every task in name order; its toctree lists every
                                  task
 - docs/tasks/hedtsk_*.md         one page per task: a "Game model" block for the
-                                 standard form, the inclusion test, and the variants
+                                 base form, the inclusion test, and the variants
 
 The vocabulary page and the by-game-type and by-facet listings under docs/tasks/ are
 written by vocabulary_pages.py; the task index's toctree lists them.
@@ -205,9 +205,12 @@ def _entry_details(
         if aliases
         else "no aliases"
     )
-    variants = task.get("variants", [])
+    variants = [v for v in task.get("variants", []) if v.get("kind") == "variant"]
     var_items = [f'<a href="{link_prefix}{tid}.html#variants">{html.escape(v["name"])}</a>' for v in variants]
     var_part = pop_card(count_phrase(len(variants), "variant"), var_items) if variants else "no variants"
+    versions = [v for v in task.get("variants", []) if v.get("kind") == "version"]
+    ver_items = [f'<a href="{link_prefix}{tid}.html#versions">{html.escape(v["name"])}</a>' for v in versions]
+    ver_part = pop_card(count_phrase(len(versions), "version"), ver_items) if versions else "no versions"
     also_items = [
         f'<a href="{link_prefix}families/{m["family_id"]}.html">{html.escape(family_by_id[m["family_id"]]["name"])}</a>'
         for m in secondary_memberships(task, "families")
@@ -217,7 +220,7 @@ def _entry_details(
     if with_family:
         fam = family_by_id[primary_family(task)]
         lead = f"Filed under [{fam['name']}]({link_prefix}families/{fam['family_id']}.md). "
-    sentence = f"{lead}Engages {engages}. {alias_part[0].upper()}{alias_part[1:]}, {var_part}"
+    sentence = f"{lead}Engages {engages}. {alias_part[0].upper()}{alias_part[1:]}, {var_part}, {ver_part}"
     if also_items:
         sentence += (
             f", also filed under {pop_card(count_phrase(len(also_items), 'other family', 'other families'), also_items)}"
@@ -272,7 +275,7 @@ def _write_task_index(
         f"The task catalog holds {n_tasks} traditional cognitive and behavioral neuroscience tasks, the\n"
         "starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps\n"
         "filled from the literature, and each is modeled as a game. Each task page gives the canonical\n"
-        "name and aliases, a description, the game model of the standard form of the task (its game\n"
+        "name and aliases, a description, the game model of the base form of the task (its game\n"
         "type, rules, motivators, phases and facets, in the terms of the\n"
         "[game vocabulary](vocabulary.md)), the inclusion test that decides whether an experiment is\n"
         "an instance of the task, its variants, the cognitive processes it engages, and references.\n"
@@ -291,7 +294,7 @@ def _write_task_index(
         "- [Tasks by family](tasks_by_family.md) lists every task under its family, with the\n  family's scope statement.\n",
         "- [Tasks alphabetically](tasks_alphabetically.md) lists every task in name order, for when you\n"
         "  know the name and not the family.\n",
-        "- [Tasks by game type](by_game_type.md) lists the tasks under the game their standard form is.\n",
+        "- [Tasks by game type](by_game_type.md) lists the tasks under the game their base form is.\n",
         "- [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.\n",
         "- The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet\n"
         "  value used on the task pages, with the settings and the ways of combining games.\n\n",
@@ -537,7 +540,7 @@ def _combined_line(c: dict, task_names: dict[str, str]) -> str:
 
 
 def _game_model(task: dict, questions: _Questions, task_names: dict[str, str]) -> str:
-    """Return the "Game model" block: the standard form in the terms of the vocabulary.
+    """Return the "Game model" block: the base form in the terms of the vocabulary.
 
     The five parts of the model come first and are always shown, in a fixed order: game
     type, game rules (the ones the record states, question and answer), game motivators,
@@ -582,7 +585,7 @@ def _game_model(task: dict, questions: _Questions, task_names: dict[str, str]) -
         lines.append(f"- **Combined with:** {_combined_line(c, task_names)}")
     return (
         "## Game model\n\n"
-        "The standard form of the task, the one the inclusion test defines, as a game, in the terms\n"
+        "The base form of the task, the one the inclusion test defines, as a game, in the terms\n"
         "of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the\n"
         "parts. A variant states only what it changes.\n\n" + "\n".join(lines) + "\n\n"
     )
@@ -675,16 +678,33 @@ def _write_task_page(
     parts.append(f"* - **Measurements**\n  - {_items_cell(inclusion.get('measurements'))}\n")
     parts.append("```\n\n")
 
-    if variants:
-        parts.append("## Variants\n\n")
-        parts.append(
-            "Attested forms of the task. Each states only what differs from the standard form\n"
-            "above and inherits the rest; a named form differs in name only. The identifier of a\n"
-            "variant is `hedvar_<task>__<variant>`.\n\n"
-        )
+    sections = (
+        (
+            "Variants",
+            "variant",
+            "Attested forms of the task that change the participant's job: a rule, the phases, a\n"
+            "second game combined in, or a change the vocabulary cannot yet code (said in the note).\n"
+            "Each states only what differs from the base form above and inherits the rest. The\n"
+            "identifier is `hedvar_<task>__<variant>`.\n\n",
+        ),
+        (
+            "Versions",
+            "version",
+            "Named ways of running the base form with the same job: another sense, material or\n"
+            "device, or a named instrument. Each states only what differs from the base form and\n"
+            "inherits the rest; a named instrument may differ in name only. A paper's task is\n"
+            "compared with the base form or a variant, never with a version.\n\n",
+        ),
+    )
+    for heading, kind, intro in sections:
+        records = [v for v in variants if v.get("kind") == kind]
+        if not records:
+            continue
+        parts.append(f"## {heading}\n\n")
+        parts.append(intro)
         parts.append("```{list-table}\n:widths: 22 33 15 30\n:header-rows: 1\n\n")
-        parts.append("* - Variant\n  - What differs\n  - Processes added\n  - Note\n")
-        for var in variants:
+        parts.append("* - Name\n  - What differs\n  - Processes added\n  - Note\n")
+        for var in records:
             var_id = var["variant_id"]
             # The id and any Atlas entries are further paragraphs in the name's cell.
             parts.append(f"* - {var['name']}\n\n    `{var_id}`\n")

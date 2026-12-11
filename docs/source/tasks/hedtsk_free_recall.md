@@ -15,7 +15,7 @@ Participants study a list of items (typically words) presented sequentially, the
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,15 +64,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -98,14 +99,14 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of unrelated word lists (FR1): the variant "Delayed Free Recall (DFR)"; 3 differences (draft model)
-- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of categorized word lists (catFR1): the variant "Delayed Free Recall (DFR)"; 3 differences (draft model)
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 10 differences (draft model)
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 7 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 11 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 8 differences (draft model)
+- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of unrelated word lists (FR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
+- [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of categorized word lists (catFR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 9 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 6 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 10 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 7 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 8 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 9 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

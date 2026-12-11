@@ -121,9 +121,9 @@ The participant sits in a reclining chair, eyes open, while the room is lit for 
 
 ### Relation to the catalog
 
-**Standard form of [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md).** The procedure is the catalog's: a CS+ paired with shock, a CS- never paired, acquisition then extinction. What differs is the material and its delivery (coloured room light instead of a shape on a screen) and the added colour-preference ratings, not the procedure, so no new variant is proposed. The three computed differences are the stimulus type (lights for shapes), the device (no screen) and interleaved_trials, which every differential CS+/CS- design has and the catalog record leaves out.
+**Base form of [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md).** The procedure is the catalog's: a CS+ paired with shock, a CS- never paired, acquisition then extinction. What differs is the material and its delivery (coloured room light instead of a shape on a screen) and the added colour-preference ratings, not the procedure, so no new variant is proposed. The three computed differences are the stimulus type (lights for shapes), the device (no screen) and interleaved_trials, which every differential CS+/CS- design has and the catalog record leaves out.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -224,8 +224,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Pain threshold determination (method of limits): 1 answers have no value that fits
 - Differential classical conditioning with colored room lights and painful shock: 1 answers are still `assumed`
-- Differential classical conditioning with colored room lights and painful shock: 3 differences from the standard form of hedtsk_pavlovian_fear_conditioning
+- Differential classical conditioning with colored room lights and painful shock: 3 differences from the base form of hedtsk_pavlovian_fear_conditioning
 - Differential classical conditioning with colored room lights and painful shock:   facet stimulus_type: ['electrical', 'lights', 'pain'], catalog ['electrical', 'shapes']
 - Differential classical conditioning with colored room lights and painful shock:   facet task_io_device: ['light_source', 'stimulator'], catalog ['computer_screen', 'stimulator']
 - Differential classical conditioning with colored room lights and painful shock:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Differential classical conditioning with colored room lights and painful shock: relation is 'standard_form' but the model differs; see the lines above

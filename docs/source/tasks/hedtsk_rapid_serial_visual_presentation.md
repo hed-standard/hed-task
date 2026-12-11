@@ -15,7 +15,7 @@ Rapid Serial Visual Presentation (RSVP) is a paradigm for studying the temporal 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -71,24 +71,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Emotion-Induced Blindness
-
-    `hedvar_rapid_serial_visual_presentation__emotion_induced_blindness`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-  - The stream is pictures and an emotionally arousing picture appears shortly before the target as a distractor.
 * - Rapid Scene Categorization
 
     `hedvar_rapid_serial_visual_presentation__rapid_scene_categorization`
@@ -119,6 +114,29 @@ variant is `hedvar_<task>__<variant>`.
   - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
   - -
   - For the second target the participant either reports only whether it was there or must say which item it was.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Emotion-Induced Blindness
+
+    `hedvar_rapid_serial_visual_presentation__emotion_induced_blindness`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+  - [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
+  - The stream is pictures and an emotionally arousing picture appears shortly before the target as a distractor.
 * - Cross-Modal Attentional Blink
 
     `hedvar_rapid_serial_visual_presentation__cross_modal_attentional_blink`

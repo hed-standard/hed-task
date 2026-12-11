@@ -53,9 +53,9 @@ The participant sits with the eyes closed for one minute while EEG is recorded; 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-closed rest, the standard eye-state condition of the Rest Task, in two one-minute runs, shorter than the usual three to ten minutes.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-closed rest, the standard eye-state condition of the Rest Task, in two one-minute runs, shorter than the usual three to ten minutes.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -129,9 +129,9 @@ The participant keeps the eyes open and fixed on an unlit LED in front of them f
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest, the other standard eye-state condition of the Rest Task, in one-minute runs. The eyes are kept on an unlit LED and blinking is kept low; the paper calls the run resting state and gaze is not monitored, so by the catalog's own line between the two tasks (a point given to rest the eyes on is still Rest; Fixate is when holding gaze is the required activity) it is Rest.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest, the other standard eye-state condition of the Rest Task, in one-minute runs. The eyes are kept on an unlit LED and blinking is kept low; the paper calls the run resting state and gaze is not monitored, so by the catalog's own line between the two tasks (a point given to rest the eyes on is still Rest; Fixate is when holding gaze is the required activity) it is Rest.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -527,9 +527,9 @@ Squares flash one after another at the centre of the screen, mostly white and no
 
 ### Relation to the catalog
 
-**New variant of the variant "Visual Oddball" of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual oddball with a silent count reported at the end: it has the visual material of the Visual Oddball variant and the response of the Active Counting variant (hedvar_oddball__active_counting_vs_button_press_response), with a fast stream of 80-ms squares and a 5% target rate.
+**New variant of [Oddball Task](../tasks/hedtsk_oddball.md).** A visual oddball with a silent count reported at the end: it has the visual material of the Visual Oddball variant and the response of the Active Counting variant (hedvar_oddball__active_counting_vs_button_press_response), with a fast stream of 80-ms squares and a 5% target rate.
 
-The model differs from that variant on 5 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -552,9 +552,9 @@ and *no value fits* means the answer was left empty.
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a> | rare | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."<br>5% of the squares are red. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No payment or reward is mentioned; the count is reported, and the paper does not say it was scored for the participant. |
 | Phases | none | none | inferred | The run is one block with no phases. |
-| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen." |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | shapes, letters (differs) | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."<br>2.3 Experimental platform: "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."<br>Red and white squares. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | computer screen, keys or buttons (differs) | stated | 2.3 Experimental platform: "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"<br>2.3 Experimental platform: "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."<br>The paper does not say how the count was reported. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | open (not compared) | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen." |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a> | open (not compared) | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "A visual oddball experiment was arranged in Run 07 with the red square as the target stimuli and a white square as the nontarget stimuli on the screen."<br>2.3 Experimental platform: "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."<br>Red and white squares. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | 2.3 Experimental platform: "For the other tasks, A 24.5-inch screen (1920*1080) with a 240Hz refreshing rate (Alienware AW2518H, Miami, USA) was used to present the visual stimuli or cues"<br>2.3 Experimental platform: "The red and white squares were delivered in a sequence at the center of the screen with a black background for visual oddball."<br>The paper does not say how the count was reported. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."<br>The program sets the timing of every square. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | 2.1 Subjects: "A total of 106 healthy subjects from Shenzhen University participated in this experiment. Of these, 95 subjects (Age: 21.3 ± 2.2 years; Gender: 73 males) participated in two sessions of the experiment"<br>The 95 subjects of both sessions are 21.3 +/- 2.2 years old; the paper calls all 106 healthy young adults. |
 
@@ -790,18 +790,16 @@ Not stated: the positions of the six squares, whether each frequency was the tar
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Resting state, eyes closed (dataset label restEC): 1 answers are still `assumed`
-- Resting state, eyes closed (dataset label restEC): 0 differences from the standard form of hedtsk_rest
+- Resting state, eyes closed (dataset label restEC): 0 differences from the base form of hedtsk_rest
 - Resting state, eyes open (dataset label restEO): 1 answers are still `assumed`
-- Resting state, eyes open (dataset label restEO): 0 differences from the standard form of hedtsk_rest
+- Resting state, eyes open (dataset label restEO): 0 differences from the base form of hedtsk_rest
 - Transient-state sensory stimulation (dataset labels vep, aep, sep): 2 answers are still `assumed`
 - Steady-state visual stimulation (dataset label ssvep): 2 answers are still `assumed`
 - Steady-state auditory stimulation (dataset label ssaep): 2 answers are still `assumed`
 - Steady-state somatosensory stimulation (dataset label sssep): 2 answers are still `assumed`
 - Visual oddball, counting red squares (dataset label p300): 1 answers are still `assumed`
-- Visual oddball, counting red squares (dataset label p300): 5 differences from hedvar_oddball__visual_oddball
+- Visual oddball, counting red squares (dataset label p300): 3 differences from the base form of hedtsk_oddball
 - Visual oddball, counting red squares (dataset label p300):   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - Visual oddball, counting red squares (dataset label p300):   rule rule_asks: 'count', catalog 'detect'
 - Visual oddball, counting red squares (dataset label p300):   rule stream: 'rapid_stream', catalog 'discrete_trials'
-- Visual oddball, counting red squares (dataset label p300):   facet stimulus_type: ['shapes'], catalog ['letters', 'shapes']
-- Visual oddball, counting red squares (dataset label p300):   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'keys_or_buttons']
 - SSVEP with selective attention (dataset label ssvepSA): 1 answers are still `assumed`

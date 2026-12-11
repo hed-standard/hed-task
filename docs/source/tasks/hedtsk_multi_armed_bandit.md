@@ -15,7 +15,7 @@ Participants choose among multiple options (the "arms" of a slot machine), each 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -67,15 +67,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -99,12 +100,6 @@ variant is `hedvar_<task>__<variant>`.
   - contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
   - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
   - Four options whose reward probabilities swap at unannounced points.
-* - Social Bandit
-
-    `hedvar_multi_armed_bandit__social_bandit`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-  - The choices or outcomes of another player are shown before or alongside the participant's own.
 * - Bandit with Effort Cost
 
     `hedvar_multi_armed_bandit__bandit_with_effort_cost`
@@ -113,13 +108,36 @@ variant is `hedvar_<task>__<variant>`.
   - Choosing or sampling an option costs key presses or a hard task, so exploration carries an effort cost on top of the usual tradeoff.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Social Bandit
+
+    `hedvar_multi_armed_bandit__social_bandit`
+  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+  - [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+  - The choices or outcomes of another player are shown before or alongside the participant's own.
+```
+
 ## Studies compared with this task
 
 - [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): new variant; 3 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Door guessing task with reward-probability cues (Experiment 1): new task, compared with the standard form; 8 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Balloon guessing task with block-wise reward frequency (Experiment 2): new task, compared with the standard form; 6 differences (draft model)
-- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Four-door gambling task with four outcome values (Experiment 1): new task, compared with the standard form; 7 differences (draft model)
-- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Five-door gambling task with a break-even outcome (Experiment 2): new task, compared with the standard form; 7 differences (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Door guessing task with reward-probability cues (Experiment 1): new task, compared with the base form; 6 differences (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Balloon guessing task with block-wise reward frequency (Experiment 2): new task, compared with the base form; 4 differences (draft model)
+- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Four-door gambling task with four outcome values (Experiment 1): new task, compared with the base form; 5 differences (draft model)
+- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Five-door gambling task with a break-even outcome (Experiment 2): new task, compared with the base form; 5 differences (draft model)
 - [Hassall et al. (2022)](../papers/hassall_2022_task_level_value.md), Casino slot-machine gambling task (low-, mid- and high-value casinos): new variant of the variant "Contextual Bandit"; 6 differences (draft model)
 
 ## Cognitive processes

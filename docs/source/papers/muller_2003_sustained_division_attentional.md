@@ -34,7 +34,7 @@ Four flashing white rectangles in a row each carry a red symbol that changes abo
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** Detection of a target in fast symbol streams as in RSVP, but with four concurrent streams of which two are attended by block, a target defined as a simultaneous pair, and frequency-tagged flicker behind each stream for the SSVEP; no existing variant has several stream locations.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -145,7 +145,7 @@ Not stated in the paper: participants' ages, sex and handedness; the other four 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Divided spatial attention to two of four symbol streams (SSVEP): 3 answers are still `assumed`
-- Divided spatial attention to two of four symbol streams (SSVEP): 4 differences from the standard form of hedtsk_rapid_serial_visual_presentation
+- Divided spatial attention to two of four symbol streams (SSVEP): 4 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule rule_asks: 'detect', catalog 'identify'
 - Divided spatial attention to two of four symbol streams (SSVEP):   facet stimulus_type: ['flickering_pattern', 'numbers', 'symbols'], catalog ['letters', 'numbers']

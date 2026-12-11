@@ -42,9 +42,9 @@ The participant looks at a fixation cross for 5 s, then watches a film clip of a
 
 ### Relation to the catalog
 
-**New variant of [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog.
+**Base form of [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -132,9 +132,9 @@ Between blocks of film clips the participant solves 20 arithmetic problems, one 
 
 ### Relation to the catalog
 
-**Standard form of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the standard form. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described.
+**Base form of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Separate problems solved with a time limit per problem, which the catalog lists as a manipulation of the base form. Used here as a filler between emotion blocks, not studied in its own right; the paper reports no analysis of it. Not hedvar_mental_arithmetic__arithmetic_under_stress: no feedback or observer is described.
 
-The model differs from the standard form on 1 answer; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -207,13 +207,12 @@ Not stated in the paper: the kind of problems (operation, size of numbers), how 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Emotion elicitation by film clips with ratings: 2 answers are still `assumed`
-- Emotion elicitation by film clips with ratings: 5 differences from the standard form of hedtsk_affective_picture_viewing
+- Emotion elicitation by film clips with ratings: 5 differences from the base form of hedtsk_affective_picture_viewing
 - Emotion elicitation by film clips with ratings:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Emotion elicitation by film clips with ratings:   facet stimulus_type: ['video'], catalog ['pictures']
 - Emotion elicitation by film clips with ratings:   facet emotional_aspect: ['emotion_induction', 'emotional_stimuli', 'explicit_emotion_task'], catalog ['emotional_stimuli', 'explicit_emotion_task']
 - Emotion elicitation by film clips with ratings:   facet task_io_device: ['computer_screen', 'loudspeaker'], catalog ['computer_screen', 'keys_or_buttons']
 - Emotion elicitation by film clips with ratings:   facet trial_structure: ['blocked_trials'], catalog ['fixed_time_trials']
 - Inter-block arithmetic problems: 4 answers are still `assumed`
-- Inter-block arithmetic problems: 1 differences from the standard form of hedtsk_mental_arithmetic
+- Inter-block arithmetic problems: 1 differences from the base form of hedtsk_mental_arithmetic
 - Inter-block arithmetic problems:   facet trial_structure: ['deadline_trials', 'fixed_time_trials'], catalog ['self_paced_trials']
-- Inter-block arithmetic problems: relation is 'standard_form' but the model differs; see the lines above

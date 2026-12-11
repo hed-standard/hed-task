@@ -45,9 +45,9 @@ After an exclamation mark with the spoken word 'begin' and the instruction to me
 
 ### Relation to the catalog
 
-**New variant of [Digit Span Task](../tasks/hedtsk_digit_span.md).** Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits.
+**Base form of [Digit Span Task](../tasks/hedtsk_digit_span.md).** Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -238,9 +238,9 @@ The participant sits in a comfortable chair with the eyes closed and sits still 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-closed rest for 4 minutes before the task, as a baseline; eye state is a manipulation of the standard form.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-closed rest for 4 minutes before the task, as a baseline; eye state is a manipulation of the base form.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -300,11 +300,11 @@ Not stated in the paper: whether anything was on the screen during the rest, whe
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Digit span task, memory condition: 3 answers are still `assumed`
-- Digit span task, memory condition: 4 differences from the standard form of hedtsk_digit_span
+- Digit span task, memory condition: 4 differences from the base form of hedtsk_digit_span
 - Digit span task, memory condition:   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - Digit span task, memory condition:   facet stimulus_type: ['numbers', 'words'], catalog ['numbers']
 - Digit span task, memory condition:   facet task_io_device: ['computer_screen', 'loudspeaker', 'microphone'], catalog ['examiner']
 - Digit span task, memory condition:   facet trial_structure: ['blocked_trials', 'deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['self_paced_trials']
 - Digit span task, control condition (passive listening): 1 answers are still `assumed`
 - Resting state, eyes closed: 1 answers are still `assumed`
-- Resting state, eyes closed: 0 differences from the standard form of hedtsk_rest
+- Resting state, eyes closed: 0 differences from the base form of hedtsk_rest

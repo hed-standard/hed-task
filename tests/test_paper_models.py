@@ -19,11 +19,11 @@ MODELS_DIR = DATA_DIR / "paper_models"
 
 
 def _filled_entry(vocab):
-    """Return a model whose one task is the standard form of a catalog task, with a gap row."""
+    """Return a model whose one task is the base form of a catalog task, with a gap row."""
     model = paper_models.new_model(vocab, hedtsk_id="hedtsk_eriksen_flanker")
     entry = model["tasks"][0]
     entry["task_label"] = "flankers"
-    entry["catalog_match"]["relation"] = "standard_form"
+    entry["catalog_match"]["relation"] = "base_form"
     model["sessions"][0].update({"label": "session", "order": "fixed"})
     model["sessions"][0]["parts"] = [{"what": "flanker task", "task_label": "flankers", "catalog_task": "", "note": ""}]
     return model
@@ -75,10 +75,73 @@ class TestTemplate(PaperModelTestCase):
         entry = model["tasks"][0]
         entry["task_facets"]["population"]["value"] = ["older_adults", "patients"]
         self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
-        entry["task_facets"]["feedback"]["value"] = ["block_feedback"]
+        entry["task_facets"]["stimulus_modality"]["value"] = ["auditory"]
         differences = paper_models.catalog_differences(self.vocab, entry)
         self.assertEqual(len(differences), 1)
-        self.assertIn("facet feedback", differences[0])
+        self.assertIn("facet stimulus_modality", differences[0])
+
+    def test_a_facet_the_catalog_form_leaves_unset_is_not_compared(self):
+        model = _filled_entry(self.vocab)
+        entry = model["tasks"][0]
+        self.assertNotIn("feedback", self.vocab.catalog_form("hedtsk_eriksen_flanker")["task_facets"])
+        entry["task_facets"]["feedback"]["value"] = ["block_feedback"]
+        self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
+
+
+class TestRelation(PaperModelTestCase):
+    """The relation is decided by the job; a catalog version is never named."""
+
+    def setUp(self):
+        self.model = paper_models.new_model(self.vocab, hedtsk_id="hedtsk_oddball")
+        self.entry = self.model["tasks"][0]
+        self.entry["task_label"] = "oddball"
+        self.entry["catalog_match"]["relation"] = "base_form"
+        self.model["sessions"][0].update({"label": "session", "order": "fixed"})
+        self.model["sessions"][0]["parts"] = [{"what": "oddball", "task_label": "oddball", "catalog_task": "", "note": ""}]
+        self.visual = "hedvar_oddball__visual_oddball"
+        self.answer("task_facets", "stimulus_modality", ["visual"])
+
+    def answer(self, part, key, value):
+        """Give one answer a value, a basis and a fit."""
+        self.entry[part][key].update({"value": value, "basis": "assumed", "fit": "exact"})
+
+    def test_a_visual_oddball_is_the_base_form_with_no_differences(self):
+        # the oddball's base form leaves sense, material and device open
+        self.answer("task_facets", "stimulus_type", ["shapes", "letters"])
+        self.answer("task_facets", "task_io_device", ["computer_screen", "keys_or_buttons"])
+        self.assertEqual(paper_models.catalog_differences(self.vocab, self.entry), [])
+        problems, notes = self.check(self.model)
+        self.assertEqual(problems, [])
+        self.assertFalse(any("relation is" in n for n in notes))
+
+    def test_a_version_given_as_hedvar_id_is_a_problem(self):
+        self.entry["catalog_match"].update({"relation": "variant", "hedvar_id": self.visual})
+        problems, _notes = self.check(self.model)
+        self.assertTrue(any("is a version, not a variant" in p for p in problems))
+
+    def test_new_variant_without_a_job_difference_is_noted(self):
+        self.entry["catalog_match"]["relation"] = "new_variant"
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("no coded part of the job differs" in n for n in notes))
+
+    def test_base_form_with_a_job_difference_is_noted(self):
+        rule = "target_stimulus_rate"
+        self.assertIn(rule, self.entry["rules"])
+        current = self.entry["rules"][rule]["value"]
+        self.entry["rules"][rule]["value"] = next(v for v in ("frequent", "balanced", "rare") if v != current)
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("but the job differs" in n for n in notes))
+
+    def test_an_empty_rule_with_fit_none_is_not_a_difference(self):
+        rule = "target_stimulus_rate"
+        self.entry["rules"][rule].update({"value": "", "fit": "none"})
+        self.assertEqual(paper_models.catalog_differences(self.vocab, self.entry), [])
+
+    def test_a_delivery_difference_does_not_change_the_relation(self):
+        self.answer("task_facets", "feedback", ["block_feedback"])
+        self.answer("motivators", "incentive", ["instructed_emphasis"])
+        _problems, notes = self.check(self.model)
+        self.assertFalse(any("relation is" in n for n in notes))
 
 
 class TestChecker(PaperModelTestCase):
