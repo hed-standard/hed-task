@@ -49,9 +49,9 @@ The participant watches a silent cartoon (Pingu) on the monitor and is told to i
 
 ### Relation to the catalog
 
-**New variant of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** A passive auditory oddball with an intensity (loudness) deviant, as in the catalog's standard form, but run while the participant watches a silent cartoon: the computed differences (visual, video, computer_screen, and the second job under combined_with) come from it. The catalog has no variant with a concurrent video. Shortening to 350 trials (about 3.5 minutes) is a setting, not a variant.
+**Standard form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** A passive auditory oddball with an intensity (loudness) deviant, run while the participant watches a silent cartoon, as the catalog's standard form describes (the silent video is its combined passive game). The remaining computed differences (visual, video, computer_screen) are facets of the video and do not change the game. Shortening to 350 trials (about 3.5 minutes) is a setting, not a variant.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the standard form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -450,11 +450,11 @@ This paper does not describe this task. participants.tsv of the dataset (column 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Passive auditory oddball: 1 answers are still `assumed`
-- Passive auditory oddball: 4 differences from the standard form of hedtsk_mismatch_negativity
+- Passive auditory oddball: 3 differences from the standard form of hedtsk_mismatch_negativity
 - Passive auditory oddball:   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - Passive auditory oddball:   facet stimulus_type: ['tones', 'video'], catalog ['tones']
 - Passive auditory oddball:   facet task_io_device: ['computer_screen', 'headphones'], catalog ['headphones']
-- Passive auditory oddball:   combined_with: [('experience_passively', 'throughout')], catalog []
+- Passive auditory oddball: relation is 'standard_form' but the model differs; see the lines above
 - Active visual oddball: 4 differences from hedvar_oddball__visual_oddball
 - Active visual oddball:   rule response_demand: 'always_respond', catalog 'withhold_on_some'
 - Active visual oddball:   facet stimulus_type: ['letters'], catalog ['letters', 'shapes']

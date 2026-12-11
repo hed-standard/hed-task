@@ -128,6 +128,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Bathelt et al. (2026)](../papers/bathelt_2026_loneliness_brain_distinguishing.md), Roving oddball task with angry and happy faces (dataset labels RovingOddball, roddball): the variant "Visual Oddball"; 5 differences (draft model)
 - [Cavanagh and Castellanos (2016)](../papers/cavanagh_2016_identification_canonical_neural.md), Oddball task (exemplar task): new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_erps_predict_symptomatic.md), Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball): new variant of the variant "Three-Stimulus Novelty Oddball"; 3 differences (draft model)
 - [Clark and Hillyard (1996)](../papers/clark_1996_spatial_selective_attention.md), Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): new variant of the variant "Visual Oddball"; 4 differences (draft model)
@@ -140,6 +141,7 @@ variant is `hedvar_<task>__<variant>`.
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 9 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Count task (deviants counted, in Lab, Field and Campus): new variant of the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Three-stimulus oddball task (dataset label oddball): new variant; 2 differences (draft model)
+- [Reed et al. (2022)](../papers/reed_2022_selective_contributions_executive.md), visual oddball: new variant of the variant "Visual Oddball"; 4 differences (draft model)
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Words task (dataset label words): new variant of the variant "Visual Oddball"; 2 differences (draft model)
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Faces task (dataset label faces): new variant of the variant "Visual Oddball"; 3 differences (draft model)
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Emotions task (dataset labels emotions and emotios): new variant of the variant "Visual Oddball"; 4 differences (draft model)

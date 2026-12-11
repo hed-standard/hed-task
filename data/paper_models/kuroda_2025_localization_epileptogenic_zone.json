@@ -1,0 +1,559 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, M., Ukishiro, K., Luat, A. F., Endo, H., Nakasato, N., & Asano, E. (2025). Localization of the Epileptogenic Zone Using Neural Spatial Volatility in Epilepsy Surgery. Neurology, 105(4), e213906.",
+    "doi": "10.1212/WNL.0000000000213906",
+    "pmid": "",
+    "url": "https://doi.org/10.1212/WNL.0000000000213906",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006107",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006107",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006107",
+        "url": "https://openneuro.org/datasets/ds006107",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (Neurology 2025); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material of the paper (eMethods 1-4, eFigures 1-5, eTables 1-21); not available here: the file supplied as the supplement is a copy of the article.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on006107 (OpenNeuro ds006107): name, authors, ethics approvals.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on006107: age, sex, clinical variables, outcome, follow-up and cohort of 166 participants; checked against the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "extraoperative video-iEEG monitoring stay",
+      "description": "After electrode placement each patient is monitored with video and iEEG at the bedside for 2 to 7 days as part of the presurgical evaluation; one 5-minute slow-wave sleep segment from this recording is analysed.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Extraoperative iEEG Recording",
+          "quote": "We recorded video-iEEG signals for 2–7 days"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+          "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+        }
+      ],
+      "reasoning": "The analysed sleep segment is the only part of the stay that is modeled, so its order is fixed.",
+      "parts": [
+        {
+          "what": "slow-wave sleep during clinical monitoring",
+          "task_label": "Slow-wave sleep during extraoperative iEEG monitoring (no dataset task label)",
+          "catalog_task": "",
+          "note": "Earliest artifact-free 5-minute slow-wave sleep segment at least 2 h from any habitual seizure."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Slow-wave sleep during extraoperative iEEG monitoring (no dataset task label)",
+      "experiment": "The only recording of the study: a 5-minute stretch of slow-wave sleep taken from the clinical, continuous video-iEEG monitoring of each patient before epilepsy surgery, in a derivation cohort (Detroit) and a validation cohort (Sendai), analysed retrospectively.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006107",
+          "task_label": "",
+          "note": "The dataset's files carry no task label and its README, dataset_description.json and participants files do not say what the recordings hold; the paper names the dataset as its data and analyses only the slow-wave sleep segment."
+        }
+      ],
+      "summary": "A child or adult with drug-resistant focal epilepsy, with electrodes placed on the surface of the brain, sleeps in a hospital bed while the brain signal is recorded around the clock for clinical reasons. Nothing is shown and nothing is asked; afterwards the researchers take the earliest 5 minutes of deep (slow-wave) sleep free of artifact and at least two hours away from any seizure.",
+      "game_type": {
+        "value": "be_observed",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Extraoperative iEEG Recording",
+            "quote": "As part of our routine presurgical evaluation for patients with drug-resistant epilepsy, we placed platinum subdural electrodes (with a center-to-center distance of 1 cm)"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Extraoperative iEEG Recording",
+            "quote": "We recorded video-iEEG signals for 2–7 days"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+            "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+          },
+          {
+            "source": "paper",
+            "where": "Discussion, limitations",
+            "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
+          }
+        ],
+        "reasoning": "The recording is clinical video-iEEG monitoring at the bedside during which the patient sleeps; the study delivered no stimulus and gave no instruction, and the slow-wave sleep segment was picked from the record afterwards. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, limitations",
+              "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
+            }
+          ],
+          "reasoning": "The analysed data are from sleep during clinical monitoring; nothing is asked of the sleeping patient and nothing is won or lost, which is nothing_asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The analysed segment is one continuous stretch of sleep; no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "We recorded video-iEEG signals for 2–7 days"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            }
+          ],
+          "reasoning": "The video-iEEG is recorded without break for days and the analysed 5 minutes are one continuous segment with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "As part of our routine presurgical evaluation for patients with drug-resistant epilepsy, we placed platinum subdural electrodes (with a center-to-center distance of 1 cm)"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, limitations",
+              "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
+            }
+          ],
+          "reasoning": "The recording is made at the bedside in hospital as part of the routine presurgical evaluation of patients under care, which is clinical_setting."
+        },
+        "participant_state": {
+          "value": [
+            "asleep",
+            "sleep_stage_n3"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "Surface electrooculography and electromyography electrodes were applied to monitor the onset of seizure symptoms and sleep stages."
+            }
+          ],
+          "reasoning": "Only a slow-wave sleep segment is analysed, which is stage N3 by the definition of that value. EOG and EMG were recorded to monitor sleep stages; the paper does not give the staging criteria here and refers to earlier work for them."
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Derivation Cohort",
+              "quote": "(72 male patients [51.4%]; mean age, 13.1 years [range 4–44 years]"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Validation Cohort",
+              "quote": "(12 male patients [46.2%]; mean age 25.7 years [range 12–42 years]"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "studying patients with drug-resistant focal epilepsy who underwent curative epilepsy surgery following intracranial EEG (iEEG) recording"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv line 49 (sub-48, the oldest participant)",
+              "quote": "sub-48\t44\tMale"
+            }
+          ],
+          "reasoning": "The derivation cohort was aged 4 to 44 years and the validation cohort 12 to 42 years. By participants.tsv, 72 of the 166 are 12 or younger, 55 are 13 to 17, 26 are 18 to 30 and 13 are over 30, so children, adolescents, young adults and adults all took part. All had drug-resistant focal epilepsy and went on to resective surgery, so patients applies."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min (the analysed slow-wave sleep segment per patient)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Computation of Phase-Amplitude Coupling Between HFO and Slow Wave",
+              "quote": "between HFOs and slow waves using iEEG with a common average reference during the same period mentioned above."
+            }
+          ],
+          "reasoning": "The study chose a fixed 5-minute segment of slow-wave sleep per patient; HFO rate and modulation index are computed over the same segment."
+        },
+        {
+          "setting": "session_duration",
+          "value": "2-7",
+          "unit": "days of continuous video-iEEG monitoring",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "We recorded video-iEEG signals for 2–7 days"
+            }
+          ],
+          "reasoning": "The length of the whole clinical recording from which the segment was taken. The sentence is in the description of the routine at the Detroit centre; the paper does not give the monitoring length for the Sendai cohort separately."
+        }
+      ],
+      "material": "None presented: the patient sleeps in a hospital bed while subdural iEEG, surface EOG and EMG, and video are recorded.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "As part of the routine presurgical evaluation, platinum subdural electrodes 1 cm apart are placed over the affected hemisphere; surface EOG and EMG electrodes are applied to monitor seizure symptoms and sleep stages.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "As part of our routine presurgical evaluation for patients with drug-resistant epilepsy, we placed platinum subdural electrodes (with a center-to-center distance of 1 cm)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "Surface electrooculography and electromyography electrodes were applied to monitor the onset of seizure symptoms and sleep stages."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient stays in hospital while video and iEEG are recorded continuously for 2 to 7 days, sampled at 1000 Hz. Antiseizure medications are stopped and resumed once habitual seizures have been captured.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "We recorded video-iEEG signals for 2–7 days"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Derivation Cohort",
+              "quote": "The inclusion criteria encompassed patients who underwent extraoperative iEEG recording using subdural electrodes with a 1,000 Hz sampling rate"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative iEEG Recording",
+              "quote": "Antiseizure medications were discontinued and resumed after capturing habitual seizure events."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, limitations",
+              "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Nothing is presented and nothing is asked of the patient during sleep.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion, limitations",
+              "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
+            }
+          ],
+          "reasoning": "The paper does not say this. The recording is clinical monitoring at the bedside, the paper describes no stimulus and no instruction, and the analysed segment is picked from the record afterwards, during slow-wave sleep."
+        },
+        {
+          "text": "Afterwards the researchers take the earliest available artifact-free 5 minutes of slow-wave sleep at least two hours away from any habitual seizure.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Rate of high-frequency oscillations (80 Hz and above) per minute at each electrode site, detected with the MNI detector in RIPPLELAB on common-average-referenced iEEG",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
+              "quote": "For this, we used the default settings of the Montreal Neurologic Institute HFO detection algorithm"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Modulation index: coupling between the amplitude of high-frequency activity above 150 Hz and the phase of 3-4 Hz slow waves, at each electrode site",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of Phase-Amplitude Coupling Between HFO and Slow Wave",
+              "quote": "The MI calculated the strength of coupling between the amplitude of HFOs above 150 Hz and the instantaneous phase of 3–4 Hz slow waves"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Spatial volatility of the HFO rate and of the modulation index: the mean absolute difference between a site and its adjacent electrodes (four in the example of Figure 1; the number of adjacent sites differs between sites)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Computation of Neural Spatial Volatility",
+              "quote": "We computed neural spatial volatility at each electrode site by assessing"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the equation is printed in the figure; the extracted text holds only its caption)",
+              "quote": "The equation used to compute intracranial EEG (iEEG) biomarker volatility at electrode site A5"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Ancillary Analysis 2",
+              "quote": "the number of adjacent electrode sites included in the spatial volatility calculation had no independent inﬂuence on these values."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rate of interictal spikes and its spatial volatility (ancillary analysis)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Ancillary Analysis 3",
+              "quote": "We additionally evaluated the predictive performance of multivariate logistic regression models that incorporated either spike rate or spike spatial volatility"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 166,
+        "description": "166 patients with drug-resistant focal epilepsy who had extraoperative subdural iEEG before curative focal resection and at least 1 year of follow-up. Derivation cohort: 140 patients at Detroit Medical Center (2007-2018), aged 4-44 years (mean 13.1), 72 male; 98 reached ILAE Class 1. Validation cohort: 26 patients at Tohoku University Hospital (2011-2015), aged 12-42 years (mean 25.7), 12 male; 16 reached ILAE Class 1."
+      },
+      "recording": [
+        "iEEG (platinum subdural electrodes, 1 cm center-to-center; 1000 Hz sampling; band pass 0.016-300 Hz)",
+        "EOG (surface)",
+        "EMG (surface)",
+        "video"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Be observed has no rule questions, so the model does not say what sets this recording apart: a 5-minute stretch of slow-wave sleep chosen afterwards from days of clinical monitoring, at least two hours from any seizure, in patients with electrodes on the brain and medication withdrawn. These are only in the procedure and the settings.",
+      "notes": "The paper has no task figure: Figure 1 shows how spatial volatility is computed and the other figures show results, so no timings were taken from a figure. The file supplied as the supplement is a byte-for-byte copy of the article PDF, so the supplement (eMethods 1-4, eFigures 1-5, eTables 1-21, which hold the computation of spatial volatility, the eligibility flow and the spike methods) was not available. The paper does not say how slow-wave sleep was identified (it refers to earlier work), what the patients were told about sleep, at what time of night the segments fall, whether the Sendai recordings followed the same protocol as the Detroit ones (2-7 days, EOG and EMG, medication withdrawal), or in which segment the spikes of the ancillary analysis were counted. The mirror holds only the top-level files (README.md, dataset_description.json, participants.tsv, participants.json), so the length of the shared recordings was not checked. Not in the dataset and not modeled: MRI and CT, the surgery, and the postoperative follow-up, whose outcome (ILAE class) is in participants.tsv. The paper does not mention payment; these were clinical recordings, analysed retrospectively. Paper and dataset agree on the cohorts (140 Derivation and 26 Validation rows), sex (72 and 12 male), age ranges (4-44 and 12-42; means 13.1 and 25.7 computed from participants.tsv), and the counts of Table 1 that participants.tsv also holds (daily seizures, medications, side, MRI lesion, seizures captured, failed SOZ resection, extratemporal resection, ILAE class); dataset_description.json names Kuroda, Asano and Nakasato as authors and the IRBs of Wayne State and Tohoku Universities, as the paper does, and the paper gives ds006107 as its data. Dataset file that differs from the paper: participants.json line 95 gives the units of followup as 'Derivation or Validation', while the column holds the follow-up period in months (12 to 130), as the paper reports it, and the cohort is in the separate column cohort, whose units at line 103 are empty."
+    }
+  ]
+}

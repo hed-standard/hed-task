@@ -130,7 +130,7 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-study-then-test-cycles-one"></span>`one` | Each set of material is studied once and tested once, however many sets there are. |
+| <span id="rule-study-then-test-cycles-one"></span>`one` | Each set of material is studied once, however many sets there are. It may be tested more than once without being studied again, as in a final recall of all the lists of a session. |
 | <span id="rule-study-then-test-cycles-learn-to-criterion"></span>`learn_to_criterion` | Study and test repeat until the player reaches a set level of performance. |
 | <span id="rule-study-then-test-cycles-repeated-lists"></span>`repeated_lists` | The same material is studied and tested again over several rounds. |
 

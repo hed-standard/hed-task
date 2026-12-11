@@ -1,0 +1,1313 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-Brain Dynamic Causal Tractography Atlas of Auditory and Visual Speech Networks Derived From Intracranial Neurophysiologic Data. Neurology, 106(2), e214448.",
+    "doi": "10.1212/WNL.0000000000214448",
+    "pmid": "",
+    "url": "https://doi.org/10.1212/WNL.0000000000214448",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006233",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006233",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006233",
+        "url": "https://openneuro.org/datasets/ds006233",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (Neurology 2026); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material of the published paper (eFigures 1-12, eTables 1-2: patient flow, demographics, electrode coverage, tract templates; videos); not available here.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on006233 (OpenNeuro ds006233): participant count, event codes and reference.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on006233: dataset name and authors.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on006233: age, sex and handedness of 108 participants; checked against the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "extraoperative iEEG monitoring stay",
+      "description": "Each patient, with implanted intracranial electrodes, undergoes video-iEEG monitoring. During this stay the patient does the auditory naming task, the picture naming task or both, and clinical electrical stimulation mapping is done.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Participants",
+          "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, iEEG",
+          "quote": "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"
+        },
+        {
+          "source": "paper",
+          "where": "Results, Patient profiles on response time",
+          "quote": "Of these, 119 completed the auditory naming task, 108 completed the picture naming task, and 102 completed both."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Stimulation",
+          "quote": "We performed stimulation mapping using 50-Hz pulse trains through adjacent electrode pairs."
+        }
+      ],
+      "reasoning": "The paper does not say in which order the two naming tasks and stimulation mapping were done, or on which days.",
+      "parts": [
+        {
+          "what": "auditory naming task, recorded with iEEG",
+          "task_label": "Auditory naming",
+          "catalog_task": "",
+          "note": "119 of 125 patients; up to 100 prompts."
+        },
+        {
+          "what": "picture naming task, recorded with iEEG",
+          "task_label": "Picture naming",
+          "catalog_task": "",
+          "note": "108 of 125 patients; up to 60 pictures. 102 patients did both tasks."
+        },
+        {
+          "what": "electrical stimulation mapping while answering wh-questions or naming objects",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Clinical procedure; not in the dataset and not modeled here."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Picture naming",
+      "experiment": "One of the two naming tasks recorded with intracranial EEG during extraoperative monitoring; 108 of the 125 patients completed it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006233",
+          "task_label": "",
+          "note": "The dataset's files carry no task label; dataset_description.json names the dataset 'Picture naming', and the README gives event codes 401 (stimulus onset) and 501 (response onset)."
+        }
+      ],
+      "summary": "The patient, a person with epilepsy and implanted electrodes, sees a grayscale picture of an object, such as a cat, on a monitor and names it aloud. The picture stays on the screen until the patient starts to answer.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Tasks",
+            "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+          }
+        ],
+        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with no material studied earlier and nothing to work out over several steps; that is Respond under a rule, as the catalog models picture naming."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "Each trial presents one item to name; nothing is presented that favours a different answer."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue or warning before a picture is described; the paper says only that images were shown."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The answer depends on the item in front of the patient and general knowledge, not on anything studied earlier in the task."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "A spoken answer is asked for on every trial."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The patient names each pictured object, such as a cat, aloud: the rule asks which thing the picture shows, by name."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Patients performed auditory and picture naming tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The patients performed a naming task whose job, name the item aloud, they must have been told; the paper does not give the instructions."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The same job holds on every trial; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, line 3",
+              "quote": "contains intracranial EEG recordings from 108 individuals who performed an picture‑naming task"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, line 7",
+              "quote": "501 – response onset"
+            }
+          ],
+          "reasoning": "Up to 60 pictures are shown one at a time, each named aloud, and trials are excluded one by one, so the task is a series of discrete trials."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "Every item calls for the main response, a spoken name."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or emphasis on speed or accuracy is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No practice or other phase is described for the task; it is a single series of naming trials."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The pictures are seen on a monitor."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": "The material is grayscale images of nameable things."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": "The images are shown on a monitor and the spoken answers are recorded with a microphone, which marks response onset. The photosensor only marks stimulus timing for the recording and is not part of what the patient uses."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In picture naming, visual stimuli remained present until response onset, producing sustained high-gamma activity in bilateral occipital regions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
+            }
+          ],
+          "reasoning": "The picture stays on until the patient starts to answer, so a trial lasts until the patient responds. How the next picture is started, and after how long, is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on answers is described."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, iEEG",
+              "quote": "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"
+            }
+          ],
+          "reasoning": "The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Patient profiles on response time",
+              "quote": "We found 125 eligible patients (age 5–49 years; 61 female patients"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "native English speakers aged 4 years or older completing"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            }
+          ],
+          "reasoning": "The paper gives ages 5 to 49 years for all 125 patients, which spans the children, adolescent, young adult and adult ranges; every participant is a patient with focal epilepsy. The paper does not give the age range of the subset who did this task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "up to 60",
+          "unit": "trials (pictures)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "until response onset",
+          "unit": "the picture stays on until the patient starts to speak",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In picture naming, visual stimuli remained present until response onset, producing sustained high-gamma activity in bilateral occipital regions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Up to 60 grayscale images of nameable objects and animals (the paper's example is a cat), shown one at a time on a monitor.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient, with implanted intracranial electrodes, is recorded during extraoperative video-iEEG monitoring.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, iEEG",
+              "quote": "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A grayscale picture of an object is shown on a monitor.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient names the object aloud; a microphone records the answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The picture stays on until the patient starts to answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In picture naming, visual stimuli remained present until response onset, producing sustained high-gamma activity in bilateral occipital regions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Up to 60 pictures are named in this way.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None within the task; response time varies from trial to trial and is analyzed by sorting each patient's trials into 6 speed categories, which is a measure, not a manipulation.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Neural correlates of within-individual variability in response times",
+              "quote": "trials were sorted by response time into 6 categories to control for interpatient variability."
+            }
+          ],
+          "reasoning": "The paper compares no conditions of the picture task; its analyses relate brain activity to time in the trial, response speed, patient characteristics and stimulation results."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time, from picture onset to the onset of the spoken answer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whether the answer was appropriate (trials without an appropriate response were excluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Intracranial high-gamma (70-110 Hz) amplitude aligned to stimulus onset and response onset, and its coactivation between regions joined by a white matter tract",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Time-frequency analysis",
+              "quote": "We analyzed high-gamma (70–110 Hz) amplitude using a bipolar montage"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Time-frequency analysis",
+              "quote": "iEEG traces were aligned to stimulus onset, stimulus offset, and response onset in the auditory task, and to stimulus and response onsets in the picture task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_picture_naming",
+        "hedvar_id": "",
+        "note": "The job is the standard one: name a pictured object aloud, with naming latency measured. The computed differences are the pacing (the picture stays on until the patient answers, where the catalog's standard form is coded as fixed-time trials) and the clinical setting of an intracranial recording; neither changes what the patient does, so the task is not taken as a variant."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract, Discussion",
+              "quote": "Rapid visual object recognition seems to rely on early occipito-temporal coactivation with minimal Broca area involvement."
+            }
+          ],
+          "reasoning": "The authors relate fast picture naming to rapid visual object recognition."
+        },
+        {
+          "process_id": "hed_lexical_access",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "coactivation involving these regions likely reflects lexical retrieval processes."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "such as perception, semantic analysis, lexical retrieval, and articulation"
+            }
+          ],
+          "reasoning": "For picture naming the authors take coactivation of left posterior fusiform, inferior temporal and precentral regions to reflect lexical retrieval. The authors name lexical retrieval among the naming stages that the white matter pathways support."
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "such as perception, semantic analysis, lexical retrieval, and articulation"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "suggesting that these late dynamics reflect speech initiation networks."
+            }
+          ],
+          "reasoning": "The authors name articulation as a naming stage and relate coactivation before the response to speech initiation."
+        },
+        {
+          "process_id": "hed_naming",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_production",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 108,
+        "description": "108 of 125 patients with drug-resistant focal epilepsy undergoing extraoperative intracranial EEG at Detroit Medical Center, native English speakers aged 4 years or older; the whole group was 5-49 years old with 61 females. Patients with hearing or visual impairments, major brain malformations, previous epilepsy surgery or right-hemispheric language dominance were excluded. 102 patients did both naming tasks."
+      },
+      "recording": [
+        "Intracranial EEG from platinum disk or depth electrodes placed intracranially, video-iEEG monitoring with a Nihon Kohden system, 1000 Hz sampling; only artifact-free nonepileptic sites analyzed",
+        "Microphone and photosensor signals marking stimulus onset and response onset; 8,515 artifact-free nonepileptic sites analyzed for picture naming"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper's Methods give the picture task in two sentences and refer to its references 7 and 10 for details, which were not read; the supplement (eFigure 1, eTables 1-2: patient flow and demographics) was not available. The paper does not state the instructions, any practice, whether speed was stressed, the size or source of the pictures, how long the gap between trials was or how the next picture was started, the age range or sex counts of the 108 picture-naming patients, or the order of the two naming tasks. That the picture stays on until the answer comes from the Discussion. Electrical stimulation mapping (50-Hz trains through adjacent electrode pairs, during which patients answered wh-questions or named objects) is reported in the paper and used for its symptom maps, but it is not in the dataset and is given no task entry here; the paper refers to its earlier publications for the details. Dataset files against the paper: README.md line 5 says each EDF file is tagged for the 'auditory naming task', while README.md line 3, dataset_description.json line 2 and the paper's counts (108 picture-naming patients) make this the picture-naming dataset; the event codes (401 stimulus onset, 501 response onset, no offset code) fit picture naming, whose response time the paper measures from stimulus onset. README.md line 10 cites the paper under another title ('Naming is Shaped by Early Facilitative and Late Compensatory Neural Interactions: An Intracranial Study of 125 Patients') rather than the published Neurology title. participants.tsv has 108 rows, which agrees with the paper's 108; its ages run 5-49 years (the paper gives 5-49 for all 125), 52 are female, 8 left-handed and 1 'Ambidextrous', a value participants.json does not define; the paper gives no sex or handedness counts for this subset."
+    },
+    {
+      "task_label": "Auditory naming",
+      "experiment": "The other naming task recorded with intracranial EEG during extraoperative monitoring; 119 of the 125 patients completed it. Its data are in OpenNeuro ds006234, which is not on NEMAR, so this entry links to no dataset.",
+      "dataset_tasks": [],
+      "summary": "The patient hears a short spoken question, such as 'What flies in the sky?', and answers aloud with a brief noun naming the thing described.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Tasks",
+            "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+          }
+        ],
+        "reasoning": "Each spoken prompt is a stimulus and the patient applies one job to it, name what is described, with no material studied earlier; that is Respond under a rule, as for picture naming."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "Each trial presents one item to name; nothing is presented that favours a different answer."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No cue or warning before a spoken prompt is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "The answer depends on the item in front of the patient and general knowledge, not on anything studied earlier in the task."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "A spoken answer is asked for on every trial."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "Each spoken prompt describes a thing (what flies in the sky) and the patient answers with a noun naming it; the description stands in for the picture of picture naming, so the rule asks which thing is meant, by name."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Patients performed auditory and picture naming tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "The patients performed a naming task whose job, name the item aloud, they must have been told; the paper does not give the instructions."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "The same job holds on every trial; no change of rule is described."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": "Up to 100 spoken prompts are given, each with its own stimulus offset, response onset and response time, so the task is a series of discrete trials."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "Every item calls for the main response, a spoken name."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No reward, payment or emphasis on speed or accuracy is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No practice or other phase is described for the task; it is a single series of question-answer trials."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In auditory naming, patients heard speech only during stimulus presentation, with no auditory input during later stages."
+            }
+          ],
+          "reasoning": "The prompts are heard."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": "Each prompt is a spoken question, a short sentence, which is text in its spoken form."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "loudspeaker",
+            "microphone"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": "The spoken answers are recorded with a microphone, which the paper states. How the prompts were played is not stated in this paper, and timed playback with marked onset and offset fits headphones as well as a loudspeaker; the loudspeaker is assumed from the same laboratory's task as modeled in kanno_2025_dynamic_causal_tractography.json, not from a statement here."
+        },
+        "trial_structure": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "This paper does not say how the next prompt was started or how long the gap was; no value is given rather than guessing."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on answers is described."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, iEEG",
+              "quote": "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"
+            }
+          ],
+          "reasoning": "The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Patient profiles on response time",
+              "quote": "We found 125 eligible patients (age 5–49 years; 61 female patients"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "native English speakers aged 4 years or older completing"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            }
+          ],
+          "reasoning": "The paper gives ages 5 to 49 years for all 125 patients, which spans the children, adolescent, young adult and adult ranges; every participant is a patient with focal epilepsy. The paper does not give the age range of the subset who did this task."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "up to 100",
+          "unit": "trials (spoken prompts)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Up to 100 spoken questions (the paper's example is 'What flies in the sky?') designed to be answered with a brief noun.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The patient, with implanted intracranial electrodes, is recorded during extraoperative video-iEEG monitoring.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "auditory or picture naming tasks during extraoperative iEEG at Detroit Medical Center"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, iEEG",
+              "quote": "After electrode placement, patients underwent video-iEEG monitoring using the Nihon Kohden system"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A spoken question describing a thing is played.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "In auditory naming, patients heard speech only during stimulus presentation, with no auditory input during later stages."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient answers aloud with a brief noun; a microphone records the answer.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Up to 100 questions are answered in this way.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "None within the task; trials are sorted afterwards into 6 response-time categories for analysis, which is a measure, not a manipulation.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Neural correlates of within-individual variability in response times",
+              "quote": "trials were sorted by response time into 6 categories to control for interpatient variability."
+            }
+          ],
+          "reasoning": "The paper compares no conditions of the auditory task."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time, from the end of the spoken question to the onset of the spoken answer",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whether the answer was appropriate (trials without an appropriate response were excluded)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Tasks",
+              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Intracranial high-gamma (70-110 Hz) amplitude aligned to stimulus onset, stimulus offset and response onset, and its coactivation between regions joined by a white matter tract",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Time-frequency analysis",
+              "quote": "We analyzed high-gamma (70–110 Hz) amplitude using a bipolar montage"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Time-frequency analysis",
+              "quote": "iEEG traces were aligned to stimulus onset, stimulus offset, and response onset in the auditory task, and to stimulus and response onsets in the picture task."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_picture_naming",
+        "hedvar_id": "",
+        "note": "Naming to a spoken description instead of to a picture, as in hed-task data/paper_models/kanno_2025_dynamic_causal_tractography.json for the same laboratory's task; no variant of the catalog task has spoken descriptions, and the catalog has no separate auditory naming task."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cortical high-gamma modulations and functional coactivation during auditory naming",
+              "quote": "On hearing stimuli, high-"
+            }
+          ],
+          "reasoning": "The prompt is heard as speech, and the authors describe superior temporal activation on hearing it; the paper names perception as a stage without saying speech perception."
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Coactivation around stimulus offset correlated with stimulation-induced receptive and expressive aphasia, suggesting involvement in semantic analysis and lexical retrieval."
+            }
+          ],
+          "reasoning": "The authors relate coactivation around the end of the spoken prompt to semantic analysis."
+        },
+        {
+          "process_id": "hed_lexical_access",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "such as perception, semantic analysis, lexical retrieval, and articulation"
+            }
+          ],
+          "reasoning": "The authors name lexical retrieval among the naming stages that the white matter pathways support."
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "such as perception, semantic analysis, lexical retrieval, and articulation"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "suggesting that these late dynamics reflect speech initiation networks."
+            }
+          ],
+          "reasoning": "The authors name articulation as a naming stage and relate coactivation before the response to speech initiation."
+        },
+        {
+          "process_id": "hed_naming",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_language_production",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 119,
+        "description": "119 of the same 125 patients with drug-resistant focal epilepsy (whole group 5-49 years, 61 females); 102 did both naming tasks."
+      },
+      "recording": [
+        "Intracranial EEG from platinum disk or depth electrodes placed intracranially, video-iEEG monitoring with a Nihon Kohden system, 1000 Hz sampling; only artifact-free nonepileptic sites analyzed",
+        "Microphone and photosensor signals marking stimulus onset, stimulus offset and response onset; 9,109 artifact-free nonepileptic sites analyzed for auditory naming"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule value identify says that the patient names a thing; that the thing is reached through a spoken description rather than seen is carried only by the stimulus facets (auditory, text). The pacing of trials is not given in this paper, so trial_structure is left empty.",
+      "notes": "Modeled from the paper alone: the paper's data-availability statement names OpenNeuro ds006234 for these data, which is not on NEMAR and was not read, so the entry has no dataset link. The paper describes the task in one sentence and refers to its references 7 and 10; the same laboratory's task is described more fully in kanno_2025_dynamic_causal_tractography.json (spoken through a speaker, the examiner starting each question after the answer), but none of that is taken as evidence here. This paper does not state how the prompts were played, the instructions, any practice, the pacing or gap between trials, the length of the prompts, or the age range of the 119 auditory-naming patients. Electrical stimulation mapping (50-Hz trains through adjacent electrode pairs, during which patients answered wh-questions or named objects) is reported in the paper and used for its symptom maps, but it is not in the dataset and is given no task entry here; the paper refers to its earlier publications for the details."
+    }
+  ]
+}

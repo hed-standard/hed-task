@@ -104,6 +104,11 @@ variant is `hedvar_<task>__<variant>`.
   - No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.
 ```
 
+## Studies compared with this task
+
+- [Mąka et al. (2026)](../papers/maka_2025_discrepancy_self_report.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): standard form; 3 differences (draft model)
+- [Mąka et al. (2026)](../papers/maka_2025_targeted_neuromodulation_left.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): standard form; 3 differences (draft model)
+
 ## Cognitive processes
 
 This task is designed to engage the following processes:

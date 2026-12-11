@@ -1,0 +1,1671 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Colyer, R. A., & Kahana, M. J. (2025). Phase consistency dynamics of memory encoding. The Journal of Neuroscience, 45(35), e2077242025.",
+    "doi": "10.1523/JNEUROSCI.2077-24.2025",
+    "pmid": "",
+    "url": "https://doi.org/10.1523/JNEUROSCI.2077-24.2025",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004789",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004789",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004789",
+        "url": "https://openneuro.org/datasets/ds004789",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on004809",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004809",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004809",
+        "url": "https://openneuro.org/datasets/ds004809",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and the PDF's figures looked at.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "readme_fr1",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004789 (OpenNeuro ds004789), Delayed Free Recall of Word Lists.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "participants_fr1",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on004789: age, sex and handedness of 280 patients.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "readme_catfr1",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004809 (OpenNeuro ds004809), Categorized Free Recall.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "participants_catfr1",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on004809: age, sex and handedness of 258 patients.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "FR1 session",
+      "description": "A bedside session of up to 25 lists of the unrelated-word delayed free recall task; each list starts with a countdown. The patient may stop at any point, and a patient may have several sessions.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "We included subjects from our dataset with aggregated sessions for each subject containing a total of 25 or more lists of 12 encoding words each."
+        }
+      ],
+      "reasoning": "A session holds one task, repeated list by list, so there is no order of parts to set. The paper does not say how many sessions each patient had or whether a patient did both experiments.",
+      "parts": [
+        {
+          "what": "lists of delayed free recall",
+          "task_label": "Delayed free recall of unrelated word lists (FR1)",
+          "catalog_task": "",
+          "note": "Up to 25 lists per session."
+        }
+      ]
+    },
+    {
+      "label": "catFR1 session",
+      "description": "A bedside session of up to 25 lists of the categorized delayed free recall task; each list starts with a countdown. The patient may stop at any point, and a patient may have several sessions.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Experimental design",
+          "quote": "We included subjects from our dataset with aggregated sessions for each subject containing a total of 25 or more lists of 12 encoding words each."
+        }
+      ],
+      "reasoning": "A session holds one task, repeated list by list, so there is no order of parts to set. The paper does not say how many sessions each patient had or whether a patient did both experiments.",
+      "parts": [
+        {
+          "what": "lists of delayed free recall",
+          "task_label": "Delayed free recall of categorized word lists (catFR1)",
+          "catalog_task": "",
+          "note": "Up to 25 lists per session."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Delayed free recall of unrelated word lists (FR1)",
+      "experiment": "The first of the two experiments analysed (unrelated words); 188 of the 280 patients of dataset on004789 met the inclusion criterion of 25 or more lists.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004789",
+          "task_label": "FR1",
+          "note": "The dataset holds 280 patients; the paper analyses the 188 with 25 or more lists."
+        }
+      ],
+      "summary": "Twelve unrelated words are shown one at a time. The patient then solves addition problems of three single digits for 20 s and then recalls as many of the words as possible, in any order, for 30 s.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+          }
+        ],
+        "reasoning": "A list of words is taken in, held over a filled interval of about 20 s, and then recalled, which is Study, then be tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "uncategorized words were selected from a previously reported wordpool of 300 common English words, with each word presented only once per session (Weidemann et al., 2019)."
+            }
+          ],
+          "reasoning": "Each word is shown only once per session, so each list is studied once and recalled once."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the patient's own memory is described."
+        },
+        "interval_filler": {
+          "value": "distraction",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "Addition problems unrelated to the words fill the 20 s between the last word and the recall. This is the interval filler of the catalog's delayed free recall variant, so the arithmetic is coded here and not as a second, combined game."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "All twelve words are shown before the distractor and the recall."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "The last word is held for the 20 s of arithmetic and the first for about 50 s (twelve words at about 2.5 s each, then the 20 s), so the material is held for seconds, under a minute."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": "Single words are studied."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The primary eﬀect of phase consistency during this countdown start visual event that participants are not instructed to encode, is a low-frequency focused theta eﬀect centered around a relatively long 375 ms delay after the start of the countdown, with very little higher frequency eﬀect."
+            }
+          ],
+          "reasoning": "The paper does not give the instruction in words, but it sets the countdown apart as an event participants are not instructed to encode, which implies that the words are the material they are instructed to encode; recall of the whole list then implies that every word is to be remembered."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The words are shown one at a time; no job other than studying them is described."
+        },
+        "test_form": {
+          "value": "free_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention payment or reward for performance; the patients are described as volunteers."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Each list has study, distractor and recall, which the rules say; no further phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The paper does not say how the words are presented; the dataset README says they are presented visually. The arithmetic problems are assumed to be shown on the screen as well."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "math_expressions"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "The material to remember is words; the distractor problems are sums of three single digits, which math_expressions covers. The countdown before each list only announces it and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The words are presented visually, so a screen is inferred. The paper and the README do not say how the recall or the sums were answered; spoken recall recorded by a microphone is assumed, as in the catalog's standard form. How the sums were answered is not known, so no device is listed for it."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on recall or on the sums is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We used data from two delayed free recall tasks conducted with volunteer hospital patients undergoing intracranial electroencephalogram (EEG) monitoring for medication-resistant epilepsy"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+            }
+          ],
+          "reasoning": "The patients were tested in hospital during intracranial monitoring, and sessions could stop for medical treatment, so the task was run at the bedside."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "patients",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We used data from two delayed free recall tasks conducted with volunteer hospital patients undergoing intracranial electroencephalogram (EEG) monitoring for medication-resistant epilepsy"
+            },
+            {
+              "source": "participants_fr1",
+              "where": "participants.tsv, column age",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives patients with medication-resistant epilepsy but no ages. The participants.tsv of the dataset gives ages 18 to 65 for all its patients (six aged 60 or over); the paper's subset is not identified there, so the age groups are those of the whole dataset. older_adults rests on those 6 of 280 patients, who may not be among the 188 the paper analysed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "12",
+          "unit": "words per list",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1600",
+          "unit": "ms per word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "750-1000 (random)",
+          "unit": "ms blank between words",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            }
+          ],
+          "reasoning": "The words are not answered one by one, so the time between them is the interstimulus interval."
+        },
+        {
+          "setting": "retention_interval",
+          "value": "20",
+          "unit": "s of arithmetic between the last word and the recall",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "problem_size",
+          "value": "three single-digit addends",
+          "unit": "per problem",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "30",
+          "unit": "s of free recall per list",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "up to 25 per session; 188 patients with 25 or more lists each, 9,186 lists in all",
+          "unit": "lists",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We included subjects from our dataset with aggregated sessions for each subject containing a total of 25 or more lists of 12 encoding words each."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "this resulted in 188 subjects (99 male, 89 female) with 9,186 total lists for the uncategorized list experiment, and 157 subjects (88 male, 69 female) with 7,195 total lists for the categorized list experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "300 common English words",
+          "unit": "words in the pool",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "uncategorized words were selected from a previously reported wordpool of 300 common English words, with each word presented only once per session (Weidemann et al., 2019)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Common English words from a pool of 300, twelve unrelated words per list, and addition problems of three single digits.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A countdown is shown on the screen before each list.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "looking at the phase consistency at the unjittered start of the countdown which is displayed to participants prior to the word encoding period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Twelve words appear one at a time, each for 1600 ms, with a random blank of 750 to 1000 ms between words; a random 0 to 250 ms is added to the timing of the first word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 20 s the patient solves, at their own pace, addition problems of three single-digit numbers.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 30 s the patient recalls as many words of the list as possible, in any order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_fr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Up to 25 lists make a session; the patient may stop at any point.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Serial position of the word in the list: 1 to 12 (grouped in pairs, 1-2 to 11-12, for the serial-position analyses of Figures 4 and 5; grouped 1-3, 4-9, 10-12 for the subsequent memory effect by position of Figure 7)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "As the serial position of a studied item strongly modulates subsequent memory"
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Figure 4a,d illustrates phase consistency both before and after item presentation as a function of serial position."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 5 caption",
+              "quote": "Histograms of subject correlation values between the successful recall fraction for serial position groups of two, and the phase consistency diﬀerence between post-word and pre-word regions."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 7 caption",
+              "quote": "Serial positions (a,b) 1–3, (c,d) 4–9, and (e,f) 10–12, for (a,c,e) uncategorized and (b,d,f) categorized lists."
+            }
+          ],
+          "reasoning": "Serial position is a design variable of every list and the main variable of the analysis. The paper groups it in two ways: in pairs of positions for the correlations of recall rate with phase consistency (the Figure 5 caption; the axis of Figure 4 reads 1-2 to 11-12), and in the three groups of the Figure 7 caption for the subsequent memory effect controlled for position."
+        },
+        {
+          "text": "List type: unrelated words (FR1) or categorized words (catFR1), between experiments; this entry is the unrelated one",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We tested whether theta, alpha, and beta phase consistency predicts memory encoding dynamics in neurosurgical patients performing delayed free recall tasks with either unrelated (N = 188: 99 male, 89 female) or categorized words (N = 157: 88 male, 69 female)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whether each studied word was recalled (subsequent recall)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Subsequent recall analyses, controlling for serial position, revealed distinct frequency signatures for successfully encoded items"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recall rate by serial position (serial position curve)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "For Figure 4b,e we plotted both the fraction recalled and the phase consistency vertically aligned with their respective maximum and minimum values, which shows visually the relationship over all subjects between the average post–pre phase consistency diﬀerence and the average recall rate across the serial position groups."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "due to the math distractor task in the delayed recall experiment causing the serial position curve to be dominated by primacy"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Phase consistency of intracranial EEG from 3 to 24 Hz after each word onset, compared between recalled and not recalled words and across serial positions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Morlet wavelet transformation",
+              "quote": "We analyzed EEG signals from intracranial depth electrodes by using Morlet wavelet transformation with the Python time series analysis (PTSA) library."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Morlet wavelet transformation",
+              "quote": "Transformations were performed at integer frequencies from 3 Hz through 24 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Subsequent recall analyses, controlling for serial position, revealed distinct frequency signatures for successfully encoded items"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_free_recall",
+        "hedvar_id": "hedvar_free_recall__delayed_free_recall_dfr",
+        "note": "Delayed free recall with a 20-s arithmetic distractor before recall, as the variant describes. The differences the checker reports are the patients in hospital and the arithmetic problems listed as material, both of which come with the setting and the variant's distractor."
+      },
+      "processes": [
+        {
+          "process_id": "hed_encoding",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "increased phase consistency during episodic encoding"
+            }
+          ],
+          "reasoning": "The paper is about the encoding of the studied words."
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Significance Statement",
+              "quote": "neural mechanisms supporting human episodic memory"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_rehearsal",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 188,
+        "description": "188 patients (99 male, 89 female) with medication-resistant epilepsy undergoing intracranial monitoring, with 25 or more lists each; ages not given in the paper (18 to 65 in the dataset's participants.tsv for all 280 patients)."
+      },
+      "recording": [
+        "Intracranial EEG (depth electrodes analysed; hippocampus, lateral temporal cortex and prefrontal cortex as regions)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The arithmetic distractor is coded only as an interval filled with an unrelated job, so its form (self-paced sums of three digits) is in the settings and the procedure. The jittered word timing, which the analysis relies on, is a setting and not part of the game.",
+      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004789 participants.tsv holds 280 patients (138 F, 142 M) against the paper's 188 (89 F, 99 M), which the paper explains by its inclusion criterion of 25 or more lists. The README agrees with the paper on the task. The dataset events sidecar was not available in the local mirror."
+    },
+    {
+      "task_label": "Delayed free recall of categorized word lists (catFR1)",
+      "experiment": "The second of the two experiments analysed (categorized lists); 157 of the 258 patients of dataset on004809 met the inclusion criterion of 25 or more lists.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004809",
+          "task_label": "catFR1",
+          "note": "The dataset holds 258 patients; the paper analyses the 157 with 25 or more lists."
+        }
+      ],
+      "summary": "Twelve words are shown one at a time; they come from three semantic categories, four words each, set out in same-category pairs. The patient then solves addition problems of three single digits for 20 s and then recalls as many of the words as possible, in any order, for 30 s.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Experimental design",
+            "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+          }
+        ],
+        "reasoning": "A list of words is taken in, held over a filled interval of about 20 s, and then recalled, which is Study, then be tested."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": "Each list is studied once and recalled once before the next list; the paper does not say for the categorized pool whether a word can return in a later list of the same session."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the patient's own memory is described."
+        },
+        "interval_filler": {
+          "value": "distraction",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "Addition problems unrelated to the words fill the 20 s between the last word and the recall. This is the interval filler of the catalog's delayed free recall variant, so the arithmetic is coded here and not as a second, combined game."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "All twelve words are shown before the distractor and the recall."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "The last word is held for the 20 s of arithmetic and the first for about 50 s (twelve words at about 2.5 s each, then the 20 s), so the material is held for seconds, under a minute."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Categorized lists were constructed with the category pattern AABBCCBBAACC, with three categories used in each list, and each word having one adjacent word of the same category (Weidemann et al., 2019)."
+            }
+          ],
+          "reasoning": "Single words are studied. They belong to semantic categories, which the model says only in the material and the procedure."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "The primary eﬀect of phase consistency during this countdown start visual event that participants are not instructed to encode, is a low-frequency focused theta eﬀect centered around a relatively long 375 ms delay after the start of the countdown, with very little higher frequency eﬀect."
+            }
+          ],
+          "reasoning": "The paper does not give the instruction in words, but it sets the countdown apart as an event participants are not instructed to encode, which implies that the words are the material they are instructed to encode; recall of the whole list then implies that every word is to be remembered."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The words are shown one at a time; no job other than studying them is described."
+        },
+        "test_form": {
+          "value": "free_recall",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention payment or reward for performance; the patients are described as volunteers."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Each list has study, distractor and recall, which the rules say; no further phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The paper does not say how the words are presented; the dataset README says they are presented visually. The arithmetic problems are assumed to be shown on the screen as well."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "math_expressions"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "The material to remember is words; the distractor problems are sums of three single digits, which math_expressions covers. The countdown before each list only announces it and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "microphone"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": "The words are presented visually, so a screen is inferred. The paper and the README do not say how the recall or the sums were answered; spoken recall recorded by a microphone is assumed, as in the catalog's standard form. How the sums were answered is not known, so no device is listed for it."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback on recall or on the sums is mentioned."
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We used data from two delayed free recall tasks conducted with volunteer hospital patients undergoing intracranial electroencephalogram (EEG) monitoring for medication-resistant epilepsy"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+            }
+          ],
+          "reasoning": "The patients were tested in hospital during intracranial monitoring, and sessions could stop for medical treatment, so the task was run at the bedside."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "patients",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We used data from two delayed free recall tasks conducted with volunteer hospital patients undergoing intracranial electroencephalogram (EEG) monitoring for medication-resistant epilepsy"
+            },
+            {
+              "source": "participants_catfr1",
+              "where": "participants.tsv, column age",
+              "quote": ""
+            }
+          ],
+          "reasoning": "The paper gives patients with medication-resistant epilepsy but no ages. The participants.tsv of the dataset gives ages 18 to 65 for all its patients (nine aged 60 or over); the paper's subset is not identified there, so the age groups are those of the whole dataset. older_adults rests on those 9 of 258 patients, who may not be among the 157 the paper analysed."
+        }
+      },
+      "settings": [
+        {
+          "setting": "list_length",
+          "value": "12",
+          "unit": "words per list",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "1600",
+          "unit": "ms per word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "750-1000 (random)",
+          "unit": "ms blank between words",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            }
+          ],
+          "reasoning": "The words are not answered one by one, so the time between them is the interstimulus interval."
+        },
+        {
+          "setting": "retention_interval",
+          "value": "20",
+          "unit": "s of arithmetic between the last word and the recall",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "problem_size",
+          "value": "three single-digit addends",
+          "unit": "per problem",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "response_deadline",
+          "value": "30",
+          "unit": "s of free recall per list",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "up to 25 per session; 157 patients with 25 or more lists each, 7,195 lists in all",
+          "unit": "lists",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "We included subjects from our dataset with aggregated sessions for each subject containing a total of 25 or more lists of 12 encoding words each."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "this resulted in 188 subjects (99 male, 89 female) with 9,186 total lists for the uncategorized list experiment, and 157 subjects (88 male, 69 female) with 7,195 total lists for the categorized list experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "300 words in 25 categories of 12",
+          "unit": "words in the pool",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "In the second experiment, categorized words were selected from a pool of 300 common words in 25 categories with 12 words per category."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Common English words from a pool of 300 in 25 semantic categories, twelve per list from three categories in same-category pairs (AABBCCBBAACC), and addition problems of three single digits.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A countdown is shown on the screen before each list.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "looking at the phase consistency at the unjittered start of the countdown which is displayed to participants prior to the word encoding period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Twelve words appear one at a time, each for 1600 ms, with a random blank of 750 to 1000 ms between words; a random 0 to 250 ms is added to the timing of the first word.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "random spacing of 750–1,000 ms between each word."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The twelve words come from three semantic categories, four from each, in same-category pairs in the order AABBCCBBAACC.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Categorized lists were constructed with the category pattern AABBCCBBAACC, with three categories used in each list, and each word having one adjacent word of the same category (Weidemann et al., 2019)."
+            },
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "Each word comes from one of 25 semantic categories, and each list of 12 items contains 6 pairs of same-category words from 3 different categories."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 20 s the patient solves, at their own pace, addition problems of three single-digit numbers.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 30 s the patient recalls as many words of the list as possible, in any order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            },
+            {
+              "source": "readme_catfr1",
+              "where": "README.md, Description",
+              "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Up to 25 lists make a session; the patient may stop at any point.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Subjects were able to stop at any point, with common reasons such as fatigue or medical treatment needs, and we included partial sessions in the aggregation of sessions as long as the total count of completed lists met the inclusion criteria."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Serial position of the word in the list: 1 to 12 (grouped in pairs, 1-2 to 11-12, for the serial-position analyses of Figures 4 and 5; grouped 1-3, 4-9, 10-12 for the subsequent memory effect by position of Figure 7)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "As the serial position of a studied item strongly modulates subsequent memory"
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "Figure 4a,d illustrates phase consistency both before and after item presentation as a function of serial position."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 5 caption",
+              "quote": "Histograms of subject correlation values between the successful recall fraction for serial position groups of two, and the phase consistency diﬀerence between post-word and pre-word regions."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 7 caption",
+              "quote": "Serial positions (a,b) 1–3, (c,d) 4–9, and (e,f) 10–12, for (a,c,e) uncategorized and (b,d,f) categorized lists."
+            }
+          ],
+          "reasoning": "Serial position is a design variable of every list and the main variable of the analysis. The paper groups it in two ways: in pairs of positions for the correlations of recall rate with phase consistency (the Figure 5 caption; the axis of Figure 4 reads 1-2 to 11-12), and in the three groups of the Figure 7 caption for the subsequent memory effect controlled for position."
+        },
+        {
+          "text": "List type: unrelated words (FR1) or categorized words (catFR1), between experiments; this entry is the categorized one",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We tested whether theta, alpha, and beta phase consistency predicts memory encoding dynamics in neurosurgical patients performing delayed free recall tasks with either unrelated (N = 188: 99 male, 89 female) or categorized words (N = 157: 88 male, 69 female)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Whether each studied word was recalled (subsequent recall)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Subsequent recall analyses, controlling for serial position, revealed distinct frequency signatures for successfully encoded items"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recall rate by serial position (serial position curve)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "For Figure 4b,e we plotted both the fraction recalled and the phase consistency vertically aligned with their respective maximum and minimum values, which shows visually the relationship over all subjects between the average post–pre phase consistency diﬀerence and the average recall rate across the serial position groups."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "due to the math distractor task in the delayed recall experiment causing the serial position curve to be dominated by primacy"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Phase consistency of intracranial EEG from 3 to 24 Hz after each word onset, compared between recalled and not recalled words and across serial positions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Morlet wavelet transformation",
+              "quote": "We analyzed EEG signals from intracranial depth electrodes by using Morlet wavelet transformation with the Python time series analysis (PTSA) library."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Morlet wavelet transformation",
+              "quote": "Transformations were performed at integer frequencies from 3 Hz through 24 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Subsequent recall analyses, controlling for serial position, revealed distinct frequency signatures for successfully encoded items"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Phase consistency of intracranial EEG from 3 to 24 Hz around the onset of the countdown before each list (baseline; categorized lists only)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 2 caption",
+              "quote": "Phase consistency during the unjittered start of the countdown (at 0 ms) displayed prior to each categorized list presentation."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_free_recall",
+        "hedvar_id": "hedvar_free_recall__delayed_free_recall_dfr",
+        "note": "Delayed free recall with a 20-s arithmetic distractor before recall, as the variant describes. The lists are built from semantic categories, which the catalog lists as a manipulation (semantic organization) of the task. The differences the checker reports are the patients in hospital and the arithmetic problems listed as material, both of which come with the setting and the variant's distractor."
+      },
+      "processes": [
+        {
+          "process_id": "hed_encoding",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "increased phase consistency during episodic encoding"
+            }
+          ],
+          "reasoning": "The paper is about the encoding of the studied words."
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Significance Statement",
+              "quote": "neural mechanisms supporting human episodic memory"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_recall",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_rehearsal",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Adding semantic structure with categorized lists also has ... impacts on encoding and subsequent recall"
+            }
+          ],
+          "reasoning": "The paper compares categorized with unrelated lists for the effect of semantic structure on encoding."
+        }
+      ],
+      "participants": {
+        "n": 157,
+        "description": "157 patients (88 male, 69 female) with medication-resistant epilepsy undergoing intracranial monitoring, with 25 or more lists each; ages not given in the paper (18 to 65 in the dataset's participants.tsv for all 258 patients)."
+      },
+      "recording": [
+        "Intracranial EEG (depth electrodes analysed; hippocampus, lateral temporal cortex and prefrontal cortex as regions)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rule answers say only that single words are studied; that each list draws four words from each of three semantic categories, set out in same-category pairs, is said only in the material and the procedure. The arithmetic distractor is coded only as an interval filled with an unrelated job, so its form (self-paced sums of three digits) is in the settings and the procedure.",
+      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004809 README.md:10 gives as a possible list order A1 A2 B1 B2 C1 C2 A3 A4 C3 C4 B3 B4 (AABBCCAACCBB), while the paper gives the pattern AABBCCBBAACC; both have one pair from each category in each half of the list, and the README calls its order only an example. on004809 participants.tsv holds 258 patients (120 F, 138 M, four without an age) against the paper's 157 (69 F, 88 M), which the paper explains by its inclusion criterion of 25 or more lists. The dataset events sidecar was not available in the local mirror."
+    }
+  ]
+}

@@ -146,4 +146,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task:   facet social_aspect: ['social_stimuli'], catalog []
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task:   facet task_io_device: ['computer_screen'], catalog ['headphones']
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Visual passive oddball with emotional deviant pictures and a frame-color counting task:   combined_with: [('respond_to_rule', 'throughout')], catalog []
+- Visual passive oddball with emotional deviant pictures and a frame-color counting task:   combined_with: [('respond_to_rule', 'throughout')], catalog [('experience_passively', 'throughout')]

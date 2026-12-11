@@ -47,6 +47,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - `.status/README.md` - the index. Read this first; it lists what is active.
 - `.status/decisions.md` - why things are the way they are. Read before proposing structural changes. Append entries; never rewrite one.
 - `.status/plans/*.md` - active plans. Check the `Status:` header and the `[ ]` markers before starting work.
+- File names in `.status/plans/` and `.status/prompts/` start with the date the file is created, as notes do: `YYYY-MM-DD_slug.md` (`2026-12-11_paper_batch_10_models.md`). The name keeps that date when the file is later edited.
 - IMPORTANT: do not read `.status/archive/` or `.status/notes/` unless I name a file. Do not delete or rewrite anything under `.status/` without asking.
 
 ## Working agreements

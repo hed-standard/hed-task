@@ -1,0 +1,1057 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Pirrung, C. J. H., Singh, G., Hogeveen, J., Quinn, D., & Cavanagh, J. F. (2025). Hypoactivation of ventromedial frontal cortex in major depressive disorder: An MEG study of the Reward Positivity. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 10(7), 750-758.",
+    "doi": "10.1016/j.bpsc.2024.11.002",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.bpsc.2024.11.002",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005356",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005356",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005356",
+        "url": "https://openneuro.org/datasets/ds005356",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The author manuscript of the paper (PubMed Central); full text extracted from the PDF, and Figure 1 looked at in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplemental Methods, Results, Figures S1-S3 and Tables S1-S9, which describe the two screening tasks and give the behavioral results of the selection task (Table S3); not available and not read.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on005356 (OpenNeuro ds005356), by the last author.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on005356: age, sex, handedness, weight and height.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "assessment session",
+      "description": "After a phone screen, the participant has a clinical interview, fills in questionnaires on mood and anhedonia, and does two behavioral tasks; those who meet criteria for major depression or for no disorder are invited to the imaging sessions.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.1 Participants",
+          "quote": "Participants were first screened by phone to determine potential eligibility."
+        },
+        {
+          "source": "paper",
+          "where": "2.1 Participants",
+          "quote": "Then they completed a Structured Clinical Interview for DSM-5 (SCID), a battery of questionnaires on mood and anhedonia, and two tasks designed to measure anhedonic phenotypes: the Effort Expenditure for Reward Task (6) and the Probabilistic Reward Task (PRT; (7))."
+        },
+        {
+          "source": "paper",
+          "where": "3.1 Questionnaires",
+          "quote": "This multi-session experiment first assessed questionnaires (Table 1) and behavioral tasks (EEfRT & PRT: Table S4, S5) to characterize an anhedonic phenotype in SCID-verified MDD (n=52) and control (n=38) participants."
+        }
+      ],
+      "reasoning": "The paper names these parts and says they came first in a multi-session experiment, but not their order within the visit or whether they were one visit. None of them is in the dataset.",
+      "parts": [
+        {
+          "what": "Structured Clinical Interview for DSM-5 (SCID)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Decides the group (MDD or control)."
+        },
+        {
+          "what": "questionnaires on mood and anhedonia (BDI, BIS/BAS, SHAPS, DARS, MASQ, TEPS, AMI)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Listed in Table 1."
+        },
+        {
+          "what": "Effort Expenditure for Rewards Task (EEfRT)",
+          "task_label": "",
+          "catalog_task": "hedtsk_effort_based_decision_making",
+          "note": "Described only in the supplement, which was not read."
+        },
+        {
+          "what": "Probabilistic Reward Task (PRT)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Described only in the supplement, which was not read; the catalog has no matching task."
+        }
+      ]
+    },
+    {
+      "label": "imaging",
+      "description": "A structural MRI scan and an MEG session in which the participant does the probabilistic selection task: training with feedback, then a test without.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "3.1 Questionnaires",
+          "quote": "Participants then completed a structural MRI and functional MEG session while they completed the PST; all MEG data are time-locked to the PST training stage feedback (Fig 1A)."
+        },
+        {
+          "source": "paper",
+          "where": "2.1 Participants",
+          "quote": "Participants who met SCID criteria for a major depressive disorder (MDD group: n=52, 35 female) or who did not meet criteria for any Axis I disorder (CTL group: n=38, 21 female) were invited to the MRI and MEG sessions described below."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 7",
+          "quote": "Task was an MEG-compatible probabilistic selection task."
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 7",
+          "quote": "We'll upload their T1s and resting state soon."
+        }
+      ],
+      "reasoning": "The paper speaks of MRI and MEG sessions and of a structural MRI and functional MEG session; whether they were one visit and which came first is not stated. Within the task, training precedes the test. The dataset README names the task and says resting-state data are still to be uploaded; no rest recording is in the paper or the dataset.",
+      "parts": [
+        {
+          "what": "structural MRI (T1-weighted)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Used for source estimation; not a task."
+        },
+        {
+          "what": "probabilistic selection task in the MEG: training phase, then test phase",
+          "task_label": "Probabilistic selection task (PST)",
+          "catalog_task": "",
+          "note": "Dataset on005356, label pst."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Probabilistic selection task (PST)",
+      "experiment": "The only task of the MEG session: a training phase with feedback, then a test phase without it.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005356",
+          "task_label": "pst",
+          "note": "Training and test; the paper analyzes the feedback of the training phase."
+        }
+      ],
+      "summary": "Two Japanese characters appear side by side and the participant presses a button to pick one; the word Correct or Incorrect then follows, but each character is correct only some of the time (80, 70 or 60 percent for the better one of a pair). After training, the participant picks between all pairings of the six characters with no feedback.",
+      "game_type": {
+        "value": "choose_for_payoff",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+          }
+        ],
+        "reasoning": "The participant picks one of two characters and sees whether it paid (Correct or Incorrect). No character is correct by instruction: each is followed by correct feedback with a fixed probability, so the options differ in what they pay, which is the boundary of choose_for_payoff."
+      },
+      "rules": {
+        "contingency_cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            }
+          ],
+          "reasoning": "Nothing on a trial says which payoffs are in force; each character carries its own fixed chance of correct feedback, and the pair itself is what is learned about."
+        },
+        "contingency_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": "Each character has one probability of correct feedback for the whole training phase; no change or reversal is described."
+        },
+        "option_set": {
+          "value": "stimulus_pairs",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "outcome_knowledge": {
+          "value": "experienced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "The participant learns what each character pays only from the feedback after choosing it; nothing in the paper says the probabilities were told in advance."
+        },
+        "tradeoff": {
+          "value": "probability_learning",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": "The options differ only in how often they are followed by correct feedback; the feedback has no amounts and nothing else is traded."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "EEG and MEG signals were locked to these feedback presentations, which we refer to using operant learning terms of"
+            }
+          ],
+          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by Correct or Incorrect with a set probability, and the paper treats the two as reward and punishment. No money or points are mentioned for the task."
+        },
+        "sign": {
+          "value": "both",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "A choice is followed by Correct (reward) or Incorrect (punishment)."
+        },
+        "earned_by": {
+          "value": "choice",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            }
+          ],
+          "reasoning": "The feedback depends on which character the participant chooses."
+        },
+        "what": {
+          "value": [
+            "signal_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "The words Correct or Incorrect; the paper mentions no money or points behind them."
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "acquisition",
+          "transfer"
+        ],
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."
+          },
+          {
+            "source": "paper",
+            "where": "Figure 1 (the extracted text holds only its caption)",
+            "quote": "Probabilistic Selection Task design and ERPs."
+          }
+        ],
+        "reasoning": "Training with feedback on three pairs, then a test without feedback on all pairings of the six characters, the new pairings included. Figure 1A shows the training block with feedback and Figure 1B the test block without feedback."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "Characters and feedback words are shown; nothing else is presented."
+        },
+        "stimulus_type": {
+          "value": [
+            "asian_characters",
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the MEG, participants performed a probabilistic selection task (PST) using different pseudo-randomly assigned character sets (Fig 1A)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the extracted text holds only its caption)",
+              "quote": "Probabilistic Selection Task design and ERPs."
+            }
+          ],
+          "reasoning": "The text says only that different pseudo-randomly assigned character sets were used; Figure 1A shows one set, as Japanese Hiragana characters, so that all sets were Asian characters is read from that one example. The feedback is the words Correct and Incorrect, in the text and in Figure 1A. The No Response message is an error message and is left out."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The feedback follows a fixed probability, which is the payoff schedule of the game rather than a misrepresented result. The paper does not say what participants were told about the feedback being probabilistic, so nothing is coded."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": "The response is a button press. The stimuli appear and disappear on a display, which is taken to be a screen in the MEG room; the paper names neither the display (a projection screen is usual in an MEG) nor the response device or hand."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "If the participant failed to make a choice within the 4000 ms, “No Response” was presented."
+            }
+          ],
+          "reasoning": "A training trial ends at the choice or at the 4000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or run in blocks, nor the timing of the test trials."
+        },
+        "feedback": {
+          "value": [
+            "trial_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."
+            }
+          ],
+          "reasoning": "Feedback follows every training trial; the test has none."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "All participants were aged 18–55 years, were fluent in English, had no premorbid major medical or psychiatric conditions, no history of substance abuse, and were not currently taking medications."
+            },
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Participants who met SCID criteria for a major depressive disorder (MDD group: n=52, 35 female) or who did not meet criteria for any Axis I disorder (CTL group: n=38, 21 female) were invited to the MRI and MEG sessions described below."
+            }
+          ],
+          "reasoning": "Adults aged 18 to 55, covering the young-adult and adult ranges; the MDD group is defined by a diagnosis from a clinical interview, so patients is listed. The ages of the sample beyond the range are in a supplementary table that was not read."
+        }
+      },
+      "settings": [
+        {
+          "setting": "reward_probability",
+          "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
+          "unit": "percent correct feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_alternatives",
+          "value": "2",
+          "unit": "characters per trial",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            }
+          ],
+          "reasoning": "A forced choice between the two characters of a pair."
+        },
+        {
+          "setting": "set_size",
+          "value": "6 characters in 3 training pairs (AB, CD, EF)",
+          "unit": "characters",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "training: not stated; test: 120 (all 15 pairings, 8 times each)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."
+            }
+          ],
+          "reasoning": "Fifteen pairings follows from six characters and agrees with 120 trials at eight each. The number of training trials, or whether training ran to a criterion, is not in the paper."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1000 (fixation cross that opens each training trial); test not stated",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "All training trials began with a fixation cross displayed for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "The trial's last event is the 1000 ms feedback; the next informative event is the pair, which follows the 1000 ms fixation cross. The paper does not say whether anything else (a blank) came between the feedback and the fixation cross, so the value may be only part of the interval."
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "character pair up to 4000, removed at the choice; feedback 1000",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "interstimulus_interval",
+          "value": "300-500, jittered, from the choice to the feedback",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "A jittered inter-stimulus-interval between 300 and 500 ms followed."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": "The paper calls it an inter-stimulus interval; it is the blank between the pair, which disappears at the choice, and the feedback, so it is also the delay to the outcome."
+        },
+        {
+          "setting": "response_deadline",
+          "value": "4000 in training; test not stated",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "If the participant failed to make a choice within the 4000 ms, “No Response” was presented."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Six characters per participant from pseudo-randomly assigned character sets (Japanese Hiragana in Figure 1A), shown in pairs side by side; the words Correct and Incorrect as feedback.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A fixation cross is shown for 1000 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "All training trials began with a fixation cross displayed for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two characters of one of the three training pairs appear for up to 4000 ms, and the participant presses a button to choose one; the characters disappear at the choice.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the MEG, participants performed a probabilistic selection task (PST) using different pseudo-randomly assigned character sets (Fig 1A)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If no choice is made within 4000 ms, the words No Response are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "If the participant failed to make a choice within the 4000 ms, “No Response” was presented."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a blank of 300 to 500 ms, the word Correct or Incorrect is shown for 1000 ms; A, C and E are followed by Correct on 80, 70 and 60 percent of their choices, B, D and F on 20, 30 and 40 percent.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "A jittered inter-stimulus-interval between 300 and 500 ms followed."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the test, every pairing of the six characters is shown eight times (120 trials) and the participant chooses one character of each, with no feedback.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the extracted text holds only its caption)",
+              "quote": "Probabilistic Selection Task design and ERPs."
+            }
+          ],
+          "reasoning": "Figure 1B shows the test block design without feedback."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Training pair: AB (80/20), CD (70/30), EF (60/40)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback in training: reward (Correct), punishment (Incorrect)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "EEG and MEG signals were locked to these feedback presentations, which we refer to using operant learning terms of"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Test pair: choose A (A against C, D, E, F; Go), avoid B (C, D, E, F against B; NoGo), other pairings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing A over C, D, E and F (i.e., seeking A), whereas punishment avoidance or"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing C, D, E and F over B (i.e., avoiding B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group (between participants, by clinical interview): MDD, control",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Participants who met SCID criteria for a major depressive disorder (MDD group: n=52, 35 female) or who did not meet criteria for any Axis I disorder (CTL group: n=38, 21 female) were invited to the MRI and MEG sessions described below."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Anhedonia (first principal component of the questionnaires), within the MDD group, as a continuous score",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.6 Source Statistics",
+              "quote": "An additional spatiotemporal permutation clustering test (permutations=5000, cluster threshold=0.05) was done for the correlation of the primary principal component for anhedonia in the MDD group"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy in training and in the test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.2 Behavioral Performance",
+              "quote": "Healthy controls performed better during the training phase and test phase (Table S3)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Learning rates of a Q-learning model fitted to the training choices",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "A Q-learning model was applied to these training phase data to examine differences in learning rates between groups (see (18) for details)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Go accuracy (choosing A) and NoGo accuracy (avoiding B) in the test",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing A over C, D, E and F (i.e., seeking A), whereas punishment avoidance or"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing C, D, E and F over B (i.e., avoiding B)."
+            },
+            {
+              "source": "paper",
+              "where": "3.2 Behavioral Performance",
+              "quote": "This learning difference was primarily due to a deficiency in learning from punishments in the MDD group, as assessed by worse NoGo accuracy during the testing phase (t = 2.74, p = 0.008)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked event-related fields at magnetometers MEG0511 and MEG0921, reward against punishment, 350-450 ms (the RewP analogue)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 MEG and EEG Acquisition",
+              "quote": "Epochs were then lowpass filtered at 20 Hz and averaged to create sensor-level ERFs."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 MEG and EEG Acquisition",
+              "quote": "The primary magnetometers for ERF presentation, MEG0511 and MEG0921, were chosen due to two factors"
+            },
+            {
+              "source": "paper",
+              "where": "3.3 MEG Sensor Analysis",
+              "quote": "ERFs revealed a RewP analogue from 350–450 ms (Fig 2A; Fig S2B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked source estimates (dSPM), reward against punishment, and their difference between groups and correlation with anhedonia",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.6 Source Statistics",
+              "quote": "First, the dSPM contrast of reward > punishment was examined in all participants using a within-subject spatiotemporal permutation clustering test"
+            },
+            {
+              "source": "paper",
+              "where": "2.6 Source Statistics",
+              "quote": "These clusters of significant vertices were then used as a mask, restricting the search space for an independent-sample permutation clustering test of the orthogonal CTL > MDD contrast."
+            },
+            {
+              "source": "paper",
+              "where": "2.6 Source Statistics",
+              "quote": "An additional spatiotemporal permutation clustering test (permutations=5000, cluster threshold=0.05) was done for the correlation of the primary principal component for anhedonia in the MDD group"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Feedback-locked ERP at FCz in the subset with concurrent EEG (the Reward Positivity)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 MEG and EEG Acquisition",
+              "quote": "In a subset of participants, EEG data were collected concurrently across a frequency range of .01 to 100 Hz using an EGI 128-electrode system with a sample rate of 250 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 MEG and EEG Acquisition",
+              "quote": "Epochs were then lowpass filtered at 20 Hz then averaged at FCz to create the ERP."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedvar_id": "",
+        "note": "The paper cites Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure."
+      },
+      "processes": [
+        {
+          "process_id": "hed_reinforcement_learning",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Specifically, we predicted a diminished ventromedial contribution in depression in the context of maintained reward learning."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "A Q-learning model was applied to these training phase data to examine differences in learning rates between groups (see (18) for details)."
+            }
+          ],
+          "reasoning": "The paper models the training choices with Q-learning and speaks of reward learning."
+        },
+        {
+          "process_id": "hed_reward_consumption",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The Reward Positivity (RewP) is a sensitive and specific electrophysiological marker of reward receipt."
+            }
+          ],
+          "reasoning": "The feedback-locked RewP is studied as the response to receiving reward."
+        },
+        {
+          "process_id": "hed_reward_prediction_error",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "The RewP is enhanced by better-than-expected outcomes"
+            }
+          ],
+          "reasoning": "The paper places the RewP in reward surprise, better-than-expected outcomes."
+        },
+        {
+          "process_id": "hed_approach_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing A over C, D, E and F (i.e., seeking A), whereas punishment avoidance or"
+            }
+          ],
+          "reasoning": "Choosing A in the test is the paper's measure of reward seeking."
+        },
+        {
+          "process_id": "hed_avoidance_motivation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure, p. 4",
+              "quote": "was defined as the accuracy of choosing C, D, E and F over B (i.e., avoiding B)."
+            },
+            {
+              "source": "paper",
+              "where": "3.2 Behavioral Performance",
+              "quote": "In sum, groups were largely similar on task performance, with the exception of a punishment avoidance deficit in the MDD group."
+            }
+          ],
+          "reasoning": "Avoiding B in the test is the paper's measure of punishment avoidance."
+        },
+        {
+          "process_id": "hed_value_learning",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 81,
+        "description": "Adults aged 18-55, unmedicated, interviewed with the SCID: 52 with major depressive disorder (35 female) and 38 controls (21 female) were invited to the imaging sessions; MEG data of the task were usable for 81 (43 MDD, 38 controls by the abstract), and 3 of these were left out of the sensor-level analyses. Concurrent EEG was recorded in a subset (24 in Figure 1)."
+      },
+      "recording": [
+        "MEG (306-sensor Elekta Neuromag, 1000 Hz, 0.1-330 Hz)",
+        "EEG in a subset, concurrent (EGI 128 electrodes, 250 Hz, 0.01-100 Hz)",
+        "Structural MRI (T1-weighted, Siemens 3T Trio, later Prisma), for source estimation"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "Not stated in the paper: the number of training trials and whether training ran to a performance criterion, the order of the pairs, practice, instructions, the timing of the test trials (fixation, deadline), the response device and hand, the display, breaks, and payment; the screening tasks and Table S3 are in the supplement, which was not available. Figure 1 shows the characters as Japanese Hiragana and the feedback as the words Correct and Incorrect, and prints no durations. The order of the No Response message relative to the 300-500 ms blank is unclear in the text. The abstract counts 43 MDD participants with MEG, the methods 52 invited (with partial datasets, Fig S1), and 81 usable MEG datasets for the task. Dataset on005356: the dataset folder of the NEMAR mirror holds no events files, but the mirror's summary file repo_contents.json lists 168 events files (.json and .tsv), all task-pst, ses-01, run-1, for 84 of the 85 subjects (none for sub-M87144409), and dataset_summary.tsv gives the task pst; CHANGES says the task folder was removed in version 1.1.0 for problems. Differences between dataset files and the paper: participants.tsv (85 rows, lines 2-86) gives ages 19-22 for all but one participant with age 0 (line 78), sex M for all but one F (line 60), and handedness R for all, where the paper gives ages 18-55 and 35 + 21 = 56 female of 90; the file looks like placeholder values, not the sample; the participant counts of this model come from the paper. The dataset's 85 subjects (84 with events files) differ from the paper's 90 invited and 81 usable. The README (README.md line 7) says T1s and resting state are to be uploaded; the paper mentions no rest recording, and the dataset has no rest label. The README's group counts (n=38 controls, n=52 MDD) agree with the paper's methods, not with its abstract's 43 MDD."
+    }
+  ]
+}

@@ -108,6 +108,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Item recognition with confidence judgments (PEERS Experiments 1-3): new variant; 10 differences (draft model)
 - [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): new variant; 6 differences (draft model)
 
 ## Cognitive processes

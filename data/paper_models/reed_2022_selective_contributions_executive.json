@@ -1,0 +1,864 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Reed, C. L., Siqi-Liu, A., Lydic, K., Lodge, M., Chitre, A., Denaro, C., Petropoulos, A., Joshi, J., Bukach, C. M., & Couperus, J. W. (2022). Selective contributions of executive function ability to the P3. International Journal of Psychophysiology, 176, 54-61.",
+    "doi": "10.1016/j.ijpsycho.2022.03.004",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.ijpsycho.2022.03.004",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007056",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007056",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007056",
+        "url": "https://openneuro.org/datasets/ds007056",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Figure 1 viewed in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "Dataset on007056 (OpenNeuro ds007056), README.md (whole file): project, sites, years, reference to Kappenman et al. (2021), race key.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "Dataset on007056, task-VisualOddball_events.json: event codes for rare targets, frequent non-targets and responses.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "Dataset on007056, participants.tsv and participants.json: age, gender, race and handedness of 287 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "study session",
+      "description": "Participants gave demographic data, did three or four working-memory and executive-function tests on an iPad in counterbalanced order, and did the visual oddball task with EEG.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2 Procedure",
+          "quote": "Participants provided demographic data and completed three computer-based measures of visual working memory, spatial working memory, and executive function. Working memory task order was counterbalanced across participants. Participants performed a visual oddball task while EEG was measured (Kappenman et al., 2021)."
+        }
+      ],
+      "reasoning": "The order of the working-memory tests was counterbalanced; the paper does not say whether the oddball task came before or after them, nor whether all were done on one day.",
+      "parts": [
+        {
+          "what": "demographic questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "visual working memory (delayed match-to-sample of colored squares, iPad)",
+          "task_label": "",
+          "catalog_task": "hedtsk_delayed_match_to_sample",
+          "note": "Not in the dataset; order of the four tests counterbalanced."
+        },
+        {
+          "what": "spatial working memory (delayed match-to-sample of dot locations, iPad)",
+          "task_label": "",
+          "catalog_task": "hedtsk_delayed_match_to_sample",
+          "note": "Not in the dataset."
+        },
+        {
+          "what": "digit symbol substitution (iPad, 90 s)",
+          "task_label": "",
+          "catalog_task": "hedtsk_digit_symbol_substitution",
+          "note": "Not in the dataset."
+        },
+        {
+          "what": "task switching (iPad)",
+          "task_label": "",
+          "catalog_task": "hedtsk_task_switching",
+          "note": "Not in the dataset."
+        },
+        {
+          "what": "visual oddball with EEG",
+          "task_label": "visual oddball",
+          "catalog_task": "",
+          "note": "Five blocks of 40 trials; position relative to the other tests not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "visual oddball",
+      "experiment": "The EEG task of the study; the working-memory tests were done separately and are not modeled.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007056",
+          "task_label": "VisualOddball",
+          "note": ""
+        }
+      ],
+      "summary": "Letters A to E appear one at a time at the center of the screen. Before each block one letter is named the target; the participant presses one game-pad button for the target and another for any other letter.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3.1 Visual oddball task",
+            "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+          },
+          {
+            "source": "paper",
+            "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+            "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+          }
+        ],
+        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown and the block's target, which is Respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            }
+          ],
+          "reasoning": "One letter at a time at the center of the screen, over the fixation point; nothing else is shown with it."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            }
+          ],
+          "reasoning": "No cue comes before each letter; the target letter is named once at the start of the block and holds for its 40 trials, which is part of the rule for the block and is recorded under manipulations."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+            }
+          ],
+          "reasoning": "Each letter is judged against the block's target letter, which is part of the instructed rule; no earlier item of the stream is compared."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+            }
+          ],
+          "reasoning": "Every letter, target or not, is answered with one of two buttons; nothing is withheld."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The P3 component (P300, P3b) is considered to be an effective index of attention and categorization processes when elicited in a visual oddball task, specifically reflecting the selection of a rare target item among frequent non-targets."
+            }
+          ],
+          "reasoning": "The question asked of each letter is whether it is the block's target. With a button for each answer it is close to `classify`; `detect` is kept, as in the catalog and in the ERP CORE model, because the two classes are target and everything else."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            }
+          ],
+          "reasoning": "The target letter is named before each block, not learned from feedback."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "At the beginning of each block of trials, one letter designated as the target; stimuli that were targets in one block were non-targets in other blocks."
+            }
+          ],
+          "reasoning": "The rule, target or non-target, stays the same throughout. Which letter is the target changes from block to block; that is a change of the target under the same rule, recorded under manipulations."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
+            }
+          ],
+          "reasoning": "Each letter is a trial of its own, shown for 200 ms and answered; the figure shows a 1200-1400 ms screen with only the fixation point between letters."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Thus, target probability in a block was 20% and non-target probability was 80%."
+            }
+          ],
+          "reasoning": "Eight targets and 32 non-targets in each block of 40."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "receiving either partial course credit or financial compensation."
+            }
+          ],
+          "reasoning": "Course credit or money was given for taking part, not for performance; the paper names no reward, points or feedback in the task, so the participant does it because instructed. The paper does not repeat the speed or accuracy instruction."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the blocks of trials is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "letters"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
+            }
+          ],
+          "reasoning": "The letters A to E. How the target letter was indicated before each block is not said, so no cue type is listed."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing in the paper misleads the participant about a result, a partner or the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "handheld_controller"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Stimuli were presented on a 35.5 cm"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "A Logitech Precision Game Pad recorded responses."
+            }
+          ],
+          "reasoning": "A ViewPixx monitor shows the letters; the buttons are those of a Logitech Precision game pad, a hand-held controller, so the controller's value is used rather than keys_or_buttons."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "with a jittered SOA of 1400 ms to 1600 ms (rect- angular distribution, average of 1500 ms)"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The stimuli were presented in random order."
+            }
+          ],
+          "reasoning": "The paper gives a set letter duration and SOA but does not say that a trial moves on whether or not the participant responds, so fixed-time trials are inferred. The blocked variable is the target letter, which the paper treats as counterbalancing and does not analyse; the conditions it analyses, rare targets and frequent non-targets, are mixed in random order within a block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not mention feedback in the oddball task; none is assumed."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Data from 165 adults (ages 18"
+            },
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "In total, data from 140 participants"
+            }
+          ],
+          "reasoning": "Adults aged 18 to 31, mean age 19.65 in the analysed sample."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "0.2",
+          "unit": "proportion of trials (8 of 40 per block)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Thus, target probability in a block was 20% and non-target probability was 80%."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms (each letter)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
+            }
+          ],
+          "reasoning": "The figure also prints 200 ms under each letter."
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1200-1400",
+          "unit": "ms, from the end of one letter to the next letter; only the fixation point is on the screen",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "with a jittered SOA of 1400 ms to 1600 ms (rect- angular distribution, average of 1500 ms)"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "over a continuously visible central white fixation point"
+            }
+          ],
+          "reasoning": "The figure prints 1200-1400 ms for the screen between letters; the text gives the onset-to-onset time instead, a jittered SOA of 1400 to 1600 ms (mean 1500), which is the same once the 200 ms letter is taken off. Each letter is answered on its own, so this is the time between trials. The response is made during this interval; the paper does not say where a trial ends."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "200, in five blocks of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "78",
+          "unit": "percent correct in both conditions, below which a participant was excluded",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "participants were excluded if their behavioral data on the visual oddball task was below the crite- rion of 78% accuracy in both task conditions to ensure a sufficient number of correct target trials for analysis (n = 10)"
+            }
+          ],
+          "reasoning": "A criterion for keeping a participant's data, not one the task acts on during the run."
+        }
+      ],
+      "material": "The capital letters A, B, C, D and E, one at a time at the center of the screen over a white fixation point; one of them is the target in each block.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits 75 cm from the monitor, feet flat on the floor, and responds on a game pad.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Participants were seated 75 cm from the monitor"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "A Logitech Precision Game Pad recorded responses."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Before each block the participant is told which of the letters A to E is the target for that block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "At the beginning of each block of trials, one letter designated as the target; stimuli that were targets in one block were non-targets in other blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white fixation point stays at the center of the screen; a capital letter appears over it for 200 ms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "over a continuously visible central white fixation point"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses one button if the letter is the block's target and another if it is not, with the index or middle finger of the dominant hand; which finger means target is counterbalanced across participants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The stimulusresponse mapping was counterbalanced between participants (50% used index finger for target stimuli; 50% used index finger for non-target"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Only the fixation point is shown for 1200 to 1400 ms, then the next letter appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "with a jittered SOA of 1400 ms to 1600 ms (rect- angular distribution, average of 1500 ms)"
+            }
+          ],
+          "reasoning": "The figure prints the 1200-1400 ms interval between letters."
+        },
+        {
+          "text": "Each block has 40 letters in random order, 8 targets and 32 non-targets; there are five blocks, each letter the target in one of them, in an order randomized across participants, with breaks between blocks.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The stimuli were presented in random order. Block order was randomized between participants."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "At the beginning of each block of trials, one letter designated as the target; stimuli that were targets in one block were non-targets in other blocks."
+            }
+          ],
+          "reasoning": "That each letter is the target in exactly one block follows from five blocks, five letters and the caption's statement that a letter that is the target in one block is a non-target in the others; the text does not say it in so many words."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Stimulus category: target (p = .2), non-target (p = .8)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "There were eight target trials (probability = 20%) and 32 non-target trials (probability = 80%). A total of 200 trials were completed in five, 40-trial blocks. Participants took breaks between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Thus, target probability in a block was 20% and non-target probability was 80%."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Target letter: A, B, C, D, E (one per block)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Visual oddball task",
+              "quote": "The target letter was indicated before each block."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "At the beginning of each block of trials, one letter designated as the target; stimuli that were targets in one block were non-targets in other blocks."
+            }
+          ],
+          "reasoning": "Five blocks and five letters, and a letter that is a target in one block is a non-target in the others."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy and response time of correct trials, per condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.1 Behavioral performance",
+              "quote": "Proportion accuracy and response times (RTs) for correct trials were"
+            },
+            {
+              "source": "paper",
+              "where": "3.1 Behavioral performance",
+              "quote": "calculated for each participant and condition for the visual oddball task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3 amplitude: mean amplitude 300-600 ms at Cz of the rare-minus-frequent difference wave",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1 Data analysis and reduction",
+              "quote": "we selected a 300 ms to 600 ms time window to calculate mean amplitude"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.1 Data analysis and reduction",
+              "quote": "The P3 Difference Wave, or “P3”, was calculated by subtracting Frequent from Rare waveforms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P3 latency: 50% fractional area latency",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1 Data analysis and reduction",
+              "quote": "We used the 50% fractional area latency to quantify P3 latency."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__visual_oddball",
+        "note": "The Visual Oddball variant, as in the ERP CORE P3 task, but with a button for every letter (not a response to targets only) and a target letter that changes from block to block, so that targets and non-targets are the same letters. Neither is a variant in the catalog."
+      },
+      "processes": [
+        {
+          "process_id": "hed_categorization",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The P3 component (P300, P3b) is considered to be an effective index of attention and categorization processes when elicited in a visual oddball task, specifically reflecting the selection of a rare target item among frequent non-targets."
+            }
+          ],
+          "reasoning": "The authors call the P3 an index of attention and categorization processes in the oddball task."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "The P3 component (P300, P3b) is considered to be an effective index of attention and categorization processes when elicited in a visual oddball task, specifically reflecting the selection of a rare target item among frequent non-targets."
+            }
+          ],
+          "reasoning": "Selecting a rare target among frequent non-targets."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "These results support context updating theory."
+            }
+          ],
+          "reasoning": "The authors read their results as support for context updating."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_visual_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Visual Oddball variant."
+        }
+      ],
+      "participants": {
+        "n": 140,
+        "description": "Adults recruited at Hampshire College, the University of Richmond and Claremont McKenna College and their communities, for course credit or pay; 165 with complete data aged 18-31, of whom 140 were analysed (mean age 19.65, SD 1.82; 93 female). Excluded: 8 for EEG quality, 10 for oddball accuracy below 78% in both conditions, 7 for outlying working-memory scores."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The paper says only that the task was modified from Kappenman et al. (2021) and does not list the modifications. Compared with the ERP CORE P3 task (hed-task data/paper_models/kappenman_2021_erp_core.json): the letters, their size, 200 ms duration, the 1200-1400 ms interval (SOA 1400-1600 ms), the 200 trials in five blocks of 40, the 20 percent targets, the button for every letter with counterbalanced fingers and the gamepad are the same; the viewing distance is 75 cm (ERP CORE 100 cm), the monitor a ViewPixx and the software Presentation. Not stated in this paper: how the target letter was announced, practice trials, feedback, an instruction on speed or accuracy, an instruction to fixate or to withhold blinks, a response deadline (responses faster than 200 ms or slower than 1000 ms were dropped from analysis only), and where the oddball fell in the session relative to the working-memory tests. The paper reports four working-memory and executive-function tests (visual and spatial delayed match-to-sample, digit symbol substitution, task switching) on an iPad, which are not in the dataset and get no entry; the procedure calls them three measures although four are described. Participant counts: 165 included, 140 analysed after 8 (EEG quality), 10 (accuracy below 78 percent) and 7 (outlying working-memory scores) were excluded; section 3.1 says nine were removed for outlying scores. Link between paper and dataset likely, not confirmed: what agrees is the authors (the dataset's three authors, Couperus, Bukach and Reed, are authors of the paper), the three sites (paper: Hampshire College, University of Richmond, Claremont McKenna College; README: Massachusetts, Virginia, Southern California), the task and the PURSUE project; what does not settle it is that the paper names no dataset and the dataset names no paper, and the counts differ (dataset 287 participants, paper 165 included and 140 analysed), so the paper uses a subset. Dataset files that differ from the paper: (1) on007056 README.md line 3 names the project site pursureerp.com; the paper (2.1 Participants) gives pursue.richmond.edu. (2) on007056 README.md line 3 says the task design is that of Kappenman et al. (2021); the paper says the task was modified from it (viewing distance and monitor differ). (3) on007056 participants.tsv (lines 2-288) lists 287 participants with ages 18 to 33 (278 with an age); the paper's included sample is 165 aged 18 to 31. (4) on007056 task-VisualOddball_events.json lines 44-45 list codes 1 and 221 as Unknown, which the paper does not describe. The sidecar's codes 11-55 (rare target when both digits match, frequent non-target otherwise) and 201/202 (correct, incorrect response) agree with five target letters and a response to every letter."
+    }
+  ]
+}

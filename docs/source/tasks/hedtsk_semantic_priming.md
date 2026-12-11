@@ -95,6 +95,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
+- [Bukach et al. (2021)](../papers/bukach_2021_open_science_path.md), N400 word pair judgment (dataset label WordPR): new variant; 6 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N400: new variant; 6 differences (draft model)
 
 ## Cognitive processes

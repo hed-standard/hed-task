@@ -8627,7 +8627,6 @@
         "name": "Final Free Recall",
         "note": "After many lists have each been studied and recalled, the participant is unexpectedly asked to recall every word from every list.",
         "rules": {
-          "cycles": "repeated_lists",
           "retention_interval": "surprise",
           "interval_filler": "interference_list"
         }
@@ -11285,6 +11284,13 @@
       "target_probability"
     ],
     "material": "A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration, intensity or location.",
+    "combined_with": [
+      {
+        "game_type": "experience_passively",
+        "how": "throughout",
+        "note": "The participant reads or watches a silent video while the sounds are ignored."
+      }
+    ],
     "variants": [
       {
         "variant_id": "hedvar_mismatch_negativity__location_spatial_mmn",
@@ -11349,6 +11355,13 @@
             "keys_or_buttons"
           ]
         },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "An unrelated central task occupies the participant while the visual stream is ignored."
+          }
+        ],
         "hed_process_ids": [
           "hed_visual_perception"
         ]

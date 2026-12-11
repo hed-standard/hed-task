@@ -275,4 +275,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet stimulus_type: ['music'], catalog ['tones']
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet trial_structure: ['blocked_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   facet experimental_environment: ['outdoors', 'real_world'], catalog []
-- Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   combined_with: [('navigate', 'throughout'), ('produce_movement', 'throughout')], catalog []
+- Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus):   combined_with: [('navigate', 'throughout'), ('produce_movement', 'throughout')], catalog [('experience_passively', 'throughout')]

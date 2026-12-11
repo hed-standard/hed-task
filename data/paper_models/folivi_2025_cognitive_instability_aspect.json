@@ -1,0 +1,876 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Folivi, F., Denaro, C. M., Hartley, A. A., Bukach, C. M., Couperus, J. W., & Reed, C. L. (2025). The cognitive instability aspect of impulsivity predicts the ERN: An ERP study. International Journal of Psychophysiology, 214, 113206.",
+    "doi": "10.1016/j.ijpsycho.2025.113206",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.ijpsycho.2025.113206",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007139",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007139",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007139",
+        "url": "https://openneuro.org/datasets/ds007139",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Figure 1 (the trial sequence) looked at in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on007139 (OpenNeuro ds007139), PURSUE LRP/ERN Flanker, read whole.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of dataset on007139: name, authors, reference to ERP CORE.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_sidecar",
+      "kind": "dataset_file",
+      "description": "task-Flanker_events.json of dataset on007139: the levels of the value column.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv of dataset on007139: Age, Gender, Race and Handedness of 291 participants.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Questionnaires and flanker task with EEG",
+      "description": "Participants filled in a demographic survey and the BIS-11 impulsivity questionnaire, then did the flanker task during EEG recording.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.2 Procedure",
+          "quote": "Participants completed a demographic survey and the Barratt Impulsiveness Scale-11 (BIS-11)"
+        },
+        {
+          "source": "paper",
+          "where": "2.2 Procedure",
+          "quote": "Next, the participants performed a modified visual flanker task (Fig. 1)"
+        },
+        {
+          "source": "dataset_readme",
+          "where": "README.md, line 3",
+          "quote": "Flanker Experiment from the PURSUE project (pursureerp.com). Data collected from participants at 3 different primarily undergraduate academic institutions (Southern California, Massachusetts, and Virginia) in 2017 and 2018."
+        }
+      ],
+      "reasoning": "The paper says the flanker task came next, after the questionnaires. The dataset holds only the flanker recording.",
+      "parts": [
+        {
+          "what": "Demographic survey and Barratt Impulsiveness Scale (BIS-11)",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Not in the dataset."
+        },
+        {
+          "what": "Visual flanker task with EEG",
+          "task_label": "Visual flanker task",
+          "catalog_task": "",
+          "note": "10 blocks of 40 trials; dataset on007139, label Flanker."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Visual flanker task",
+      "experiment": "The only task of the study; done during EEG recording after a demographic survey and the BIS-11 questionnaire. See `sessions`.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007139",
+          "task_label": "Flanker",
+          "note": "Link likely, not confirmed: the dataset does not name this paper and the paper names an OSF repository, not this dataset."
+        }
+      ],
+      "summary": "A row of five black arrowheads appears briefly over a white fixation point; the outer four point the same way as the central one or the opposite way. The participant presses the left-hand or right-hand button for the direction of the central arrowhead, and after each block of 40 trials a message asks for more speed or more accuracy.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+          },
+          {
+            "source": "paper",
+            "where": "2.2 Procedure",
+            "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+          }
+        ],
+        "reasoning": "Each array is answered on its own by an instructed mapping from the direction of the central arrowhead to the hand, and the answer depends only on the array just shown, which is Respond under a rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "neighbouring_items",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the Congruent condition, the flankers pointed in the same direction as the target. In the Incongruent condition, the flankers pointed in the opposite direction."
+            }
+          ],
+          "reasoning": "Two arrowheads on each side of the target point the same way or the opposite way; on incongruent trials they call for the other hand."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "The figure shows only the arrow arrays and the fixation screen between them; no cue is described."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            }
+          ],
+          "reasoning": "The response depends on the direction of the central arrowhead on the screen alone, so nothing has to be held in mind or compared with an earlier item."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            }
+          ],
+          "reasoning": "Every array calls for a left or right press."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            }
+          ],
+          "reasoning": "The participant sorts the central arrowhead as pointing left or right."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            },
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Participants were excluded (n = 12) if (a) they made fewer than six errors (i.e., too few trials to create a reliable ERN waveform (Boudewyn et al., 2018; Olvet and Hajcak, 2009a; Pontifex et al., 2010), (b) did not follow task instructions, or (c) had exceptionally noisy data."
+            }
+          ],
+          "reasoning": "The mapping of direction to hand is given in the task instructions (participants who did not follow them were excluded); nothing is learned by trial and error."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No change of rule is described; the paper is silent and the usual form is taken."
+        },
+        "stream": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "Each trial is one 200 ms array with a jittered interval to the next."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            }
+          ],
+          "reasoning": "Every array has a central target to answer."
+        }
+      },
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "In total, 273 participants participated for partial course credit or monetary compensation as part of a larger project"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "To encourage an adequate number of error re­ sponses, feedback was presented at the end of each block: “Try to respond a bit faster” appeared if the error rate dipped below 10 %, “Try to respond more accurately” appeared if the error rate exceeded 20 %, and “Good job!” appeared when the error rate was 10"
+            },
+            {
+              "source": "paper",
+              "where": "4 Discussion",
+              "quote": "Further, our task did not manipulate performance difficulty or motiva­ tion which may also be important"
+            }
+          ],
+          "reasoning": "Course credit or pay is for taking part, not for performance. The message after each block asks for more speed or more accuracy to keep the error rate between 10 and 20%; nothing is won or lost, and the authors say the task did not manipulate motivation. The paper does not quote the speed or accuracy instruction itself."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "No part beyond the trials and the messages after blocks is described; the paper is silent on practice, so none is taken."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Next, the participants performed a modified visual flanker task (Fig. 1)"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "The stimuli are arrowheads; the figure prints them as the glyphs '>' and '<'."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "The paper says only that participants pressed a left- or right-hand button, and the figure shows screen displays; it does not name the response device or the monitor. A button press is taken as keys_or_buttons. If the PURSUE project used the game pad of ERP CORE, the value would be handheld_controller; neither the paper nor the dataset files say so."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Trial types were randomly intermixed."
+            }
+          ],
+          "reasoning": "The array lasts 200 ms and the onset-to-onset time is jittered between 1200 and 1400 ms whatever the participant does; the trial types are randomly intermixed."
+        },
+        "feedback": {
+          "value": [
+            "block_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "To encourage an adequate number of error re­ sponses, feedback was presented at the end of each block: “Try to respond a bit faster” appeared if the error rate dipped below 10 %, “Try to respond more accurately” appeared if the error rate exceeded 20 %, and “Good job!” appeared when the error rate was 10"
+            }
+          ],
+          "reasoning": "At the end of each block a message reports, in effect, whether the block's error rate was too low, too high or about right."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Thus, 261 participants (63.6 % female, 5.8 % nonbinary/gender nonconforming; Mage = 19.62 years, SD = 1.78; 51.8 % White/non-Hispanic, 17.1 % Asian/Asian-American, 9.7 % Latinx, 4.7 % Black/African-American, 12.5 % multiple-race, 4.2 % other)"
+            }
+          ],
+          "reasoning": "Mean age 19.62 years (SD 1.78); healthy undergraduates."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_duration",
+          "value": "200",
+          "unit": "ms",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "intertrial_interval",
+          "value": "1200-1400 (mean 1300; from the end of one array to the next; onset to onset 1400-1600, mean 1500)",
+          "unit": "ms, the fixation point on the gray background, jittered from a rectangular distribution; the response falls inside it",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "Each array is answered on its own, so the time between arrays is the intertrial interval. Nothing follows the array within a trial (no feedback per trial), and the array is not held until the response, so the interval is taken from the end of the 200 ms array to the onset of the next array; the fixation point shown in between only prepares for the next array and lies inside the interval. Figure 1, which the caption says is modified from ERP CORE, prints 1200-1400 ms under the fixation screen that follows each 200 ms array, and ERP CORE gives 1200-1400 ms as the interval after the array. The text calls the same 1200-1400 ms (mean 1300 ms) an SOA; it is read as the blank, as in the figure and in ERP CORE, which makes the onset-to-onset time 1400-1600 ms (mean 1500 ms). Read as onset to onset, the interval would be 1000-1200 ms. With a mean response time of about 390 ms (Table 1) the response falls early in the interval."
+        },
+        {
+          "setting": "number_of_distractors",
+          "value": "4",
+          "unit": "flanking arrowheads",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "Two flankers on either side of the target make four; the figure shows rows of five arrowheads."
+        },
+        {
+          "setting": "target_size",
+          "value": "1",
+          "unit": "degree of visual angle, the central arrowhead",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "400, in 10 blocks of 40",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Participants completed 10 blocks of 40 trials for a total of 400 trials; 50 % of the trials had leftward pointing targets, and 50 % of the trials were rightward pointing targets (or 200 congruent and 200 incongruent trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": ".5",
+          "unit": "proportion of congruent trials (200 congruent, 200 incongruent)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Participants completed 10 blocks of 40 trials for a total of 400 trials; 50 % of the trials had leftward pointing targets, and 50 % of the trials were rightward pointing targets (or 200 congruent and 200 incongruent trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "10-20",
+          "unit": "% errors in a block; the message after the block asks for more speed below it and more accuracy above it",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "To encourage an adequate number of error re­ sponses, feedback was presented at the end of each block: “Try to respond a bit faster” appeared if the error rate dipped below 10 %, “Try to respond more accurately” appeared if the error rate exceeded 20 %, and “Good job!” appeared when the error rate was 10"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "6",
+          "unit": "errors at least in the incongruent condition for a participant to be kept",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Participants were excluded (n = 12) if (a) they made fewer than six errors (i.e., too few trials to create a reliable ERN waveform (Boudewyn et al., 2018; Olvet and Hajcak, 2009a; Pontifex et al., 2010), (b) did not follow task instructions, or (c) had exceptionally noisy data."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Behavioral and ERP data analysis",
+              "quote": "A minimum of six errors was required in the Incongruent condition to produce a reliable ERN (Boudewyn et al., 2018; Olvet and Hajcak, 2009a; Pontifex et al., 2010); every participant made at least six errors."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A row of five black arrowheads over a white fixation point: a central one pointing left or right, flanked on each side by two that point the same or the opposite way.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A white fixation point stays visible at the center of the screen throughout the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A row of five black arrowheads appears over the fixation point for 200 ms: a central arrowhead pointing left or right, and two flankers on each side pointing the same way (congruent) or the opposite way (incongruent).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the Congruent condition, the flankers pointed in the same direction as the target. In the Incongruent condition, the flankers pointed in the opposite direction."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses the left-hand or right-hand button for the direction of the central arrowhead.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next array appears 1200 to 1400 ms after the onset of the last one; the fixation screen fills the time between.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "The figure prints 1200-1400 ms for the fixation screen itself; the text gives this as the onset-to-onset time, and the text is followed."
+        },
+        {
+          "text": "After each block of 40 trials a message appears: 'Try to respond a bit faster' if the block's error rate was below 10%, 'Try to respond more accurately' if it was above 20%, and 'Good job!' otherwise.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "To encourage an adequate number of error re­ sponses, feedback was presented at the end of each block: “Try to respond a bit faster” appeared if the error rate dipped below 10 %, “Try to respond more accurately” appeared if the error rate exceeded 20 %, and “Good job!” appeared when the error rate was 10"
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Participants completed 10 blocks of 40 trials for a total of 400 trials; 50 % of the trials had leftward pointing targets, and 50 % of the trials were rightward pointing targets (or 200 congruent and 200 incongruent trials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Flanker congruency: congruent, incongruent",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "In the Congruent condition, the flankers pointed in the same direction as the target. In the Incongruent condition, the flankers pointed in the opposite direction."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Participants completed 10 blocks of 40 trials for a total of 400 trials; 50 % of the trials had leftward pointing targets, and 50 % of the trials were rightward pointing targets (or 200 congruent and 200 incongruent trials)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Trial types were randomly intermixed."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Direction of the central arrowhead: left, right",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "Participants completed 10 blocks of 40 trials for a total of 400 trials; 50 % of the trials had leftward pointing targets, and 50 % of the trials were rightward pointing targets (or 200 congruent and 200 incongruent trials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Response time and proportion correct for each condition and response type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Behavioral and ERP data analysis",
+              "quote": "For the flanker task, response times (RTs) were averaged and pro­ portion correct was calculated for all conditions and responses for each participant."
+            },
+            {
+              "source": "paper",
+              "where": "3 Results",
+              "quote": "Participants performed at 88.32 % accuracy (SD = 0.05) overall. For the Incongruent condition, they produced an average of 40.13 errors (SD = 17.45; range 6 to 84)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Error-related negativity (ERN) at Fz on error trials of the incongruent condition, measured as a pre-post response peak difference",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Behavioral and ERP data analysis",
+              "quote": "Mean amplitudes were used to measure the ERN for error trials in the Incon­ gruent condition (Luck, 2014)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1 Behavioral and ERP data analysis",
+              "quote": "A pre-post response difference was calculated by subtracting the mean amplitude (+/− 20 ms) around the largest negative peak within the latency window post-response (0 to 120 ms) from the mean amplitude around the most positive peak (±20 ms) pre-response (− 120 to 0 ms) from participants’ Incongruent con­ dition averaged ERP waveforms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correct-response negativity (CRN) on correct trials of the incongruent condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3 Results",
+              "quote": "Grand average waveforms and scalp topographies for the correct response (CRN) and error response (ERN) negativities in the Incon­ gruent condition are shown in Fig. 2."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "standard_form",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
+        "hedvar_id": "",
+        "note": "The arrow form with congruent and incongruent flankers and no neutral flankers; the paper calls it a modified flanker task after ERP CORE (Kappenman et al., 2021). The two differences the checker reports (randomly intermixed trial types, a message after each block) are details of how the standard form is run, not a different task, and the ERP CORE model of the same task takes the same view."
+      },
+      "processes": [
+        {
+          "process_id": "hed_error_detection",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "flanker task to explore what specific facets of impulsivity were predictive of error monitoring as indexed by the error-related negativity (ERN)."
+            }
+          ],
+          "reasoning": "The task is used to elicit errors and the ERN as an index of error monitoring."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1.1 Current study",
+              "quote": "The flanker task necessitates attentional control and motor inhibition by requiring participants to focus on a central target while actively ignoring flanking stimuli that may conflict with the target"
+            }
+          ],
+          "reasoning": "The authors name attentional control: focusing on the target while ignoring the flankers."
+        },
+        {
+          "process_id": "hed_response_inhibition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1.1 Current study",
+              "quote": "The flanker task necessitates attentional control and motor inhibition by requiring participants to focus on a central target while actively ignoring flanking stimuli that may conflict with the target"
+            }
+          ],
+          "reasoning": "The authors name motor inhibition of the response the incongruent flankers call for."
+        },
+        {
+          "process_id": "hed_interference_control",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_conflict_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_selection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_response_conflict",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 261,
+        "description": "273 healthy young adults tested at Claremont McKenna College, Hampshire College and the University of Richmond for course credit or pay; 12 excluded (fewer than six errors, not following instructions, or noisy data), leaving 261 (63.6% female, 5.8% nonbinary or gender nonconforming; mean age 19.62, SD 1.78)."
+      },
+      "recording": [
+        "EEG",
+        "EOG"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "",
+      "notes": "The paper does not state the response device or the monitor, the speed or accuracy instruction, practice trials, breaks between blocks or the viewing distance; Figure 1 shows a gray background, which the text does not name; it names no deadline (responses faster than 200 ms or slower than 1000 ms were only excluded from analysis). Procedure against ERP CORE (Kappenman et al., 2021, modeled in kappenman_2021_erp_core.json): the arrays, 200 ms duration, 400 trials in blocks of 40, equal congruent and incongruent trials and the messages after blocks are the same; the paper gives the jittered time as an SOA of 1200-1400 ms, whereas ERP CORE has an ISI of 1200-1400 ms after the 200 ms array, and the paper's own Figure 1 prints 1200-1400 ms under the fixation screen as ERP CORE does, so the text may be a slip. Link to dataset on007139 is likely, not confirmed. Agreeing: the dataset authors (dataset_description.json lines 5-9: Couperus, Bukach, Reed) are three of the paper's six authors; README.md line 3 names three primarily undergraduate institutions in Southern California, Massachusetts and Virginia, matching the paper's Claremont McKenna, Hampshire and Richmond; the README points to the ERP CORE design, which the paper says it modified; the events sidecar codes compatible and incompatible targets left and right and left and right responses, matching the two conditions and two buttons; the mean age in participants.tsv (19.62 over 290 with an age) equals the paper's 19.62. Differing: participants.tsv lines 2-292 hold 291 participants, where the paper tested 273 and analyzed 261; 175 of 291 (60.1%) are coded female and 18 (6.2%) other, against the paper's 63.6% female and 5.8% nonbinary; README.md line 3 names the project site pursureerp.com, the paper https://pursue.richmond.edu; the paper says its data are on OSF, not OpenNeuro. The demographic survey and the BIS-11 impulsivity questionnaire are not in the dataset (participants.tsv holds only age, gender, race and handedness) and get no task entry. The sidecar's codes 1, 2, 202 and 255 are labelled unknown; no event code marks the messages after blocks."
+    }
+  ]
+}

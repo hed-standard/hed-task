@@ -1,0 +1,531 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F., Marupudi, N. I., Sood, S., & Asano, E. (2023). Developmental atlas of phase-amplitude coupling between physiologic high-frequency oscillations and slow waves. Nature Communications, 14, 6435.",
+    "doi": "10.1038/s41467-023-42091-y",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41467-023-42091-y",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004551",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004551",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004551",
+        "url": "https://openneuro.org/datasets/ds004551",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper (Nature Communications 2023); full text extracted from the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary information of the paper (patient ages, eligibility flow, further tables and movies); not available here.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of dataset on004551 (OpenNeuro ds004551): number of individuals, sleep state, coordinate system.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of dataset on004551: age, sex and handedness of 114 participants; checked against the paper.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "extraoperative video-iEEG monitoring stay",
+      "description": "After electrode implantation each patient is monitored with video and iEEG at the bedside for 2 to 7 days; one 20-minute slow-wave sleep epoch from this recording is analysed. Some patients took the PPVT at some time before surgery.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Extraoperative video-iEEG",
+          "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz, for 2–7 days"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Identification of slow-wave sleep",
+          "quote": "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"
+        },
+        {
+          "source": "paper",
+          "where": "Results, Relationship between MI and neuropsychological score",
+          "quote": "A total of 50 patients underwent Peabody Picture Vocabulary Test (PPVT)36 prior to the surgery"
+        }
+      ],
+      "reasoning": "The analysed sleep epoch is the only modeled part, so its order is fixed. When the PPVT was given relative to monitoring is not stated beyond being before surgery.",
+      "parts": [
+        {
+          "what": "slow-wave sleep during clinical monitoring",
+          "task_label": "Slow-wave sleep during extraoperative iEEG monitoring (no dataset task label)",
+          "catalog_task": "",
+          "note": "Earliest artifact-free 20-minute slow-wave sleep epoch at least 2 h from any seizure; peak onset time around 1 am."
+        },
+        {
+          "what": "Peabody Picture Vocabulary Test (50 patients), before surgery",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Clinical neuropsychological test; not in the dataset and not modeled."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Slow-wave sleep during extraoperative iEEG monitoring (no dataset task label)",
+      "experiment": "The only recording of the study: a 20-minute stretch of slow-wave sleep taken from the clinical, continuous video-iEEG monitoring of each patient before epilepsy surgery, analysed retrospectively.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004551",
+          "task_label": "",
+          "note": "The dataset's files carry no task label; each recording is the slow-wave sleep iEEG of one patient."
+        }
+      ],
+      "summary": "A child or adult with drug-resistant epilepsy, with electrodes implanted on the surface of the brain, sleeps in a hospital bed while the brain signal is recorded around the clock for clinical reasons. Nothing is shown and nothing is asked; afterwards the researchers pick the earliest 20 minutes of deep (slow-wave) sleep at least two hours away from any seizure.",
+      "game_type": {
+        "value": "be_observed",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Extraoperative video-iEEG",
+            "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Patients",
+            "quote": "iEEG contained an artifact-free 20 min slow-wave sleep epoch at least two hours apart from clinical seizure events"
+          },
+          {
+            "source": "paper",
+            "where": "Discussion",
+            "quote": "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."
+          }
+        ],
+        "reasoning": "The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."
+            }
+          ],
+          "reasoning": "Nothing is won or lost and nothing is asked of the sleeping patient; there is nothing to try for, which is nothing_asked."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The analysed epoch is one continuous stretch of sleep; no phase of the vocabulary applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Identification of slow-wave sleep",
+              "quote": "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"
+            }
+          ],
+          "reasoning": "The iEEG is recorded without break for days and the analysed 20 minutes are one continuous epoch with no trials; the 30-second epochs are units of the sleep check, not trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [
+            "clinical_setting"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Intracranial EEG recording aimed to determine the boundaries of the presumed epileptogenic zone and functionally important cortices."
+            }
+          ],
+          "reasoning": "The recording is made at the bedside in the hospital, during the presurgical evaluation of patients under care, which is the definition of clinical_setting."
+        },
+        "participant_state": {
+          "value": [
+            "asleep",
+            "sleep_stage_n3"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Patients",
+              "quote": "iEEG contained an artifact-free 20 min slow-wave sleep epoch at least two hours apart from clinical seizure events"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Identification of slow-wave sleep",
+              "quote": "We ensured that slow-wave sleep iEEG signals at nonepileptic sites displayed low-frequency ( < 2 Hz) activity for at least 20% of the time during each 30 s epoch."
+            }
+          ],
+          "reasoning": "Only slow-wave sleep is analysed, which is stage N3 by the definition of that value; the paper's check (activity below 2 Hz for at least 20% of each 30-second epoch) is the usual criterion for N3. The paper does not name a scoring standard and the recording is not otherwise staged."
+        },
+        "population": {
+          "value": [
+            "infants",
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "patients"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis to confirm physiological enhancement of MI and HFO in the occipital lobe",
+              "quote": "in a cohort of 14 children aged between 1.0 and 3.9 years and 100 individuals aged 4 years or older"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "the generation of developmental atlases based on iEEG signals from 114 patients, including infants and toddlers"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Developmental atlas of cortical MI",
+              "quote": "remained qualitatively similar when excluding three patients over 21 years old from the analyses"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Focal resection and postoperative seizure outcome",
+              "quote": "all 114 patients achieved ILAE Class-1 outcome at the last followup"
+            },
+            {
+              "source": "dataset_participants",
+              "where": "participants.tsv (114 rows; ages 1 to 41.5)",
+              "quote": "sub-040\t41.5\tf\tn/a"
+            }
+          ],
+          "reasoning": "The patients were aged 1.0 to 41.5 years: the paper says the sample includes infants and toddlers, 14 children were under 4 years and three patients were over 21. participants.tsv gives seven patients under 2 years, most between 2 and 17, ages 18.4 to 30.8 among the young adults, and 41.5, which falls in adults. All had drug-resistant focal epilepsy and underwent resective surgery, so patients applies."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20",
+          "unit": "min (the analysed slow-wave sleep epoch per patient)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Patients",
+              "quote": "iEEG contained an artifact-free 20 min slow-wave sleep epoch at least two hours apart from clinical seizure events"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Modulation index (MI)",
+              "quote": "to automatically compute MI during a 20 min slow-wave sleep epoch"
+            }
+          ],
+          "reasoning": "The study chose a fixed 20-minute epoch of slow-wave sleep per patient; MI and HFO rates are computed over it."
+        },
+        {
+          "setting": "session_duration",
+          "value": "2-7",
+          "unit": "days of continuous bedside iEEG monitoring",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz, for 2–7 days"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "The spatial extent and duration of iEEG sampling were solely determined by clinical needs"
+            }
+          ],
+          "reasoning": "The length of the whole clinical recording from which the epoch was taken; it was set by clinical needs, not by the study."
+        }
+      ],
+      "material": "None presented: the patient sleeps in a hospital bed while subdural iEEG, deltoid EMG, EOG and video are recorded.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A neurosurgeon implants platinum subdural disk electrodes on the hemisphere suspected to hold the epileptogenic zone; surface EMG electrodes are put on the deltoid muscles and EOG electrodes near the eyes to track body movements.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "A licensed neurosurgeon surgically implanted platinum subdural disk electrodes (3 mm diameter and 10 mm center-to-center distance) on the hemisphere suspected to contain the epileptogenic zone"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "followed by the placement of surface electromyographic electrodes on the deltoid muscles and electrooculographic electrodes (2.5 cm below and 2.5 cm lateral to the outer canthi) to assess body movements during iEEG recording"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient stays in hospital while video and iEEG are recorded continuously at the bedside, at 1000 Hz, for 2 to 7 days, for clinical purposes. Nothing is presented and nothing is asked during sleep.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz, for 2–7 days"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Intracranial EEG recording aimed to determine the boundaries of the presumed epileptogenic zone and functionally important cortices."
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Afterwards the researchers pick by eye the earliest artifact-free 20 minutes of slow-wave sleep at least two hours away from any seizure, checking that sites outside the epileptic zone show activity below 2 Hz for at least 20% of each 30-second epoch. Most picked epochs start around 1 am.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Identification of slow-wave sleep",
+              "quote": "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Identification of slow-wave sleep",
+              "quote": "We ensured that slow-wave sleep iEEG signals at nonepileptic sites displayed low-frequency ( < 2 Hz) activity for at least 20% of the time during each 30 s epoch."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Slow-wave sleep",
+              "quote": "with the peak onset time observed at 1:00 am"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Modulation index: coupling between the amplitude of high-frequency oscillations (80 Hz and above, also 150 Hz and above) and the phase of slow waves (0.5-1 Hz, 3-4 Hz, and 1-Hz bands up to 8 Hz), at each electrode site",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Modulation index (MI)",
+              "quote": "to automatically compute MI during a 20 min slow-wave sleep epoch"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rate of high-frequency oscillations per minute at each electrode site, by four detectors (short time energy, short line length, Hilbert, MNI)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, High-frequency oscillation (HFO)",
+              "quote": "During the same 20 min slow-wave sleep iEEG epochs described above, we used the RIPPLELAB software"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, High-frequency oscillation (HFO)",
+              "quote": "using four different detection algorithms"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
+      },
+      "processes": [
+        {
+          "process_id": "hed_consolidation",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Modulation index (MI)",
+              "quote": "a surrogate marker of the delta-nested HFO that have been hypothesized to underly consolidation of long-term memory related to given sensory representations"
+            }
+          ],
+          "reasoning": "The authors take the coupling of high-frequency oscillations to slow waves in sleep as a marker of activity thought to underlie memory consolidation, and frame their hypothesis on visual memory. They gave no memory task and found no link with the PPVT score, and caution against a causal reading, so the link is a hypothesis of the authors only."
+        }
+      ],
+      "participants": {
+        "n": 114,
+        "description": "114 patients with drug-resistant focal epilepsy, ages 1.0-41.5 years (mean 11.4), 47.4% female, studied at Children's Hospital of Michigan or Harper University Hospital between January 2007 and November 2020; all became seizure-free (ILAE class 1) after focal resection. Sampled hemisphere left 45.6%, right 43.0%, both 11.4%; MRI-visible lesion in 66.7%; on average 2.0 antiseizure medications (range 1-5)."
+      },
+      "recording": [
+        "iEEG (subdural platinum disk electrodes, 3 mm diameter, 10 mm spacing; 1000 Hz)",
+        "EMG (deltoid muscles)",
+        "EOG",
+        "video"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Be observed has no rule questions, so the model does not say what sets this recording apart: that it is a fixed 20-minute stretch of slow-wave sleep chosen afterwards from days of clinical monitoring, at least two hours from any seizure, in patients with electrodes on the brain. These are only in the procedure and the settings.",
+      "notes": "The paper has no task figure: its figures show electrode coverage and results, so none was looked at for timings. The paper does not say what the patients were told about sleep, whether sleep was in a darkened room, whether medication was tapered during monitoring, or whether the dataset holds only the 20-minute epochs or more of the recording; the mirror holds only the top-level files (README.md, dataset_description.json, participants.tsv, participants.json), so the length of the shared recordings was not checked. The supplement (Supplementary Table 1 on patient ages, Supplementary Fig. 3 on eligibility) was not available. Not in the dataset and not modeled: the Peabody Picture Vocabulary Test, given before surgery to 50 patients, which the paper relates to the modulation index; MRI and CT; the surgery and follow-up. The paper does not mention payment; these were clinical recordings. Paper and dataset agree on the number of patients (114), the age range (1.0-41.5), the mean age (11.4; computed from participants.tsv) and the share of women (54 of 114, 47.4%). Dataset files that differ from the paper: (1) dataset_description.json line 2 and .nemar/metadata.json lines 4-5 call the participants children ('iEEG on children during slow wave sleep'; '114 children'), while the paper's sample runs to 41.5 years with three patients over 21, as participants.tsv also shows (for example line 41, sub-040, 41.5 years). (2) README.md line 3 and .nemar/metadata.json line 5 cite the manuscript as in preparation; the paper was published in 2023, so this is the dataset's version date, not a contradiction. (3) participants.json lines 12 and 22 describe sex and handedness as reported by the participant, which cannot hold for the infants; the handedness column of participants.tsv is n/a for all 114, and the paper does not report handedness."
+    }
+  ]
+}

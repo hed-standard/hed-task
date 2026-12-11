@@ -1,0 +1,1019 @@
+{
+  "template_version": "0.6",
+  "paper": {
+    "citation": "Khan, H. A., Ul Ain, R., Kamboh, A. M., Butt, H. T., Shafait, S., Alamgir, W., Stricker, D., & Shafait, F. (2022). The NMT scalp EEG dataset: An open-source annotated dataset of healthy and pathological EEG recordings for predictive modeling. Frontiers in Neuroscience, 15, 755817.",
+    "doi": "10.3389/fnins.2021.755817",
+    "pmid": "",
+    "url": "https://doi.org/10.3389/fnins.2021.755817",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000181",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000181",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-10",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published article (Frontiers in Neuroscience); full text extracted from the PDF, and Figure 2 looked at in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_readme",
+      "kind": "dataset_file",
+      "description": "README.md of NEMAR dataset nm000181: a short overview, source and license.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_description",
+      "kind": "dataset_file",
+      "description": "dataset_description.json of NEMAR dataset nm000181: name, author and source record.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    },
+    {
+      "id": "dataset_participants",
+      "kind": "dataset_file",
+      "description": "participants.tsv and participants.json of NEMAR dataset nm000181: 2417 participants, age and sex all n/a.",
+      "read": "full_text",
+      "read_on": "2026-12-10"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "routine EEG visit, patient over 2 years old",
+      "description": "One visit to the hospital EEG room between 11:00 and 17:00: consent, then one awake recording of about 15 minutes.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Section 2.1, Data Collection Protocol",
+          "quote": "Before recording sessions, patients were given a consent form containing a summary of the project and asking whether they would consent to contributing their EEG data for the project repository."
+        },
+        {
+          "source": "paper",
+          "where": "Section 2.1, Data Collection Protocol",
+          "quote": "Recording sessions were conducted between 11:00 and 17:00 h."
+        },
+        {
+          "source": "paper",
+          "where": "Section 2.2, Data Statistics",
+          "quote": "The average duration of each record is 15 min."
+        }
+      ],
+      "reasoning": "Consent is given before the recording; there is one recording, so there is nothing else to order.",
+      "parts": [
+        {
+          "what": "consent form, read and signed",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the recording; not modeled."
+        },
+        {
+          "what": "routine EEG recording, awake",
+          "task_label": "Routine clinical EEG, awake",
+          "catalog_task": "",
+          "note": "About 15 minutes on average."
+        }
+      ]
+    },
+    {
+      "label": "routine EEG visit, child aged 2 years or less",
+      "description": "One visit between 11:00 and 17:00: a guardian gives consent, then the child is recorded asleep.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Section 2.1, Data Collection Protocol",
+          "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+        },
+        {
+          "source": "paper",
+          "where": "Section 2.1, Data Collection Protocol",
+          "quote": "Recording sessions were conducted between 11:00 and 17:00 h."
+        },
+        {
+          "source": "paper",
+          "where": "Ethics Statement",
+          "quote": "Written informed consent to participate in this study was provided by the participants’ legal guardian/next of kin."
+        }
+      ],
+      "reasoning": "Consent comes before the recording; there is one recording. That a guardian signs rests on the Ethics Statement.",
+      "parts": [
+        {
+          "what": "consent form, signed by a guardian",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not modeled."
+        },
+        {
+          "what": "routine EEG recording, asleep",
+          "task_label": "Routine clinical EEG, asleep (children aged 2 years or less)",
+          "catalog_task": "",
+          "note": "Duration not given separately."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Routine clinical EEG, awake",
+      "experiment": "The only recording of the study: one routine diagnostic scalp EEG per patient at the EEG recording room of a military hospital, later labelled normal or abnormal by neurologists.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000181",
+          "task_label": "",
+          "note": "The dataset has no task label; each recording of a patient over 2 years old belongs to this entry, and the recordings of children 2 years or under to the sleep entry. The dataset files do not say which is which."
+        }
+      ],
+      "summary": "A patient sent for a routine EEG has 19 scalp electrodes and two ear electrodes put on and is recorded for about 15 minutes by a technician in the hospital's EEG room. The paper does not say what the patient was asked to do; a routine recording of an awake patient is taken to be a rest recording.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 1, Introduction",
+            "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+          },
+          {
+            "source": "paper",
+            "where": "Section 2.1, Data Collection Protocol",
+            "quote": "All adult patients were advised to get a full night’s sleep before the recording session."
+          },
+          {
+            "source": "paper",
+            "where": "Section 2.1, Data Collection Protocol",
+            "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+          },
+          {
+            "source": "paper",
+            "where": "Section 2.1, Data Collection Protocol",
+            "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
+          }
+        ],
+        "reasoning": "The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost during a routine EEG and the paper mentions no reward; the patient is taken to do what the technician asks."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "assumed",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The paper describes one continuous recording; no phases such as eyes-closed and eyes-open periods or activation procedures are mentioned."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+            }
+          ],
+          "reasoning": "The paper mentions no stimulus. Whether flashing light or other activation was used, as is common in clinical EEG, is not stated."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+            }
+          ],
+          "reasoning": "No stimulus is mentioned in the paper or the dataset files."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Before recording sessions, patients were given a consent form containing a summary of the project and asking whether they would consent to contributing their EEG data for the project repository."
+            }
+          ],
+          "reasoning": "The patients are not misled about anything; they consent to their routine recording being added to a research repository."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "The hardware used for data collection was the KT88-2400 system manufactured by Contec Medical Systems."
+            }
+          ],
+          "reasoning": "The patient makes no responses; the EEG system is the recording, not a device of the task."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+            }
+          ],
+          "reasoning": "There are no trials: each recording is one continuous stretch of about 15 minutes of spontaneous activity."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Data collection for this work was done at the Pak-Emirates Military Hospital (MH), Rawalpindi, Pakistan."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
+            }
+          ],
+          "reasoning": "The recordings are made in the EEG recording room of a hospital, with outpatients and inpatients alike as far as the paper says. The value clinical_setting is defined as the bedside on a ward or an operating room with a patient under care; a hospital EEG room is closer to an ordinary recording room, so no value is given, as for other routine clinical EEG models. This is a judgment call."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "All adult patients were advised to get a full night’s sleep before the recording session."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "Only children aged 2 years or less were recorded asleep, and adults were asked to get a full night's sleep beforehand, which suggests the aim was an awake recording. Whether some patients became drowsy or fell asleep is not stated."
+        },
+        "population": {
+          "value": [
+            "patients",
+            "children",
+            "adolescents",
+            "young_adults",
+            "adults",
+            "older_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "2,417 recordings from unique patients (1,608 male, 808 female, 1 gender unknown) spanning around 625 h."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The age ranges from under 1 year old up to 90 years old;"
+            },
+            {
+              "source": "paper",
+              "where": "Section 5, Discussion",
+              "quote": "The NMT dataset contains data from a relatively younger population (average age = 24.64 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "All participants are hospital patients sent for EEG; about 83 percent of their recordings were labelled normal, so the group is defined by being referred for a diagnostic EEG rather than by one diagnosis. Ages run up to 90 years; the patients of this entry are those over 2 years old, so children to older adults. The paper does not give the reasons for referral."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "15 on average per recording; most recordings 5 to 25, a few up to about 40 (Figure 2); about 625 hours in all",
+          "unit": "minutes (one recording per patient; not given separately for the sleep recordings of young children)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 2 (the durations are printed in the figure; the extracted text holds only its caption)",
+              "quote": "The number of recordings in the NMT dataset for each range of duration in minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "2,417 recordings from unique patients (1,608 male, 808 female, 1 gender unknown) spanning around 625 h."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None: nothing is presented; the patient is recorded with 19 scalp electrodes and two ear references.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before coming in, the patient is told to avoid sedatives and sleep medication, to keep taking any anti-epileptic drugs as prescribed, and, if an adult, to get a full night's sleep.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "All patients were instructed to avoid taking any sedatives or sleep medication before coming in for a recording session."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Patients on anti-epileptic drugs were instructed to continue consuming them according to their prescription."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "All adult patients were advised to get a full night’s sleep before the recording session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The patient is given a consent form in English and Urdu and signs it to give the recording to the repository.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Before recording sessions, patients were given a consent form containing a summary of the project and asking whether they would consent to contributing their EEG data for the project repository."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Patients who consented to contributing their data provided written approval by signing the consent forms."
+            },
+            {
+              "source": "paper",
+              "where": "Ethics Statement",
+              "quote": "Written informed consent to participate in this study was provided by the participants’ legal guardian/next of kin."
+            }
+          ],
+          "reasoning": "The Ethics Statement says consent was given by the legal guardian or next of kin; the protocol says patients signed. For minors a guardian presumably signed."
+        },
+        {
+          "text": "Between 11:00 and 17:00 a technician puts on 19 scalp electrodes in the 10-20 layout and two ear electrodes as reference, and records the EEG for about 15 minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Recording sessions were conducted between 11:00 and 17:00 h."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "There are 19 channels on the scalp, channels A1 and A2 are reference channels on auricle of the ear."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "During the recording the patient rests quietly; what the patient was asked to do (eyes open or closed, hyperventilation, flashing light) is not stated.",
+          "basis": "assumed",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+            }
+          ],
+          "reasoning": "The paper is silent on instructions during the recording; rest is assumed because the recording is described as one of spontaneous activity in an awake patient."
+        },
+        {
+          "text": "Afterwards hospital staff trained in EEG label the recording normal or abnormal, and two neurologists accept or change the label; recordings they disagree on are left out.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Each EEG record was marked as either normal or abnormal by the neurological staff of hospital trained in EEG interpretation."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Both neurologists had to agree on a label before it was included in the dataset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Label of the whole recording, normal or abnormal (pathological), agreed by two neurologists",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Each EEG record was marked as either normal or abnormal by the neurological staff of hospital trained in EEG interpretation."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Both neurologists had to agree on a label before it was included in the dataset."
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "There are 2002 normal EEG recordings and 415 abnormal EEG recordings in NMT dataset version 1.0."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy, F1-score and AUC of deep learning classifiers (ChronoNet, Shallow and Deep CNN, a CNN-LSTM hybrid) at telling normal from abnormal recordings, on a fixed test set of 185 recordings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 4, Experiments and Results",
+              "quote": "Out of the total 2,417 recordings, a set of 185 recordings (90 abnormal and 95 normal) have been set aside as an independent"
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.5, Performance Evaluation Metrics",
+              "quote": "We employed three distinct metrics to evaluate the performance of different algorithms in our experiments."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "unclear",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "If the routine recording is plain rest, it is the Rest Task (hedtsk_rest) in its standard form, about 15 minutes long and longer than the usual 3 to 10. The paper does not say what patients did; a clinical routine EEG often adds eyes opening and closing, hyperventilation and flashing light, which would make it a Rest Task with activation procedures, a form the catalog does not have."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": null,
+        "description": "2,417 recordings from unique patients (1,608 male, 808 female, 1 gender unknown) at the Pak-Emirates Military Hospital, Rawalpindi, aged under 1 to 90 years (average 24.64); 2002 recordings labelled normal and 415 abnormal. This entry holds the patients over 2 years old; the paper does not say how many that is."
+      },
+      "recording": [
+        "Scalp EEG, 19 channels in the 10-20 system with linked-ear reference (A1, A2), 200 Hz, KT88-2400 system (Contec Medical Systems)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Hold a state has no rule questions, so the model does not say what state the patient held (eyes open or closed, still, awake); the paper does not say either, and the game type itself is assumed from what a routine EEG of an awake patient usually is. Any activation procedures of the clinical routine, such as hyperventilation or flashing light, would be a second job and a stimulus that the model does not have.",
+      "notes": "The paper says nothing about what patients were asked to do during the recording: no eye state, no hyperventilation, no flashing light, no instruction to rest. It says only that recordings ran between 11:00 and 17:00, that adults were advised to sleep well beforehand, that sedatives were to be avoided, and that children aged 2 years or less were recorded asleep. The reasons for referral, the diagnoses, the share of inpatients and outpatients, and how many patients were over 2 years old are not given. The README of the dataset says nothing about the recording procedure. The dataset files differ from the paper: README.md line 3 and dataset_description.json line 2 expand NMT as 'Neurodiagnostic Montage Template', the paper as NUST-MH-TUKL EEG; README.md line 10 says variable sampling rates, the paper says the sampling rate of all channels is 200 Hz; dataset_description.json line 7 gives the author as Hussain A. Khan, the paper's first author is Hassan Aqeel Khan; participants.tsv (rows 2-2418) gives age and sex as n/a for all 2417 participants, while the paper reports age and gender per record (1,608 male, 808 female, 1 unknown) in its Labels.csv. The link between paper and dataset is likely, not certain: the first author's surname, the dataset name NMT, the count of 2,417 recordings and the 19 channels plus 2 ear references agree; dataset_description.json line 9 cites Khan, H.A. (2022), matching the first author's initials and the year; README.md line 8 describes clinical normal and abnormal recordings; participants.tsv holds one participant per recording, as the paper's unique patients; the paper points to a NUST download page, while NEMAR mirrors a Zenodo record (10.5281/zenodo.10909103) that the paper does not name. The dataset holds no task label and no events files, so the recordings of young children asleep cannot be told apart from the others in the dataset files; the paper's normal/abnormal labels and train/eval split are not in the NEMAR participants file."
+    },
+    {
+      "task_label": "Routine clinical EEG, asleep (children aged 2 years or less)",
+      "experiment": "The same routine diagnostic EEG, recorded during sleep for the youngest patients.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000181",
+          "task_label": "",
+          "note": "The dataset has no task label; the recordings of children aged 2 years or less belong to this entry, the others to the awake entry. The dataset files do not say which is which."
+        }
+      ],
+      "summary": "A child aged 2 years or less is recorded with scalp EEG while asleep, for a routine diagnostic recording run by a technician. Nothing is asked of the child and nothing is presented.",
+      "game_type": {
+        "value": "be_observed",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 2.1, Data Collection Protocol",
+            "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+          },
+          {
+            "source": "paper",
+            "where": "Section 1, Introduction",
+            "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+          }
+        ],
+        "reasoning": "The paper says the recordings of children aged 2 years or less were made while they were asleep. A sleeping child is given nothing to do and nothing is presented; the recording is labelled afterwards by neurologists. That is Be observed."
+      },
+      "rules": {},
+      "motivators": {
+        "incentive": {
+          "value": [
+            "nothing_asked"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "The child is asleep, so nothing is asked of the child and there is nothing to try for."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Section 2.1, Data Collection Protocol",
+            "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+          }
+        ],
+        "reasoning": "One continuous recording during sleep, with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "No stimulus is mentioned."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "No stimulus is mentioned."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Before recording sessions, patients were given a consent form containing a summary of the project and asking whether they would consent to contributing their EEG data for the project repository."
+            }
+          ],
+          "reasoning": "Nobody is misled; consent was given for the recording to go into a research repository."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "The hardware used for data collection was the KT88-2400 system manufactured by Contec Medical Systems."
+            }
+          ],
+          "reasoning": "The child makes no responses; the EEG system is the recording, not a device of the task."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            }
+          ],
+          "reasoning": "There are no trials: the recording is one continuous stretch of sleep."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Data collection for this work was done at the Pak-Emirates Military Hospital (MH), Rawalpindi, Pakistan."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
+            }
+          ],
+          "reasoning": "Recorded in the hospital's EEG recording room; as for the awake entry, a hospital EEG room is not the bedside or operating room that clinical_setting names, so no value is given. This is a judgment call."
+        },
+        "participant_state": {
+          "value": [
+            "asleep"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            }
+          ],
+          "reasoning": "The child is asleep throughout, as far as the paper says. Sleep stages were not scored or reported, so no stage is given."
+        },
+        "population": {
+          "value": [
+            "patients",
+            "infants",
+            "children"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The age ranges from under 1 year old up to 90 years old;"
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "2,417 recordings from unique patients (1,608 male, 808 female, 1 gender unknown) spanning around 625 h."
+            }
+          ],
+          "reasoning": "Patients sent for EEG, aged from under 1 year to 2 years: infants, and children at the age of 2. How many there were is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "15 on average per recording; most recordings 5 to 25, a few up to about 40 (Figure 2); about 625 hours in all",
+          "unit": "minutes (one recording per patient; not given separately for the sleep recordings of young children)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 2 (the durations are printed in the figure; the extracted text holds only its caption)",
+              "quote": "The number of recordings in the NMT dataset for each range of duration in minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "2,417 recordings from unique patients (1,608 male, 808 female, 1 gender unknown) spanning around 625 h."
+            }
+          ],
+          "reasoning": "The paper gives the length only over all records (Section 2.2 and Figure 2); the sleep recordings of children aged 2 years or less are taken to fall within it."
+        }
+      ],
+      "material": "None: nothing is presented; the sleeping child is recorded with 19 scalp electrodes and two ear references.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The child is brought in without sedatives or sleep medication; anti-epileptic drugs are continued as prescribed; a parent or guardian signs the consent form.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "All patients were instructed to avoid taking any sedatives or sleep medication before coming in for a recording session."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Patients on anti-epileptic drugs were instructed to continue consuming them according to their prescription."
+            },
+            {
+              "source": "paper",
+              "where": "Ethics Statement",
+              "quote": "Written informed consent to participate in this study was provided by the participants’ legal guardian/next of kin."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Between 11:00 and 17:00, while the child is asleep, a technician records the EEG from 19 scalp electrodes and two ear references.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Recording sessions were conducted between 11:00 and 17:00 h."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "For children aged 2 years or less, recording sessions were conducted while they were asleep."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "There are 19 channels on the scalp, channels A1 and A2 are reference channels on auricle of the ear."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Afterwards the recording is labelled normal or abnormal by hospital staff and confirmed by two neurologists.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Each EEG record was marked as either normal or abnormal by the neurological staff of hospital trained in EEG interpretation."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Both neurologists had to agree on a label before it was included in the dataset."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "",
+          "basis": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Label of the whole recording, normal or abnormal (pathological), agreed by two neurologists",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Each EEG record was marked as either normal or abnormal by the neurological staff of hospital trained in EEG interpretation."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.1, Data Collection Protocol",
+              "quote": "Both neurologists had to agree on a label before it was included in the dataset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy, F1-score and AUC of deep learning classifiers (ChronoNet, Shallow and Deep CNN, a CNN-LSTM hybrid) at telling normal from abnormal recordings, on a fixed test set of 185 recordings",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 4, Experiments and Results",
+              "quote": "Out of the total 2,417 recordings, a set of 185 recordings (90 abnormal and 95 normal) have been set aside as an independent"
+            },
+            {
+              "source": "paper",
+              "where": "Section 3.5, Performance Evaluation Metrics",
+              "quote": "We employed three distinct metrics to evaluate the performance of different algorithms in our experiments."
+            }
+          ],
+          "reasoning": "The classifiers were trained and tested on all records; the paper does not set the sleep recordings apart."
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task has the game type Be observed, so no task is named. The nearest catalog task is hedtsk_rest (Hold a state), which asks an awake participant to rest; here a young child is recorded asleep with no instruction. Proposed new task: daytime sleep EEG recording."
+      },
+      "processes": [
+        {
+          "process_id": "",
+          "source": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": null,
+        "description": "The patients aged 2 years or less among the 2,417; the paper does not give their number (Figure 3 shows the age distribution only in bands)."
+      },
+      "recording": [
+        "Scalp EEG, 19 channels in the 10-20 system with linked-ear reference (A1, A2), 200 Hz, KT88-2400 system (Contec Medical Systems)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "Be observed has no rule questions, so the model does not say how sleep was brought about or what kind of sleep was recorded. The paper rules out sedatives and sleep medication (Section 2.1), so sleep was natural; it does not say whether the child was sleep-deprived beforehand, how long the child slept, or which sleep stages the recording holds.",
+      "notes": "The paper says in one sentence that children aged 2 years or less were recorded asleep; it does not say how many such children there were, whether the child woke during the recording, or how long these recordings were. The paper rules out sedatives and sleep medication (Section 2.1), so sleep was natural; it does not say whether the child was sleep-deprived beforehand, how long the child slept, or which sleep stages the recording holds. The Ethics Statement says consent was given by the legal guardian or next of kin, while the protocol of Section 2.1 says patients signed the consent forms. The dataset files differ from the paper: README.md line 3 and dataset_description.json line 2 expand NMT as 'Neurodiagnostic Montage Template', the paper as NUST-MH-TUKL EEG; README.md line 10 says variable sampling rates, the paper says the sampling rate of all channels is 200 Hz; dataset_description.json line 7 gives the author as Hussain A. Khan, the paper's first author is Hassan Aqeel Khan; participants.tsv (rows 2-2418) gives age and sex as n/a for all 2417 participants, while the paper reports age and gender per record (1,608 male, 808 female, 1 unknown) in its Labels.csv. The link between paper and dataset is likely, not certain: the first author's surname, the dataset name NMT, the count of 2,417 recordings and the 19 channels plus 2 ear references agree; dataset_description.json line 9 cites Khan, H.A. (2022), matching the first author's initials and the year; README.md line 8 describes clinical normal and abnormal recordings; participants.tsv holds one participant per recording, as the paper's unique patients; the paper points to a NUST download page, while NEMAR mirrors a Zenodo record (10.5281/zenodo.10909103) that the paper does not name. The dataset holds no task label and no events files, so the recordings of young children asleep cannot be told apart from the others in the dataset files; the paper's normal/abnormal labels and train/eval split are not in the NEMAR participants file."
+    }
+  ]
+}

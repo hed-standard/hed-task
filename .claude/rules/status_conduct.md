@@ -18,6 +18,6 @@ paths:
   `.status/scratch/` - never the repository root. `scratch/` may hold any
   file type and is deleted unread; everywhere else is markdown only.
 - Do not read `archive/` unless a file is named for you.
-- Filenames: lowercase ASCII, `_` as separator. Notes are
-  `YYYY-MM-DD_slug.md` (date first); plans and prompts are `slug.md` - no
-  date, no status word in the name.
+- Filenames: lowercase ASCII, `_` as separator. Notes, plans and prompts
+  are all `YYYY-MM-DD_slug.md` (date first; for a plan or prompt, the date
+  it is created, kept when it is later edited). No status word in the name.
