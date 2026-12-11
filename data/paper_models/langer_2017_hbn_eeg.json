@@ -841,6 +841,11 @@
               "source": "paper",
               "where": "Paradigm #2, Stimuli & Experimental Design",
               "quote": "Across trials, we randomly varied foreground contrast (0%, 30%, 60% or 100%)"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
             }
           ],
           "reasoning": ""
@@ -886,20 +891,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "2400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "presentation_rate",
           "value": "25",
@@ -955,25 +946,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000",
-          "unit": "ms (an interval of 500, then the fixation spot alone for 500)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
-            }
-          ],
-          "reasoning": "The paper gives an inter-trial interval of 500 ms and, separately, 500 ms of the fixation spot alone at the start of each trial. The spot only prepares for the gratings, so it is counted in the time between trials. The value is the sum of the two stated durations."
         }
       ],
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
@@ -1157,7 +1129,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The foreground contrasts in the paper (0, 30, 60, 100 %) and in the dataset sidecar (0, 1/3, 2/3, 1) differ slightly. The dataset sidecar distinguishes three stimulus conditions (parallel opposite-phase, parallel in-phase, orthogonal surround); the paper varies surround contrast and orientation, and gives opposite temporal phase for the upper versus lower disks as a fixed property of every trial ('we flickered the upper disks with opposite temporal phase relative to the lower disks in the foreground'), so the sidecar's in-phase condition is not in the paper."
+      "notes": "The foreground contrasts in the paper (0, 30, 60, 100 %) and in the dataset sidecar (0, 1/3, 2/3, 1) differ slightly. The dataset sidecar distinguishes three stimulus conditions (parallel opposite-phase, parallel in-phase, orthogonal surround); the paper varies surround contrast and orientation, and gives opposite temporal phase for the upper versus lower disks as a fixed property of every trial ('we flickered the upper disks with opposite temporal phase relative to the lower disks in the foreground'), so the sidecar's in-phase condition is not in the paper. Timing: stimulus duration 2400 ms; between trials 1000 ms (an interval of 500, then the fixation spot alone for 500)."
     },
     {
       "task_label": "Naturalistic stimuli (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
@@ -1871,6 +1843,11 @@
               "source": "paper",
               "where": "Paradigm #4, Stimuli & Experimental Design",
               "quote": "subjects continuously viewed an annular pattern"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
             }
           ],
           "reasoning": "One unbroken stream in each block, with responses recorded throughout. The two kinds of change (left-tilted or right-tilted pattern getting stronger) come in mixed order within the stream."
@@ -1961,34 +1938,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2.8, 4.4 or 6",
-          "unit": "s (inter-target interval)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
-            }
-          ],
-          "reasoning": "The paper gives an inter-target interval; each contrast change is answered on its own."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "2400 (1600 ramp + 800 return)",
-          "unit": "ms (contrast change)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
-            }
-          ],
-          "reasoning": "The total of 2400 ms is the sum of the two stated parts."
         },
         {
           "setting": "presentation_rate",
@@ -2259,7 +2208,7 @@
         }
       ],
       "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger, in one response; the model can only say this as classify, the nearest value (proposed value of the rule rule_asks: detect_and_classify). After three misses in a row a voice gives a warning, which no feedback value names; the model gives only the smiley and sad faces after each change (proposed value of the facet feedback: streak_warning).",
-      "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.'"
+      "notes": "Not stated in the paper: practice or training for this paradigm, and the device that played the voice. The instruction also asks for speed and accuracy: 'Work as quickly as you can without making mistakes.' Timing: between trials 2.8, 4.4 or 6 s (inter-target interval); stimulus duration 2400 ms (1600 ramp + 800 return) (contrast change)."
     },
     {
       "task_label": "Sequence learning (dataset labels seqLearning6target, seqLearning8target)",
@@ -2527,6 +2476,11 @@
               "source": "paper",
               "where": "Paradigm #5, Stimuli & Experimental Design",
               "quote": "There was no restriction on the time provided to report the recalled sequence, and no feedback was provided throughout the task."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "with an inter-stimulus interval of 1,300 ms."
             }
           ],
           "reasoning": "Presentation is timed; reproduction is at the participant's pace."
@@ -2622,34 +2576,6 @@
               "source": "paper",
               "where": "Paradigm #5, Stimuli & Experimental Design",
               "quote": "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "1300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "with an inter-stimulus interval of 1,300 ms."
             }
           ],
           "reasoning": ""
@@ -2888,7 +2814,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The dataset labels (seqLearning6target, seqLearning8target) count places on the ring (the sidecars define 6 or 8 dot positions), although their target_count description says 'The number of target circles in the sequence'; the paper's sequence lengths are 8 and 10. The sidecar note that 'correct sequence is the same for all blocks' agrees with the paper. Not stated in the paper: the delay between the end of the sequence and the response, and whether a response could be corrected."
+      "notes": "The dataset labels (seqLearning6target, seqLearning8target) count places on the ring (the sidecars define 6 or 8 dot positions), although their target_count description says 'The number of target circles in the sequence'; the paper's sequence lengths are 8 and 10. The sidecar note that 'correct sequence is the same for all blocks' agrees with the paper. Not stated in the paper: the delay between the end of the sequence and the response, and whether a response could be corrected. Timing: stimulus duration 200 ms; between stimuli 1300 ms."
     },
     {
       "task_label": "Symbol search (dataset label symbolSearch)",

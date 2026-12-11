@@ -562,7 +562,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -586,9 +587,19 @@
               "source": "paper",
               "where": "Results, Study I participants and task",
               "quote": "The four stimuli had different reinforcement rates: the ‘A’ stimulus was 100% rewarding and the ‘D’ stimulus was 20% rewarding, each consisting of an equal number of rewards on congruent versus incongruent trials (and also on yellow versus blue colours and left versus right sides)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Study II participants and task",
+              "quote": "The task was identical to Study I with one exception: the training RT deadline was diminished to 500 ms instead of 1,000 ms with the aim of boosting the effect of conﬂict during the training phase"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Study I participants and task",
+              "quote": "Following each training phase, participants entered a forcedchoice testing phase where they were instructed to select ‘the most rewarding’ stimulus from each unique pair of stimuli (each pair occurred four times ¼ 48 trials total, 3,000 ms response deadline, Fig. 1c,d)."
             }
           ],
-          "reasoning": "Trials follow a fixed 1000 ms interval under a response deadline. Congruent and incongruent trials of the four stimuli occur within each training block, so the conditions are mixed; the paper does not describe the order within a block."
+          "reasoning": "Trials follow a fixed 1000 ms interval under a response deadline. Congruent and incongruent trials of the four stimuli occur within each training block, so the conditions are mixed; the paper does not describe the order within a block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -717,72 +728,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1000 in training (Study I), 500 in training (Study II); 3000 in the test",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "If participants did not respond by the response time (RT) deadline (1,000 ms) or if they made an error, they received informative feedback (‘No Response’ or ‘ERROR!’) and the same trial was immediately repeated."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Study II participants and task",
-              "quote": "The task was identical to Study I with one exception: the training RT deadline was diminished to 500 ms instead of 1,000 ms with the aim of boosting the effect of conﬂict during the training phase"
-            },
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "Following each training phase, participants entered a forcedchoice testing phase where they were instructed to select ‘the most rewarding’ stimulus from each unique pair of stimuli (each pair occurred four times ¼ 48 trials total, 3,000 ms response deadline, Fig. 1c,d)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "170",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "Following an accurate response, participants experienced a constant 170 ms delay followed by the presentation of reinforcement feedback (1,000 ms duration) where they could gain points (rewarded trial; þ 1) or not (punishing trial; 0) according to a probabilistic schedule described below."
-            }
-          ],
-          "reasoning": "A constant delay from a correct response to the points feedback."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000 (points feedback)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "Following an accurate response, participants experienced a constant 170 ms delay followed by the presentation of reinforcement feedback (1,000 ms duration) where they could gain points (rewarded trial; þ 1) or not (punishing trial; 0) according to a probabilistic schedule described below."
-            }
-          ],
-          "reasoning": "The duration of the training stimulus itself is not stated."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "The inter-trial interval consisted of a ﬁxation cross for 1,000 ms."
-            }
-          ],
-          "reasoning": "The inter-trial interval is a fixation cross."
         },
         {
           "setting": "number_of_alternatives",
@@ -1265,7 +1210,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers describe only the press for the color of the shape. They do not say that each shape is rewarded on its own schedule, and for two shapes only when its side does or does not match the button, so that reward is tied to conflict; that is only in the manipulations. The choices between shapes after each block are a second, inserted game, and that they test what was learned during the first is only in its note.",
-      "notes": "Not stated in the paper: whether the testing phase gave feedback (assumed none); how long the training stimulus stayed on the screen and its size or position; how the stimuli and congruency were ordered within a block; what the practice consisted of; whether new shapes were used in each of the six blocks; the instructions for the 2 min resting recording, and whether Study I had one. The test is said to have each unique pair four times, 48 trials; four stimuli make 6 unordered pairs (24 trials), so the 48 presumably counts each pair in both left-right orders. Study II sessions also held another experiment that the paper does not name; the README of on004532 (a probabilistic selection task, same sample) may be it, but nothing says so. Differences from the dataset files: the README of on003518 (line 3) says the 83 of Study I are 80 healthy participants (2 removed) plus 5 placebo sessions from a pilot of the drug study; the paper says 83 adults were recruited from the Brown undergraduate pool and the Providence community and does not mention a pilot. The README of on004532 (line 5) gives Study 1 a total of 85; the paper gives 83. The participants.tsv of on003518 agrees with the paper (Study 1: 83, 52 female, ages 18-30; Study 2: 27, 12 female, ages 18-26). The PMID is from dataset_description.json of on003518."
+      "notes": "Not stated in the paper: whether the testing phase gave feedback (assumed none); how long the training stimulus stayed on the screen and its size or position; how the stimuli and congruency were ordered within a block; what the practice consisted of; whether new shapes were used in each of the six blocks; the instructions for the 2 min resting recording, and whether Study I had one. The test is said to have each unique pair four times, 48 trials; four stimuli make 6 unordered pairs (24 trials), so the 48 presumably counts each pair in both left-right orders. Study II sessions also held another experiment that the paper does not name; the README of on004532 (a probabilistic selection task, same sample) may be it, but nothing says so. Differences from the dataset files: the README of on003518 (line 3) says the 83 of Study I are 80 healthy participants (2 removed) plus 5 placebo sessions from a pilot of the drug study; the paper says 83 adults were recruited from the Brown undergraduate pool and the Providence community and does not mention a pilot. The README of on004532 (line 5) gives Study 1 a total of 85; the paper gives 83. The participants.tsv of on003518 agrees with the paper (Study 1: 83, 52 female, ages 18-30; Study 2: 27, 12 female, ages 18-26). The PMID is from dataset_description.json of on003518. Timing: response deadline 1000 ms in training (Study I), 500 in training (Study II); 3000 in the test; delay to outcome 170 ms; stimulus duration 1000 ms (points feedback); between trials 1000 ms."
     }
   ]
 }

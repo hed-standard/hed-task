@@ -418,39 +418,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (red rectangle cue; the grasps are imagined while it is shown)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "3-3.5",
-          "unit": "s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
-            }
-          ],
-          "reasoning": "The paper calls the 1-1.5 s relaxation period the intertrial interval; the 2-s fixation cross that opens each trial is counted with it, as the vocabulary defines the setting."
-        },
-        {
           "setting": "movement_rate",
           "value": "about 1",
           "unit": "Hz (three grasps per trial, at the participant's own pace)",
@@ -762,7 +729,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. Whether muscle activity was checked during imagery is not said; no EMG of the hands was recorded. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000235 README.md line 3 calls the dataset MI/ME, but line 84 says its 2520 trials are 'MI only'. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue during which the imagery is done."
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. Whether muscle activity was checked during imagery is not said; no EMG of the hands was recorded. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000235 README.md line 3 calls the dataset MI/ME, but line 84 says its 2520 trials are 'MI only'. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue during which the imagery is done. Timing: stimulus duration 4 s (red rectangle cue; the grasps are imagined while it is shown); between trials 3-3.5 s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)."
     },
     {
       "task_label": "Motor execution of hand grasping (ME)",
@@ -1056,49 +1023,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (red rectangle cue; the grasps are made while it is shown)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #2: Motor Execution",
-              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "3-3.5",
-          "unit": "s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #2: Motor Execution",
-              "quote": "The motor execution (ME) experimental paradigm mirrors the one for motor imagery (MI), as depicted in Fig. 2."
-            }
-          ],
-          "reasoning": "The paper calls the 1-1.5 s relaxation period the intertrial interval; the 2-s fixation cross that opens each trial is counted with it, as the vocabulary defines the setting."
-        },
         {
           "setting": "movement_rate",
           "value": "about 1",
@@ -1444,7 +1368,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that a simple movement is repeated, that a cue starts it and that a cue picks it. They do not say what the cue picks (the left or the right hand) or that the movement is a grasp made three times at about one a second; those are in the procedure and the settings.",
-      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper describes ME only as the MI paradigm with the grasps made; it does not say whether the grasp force or the movement was recorded or checked (no hand EMG or motion capture), and the first trial of one session (S04, session 1) is missing. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. The ME dataset nm000227 labels itself as imagery: README.md lines 10 and 42 'Paradigm: imagery', line 76 'Detected paradigm: motor_imagery', line 84 'MI only, default', and its HED annotations (lines 59-71) tag left_hand and right_hand with Imagine and Move, where the paper says the grasps are physically executed. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue."
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper describes ME only as the MI paradigm with the grasps made; it does not say whether the grasp force or the movement was recorded or checked (no hand EMG or motion capture), and the first trial of one session (S04, session 1) is missing. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. The ME dataset nm000227 labels itself as imagery: README.md lines 10 and 42 'Paradigm: imagery', line 76 'Detected paradigm: motor_imagery', line 84 'MI only, default', and its HED annotations (lines 59-71) tag left_hand and right_hand with Imagine and Move, where the paper says the grasps are physically executed. README.md lines 78-79 give a cue duration of 2.0 s and an imagery duration of 4.0 s, where the paper has a 2-s fixation cross before the 4-s cue. Timing: stimulus duration 4 s (red rectangle cue; the grasps are made while it is shown); between trials 3-3.5 s (a random 1-1.5 s relaxation period, then the 2-s fixation cross that opens the next trial)."
     },
     {
       "task_label": "Steady-state visual evoked potentials (SSVEP)",
@@ -1807,62 +1731,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "2",
-          "unit": "s (red arrow cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "0.5",
-          "unit": "s (black screen between the arrow and the fixation period)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "4.5",
-          "unit": "s (fixation of the target checkerboard)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1-1.5",
-          "unit": "s (random rest with a black screen)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "stimulus_frequency",
           "value": "10, 13, 12 and 11 (one per quadrant)",
           "unit": "Hz",
@@ -2148,7 +2016,7 @@
         }
       ],
       "game_model_limits": "The response is a shift of gaze to the cued checkerboard, which the model can say only as localizing it; that the point of looking is to drive a steady-state brain response, which is then decoded, is said by the stimulus type and the measurements, not by the rules.",
-      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not say whether all four checkerboards flicker during the fixation period or are on screen during the arrow, the size of the checkerboards, or the checker size; the frequencies are given per quadrant without naming which quadrant is first. No NEMAR dataset of this paradigm was read, so no dataset discrepancy was checked for it."
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not say whether all four checkerboards flicker during the fixation period or are on screen during the arrow, the size of the checkerboards, or the checker size; the frequencies are given per quadrant without naming which quadrant is first. No NEMAR dataset of this paradigm was read, so no dataset discrepancy was checked for it. Timing: stimulus duration 2 s (red arrow cue); between stimuli 0.5 s (black screen between the arrow and the fixation period); stimulus duration 4.5 s (fixation of the target checkerboard); between trials 1-1.5 s (random rest with a black screen)."
     },
     {
       "task_label": "P300 speller with four-letter and five-letter words (P3004L, P3005L)",
@@ -2544,34 +2412,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s (word and green ellipse around the target letter)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "At the trial’s outset, the current word appears in white in the upper-left quadrant of the screen, with the target letter clearly indicated by a green ellipse for 1 second."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (the three sequences of highlights for one letter)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "presentation_rate",
           "value": "about 4.5",
@@ -2994,7 +2834,7 @@
         }
       ],
       "game_model_limits": "One entry covers the four-letter and five-letter parts, which the paper runs as two tasks.",
-      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm."
+      "notes": "Not stated in the paper: the wording of the instructions, any practice, payment, and whether participants were told to avoid moving their eyes other than to the task. The paper does not give the duration of one highlight or of the gap between highlights, the length of the black screen before the flashes, or the time between letters. Whether the count was ever reported is not said. The NEMAR datasets are MOABB conversions. All three READMEs (nm000227, nm000235 README.md line 13; nm000136 README.md line 14) give 3 sessions per subject, where the paper has 14 participants with one session, 2 with two and 15 with three. They give the age as mean 28.3, min 20, max 57 (nm000227, nm000235 README.md line 36; nm000136 README.md line 37), where the paper text gives mean 29 +/- 7 (the range 20-57 agrees with Table 1), and participants.tsv (lines 2-32 of each dataset) lists 28.3 as the age of every participant, where Table 1 gives each age. They give eeg=64 channels (nm000227, nm000235 README.md line 22; nm000136 README.md line 23), where the paper has 62 EEG electrodes and the README's own channel list names 62. nm000136 README.md line 46 describes a 'row/column speller with 4L and 5L grid sizes' and line 48 'Stimulus type: row-column flash', where the paper uses the checkerboard paradigm with six-symbol groups and 4L and 5L are four- and five-letter words in one 36-symbol matrix. Lines 76-77 give 2520 trials ('P300-4L default'), only the P3004L part of the 5670 P300 trials of the paper. nm000136 participants.tsv lines 2-32 list every participant as F, right-handed and 1.7 m tall (sub-5 and sub-9 n/a), where the paper has 11 women and 20 men and Table 1 gives heights of 158 to 186 cm. Timing: stimulus duration 1 s (word and green ellipse around the target letter); stimulus duration 4 s (the three sequences of highlights for one letter)."
     }
   ]
 }

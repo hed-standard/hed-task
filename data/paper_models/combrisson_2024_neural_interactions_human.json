@@ -517,34 +517,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "250 (chosen cue shown in red)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral task and set-up",
-              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "1000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral task and set-up",
-              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
-            }
-          ],
-          "reasoning": "The sentence does not make clear whether the 1000 ms run from the choice or from the end of the 250 ms red period."
-        },
-        {
           "setting": "performance_criterion",
           "value": "at least 70% correct choices in both the reward and the punishment condition, by the end of training",
           "unit": "percent correct",
@@ -852,7 +824,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in this paper, and probably in Gueguen et al. (2021), which first reported the task and was not read: whether there was a response deadline or the trial waited for the choice; the durations of the fixation cross, of the outcome display and of the interval between trials (they are in Fig. 1C, whose values are not in the extracted text); whether the 1000 ms delay to the outcome runs from the choice or from the end of the red highlight; whether training continued until the 70% criterion was reached; how and whether the winnings were paid out; the model-fit results (the paper refers to Gueguen et al. 2021, Table 1 and Figure 1). The paper says 512 Hz for six patients and 1024 Hz for 12 patients, 18 in all for a cohort of 16; the dataset README notes the same. The device is called a joystick in the paper; it is modeled as a hand-held controller because the responses are button presses on a Logitech Dual Action, which is a gamepad (identification from general knowledge). Places where a dataset file differs from the paper: (1) participants.tsv line 8 (sub-08) gives 575 trials, not a multiple of the 96 trials per session that the paper describes; (2) README.md lines 20-23 and 70-71, and participants.json line 17, say the demographics the paper gives for its 16 patients (33.5 +/- 12.4 years, 10 females) are identical to those of the 20-patient cohort of Gueguen et al. (2021) and may not describe these 16 patients, where the paper presents them as the demographics of the 16; (3) dataset_description.json lines 6-13 and README.md line 52 list the authors without Maelle CM Gueguen, whom the paper lists among the authors of the paper and of its Dryad dataset; (4) task-pblt_events.json lines 39-43 give the displayed null outcomes as +0 and -0 euro, where the paper writes 0 euro for both conditions."
+      "notes": "Not stated in this paper, and probably in Gueguen et al. (2021), which first reported the task and was not read: whether there was a response deadline or the trial waited for the choice; the durations of the fixation cross, of the outcome display and of the interval between trials (they are in Fig. 1C, whose values are not in the extracted text); whether the 1000 ms delay to the outcome runs from the choice or from the end of the red highlight; whether training continued until the 70% criterion was reached; how and whether the winnings were paid out; the model-fit results (the paper refers to Gueguen et al. 2021, Table 1 and Figure 1). The paper says 512 Hz for six patients and 1024 Hz for 12 patients, 18 in all for a cohort of 16; the dataset README notes the same. The device is called a joystick in the paper; it is modeled as a hand-held controller because the responses are button presses on a Logitech Dual Action, which is a gamepad (identification from general knowledge). Places where a dataset file differs from the paper: (1) participants.tsv line 8 (sub-08) gives 575 trials, not a multiple of the 96 trials per session that the paper describes; (2) README.md lines 20-23 and 70-71, and participants.json line 17, say the demographics the paper gives for its 16 patients (33.5 +/- 12.4 years, 10 females) are identical to those of the 20-patient cohort of Gueguen et al. (2021) and may not describe these 16 patients, where the paper presents them as the demographics of the 16; (3) dataset_description.json lines 6-13 and README.md line 52 list the authors without Maelle CM Gueguen, whom the paper lists among the authors of the paper and of its Dryad dataset; (4) task-pblt_events.json lines 39-43 give the displayed null outcomes as +0 and -0 euro, where the paper writes 0 euro for both conditions. Timing: stimulus duration 250 ms (chosen cue shown in red); delay to outcome 1000 ms."
     }
   ]
 }

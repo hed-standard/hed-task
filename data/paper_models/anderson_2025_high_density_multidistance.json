@@ -520,34 +520,6 @@
           "reasoning": ""
         },
         {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "3",
-          "unit": "s, trial to trial",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3.2 Paradigm",
-              "quote": "Each block had 6 trials with a duration of 3 s per trial"
-            }
-          ],
-          "reasoning": "Each trial lasts 3 s and six fill an 18-s block, so a new display comes every 3 s. Whether the words stay on for the whole 3 s or go off at the key press, and whether 3 s is a response deadline, is not stated."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "10-15, jittered",
-          "unit": "s of rest between blocks",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3.2 Paradigm",
-              "quote": "After completing instruction and practice, a run began with a 20 s rest, then 18 × 18 s blocks with interstimulus rest jittered between 10 and 15 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "set_size",
           "value": "2 (congruent), 4 (incongruent)",
           "unit": "words per display",
@@ -881,7 +853,7 @@
         }
       ],
       "game_model_limits": "The participant does not name a print color or press a key tied to a color. From two or three words shown together, the participant picks the one that meets the rule and answers with the key for its position, which changes from trial to trial. The model gives the nearest answer, classify, and says nothing of choosing among displayed options (a proposed value of the rule question rule_asks, choose_matching_option). In congruent blocks the task is to find the word printed in its own color, which the model also does not say.",
-      "notes": "Not stated in the paper: whether the words stay on the screen for the whole 3-s trial or go off at the key press, whether a response after 3 s counts, the set of colors and color words, whether one of the three option words in incongruent trials always names the lower word's meaning (the competing answer), any cue at block onset, the wording on speed or accuracy, and payment. The supplement was not read; the paper cites it only for results. The paper's ethnicity counts (10 White, 8 Asian, 1 not reported) add to 19, not 17. The Methods say the cap was chosen from the measurement made at the session; the Discussion says the cap was assembled beforehand from each participant's self-reported head size and kept even when the measurement differed by up to 2 cm, which is what participants.json says. Dataset files that differ from the paper: dataset_description.json line 5 (both datasets) cites the paper as under review at Neurophotonics, with a preprint DOI, and leaves Rahimi and Farzam out of the author list, while the published paper has ten authors; participants.json line 29 (both datasets) describes NasiontoInion as a measurement from nasion to nasion, while the paper measures from inion to nasion. participants.tsv agrees with the paper on the 17 participants' sex, handedness and mean age (25.8 years) and gives 9 who wore the sparse array first and 8 who wore the high-density array first, which fits the paper's roughly half. The citation given with the brief named Kura as first author; the paper's first author is Jessica E. Anderson, and the citation here follows the paper."
+      "notes": "Not stated in the paper: whether the words stay on the screen for the whole 3-s trial or go off at the key press, whether a response after 3 s counts, the set of colors and color words, whether one of the three option words in incongruent trials always names the lower word's meaning (the competing answer), any cue at block onset, the wording on speed or accuracy, and payment. The supplement was not read; the paper cites it only for results. The paper's ethnicity counts (10 White, 8 Asian, 1 not reported) add to 19, not 17. The Methods say the cap was chosen from the measurement made at the session; the Discussion says the cap was assembled beforehand from each participant's self-reported head size and kept even when the measurement differed by up to 2 cm, which is what participants.json says. Dataset files that differ from the paper: dataset_description.json line 5 (both datasets) cites the paper as under review at Neurophotonics, with a preprint DOI, and leaves Rahimi and Farzam out of the author list, while the published paper has ten authors; participants.json line 29 (both datasets) describes NasiontoInion as a measurement from nasion to nasion, while the paper measures from inion to nasion. participants.tsv agrees with the paper on the 17 participants' sex, handedness and mean age (25.8 years) and gives 9 who wore the sparse array first and 8 who wore the high-density array first, which fits the paper's roughly half. The citation given with the brief named Kura as first author; the paper's first author is Jessica E. Anderson, and the citation here follows the paper. Timing: onset to onset 3 s, trial to trial; between stimuli 10-15 s, jittered of rest between blocks."
     }
   ]
 }

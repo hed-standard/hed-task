@@ -492,48 +492,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (green border on the cued square)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "At the beginning, one of the targets was cued and the border of the target was colored green for 4 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "5",
-          "unit": "s (flicker of all nine squares)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "Then all targets started to flicker simultaneously for 5 s and participants were instructed to gaze at the center of the target."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s (red rectangle over the selected square)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "After the flickering process, there was 1-s rest time for the online feedback, which was presented as a red rectangle covering the target."
-            }
-          ],
-          "reasoning": "The paper calls this 1 s the rest time for the online feedback; it closes the trial."
-        },
-        {
           "setting": "number_of_alternatives",
           "value": "9",
           "unit": "targets in a 3 by 3 grid",
@@ -936,7 +894,7 @@
         }
       ],
       "game_model_limits": "The response is a gaze held on the cued square, read through the EEG by a decoder; the model can say this only as localizing it, and that the point of looking is to drive a steady-state brain response is said by the stimulus type, the device brain_computer_interface and the measurements, not by the rules. The starting phase given to each flickering square has no setting in the vocabulary (proposed: stimulus_phase).",
-      "notes": "The paper does not give the viewing distance, the background color, whether the green border stays on during the flicker, or whether any time passes between the feedback and the next cue; no intertrial interval is coded. The sentence giving the starting phase and the phase step (and the lower frequency limit) is garbled in the extracted text; the values 0, 0.5 pi and 8 Hz are read from it, Table 1 and Fig. 1(b). The online accuracy of the FBCCA decoder is not reported; all accuracies and ITRs in the paper are offline analyses. Participants were familiarized with the protocol before the experiment; whether there was a practice block is not said. The paper mentions no payment. The supplement (Supplementary Figures 1-6) was not available; by the paper's account it holds results figures, not methods. The local mirror of nm000130 holds no task-* or events files; the label ssvep is from the NEMAR task table. Dataset files that differ from the paper: (1) README.md line 33 gives the age range as min=51, max=81, and dataset_description.json line 49 (the Description field) and .nemar/metadata.json line 5 also say 51-81, while the paper says 52 to 81. (2) participants.tsv lines 2-101 give the age of every one of the 100 participants as 70, while the paper gives a range of 52 to 81 with a mean of 63.17; the per-participant ages in the dataset file look like a placeholder. (3) README.md line 32 and participants.tsv call the group healthy; the paper says only that participants had normal or corrected-to-normal vision. (4) README.md line 13 says 7 sessions per subject; these are the seven blocks of one experiment, which the paper says were stored as BIDS sessions."
+      "notes": "The paper does not give the viewing distance, the background color, whether the green border stays on during the flicker, or whether any time passes between the feedback and the next cue; no intertrial interval is coded. The sentence giving the starting phase and the phase step (and the lower frequency limit) is garbled in the extracted text; the values 0, 0.5 pi and 8 Hz are read from it, Table 1 and Fig. 1(b). The online accuracy of the FBCCA decoder is not reported; all accuracies and ITRs in the paper are offline analyses. Participants were familiarized with the protocol before the experiment; whether there was a practice block is not said. The paper mentions no payment. The supplement (Supplementary Figures 1-6) was not available; by the paper's account it holds results figures, not methods. The local mirror of nm000130 holds no task-* or events files; the label ssvep is from the NEMAR task table. Dataset files that differ from the paper: (1) README.md line 33 gives the age range as min=51, max=81, and dataset_description.json line 49 (the Description field) and .nemar/metadata.json line 5 also say 51-81, while the paper says 52 to 81. (2) participants.tsv lines 2-101 give the age of every one of the 100 participants as 70, while the paper gives a range of 52 to 81 with a mean of 63.17; the per-participant ages in the dataset file look like a placeholder. (3) README.md line 32 and participants.tsv call the group healthy; the paper says only that participants had normal or corrected-to-normal vision. (4) README.md line 13 says 7 sessions per subject; these are the seven blocks of one experiment, which the paper says were stored as BIDS sessions. Timing: stimulus duration 4 s (green border on the cued square); stimulus duration 5 s (flicker of all nine squares); stimulus duration 1 s (red rectangle over the selected square)."
     }
   ]
 }

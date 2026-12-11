@@ -32,7 +32,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>, <a href="vocabulary.html#setting-retention-interval">retention interval</a>
+- **Settings:** <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
 - **Material:** A list of 15 unrelated words read aloud (List A), a second interference list (List B), and a recognition list mixing List A words with others.
 
 ## Inclusion test

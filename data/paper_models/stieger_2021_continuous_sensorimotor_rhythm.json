@@ -365,7 +365,8 @@
         "trial_structure": {
           "value": [
             "blocked_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -384,9 +385,19 @@
               "source": "paper",
               "where": "Methods, BCI recordings (translation algorithm)",
               "quote": "the normalized control signal should be positive for right trials and negative for left trials, but the average of left and right trials should be zero"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "occurred when 6 s elapsed without selecting any target."
             }
           ],
-          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Both target sides occur within a run: the online normalization balances the two trial types, which implies both are present. The order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials."
+          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Both target sides occur within a run: the online normalization balances the two trial types, which implies both are present. The order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -451,63 +462,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "2",
-          "unit": "s (target shown before the cursor appears)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "6",
-          "unit": "s of cursor control",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "occurred when 6 s elapsed without selecting any target."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "3",
-          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "Participants initially saw a blank screen (2 s)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            },
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            }
-          ],
-          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
-        },
         {
           "setting": "number_of_alternatives",
           "value": "2 (left, right)",
@@ -835,7 +789,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63). Timing: stimulus duration 2 s (target shown before the cursor appears); response deadline 6 s of cursor control; between trials 3 s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)."
     },
     {
       "task_label": "Up/down cursor control (UD)",
@@ -1041,7 +995,8 @@
         "trial_structure": {
           "value": [
             "blocked_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1060,9 +1015,19 @@
               "source": "paper",
               "where": "Methods, BCI recordings (translation algorithm)",
               "quote": "the normalized control signal should be positive for right trials and negative for left trials, but the average of left and right trials should be zero"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "occurred when 6 s elapsed without selecting any target."
             }
           ],
-          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Both target sides occur within a run: the online normalization balances the two trial types, which implies both are present. The order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials."
+          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Both target sides occur within a run: the online normalization balances the two trial types, which implies both are present. The order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1127,63 +1092,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "2",
-          "unit": "s (target shown before the cursor appears)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "6",
-          "unit": "s of cursor control",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "occurred when 6 s elapsed without selecting any target."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "3",
-          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "Participants initially saw a blank screen (2 s)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            },
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            }
-          ],
-          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
-        },
         {
           "setting": "number_of_alternatives",
           "value": "2 (up, down)",
@@ -1511,7 +1419,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers say only that a movement is imagined, so the model does not say that up is reached by imagining both hands and down by resting and clearing the mind, which is no imagery at all. That the ball moves on the vertical axis is only in the procedure and the settings.",
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63). Timing: stimulus duration 2 s (target shown before the cursor appears); response deadline 6 s of cursor control; between trials 3 s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)."
     },
     {
       "task_label": "Two-dimensional cursor control (2D)",
@@ -1717,7 +1625,8 @@
         "trial_structure": {
           "value": [
             "blocked_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1736,9 +1645,19 @@
               "source": "paper",
               "where": "Methods, BCI recordings (translation algorithm)",
               "quote": "A balanced estimate of the mean and standard deviation of the horizontal and vertical control signals was calculated by estimating these values across time from data derived from 30 s buffers of individual trial type"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "occurred when 6 s elapsed without selecting any target."
             }
           ],
-          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Within a run all four targets occur: the online normalization balances the horizontal and vertical control signals over buffers of each trial type, which implies that the trial types are mixed during control; the order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials."
+          "reasoning": "The task is run in its own blocks of 3 runs of 25 trials. Within a run all four targets occur: the online normalization balances the horizontal and vertical control signals over buffers of each trial type, which implies that the trial types are mixed during control; the order of targets is not stated. Trials are paced by the system, not by the participant, but a trial ends early when an edge is touched, so they are not fixed-time trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1803,63 +1722,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "2",
-          "unit": "s (target shown before the cursor appears)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "They were then shown a vertical or horizontal yellow bar (the target) that appeared in one of the cardinal directions at the edge of the screen for 2 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "6",
-          "unit": "s of cursor control",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "occurred when 6 s elapsed without selecting any target."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "3",
-          "unit": "s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "Participants initially saw a blank screen (2 s)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            },
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            }
-          ],
-          "reasoning": "The time from the hit, miss or timeout that ends one trial to the target of the next: the 1 s post-trial interval and the 2 s blank screen. The paper's inter-trial interval of 2 s and the 2 s blank screen that opens a trial are the same 2 s: a blank screen (2), the target (2), up to 6 s of cursor control and the post-trial interval (1) make 11 s, and in the NEMAR copy of the dataset (nm000339) most target events are 11.041 s apart (seen 2026-12-10), which leaves no room for a further 2 s. The value is the sum of the two stated durations."
-        },
         {
           "setting": "number_of_alternatives",
           "value": "4 (left, right, up, down)",
@@ -2182,7 +2044,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers say only that a movement is imagined, so the model does not say that four different imageries are used (left hand, right hand, both hands and rest), one for each edge of the screen, or that the ball moves in two dimensions; that is only in the procedure and the settings.",
-      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63)."
+      "notes": "Not stated in the paper: the order of targets within a run, how a hit or miss was shown beyond the cursor touching the edge, whether a score was shown, practice, the instructions' full wording after the first session, and how the cursor speed was scaled. The detailed design is referred to the earlier paper (Stieger et al. 2021, Cerebral Cortex), which was not read; there is no supplement. The abstract speaks of 4 BCI tasks; the Methods describe three (LR, UD, 2D) with four imagery classes. The cap had 64 channels but the data files hold 62. Dataset nm000339 (a MOABB conversion) differs from the paper in places: README.md line 14 gives 11 sessions per subject (paper: 7-11); README.md line 16 gives a trial interval of [0, 3] s (paper: up to 6 s of control after a 2-s target); README.md line 97 counts 18 'blocks' per session (the paper's runs); README.md line 117 lists accuracy 70.0%, which in the paper is the 1D proficiency threshold, not an accuracy; participants.tsv lines 2-63 give every participant as right-handed with age and sex n/a (paper: mostly right-handed, Table 3 allows left-handed, ages 18-63). Timing: stimulus duration 2 s (target shown before the cursor appears); response deadline 6 s of cursor control; between trials 3 s (a 1 s post-trial interval after the hit, miss or timeout, then the 2 s blank screen)."
     }
   ]
 }

@@ -362,7 +362,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -376,9 +377,14 @@
               "source": "supplement",
               "where": "Supplementary Methods, Go/No-Go task",
               "quote": "The task consisted of 500 trials, of which 80% consisted of the Go stimulus and 20% consisted of the No–Go stimulus."
+            },
+            {
+              "source": "supplement",
+              "where": "Supplementary Methods, Go/No-Go task",
+              "quote": "Participants were instructed to respond within 500 ms of target onset."
             }
           ],
-          "reasoning": "No-go trials cannot wait for a response, so the program sets the pace. Go and no-go letters are mixed within the task; the order (random or fixed) is not stated."
+          "reasoning": "No-go trials cannot wait for a response, so the program sets the pace. Go and no-go letters are mixed within the task; the order (random or fixed) is not stated. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -469,48 +475,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Supplementary Methods, Go/No-Go task",
-              "quote": "The target then appeared for 100 ms, followed by a blank screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "500 from target onset",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Supplementary Methods, Go/No-Go task",
-              "quote": "Participants were instructed to respond within 500 ms of target onset."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 ms fixation point opening each trial, plus the blank screen after the letter, whose length is not stated",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Supplementary Methods, Go/No-Go task",
-              "quote": "Each trial began with a fixation point, presented for 500 ms. The target then appeared for 100 ms, followed by a blank screen."
-            }
-          ],
-          "reasoning": "The fixation point that opens a trial counts toward the time between letters. How long the blank screen lasted is not given; 500 trials in about 15 minutes including a 2-minute break suggests roughly 1.5 s from one letter to the next, but that is an estimate."
         },
         {
           "setting": "number_of_alternatives",
@@ -875,7 +839,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper or the supplement: participants' ages, which key was pressed and with which hand, whether there was practice, the length of the blank screen after the letter (so the time between letters), the order of go and no-go trials (random or constrained), whether a missed go letter drew the 'Incorrect' message, how long the feedback messages stayed on the screen, what the baseline recordings were, which other questionnaires were in the set, and the amount of payment. Feedback is given only after failures (a late response or an error); a correct trial is followed by no message. The participant is not told that political orientation is of interest, and the experimenters were blind to it; the questionnaires were sealed in envelopes until the end of the study. 21 is inferred from r(21) for the voting correlation. The main-text note that the ERN 'peaks at approximately 50 ms following an incorrect behavioral response' and the supplement's scoring window (-50 to 150 ms) agree. The extracted main text renders the equals and less-than signs of the statistics as other characters (for example 'r(41) ¼ 0.59, P o 0.001'); quotations keep them as extracted. The supplement's reference 3 gives the Nieuwenhuis et al. citation differently from the main text's reference 7 (volume 16, page 805 against volume 3, pages 17-26); this does not affect the model."
+      "notes": "Not stated in the paper or the supplement: participants' ages, which key was pressed and with which hand, whether there was practice, the length of the blank screen after the letter (so the time between letters), the order of go and no-go trials (random or constrained), whether a missed go letter drew the 'Incorrect' message, how long the feedback messages stayed on the screen, what the baseline recordings were, which other questionnaires were in the set, and the amount of payment. Feedback is given only after failures (a late response or an error); a correct trial is followed by no message. The participant is not told that political orientation is of interest, and the experimenters were blind to it; the questionnaires were sealed in envelopes until the end of the study. 21 is inferred from r(21) for the voting correlation. The main-text note that the ERN 'peaks at approximately 50 ms following an incorrect behavioral response' and the supplement's scoring window (-50 to 150 ms) agree. The extracted main text renders the equals and less-than signs of the statistics as other characters (for example 'r(41) ¼ 0.59, P o 0.001'); quotations keep them as extracted. The supplement's reference 3 gives the Nieuwenhuis et al. citation differently from the main text's reference 7 (volume 16, page 805 against volume 3, pages 17-26); this does not affect the model. Timing: stimulus duration 100 ms; response deadline 500 ms from target onset; between trials 500 ms fixation point opening each trial, plus the blank screen after the letter, whose length is not stated."
     }
   ]
 }

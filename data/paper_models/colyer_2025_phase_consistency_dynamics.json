@@ -423,7 +423,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -444,7 +445,7 @@
               "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
             }
           ],
-          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed."
+          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -520,65 +521,9 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "1600",
-          "unit": "ms per word",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "750-1000 (random)",
-          "unit": "ms blank between words",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "random spacing of 750–1,000 ms between each word."
-            }
-          ],
-          "reasoning": "The words are not answered one by one, so the time between them is the interstimulus interval."
-        },
-        {
-          "setting": "retention_interval",
-          "value": "20",
-          "unit": "s of arithmetic between the last word and the recall",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "problem_size",
           "value": "three single-digit addends",
           "unit": "per problem",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "30",
-          "unit": "s of free recall per list",
           "basis": "stated",
           "evidence": [
             {
@@ -881,7 +826,7 @@
         }
       ],
       "game_model_limits": "The arithmetic distractor is coded only as an interval filled with an unrelated job, so its form (self-paced sums of three digits) is in the settings and the procedure. The jittered word timing, which the analysis relies on, is a setting and not part of the game.",
-      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004789 participants.tsv holds 280 patients (138 F, 142 M) against the paper's 188 (89 F, 99 M), which the paper explains by its inclusion criterion of 25 or more lists. The README agrees with the paper on the task. The dataset events sidecar was not available in the local mirror."
+      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004789 participants.tsv holds 280 patients (138 F, 142 M) against the paper's 188 (89 F, 99 M), which the paper explains by its inclusion criterion of 25 or more lists. The README agrees with the paper on the task. The dataset events sidecar was not available in the local mirror. Timing: stimulus duration 1600 ms per word; between stimuli 750-1000 ms (random) blank between words; response deadline 30 s of free recall per list; study to test 20 s of arithmetic between the last word and the recall."
     },
     {
       "task_label": "Delayed free recall of categorized word lists (catFR1)",
@@ -1172,7 +1117,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1193,7 +1139,7 @@
               "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
             }
           ],
-          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed."
+          "reasoning": "Taking one list as the trial, the program sets the pace: words are shown for set times, and the distractor and the recall last a set 20 s and 30 s. The sums within the distractor are self-paced, but the distractor period itself is fixed. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -1269,65 +1215,9 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "1600",
-          "unit": "ms per word",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "750-1000 (random)",
-          "unit": "ms blank between words",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "random spacing of 750–1,000 ms between each word."
-            }
-          ],
-          "reasoning": "The words are not answered one by one, so the time between them is the interstimulus interval."
-        },
-        {
-          "setting": "retention_interval",
-          "value": "20",
-          "unit": "s of arithmetic between the last word and the recall",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "problem_size",
           "value": "three single-digit addends",
           "unit": "per problem",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "30",
-          "unit": "s of free recall per list",
           "basis": "stated",
           "evidence": [
             {
@@ -1665,7 +1555,7 @@
         }
       ],
       "game_model_limits": "The rule answers say only that single words are studied; that each list draws four words from each of three semantic categories, set out in same-category pairs, is said only in the material and the procedure. The arithmetic distractor is coded only as an interval filled with an unrelated job, so its form (self-paced sums of three digits) is in the settings and the procedure.",
-      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004809 README.md:10 gives as a possible list order A1 A2 B1 B2 C1 C2 A3 A4 C3 C4 B3 B4 (AABBCCAACCBB), while the paper gives the pattern AABBCCBBAACC; both have one pair from each category in each half of the list, and the README calls its order only an example. on004809 participants.tsv holds 258 patients (120 F, 138 M, four without an age) against the paper's 157 (69 F, 88 M), which the paper explains by its inclusion criterion of 25 or more lists. The dataset events sidecar was not available in the local mirror."
+      "notes": "The paper is a later analysis of a subset of the dataset and describes the task in one paragraph; it has no task figure (its figures are simulations and results). Not stated in the paper: how the words were presented (the README says visually), whether recall was spoken, how the sums were answered, the length of the countdown before each list, the time between lists, the instructions, practice lists, and payment. Where the 0-250 ms jitter falls is not clear: the paper says it is added to the first presentation, which may mean the onset of the first word after the countdown. The arithmetic is treated as the interval filler of the delayed free recall variant (interval_filler distraction) and not as a second game under combined_with, because the catalog variant defines it so and it fills only the interval before recall. FR1 and catFR1 are modeled as two entries: they are two experiments in two datasets with different patient samples (155 participant ids appear in both participants.tsv files; the paper does not say whether its subsets overlap), and they differ in how the lists are built. Dataset files against the paper: on004809 README.md:10 gives as a possible list order A1 A2 B1 B2 C1 C2 A3 A4 C3 C4 B3 B4 (AABBCCAACCBB), while the paper gives the pattern AABBCCBBAACC; both have one pair from each category in each half of the list, and the README calls its order only an example. on004809 participants.tsv holds 258 patients (120 F, 138 M, four without an age) against the paper's 157 (69 F, 88 M), which the paper explains by its inclusion criterion of 25 or more lists. The dataset events sidecar was not available in the local mirror. Timing: stimulus duration 1600 ms per word; between stimuli 750-1000 ms (random) blank between words; response deadline 30 s of free recall per list; study to test 20 s of arithmetic between the last word and the recall."
     }
   ]
 }

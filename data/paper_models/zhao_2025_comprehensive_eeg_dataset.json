@@ -514,7 +514,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -538,9 +539,19 @@
               "source": "readme_on005285",
               "where": "README.md, line 4",
               "quote": "constituting one block of 40 trials, with half being high intensity and half low intensity."
+            },
+            {
+              "source": "paper",
+              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
+              "quote": "2–7"
+            },
+            {
+              "source": "paper",
+              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
+              "quote": "3–6"
             }
           ],
-          "reasoning": "The rating window has a fixed length and the next pulse follows after an interval set by the program, so the program sets the pace. In the experiments with more than one intensity, the dataset READMEs of Experiments 2, 7 and 8 say the intensities were mixed within each block; the paper does not say how the intensities were ordered. Experiments 1, 3, 4 and 5 have a single intensity, so there is nothing to mix."
+          "reasoning": "The rating window has a fixed length and the next pulse follows after an interval set by the program, so the program sets the pace. In the experiments with more than one intensity, the dataset READMEs of Experiments 2, 7 and 8 say the intensities were mixed within each block; the paper does not say how the intensities were ordered. Experiments 1, 3, 4 and 5 have a single intensity, so there is nothing to mix. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -592,20 +603,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "ms (one laser pulse)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Laser stimulation",
-              "quote": "with a pulse duration of 4 ms"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "stimulus_intensity",
           "value": "Experiments 1, 3, 4, 5: one intensity, set for each participant to the level rated 7; Experiment 2: two, set to the levels rated 4 and 7; Experiment 6: 2.25/3/3.75/4.5, 2.5/3/3.5/4 or 2/2.5/3/3.5; Experiments 7 and 8: 3 and 3.5, or 3.5 and 4; Experiment 9: 1 to 4.5 in steps of 0.25",
@@ -660,78 +657,6 @@
               "source": "paper",
               "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
               "quote": "Stimulated area (cm2) 4π 5 × 5 4π 4π 4π 2 × 3 5 × 5 5 × 5"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1-3 (Exp. 1), 6-8 (Exp. 2), 7 (Exp. 3), 2-4 (Exp. 4, 5), 4.75-6.75 (Exp. 6), 4-6 (Exp. 7, 8), 2-7 (Exp. 9)",
-          "unit": "s, from the end of the rating window to the next laser pulse, with the fixation cross on the screen",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "Inter-trial interval (s) 1–3 6–8 7 2–4 2–4 4.75–6.75 4–6 4–6"
-            },
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "2–7"
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Trial structure."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Data collection design",
-              "quote": "The next stimulation was then delivered after a random interval."
-            }
-          ],
-          "reasoning": "Table 2 calls it the inter-trial interval. Fig. 1 places the interval time, with the fixation cross, between the rating window and the next laser pulse, so it is the whole time from the last event of one trial to the next stimulus."
-        },
-        {
-          "setting": "response_delay",
-          "value": "3-5 (Exp. 1, 6), 3 (Exp. 2, 4, 5, 7, 8), 5 (Exp. 3), 3-6 (Exp. 9)",
-          "unit": "s of fixation after the pulse before the rating window opens",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "Fixation time (s) 3–5 3 5 3 3 3–5 3 3"
-            },
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "3–6"
-            },
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "Fixation time refers to fixation time after pain stimulation."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Trial structure."
-            }
-          ],
-          "reasoning": "Fig. 1 shows the fixation time between the 4 ms pulse and the rating time, so the rating is held back for this long."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "3-5 (Exp. 1), 3.5 (Exp. 6), 5 (all others)",
-          "unit": "s (rating window)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 2 (values read from the table in the PDF; the extracted text runs the columns together)",
-              "quote": "Rating time (s) 3–5 5 5 5 5 3.5 5 5"
             }
           ],
           "reasoning": ""
@@ -1029,7 +954,7 @@
         }
       ],
       "game_model_limits": "The game model says only that a stimulus is attended and rated afterwards; the trial sequence of fixation, pulse, a held-back rating and an interval is given only by the settings. The per-participant setting of the intensity to a level rated 4 or 7 in Experiments 1 to 5 is not a phase in the vocabulary and appears only as a session part and in the setting stimulus_intensity. One entry stands for nine experiments whose settings differ.",
-      "notes": "One entry covers all nine experiments: the paper says the trial structure was largely consistent, and in every experiment the participant attends to laser heat pulses on the back of a hand and rates each one 0-10. What differs - the number and level of intensities, the hand, the timings, the trial counts and the EEG system - is given in the settings, the manipulations and the link notes. Experiments 1 to 5 were run to test analgesic interventions (music, virtual reality with TENS, hand-shaking, drumming); the paper says the datasets hold only the laser trials without intervention or before it, and the interventions are not modeled. The paper does not say which experiments took spoken and which keyed ratings, how the intensities were ordered within a block, whether there was practice, what was said to participants beyond attending and fixating, or whether the intensity-setting step of Experiments 1 to 5 is in the recordings. The abstract gives intensities of 2.5 to 4.5 J, but Table 2 lists 1 to 4.5 J for Experiment 9 and 2 J in Experiment 6. Fig. 2 shows sessions ses-1 to ses-3 inside a subject folder; which sessions each dataset holds was not checked, since the mirror holds no subject folders. Where the dataset files differ from the paper: on005284 README.md:4 says one stimulus about every 20 seconds, while Table 2 gives an interval of 1-3 s, fixation 3-5 s and a rating window of 3-5 s for Experiment 1; on005284 README.md:6 says ratings were given by clicking with a mouse on the screen, while README.md:8 says they were given orally, and the paper says aloud or by key press. on005285 README.md:4 says one stimulus about every 20 seconds and README.md:8 says the next trial began 1-3 s after the rating, while Table 2 gives an interval of 6-8 s for Experiment 2; on005285 README.md:6 says mouse and README.md:8 says keyboard. on005289 README.md:4 says each pulse was rated for pain intensity and unpleasantness by clicking on a 0-10 axis with decimals allowed, while the paper names only a pain intensity rating, aloud or by key press; on005289 README.md:8 says the next trial began 5 s after the rating, while Table 2 gives 7 s for Experiment 3; on005289 README.md:12 says the age information is missing (participants.tsv has no Age column), while Table 1 gives the age of Experiment 3 as 22.70 +/- 1.90. on005286 README.md:8 and on005291 README.md:8 (identical READMEs) give a five-second pause after the pulse and the next trial 5 s after the rating, while Table 2 gives fixation 3 s and an interval of 2-4 s for Experiments 4 and 5; both README.md:12 say all laser markers are delayed by 100 ms, which the paper does not mention. on005293 README.md:4 says the four intensities were set for each participant to the levels rated 2, 4, 6 and 8 (about 2.0, 2.7, 3.4 and 4.1 J) and that 10 meant the maximum tolerable pain, while Table 2 gives three fixed sets of four intensities for Experiment 6 and the paper defines 10 as the worst pain imaginable; on005293 README.md:8 says 80 trials, 10 per condition, while Table 2 gives 6 blocks of 12-14 trials; on005293 participants.tsv has 37 men and 58 women, Table 1 35 men and 60 women. on005292 README.md:8 and on005280 README.md:8 give a five-second pause after the pulse, while Table 2 gives fixation 3 s for Experiments 7 and 8; on005292 participants.tsv has 55 men and 87 women, Table 1 53 men and 89 women. on005473 README.md lines 3-8 are empty; its events sidecar lists the fifteen intensities of Table 2. The participant counts of all nine participants.tsv files agree with the paper (26, 29, 39, 30, 65, 95, 142, 223, 29), and the gender counts of the other seven agree with Table 1. Table 1 reports an effect on pain unpleasantness in Experiment 1, and on005289 README.md:4 a second, unpleasantness rating in Experiment 3; the paper's methods name only the pain intensity rating, and whether unpleasantness was rated on the dataset trials is not stated."
+      "notes": "One entry covers all nine experiments: the paper says the trial structure was largely consistent, and in every experiment the participant attends to laser heat pulses on the back of a hand and rates each one 0-10. What differs - the number and level of intensities, the hand, the timings, the trial counts and the EEG system - is given in the settings, the manipulations and the link notes. Experiments 1 to 5 were run to test analgesic interventions (music, virtual reality with TENS, hand-shaking, drumming); the paper says the datasets hold only the laser trials without intervention or before it, and the interventions are not modeled. The paper does not say which experiments took spoken and which keyed ratings, how the intensities were ordered within a block, whether there was practice, what was said to participants beyond attending and fixating, or whether the intensity-setting step of Experiments 1 to 5 is in the recordings. The abstract gives intensities of 2.5 to 4.5 J, but Table 2 lists 1 to 4.5 J for Experiment 9 and 2 J in Experiment 6. Fig. 2 shows sessions ses-1 to ses-3 inside a subject folder; which sessions each dataset holds was not checked, since the mirror holds no subject folders. Where the dataset files differ from the paper: on005284 README.md:4 says one stimulus about every 20 seconds, while Table 2 gives an interval of 1-3 s, fixation 3-5 s and a rating window of 3-5 s for Experiment 1; on005284 README.md:6 says ratings were given by clicking with a mouse on the screen, while README.md:8 says they were given orally, and the paper says aloud or by key press. on005285 README.md:4 says one stimulus about every 20 seconds and README.md:8 says the next trial began 1-3 s after the rating, while Table 2 gives an interval of 6-8 s for Experiment 2; on005285 README.md:6 says mouse and README.md:8 says keyboard. on005289 README.md:4 says each pulse was rated for pain intensity and unpleasantness by clicking on a 0-10 axis with decimals allowed, while the paper names only a pain intensity rating, aloud or by key press; on005289 README.md:8 says the next trial began 5 s after the rating, while Table 2 gives 7 s for Experiment 3; on005289 README.md:12 says the age information is missing (participants.tsv has no Age column), while Table 1 gives the age of Experiment 3 as 22.70 +/- 1.90. on005286 README.md:8 and on005291 README.md:8 (identical READMEs) give a five-second pause after the pulse and the next trial 5 s after the rating, while Table 2 gives fixation 3 s and an interval of 2-4 s for Experiments 4 and 5; both README.md:12 say all laser markers are delayed by 100 ms, which the paper does not mention. on005293 README.md:4 says the four intensities were set for each participant to the levels rated 2, 4, 6 and 8 (about 2.0, 2.7, 3.4 and 4.1 J) and that 10 meant the maximum tolerable pain, while Table 2 gives three fixed sets of four intensities for Experiment 6 and the paper defines 10 as the worst pain imaginable; on005293 README.md:8 says 80 trials, 10 per condition, while Table 2 gives 6 blocks of 12-14 trials; on005293 participants.tsv has 37 men and 58 women, Table 1 35 men and 60 women. on005292 README.md:8 and on005280 README.md:8 give a five-second pause after the pulse, while Table 2 gives fixation 3 s for Experiments 7 and 8; on005292 participants.tsv has 55 men and 87 women, Table 1 53 men and 89 women. on005473 README.md lines 3-8 are empty; its events sidecar lists the fifteen intensities of Table 2. The participant counts of all nine participants.tsv files agree with the paper (26, 29, 39, 30, 65, 95, 142, 223, 29), and the gender counts of the other seven agree with Table 1. Table 1 reports an effect on pain unpleasantness in Experiment 1, and on005289 README.md:4 a second, unpleasantness rating in Experiment 3; the paper's methods name only the pain intensity rating, and whether unpleasantness was rated on the dataset trials is not stated. Timing: stimulus duration 4 ms (one laser pulse); between trials 1-3 s (Exp. 1), 6-8 (Exp. 2), 7 (Exp. 3), 2-4 (Exp. 4, 5), 4.75-6.75 (Exp. 6), 4-6 (Exp. 7, 8), 2-7 (Exp. 9), from the end of the rating window to the next laser pulse, with the fixation cross on the screen; response held back 3-5 s (Exp. 1, 6), 3 (Exp. 2, 4, 5, 7, 8), 5 (Exp. 3), 3-6 (Exp. 9) of fixation after the pulse before the rating window opens; response deadline 3-5 s (Exp. 1), 3.5 (Exp. 6), 5 (all others) (rating window)."
     }
   ]
 }

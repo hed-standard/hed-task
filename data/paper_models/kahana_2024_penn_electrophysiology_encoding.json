@@ -611,7 +611,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -632,7 +633,7 @@
               "quote": "In the remaining 10 lists, subjects performed free recall with ﬁve possible durations for the between-item and end-of-list distractor tasks,"
             }
           ],
-          "reasoning": "Word durations and the 75-s recall period are fixed by the program (Figure 1). List types (no task, size, animacy, task shift) and, in Experiment 2, distractor conditions vary from list to list within a session; the order is not stated."
+          "reasoning": "Word durations and the 75-s recall period are fixed by the program (Figure 1). List types (no task, size, animacy, task shift) and, in Experiment 2, distractor conditions vary from list to list within a session; the order is not stated. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -715,81 +716,6 @@
             }
           ],
           "reasoning": "Experiment 2's 12 lists are the two lists plus the remaining 10 lists of its Method section, and Figure 1 prints 12 lists of 16 items."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3",
-          "unit": "s per word",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints 3 s for each word in Experiments 1 to 3."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "0.8-1.2",
-          "unit": "s blank between words (Experiments 1 and 3)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints ISI 0.8-1.2 s between words for Experiments 1 and 3. The words are not answered for memory one by one, so the gap is an interstimulus interval for the recall game; for the combined size or animacy judgment it is the time between judged items."
-        },
-        {
-          "setting": "retention_interval",
-          "value": "1.2-1.4 s, then the asterisks and beep; in Experiment 2 also 8 or 16 s of arithmetic",
-          "unit": "from the last word to the recall period",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            },
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 2",
-              "quote": "the ﬁrst number indicates the between-list distractor duration and the second number indicates the end-of-list distractor, both in seconds: 0–0, 0–8, 0–16, 8–8, and 16–16."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "75",
-          "unit": "s recall period per list",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints a 75-s recall period for every experiment of this entry."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "at least 1.5",
-          "unit": "s: a fixation cross shown for 1500 ms before the first word of each list; anything between the end of the recall period and the cross is not stated",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 shows the fixation cross before each list and a return arrow from the recall period; where the interval starts and what else fills it is not printed."
         },
         {
           "setting": "number_of_distinct_items",
@@ -1200,7 +1126,7 @@
         }
       ],
       "game_model_limits": "The size and animacy judgments are coded as a second game inserted in the study phase, but the rule study_job has no value for a judgment made while the subject expects a test, so it has no answer (proposed orienting_judgment). The distractor conditions of Experiment 2 and the externalized instructions of Experiment 3 are manipulations here; the rule answers describe the plain immediate list.",
-      "notes": "Not stated in the paper: how the size and animacy judgments were answered (keys or voice), the instructions' wording, whether recall instructions changed between experiments other than the externalized subset, the time between the end of a recall period and the next list, and the order of list types within a session. The word timings (3 s per word, 0.8-1.2 s between words, 75-s recall) are read from Figure 1; the text gives none of them. Experiment 2's Method is internally inconsistent: it says session 1 had seven size and seven animacy lists (14) but the session has 12 lists (two plus the remaining 10; Figure 1: 12 lists of 16 items), and it calls the first distractor number 'between-list' after calling it 'between-item'; the model reads it as between-item. The arithmetic of Experiment 2 is not a second game under combined_with: it fills the delays (end-of-list, or before and after every word) as an unrelated job, which the catalog codes as interval_filler distraction in its Delayed Free Recall variant; here it is a manipulation because the plain lists have no filler. The paper also reports a screening session (immediate free recall of 15-item lists) and two sessions of psychometric tests (Wechsler Adult Intelligence Scale, NEO Five Factor Inventory, California Verbal Learning Test, Wechsler Memory Scale subtests) for this cohort; these get no entry, and the dataset files do not say they are included. A subgroup of older adults repeated the seven Experiment 1 sessions yearly; whether these repeats are in the dataset is not said. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
+      "notes": "Not stated in the paper: how the size and animacy judgments were answered (keys or voice), the instructions' wording, whether recall instructions changed between experiments other than the externalized subset, the time between the end of a recall period and the next list, and the order of list types within a session. The word timings (3 s per word, 0.8-1.2 s between words, 75-s recall) are read from Figure 1; the text gives none of them. Experiment 2's Method is internally inconsistent: it says session 1 had seven size and seven animacy lists (14) but the session has 12 lists (two plus the remaining 10; Figure 1: 12 lists of 16 items), and it calls the first distractor number 'between-list' after calling it 'between-item'; the model reads it as between-item. The arithmetic of Experiment 2 is not a second game under combined_with: it fills the delays (end-of-list, or before and after every word) as an unrelated job, which the catalog codes as interval_filler distraction in its Delayed Free Recall variant; here it is a manipulation because the plain lists have no filler. The paper also reports a screening session (immediate free recall of 15-item lists) and two sessions of psychometric tests (Wechsler Adult Intelligence Scale, NEO Five Factor Inventory, California Verbal Learning Test, Wechsler Memory Scale subtests) for this cohort; these get no entry, and the dataset files do not say they are included. A subgroup of older adults repeated the seven Experiment 1 sessions yearly; whether these repeats are in the dataset is not said. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: stimulus duration 3 s per word; between stimuli 0.8-1.2 s blank between words (Experiments 1 and 3); response deadline 75 s recall period per list; between trials at least 1.5 s: a fixation cross shown for 1500 ms before the first word of each list; anything between the end of the recall period and the cross is not stated; study to test 1.2-1.4 s, then the asterisks and beep; in Experiment 2 also 8 or 16 s of arithmetic from the last word to the recall period."
     },
     {
       "task_label": "Final free recall of all lists of the session (PEERS Experiments 1-3)",
@@ -1514,7 +1440,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1525,7 +1452,7 @@
               "quote": "Schematic Diagram of PEERS Methods"
             }
           ],
-          "reasoning": "One recall period of a fixed 5 min (Figure 1)."
+          "reasoning": "One recall period of a fixed 5 min (Figure 1). A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -1576,20 +1503,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "response_deadline",
-          "value": "5",
-          "unit": "min recall period",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints Final Free Recall (5 minutes)."
-        },
         {
           "setting": "list_length",
           "value": "16 lists of 16 words (256 words) in Experiments 1 and 3; 12 lists of 16 in Experiment 2",
@@ -1793,7 +1706,7 @@
         }
       ],
       "game_model_limits": "The study of the words, mostly with a size or animacy judgment while a test was expected, has no value of study_job (proposed orienting_judgment).",
-      "notes": "Not stated in the paper: whether the final free recall was announced or expected (it came in a random half of the sessions, so over 20 sessions subjects may have come to expect it), and whether externalized instructions also applied to it in Experiment 3. The 5-min recall period is read from Figure 1. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
+      "notes": "Not stated in the paper: whether the final free recall was announced or expected (it came in a random half of the sessions, so over 20 sessions subjects may have come to expect it), and whether externalized instructions also applied to it in Experiment 3. The 5-min recall period is read from Figure 1. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: response deadline 5 min recall period."
     },
     {
       "task_label": "Item recognition with confidence judgments (PEERS Experiments 1-3)",
@@ -2527,6 +2440,11 @@
               "source": "paper",
               "where": "Method, PEERS Experiment 4",
               "quote": "Each session consisted of 24 trials, with each trial containing a list of 24 individually presented words followed by a 24-s distractor period (see Figure 1C)."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Schematic Diagram of PEERS Methods"
             }
           ],
           "reasoning": "About 27 s from the last word to recall: an ISI of 0.8-1.2 s, 24 s of arithmetic, 1.2-1.4 s and the 0.5-s asterisks (Figure 1)."
@@ -2782,7 +2700,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -2793,7 +2712,7 @@
               "quote": "Schematic Diagram of PEERS Methods"
             }
           ],
-          "reasoning": "Every period of a list has a fixed length (Figure 1)."
+          "reasoning": "Every period of a list has a fixed length (Figure 1). A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -2870,91 +2789,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1.6",
-          "unit": "s per word",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints 1.6 s for each word in Experiment 4."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "0.8-1.2",
-          "unit": "s blank between words",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints ISI 0.8-1.2 s; the words are not answered one by one."
-        },
-        {
-          "setting": "retention_interval",
-          "value": "an ISI of 0.8-1.2 s, 24 s of arithmetic, then 1.2-1.4 s and 0.5 s of asterisks",
-          "unit": "from the last word to the recall period",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 4",
-              "quote": "Each session consisted of 24 trials, with each trial containing a list of 24 individually presented words followed by a 24-s distractor period (see Figure 1C)."
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "75",
-          "unit": "s recall period per list",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "11.5 (10-s countdown with beeps at 3 and 0, then a 1500-ms fixation cross); 24 s of arithmetic more before a random half of the lists; a break of about 5 min after every eight lists",
-          "unit": "s from the end of the recall period to the first word",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            },
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 4",
-              "quote": "A random half of the lists (excluding the ﬁrst list) were preceded by a 24-s, distractor-ﬁlled delay."
-            },
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 4",
-              "quote": "Subjects were given a short break ... after every eight lists in a session."
-            }
-          ],
-          "reasoning": "The countdown and the fixation cross only prepare the list and lie inside the interval; the sum of 10 s and 1.5 s is added here. Whether anything else lies between the end of recall and the countdown is not stated. The pre-list arithmetic is a manipulation and lies in the interval of the lists that have it."
         },
         {
           "setting": "number_of_distinct_items",
@@ -3281,7 +3115,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The arithmetic distractor is coded only as an interval filled with an unrelated job, so its form and its 24-s length, and the pre-list distractor on half of the lists, are said in the settings, the procedure and the manipulations.",
-      "notes": "Not stated in the paper: the instructions, how the arithmetic answers were given in Experiment 4 (typing is stated only for Experiment 2), and what lies between the end of a recall period and the next countdown. The word, distractor and recall timings are read from Figure 1. The arithmetic is treated as the interval filler of the catalog's Delayed Free Recall variant (interval_filler distraction) and not as a second game under combined_with. The pre-list distractor on half of the lists is a manipulation. The paper's reason for Experiment 4 (free encoding, delayed recall to reduce recency) is given in the Results. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
+      "notes": "Not stated in the paper: the instructions, how the arithmetic answers were given in Experiment 4 (typing is stated only for Experiment 2), and what lies between the end of a recall period and the next countdown. The word, distractor and recall timings are read from Figure 1. The arithmetic is treated as the interval filler of the catalog's Delayed Free Recall variant (interval_filler distraction) and not as a second game under combined_with. The pre-list distractor on half of the lists is a manipulation. The paper's reason for Experiment 4 (free encoding, delayed recall to reduce recency) is given in the Results. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: stimulus duration 1.6 s per word; between stimuli 0.8-1.2 s blank between words; response deadline 75 s recall period per list; between trials 11.5 s (10-s countdown with beeps at 3 and 0, then a 1500-ms fixation cross); 24 s of arithmetic more before a random half of the lists; a break of about 5 min after every eight lists from the end of the recall period to the first word; study to test an ISI of 0.8-1.2 s, 24 s of arithmetic, then 1.2-1.4 s and 0.5 s of asterisks from the last word to the recall period."
     },
     {
       "task_label": "Reading single words aloud after a delay (PEERS Experiment 5 immediate recall)",
@@ -3678,34 +3512,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1.6",
-          "unit": "s per word",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Schematic Diagram of PEERS Methods"
-            }
-          ],
-          "reasoning": "Figure 1 prints 1.6 s for each word in Experiment 5."
-        },
-        {
-          "setting": "response_delay",
-          "value": "1 (or longer)",
-          "unit": "s wait after the word before saying it",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_trials",
           "value": "576 per session, in 24 blocks of 24",
           "unit": "words",
@@ -3977,8 +3783,8 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type is read from the paper's own name for the trials, immediate recall of one word; the same trials could be modeled as Make a movement (speech after a delay). The minimum wait before speaking is a setting (response_delay), and the trial pacing is only nearest (proposed response_paced_trials).",
-      "notes": "Not stated in the paper: what ends the stop sign (the figure shows a stop sign during the wait, and the text says subjects waited 1 s or longer), the time from the spoken word to the next word, the length of the rest between blocks, and what performance earned a bonus in this experiment. The 1.6-s word duration, the countdown and the stop sign are read from Figure 1. The game type follows the paper's name for the trials (immediate recall of a just presented single item); they also serve as a premotor control, and Make a movement with a response delay would be the alternative model. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
+      "game_model_limits": "The game type is read from the paper's own name for the trials, immediate recall of one word; the same trials could be modeled as Make a movement (speech after a delay). The minimum wait before speaking is given in the notes, and the trial pacing is only nearest (proposed response_paced_trials).",
+      "notes": "Not stated in the paper: what ends the stop sign (the figure shows a stop sign during the wait, and the text says subjects waited 1 s or longer), the time from the spoken word to the next word, the length of the rest between blocks, and what performance earned a bonus in this experiment. The 1.6-s word duration, the countdown and the stop sign are read from Figure 1. The game type follows the paper's name for the trials (immediate recall of a just presented single item); they also serve as a premotor control, and Make a movement with a response delay would be the alternative model. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: stimulus duration 1.6 s per word; response held back 1 s (or longer) wait after the word before saying it."
     },
     {
       "task_label": "Long-delay final free recall (PEERS Experiment 5)",
@@ -4080,6 +3886,11 @@
               "source": "paper",
               "where": "Method, PEERS Experiment 5",
               "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
+            },
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 5",
+              "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
             }
           ],
           "reasoning": "The first test, at session six, is a surprise. The words were read in earlier sessions, so they are held for a day or more (the time between sessions is not stated); after session six the subjects may have expected the test."
@@ -4317,7 +4128,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -4328,7 +4140,7 @@
               "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
             }
           ],
-          "reasoning": "One recall period of a fixed 10 min."
+          "reasoning": "One recall period of a fixed 10 min. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -4374,44 +4186,11 @@
       },
       "settings": [
         {
-          "setting": "response_deadline",
-          "value": "10",
-          "unit": "min recall period",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_distinct_items",
           "value": "576",
           "unit": "words that could be recalled",
           "basis": "stated",
           "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "retention_interval",
-          "value": "from the previous session(s); the time between sessions is not stated",
-          "unit": "since the words were last read",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
-            },
             {
               "source": "paper",
               "where": "Method, PEERS Experiment 5",
@@ -4652,7 +4431,7 @@
         }
       ],
       "game_model_limits": "Three answers have no value: the study instruction (the words were not to be remembered), the study job (reading aloud without expecting a test) and the externalized form of recall, which free_recall gives only as the nearest value. The rule cycles is nearest because the words were said once before and are now tested again; the delay of days is only in a setting, since retention_interval takes the value surprise.",
-      "notes": "Not stated in the paper: the number of days between sessions, whether a rejection key was used as in Experiment 3 (the paper says only that additional words were vocalized), and whether subjects expected the recall from session 7 on. The model has one entry for this test and a separate one for the final free recall of Experiments 1-3: here the words were read aloud singly in earlier sessions without an instruction to remember, the delay spans sessions, and the recall is externalized, while there the words were studied as lists for recall in the same session. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
+      "notes": "Not stated in the paper: the number of days between sessions, whether a rejection key was used as in Experiment 3 (the paper says only that additional words were vocalized), and whether subjects expected the recall from session 7 on. The model has one entry for this test and a separate one for the final free recall of Experiments 1-3: here the words were read aloud singly in earlier sessions without an instruction to remember, the delay spans sessions, and the recall is externalized, while there the words were studied as lists for recall in the same session. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: response deadline 10 min recall period; study to test from the previous session(s); the time between sessions is not stated since the words were last read."
     }
   ]
 }

@@ -36,7 +36,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-probability">reward probability</a>, <a href="vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a>
+- **Settings:** <a href="vocabulary.html#setting-reward-probability">reward probability</a>
 - **Material:** A neutral visual cue or tone (CS+) paired with a mild shock or loud noise, and a second cue (CS-) that is never paired.
 
 ## Inclusion test

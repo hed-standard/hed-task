@@ -363,81 +363,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (task image, observed and memorized)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "This was followed by the random presentation of a task image for 4 seconds, during which participants were instructed to observe and memorize the image."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3",
-          "unit": "s (central fixation cross at the start of each trial)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "The trial began with the presentation of a central fixation cross for 3 seconds to prompt participants to remain alert and relaxed."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (black screen, imagery period)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "Then, the screen turned black, signaling the start of the VI task, during which participants performed mental imagery for 4 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s ('Rest' cue, imagery stopped)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "A “Rest” cue then appeared for 4 seconds, during which participants were instructed to stop imagery and rest."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "about 2 (not stated; 'briefly')",
-          "unit": "s (visual mask after the image)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "After image offset, a visual mask was displayed briefly to eliminate residual visual aftereffects"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "Each trial lasted 17 seconds and followed a structured sequence"
-            }
-          ],
-          "reasoning": "The stated parts of the 17 s trial (3 + 4 + 4 + 4 s) add up to 15 s, which leaves about 2 s for the mask if nothing else is in the trial. The paper says only that the mask is brief."
-        },
-        {
           "setting": "number_of_trials",
           "value": "per session: 120 figure, 120 animal, 160 object (400); each image 40 times; blocks of 30 or 40 trials",
           "unit": "trials",
@@ -699,7 +624,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper calls figure, animal and object imagery three tasks; they share one trial and differ only in the images and the number of trials, so they are one entry here with the category as a manipulation. Each trial also asks the participant to observe and memorize the image before imagining it; nothing tests that memory, so no second game is recorded. Not stated: the order of the 12 blocks (by category) within a session; that blocks are pure by category (inferred from the trial counts); that each 37 to 56 min recording holds one category's four blocks, three per session (inferred from the trial counts and the 17 s trial), and whether the three were on one day; whether the epoching event marker is at image onset or at the start of the imagery period; the exact mask duration (about 2 s by subtraction from the 17 s trial); the minimum interval between the two sessions; whether the VVIQ was given in both sessions; what the 'rest period' of Fig. 2a is beyond the rests between blocks; any payment. The paper is inconsistent on session completion: Table 1 says 19 participants completed two sessions, the Methods and Data Records say two (sub-09, sub-10) did not do the second; the animal data of sub-08 in session 2 were excluded. The catalog has no process for visual imagery. Dataset files that differ from the paper: participants.tsv lines 2-23 give age 74 for every participant, where the paper gives 20-23, and name the participants sub-1 to sub-22, where the paper says sub-01 to sub-22; README.md line 102 says the detected paradigm is motor_imagery, where the paper is visual imagery; README.md line 13 gives 2 sessions per subject, where the paper (and README.md line 108) say two participants did one; README.md line 24 gives montage standard_1005, where the paper places electrodes by the extended 10-20 system. README.md line 16 gives 3 runs per session; this agrees with the paper on the reading that each 37 to 56 min recording is one category."
+      "notes": "The paper calls figure, animal and object imagery three tasks; they share one trial and differ only in the images and the number of trials, so they are one entry here with the category as a manipulation. Each trial also asks the participant to observe and memorize the image before imagining it; nothing tests that memory, so no second game is recorded. Not stated: the order of the 12 blocks (by category) within a session; that blocks are pure by category (inferred from the trial counts); that each 37 to 56 min recording holds one category's four blocks, three per session (inferred from the trial counts and the 17 s trial), and whether the three were on one day; whether the epoching event marker is at image onset or at the start of the imagery period; the exact mask duration (about 2 s by subtraction from the 17 s trial); the minimum interval between the two sessions; whether the VVIQ was given in both sessions; what the 'rest period' of Fig. 2a is beyond the rests between blocks; any payment. The paper is inconsistent on session completion: Table 1 says 19 participants completed two sessions, the Methods and Data Records say two (sub-09, sub-10) did not do the second; the animal data of sub-08 in session 2 were excluded. The catalog has no process for visual imagery. Dataset files that differ from the paper: participants.tsv lines 2-23 give age 74 for every participant, where the paper gives 20-23, and name the participants sub-1 to sub-22, where the paper says sub-01 to sub-22; README.md line 102 says the detected paradigm is motor_imagery, where the paper is visual imagery; README.md line 13 gives 2 sessions per subject, where the paper (and README.md line 108) say two participants did one; README.md line 24 gives montage standard_1005, where the paper places electrodes by the extended 10-20 system. README.md line 16 gives 3 runs per session; this agrees with the paper on the reading that each 37 to 56 min recording is one category. Timing: stimulus duration 4 s (task image, observed and memorized); stimulus duration 3 s (central fixation cross at the start of each trial); stimulus duration 4 s (black screen, imagery period); stimulus duration 4 s ('Rest' cue, imagery stopped); stimulus duration about 2 s (not stated; 'briefly') (visual mask after the image)."
     }
   ]
 }

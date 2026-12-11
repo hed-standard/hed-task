@@ -424,7 +424,7 @@ Outlines of shapes appear one after another in quick succession; the participant
 
 **Standard form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** Shape outlines replace the catalog's example letters; stimulus type is one of the catalog's listed manipulations of the standard form.
 
-The model differs from the standard form on 1 answer; they are marked in the table below.
+The model differs from the standard form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -450,7 +450,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, MEG recording: "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an" |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-letters">letters</a>** | letters (differs) | stated | Methods, MEG recording: "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"<br>Outlines of shapes; the no-go mark is an X in the middle of the shape, written as a letter in the paper. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Table 5: "Button press response"<br>Methods, Preprocessing methods: "A ProPixx projector was used for all visual presentation" |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | inferred | Methods, MEG recording: "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"<br>The shapes are presented rapidly by the program, so the run does not wait for the participant. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | fixed time trials, deadline trials (differs) | inferred | Methods, MEG recording: "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"<br>The shapes are presented rapidly by the program, so the run does not wait for the participant. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Table 1, MEG row: "11.97 20–64 68.66% 31.34%"<br>The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task. |
 
 ### Settings and material
@@ -736,8 +736,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Modified Sternberg task (dataset label sternberg): relation is 'standard_form' but the model differs; see the lines above
 - Somatosensory task (dataset label airpuff): 3 answers are still `assumed`
 - Go/no-go task (dataset label gonogo): 2 answers are still `assumed`
-- Go/no-go task (dataset label gonogo): 1 differences from the standard form of hedtsk_go_no_go
+- Go/no-go task (dataset label gonogo): 2 differences from the standard form of hedtsk_go_no_go
 - Go/no-go task (dataset label gonogo):   facet stimulus_type: ['letters', 'shapes'], catalog ['letters']
+- Go/no-go task (dataset label gonogo):   facet trial_structure: ['fixed_time_trials'], catalog ['deadline_trials', 'fixed_time_trials']
 - Go/no-go task (dataset label gonogo): relation is 'standard_form' but the model differs; see the lines above
 - Three-stimulus oddball task (dataset label oddball): 1 answers are still `assumed`
 - Three-stimulus oddball task (dataset label oddball): 2 differences from the standard form of hedtsk_oddball

@@ -467,25 +467,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "64 (1 s fade in and out; the last 4 s repeated at the start of the next trial)",
-          "unit": "s per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Stimuli",
-              "quote": "The stories were then split into 64 s intervals, with 1 s cosine fade-in/fade-out."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Stimuli",
-              "quote": "The last 4 s of a trial were repeated as the first 4 s of the next trial, so that subjects could follow along more easily."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_trials",
           "value": "120",
           "unit": "trials",
@@ -843,7 +824,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the player follows one of two talkers heard at once. The game type has no rule for the cue on each trial that says which talker to follow; it is said only in the procedure.",
-      "notes": "Not stated in the paper: the wording of the instructions, how the multiple-choice answers were given and how many options each had, the comprehension scores themselves, practice trials, and the exact order of audiometry, electrode placement, the click check and the task. The comprehension questions serve to keep the participant engaged and are not analysed. Dataset differences: the README (README.md:30) lists 12 subjects with the eardrum electrode, where the paper says 14 had it in place and 2 were excluded from the CAP analysis; the 12 listed are presumably those analysed (a guess). participants.tsv (lines 26-53) agrees with the paper: 28 subjects, 9 male, ages 18-38."
+      "notes": "Not stated in the paper: the wording of the instructions, how the multiple-choice answers were given and how many options each had, the comprehension scores themselves, practice trials, and the exact order of audiometry, electrode placement, the click check and the task. The comprehension questions serve to keep the participant engaged and are not analysed. Dataset differences: the README (README.md:30) lists 12 subjects with the eardrum electrode, where the paper says 14 had it in place and 2 were excluded from the CAP analysis; the 12 listed are presumably those analysed (a guess). participants.tsv (lines 26-53) agrees with the paper: 28 subjects, 9 male, ages 18-38. Timing: stimulus duration 64 s (1 s fade in and out; the last 4 s repeated at the start of the next trial) per trial."
     },
     {
       "task_label": "Experiment 2: attend one of two audiobooks, one in each ear (dichotic)",
@@ -1119,20 +1100,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "64 (1 s fade in and out; the last 4 s repeated at the start of the next trial)",
-          "unit": "s per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Stimuli",
-              "quote": "The stimuli were again split into 64 s epochs with 1 s cosine fade-in and fade-out, and the last 4 s of each trial was repeated as the first 4 s of the next trial and presented ordered so subjects could more easily follow along."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "60 (one subject 44)",
@@ -1460,7 +1427,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the player follows one of two stories heard at once, but not that the two are separated by ear. The game type has no rule for the cue on each trial that names the story, the talker and the side; it is said only in the procedure.",
-      "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, what the questions were about, and the form of the cue on the screen. That each segment is played twice, once attended and once ignored, is not said directly but is implied by \"The same trial order was used\" (the Table 1 order of Experiment 1 plays every segment twice). The feedback and the break every 12 trials are carried over from Experiment 1 by the statement that the design was the same. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist)."
+      "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, what the questions were about, and the form of the cue on the screen. That each segment is played twice, once attended and once ignored, is not said directly but is implied by \"The same trial order was used\" (the Table 1 order of Experiment 1 plays every segment twice). The feedback and the break every 12 trials are carried over from Experiment 1 by the statement that the design was the same. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist). Timing: stimulus duration 64 s (1 s fade in and out; the last 4 s repeated at the start of the next trial) per trial."
     },
     {
       "task_label": "Experiment 3: passive listening to the stimuli of Forte and colleagues",
@@ -1648,6 +1615,11 @@
               "source": "paper",
               "where": "Methods, Experiment 3, Stimuli",
               "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Response calculation",
+              "quote": "data from the first 10 s and after 130 s were discarded, leaving 64 min of data for analysis."
             }
           ],
           "reasoning": "Trials were padded to equal length, so each runs for a set time; how a trial started is not stated."
@@ -1691,25 +1663,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "about 170 (90 min over 32 equal trials; 10-130 s analysed)",
-          "unit": "s per trial",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 3, Stimuli",
-              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 3, Response calculation",
-              "quote": "data from the first 10 s and after 130 s were discarded, leaving 64 min of data for analysis."
-            }
-          ],
-          "reasoning": "Just over 90 min spread over 32 trials of equal length is about 170 s per trial; the analysis window shows every trial lasts at least 130 s. The dataset README gives about 117 s (see notes)."
-        },
         {
           "setting": "number_of_trials",
           "value": "32",
@@ -1927,7 +1880,7 @@
         }
       ],
       "game_model_limits": "The videos or book the participant chooses to keep from listening are not coded as a second game, as in the catalog's Mismatch Negativity Task; they are said only in the procedure. The contrast the study measures, the 'target' against the 'distractor' stories of an earlier study, is a property of the material that no rule of the game type records.",
-      "notes": "Not stated in the paper directly: the length of each trial (about 170 s can be computed from just over 90 min over 32 equal trials, and the analysis keeps 10-130 s of each), whether trials were self-started, the earphone model, whether the two stories were presented to both ears (the material says so from README.md:64-65, \"summed together to be presented diotically\"; the paper gives only the combined level), and the EEG recording (no section for this experiment; the README describes a passive FCz-to-earlobe channel). The paper does not say whether any subjects also took part in Experiment 1. Dataset differences: README.md:57-58 gives 32 trials of about 117 s, about 62 min in all, where the paper says just over 90 min of audio over 32 trials and analyses the EEG from 10 s to 130 s of each trial (64 min). participants.tsv (lines 54-67) agrees with the paper: 14 subjects, 3 male, 10 female, 1 U, ages 18-39."
+      "notes": "Not stated in the paper directly: the length of each trial (about 170 s can be computed from just over 90 min over 32 equal trials, and the analysis keeps 10-130 s of each), whether trials were self-started, the earphone model, whether the two stories were presented to both ears (the material says so from README.md:64-65, \"summed together to be presented diotically\"; the paper gives only the combined level), and the EEG recording (no section for this experiment; the README describes a passive FCz-to-earlobe channel). The paper does not say whether any subjects also took part in Experiment 1. Dataset differences: README.md:57-58 gives 32 trials of about 117 s, about 62 min in all, where the paper says just over 90 min of audio over 32 trials and analyses the EEG from 10 s to 130 s of each trial (64 min). participants.tsv (lines 54-67) agrees with the paper: 14 subjects, 3 male, 10 female, 1 U, ages 18-39. Timing: stimulus duration about 170 s (90 min over 32 equal trials; 10-130 s analysed) per trial."
     }
   ]
 }

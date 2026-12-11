@@ -358,7 +358,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -377,9 +378,19 @@
               "source": "paper",
               "where": "Experimental Procedures, Task Procedures",
               "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "If no response is made within 1000 ms, the words ... are printed in red."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
             }
           ],
-          "reasoning": "Each trial runs on fixed timings with a 1000 ms response limit, and the three training pairs (and in the test all pairs) are mixed in random order within a block."
+          "reasoning": "Each trial runs on fixed timings with a 1000 ms response limit, and the three training pairs (and in the test all pairs) are mixed in random order within a block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -573,72 +584,6 @@
             }
           ],
           "reasoning": "The 90 is inferred: six characters give 15 pairings (3 training pairs and 12 novel ones), each shown six times. The number of training blocks, and any maximum, is not stated."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "250-750, random (green fixation plus sign)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
-            }
-          ],
-          "reasoning": "The fixation period that opens each trial."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "stimulus pair 750 in training (up to 1000 in the test); feedback 600",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "350 (blank screen between the stimulus pair and the feedback)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1000 in training and test",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "If no response is made within 1000 ms, the words ... are printed in red."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "Each test pair was presented six times for a maximum of 1000 ms duration, and no feedback was provided."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Japanese Hiragana characters in white on black, 44 pt, shown in pairs left and right of center; a yellow smiley face or a red cross-out symbol as feedback.",
@@ -1094,7 +1039,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: how many training blocks were run or allowed before the criterion, how the 60 trials of a block divide among the three pairs, practice, the wording of the instructions beyond the gut-instinct instruction for the test, what participants were told about the feedback being probabilistic, payment, breaks and the length of the session, the response hand, and viewing distance or character size in degrees. The paper says the procedure follows Frank et al. (2004); any further detail would be there or in a supplement, which was not available and is not referred to in the text. The stimulus pair is shown for 750 ms in the trial description, while the test pairs are said to be shown for up to 1000 ms; whether the test pair stayed until the response is not clear. The list of A test pairs reads AC, AD, AE, EF in the extracted text, where AF is presumably meant. The EEG analysis says trials with incorrect responses were discarded, which cannot hold for the ERN analysis of error trials; the meaning is unclear (perhaps trials without a valid response). Learner groups and the conflict categories are defined in the analysis, not by the design. No dataset was read."
+      "notes": "Not stated in the paper: how many training blocks were run or allowed before the criterion, how the 60 trials of a block divide among the three pairs, practice, the wording of the instructions beyond the gut-instinct instruction for the test, what participants were told about the feedback being probabilistic, payment, breaks and the length of the session, the response hand, and viewing distance or character size in degrees. The paper says the procedure follows Frank et al. (2004); any further detail would be there or in a supplement, which was not available and is not referred to in the text. The stimulus pair is shown for 750 ms in the trial description, while the test pairs are said to be shown for up to 1000 ms; whether the test pair stayed until the response is not clear. The list of A test pairs reads AC, AD, AE, EF in the extracted text, where AF is presumably meant. The EEG analysis says trials with incorrect responses were discarded, which cannot hold for the ERN analysis of error trials; the meaning is unclear (perhaps trials without a valid response). Learner groups and the conflict categories are defined in the analysis, not by the design. No dataset was read. Timing: between trials 250-750 ms, random (green fixation plus sign); stimulus duration stimulus pair 750 in training (up to 1000 in the test); feedback 600 ms; between stimuli 350 ms (blank screen between the stimulus pair and the feedback); response deadline 1000 ms in training and test."
     }
   ]
 }

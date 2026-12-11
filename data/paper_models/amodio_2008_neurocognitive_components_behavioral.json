@@ -787,7 +787,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -806,9 +807,19 @@
               "source": "paper",
               "where": "Go/No-Go task",
               "quote": "The task included 500 trials: 80% Go trials and 20% No-Go trials."
+            },
+            {
+              "source": "paper",
+              "where": "Go/No-Go task",
+              "quote": "Participants were instructed to respond within 500 ms of target onset."
+            },
+            {
+              "source": "paper",
+              "where": "Go/No-Go task",
+              "quote": "trial began with a fixation point that was presented for 500 ms in the center of the screen."
             }
           ],
-          "reasoning": "The trial moves on after a fixed recording window and intertrial interval whether or not the participant responds. Go and no-go trials are mixed within the run; the paper does not say how they were ordered (random or pseudo-random)."
+          "reasoning": "The trial moves on after a fixed recording window and intertrial interval whether or not the participant responds. Go and no-go trials are mixed within the run; the paper does not say how they were ordered (random or pseudo-random). A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -917,91 +928,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms (letter)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "The target then appeared for 100 ms, followed by a blank screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms (fixation point opening each trial)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "Each trial began with a fixation point that was presented for 500 ms in the center of the screen."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s (feedback, shown only after a slow or wrong response)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
-            }
-          ],
-          "reasoning": "The duration is printed in Figure 1; the text of the paper does not give it."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "500 from target onset (responses recorded up to 1000)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "Participants were instructed to respond within 500 ms of target onset."
-            },
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "Although responses were recorded up to 1 s, a ‘‘Too slow!’’ warning message appeared following responses that exceeded the 500-ms deadline."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1.5",
-          "unit": "s (a blank screen of 1, then the 500 ms fixation point)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "The intertrial interval was 1 s."
-            },
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "trial began with a fixation point that was presented for 500 ms in the center of the screen."
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Figure 1. Schematic diagram illustrating sample stimuli in the Go/No-Go task."
-            }
-          ],
-          "reasoning": "The paper's intertrial interval of 1 s is a blank screen that follows the response, or the 1 s of feedback when a response is slow or wrong; the fixation point then opens the next trial. Figure 1 shows the sequence: fixation point 500 ms, letter 100 ms, response, feedback for 1 s (only after a slow or wrong response), blank screen 1 s. The fixation point only prepares for the letter, so it is counted in the time between trials. The value is the sum of the two stated durations."
         },
         {
           "setting": "block_duration",
@@ -1328,7 +1254,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The task measures are related to the BIS and BAS scores of the Carver and White (1994) questionnaire, which is not modeled as a task; the paper does not say when it was filled in. Not stated: how many practice trials, what the error feedback looked like, how go and no-go trials were ordered, whether the 1-s intertrial interval includes the fixation point, the letter size, and any instruction on speed or accuracy beyond the 500-ms deadline. Go response times are not reported. Two participants were excluded for not following task instructions, without detail."
+      "notes": "The task measures are related to the BIS and BAS scores of the Carver and White (1994) questionnaire, which is not modeled as a task; the paper does not say when it was filled in. Not stated: how many practice trials, what the error feedback looked like, how go and no-go trials were ordered, whether the 1-s intertrial interval includes the fixation point, the letter size, and any instruction on speed or accuracy beyond the 500-ms deadline. Go response times are not reported. Two participants were excluded for not following task instructions, without detail. Timing: stimulus duration 100 ms (letter); stimulus duration 500 ms (fixation point opening each trial); stimulus duration 1 s (feedback, shown only after a slow or wrong response); response deadline 500 ms from target onset (responses recorded up to 1000); between trials 1.5 s (a blank screen of 1, then the 500 ms fixation point)."
     }
   ]
 }

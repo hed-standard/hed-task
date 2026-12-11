@@ -345,6 +345,11 @@
               "source": "paper",
               "where": "Methods, Experimental design",
               "quote": "or after 5–15 intervening stimuli (Delayed Repeats)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "the critical stimulus (face or scrambled face) was superimposed for a random duration between 800 and 1,000 ms."
             }
           ],
           "reasoning": "Fixed timing follows from the fixed interstimulus interval. Interleaved: immediate and delayed repeats of famous, unfamiliar and scrambled images are mixed in each run; the paper read does not describe the sequence beyond that."
@@ -388,39 +393,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "800-1000 (random)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "the critical stimulus (face or scrambled face) was superimposed for a random duration between 800 and 1,000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2100-2300",
-          "unit": "ms (a central white circle for 1700, then a fixation cross for 400-600)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "The interstimulus interval comprised a central white circle for 1,700 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "The start of a trial was indicated by the appearance of a fixation cross for a random duration between 400 and 600 ms"
-            }
-          ],
-          "reasoning": "The paper calls the 1700 ms circle an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials. The fixation cross that the paper counts as the start of the trial only prepares the participant for the image, so it is counted too. The value is the sum of the two stated durations."
-        },
         {
           "setting": "number_of_repetitions",
           "value": "2",
@@ -773,7 +745,7 @@
         }
       ],
       "game_model_limits": "The participant judges every image as more or less symmetric than average, only to keep attention, and the judgment has no right answer. The model gives the game type Experience passively, whose boundary excludes a judgment about each item, and can only say the judgment as a combined game of responding under a rule (proposed value of combined_with: cover_judgment). That each image is shown twice, at once or after 5 to 15 others, is only in the procedure and the settings.",
-      "notes": "First drafted from short verbatim fragments returned by a fetch tool; checked against the full text of the paper, read from the PDF on 2026-12-03. Structural MRI (used for source localisation) comes from the separate MRI visit, not from this session, so it is not listed under recording. Not stated in the paper: payment, feedback, any speed instruction, the number of trials per run (the total is given), how the three image types were ordered within a run, and the response device (keys; the dataset HED says keyboard). The game type is the hardest call: the catalog's experience_passively reading follows the paper's stated purpose, but its boundary text excludes a judgment about each item, so a reviewer may prefer respond_to_rule (see catalog_match.note). The repetition structure, which the design is about, can be said only as a manipulation and a setting."
+      "notes": "First drafted from short verbatim fragments returned by a fetch tool; checked against the full text of the paper, read from the PDF on 2026-12-03. Structural MRI (used for source localisation) comes from the separate MRI visit, not from this session, so it is not listed under recording. Not stated in the paper: payment, feedback, any speed instruction, the number of trials per run (the total is given), how the three image types were ordered within a run, and the response device (keys; the dataset HED says keyboard). The game type is the hardest call: the catalog's experience_passively reading follows the paper's stated purpose, but its boundary text excludes a judgment about each item, so a reviewer may prefer respond_to_rule (see catalog_match.note). The repetition structure, which the design is about, can be said only as a manipulation and a setting. Timing: stimulus duration 800-1000 ms (random); between trials 2100-2300 ms (a central white circle for 1700, then a fixation cross for 400-600)."
     },
     {
       "task_label": "FaceRecognition",

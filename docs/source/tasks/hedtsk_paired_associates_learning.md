@@ -122,7 +122,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 7 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cued recall task: new variant; 8 differences (draft model)
 - [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr): new variant; 11 differences (draft model)
 - [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Structure learning with path memory tests (dataset label struct): new variant; 10 differences (draft model)
 

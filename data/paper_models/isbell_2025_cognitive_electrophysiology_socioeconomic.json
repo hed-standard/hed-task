@@ -596,39 +596,6 @@
           "reasoning": "Both tones last 100 ms and the paper gives only loudness as their difference, so the deviant differs by intensity alone. The paper does not give the tone frequency."
         },
         {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Passive auditory oddball",
-              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Passive auditory oddball",
-              "quote": "The rare (oddball) tone occurred in the remaining 20% of trials, presented at 70 dB for 100 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "450-550",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Passive auditory oddball",
-              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_trials",
           "value": "350",
           "unit": "trials",
@@ -857,7 +824,7 @@
         }
       ],
       "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent cartoon is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
-      "notes": "Not stated in the paper: the tone frequency (the paper says the tones were those of ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv lines 13, 20 and 56 (sub-012, sub-019, sub-055) give the reason for the 3 missing recordings as 'Experimenter error', and participants.json line 25 lists 'experimenter error' as a category, where the paper says equipment error (trigger code or headphone malfunction); the log for sub-019 and sub-055 names a headphone error. participants.tsv line 85 (sub-084) says that after a playback failure 'the E-prime software is and will be used to run TONE moving forward', where the paper says the tasks were run with Presentation."
+      "notes": "Not stated in the paper: the tone frequency (the paper says the tones were those of ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv lines 13, 20 and 56 (sub-012, sub-019, sub-055) give the reason for the 3 missing recordings as 'Experimenter error', and participants.json line 25 lists 'experimenter error' as a category, where the paper says equipment error (trigger code or headphone malfunction); the log for sub-019 and sub-055 names a headphone error. participants.tsv line 85 (sub-084) says that after a playback failure 'the E-prime software is and will be used to run TONE moving forward', where the paper says the tasks were run with Presentation. Timing: stimulus duration 100 ms; between stimuli 450-550 ms."
     },
     {
       "task_label": "Active visual oddball",
@@ -1239,34 +1206,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "Each letter was presented for 200 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "The interstimulus interval was 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "200, in 5 blocks",
           "unit": "trials",
@@ -1555,7 +1494,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: how the target letter is announced at the start of a block, the response deadline, any instruction about speed or accuracy, feedback, and practice. The paper does not name the P3; it calls the measures of this task and the auditory one well-established ERP indices. Dataset: participants.tsv lines 118-121 (sub-117 to sub-120) note 'Practice trials for VO not included in recording', so there were practice trials, which the paper does not mention. participants.tsv line 127 (sub-126) gives the reason for the one missing recording as 'VO not collected due to lack of time during session', where the paper says early departure."
+      "notes": "Not stated in the paper: how the target letter is announced at the start of a block, the response deadline, any instruction about speed or accuracy, feedback, and practice. The paper does not name the P3; it calls the measures of this task and the auditory one well-established ERP indices. Dataset: participants.tsv lines 118-121 (sub-117 to sub-120) note 'Practice trials for VO not included in recording', so there were practice trials, which the paper does not mention. participants.tsv line 127 (sub-126) gives the reason for the one missing recording as 'VO not collected due to lack of time during session', where the paper says early departure. Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     },
     {
       "task_label": "Simple visual search",
@@ -1991,34 +1930,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "Each stimuli array was presented for 500 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "900-1100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "The interstimulus interval was 900–1100 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "320, in 8 blocks",
           "unit": "trials",
@@ -2321,7 +2232,7 @@
         }
       ],
       "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and in the opposite half of the screen, with its own top or bottom gap, so that on some trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
-      "notes": "Not stated in the paper: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The paper warns that the experimenter did not regularly remind participants who moved their eyes toward the target, so saccades are present for some participants. Dataset: participants.json lines 69-79 swap the descriptions of the noisy-channel columns: NumBadChannels_Flanker and BadChannels_Flanker are described as the Visual Search task and NumBadChannels_VisualSearch and BadChannels_VisualSearch as the Flanker task. The values follow the column names: the counts in participants.tsv reproduce the paper's Table 1 for each task."
+      "notes": "Not stated in the paper: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The paper warns that the experimenter did not regularly remind participants who moved their eyes toward the target, so saccades are present for some participants. Dataset: participants.json lines 69-79 swap the descriptions of the noisy-channel columns: NumBadChannels_Flanker and BadChannels_Flanker are described as the Visual Search task and NumBadChannels_VisualSearch and BadChannels_VisualSearch as the Flanker task. The values follow the column names: the counts in participants.tsv reproduce the paper's Table 1 for each task. Timing: stimulus duration 500 ms; between trials 900-1100 ms."
     },
     {
       "task_label": "Flanker",
@@ -2739,34 +2650,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "Each array was presented for 200 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "The interstimulus interval was 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "400, in 10 blocks",
           "unit": "trials",
@@ -3038,7 +2921,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the response deadline, which buttons of the controller were used, any instruction about speed or accuracy, the message when the error rate is between 10 and 20%, and practice. Dataset: participants.json lines 69-79 swap the descriptions of the Flanker and Visual Search noisy-channel columns (the values follow the column names and match the paper's Table 1). participants.tsv line 13 (sub-012) notes 'EOEC part of FL (starts around 10 secs and ends around 2:15)', which suggests an eyes-open and eyes-closed recording at the start of that participant's flanker file; the paper mentions no such recording. participants.tsv line 74 (sub-073) notes that the flanker task was ended early by researcher error."
+      "notes": "Not stated in the paper: the response deadline, which buttons of the controller were used, any instruction about speed or accuracy, the message when the error rate is between 10 and 20%, and practice. Dataset: participants.json lines 69-79 swap the descriptions of the Flanker and Visual Search noisy-channel columns (the values follow the column names and match the paper's Table 1). participants.tsv line 13 (sub-012) notes 'EOEC part of FL (starts around 10 secs and ends around 2:15)', which suggests an eyes-open and eyes-closed recording at the start of that participant's flanker file; the paper mentions no such recording. participants.tsv line 74 (sub-073) notes that the flanker task was ended early by researcher error. Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     }
   ]
 }

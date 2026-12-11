@@ -162,11 +162,15 @@ the events of a run.
 Three more things complete the description of a game. They are not classification axes
 but they are needed to compare two tasks or to rebuild one.
 
-- **Settings** name the quantities a study chooses when it runs the game: a retention
-  interval, a set size, the proportion of congruent trials. The model of a task in the
+- **Settings** name the quantities a study chooses when it runs the game: a set size,
+  the number of response options, the proportion of congruent trials. The model of a task in the
   catalog lists the names of the settings that studies vary, with no numbers, because
   the numbers differ from study to study. The model of the task in one paper gives the
-  values.
+  values. Times are not settings - how long a stimulus is shown, the gap before the next
+  trial, how long the participant has to respond, how long material is held: the trial
+  structure says whether the program or the participant sets the pace and whether a
+  response must come within a set time, a rule of the game says roughly how long material
+  is held, and the exact times belong to a dataset's event files, not to the model.
 - **Material** is one sentence saying what the stimuli are: "Color words (RED, BLUE)
   printed in ink of a matching or a different color."
 - **Combined games.** Some tasks give the player a second job, so a task can have more

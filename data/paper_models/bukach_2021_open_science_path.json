@@ -560,44 +560,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "300",
-          "unit": "ms (ERP CORE value)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            },
-            {
-              "source": "readme_n170",
-              "where": "README.md, line 4",
-              "quote": "The task design can be found in the publication by Kappenman et al.(2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465. Details of task are found in the supplementary materials."
-            }
-          ],
-          "reasoning": "The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1100-1300",
-          "unit": "ms, from the end of one image to the next image, fixation point only; the response falls inside it (ERP CORE value)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            },
-            {
-              "source": "readme_n170",
-              "where": "README.md, line 4",
-              "quote": "The task design can be found in the publication by Kappenman et al.(2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465. Details of task are found in the supplementary materials."
-            }
-          ],
-          "reasoning": "ERP CORE calls it an interstimulus interval; each image is answered on its own, so it is the time between trials. The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
-        {
           "setting": "number_of_trials",
           "value": "320 (80 per category), in blocks of 40",
           "unit": "trials (ERP CORE value)",
@@ -855,7 +817,7 @@
         }
       ],
       "game_model_limits": "The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond under a rule, while the catalog task it is a variant of codes passive viewing, so the game types differ. The face against car contrast, the comparison the N170 rests on, is irrelevant to the judgment and appears only in the stimulus categories.",
-      "notes": "The paper (Bukach et al. 2021) describes the PURSUE database and teaching program and gives no task procedure; it says that PURSUE used the ERP CORE experiment code, that the database holds six ERP CORE experiments, and that the database can therefore be used for replication assignments of the ERP CORE findings (section 3.1). The paper also says that in Phase 1 PURSUE implemented its experiments and data processing stream in Matlab, EEGlab and ERPlab, whereas the ERP CORE code was written in the commercial Presentation software (section 3.3). Whether PURSUE reran the ERP CORE program or reimplemented its design, and with what changes, is therefore not settled.The dataset README gives no procedure either and points to Kappenman et al. (2021) and its supplement. Answers that rest on the dataset files alone: the four image categories, the 40 codes per category, the correct/incorrect response codes, the sites, years and ages. Answers that rest on the ERP CORE supplement (the object/texture rule, the 300 ms image, the 1100-1300 ms interval, 320 trials in blocks of 40, the instructions, Ready-Set-Go screens, self-paced breaks) are only said to follow ERP CORE; whether PURSUE changed any of them is not stated. Not stated anywhere for PURSUE: the response device (ERP CORE used a gamepad), the monitor and viewing distance, practice, feedback, and the order of the tasks in the session. The sidecar lists the key \"27\" twice (task-FacePerception_events.json:43-44) and codes \"BtnPressed\" and \"BtnReleased\" as unknown button events. The link between this paper and the dataset is likely, not confirmed: the dataset's authors (Couperus, Bukach, Reed) are three of the paper's four authors and the dataset is a PURSUE task following ERP CORE, as the paper describes, but neither names the other. The paper gives the website as www.PursueERP.com; the README (README.md:4) writes pursureerp.com. The paper says the database holds over 300 data sets; participants.tsv lists 292 participants for this task. The paper does not name the three sites or the years 2017 and 2018, which come from the README."
+      "notes": "The paper (Bukach et al. 2021) describes the PURSUE database and teaching program and gives no task procedure; it says that PURSUE used the ERP CORE experiment code, that the database holds six ERP CORE experiments, and that the database can therefore be used for replication assignments of the ERP CORE findings (section 3.1). The paper also says that in Phase 1 PURSUE implemented its experiments and data processing stream in Matlab, EEGlab and ERPlab, whereas the ERP CORE code was written in the commercial Presentation software (section 3.3). Whether PURSUE reran the ERP CORE program or reimplemented its design, and with what changes, is therefore not settled.The dataset README gives no procedure either and points to Kappenman et al. (2021) and its supplement. Answers that rest on the dataset files alone: the four image categories, the 40 codes per category, the correct/incorrect response codes, the sites, years and ages. Answers that rest on the ERP CORE supplement (the object/texture rule, the 300 ms image, the 1100-1300 ms interval, 320 trials in blocks of 40, the instructions, Ready-Set-Go screens, self-paced breaks) are only said to follow ERP CORE; whether PURSUE changed any of them is not stated. Not stated anywhere for PURSUE: the response device (ERP CORE used a gamepad), the monitor and viewing distance, practice, feedback, and the order of the tasks in the session. The sidecar lists the key \"27\" twice (task-FacePerception_events.json:43-44) and codes \"BtnPressed\" and \"BtnReleased\" as unknown button events. The link between this paper and the dataset is likely, not confirmed: the dataset's authors (Couperus, Bukach, Reed) are three of the paper's four authors and the dataset is a PURSUE task following ERP CORE, as the paper describes, but neither names the other. The paper gives the website as www.PursueERP.com; the README (README.md:4) writes pursureerp.com. The paper says the database holds over 300 data sets; participants.tsv lists 292 participants for this task. The paper does not name the three sites or the years 2017 and 2018, which come from the README. Timing: stimulus duration 300 ms (ERP CORE value); between trials 1100-1300 ms, from the end of one image to the next image, fixation point only; the response falls inside it (ERP CORE value)."
     },
     {
       "task_label": "N400 word pair judgment (dataset label WordPR)",
@@ -1247,78 +1209,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "200 (prime and target)",
-          "unit": "ms (ERP CORE value)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "readme_n400",
-              "where": "README.md, line 4",
-              "quote": "The task design can be found in the publication by Kappenman et al.(2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465. Details of task are found in the supplementary materials."
-            }
-          ],
-          "reasoning": "The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "900-1100 (prime to target)",
-          "unit": "ms, blank but for the fixation point (ERP CORE value)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "Each word was centered at the fixation point, which was continuously visible. Each participant completed 120 trials, divided into blocks of 20."
-            },
-            {
-              "source": "readme_n400",
-              "where": "README.md, line 4",
-              "quote": "The task design can be found in the publication by Kappenman et al.(2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465. Details of task are found in the supplementary materials."
-            }
-          ],
-          "reasoning": "The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1400-1600",
-          "unit": "ms, from the end of the target word to the next prime, fixation point only; the response falls inside it (ERP CORE value)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "Each word was centered at the fixation point, which was continuously visible. Each participant completed 120 trials, divided into blocks of 20."
-            },
-            {
-              "source": "readme_n400",
-              "where": "README.md, line 4",
-              "quote": "The task design can be found in the publication by Kappenman et al.(2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465. Details of task are found in the supplementary materials."
-            }
-          ],
-          "reasoning": "The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
-        {
           "setting": "proportion_congruent",
           "value": ".5",
           "unit": "proportion of related pairs (ERP CORE value)",
@@ -1623,7 +1513,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper (Bukach et al. 2021) describes the PURSUE database and teaching program and gives no task procedure; it says that PURSUE used the ERP CORE experiment code, that the database holds six ERP CORE experiments, and that the database can therefore be used for replication assignments of the ERP CORE findings (section 3.1). The paper also says that in Phase 1 PURSUE implemented its experiments and data processing stream in Matlab, EEGlab and ERPlab, whereas the ERP CORE code was written in the commercial Presentation software (section 3.3). Whether PURSUE reran the ERP CORE program or reimplemented its design, and with what changes, is therefore not settled.The dataset README gives no procedure either and points to Kappenman et al. (2021) and its supplement. Answers that rest on the dataset files alone: that word primes and probes are related or unrelated, the two codes of each kind, the correct/incorrect response codes, the sites, years and ages. Answers that rest on the ERP CORE supplement (the relatedness rule, the red and green words, 200 ms words, the 900-1100 ms and 1400-1600 ms intervals, 120 trials in blocks of 20, half related, the instructions, Ready-Set-Go screens, self-paced breaks) are only said to follow ERP CORE; whether PURSUE changed any of them is not stated. Not stated anywhere for PURSUE: the response device (ERP CORE used a gamepad), practice, feedback, the word lists, and the order of the tasks in the session. The sidecar codes 110, 120, 210 and 220 as \"Unknown\" (task-WordPR_events.json), which neither source explains, and calls the target the \"Word Probe\". The link between this paper and the dataset is likely, not confirmed: the dataset's authors (Couperus, Bukach, Reed) are three of the paper's four authors and the dataset is a PURSUE task following ERP CORE, as the paper describes, but neither names the other. The paper gives the website as www.PursueERP.com; the README (README.md:4) writes pursureerp.com. The paper says the database holds over 300 data sets; participants.tsv lists 288 participants for this task. The paper does not name the three sites or the years 2017 and 2018, which come from the README."
+      "notes": "The paper (Bukach et al. 2021) describes the PURSUE database and teaching program and gives no task procedure; it says that PURSUE used the ERP CORE experiment code, that the database holds six ERP CORE experiments, and that the database can therefore be used for replication assignments of the ERP CORE findings (section 3.1). The paper also says that in Phase 1 PURSUE implemented its experiments and data processing stream in Matlab, EEGlab and ERPlab, whereas the ERP CORE code was written in the commercial Presentation software (section 3.3). Whether PURSUE reran the ERP CORE program or reimplemented its design, and with what changes, is therefore not settled.The dataset README gives no procedure either and points to Kappenman et al. (2021) and its supplement. Answers that rest on the dataset files alone: that word primes and probes are related or unrelated, the two codes of each kind, the correct/incorrect response codes, the sites, years and ages. Answers that rest on the ERP CORE supplement (the relatedness rule, the red and green words, 200 ms words, the 900-1100 ms and 1400-1600 ms intervals, 120 trials in blocks of 20, half related, the instructions, Ready-Set-Go screens, self-paced breaks) are only said to follow ERP CORE; whether PURSUE changed any of them is not stated. Not stated anywhere for PURSUE: the response device (ERP CORE used a gamepad), practice, feedback, the word lists, and the order of the tasks in the session. The sidecar codes 110, 120, 210 and 220 as \"Unknown\" (task-WordPR_events.json), which neither source explains, and calls the target the \"Word Probe\". The link between this paper and the dataset is likely, not confirmed: the dataset's authors (Couperus, Bukach, Reed) are three of the paper's four authors and the dataset is a PURSUE task following ERP CORE, as the paper describes, but neither names the other. The paper gives the website as www.PursueERP.com; the README (README.md:4) writes pursureerp.com. The paper says the database holds over 300 data sets; participants.tsv lists 288 participants for this task. The paper does not name the three sites or the years 2017 and 2018, which come from the README. Timing: stimulus duration 200 ms (prime and target) (ERP CORE value); between stimuli 900-1100 ms (prime to target), blank but for the fixation point (ERP CORE value); between trials 1400-1600 ms, from the end of the target word to the next prime, fixation point only; the response falls inside it (ERP CORE value)."
     }
   ]
 }

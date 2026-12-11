@@ -1110,18 +1110,6 @@
   ],
   "settings": [
     {
-      "setting": "retention_interval",
-      "definition": "Time between study and test, or sample and probe."
-    },
-    {
-      "setting": "stimulus_onset_asynchrony",
-      "definition": "Time from one stimulus onset to the next (prime to target, cue to target, task 1 to task 2)."
-    },
-    {
-      "setting": "presentation_duration",
-      "definition": "How long a stimulus is shown, played or applied; for a train of pulses, the length of one pulse."
-    },
-    {
       "setting": "reward_magnitude",
       "definition": "Size of a reward, loss, endowment or stake."
     },
@@ -1154,16 +1142,8 @@
       "definition": "Target-distractor or lure-target similarity."
     },
     {
-      "setting": "response_deadline",
-      "definition": "Time allowed to respond."
-    },
-    {
       "setting": "number_of_repetitions",
       "definition": "How many times a list or sequence is presented."
-    },
-    {
-      "setting": "interstimulus_interval",
-      "definition": "Blank time between two stimuli within a trial (prime and target, cue and feedback), or between the items of a stream that is not answered item by item (the tones of a passive oddball, a rapid sequence). Time between trials is `intertrial_interval`."
     },
     {
       "setting": "number_of_targets",
@@ -1188,10 +1168,6 @@
     {
       "setting": "feedback_reliability",
       "definition": "Share of feedback that is correct."
-    },
-    {
-      "setting": "delay_to_outcome",
-      "definition": "Time until a reward or outcome is delivered."
     },
     {
       "setting": "eccentricity",
@@ -1282,16 +1258,8 @@
       "definition": "How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot)."
     },
     {
-      "setting": "intertrial_interval",
-      "definition": "The time from the end of one trial to the start of the next. A trial ends with its last event: the response, the feedback or outcome that follows it, or the end of the display when no response is made. A trial starts with its first informative event: the first event that tells the participant something about that trial, such as a cue, an instruction, or the material to be acted on. Events that only announce or prepare for a trial (a fixation mark, a warning signal, a countdown) and periods of rest lie within the interval. In a task where each item is answered or scored on its own, this is the time between items. The time between two stimuli within a trial is `interstimulus_interval`."
-    },
-    {
       "setting": "movement_amplitude",
       "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
-    },
-    {
-      "setting": "response_delay",
-      "definition": "How long the response must be held back after a stimulus or cue: an instructed delay before a go signal, a minimum wait before a self-paced movement. The most time allowed is `response_deadline`."
     }
   ]
 }

@@ -89,10 +89,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-reward-probability">reward probability</a> | 0.25, 0.50, 0.75 (cues 1, 2, 3) | - | stated | Experiment 1, Method, Task: "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."<br>The paper gives the share of negative feedback for each cue (75%, 50%, 25%); the chance of a reward is the remainder. |
 | <a href="../tasks/vocabulary.html#setting-reward-magnitude">reward magnitude</a> | 0.10 | US dollars per correct guess | stated | Experiment 1, Method, Procedure: "Following the practice, participants were told that they would earn $0.10 for each correct guess." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 240 in six blocks of 40, after a practice block of 40 | trials | stated | Experiment 1, Method, Procedure: "The actual experiment consisted of six blocks of 40 trials (240 total trials) with each block initiated by the participant."<br>Experiment 1, Method, Procedure: "To become familiar with the task, participants were given a practice block consisting of 40 trials, and were instructed to guess which door hid a prize." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1000 (cue) | ms | stated | Experiment 1, Method, Task: "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1000 (feedback) | ms | stated | Experiment 1, Method, Task: "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms." |
-| <a href="../tasks/vocabulary.html#setting-delay-to-outcome">delay to outcome</a> | 500 (response to feedback) | ms | stated | Experiment 1, Method, Task: "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms." |
-| <a href="../tasks/vocabulary.html#setting-intertrial-interval">intertrial interval</a> | 1000 (feedback offset to next cue) | ms | stated | Experiment 1, Method, Task: "The interval between offset of the feedback stimulus and the following cue was 1000 ms." |
 
 ### Procedure, manipulations and measurements
 
@@ -149,7 +145,7 @@ The outcome is set in advance whatever door is picked, so nothing can be learned
 
 ### Notes
 
-Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12.
+Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12. Timing: stimulus duration 1000 ms (cue); stimulus duration 1000 ms (feedback); delay to outcome 500 ms (response to feedback); between trials 1000 ms (feedback offset to next cue).
 
 ## Balloon guessing task with block-wise reward frequency (Experiment 2)
 
@@ -202,10 +198,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-reward-probability">reward probability</a> | 0.25, 0.50, 0.75 (one per block) | - | stated | Experiment 2, Method, Task: "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block." |
 | <a href="../tasks/vocabulary.html#setting-reward-magnitude">reward magnitude</a> | 3 | cents | stated | Experiment 2, Method, Task: "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."<br>Experiment 2, Method, Task: "stimuli indicated that the balloon they chose on that trial contained 3 cents or 0 cents, respectively." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 480 in three blocks of 160 | trials | stated | Experiment 2, Method, Task: "Participants engaged in three blocks of 160 trials each; in each block, positive feedback was delivered (at random, with replacement) on either 25%, 50%, or 75% of the trials on that block." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1 (display with the asterisk at the chosen balloon) | s | stated | Experiment 2, Method, Task: "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk" |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1 (feedback) | s | stated | Experiment 2, Method, Task: "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus." |
-| <a href="../tasks/vocabulary.html#setting-delay-to-outcome">delay to outcome</a> | 1 (response to feedback, filled by the asterisk display) | s | inferred | Experiment 2, Method, Task: "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"<br>Experiment 2, Method, Task: "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."<br>The asterisk display replaces the balloons at the response and lasts 1 s; the feedback follows its offset. |
-| <a href="../tasks/vocabulary.html#setting-intertrial-interval">intertrial interval</a> | 0.5 (feedback offset to the next balloons) | s | stated | Experiment 2, Method, Task: "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."<br>The paper calls it the interstimulus interval; it runs from the end of one trial to the start of the next. |
 
 ### Procedure, manipulations and measurements
 
@@ -264,7 +256,7 @@ The feedback is random whatever balloon is picked, so nothing can be learned abo
 
 ### Notes
 
-Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block.
+Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block. Timing: stimulus duration 1 s (display with the asterisk at the chosen balloon); stimulus duration 1 s (feedback); delay to outcome 1 s (response to feedback, filled by the asterisk display); between trials 0.5 s (feedback offset to the next balloons).
 
 ## Visual oddball counting task (Experiment 2 control, footnote 2)
 
@@ -312,8 +304,6 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 0.10 | - | stated | Experiment 2, Method, footnote 2: "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials" |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1 | s | stated | Experiment 2, Method, footnote 2: "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)." |
-| <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 0.5 | s | stated | Experiment 2, Method, footnote 2: "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."<br>The paper calls it the intertrial stimulus interval; the symbols are counted, not answered one by one, so it is the interstimulus interval. |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 400 in two blocks of 200 | trials | stated | Experiment 2, Method, footnote 2: "The oddball task consisted of two blocks of 200 trials each." |
 
 ### Procedure, manipulations and measurements
@@ -352,7 +342,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Described only in footnote 2. Not stated: the instructions, whether and when the count was reported, the symbols' colour, size and place, the order of trials, what was analysed, and any result. Half the participants did the oddball task first.
+Described only in footnote 2. Not stated: the instructions, whether and when the count was reported, the symbols' colour, size and place, the order of trials, what was analysed, and any result. Half the participants did the oddball task first. Timing: stimulus duration 1 s; between stimuli 0.5 s.
 
 ## Checker notes
 

@@ -567,6 +567,11 @@
               "source": "paper",
               "where": "Methods, Multi-source interference task (MSIT)",
               "quote": "Sixteen sets of predefined stimuli sequences were prepared with the use of the OptimizeX genetic algorithm"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Multi-source interference task (MSIT)",
+              "quote": "(on average: ~1,804 ms from all sets)"
             }
           ],
           "reasoning": "Each display lasts 1 s and the program sets a jittered interval from predefined sequences, so the program sets the pace; the paper does not say that a trial moves on whether or not the participant responds, so fixed_time_trials is inferred. Congruent and incongruent trials are mixed in optimized sequences with at most 4 of one condition in a row."
@@ -621,39 +626,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "1000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "about 1000-8140, mean about 1804",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "(on average: ~1,804 ms from all sets)"
-            }
-          ],
-          "reasoning": "The upper and lower limits are in the same sentence as the 1000 ms display time, joined by a dash character in the extracted text, so only its first part is quoted. The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
         {
           "setting": "number_of_trials",
           "value": "166 (two runs of 83), balanced between congruent and incongruent",
@@ -1019,7 +991,7 @@
         }
       ],
       "game_model_limits": "On incongruent trials two things oppose the correct key at once: the two flanking digits name another key, and the odd digit sits at a position that favours a different key. The model can give only one competitor, the flanking digits, so the conflict from position is left unsaid (a proposed value, several_competitors).",
-      "notes": "Not stated in the paper: the instruction on speed and accuracy for the MSIT, whether feedback was given in the recorded runs, the response deadline, the key layout of the numeric keypad and of the response grip, and the exact ISI distribution. The paper's text gives 122 as an example of a congruent trial while its list of trials gives 100, 020 and 003; the list is taken here. The paper's own note says the fMRI version for five participants (sub_01, sub_20, sub_33, sub_60, sub_78) was built without the limit of 4 same-condition trials in a row. In the fMRI session the MSIT came after the resting-state recording; the paper lists MSIT and Sternberg training together before the rest recording there. The dataset sidecar task-msit_events.json agrees with Table 5 of the paper (S 1-3 responses, S 4 FS (incongruent), S 5 00 (congruent), S 10 break); no disagreement with the paper was found in it."
+      "notes": "Not stated in the paper: the instruction on speed and accuracy for the MSIT, whether feedback was given in the recorded runs, the response deadline, the key layout of the numeric keypad and of the response grip, and the exact ISI distribution. The paper's text gives 122 as an example of a congruent trial while its list of trials gives 100, 020 and 003; the list is taken here. The paper's own note says the fMRI version for five participants (sub_01, sub_20, sub_33, sub_60, sub_78) was built without the limit of 4 same-condition trials in a row. In the fMRI session the MSIT came after the resting-state recording; the paper lists MSIT and Sternberg training together before the rest recording there. The dataset sidecar task-msit_events.json agrees with Table 5 of the paper (S 1-3 responses, S 4 FS (incongruent), S 5 00 (congruent), S 10 break); no disagreement with the paper was found in it. Timing: stimulus duration 1000 ms; between trials about 1000-8140 ms, mean about 1804."
     },
     {
       "task_label": "Sternberg memory task (dataset label sternberg)",
@@ -1427,34 +1399,6 @@
           "reasoning": "24 sets of each size are listed; 144 probes is 48 sets times 3 probes."
         },
         {
-          "setting": "interstimulus_interval",
-          "value": "800-1800 in 200 ms steps",
-          "unit": "ms between probes",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Sternberg memory task",
-              "quote": "The interval between the probe presentations was set to the range of 800–1800 ms (in increments of 200 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1300-2800 in 100 ms steps",
-          "unit": "ms between trials",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Sternberg memory task",
-              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "target_probability",
           "value": "balanced (about 0.5)",
           "unit": "share of probes in the set",
@@ -1752,7 +1696,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated in the text: how long the memory set, the retention period and each probe are shown (Fig. 5 shows a sample trial but its timings are not in the extracted text), whether a probe waits for the response, whether the 4-letter and 8-letter sets are blocked or mixed, whether a probe can repeat a letter or an earlier probe, whether feedback was given, and accuracy. The memory sets are written with a plus sign in the middle (K W + C F), read here as a string shown at once; this is inferred from the word string. Dataset disagreement: task-sternberg_events.json line 28 describes the trial_type level response as 'Response to the stimulus: 1, 2 or 3', while the paper (Methods, Sternberg memory task, and Table 5) gives two responses, true and not true; the sidecar's event_type levels (lines 14-20) agree with Table 5."
+      "notes": "Not stated in the text: how long the memory set, the retention period and each probe are shown (Fig. 5 shows a sample trial but its timings are not in the extracted text), whether a probe waits for the response, whether the 4-letter and 8-letter sets are blocked or mixed, whether a probe can repeat a letter or an earlier probe, whether feedback was given, and accuracy. The memory sets are written with a plus sign in the middle (K W + C F), read here as a string shown at once; this is inferred from the word string. Dataset disagreement: task-sternberg_events.json line 28 describes the trial_type level response as 'Response to the stimulus: 1, 2 or 3', while the paper (Methods, Sternberg memory task, and Table 5) gives two responses, true and not true; the sidecar's event_type levels (lines 14-20) agree with Table 5. Timing: between stimuli 800-1800 ms in 200 ms steps between probes; between trials 1300-2800 ms in 100 ms steps between trials."
     },
     {
       "task_label": "Resting state, eyes open then closed (EEG) and eyes closed (fMRI) (dataset label rest)",

@@ -277,7 +277,6 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-presentation-rate">presentation rate</a> | 5 | images per second | stated | Methods, RSVP: "The images were presented at 5 Hz (200 ms per image)" |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 200 | ms per image | stated | Methods, RSVP: "The images were presented at 5 Hz (200 ms per image)" |
 | <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 0.01, 0.03, 0.05, 0.07, 0.09 or 0.11 | one value per block, randomly assigned | stated | Methods, RSVP: "In addition to target class, target probability varied across each block. Six target probability values (0.01, 0.03, 0.05, 0.07, 0.09, and 0.11), one for each block, were randomly assigned at the beginning of the task." |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 10 | min per block, 6 blocks | stated | Methods, RSVP: "The RSVP task consisted of 6 blocks of 10 min each (to mirror the driving task)." |
 
@@ -327,7 +326,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Not stated: the response device (only 'a button'), any feedback, any emphasis on speed or accuracy (the Discussion mentions a speed-accuracy tradeoff), the number of images per block, whether the 'blink' screen is counted as part of the 10 s, and how many target images each class had. Before the analyses, accuracy, RT and duration were normalized for the perceptual difficulty of each target image, and RT and duration were adjusted for target probability (per Methods; the Results say all three were normalized for both). This task is not in datasets on004118 or on004120; the on004120 README names a Guard Duty task as the task counterbalanced with driving (README.md:58-59), which differs from the paper.
+Not stated: the response device (only 'a button'), any feedback, any emphasis on speed or accuracy (the Discussion mentions a speed-accuracy tradeoff), the number of images per block, whether the 'blink' screen is counted as part of the 10 s, and how many target images each class had. Before the analyses, accuracy, RT and duration were normalized for the perceptual difficulty of each target image, and RT and duration were adjusted for target probability (per Methods; the Results say all three were normalized for both). This task is not in datasets on004118 or on004120; the on004120 README names a Guard Duty task as the task counterbalanced with driving (README.md:58-59), which differs from the paper. Timing: stimulus duration 200 ms per image.
 
 ## Checker notes
 

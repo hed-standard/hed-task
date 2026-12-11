@@ -431,7 +431,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -452,7 +453,7 @@
               "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
             }
           ],
-          "reasoning": "A trial ends at the choice or at the 4,000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or blocked, so neither value is given."
+          "reasoning": "A trial ends at the choice or at the 4,000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or blocked, so neither value is given. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -575,82 +576,6 @@
             }
           ],
           "reasoning": "The test count is stated. Table 1 gives a number of trials that varies between participants without saying which phase it counts; since the test is fixed at 120, it is taken to be the number of training trials, which suggests training ran to a criterion that the paper does not give."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "training 300-700, jittered; test 500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "All training trials began with a jittered intertrial interval (ITI) between 300 and 700 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Trials in the test phase began with an ITI of 500 ms."
-            }
-          ],
-          "reasoning": "The paper calls it the ITI that begins each trial; what is shown during it is not said."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "character pair up to 4000, removed at the choice; feedback 500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
-            },
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
-            },
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "4000 in training and test",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "If the participant failed to make a choice within the 4,000 ms, “no response detected” was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Stimuli were presented for a maximum of 4,000 ms and disappeared as soon as a choice was made."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "50-100, jittered, from the button press to the feedback",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Japanese Hiragana characters shown in pairs, the assignment of character sets pseudo-random; the words correct or incorrect as feedback.",
@@ -1026,7 +951,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: how training ended (Table 1 gives a number of trials that varies between participants, which suggests a performance criterion, but no criterion, block length or maximum is given), whether the training pairs were mixed or blocked and whether the better character's side was randomized, what was shown during the intertrial interval, the response device and hand, the display, practice, the instructions and what participants were told about the feedback, payment for the visit, and the length of the session. The phrase different pseudo-randomly assigned character sets is not explained; it is read as the characters differing between participants. The paper reanalyzes the data of Cavanagh, Bismark et al. (2011) and does not mention the two 6-minute rest recordings; they are known only from the README of dataset on003478, which says one was recorded right after EEG hook-up and one after the task, about an hour later, in instructed one-minute spans of eyes open or closed. They are placed in the session from that file and are not modeled. When the structured clinical interview of the high-BDI group took place, relative to the EEG visit, is not stated. The PMID is taken from the dataset_description.json of the datasets. Where the dataset files differ from the paper: (1) on003478 README.md line 3 says the excluded participant 544 had unstable BDI between mass assessment and lab assessment over 1-4 months, while the paper gives 2-14 weeks between mass survey and experimental assessment; (2) participants.tsv line 4 of both datasets (sub-003, Original_ID 509) has BDI 7 in a participant who by BDI and sex belongs to the control group, while the paper says controls had BDI below 7; (3) on003474 README.md line 3 says 122 participants against the paper's 121, but the same line says participant 544 was not used, which accounts for the difference. The README also warns that HEOG and VEOG may be swapped and that some channels were already interpolated; the paper does not mention EOG channels."
+      "notes": "Not stated in the paper: how training ended (Table 1 gives a number of trials that varies between participants, which suggests a performance criterion, but no criterion, block length or maximum is given), whether the training pairs were mixed or blocked and whether the better character's side was randomized, what was shown during the intertrial interval, the response device and hand, the display, practice, the instructions and what participants were told about the feedback, payment for the visit, and the length of the session. The phrase different pseudo-randomly assigned character sets is not explained; it is read as the characters differing between participants. The paper reanalyzes the data of Cavanagh, Bismark et al. (2011) and does not mention the two 6-minute rest recordings; they are known only from the README of dataset on003478, which says one was recorded right after EEG hook-up and one after the task, about an hour later, in instructed one-minute spans of eyes open or closed. They are placed in the session from that file and are not modeled. When the structured clinical interview of the high-BDI group took place, relative to the EEG visit, is not stated. The PMID is taken from the dataset_description.json of the datasets. Where the dataset files differ from the paper: (1) on003478 README.md line 3 says the excluded participant 544 had unstable BDI between mass assessment and lab assessment over 1-4 months, while the paper gives 2-14 weeks between mass survey and experimental assessment; (2) participants.tsv line 4 of both datasets (sub-003, Original_ID 509) has BDI 7 in a participant who by BDI and sex belongs to the control group, while the paper says controls had BDI below 7; (3) on003474 README.md line 3 says 122 participants against the paper's 121, but the same line says participant 544 was not used, which accounts for the difference. The README also warns that HEOG and VEOG may be swapped and that some channels were already interpolated; the paper does not mention EOG channels. Timing: between trials training 300-700, jittered; test 500 ms; stimulus duration character pair up to 4000, removed at the choice; feedback 500 ms; response deadline 4000 ms in training and test; delay to outcome 50-100 ms, jittered, from the button press to the feedback."
     },
     {
       "task_label": "Rest with eyes open and closed in one-minute spans (dataset label Rest)",

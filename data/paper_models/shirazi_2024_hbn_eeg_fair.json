@@ -1046,6 +1046,11 @@
               "source": "langer_2017",
               "where": "Paradigm #2, Stimuli & Experimental Design",
               "quote": "Across trials, we randomly varied foreground contrast"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
             }
           ],
           "reasoning": "From Langer 2017: timed trials with the conditions mixed at random."
@@ -1124,20 +1129,6 @@
           "reasoning": "From Langer 2017."
         },
         {
-          "setting": "presentation_duration",
-          "value": "2400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "foreground and surround stimuli were simultaneously presented for 2,400 ms"
-            }
-          ],
-          "reasoning": "From Langer 2017."
-        },
-        {
           "setting": "stimulus_frequency",
           "value": "25",
           "unit": "Hz flicker",
@@ -1169,25 +1160,6 @@
             }
           ],
           "reasoning": "From Langer 2017; the dataset sidecar gives 0, 1/3, 2/3 and 1 instead."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000",
-          "unit": "ms (an interval of 500, then the fixation spot alone for 500)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
-            }
-          ],
-          "reasoning": "From Langer 2017, which gives an inter-trial interval of 500 ms and, separately, 500 ms of the fixation spot alone at the start of each trial. The spot only prepares for the gratings, so it is counted in the time between trials. The value is the sum of the two stated durations."
         },
         {
           "setting": "eccentricity",
@@ -1372,7 +1344,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Shirazi 2024 gives only the four flashing disks, the contrasting background and the two runs of about 3.6 min; timing, contrasts, flicker rate and the fixation instruction are from Langer 2017. Dataset file task-surroundSupp_events.json lines 53-56 give foreground contrasts 0, 1/3, 2/3 and 1 (and its HED keys on lines 60-61 are 0.3 and 0.6), where Langer 2017 gives 0, 30, 60 and 100 %. Its stimulus_cond levels (lines 68-70) are three conditions - parallel opposite-phase, parallel in-phase and orthogonal background - which do not match Langer's surround contrast by orientation design."
+      "notes": "Shirazi 2024 gives only the four flashing disks, the contrasting background and the two runs of about 3.6 min; timing, contrasts, flicker rate and the fixation instruction are from Langer 2017. Dataset file task-surroundSupp_events.json lines 53-56 give foreground contrasts 0, 1/3, 2/3 and 1 (and its HED keys on lines 60-61 are 0.3 and 0.6), where Langer 2017 gives 0, 30, 60 and 100 %. Its stimulus_cond levels (lines 68-70) are three conditions - parallel opposite-phase, parallel in-phase and orthogonal background - which do not match Langer's surround contrast by orientation design. Timing: stimulus duration 2400 ms; between trials 1000 ms (an interval of 500, then the fixation spot alone for 500)."
     },
     {
       "task_label": "Movie Watching (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent)",
@@ -2388,6 +2360,26 @@
               "source": "langer_2017",
               "where": "Paradigm #4, Task Overview",
               "quote": "the change detection task which is performed continuously in long, uninterrupted blocks"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "value, HED, right_target",
+              "quote": "((Def/right-target), Duration/1600 ms), (Delay/1600 ms, (Def/right-comeback), Duration/800 ms)"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "for the first 400 ms of the inter-target interval"
+            },
+            {
+              "source": "dataset_sidecar_ccd",
+              "where": "feedback, Levels",
+              "quote": "\"smiley_face\": \"A green smiley face would show at the middle of the screen for 400 ms\""
             }
           ],
           "reasoning": "One unbroken stream per block with responses recorded throughout; the two kinds of change come in random order."
@@ -2487,58 +2479,6 @@
             }
           ],
           "reasoning": "From Langer 2017."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2.8, 4.4 or 6",
-          "unit": "s (inter-target interval)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "an inter-target interval of 2.8, 4.4 or 6 s"
-            }
-          ],
-          "reasoning": "From Langer 2017, which calls it the inter-target interval; each change is answered on its own. Shirazi 2024 says only 'a randomly selected time'."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "2400 (1600 ramp up + 800 return)",
-          "unit": "ms (contrast change)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "value, HED, right_target",
-              "quote": "((Def/right-target), Duration/1600 ms), (Delay/1600 ms, (Def/right-comeback), Duration/800 ms)"
-            }
-          ],
-          "reasoning": "From Langer 2017 and the sidecar."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "400",
-          "unit": "ms (feedback face)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "for the first 400 ms of the inter-target interval"
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "feedback, Levels",
-              "quote": "\"smiley_face\": \"A green smiley face would show at the middle of the screen for 400 ms\""
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "stimulus_frequency",
@@ -2823,7 +2763,7 @@
         }
       ],
       "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger in one response; the model can only say classify, the nearest value (proposed rule_asks value detect_and_classify). The voice warning after three misses in a row has no feedback value (proposed streak_warning).",
-      "notes": "Shirazi 2024 gives the display, the left-right identification, the speed instruction and the smiley or sad face; block counts, timing, contrasts, flicker rates and the voice warning are from Langer 2017. Shirazi does not say whether there was practice. Dataset file task-contrastChangeDetection_events.json lines 52-53 say the smiley is green and the sad face red, which neither paper states; line 64 gives the disk radius as 6 degrees, agreeing with Langer's outer radius."
+      "notes": "Shirazi 2024 gives the display, the left-right identification, the speed instruction and the smiley or sad face; block counts, timing, contrasts, flicker rates and the voice warning are from Langer 2017. Shirazi does not say whether there was practice. Dataset file task-contrastChangeDetection_events.json lines 52-53 say the smiley is green and the sad face red, which neither paper states; line 64 gives the disk radius as 6 degrees, agreeing with Langer's outer radius. Timing: between trials 2.8, 4.4 or 6 s (inter-target interval); stimulus duration 2400 ms (1600 ramp up + 800 return) (contrast change); stimulus duration 400 ms (feedback face)."
     },
     {
       "task_label": "Sequence Learning (dataset labels seqLearning6target, seqLearning8target)",
@@ -3186,6 +3126,16 @@
               "source": "langer_2017",
               "where": "Paradigm #5, Stimuli & Experimental Design",
               "quote": "There was no restriction on the time provided to report the recalled sequence"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "Stimuli were presented (and gradually faded out) for 200 ms"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "with an inter-stimulus interval of 1,300 ms"
             }
           ],
           "reasoning": "From Langer 2017: presentation is timed, reproduction is at the participant's pace."
@@ -3287,34 +3237,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "Stimuli were presented (and gradually faded out) for 200 ms"
-            }
-          ],
-          "reasoning": "From Langer 2017."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "1300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "with an inter-stimulus interval of 1,300 ms"
-            }
-          ],
-          "reasoning": "From Langer 2017; the flashes are not answered one by one."
         },
         {
           "setting": "eccentricity",
@@ -3526,7 +3448,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Shirazi 2024 gives 10 flashes over 8 places, or 7 over 6 for participants under 8; Langer 2017 gives 8 flashes over 6 places for participants 8 and under. Shirazi wins here. The response timestamps were not recorded, so only the reproduced sequences are available. Timing, training and the absence of feedback are from Langer 2017. Dataset file task-seqLearning8target_events.json lines 24-39 describe each dot as 'turned black', while its HED definitions (lines 117-124) and Langer 2017 give filled white circles; line 103 describes target_count as 'The number of target circles in the sequence', but 6 and 8 are the numbers of possible places, not the sequence lengths."
+      "notes": "Shirazi 2024 gives 10 flashes over 8 places, or 7 over 6 for participants under 8; Langer 2017 gives 8 flashes over 6 places for participants 8 and under. Shirazi wins here. The response timestamps were not recorded, so only the reproduced sequences are available. Timing, training and the absence of feedback are from Langer 2017. Dataset file task-seqLearning8target_events.json lines 24-39 describe each dot as 'turned black', while its HED definitions (lines 117-124) and Langer 2017 give filled white circles; line 103 describes target_count as 'The number of target circles in the sequence', but 6 and 8 are the numbers of possible places, not the sequence lengths. Timing: stimulus duration 200 ms; between stimuli 1300 ms."
     },
     {
       "task_label": "Symbol Search (dataset label symbolSearch)",

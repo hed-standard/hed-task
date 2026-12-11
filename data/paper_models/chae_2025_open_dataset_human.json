@@ -361,6 +361,11 @@
               "source": "paper",
               "where": "Technical Validation, Data processing",
               "quote": "Epochs from trials in which the participant’s response time exceeded 5 s"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Food categorisation task with EEG recording",
+              "quote": "after which the food image appeared alongside the fixation cross for 2 s. The participants were then shown a question prompt corresponding to the trial type"
             }
           ],
           "reasoning": "The three attributes are mixed within blocks (stated). No response deadline is stated; that trials with responses slower than 5 s exist and are flagged in the events file and excluded in the analysis suggests the response screen waited for the key press, so the trial is taken as ending with the response (inferred from the dataset sidecar and the paper's exclusion rule)."
@@ -404,48 +409,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "2",
-          "unit": "s (food image, before the prompt)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food categorisation task with EEG recording",
-              "quote": "after which the food image appeared alongside the fixation cross for 2 s"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "2",
-          "unit": "s (food image onset to prompt onset)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food categorisation task with EEG recording",
-              "quote": "after which the food image appeared alongside the fixation cross for 2 s. The participants were then shown a question prompt corresponding to the trial type"
-            }
-          ],
-          "reasoning": "The prompt follows the 2 s viewing period; the paper does not say whether a gap separates them."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1",
-          "unit": "s (fixation cross that opens each trial)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food categorisation task with EEG recording",
-              "quote": "Each trial started with the presentation of a fixation cross for 1 s"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "360, in six blocks of 60",
@@ -763,7 +726,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that a prompt after the image names which of three attributes to judge, that the three attributes are mixed at random within blocks, or that the yes/no key mapping changes at random from trial to trial; that is only in the procedure, the manipulations and the settings.",
-      "notes": "Not stated in the paper: a response deadline (the dataset sidecar flags responses slower than 5 s, and the analysis drops them), any feedback, whether the image stays on screen during the prompt, and the time from the response to the next fixation cross. The sidecar calls the willingness-to-eat trial type decision. Dataset files that differ from the paper: (1) on007012 participants.json lines 12-14 code gender 1 as Male and 2 as Female, and participants.tsv then has 84 participants coded 1 and 32 coded 2, which would be 84 male and 32 female; the paper says 84 identified as female and 32 as male, so the codes or the labels in the dataset are swapped. (2) README.md line 35 says the derivatives hold cleaned EEG for 110 participants, with seven excluded; the paper (Data Records) says the derivatives folder holds the cleaned recordings for all subjects. (3) README.md line 25 cites the 2025 bioRxiv preprint; the model cites the published paper (Scientific Data 2026). The README, the events sidecar and participants.tsv otherwise agree with the paper (two sessions, 2 s images, yes/no on three attributes, six blocks of 60, 360 trials, seven participants marked for exclusion with the reasons the paper gives)."
+      "notes": "Not stated in the paper: a response deadline (the dataset sidecar flags responses slower than 5 s, and the analysis drops them), any feedback, whether the image stays on screen during the prompt, and the time from the response to the next fixation cross. The sidecar calls the willingness-to-eat trial type decision. Dataset files that differ from the paper: (1) on007012 participants.json lines 12-14 code gender 1 as Male and 2 as Female, and participants.tsv then has 84 participants coded 1 and 32 coded 2, which would be 84 male and 32 female; the paper says 84 identified as female and 32 as male, so the codes or the labels in the dataset are swapped. (2) README.md line 35 says the derivatives hold cleaned EEG for 110 participants, with seven excluded; the paper (Data Records) says the derivatives folder holds the cleaned recordings for all subjects. (3) README.md line 25 cites the 2025 bioRxiv preprint; the model cites the published paper (Scientific Data 2026). The README, the events sidecar and participants.tsv otherwise agree with the paper (two sessions, 2 s images, yes/no on three attributes, six blocks of 60, 360 trials, seven participants marked for exclusion with the reasons the paper gives). Timing: stimulus duration 2 s (food image, before the prompt); onset to onset 2 s (food image onset to prompt onset); between trials 1 s (fixation cross that opens each trial)."
     },
     {
       "task_label": "Healthiness, tastiness and willingness to eat ratings",
@@ -1364,7 +1327,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "blocked_trials"
+            "blocked_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1380,7 +1344,7 @@
               "quote": "Block order was randomised for each participant."
             }
           ],
-          "reasoning": "A no-go trial ends after 2 s without a response, so the program sets the pace (inferred from the figure caption). Each go/no-go assignment is run in its own block."
+          "reasoning": "A no-go trial ends after 2 s without a response, so the program sets the pace (inferred from the figure caption). Each go/no-go assignment is run in its own block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1456,34 +1420,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1",
-          "unit": "s (fixation cross)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food go/no-go task",
-              "quote": "A fixation cross was presented for 1 s between trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "2",
-          "unit": "s",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "either responded as quickly as possible with a keyboard press for Go foods or withheld any responses (2 s) for the No-go foods."
-            }
-          ],
-          "reasoning": "The caption gives 2 s as the time a response is withheld on a no-go trial; that the same window limits a go response is an inference."
         },
         {
           "setting": "number_of_distinct_items",
@@ -1684,7 +1620,7 @@
       "recording": [],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: how long the food image stays on screen on a go trial, whether a go response ends the trial, the response deadline on go trials, and the measures analysed. The paper numbers the blocks (healthy go first, then tasty go, then both reversed) but also says block order was randomised; the model takes the order as random. The behavioural file of this task is task-gonogo_beh.tsv in the dataset (README.md line 33); the label gonogo is not in the dataset summary."
+      "notes": "Not stated: how long the food image stays on screen on a go trial, whether a go response ends the trial, the response deadline on go trials, and the measures analysed. The paper numbers the blocks (healthy go first, then tasty go, then both reversed) but also says block order was randomised; the model takes the order as random. The behavioural file of this task is task-gonogo_beh.tsv in the dataset (README.md line 33); the label gonogo is not in the dataset summary. Timing: between trials 1 s (fixation cross); response deadline 2 s."
     },
     {
       "task_label": "Paired food choice task",
@@ -1928,20 +1864,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1",
-          "unit": "s (fixation cross)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paired food choice task",
-              "quote": "A fixation cross was presented for 1 s between each trial."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "25 food photographs per participant, taken from those they rated over 50 for willingness to eat in Session 1 (topped up with the next highest rated if fewer than 25), shown in all 300 pairs.",
@@ -2070,7 +1992,7 @@
       "recording": [],
       "not_in_vocabulary": [],
       "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair, that every pairing of the same 25 foods comes once, or that the chosen food is shown again; that is only in the procedure, the manipulations and the settings.",
-      "notes": "Not stated: a time limit for the choice, the order of the pairs, the length of the screen that shows the chosen food, and whether a chosen food was ever given to the participant. The paper does not say which of the two Session 2 tasks came first. The behavioural file is task-pairedchoice_beh.tsv in the dataset (README.md line 33); the label pairedchoice is not in the dataset summary."
+      "notes": "Not stated: a time limit for the choice, the order of the pairs, the length of the screen that shows the chosen food, and whether a chosen food was ever given to the participant. The paper does not say which of the two Session 2 tasks came first. The behavioural file is task-pairedchoice_beh.tsv in the dataset (README.md line 33); the label pairedchoice is not in the dataset summary. Timing: between trials 1 s (fixation cross)."
     }
   ]
 }

@@ -852,7 +852,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -868,7 +869,7 @@
               "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
             }
           ],
-          "reasoning": "Each trial runs 100 ms image, 900 ms blank, 1000 ms response screen and 500 ms feedback, and moves on automatically. Blocks are not conditions, so blocked_trials is not given."
+          "reasoning": "Each trial runs 100 ms image, 900 ms blank, 1000 ms response screen and 500 ms feedback, and moves on automatically. Blocks are not conditions, so blocked_trials is not given. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -921,53 +922,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1000",
-          "unit": "ms (image onset to response-mapping screen)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "The mapping of the response buttons changed on each trial, and was shown on the screen for 1,000 ms, during which the participants could respond."
-            }
-          ],
-          "reasoning": "100 ms of image plus 900 ms of blank before the mapping screen."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_alternatives",
           "value": "4",
@@ -1332,7 +1286,7 @@
         }
       ],
       "game_model_limits": "The rule is one the two partners made up together in Part 1, which is neither told by the experimenter nor learned from feedback, so the model gives no value for where the rule comes from (proposed value of the rule rule_source: agreed_with_partner). The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.",
-      "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed."
+      "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed. Timing: stimulus duration 100 ms; onset to onset 1000 ms (image onset to response-mapping screen); response deadline 1000 ms."
     },
     {
       "task_label": "Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test)",
@@ -1688,34 +1642,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "presentation_rate",
           "value": "2",
           "unit": "images per second",
@@ -2005,7 +1931,7 @@
         }
       ],
       "game_model_limits": "The partner is in the room doing the same task, with no interaction, which the model can only say as social interaction (proposed value of the facet social_aspect: partner_present).",
-      "notes": "The Introduction calls this part passive viewing in a rapid stream, but the Methods describe a 1-back counting task; the Methods are followed here. Not stated: how the count was reported, whether there was feedback, and the accuracy of the counts."
+      "notes": "The Introduction calls this part passive viewing in a rapid stream, but the Methods describe a 1-back counting task; the Methods are followed here. Not stated: how the count was reported, whether there was feedback, and the accuracy of the counts. Timing: stimulus duration 100 ms; between stimuli 400 ms."
     }
   ]
 }

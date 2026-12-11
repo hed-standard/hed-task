@@ -541,62 +541,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "2000",
-          "unit": "ms (point cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (arrowheads)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "200-800",
-          "unit": "ms, from cue offset to arrowhead onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": "The blank time between the two stimuli of one trial, cue and target."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1700-2300",
-          "unit": "ms, from arrowhead offset to the next cue",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The interval between the offset of the imperative stimulus and the onset of the following cue varied between 1700 and 2300 ms."
-            }
-          ],
-          "reasoning": "The response falls inside this interval; a fixation mark comes just before the arrowheads."
-        },
-        {
           "setting": "proportion_congruent",
           "value": "50",
           "unit": "% congruent trials",
@@ -609,20 +553,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "none",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Procedure",
-              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
-            }
-          ],
-          "reasoning": "No explicit deadline; trials with RTs outside 200-800 ms were left out of the ERP averages, which the participant was not told of."
         },
         {
           "setting": "set_size",
@@ -1004,7 +934,7 @@
         }
       ],
       "game_model_limits": "The participant is told that points become money, and in fact everyone is paid the same. The motivators are answered as the task is presented, so they show a paid, performance-based reward; that it was not paid can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.",
-      "notes": "Not stated: how points were scored (what counted as fast enough), whether points or a score were ever shown, the share of 5- and 100-point trials, the response hand, the participants' ages, and the exact fixation mark (the extracted text shows '(1)'). The arrowhead strings in the extracted text are garbled ('ooooo' for the left-pointing displays). The text says the Experiment 1 difference wave subtracts correct from error averages, while the Figure 2 caption says 100-point minus 5-point errors; the measurement follows the caption. The 2 participants with near perfect performance were dropped because they made too few errors for an ERN average."
+      "notes": "Not stated: how points were scored (what counted as fast enough), whether points or a score were ever shown, the share of 5- and 100-point trials, the response hand, the participants' ages, and the exact fixation mark (the extracted text shows '(1)'). The arrowhead strings in the extracted text are garbled ('ooooo' for the left-pointing displays). The text says the Experiment 1 difference wave subtracts correct from error averages, while the Figure 2 caption says 100-point minus 5-point errors; the measurement follows the caption. The 2 participants with near perfect performance were dropped because they made too few errors for an ERN average. Timing: stimulus duration 2000 ms (point cue); stimulus duration 200 ms (arrowheads); between stimuli 200-800 ms, from cue offset to arrowhead onset; between trials 1700-2300 ms, from arrowhead offset to the next cue; response deadline none."
     },
     {
       "task_label": "Arrowhead flanker task under evaluation and control conditions",
@@ -1432,6 +1362,11 @@
               "source": "paper",
               "where": "Experiment 2, Method, Procedures",
               "quote": "Each condition lasted approximately 20 min and a 5-min break was taken between conditions; the order of conditions was counterbalanced between participants such that half the participants (9) performed the task in the control condition first."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Methods, Procedure",
+              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
             }
           ],
           "reasoning": "The program sets the timing; the evaluation and control conditions are each run as their own set of 12 blocks; congruent and incongruent trials are mixed within blocks (from Experiment 1)."
@@ -1488,39 +1423,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (arrowheads)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": "Taken from the task of Experiment 1, which the paper says was used again."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1700-2300",
-          "unit": "ms, from arrowhead offset to the next arrowhead onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "cues in this experiment, the interval between offset of the imperative stimulus and the following imperative stimulus varied between 1700 and 2300 ms."
-            }
-          ],
-          "reasoning": "The paper calls it the interval between offset of the imperative stimulus and the following imperative stimulus; each display is answered on its own."
-        },
-        {
           "setting": "proportion_congruent",
           "value": "50",
           "unit": "% congruent trials",
@@ -1538,25 +1440,6 @@
             }
           ],
           "reasoning": "From the task of Experiment 1."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "none",
-          "unit": "",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Procedures",
-              "quote": "All procedures for this experiment were identical to those described in Experiment 1, except that participants received 12 blocks of 48 trials (576 trials) in each of the two experimental conditions (1152 total trials)."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Procedure",
-              "quote": "Although there was no explicit RT deadline during the actual experiment, participants were instructed that they could earn points during the actual experiment if they were both fast and accurate."
-            }
-          ],
-          "reasoning": "Procedures were identical to Experiment 1, which had no explicit deadline."
         },
         {
           "setting": "set_size",
@@ -1954,7 +1837,7 @@
         }
       ],
       "game_model_limits": "One entry covers both the evaluation and the control condition, so the incentive lists two values and the model does not say which condition each belongs to. That no evaluation was in fact carried out can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.",
-      "notes": "Not stated for this experiment: practice trials, instructions beyond those for the two conditions, the stimulus timing (taken from Experiment 1), the participants' ages, whether participants believed the evaluation, and how the evaluator behaved during the task. The behavioral results of Experiment 2 speak of 'Trial Value' and F(1,19) for the congruency analysis, apparently carried over from Experiment 1."
+      "notes": "Not stated for this experiment: practice trials, instructions beyond those for the two conditions, the stimulus timing (taken from Experiment 1), the participants' ages, whether participants believed the evaluation, and how the evaluator behaved during the task. The behavioral results of Experiment 2 speak of 'Trial Value' and F(1,19) for the congruency analysis, apparently carried over from Experiment 1. Timing: stimulus duration 200 ms (arrowheads); between trials 1700-2300 ms, from arrowhead offset to the next arrowhead onset; response deadline none."
     }
   ]
 }

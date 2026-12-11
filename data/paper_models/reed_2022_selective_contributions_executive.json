@@ -507,49 +507,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (each letter)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3.1 Visual oddball task",
-              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
-            }
-          ],
-          "reasoning": "The figure also prints 200 ms under each letter."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms, from the end of one letter to the next letter; only the fixation point is on the screen",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
-            },
-            {
-              "source": "paper",
-              "where": "2.3.1 Visual oddball task",
-              "quote": "with a jittered SOA of 1400 ms to 1600 ms (rect- angular distribution, average of 1500 ms)"
-            },
-            {
-              "source": "paper",
-              "where": "2.3.1 Visual oddball task",
-              "quote": "over a continuously visible central white fixation point"
-            }
-          ],
-          "reasoning": "The figure prints 1200-1400 ms for the screen between letters; the text gives the onset-to-onset time instead, a jittered SOA of 1400 to 1600 ms (mean 1500), which is the same once the 200 ms letter is taken off. Each letter is answered on its own, so this is the time between trials. The response is made during this interval; the paper does not say where a trial ends."
-        },
-        {
           "setting": "number_of_trials",
           "value": "200, in five blocks of 40",
           "unit": "trials",
@@ -858,7 +815,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The paper says only that the task was modified from Kappenman et al. (2021) and does not list the modifications. Compared with the ERP CORE P3 task (hed-task data/paper_models/kappenman_2021_erp_core.json): the letters, their size, 200 ms duration, the 1200-1400 ms interval (SOA 1400-1600 ms), the 200 trials in five blocks of 40, the 20 percent targets, the button for every letter with counterbalanced fingers and the gamepad are the same; the viewing distance is 75 cm (ERP CORE 100 cm), the monitor a ViewPixx and the software Presentation. Not stated in this paper: how the target letter was announced, practice trials, feedback, an instruction on speed or accuracy, an instruction to fixate or to withhold blinks, a response deadline (responses faster than 200 ms or slower than 1000 ms were dropped from analysis only), and where the oddball fell in the session relative to the working-memory tests. The paper reports four working-memory and executive-function tests (visual and spatial delayed match-to-sample, digit symbol substitution, task switching) on an iPad, which are not in the dataset and get no entry; the procedure calls them three measures although four are described. Participant counts: 165 included, 140 analysed after 8 (EEG quality), 10 (accuracy below 78 percent) and 7 (outlying working-memory scores) were excluded; section 3.1 says nine were removed for outlying scores. Link between paper and dataset likely, not confirmed: what agrees is the authors (the dataset's three authors, Couperus, Bukach and Reed, are authors of the paper), the three sites (paper: Hampshire College, University of Richmond, Claremont McKenna College; README: Massachusetts, Virginia, Southern California), the task and the PURSUE project; what does not settle it is that the paper names no dataset and the dataset names no paper, and the counts differ (dataset 287 participants, paper 165 included and 140 analysed), so the paper uses a subset. Dataset files that differ from the paper: (1) on007056 README.md line 3 names the project site pursureerp.com; the paper (2.1 Participants) gives pursue.richmond.edu. (2) on007056 README.md line 3 says the task design is that of Kappenman et al. (2021); the paper says the task was modified from it (viewing distance and monitor differ). (3) on007056 participants.tsv (lines 2-288) lists 287 participants with ages 18 to 33 (278 with an age); the paper's included sample is 165 aged 18 to 31. (4) on007056 task-VisualOddball_events.json lines 44-45 list codes 1 and 221 as Unknown, which the paper does not describe. The sidecar's codes 11-55 (rare target when both digits match, frequent non-target otherwise) and 201/202 (correct, incorrect response) agree with five target letters and a response to every letter."
+      "notes": "The paper says only that the task was modified from Kappenman et al. (2021) and does not list the modifications. Compared with the ERP CORE P3 task (hed-task data/paper_models/kappenman_2021_erp_core.json): the letters, their size, 200 ms duration, the 1200-1400 ms interval (SOA 1400-1600 ms), the 200 trials in five blocks of 40, the 20 percent targets, the button for every letter with counterbalanced fingers and the gamepad are the same; the viewing distance is 75 cm (ERP CORE 100 cm), the monitor a ViewPixx and the software Presentation. Not stated in this paper: how the target letter was announced, practice trials, feedback, an instruction on speed or accuracy, an instruction to fixate or to withhold blinks, a response deadline (responses faster than 200 ms or slower than 1000 ms were dropped from analysis only), and where the oddball fell in the session relative to the working-memory tests. The paper reports four working-memory and executive-function tests (visual and spatial delayed match-to-sample, digit symbol substitution, task switching) on an iPad, which are not in the dataset and get no entry; the procedure calls them three measures although four are described. Participant counts: 165 included, 140 analysed after 8 (EEG quality), 10 (accuracy below 78 percent) and 7 (outlying working-memory scores) were excluded; section 3.1 says nine were removed for outlying scores. Link between paper and dataset likely, not confirmed: what agrees is the authors (the dataset's three authors, Couperus, Bukach and Reed, are authors of the paper), the three sites (paper: Hampshire College, University of Richmond, Claremont McKenna College; README: Massachusetts, Virginia, Southern California), the task and the PURSUE project; what does not settle it is that the paper names no dataset and the dataset names no paper, and the counts differ (dataset 287 participants, paper 165 included and 140 analysed), so the paper uses a subset. Dataset files that differ from the paper: (1) on007056 README.md line 3 names the project site pursureerp.com; the paper (2.1 Participants) gives pursue.richmond.edu. (2) on007056 README.md line 3 says the task design is that of Kappenman et al. (2021); the paper says the task was modified from it (viewing distance and monitor differ). (3) on007056 participants.tsv (lines 2-288) lists 287 participants with ages 18 to 33 (278 with an age); the paper's included sample is 165 aged 18 to 31. (4) on007056 task-VisualOddball_events.json lines 44-45 list codes 1 and 221 as Unknown, which the paper does not describe. The sidecar's codes 11-55 (rare target when both digits match, frequent non-target otherwise) and 201/202 (correct, incorrect response) agree with five target letters and a response to every letter. Timing: stimulus duration 200 ms (each letter); between trials 1200-1400 ms, from the end of one letter to the next letter; only the fixation point is on the screen."
     }
   ]
 }

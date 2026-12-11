@@ -853,72 +853,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1.25",
-          "unit": "s (red arrow cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "and remained displayed for 1.25 s"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3.75",
-          "unit": "s (feedback bar period, t = 4.25 to 8 s)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1 (acoustic signal to arrow); 1.25 (arrow to feedback bar)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "From t = 4.25 s, the visual feedback was continuously provided (blue bar varying in length)."
-            }
-          ],
-          "reasoning": "The green cross is a fixation mark, not a stimulus, so the 2 s from cross to sound is not counted here; it is part of the intertrial interval."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "4.5-6.5",
-          "unit": "s (a black screen of 1.5-3.5, random, then a green cross for 2 and an acoustic signal 1 before the arrow)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "Then the screen turned black again after 8 seconds until the next trial begin, starting randomly between 1.5 to 3.5 seconds later."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Run procedure",
-              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
-            }
-          ],
-          "reasoning": "The paper's 8-s trial starts at the green cross, and it gives 1.5-3.5 s of black screen between trials. The cross and the acoustic signal only prepare for the trial; the arrow, 3 s after the cross appears, is the first event that says what to do, so those 3 s are counted in the time between trials. The value is the sum of the stated parts."
-        },
-        {
           "setting": "display_update_interval",
           "value": "1/16 (16 Hz), each update from a 1 s sliding window",
           "unit": "s",
@@ -1328,7 +1262,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "Imagine performing an action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.",
-      "notes": "Not stated in the paper: what the acoustic signal sounds like and how it is played, whether participants were told that the calibration runs showed sham feedback (the deception value rests on this being withheld), how long the breaks between runs were, and any payment. Instructions are said to be in an instructions file of the Zenodo deposit, which was not read. Participant A59 did only runs 1-4. The trial-wise accuracy was seen online only by the experimenters. Dataset files that differ from the paper: the README (line 44) gives every participant as right-handed and participants.tsv (lines 2-88) gives every participant age 29.0 and hand R, where the paper gives age ranges of 19-59 and records self-reported laterality with codes for right, left and ambidextrous without saying all were right-handed; the README (line 17) lists session IDs calibration and online_training, where the paper describes one session; the README (line 36) lists a gsr auxiliary channel, which the paper does not mention; the README (line 104) gives a 5-35 Hz bandpass filter, where the paper filters each participant's EEG in a participant-specific band selected within 5-35 Hz."
+      "notes": "Not stated in the paper: what the acoustic signal sounds like and how it is played, whether participants were told that the calibration runs showed sham feedback (the deception value rests on this being withheld), how long the breaks between runs were, and any payment. Instructions are said to be in an instructions file of the Zenodo deposit, which was not read. Participant A59 did only runs 1-4. The trial-wise accuracy was seen online only by the experimenters. Dataset files that differ from the paper: the README (line 44) gives every participant as right-handed and participants.tsv (lines 2-88) gives every participant age 29.0 and hand R, where the paper gives age ranges of 19-59 and records self-reported laterality with codes for right, left and ambidextrous without saying all were right-handed; the README (line 17) lists session IDs calibration and online_training, where the paper describes one session; the README (line 36) lists a gsr auxiliary channel, which the paper does not mention; the README (line 104) gives a 5-35 Hz bandpass filter, where the paper filters each participant's EEG in a participant-specific band selected within 5-35 Hz. Timing: stimulus duration 1.25 s (red arrow cue); stimulus duration 3.75 s (feedback bar period, t = 4.25 to 8 s); onset to onset 1 s (acoustic signal to arrow); 1.25 (arrow to feedback bar); between trials 4.5-6.5 s (a black screen of 1.5-3.5, random, then a green cross for 2 and an acoustic signal 1 before the arrow)."
     }
   ]
 }

@@ -423,6 +423,21 @@
               "source": "paper",
               "where": "Methods, Task",
               "quote": "per condition (no-ambiguity and ambiguity)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG-TMS protocol",
+              "quote": "2 consecutive single TMS pulses were delivered before the feedback presentation (−300 and −200 ms pre-stimulus onset)"
+            },
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "a double TMS pulse is delivered −300 and −200 ms before feedback presentation"
+            },
+            {
+              "source": "paper",
+              "where": "Results",
+              "quote": "200 ms before the feedback onset"
             }
           ],
           "reasoning": "Whether trials are response-terminated or fixed in time is not stated."
@@ -568,63 +583,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3",
-          "unit": "s (feedback circle)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "Feedback presentation (red or green circle) lasted for 3 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "variable; length not stated",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig 1 caption",
-              "quote": "After a decision was made with a variable waiting time, feedback was provided."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "TMS double pulse at -300 and -200 before feedback",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "Stimulation was applied 200 and 300 ms before the Feedback epoch with a double inhibitory pulse separated by 100 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG-TMS protocol",
-              "quote": "2 consecutive single TMS pulses were delivered before the feedback presentation (−300 and −200 ms pre-stimulus onset)"
-            },
-            {
-              "source": "paper",
-              "where": "Fig 1 caption",
-              "quote": "a double TMS pulse is delivered −300 and −200 ms before feedback presentation"
-            },
-            {
-              "source": "paper",
-              "where": "Results",
-              "quote": "200 ms before the feedback onset"
-            }
-          ],
-          "reasoning": "The stimulus is the feedback; the Fig 1 caption agrees. Results gives only the 200 ms point."
         },
         {
           "setting": "block_duration",
@@ -1017,7 +975,7 @@
         }
       ],
       "game_model_limits": "On the ambiguity trials a gray mask hides part of both bars, so the chance of winning is only partly shown, and the model can only say that the payoffs are described, which is true only of the trials without ambiguity (proposed value of the rule outcome_knowledge: partly_described). The model also does not say that the likelier option always pays less, or that exactly one of the two options is rewarded on each trial.",
-      "notes": "Not stated anywhere in the paper (full text read): the response device (responses were 'button presses'), any response deadline (selections took 'approximately 2 to 6 s'), practice trials, the instructions, the reward amounts and currency, how winnings were totalled and paid, any show-up fee, the length of the wait before feedback, and the interval between the fMRI and TMS-EEG sessions. Each option is 'associated with a probability of being selected' and at feedback 'the rewarded option was indicated' (Methods, Task), so exactly one option is rewarded on each trial, drawn by its probability. Whether the masked part of the bar was revealed at feedback in the fMRI and TMS-EEG sessions is not stated directly; the replication sample is said not to reveal it ('the areas behind the mask were not revealed in order to explore for possible bias'), so the main sessions did (inferred). The fMRI study came before the TMS-EEG study, whose targets came from the fMRI group analysis. The dataset sidecar codes payoff (9) and probability (10) presentations as separate events, which suggests they appear in sequence; the paper's Fig 1 was not seen as an image. The TMS timing is the same in the Fig 1 caption and the Methods (before the feedback; the 'stimulus' of 'pre-stimulus onset' is the feedback); Results gives only '200 ms before the feedback onset'. The TMS protocol says 'For each trial and for both tasks'; no second task is described, and it most likely means the two conditions. The behavioral replication sample (20 people, 150 trials, blocks of 5 per condition) presented the options 'as 2 independent lotteries' and did not reveal the masked area; it is a different version, not in the dataset, and is not modeled. The catalog has no process for ambiguity (second-order uncertainty); hed_risk_processing and hed_probability_judgment are the nearest. Quotations come through a fetch tool that limits each to 125 characters; long sentences are quoted only in part or paraphrased and marked so. The full text, read from the PDF on 2026-12-03, was used to check them and to add the quotations of that date."
+      "notes": "Not stated anywhere in the paper (full text read): the response device (responses were 'button presses'), any response deadline (selections took 'approximately 2 to 6 s'), practice trials, the instructions, the reward amounts and currency, how winnings were totalled and paid, any show-up fee, the length of the wait before feedback, and the interval between the fMRI and TMS-EEG sessions. Each option is 'associated with a probability of being selected' and at feedback 'the rewarded option was indicated' (Methods, Task), so exactly one option is rewarded on each trial, drawn by its probability. Whether the masked part of the bar was revealed at feedback in the fMRI and TMS-EEG sessions is not stated directly; the replication sample is said not to reveal it ('the areas behind the mask were not revealed in order to explore for possible bias'), so the main sessions did (inferred). The fMRI study came before the TMS-EEG study, whose targets came from the fMRI group analysis. The dataset sidecar codes payoff (9) and probability (10) presentations as separate events, which suggests they appear in sequence; the paper's Fig 1 was not seen as an image. The TMS timing is the same in the Fig 1 caption and the Methods (before the feedback; the 'stimulus' of 'pre-stimulus onset' is the feedback); Results gives only '200 ms before the feedback onset'. The TMS protocol says 'For each trial and for both tasks'; no second task is described, and it most likely means the two conditions. The behavioral replication sample (20 people, 150 trials, blocks of 5 per condition) presented the options 'as 2 independent lotteries' and did not reveal the masked area; it is a different version, not in the dataset, and is not modeled. The catalog has no process for ambiguity (second-order uncertainty); hed_risk_processing and hed_probability_judgment are the nearest. Quotations come through a fetch tool that limits each to 125 characters; long sentences are quoted only in part or paraphrased and marked so. The full text, read from the PDF on 2026-12-03, was used to check them and to add the quotations of that date. Timing: stimulus duration 3 s (feedback circle); delay to outcome variable; length not stated s; onset to onset TMS double pulse at -300 and -200 before feedback ms."
     }
   ]
 }

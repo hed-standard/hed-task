@@ -418,34 +418,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": "The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval."
-        },
-        {
           "setting": "eccentricity",
           "value": "2.2",
           "unit": "deg (faces, fixation to face centre)",
@@ -849,7 +821,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: practice, feedback, breaks between blocks, whether the participant was told which emotion a block held, the response deadline (missed responses were under 3% of trials), the button device, and whether the 2000 ms interval is onset to onset. The two faces of a pair are identical; the paper does not say how the 10 individuals were distributed over the 40 emotional and 40 neutral trials of a block. Results report t(14) and Fs(1,14) in two places although 14 participants were analysed (13 degrees of freedom elsewhere)."
+      "notes": "Not stated: practice, feedback, breaks between blocks, whether the participant was told which emotion a block held, the response deadline (missed responses were under 3% of trials), the button device, and whether the 2000 ms interval is onset to onset. The two faces of a pair are identical; the paper does not say how the 10 individuals were distributed over the 40 emotional and 40 neutral trials of a block. Results report t(14) and Fs(1,14) in two places although 14 participants were analysed (13 degrees of freedom elsewhere). Timing: stimulus duration 300 ms; between trials 2000 ms."
     },
     {
       "task_label": "Lines task",
@@ -1199,34 +1171,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": "The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval."
-        },
         {
           "setting": "eccentricity",
           "value": "2.2",
@@ -1688,7 +1632,7 @@
         }
       ],
       "game_model_limits": "The point of this task is the faces the participant is told to ignore: their emotion changes from block to block and from trial to trial, and the brain response to them is what is measured. The rule answers have no place for material that is manipulated but answered by nothing, and they say competitor none because the faces favour neither key. The model therefore does not say that the faces carry emotion that varies; that is only in the procedure and the facets.",
-      "notes": "The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset."
+      "notes": "The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset. Timing: stimulus duration 300 ms; between trials 2000 ms."
     }
   ]
 }

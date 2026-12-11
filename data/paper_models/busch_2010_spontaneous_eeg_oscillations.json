@@ -369,6 +369,11 @@
               "source": "paper",
               "where": "Materials and Methods, Stimuli and Procedure",
               "quote": "The targets’ luminance was determined with an adaptive staircase procedure (50), which found the individual luminance threshold at which 50% of the stimuli were detected."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli and Procedure",
+              "quote": "A target was a very small point of light (diameter: 7′ visual angle) presented for 6 ms"
             }
           ],
           "reasoning": "The program sets the pace: the next flash comes 1.5 to 1.9 s after the last whether or not the participant pressed (inferred from the random interval and from targets that are missed by design). Validity, hemifield and catch trials are mixed within a run. Luminance follows a staircase. The attended side is constant within a run but is not a condition the paper compares, so blocked_trials is not listed."
@@ -412,20 +417,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "6",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli and Procedure",
-              "quote": "A target was a very small point of light (diameter: 7′ visual angle) presented for 6 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "target_size",
           "value": "7",
           "unit": "arcmin diameter",
@@ -466,20 +457,6 @@
             }
           ],
           "reasoning": "Reference 50 of the paper is Watson and Pelli's QUEST. The luminance values themselves are shown only in Fig. 1."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1500-1900, random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli and Procedure",
-              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
-            }
-          ],
-          "reasoning": "The paper calls it the interstimulus interval; each flash is answered on its own, so it is the time between trials."
         },
         {
           "setting": "proportion_congruent",
@@ -851,7 +828,7 @@
         }
       ],
       "game_model_limits": "The arrow tells the participant to attend to the left or the right for a run of nine trials, but half of the flashes come at the other side and all must be reported. The model can only call it a cue to a location, which says where the target will be (a proposed value, attend_instruction_cue). That the flash is held at each participant's 50% threshold by adjusting it is only in the settings and the trial structure.",
-      "notes": "The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. The catalog's standard form is combined with a fixation game; here keeping the eyes on the cross is an instruction, said in the procedure, as the brief requires. No dataset was used."
+      "notes": "The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. The catalog's standard form is combined with a fixation game; here keeping the eyes on the cross is an instruction, said in the procedure, as the brief requires. No dataset was used. Timing: stimulus duration 6 ms; between trials 1500-1900 ms, random."
     }
   ]
 }

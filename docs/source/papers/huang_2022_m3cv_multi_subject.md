@@ -235,8 +235,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 50 | ms | stated | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min." |
-| <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 2-4 | s | stated | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."<br>No stimulus is answered, so the time between stimuli of the stream is the interstimulus interval, as the paper calls it. |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 30 per modality per run; 60 per modality in each session (runs 04 and 11) | stimuli | stated | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."<br>Table 2 |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | about 4.5 | min per run | stated | 2.2 Experimental paradigm, (2) Transient-state sensory: "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min." |
 | <a href="../tasks/vocabulary.html#setting-stimulus-intensity">stimulus intensity</a> | LED 1074 (mean); tone 75 (average) | lux; dB SPL | stated | 2.3 Experimental platform: "The mean LED intensity was 1074 Lux as measured by a light meter"<br>2.3 Experimental platform: "The intensity was set at a comfortable level (75 dB SPL on average) for all subjects"<br>The vibration intensity was not measured; the paper gives only the motor's rated power of 3 W. |
@@ -285,7 +283,7 @@ Experience passively says that stimuli are delivered with nothing to do, but not
 
 ### Notes
 
-Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests.
+Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests. Timing: stimulus duration 50 ms; between stimuli 2-4 s.
 
 ## Steady-state visual stimulation (dataset label ssvep)
 
@@ -566,8 +564,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 80 | ms | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)." |
-| <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 200 | ms | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."<br>The squares are counted, not answered one by one, so the time between them is the interstimulus interval. 600 squares in 2 min is one every 200 ms, so the paper's 200 ms may be the onset-to-onset time; with 80 ms squares and 200 ms gaps the run would last 2.8 min. |
 | <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 5 (30 red of 600) | % | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 600 (30 target, 570 nontarget) | squares | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)." |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 2 | min | stated | 2.2 Experimental paradigm, (4) Visual Oddball: "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)." |
@@ -612,7 +608,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Not stated: how the count was reported, whether it was checked or fed back, and any practice. The paper's timing does not add up: 600 squares of 80 ms with a 200-ms ISI take 2.8 min, not 2 min, so the 200 ms may be the onset-to-onset interval. The dataset keeps only the 30 target epochs per subject (README.md lines 14-15 and 93); the nontarget epochs are not distributed.
+Not stated: how the count was reported, whether it was checked or fed back, and any practice. The paper's timing does not add up: 600 squares of 80 ms with a 200-ms ISI take 2.8 min, not 2 min, so the 200 ms may be the onset-to-onset interval. The dataset keeps only the 30 target epochs per subject (README.md lines 14-15 and 93); the nontarget epochs are not distributed. Timing: stimulus duration 80 ms; between stimuli 200 ms.
 
 ## Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)
 
@@ -653,7 +649,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 3 | s (cue, and the movement period) | stated | 2.2 Experimental paradigm, (5) Motor Execution: "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording." |
 | <a href="../tasks/vocabulary.html#setting-movement-rate">movement rate</a> | twice per second or faster | movements per s | stated | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum" |
 | <a href="../tasks/vocabulary.html#setting-effort-level">effort level</a> | about 80 | % of maximum voluntary contraction | stated | 2.2 Experimental paradigm, (5) Motor Execution: "the subjects were required to perform the real executed movements of FT, RH, and LH at a rate of twice per second or faster, at approximately 80% of their maximum"<br>The sentence continues across a page break ('maximum vol-' ... 'untary contraction'). |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 80 per movement per session (20 per movement in each of four runs) | trials | stated | 1. Introduction, list of paradigms: "Paradigm 5: Motor execution with the movement of right foot, right hand, and left hand (FT, RH, and LH, each having 80 trials)"<br>Paradigms (14 signal types, 13 in distributed data, 15 runs/session): "20 trials each" (source: dataset readme)<br>The 80 per movement is stated by the paper; the 20 per run is the dataset README's and follows from 80 over four runs. |
@@ -701,7 +696,7 @@ The rule answers say that a simple movement is repeated, that a cue starts it an
 
 ### Notes
 
-Not stated: how the three white squares show which movement to make, the time between trials, the order of the movements within a run (only that the participant could not predict it), and the posture of the hands and foot. The paper's figure caption calls FT 'right angle movement' and RH 'angle hand'; the methods say right ankle lift and right hand grip. The dataset README splits the runs into the task labels motorFoot, motorRHand and motorLHand.
+Not stated: how the three white squares show which movement to make, the time between trials, the order of the movements within a run (only that the participant could not predict it), and the posture of the hands and foot. The paper's figure caption calls FT 'right angle movement' and RH 'angle hand'; the methods say right ankle lift and right hand grip. The dataset README splits the runs into the task labels motorFoot, motorRHand and motorLHand. Timing: stimulus duration 3 s (cue, and the movement period).
 
 ## SSVEP with selective attention (dataset label ssvepSA)
 
@@ -743,9 +738,6 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-stimulus-frequency">stimulus frequency</a> | 7, 8, 9, 11, 13 and 15 (one per square) | Hz | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s." |
 | <a href="../tasks/vocabulary.html#setting-set-size">set size</a> | 6 | squares | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 10 | s (flicker) | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 200 | ms (red target cue) | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s." |
-| <a href="../tasks/vocabulary.html#setting-interstimulus-interval">interstimulus interval</a> | 500 | ms (cue to flicker onset) | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."<br>The paper says the flicker starts 'after 500 ms'; it is not clear whether from the onset or the offset of the 200-ms cue. |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 12 | trials | stated | 2.2 Experimental paradigm, (6) SSVEP with selective attention: "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."<br>The introduction says 12 trials for each of six classes; the methods say 12 trials in all, and Table 2 says 12 segments. |
 
 ### Procedure, manipulations and measurements
@@ -791,7 +783,7 @@ The rule answers say that the player attends to one of several sources, but not 
 
 ### Notes
 
-Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers.
+Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers. Timing: stimulus duration 10 s (flicker); stimulus duration 200 ms (red target cue); between stimuli 500 ms (cue to flicker onset).
 
 ## Checker notes
 

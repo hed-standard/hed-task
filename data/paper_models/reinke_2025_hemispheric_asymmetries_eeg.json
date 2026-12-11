@@ -961,34 +961,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": "The fixation cross between one item and the next; the paper gives no name to this interval. Each item is answered or not on its own, so the time between items is the intertrial interval."
-        },
-        {
           "setting": "target_probability",
           "value": "20",
           "unit": "%",
@@ -1320,7 +1292,7 @@
         }
       ],
       "game_model_limits": "The four target-detection tasks of this paper get the same game answers; what makes an item a target (animal names) is said only in the summary, material and manipulations. The change of response hand between blocks is not a rule change in the vocabulary and appears only under manipulations.",
-      "notes": "Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper."
+      "notes": "Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper. Timing: stimulus duration 1 s; between trials 500-700 ms."
     },
     {
       "task_label": "Faces task (dataset label faces)",
@@ -1685,34 +1657,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": "The fixation cross between one item and the next; the paper gives no name to this interval. Each item is answered or not on its own, so the time between items is the intertrial interval."
-        },
-        {
           "setting": "target_probability",
           "value": "20",
           "unit": "%",
@@ -2061,7 +2005,7 @@
         }
       ],
       "game_model_limits": "The four target-detection tasks of this paper get the same game answers; what makes an item a target (female faces) is said only in the summary, material and manipulations. The change of response hand between blocks is not a rule change in the vocabulary and appears only under manipulations.",
-      "notes": "The README event codes also code the heritage of each face (black, white), as the paper's stimulus description does. Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper."
+      "notes": "The README event codes also code the heritage of each face (black, white), as the paper's stimulus description does. Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper. Timing: stimulus duration 1 s; between trials 500-700 ms."
     },
     {
       "task_label": "Emotions task (dataset labels emotions and emotios)",
@@ -2450,34 +2394,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": "The fixation cross between one item and the next; the paper gives no name to this interval. Each item is answered or not on its own, so the time between items is the intertrial interval."
-        },
-        {
           "setting": "target_probability",
           "value": "20",
           "unit": "%",
@@ -2843,7 +2759,7 @@
         }
       ],
       "game_model_limits": "The four target-detection tasks of this paper get the same game answers; what makes an item a target (female faces) is said only in the summary, material and manipulations. The change of response hand between blocks is not a rule change in the vocabulary and appears only under manipulations.",
-      "notes": "The dataset label emotios is a misspelling of emotions: the file listing of the dataset has task-emotios event files only for sub-044, and its task-emotios_events.tsv has the same size (12004 bytes) and git hash as its task-emotions_events.tsv, so both labels are linked to this entry. Whether the EEG recording itself is also stored twice was not checked (the listing covers event files only). The paper does not give the heritage of the emotional faces. The authors grouped angry and fearful faces as negative for the analysis. Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper."
+      "notes": "The dataset label emotios is a misspelling of emotions: the file listing of the dataset has task-emotios event files only for sub-044, and its task-emotios_events.tsv has the same size (12004 bytes) and git hash as its task-emotions_events.tsv, so both labels are linked to this entry. Whether the EEG recording itself is also stored twice was not checked (the listing covers event files only). The paper does not give the heritage of the emotional faces. The authors grouped angry and fearful faces as negative for the analysis. Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper. Timing: stimulus duration 1 s; between trials 500-700 ms."
     },
     {
       "task_label": "Houses task (dataset label houses)",
@@ -3200,34 +3116,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
-            }
-          ],
-          "reasoning": "The fixation cross between one item and the next; the paper gives no name to this interval. Each item is answered or not on its own, so the time between items is the intertrial interval."
-        },
-        {
           "setting": "target_probability",
           "value": "20",
           "unit": "%",
@@ -3559,7 +3447,7 @@
         }
       ],
       "game_model_limits": "The four target-detection tasks of this paper get the same game answers; what makes an item a target (houses with a pitched roof) is said only in the summary, material and manipulations. The change of response hand between blocks is not a rule change in the vocabulary and appears only under manipulations.",
-      "notes": "Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper."
+      "notes": "Not stated in the paper: whether a press ended the stimulus or the time allowed for it (the fixed 1 s plus 500-700 ms is taken as the trial length), how many items the practice block had and whether it gave feedback, whether any item was shown more than once (160 items and 160 presentations suggest each once), and the order of targets and non-targets. The paper says the answers were not collected within the EEG, yet it also says the error rate was very low; where the presses were recorded is not said, and the README's event codes hold no response code. The paper uses 'trial' for a whole task ('Each trial consisted of three blocks'). Participant sex and handedness group are between-participant factors of the analysis, not manipulations of the task. Dataset files against the paper: on007172 .nemar/metadata.json line 5 calls the four tasks 'lateralized visual tasks', while the paper shows every stimulus in the centre of the screen; the lateralization studied is of the EEG, not of the display. No other difference was found between the README, participants.tsv and the paper. Timing: stimulus duration 1 s; between trials 500-700 ms."
     }
   ]
 }

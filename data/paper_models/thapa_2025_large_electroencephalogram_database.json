@@ -153,7 +153,7 @@
               "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
             }
           ],
-          "reasoning": "The participant starts whenever they like within the 12 s between the start and end sounds; the window is in the setting response_deadline."
+          "reasoning": "The participant starts whenever they like within the 12 s between the start and end sounds; the window is given in the notes."
         },
         "selection": {
           "value": "free_choice",
@@ -317,7 +317,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -331,9 +332,19 @@
               "source": "paper",
               "where": "Methods, Experimental Paradigm",
               "quote": "A 7-second break starts with the 'end' cue and ends with the next 'start' cue for the next trial, and the sequence continues until the run ends."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each trial lasts 12 seconds, and it is followed by a 7-second break."
             }
           ],
-          "reasoning": "The cues are played by a timed script whatever the participant does; only the moment of movement inside the 12-s window is the participant's. There are no conditions, so neither blocked nor interleaved applies."
+          "reasoning": "The cues are played by a timed script whatever the participant does; only the moment of movement inside the 12-s window is the participant's. There are no conditions, so neither blocked nor interleaved applies. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -395,34 +406,6 @@
               "source": "paper",
               "where": "Methods, Experimental Paradigm",
               "quote": "During a trial, the subject freely selects one of the four cups without any external influence."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "12",
-          "unit": "s (trial window from 'start' to 'end' cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm",
-              "quote": "Participants were instructed to complete a reaching and grasping task at their own pace and will, within the 12-second trial duration."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "7",
-          "unit": "s (break from 'end' cue to next 'start' cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Each trial lasts 12 seconds, and it is followed by a 7-second break."
             }
           ],
           "reasoning": ""
@@ -746,7 +729,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the participant freely chooses the target and the moment of a reach. The movement is only the nearest value: a real cup is grasped, sipped from if it holds water, and carried to a marked place, which an aimed movement does not say (proposed value of the rule movement: reach_grasp_and_place).",
-      "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials."
+      "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials. Timing: response deadline 12 s (trial window from 'start' to 'end' cue); between trials 7 s (break from 'end' cue to next 'start' cue)."
     }
   ]
 }

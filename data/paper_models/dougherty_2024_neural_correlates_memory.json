@@ -777,7 +777,8 @@
         },
         "trial_structure": {
           "value": [
-            "self_paced_trials"
+            "self_paced_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -791,9 +792,14 @@
               "source": "paper",
               "where": "Method, Courier task, Game Play",
               "quote": "Immediately following word presentation, the next onscreen navigation instruction appeared"
+            },
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
             }
           ],
-          "reasoning": "Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock."
+          "reasoning": "Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -856,34 +862,6 @@
               "source": "paper",
               "where": "Introduction",
               "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1600",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "90",
-          "unit": "s of free recall",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
             }
           ],
           "reasoning": ""
@@ -1273,7 +1251,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers describe the items and their recall. The ride from one business to the next is a second, inserted game with no rule answers, so the model does not say that each item is met at the place it is delivered to, after a ride whose path is measured; that is only in the note of the combined game and the procedure.",
-      "notes": "Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title."
+      "notes": "Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title. Timing: stimulus duration 1600 ms; response deadline 90 s of free recall."
     },
     {
       "task_label": "Cued recall task",
@@ -1562,7 +1540,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -1573,7 +1552,7 @@
               "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
             }
           ],
-          "reasoning": "Each cue stays 6 s."
+          "reasoning": "Each cue stays 6 s. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -1626,34 +1605,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "6",
-          "unit": "s per business cue",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "6",
-          "unit": "s per cue",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "15",
@@ -1811,7 +1762,7 @@
         }
       ],
       "game_model_limits": "Before the cued test the participant has already recalled the same items freely, in the 90 s at the end of each delivery day. The interval holds an earlier test of the same material, which is neither unrelated distraction nor a new list, so the model has no answer for it (a proposed value, earlier_test).",
-      "notes": "The paper reports cued recall only as a way to sort items in cumulative recall; it gives no cued recall accuracy. It does not say whether the cue showed the building, its name, or both, nor whether the 16th business was cued. EEG from cued recall was not analyzed."
+      "notes": "The paper reports cued recall only as a way to sort items in cumulative recall; it gives no cued recall accuracy. It does not say whether the cue showed the building, its name, or both, nor whether the 16th business was cued. EEG from cued recall was not analyzed. Timing: stimulus duration 6 s per business cue; response deadline 6 s per cue."
     },
     {
       "task_label": "Cumulative free recall",
@@ -2088,11 +2039,19 @@
           "reasoning": "The prompt is shown on screen (Figure 1B); spoken answers were recorded."
         },
         "trial_structure": {
-          "value": [],
+          "value": [
+            "deadline_trials"
+          ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "A single 2-min recall period; there is no run of trials."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": "A single 2-min recall period; there is no run of trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -2145,20 +2104,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "response_deadline",
-          "value": "2",
-          "unit": "min",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "list_length",
           "value": "75 (items of five delivery days of 15)",
@@ -2358,7 +2303,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: whether participants expected the cumulative test the first time, and whether the practice delivery day's items were included in the first cumulative recall of the first session. EEG from cumulative recall was not analyzed."
+      "notes": "Not stated: whether participants expected the cumulative test the first time, and whether the practice delivery day's items were included in the first cumulative recall of the first session. EEG from cumulative recall was not analyzed. Timing: response deadline 2 min."
     }
   ]
 }

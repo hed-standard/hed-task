@@ -452,34 +452,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Images were centrally displayed for 500 ms with a 1000–2000 ms random inter-trial-interval marked by a fixation cross."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000-2000, random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Images were centrally displayed for 500 ms with a 1000–2000 ms random inter-trial-interval marked by a fixation cross."
-            }
-          ],
-          "reasoning": "Marked by a fixation cross."
-        },
-        {
           "setting": "block_duration",
           "value": "6.68 (SD 0.08), mean",
           "unit": "min",
@@ -691,7 +663,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: how and when the count was reported, whether it was checked, whether there was practice, and the picture size. The paper says only that there was no response requirement; the dataset README calls the task a 2-stim visual oddball."
+      "notes": "Not stated: how and when the count was reported, whether it was checked, whether there was practice, and the picture size. The paper says only that there was no response requirement; the dataset README calls the task a 2-stim visual oddball. Timing: stimulus duration 500 ms; between trials 1000-2000 ms, random."
     },
     {
       "task_label": "Doors gambling task (exemplar task)",
@@ -961,7 +933,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -977,7 +950,7 @@
               "quote": "outcomes (see Fig. 2A) were presented for 500 ms and were immediately followed by a 1000 ms inter-trial-interval with a fixation cross."
             }
           ],
-          "reasoning": "The program sets the pace: the doors end at the response or after 4000 ms, then the outcome and a fixed 1000 ms interval follow. The participant does not start trials."
+          "reasoning": "The program sets the pace: the doors end at the response or after 4000 ms, then the outcome and a fixed 1000 ms interval follow. The participant does not start trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1080,48 +1053,6 @@
             }
           ],
           "reasoning": "40 wins and 40 losses drawn without replacement, whichever door is chosen."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "4000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Doors were presented for 4000 ms or until a response was made."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500 (outcome)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "outcomes (see Fig. 2A) were presented for 500 ms and were immediately followed by a 1000 ms inter-trial-interval with a fixation cross."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000 (fixation after the outcome)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "outcomes (see Fig. 2A) were presented for 500 ms and were immediately followed by a 1000 ms inter-trial-interval with a fixation cross."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "block_duration",
@@ -1327,7 +1258,7 @@
         }
       ],
       "game_model_limits": "Both doors draw their wins and losses from one random sequence, so nothing about them can be learned, although the participant is told to outsmart the computer. The model can only say that two doors have hidden outcomes (a proposed value, two_equivalent_options), and that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).",
-      "notes": "Not stated: what the door and outcome screens look like beyond Fig. 2A, what happened when no door was chosen within 4000 ms, whether a running total of credits was shown, whether the credits had any real value, and whether there was practice. The participant was told to outsmart the computer, so may have believed the doors could be learned; the paper does not say whether participants were debriefed."
+      "notes": "Not stated: what the door and outcome screens look like beyond Fig. 2A, what happened when no door was chosen within 4000 ms, whether a running total of credits was shown, whether the credits had any real value, and whether there was practice. The participant was told to outsmart the computer, so may have believed the doors could be learned; the paper does not say whether participants were debriefed. Timing: response deadline 4000 ms; stimulus duration 500 ms (outcome); between trials 1000 ms (fixation after the outcome)."
     },
     {
       "task_label": "Escape from Asteroid Axon video game",

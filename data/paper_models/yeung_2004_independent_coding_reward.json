@@ -344,6 +344,26 @@
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "The colors presented on any given trial were randomized with the constraint that each possible pairing occurred with equal frequency."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After their response, the chosen card was highlighted with a thick white border for 500 msec, after which time a number (either positive or negative) appeared on the card"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "appeared on the card for 1000 msec"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card."
             }
           ],
           "reasoning": "The trial waits for the choice; the card pairings, and with them the outcome magnitudes and valences, are mixed within blocks."
@@ -493,67 +513,6 @@
             }
           ],
           "reasoning": "The share of trials of one type (a mixed large-small pair) is set by the design through equal frequencies of every color pairing."
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "After their response, the chosen card was highlighted with a thick white border for 500 msec, after which time a number (either positive or negative) appeared on the card"
-            }
-          ],
-          "reasoning": "From the response to the chosen outcome; the chosen card is highlighted during this time."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000 (chosen outcome); 1000 (alternative outcome)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "appeared on the card for 1000 msec"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "After an additional interval of 500 msec, the participants were shown what they would have won or lost had they selected the other card."
-            }
-          ],
-          "reasoning": "Between the chosen outcome and the alternative outcome within one trial. The paper does not say what the screen showed during this interval."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -938,7 +897,7 @@
         }
       ],
       "game_model_limits": "After each choice the participant is also shown what the other card would have paid, which the model can only say as learning from the outcome of the choice (proposed value of the rule outcome_knowledge: experienced_with_foregone_outcome). That the card colors have the same expected value, none being the better choice, is only in the settings (proposed setting expected_value).",
-      "notes": "Not stated in the paper: any practice, the full instructions (only one quoted sentence is given), what the screen showed during the 500-ms interval between outcomes, where the alternative outcome was shown (presumably on the unchosen card), how the alternative outcome's value was generated, the size of the cards or the viewing angle, the response device beyond 'a button' and 'keypress', and whether there was any time limit for the choice (the cards stay until a choice). The quoted instruction speaks of a points total although the outcomes are money. The start of the Procedure paragraph on outcome ranges (the text before 'because small outcomes varied') is missing from the extracted text, and the plus and cent signs of the expected value are garbled. The outcome of a trial depends on the choice only through its magnitude; the participants were not told that valence was random or that colors carried magnitude."
+      "notes": "Not stated in the paper: any practice, the full instructions (only one quoted sentence is given), what the screen showed during the 500-ms interval between outcomes, where the alternative outcome was shown (presumably on the unchosen card), how the alternative outcome's value was generated, the size of the cards or the viewing angle, the response device beyond 'a button' and 'keypress', and whether there was any time limit for the choice (the cards stay until a choice). The quoted instruction speaks of a points total although the outcomes are money. The start of the Procedure paragraph on outcome ranges (the text before 'because small outcomes varied') is missing from the extracted text, and the plus and cent signs of the expected value are garbled. The outcome of a trial depends on the choice only through its magnitude; the participants were not told that valence was random or that colors carried magnitude. Timing: delay to outcome 500 ms; stimulus duration 1000 ms (chosen outcome); 1000 (alternative outcome); between stimuli 500 ms; between trials 500 ms."
     }
   ]
 }

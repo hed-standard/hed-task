@@ -472,44 +472,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400 (mean 1300; from the end of one array to the next; onset to onset 1400-1600, mean 1500)",
-          "unit": "ms, the fixation point on the gray background, jittered from a rectangular distribution; the response falls inside it",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
-            }
-          ],
-          "reasoning": "Each array is answered on its own, so the time between arrays is the intertrial interval. Nothing follows the array within a trial (no feedback per trial), and the array is not held until the response, so the interval is taken from the end of the 200 ms array to the onset of the next array; the fixation point shown in between only prepares for the next array and lies inside the interval. Figure 1, which the caption says is modified from ERP CORE, prints 1200-1400 ms under the fixation screen that follows each 200 ms array, and ERP CORE gives 1200-1400 ms as the interval after the array. The text calls the same 1200-1400 ms (mean 1300 ms) an SOA; it is read as the blank, as in the figure and in ERP CORE, which makes the onset-to-onset time 1400-1600 ms (mean 1500 ms). Read as onset to onset, the interval would be 1000-1200 ms. With a mean response time of about 390 ms (Table 1) the response falls early in the interval."
-        },
-        {
           "setting": "number_of_distractors",
           "value": "4",
           "unit": "flanking arrowheads",
@@ -870,7 +832,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper does not state the response device or the monitor, the speed or accuracy instruction, practice trials, breaks between blocks or the viewing distance; Figure 1 shows a gray background, which the text does not name; it names no deadline (responses faster than 200 ms or slower than 1000 ms were only excluded from analysis). Procedure against ERP CORE (Kappenman et al., 2021, modeled in kappenman_2021_erp_core.json): the arrays, 200 ms duration, 400 trials in blocks of 40, equal congruent and incongruent trials and the messages after blocks are the same; the paper gives the jittered time as an SOA of 1200-1400 ms, whereas ERP CORE has an ISI of 1200-1400 ms after the 200 ms array, and the paper's own Figure 1 prints 1200-1400 ms under the fixation screen as ERP CORE does, so the text may be a slip. Link to dataset on007139 is likely, not confirmed. Agreeing: the dataset authors (dataset_description.json lines 5-9: Couperus, Bukach, Reed) are three of the paper's six authors; README.md line 3 names three primarily undergraduate institutions in Southern California, Massachusetts and Virginia, matching the paper's Claremont McKenna, Hampshire and Richmond; the README points to the ERP CORE design, which the paper says it modified; the events sidecar codes compatible and incompatible targets left and right and left and right responses, matching the two conditions and two buttons; the mean age in participants.tsv (19.62 over 290 with an age) equals the paper's 19.62. Differing: participants.tsv lines 2-292 hold 291 participants, where the paper tested 273 and analyzed 261; 175 of 291 (60.1%) are coded female and 18 (6.2%) other, against the paper's 63.6% female and 5.8% nonbinary; README.md line 3 names the project site pursureerp.com, the paper https://pursue.richmond.edu; the paper says its data are on OSF, not OpenNeuro. The demographic survey and the BIS-11 impulsivity questionnaire are not in the dataset (participants.tsv holds only age, gender, race and handedness) and get no task entry. The sidecar's codes 1, 2, 202 and 255 are labelled unknown; no event code marks the messages after blocks."
+      "notes": "The paper does not state the response device or the monitor, the speed or accuracy instruction, practice trials, breaks between blocks or the viewing distance; Figure 1 shows a gray background, which the text does not name; it names no deadline (responses faster than 200 ms or slower than 1000 ms were only excluded from analysis). Procedure against ERP CORE (Kappenman et al., 2021, modeled in kappenman_2021_erp_core.json): the arrays, 200 ms duration, 400 trials in blocks of 40, equal congruent and incongruent trials and the messages after blocks are the same; the paper gives the jittered time as an SOA of 1200-1400 ms, whereas ERP CORE has an ISI of 1200-1400 ms after the 200 ms array, and the paper's own Figure 1 prints 1200-1400 ms under the fixation screen as ERP CORE does, so the text may be a slip. Link to dataset on007139 is likely, not confirmed. Agreeing: the dataset authors (dataset_description.json lines 5-9: Couperus, Bukach, Reed) are three of the paper's six authors; README.md line 3 names three primarily undergraduate institutions in Southern California, Massachusetts and Virginia, matching the paper's Claremont McKenna, Hampshire and Richmond; the README points to the ERP CORE design, which the paper says it modified; the events sidecar codes compatible and incompatible targets left and right and left and right responses, matching the two conditions and two buttons; the mean age in participants.tsv (19.62 over 290 with an age) equals the paper's 19.62. Differing: participants.tsv lines 2-292 hold 291 participants, where the paper tested 273 and analyzed 261; 175 of 291 (60.1%) are coded female and 18 (6.2%) other, against the paper's 63.6% female and 5.8% nonbinary; README.md line 3 names the project site pursureerp.com, the paper https://pursue.richmond.edu; the paper says its data are on OSF, not OpenNeuro. The demographic survey and the BIS-11 impulsivity questionnaire are not in the dataset (participants.tsv holds only age, gender, race and handedness) and get no task entry. The sidecar's codes 1, 2, 202 and 255 are labelled unknown; no event code marks the messages after blocks. Timing: stimulus duration 200 ms; between trials 1200-1400 ms (mean 1300; from the end of one array to the next; onset to onset 1400-1600, mean 1500), the fixation point on the gray background, jittered from a rectangular distribution; the response falls inside it."
     }
   ]
 }
