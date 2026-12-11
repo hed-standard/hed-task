@@ -37,7 +37,6 @@ parts. A variant states only what it changes.
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
   - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-presentation-duration">presentation duration</a>
 - **Material:** A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.
 
 ## Inclusion test

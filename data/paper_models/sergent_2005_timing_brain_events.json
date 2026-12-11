@@ -468,48 +468,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "43 (each of T1, T2 and the masks)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1, T2 and the masks were each presented for 43 ms and were separated by blank screens lasting 43 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "43 (blank between T1 and its mask, and between T2 and each of its two masks)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1, T2 and the masks were each presented for 43 ms and were separated by blank screens lasting 43 ms."
-            }
-          ],
-          "reasoning": "The items of the sequence are not answered one by one, so the blank between them is interstimulus_interval."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "500 (from the offset of the last mask to the visibility scale; 715 from T2 onset)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "In both conditions, the subjective visibility judgment was performed on a continuous scale presented 715 ms after T2 onset (that is, 500 ms after the offset of the last mask)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "presentation_rate",
           "value": "1 item every 86 within the T1-mask and T2-mask-mask groups (about 11.6 per second)",
           "unit": "ms",
@@ -522,34 +480,6 @@
             }
           ],
           "reasoning": "43 ms on plus 43 ms blank. Between the T1 mask and T2 the blank is longer (129 ms at the short SOA, 559 ms at the long SOA)."
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "258 (short) or 688 (long), T1 to T2",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "The SOA between T1 and T2 could be either short (258 ms) or long (688 ms)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "516 or 860 of fixation before T1; the time from the response to the next fixation is not stated",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1 was presented either 516 ms or 860 ms after the beginning of the trial (which started with the onset of a fixation cross)."
-            }
-          ],
-          "reasoning": "The fixation that opens a trial is counted here, as the vocabulary asks."
         },
         {
           "setting": "number_of_distractors",
@@ -599,20 +529,6 @@
               "source": "paper",
               "where": "Methods, Design and procedure",
               "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "none (no time pressure)",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
             }
           ],
           "reasoning": ""
@@ -1063,7 +979,7 @@
         }
       ],
       "game_model_limits": "The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the procedure and the settings.",
-      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods."
+      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure)."
     },
     {
       "task_label": "Attentional blink with subjective visibility rating, single task (rate T2 only)",
@@ -1304,48 +1220,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "43 (each of T1, T2 and the masks)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1, T2 and the masks were each presented for 43 ms and were separated by blank screens lasting 43 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "43 (blank between T1 and its mask, and between T2 and each of its two masks)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1, T2 and the masks were each presented for 43 ms and were separated by blank screens lasting 43 ms."
-            }
-          ],
-          "reasoning": "The items of the sequence are not answered one by one, so the blank between them is interstimulus_interval."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "500 (from the offset of the last mask to the visibility scale; 715 from T2 onset)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "In both conditions, the subjective visibility judgment was performed on a continuous scale presented 715 ms after T2 onset (that is, 500 ms after the offset of the last mask)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "presentation_rate",
           "value": "1 item every 86 within the T1-mask and T2-mask-mask groups (about 11.6 per second)",
           "unit": "ms",
@@ -1358,34 +1232,6 @@
             }
           ],
           "reasoning": "43 ms on plus 43 ms blank. Between the T1 mask and T2 the blank is longer (129 ms at the short SOA, 559 ms at the long SOA)."
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "258 (short) or 688 (long), T1 to T2",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "The SOA between T1 and T2 could be either short (258 ms) or long (688 ms)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "516 or 860 of fixation before T1; the time from the response to the next fixation is not stated",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "T1 was presented either 516 ms or 860 ms after the beginning of the trial (which started with the onset of a fixation cross)."
-            }
-          ],
-          "reasoning": "The fixation that opens a trial is counted here, as the vocabulary asks."
         },
         {
           "setting": "number_of_distractors",
@@ -1430,20 +1276,6 @@
               "source": "paper",
               "where": "Methods, Design and procedure",
               "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "none (no time pressure)",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
             }
           ],
           "reasoning": ""
@@ -1806,7 +1638,7 @@
         }
       ],
       "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. For the same reason the game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task.",
-      "notes": "Not stated: as for the dual task, plus whether ERPs to T2 in the single task were analyzed (the paper reports T2 ERPs only for the dual task at the short SOA). The single-task session enters the ERP analysis as the baseline for the effect of the T1 task. T2-absent trials rated above 50% were discarded from the ERP analysis."
+      "notes": "Not stated: as for the dual task, plus whether ERPs to T2 in the single task were analyzed (the paper reports T2 ERPs only for the dual task at the short SOA). The single-task session enters the ERP analysis as the baseline for the effect of the T1 task. T2-absent trials rated above 50% were discarded from the ERP analysis. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure)."
     }
   ]
 }

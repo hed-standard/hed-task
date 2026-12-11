@@ -31,7 +31,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+- **Settings:** <a href="vocabulary.html#setting-target-probability">target probability</a>
 - **Material:** A go stimulus on every trial and, on a minority of trials, a stop signal (a tone or a visual cue) after a variable delay.
 
 ## Inclusion test
@@ -109,7 +109,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 6 differences (draft model)
+- [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

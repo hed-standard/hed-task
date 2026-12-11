@@ -412,7 +412,8 @@
           "value": [
             "fixed_time_trials",
             "blocked_trials",
-            "adaptive_trials"
+            "adaptive_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -431,9 +432,14 @@
               "source": "paper",
               "where": "Methods, Procedure",
               "quote": "The difficulty of the target discrimination was varied between runs to maintain this level of performance."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Responses were classified as hits or false alarms according to whether or not they occurred with a 200-1000 msec window after the targets."
             }
           ],
-          "reasoning": "The program sets the pace: flashes come at random intervals whatever the participant does. Attend-left and attend-right are run in separate 40-s runs. The radius of the target is changed between runs to hold the hit rate near 80%, which is a difficulty that follows performance, though run by run rather than trial by trial."
+          "reasoning": "The program sets the pace: flashes come at random intervals whatever the participant does. Attend-left and attend-right are run in separate 40-s runs. The radius of the target is changed between runs to hold the hit rate near 80%, which is a difficulty that follows performance, though run by run rather than trial by trial. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -473,39 +479,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "50",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "Stimuli were flashed individually (white on dark) with 50 msec durations on a video monitor at a viewing distance of 65 cm."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "about 100-400 (onsets 150-450 ms apart, varied at random)",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The intervals between successive stimulus onsets varied randomly between 150 and 450 msec."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "Stimuli were flashed individually (white on dark) with 50 msec durations on a video monitor at a viewing distance of 65 cm."
-            }
-          ],
-          "reasoning": "The paper gives the time between onsets, 150 to 450 ms; with 50-ms flashes the blank time is 100 to 400 ms. The stream is not answered item by item, so the time between flashes is interstimulus_interval."
-        },
         {
           "setting": "target_probability",
           "value": "10% of the flashes in each visual field (5% of all flashes are attended targets)",
@@ -614,20 +587,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1000 (presses 200-1000 ms after a target count as hits)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Responses were classified as hits or false alarms according to whether or not they occurred with a 200-1000 msec window after the targets."
-            }
-          ],
-          "reasoning": "This is the scoring window; the paper does not say the participant was told of a deadline."
         },
         {
           "setting": "block_duration",
@@ -1080,7 +1039,7 @@
         }
       ],
       "game_model_limits": "The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).",
-      "notes": "Not stated in the paper: the target radius and check size in numbers, the number of practice runs, the number of flashes per run, the response device, whether there was any feedback, the order of hands, and how the counterbalancing of attend-left and attend-right runs was arranged. The response window of 200-1000 ms is a scoring rule; whether participants were told of it is not said. Flashes within 1000 ms after or 500 ms before a target were dropped from the averages, and the ADJAR method removed the overlap of responses to successive flashes; these are analysis choices, not part of the task. The citation follows the paper (Journal of Cognitive Neuroscience 8:5, pp. 387-402, 1996). The text is from an old OCR: degree signs, fi ligatures and some letters are garbled, and quotations keep them."
+      "notes": "Not stated in the paper: the target radius and check size in numbers, the number of practice runs, the number of flashes per run, the response device, whether there was any feedback, the order of hands, and how the counterbalancing of attend-left and attend-right runs was arranged. The response window of 200-1000 ms is a scoring rule; whether participants were told of it is not said. Flashes within 1000 ms after or 500 ms before a target were dropped from the averages, and the ADJAR method removed the overlap of responses to successive flashes; these are analysis choices, not part of the task. The citation follows the paper (Journal of Cognitive Neuroscience 8:5, pp. 387-402, 1996). The text is from an old OCR: degree signs, fi ligatures and some letters are garbled, and quotations keep them. Timing: stimulus duration 50 ms; between stimuli about 100-400 ms (onsets 150-450 ms apart, varied at random); response deadline 1000 ms (presses 200-1000 ms after a target count as hits)."
     }
   ]
 }

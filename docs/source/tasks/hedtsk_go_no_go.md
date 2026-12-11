@@ -29,9 +29,9 @@ parts. A variant states only what it changes.
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-intertrial-interval">intertrial interval</a>, <a href="vocabulary.html#setting-response-deadline">response deadline</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+- **Settings:** <a href="vocabulary.html#setting-target-probability">target probability</a>
 - **Material:** A series of single stimuli, typically letters, of which 70-80% are go items and the rest no-go items.
 
 ## Inclusion test
@@ -131,7 +131,7 @@ variant is `hedvar_<task>__<variant>`.
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the standard form; 5 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 4 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 5 differences (draft model)
-- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): standard form; 1 difference (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): standard form; 2 differences (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 
 ## Cognitive processes

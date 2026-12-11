@@ -550,6 +550,16 @@
               "source": "paper",
               "where": "Materials and method, Dot pattern expectancy task",
               "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2",
+              "quote": "Cue Delay Probe"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2",
+              "quote": "2.5 - 5 sec"
             }
           ],
           "reasoning": "Cue and probe stay up until the participant presses, so the run waits for the participant (stated). The four trial types are given as shares of the trials of five identical blocks, so they are mixed trial by trial within a block (inferred; the paper does not say how the order was set)."
@@ -631,49 +641,6 @@
             }
           ],
           "reasoning": "The shares of the three non-target trial types are set by the design."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "2500-5000 (random)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "The cue-probe delay was selected from a random distribution of 2500 to 5000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Cues and probes were presented as unique dot combinations, separated by an unpredictable delay."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 2",
-              "quote": "Cue Delay Probe"
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 2",
-              "quote": "2.5 - 5 sec"
-            }
-          ],
-          "reasoning": "The paper calls it the cue-probe delay. Fig. 2 shows the delay as a period of its own between the cue and the probe; since the cue stays until the press, the delay is the blank time from the press to the probe."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "750-1000 (uniform)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "Trials were separated by an inter-trial interval (ITI) selected from a uniform distribution of 750-1000 ms."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -1106,7 +1073,7 @@
         }
       ],
       "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). As in the catalog record of the AX-CPT, the cue is not coded as a cue of the game but as the reference held in mind, which leaves unsaid that the target is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is not modeled.",
-      "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. The cue is modeled as the catalog record of the AX-CPT models it, as a reference held in mind with no cue under the rules; the paper describes one instructed cue-probe mapping, not a cue that selects among rules. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none."
+      "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. The cue is modeled as the catalog record of the AX-CPT models it, as a reference held in mind with no cue under the rules; the paper describes one instructed cue-probe mapping, not a cue that selects among rules. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none. Timing: between stimuli 2500-5000 ms (random); between trials 750-1000 ms (uniform)."
     }
   ]
 }

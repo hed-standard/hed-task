@@ -28,9 +28,9 @@ parts. A variant states only what it changes.
   - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
   - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>, <a href="vocabulary.html#setting-response-deadline">response deadline</a>
+- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
 - **Material:** 3x3 matrices of geometric patterns that vary in shape, size, color, orientation and number, with one cell missing and a set of candidate completions.
 
 ## Inclusion test
@@ -110,7 +110,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Vianney et al. (2025)](../papers/vianney_2025_eeg_data_quality.md), Raven's progressive matrix task (dataset label pc): standard form; 2 differences (draft model)
+- [Vianney et al. (2025)](../papers/vianney_2025_eeg_data_quality.md), Raven's progressive matrix task (dataset label pc): standard form; 3 differences (draft model)
 
 ## Cognitive processes
 

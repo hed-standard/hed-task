@@ -390,6 +390,11 @@
               "source": "paper",
               "where": "Extended Data Fig. 4 caption, d",
               "quote": "Gestures were separated by blank intervals in which no gesture was to be performed."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Scalable sEMG recording platform",
+              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
             }
           ],
           "reasoning": "In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
@@ -458,20 +463,6 @@
             }
           ],
           "reasoning": "A press and its release are counted as two of the nine gestures."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "randomized; values not given",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Scalable sEMG recording platform",
-              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
-            }
-          ],
-          "reasoning": "Each prompted gesture is a unit of its own, so the time between gestures is the intertrial interval; the paper calls it the intergesture interval."
         },
         {
           "setting": "list_length",
@@ -741,7 +732,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that a cued gesture is made when a running prompt calls for it, and do not show the self-paced sequences of about one stage in ten. They do not say that some gestures are held for the length of a bar while others are brief. The varied arm and hand postures, which are the main design factor for the decoder, appear only as a manipulation.",
-      "notes": "The paper does not give the intergesture intervals, the scrolling speed, the number of stages or gestures per session, the order of the stages, or the length of the holds; the dataset README gives 16 stage boundaries per session. Ages are only in a histogram (Extended Data Fig. 3) and are not readable in the text. The closed-loop grid navigation task (24 naive participants, a cartoon character moved by thumb swipes, activation gestures prompted by coloured shapes) is reported in the paper but is not in nm000105 and is not modeled. Where the dataset files differ from the paper: README.md line 44-59 lists the nine gestures as four thumb swipes, four pinches (index, middle, ring and pinky to thumb) and a thumb tap, while the paper lists index and middle presses and releases, a thumb tap and four thumb swipes (the events sidecar, task-discretegestures_events.json line 17-25, agrees with the paper); README.md line 64 says the cue scrolls left to right, while the paper says the prompts scroll from right to left; README.md line 207 says age, sex and handedness were not collected, while the paper reports self-reported age, handedness and gender for all participants (Extended Data Fig. 3) - participants.tsv has n/a in every column, so they were collected but not released."
+      "notes": "The paper does not give the intergesture intervals, the scrolling speed, the number of stages or gestures per session, the order of the stages, or the length of the holds; the dataset README gives 16 stage boundaries per session. Ages are only in a histogram (Extended Data Fig. 3) and are not readable in the text. The closed-loop grid navigation task (24 naive participants, a cartoon character moved by thumb swipes, activation gestures prompted by coloured shapes) is reported in the paper but is not in nm000105 and is not modeled. Where the dataset files differ from the paper: README.md line 44-59 lists the nine gestures as four thumb swipes, four pinches (index, middle, ring and pinky to thumb) and a thumb tap, while the paper lists index and middle presses and releases, a thumb tap and four thumb swipes (the events sidecar, task-discretegestures_events.json line 17-25, agrees with the paper); README.md line 64 says the cue scrolls left to right, while the paper says the prompts scroll from right to left; README.md line 207 says age, sex and handedness were not collected, while the paper reports self-reported age, handedness and gender for all participants (Extended Data Fig. 3) - participants.tsv has n/a in every column, so they were collected but not released. Timing: between trials randomized; values not given."
     },
     {
       "task_label": "Handwriting data collection (dataset label handwriting)",
@@ -1608,20 +1599,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "min per smooth pursuit trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Wrist corpus",
-              "quote": "Each trial consisted of a 1-min random target trajectory"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "stimulus_frequency",
           "value": "0.1-0.25",
           "unit": "Hz, sinusoids combined into the pursuit target's path",
@@ -1885,7 +1862,7 @@
         }
       ],
       "game_model_limits": "The rules take one value each, so the model says only roughly that the cursor moves in two directions (two of the four parts confine it to one axis) and that the challenge is reaching a target (the smooth pursuit trials are moving_target). The open-loop stage that opens each session, 40 centre-out wrist movements following a moving cursor, is a Make a movement game and is listed only as a session part.",
-      "notes": "The paper does not say how the range of motion was measured in the corpus sessions (for the online study it was rapid wrist flexions and extensions), how long the calibration took, whether there was practice, or the size of the targets. The cursor in these recordings follows the motion-capture wrist angles, not a decoder; the paper excluded the vertical block from decoder training because the flexion-extension angle hardly changed in it. The closed-loop horizontal cursor task driven by the sEMG decoder (17 naive participants, 50 trials per block, a trackpad baseline) is reported but is not in nm000107 and is not modeled. Where the dataset files differ from the paper: README.md line 7 describes the task as 1D continuous cursor control via wrist flexion/extension, line 33 as controlling the horizontal cursor position, and line 98 says extension to 2D control was not demonstrated, while the paper's corpus sessions map both wrist angles to a cursor that moves in two dimensions (a 5 x 5 grid and a 2D pursuit) and include an open-loop centre-out stage in eight directions; the README describes the decoder evaluation rather than the data in the set."
+      "notes": "The paper does not say how the range of motion was measured in the corpus sessions (for the online study it was rapid wrist flexions and extensions), how long the calibration took, whether there was practice, or the size of the targets. The cursor in these recordings follows the motion-capture wrist angles, not a decoder; the paper excluded the vertical block from decoder training because the flexion-extension angle hardly changed in it. The closed-loop horizontal cursor task driven by the sEMG decoder (17 naive participants, 50 trials per block, a trackpad baseline) is reported but is not in nm000107 and is not modeled. Where the dataset files differ from the paper: README.md line 7 describes the task as 1D continuous cursor control via wrist flexion/extension, line 33 as controlling the horizontal cursor position, and line 98 says extension to 2D control was not demonstrated, while the paper's corpus sessions map both wrist angles to a cursor that moves in two dimensions (a 5 x 5 grid and a 2D pursuit) and include an open-loop centre-out stage in eight directions; the README describes the decoder evaluation rather than the data in the set. Timing: stimulus duration 1 min per smooth pursuit trial."
     }
   ]
 }

@@ -1147,34 +1147,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "50",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
-              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "2-4",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
-              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
-            }
-          ],
-          "reasoning": "No stimulus is answered, so the time between stimuli of the stream is the interstimulus interval, as the paper calls it."
-        },
-        {
           "setting": "number_of_trials",
           "value": "30 per modality per run; 60 per modality in each session (runs 04 and 11)",
           "unit": "stimuli",
@@ -1424,7 +1396,7 @@
         }
       ],
       "game_model_limits": "Experience passively says that stimuli are delivered with nothing to do, but not that three modalities are mixed in one random stream; that is said only by the facets and the manipulations.",
-      "notes": "Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests."
+      "notes": "Not stated: what the participant was told to do or where to look during these runs, the exact distribution of the 2-4 s intervals, and the vibration's frequency and amplitude (the paper reports only the motor's rated power). The dataset README splits the run into the task labels vep, aep and sep; the paper treats them as one condition, EP, in the cross-task tests. Timing: stimulus duration 50 ms; between stimuli 2-4 s."
     },
     {
       "task_label": "Steady-state visual stimulation (dataset label ssvep)",
@@ -2974,34 +2946,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "80",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
-              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
-              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
-            }
-          ],
-          "reasoning": "The squares are counted, not answered one by one, so the time between them is the interstimulus interval. 600 squares in 2 min is one every 200 ms, so the paper's 200 ms may be the onset-to-onset time; with 80 ms squares and 200 ms gaps the run would last 2.8 min."
-        },
-        {
           "setting": "target_probability",
           "value": "5 (30 red of 600)",
           "unit": "%",
@@ -3235,7 +3179,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: how the count was reported, whether it was checked or fed back, and any practice. The paper's timing does not add up: 600 squares of 80 ms with a 200-ms ISI take 2.8 min, not 2 min, so the 200 ms may be the onset-to-onset interval. The dataset keeps only the 30 target epochs per subject (README.md lines 14-15 and 93); the nontarget epochs are not distributed."
+      "notes": "Not stated: how the count was reported, whether it was checked or fed back, and any practice. The paper's timing does not add up: 600 squares of 80 ms with a 200-ms ISI take 2.8 min, not 2 min, so the 200 ms may be the onset-to-onset interval. The dataset keeps only the 30 target epochs per subject (README.md lines 14-15 and 93); the nontarget epochs are not distributed. Timing: stimulus duration 80 ms; between stimuli 200 ms."
     },
     {
       "task_label": "Motor execution, right ankle, right hand and left hand (dataset labels motorFoot, motorRHand, motorLHand)",
@@ -3527,20 +3471,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "3",
-          "unit": "s (cue, and the movement period)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (5) Motor Execution",
-              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "movement_rate",
           "value": "twice per second or faster",
           "unit": "movements per s",
@@ -3783,7 +3713,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that a simple movement is repeated, that a cue starts it and that a cue picks it. They do not say what the cue picks (the left hand, the right hand or the right ankle), nor the minimum rate and the force asked for, which are in the settings.",
-      "notes": "Not stated: how the three white squares show which movement to make, the time between trials, the order of the movements within a run (only that the participant could not predict it), and the posture of the hands and foot. The paper's figure caption calls FT 'right angle movement' and RH 'angle hand'; the methods say right ankle lift and right hand grip. The dataset README splits the runs into the task labels motorFoot, motorRHand and motorLHand."
+      "notes": "Not stated: how the three white squares show which movement to make, the time between trials, the order of the movements within a run (only that the participant could not predict it), and the posture of the hands and foot. The paper's figure caption calls FT 'right angle movement' and RH 'angle hand'; the methods say right ankle lift and right hand grip. The dataset README splits the runs into the task labels motorFoot, motorRHand and motorLHand. Timing: stimulus duration 3 s (cue, and the movement period)."
     },
     {
       "task_label": "SSVEP with selective attention (dataset label ssvepSA)",
@@ -4059,48 +3989,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "10",
-          "unit": "s (flicker)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (red target cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "500",
-          "unit": "ms (cue to flicker onset)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
-            }
-          ],
-          "reasoning": "The paper says the flicker starts 'after 500 ms'; it is not clear whether from the onset or the offset of the 200-ms cue."
-        },
-        {
           "setting": "number_of_trials",
           "value": "12",
           "unit": "trials",
@@ -4302,7 +4190,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the player attends to one of several sources, but not that the attention is covert, with the eyes kept at the center. The game type has no rule for the cue that marks the target before each trial; it is said only by the procedure.",
-      "notes": "Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers."
+      "notes": "Not stated: the positions of the six squares, whether each frequency was the target twice, the time between trials, and how fixation was checked. The paper is inconsistent on the trial count: the introduction gives six classes of 12 trials each, the methods 12 trials in run 08, Table 2 12 segments. The dataset README (line 94) says the six frequency classes cannot be told apart from the markers. Timing: stimulus duration 10 s (flicker); stimulus duration 200 ms (red target cue); between stimuli 500 ms (cue to flicker onset)."
     }
   ]
 }

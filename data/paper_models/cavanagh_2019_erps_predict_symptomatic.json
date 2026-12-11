@@ -641,39 +641,6 @@
           "reasoning": "The paper does not say how many blocks there were."
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Auditory oddball task",
-              "quote": "All sounds were presented for 200 ms, tones were presented at 80 dB and naturalistic novel sounds had a mean of 65 dB"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "1000-1500, random from a uniform distribution",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Auditory oddball task",
-              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Auditory oddball task",
-              "quote": "1000–1500 ms. Sounds were played on stereo speakers."
-            }
-          ],
-          "reasoning": "The paper calls this the inter-trial interval. The sounds are counted, not answered one by one, so the time between them is the interstimulus interval of a stream; whether it runs from sound onset or offset is not stated."
-        },
-        {
           "setting": "stimulus_intensity",
           "value": "tones 80; novels mean 65 (inter-quartile range 6.5)",
           "unit": "dB",
@@ -999,7 +966,7 @@
         }
       ],
       "game_model_limits": "The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The model does not say how or when the count was reported.",
-      "notes": "Not stated in the paper: how many blocks there were, when and how the count was reported, whether practice was given, whether the 1000-1500 ms interval runs from sound onset or offset, and which kinds of IADS sound were used as novels (nonvocal_sounds is inferred from the dog-bark example). The supplement (Figs. S1-S3) was not available. The idea of novel non-target deviants as a rule is candidate cand_census__respond_under_a_rule__novel_deviants; it was not proposed here because the catalog variant already covers it. Dataset files against the paper: on003522 participants.tsv (lines 2-97) lists 96 participants, 44 in group 0 (mTBI), 27 in group 1 (Control) and 25 in group 2 (Chronic TBI), where the paper reports 38, 24 and 23 at session 1 (one chronic participant removed for the TOMM; other exclusions are not described). The on003522 README (line 3) and dataset title (dataset_description.json line 2) say rest data are included; the paper does not mention a rest recording. dataset_description.json line 4 gives PMID 31228481, which is probably this paper but no source says so, so pmid is left empty. No existing model in data/paper_models/ links on003522, on003523 or on005114 (grep, 2026-12-09)."
+      "notes": "Not stated in the paper: how many blocks there were, when and how the count was reported, whether practice was given, whether the 1000-1500 ms interval runs from sound onset or offset, and which kinds of IADS sound were used as novels (nonvocal_sounds is inferred from the dog-bark example). The supplement (Figs. S1-S3) was not available. The idea of novel non-target deviants as a rule is candidate cand_census__respond_under_a_rule__novel_deviants; it was not proposed here because the catalog variant already covers it. Dataset files against the paper: on003522 participants.tsv (lines 2-97) lists 96 participants, 44 in group 0 (mTBI), 27 in group 1 (Control) and 25 in group 2 (Chronic TBI), where the paper reports 38, 24 and 23 at session 1 (one chronic participant removed for the TOMM; other exclusions are not described). The on003522 README (line 3) and dataset title (dataset_description.json line 2) say rest data are included; the paper does not mention a rest recording. dataset_description.json line 4 gives PMID 31228481, which is probably this paper but no source says so, so pmid is left empty. No existing model in data/paper_models/ links on003522, on003523 or on005114 (grep, 2026-12-09). Timing: stimulus duration 200 ms; between stimuli 1000-1500 ms, random from a uniform distribution."
     },
     {
       "task_label": "Rest recording (dataset label ThreeStimAuditoryOddball)",

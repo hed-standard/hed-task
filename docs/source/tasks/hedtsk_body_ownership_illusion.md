@@ -31,7 +31,6 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-stimulus-onset-asynchrony">stimulus onset asynchrony</a>
 - **Material:** An artificial hand (rubber, wooden or virtual) in view while the participant's hidden hand is stroked with a paintbrush in or out of time with it.
 
 ## Inclusion test

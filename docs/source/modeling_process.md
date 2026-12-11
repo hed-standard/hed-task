@@ -88,7 +88,8 @@ For each of the eleven [game facets](task_model.md#game-facets), list the values
 present. Then record
 
 - the **settings**: for a catalog task, the names of the quantities studies vary; for a
-  paper, each setting with the value the study used and its unit;
+  paper, each setting with the value the study used and its unit. Times are not
+  settings: the times the paper states are kept in its own words in the notes;
 - the **material**, in one sentence; and
 - any **combined game** found in step 1, with its game type or the catalog task it is,
   and how it is combined with the main game.
@@ -114,7 +115,7 @@ is one, and compare the two models part by part. The result is one of four relat
 | New variant | The procedure matches and the paper differs in a way no listed variant records | A candidate variant |
 | New task | No catalog task has this procedure | A candidate task, already modeled |
 
-A difference in a setting's value, such as a longer retention interval, is not a
+A difference in a setting's value, such as a larger set size, is not a
 difference of form: settings are what studies are expected to choose.
 
 For a traditional task the comparison is with the tasks already in the catalog, to

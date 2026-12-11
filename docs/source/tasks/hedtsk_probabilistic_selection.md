@@ -95,10 +95,10 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
-- [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: standard form; 1 difference (draft model)
+- [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: standard form; 2 differences (draft model)
 - [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 7 differences (draft model)
 - [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): standard form; 2 differences (draft model)
-- [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): standard form; 1 difference (draft model)
+- [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): standard form; 2 differences (draft model)
 
 ## Cognitive processes
 

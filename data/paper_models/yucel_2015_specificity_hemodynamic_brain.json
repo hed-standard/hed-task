@@ -400,34 +400,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "5",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "Each stimulus lasted 5 seconds, followed by a 25 second rest."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "25",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "Each stimulus lasted 5 seconds, followed by a 25 second rest."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "stimulus_intensity",
           "value": "the current each participant rated 3/10 (innocuous) and 7/10 (noxious) for pain",
           "unit": "mA, set per participant",
@@ -663,7 +635,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: what participants were told to do or attend to during the run, whether they rated the stimuli afterwards, whether eyes were open, the actual currents, how many runs each participant did (the paper counts 66 trials across the 11 subjects, 6 per subject, which matches one three-minute epoch at 30 s per trial rather than the 24 stimuli of a whole run; the paper does not say which trials these are), and payment. Dataset differences: dataset_description.json line 2 names the dataset Electrical_Thermal_FingerTapping_2015 and .nemar/metadata.json lines 5-6 describe responses to electrical and thermal painful stimuli and to a finger-tapping task (line 6: finger-tapping tasks with thermal and electrical stimulation); the paper describes electrical stimulation only. dataset_description.json line 7 lists Juliette Selb as an author, who is an author of the companion Neurophotonics paper, not of this one. participants.tsv lists 11 participants, as the paper does."
+      "notes": "Not stated in the paper: what participants were told to do or attend to during the run, whether they rated the stimuli afterwards, whether eyes were open, the actual currents, how many runs each participant did (the paper counts 66 trials across the 11 subjects, 6 per subject, which matches one three-minute epoch at 30 s per trial rather than the 24 stimuli of a whole run; the paper does not say which trials these are), and payment. Dataset differences: dataset_description.json line 2 names the dataset Electrical_Thermal_FingerTapping_2015 and .nemar/metadata.json lines 5-6 describe responses to electrical and thermal painful stimuli and to a finger-tapping task (line 6: finger-tapping tasks with thermal and electrical stimulation); the paper describes electrical stimulation only. dataset_description.json line 7 lists Juliette Selb as an author, who is an author of the companion Neurophotonics paper, not of this one. participants.tsv lists 11 participants, as the paper does. Timing: stimulus duration 5 s; between stimuli 25 s."
     },
     {
       "task_label": "Pain rating of rising electrical stimulation (current setting)",

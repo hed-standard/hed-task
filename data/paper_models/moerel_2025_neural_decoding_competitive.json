@@ -339,7 +339,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "stated",
           "fit": "exact",
@@ -355,7 +356,7 @@
               "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants."
             }
           ],
-          "reasoning": "Every game runs on fixed timing whatever the players do. The 12 blocks differ only in the button mapping, which is counterbalancing rather than a condition, so blocked_trials is not given."
+          "reasoning": "Every game runs on fixed timing whatever the players do. The 12 blocks differ only in the button mapping, which is counterbalancing rather than a condition, so blocked_trials is not given. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -428,34 +429,6 @@
               "source": "paper",
               "where": "Methods, Stimuli and experiment",
               "quote": "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "2 (Decision screen); 1 (Feedback screen)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment",
-              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "2",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment",
-              "quote": "The Response screen automatically timed out after 2 s, even if no response was given by one or both of the participants."
             }
           ],
           "reasoning": ""
@@ -780,7 +753,7 @@
         }
       ],
       "game_model_limits": "The rule answers do not say that one player's win is the other's loss, with three moves in a cycle, so the model cannot tell this game from an iterated Prisoner's Dilemma with simultaneous moves (proposed value of the rule payoff_structure: zero_sum). The model also does not say that the participant first thinks about the move and only then presses the button, which is only in the procedure and the phases.",
-      "notes": "Not stated in the paper: the instructions beyond the rules display and the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read."
+      "notes": "Not stated in the paper: the instructions beyond the rules display and the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read. Timing: stimulus duration 2 s (Decision screen); 1 (Feedback screen); response deadline 2 s."
     }
   ]
 }

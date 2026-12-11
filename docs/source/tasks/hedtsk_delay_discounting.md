@@ -37,7 +37,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-delay-to-outcome">delay to outcome</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
 - **Material:** Pairs of money offers, a smaller amount now against a larger amount after a delay (such as $10 now or $25 in 1 week).
 
 ## Inclusion test

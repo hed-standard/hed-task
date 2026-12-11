@@ -473,81 +473,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "3000",
-          "unit": "ms (letter set)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "After that, sets of 5, 6 or 7 letters were demonstrated for 3000 ms followed by a delay period where a fixation cross was demonstrated for 6700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "600",
-          "unit": "ms (cue word)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "presented for 600 ms, instructed the participants whether they would have to maintain in memory the original set"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000",
-          "unit": "ms (letter-digit probe)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The letter-digit probe was presented for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "retention_interval",
-          "value": "6700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "After that, sets of 5, 6 or 7 letters were demonstrated for 3000 ms followed by a delay period where a fixation cross was demonstrated for 6700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "8200-8700",
-          "unit": "ms (a blank screen of 5000-5500, a 200 ms exclamation mark, then a 3000 ms fixation cross)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The next trial started after a blank interval that varied between 5000 and 5500 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "A trial always began with an exclamation mark presented for 200 ms, which was followed by a fixation cross for 3000 ms."
-            }
-          ],
-          "reasoning": "The time from the end of the probe to the instruction word that is the first stimulus of the next trial: the blank interval, the exclamation mark that warns of the trial, and the fixation cross. The paper counts the mark and the cross as the start of the trial; nothing is asked during them, so they are counted in the time between trials. The value is the sum of the three stated durations."
-        },
-        {
           "setting": "proportion_congruent",
           "value": "50",
           "unit": "% of trials with a correct probe",
@@ -894,7 +819,7 @@
         }
       ],
       "game_model_limits": "The test is a letter shown with a serial position, to be judged as at that position or not; no value of test_form says this, so it is left empty (proposed item_in_context_match). The model does not say that the set is shown all at once rather than letter by letter.",
-      "notes": "Not stated in the paper: the wording of the instructions beyond the cue words, any emphasis on speed or accuracy, a response deadline (the probe lasts 1000 ms but the paper does not say whether responses after it counted), whether there was feedback, which conditions the two practice blocks used, and payment. Response times are not reported. The paper says the data are available on request; the NEMAR dataset on003655 (OpenNeuro ds003655) holds them, and its folder in the mirror has no task events files. Dataset files against the paper: no contradiction found. The README (line 3) calls the paradigm a modified Sternberg task, which the paper does not; participants.tsv has 156 rows, 82 female, mean age 21.24, SD 3.22, ages 17 to 34, which agrees with the paper (which gives no range; two participants were 17). dataset_description.json asks that a different paper (Pavlov and Kotchoubey, 2021, bioRxiv) be cited."
+      "notes": "Not stated in the paper: the wording of the instructions beyond the cue words, any emphasis on speed or accuracy, a response deadline (the probe lasts 1000 ms but the paper does not say whether responses after it counted), whether there was feedback, which conditions the two practice blocks used, and payment. Response times are not reported. The paper says the data are available on request; the NEMAR dataset on003655 (OpenNeuro ds003655) holds them, and its folder in the mirror has no task events files. Dataset files against the paper: no contradiction found. The README (line 3) calls the paradigm a modified Sternberg task, which the paper does not; participants.tsv has 156 rows, 82 female, mean age 21.24, SD 3.22, ages 17 to 34, which agrees with the paper (which gives no range; two participants were 17). dataset_description.json asks that a different paper (Pavlov and Kotchoubey, 2021, bioRxiv) be cited. Timing: stimulus duration 3000 ms (letter set); stimulus duration 600 ms (cue word); stimulus duration 1000 ms (letter-digit probe); between trials 8200-8700 ms (a blank screen of 5000-5500, a 200 ms exclamation mark, then a 3000 ms fixation cross); study to test 6700 ms."
     },
     {
       "task_label": "Manipulation task",
@@ -1271,81 +1196,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3000",
-          "unit": "ms (letter set)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "After that, sets of 5, 6 or 7 letters were demonstrated for 3000 ms followed by a delay period where a fixation cross was demonstrated for 6700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "600",
-          "unit": "ms (cue word)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "presented for 600 ms, instructed the participants whether they would have to maintain in memory the original set"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000",
-          "unit": "ms (letter-digit probe)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The letter-digit probe was presented for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "retention_interval",
-          "value": "6700",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "After that, sets of 5, 6 or 7 letters were demonstrated for 3000 ms followed by a delay period where a fixation cross was demonstrated for 6700 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "8200-8700",
-          "unit": "ms (a blank screen of 5000-5500, a 200 ms exclamation mark, then a 3000 ms fixation cross)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The next trial started after a blank interval that varied between 5000 and 5500 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "A trial always began with an exclamation mark presented for 200 ms, which was followed by a fixation cross for 3000 ms."
-            }
-          ],
-          "reasoning": "The time from the end of the probe to the instruction word that is the first stimulus of the next trial: the blank interval, the exclamation mark that warns of the trial, and the fixation cross. The paper counts the mark and the cross as the start of the trial; nothing is asked during them, so they are counted in the time between trials. The value is the sum of the three stated durations."
         },
         {
           "setting": "proportion_congruent",
@@ -1731,7 +1581,7 @@
         }
       ],
       "game_model_limits": "The model has no value for the mental reordering of the letters into alphabetical order, which is the point of this task (proposed study_job value transform_held_material), so apart from the empty answer its rules read like those of the Retention task. The test, a letter with a serial position to be judged, has no test_form value either (proposed item_in_context_match).",
-      "notes": "Not stated in the paper: the wording of the instructions beyond the cue words, any emphasis on speed or accuracy, a response deadline (the probe lasts 1000 ms but the paper does not say whether responses after it counted), whether there was feedback, which conditions the two practice blocks used, and payment. Response times are not reported. The paper says the data are available on request; the NEMAR dataset on003655 (OpenNeuro ds003655) holds them, and its folder in the mirror has no task events files. Dataset files against the paper: no contradiction found. The README (line 3) calls the paradigm a modified Sternberg task, which the paper does not; participants.tsv has 156 rows, 82 female, mean age 21.24, SD 3.22, ages 17 to 34, which agrees with the paper (which gives no range; two participants were 17). dataset_description.json asks that a different paper (Pavlov and Kotchoubey, 2021, bioRxiv) be cited."
+      "notes": "Not stated in the paper: the wording of the instructions beyond the cue words, any emphasis on speed or accuracy, a response deadline (the probe lasts 1000 ms but the paper does not say whether responses after it counted), whether there was feedback, which conditions the two practice blocks used, and payment. Response times are not reported. The paper says the data are available on request; the NEMAR dataset on003655 (OpenNeuro ds003655) holds them, and its folder in the mirror has no task events files. Dataset files against the paper: no contradiction found. The README (line 3) calls the paradigm a modified Sternberg task, which the paper does not; participants.tsv has 156 rows, 82 female, mean age 21.24, SD 3.22, ages 17 to 34, which agrees with the paper (which gives no range; two participants were 17). dataset_description.json asks that a different paper (Pavlov and Kotchoubey, 2021, bioRxiv) be cited. Timing: stimulus duration 3000 ms (letter set); stimulus duration 600 ms (cue word); stimulus duration 1000 ms (letter-digit probe); between trials 8200-8700 ms (a blank screen of 5000-5500, a 200 ms exclamation mark, then a 3000 ms fixation cross); study to test 6700 ms."
     }
   ]
 }

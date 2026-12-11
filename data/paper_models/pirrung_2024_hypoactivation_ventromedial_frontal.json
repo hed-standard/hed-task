@@ -447,7 +447,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -463,7 +464,7 @@
               "quote": "If the participant failed to make a choice within the 4000 ms, “No Response” was presented."
             }
           ],
-          "reasoning": "A training trial ends at the choice or at the 4000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or run in blocks, nor the timing of the test trials."
+          "reasoning": "A training trial ends at the choice or at the 4000 ms deadline, after which the program moves on, so the pace is set by a deadline. The paper does not say whether the pairs were mixed trial by trial or run in blocks, nor the timing of the test trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -588,87 +589,6 @@
             }
           ],
           "reasoning": "Fifteen pairings follows from six characters and agrees with 120 trials at eight each. The number of training trials, or whether training ran to a criterion, is not in the paper."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000 (fixation cross that opens each training trial); test not stated",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "All training trials began with a fixation cross displayed for 1000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
-            }
-          ],
-          "reasoning": "The trial's last event is the 1000 ms feedback; the next informative event is the pair, which follows the 1000 ms fixation cross. The paper does not say whether anything else (a blank) came between the feedback and the fixation cross, so the value may be only part of the interval."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "character pair up to 4000, removed at the choice; feedback 1000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "300-500, jittered, from the choice to the feedback",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "A jittered inter-stimulus-interval between 300 and 500 ms followed."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
-            }
-          ],
-          "reasoning": "The paper calls it an inter-stimulus interval; it is the blank between the pair, which disappears at the choice, and the feedback, so it is also the delay to the outcome."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "4000 in training; test not stated",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "If the participant failed to make a choice within the 4000 ms, “No Response” was presented."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Six characters per participant from pseudo-randomly assigned character sets (Japanese Hiragana in Figure 1A), shown in pairs side by side; the words Correct and Incorrect as feedback.",
@@ -1051,7 +971,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the number of training trials and whether training ran to a performance criterion, the order of the pairs, practice, instructions, the timing of the test trials (fixation, deadline), the response device and hand, the display, breaks, and payment; the screening tasks and Table S3 are in the supplement, which was not available. Figure 1 shows the characters as Japanese Hiragana and the feedback as the words Correct and Incorrect, and prints no durations. The order of the No Response message relative to the 300-500 ms blank is unclear in the text. The abstract counts 43 MDD participants with MEG, the methods 52 invited (with partial datasets, Fig S1), and 81 usable MEG datasets for the task. Dataset on005356: the dataset folder of the NEMAR mirror holds no events files, but the mirror's summary file repo_contents.json lists 168 events files (.json and .tsv), all task-pst, ses-01, run-1, for 84 of the 85 subjects (none for sub-M87144409), and dataset_summary.tsv gives the task pst; CHANGES says the task folder was removed in version 1.1.0 for problems. Differences between dataset files and the paper: participants.tsv (85 rows, lines 2-86) gives ages 19-22 for all but one participant with age 0 (line 78), sex M for all but one F (line 60), and handedness R for all, where the paper gives ages 18-55 and 35 + 21 = 56 female of 90; the file looks like placeholder values, not the sample; the participant counts of this model come from the paper. The dataset's 85 subjects (84 with events files) differ from the paper's 90 invited and 81 usable. The README (README.md line 7) says T1s and resting state are to be uploaded; the paper mentions no rest recording, and the dataset has no rest label. The README's group counts (n=38 controls, n=52 MDD) agree with the paper's methods, not with its abstract's 43 MDD."
+      "notes": "Not stated in the paper: the number of training trials and whether training ran to a performance criterion, the order of the pairs, practice, instructions, the timing of the test trials (fixation, deadline), the response device and hand, the display, breaks, and payment; the screening tasks and Table S3 are in the supplement, which was not available. Figure 1 shows the characters as Japanese Hiragana and the feedback as the words Correct and Incorrect, and prints no durations. The order of the No Response message relative to the 300-500 ms blank is unclear in the text. The abstract counts 43 MDD participants with MEG, the methods 52 invited (with partial datasets, Fig S1), and 81 usable MEG datasets for the task. Dataset on005356: the dataset folder of the NEMAR mirror holds no events files, but the mirror's summary file repo_contents.json lists 168 events files (.json and .tsv), all task-pst, ses-01, run-1, for 84 of the 85 subjects (none for sub-M87144409), and dataset_summary.tsv gives the task pst; CHANGES says the task folder was removed in version 1.1.0 for problems. Differences between dataset files and the paper: participants.tsv (85 rows, lines 2-86) gives ages 19-22 for all but one participant with age 0 (line 78), sex M for all but one F (line 60), and handedness R for all, where the paper gives ages 18-55 and 35 + 21 = 56 female of 90; the file looks like placeholder values, not the sample; the participant counts of this model come from the paper. The dataset's 85 subjects (84 with events files) differ from the paper's 90 invited and 81 usable. The README (README.md line 7) says T1s and resting state are to be uploaded; the paper mentions no rest recording, and the dataset has no rest label. The README's group counts (n=38 controls, n=52 MDD) agree with the paper's methods, not with its abstract's 43 MDD. Timing: between trials 1000 ms (fixation cross that opens each training trial); test not stated; stimulus duration character pair up to 4000, removed at the choice; feedback 1000 ms; between stimuli 300-500 ms, jittered, from the choice to the feedback; response deadline 4000 ms in training; test not stated."
     }
   ]
 }

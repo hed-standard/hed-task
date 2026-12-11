@@ -461,7 +461,8 @@
           "value": [
             "fixed_time_trials",
             "blocked_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -480,9 +481,14 @@
               "source": "paper",
               "where": "Methods, Task and procedure",
               "quote": "Each block consisted of 3 control (one of each load) followed by 12 memory (4 trials on each level of load, in random order) followed again by 3 control trials."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1",
+              "quote": ""
             }
           ],
-          "reasoning": "The recall window has a fixed length for each load and is followed by a 5-s intertrial interval, so the program sets the pace. Memory and control trials are kept apart in runs within each block (3 control, 12 memory, 3 control), and the three loads are mixed in random order within the run of memory trials."
+          "reasoning": "The recall window has a fixed length for each load and is followed by a 5-s intertrial interval, so the program sets the pace. Memory and control trials are kept apart in runs within each block (3 control, 12 memory, 3 control), and the three loads are mixed in random order within the run of memory trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -547,123 +553,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "2",
-          "unit": "s (digit to digit)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "664 mean (462-813)",
-          "unit": "ms (spoken digit)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms (exclamation mark with the spoken word 'begin')",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s (instruction)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1",
-              "quote": ""
-            }
-          ],
-          "reasoning": "Fig. 1 gives 1 s for the instruction between the 0.5-s start signal and the 3-s baseline; the text gives no duration."
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "3",
-          "unit": "s (instruction to first digit: the baseline with the fixation cross)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The instruction was followed by a three-second baseline period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "retention_interval",
-          "value": "3",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "7, 11 or 15 (for 5, 9 or 13 digits)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The participants had 7, 11, and 15 seconds for 5, 9, and 13 digit sequences, respectively, to recall the digits."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "5.5",
-          "unit": "s (the 5 s interval after retrieval, then a 0.5 s exclamation mark with the spoken word 'begin')",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            }
-          ],
-          "reasoning": "The paper's ITI of 5 s is followed by the exclamation mark and the word 'begin', which only announce the trial. The instruction to memorize or to listen comes next and is the first event that says something about the trial, so the 3-s baseline after it belongs to the trial. The value is the sum of the two stated durations."
         },
         {
           "setting": "number_of_trials",
@@ -1051,7 +940,7 @@
         }
       ],
       "game_model_limits": "The game model does not say that the list lengths are fixed at 5, 9 and 13 and mixed at random, most of them beyond span, rather than increased until recall fails; that is in the settings and manipulations. Nor does it say that the memory trials share their blocks with passive-listening trials of the same digits, which are modeled as a separate entry.",
-      "notes": "Not stated in the paper: how the digit sequences were drawn and whether digits could repeat within a sequence, whether any sequence was used twice, the wording and sense of the instruction (Fig. 1 shows it as words on the screen), any emphasis on speed or accuracy, payment, feedback, and what happened when recall ended before the window closed. The instruction duration (1 s) is read from Fig. 1. Dataset files against the paper: the paper (Data Records) says three EEG recordings were lost to technical failure and 19 to a misplaced cap, which makes 22 and would leave 64, yet it gives 65 EEG recordings; README.md line 14 and the EEG_excluded column of participants.tsv list 21 participants without EEG, which agrees with 65. dataset_description.json lines 8-13 list four authors, without Niko A. Busch, who is the fifth author of the paper. participants.tsv ages run from 18 to 44 (mean 20.53, SD 3.90), which agrees with the paper's 20.5 and 3.9; the paper gives no range. Sex, handedness and dominant eye counts in participants.tsv match Table 1. The paper cites OpenNeuro version 1.0.2; the mirror holds 1.0.6, whose CHANGES add references and the behavioral file of sub-094."
+      "notes": "Not stated in the paper: how the digit sequences were drawn and whether digits could repeat within a sequence, whether any sequence was used twice, the wording and sense of the instruction (Fig. 1 shows it as words on the screen), any emphasis on speed or accuracy, payment, feedback, and what happened when recall ended before the window closed. The instruction duration (1 s) is read from Fig. 1. Dataset files against the paper: the paper (Data Records) says three EEG recordings were lost to technical failure and 19 to a misplaced cap, which makes 22 and would leave 64, yet it gives 65 EEG recordings; README.md line 14 and the EEG_excluded column of participants.tsv list 21 participants without EEG, which agrees with 65. dataset_description.json lines 8-13 list four authors, without Niko A. Busch, who is the fifth author of the paper. participants.tsv ages run from 18 to 44 (mean 20.53, SD 3.90), which agrees with the paper's 20.5 and 3.9; the paper gives no range. Sex, handedness and dominant eye counts in participants.tsv match Table 1. The paper cites OpenNeuro version 1.0.2; the mirror holds 1.0.6, whose CHANGES add references and the behavioral file of sub-094. Timing: onset to onset 2 s (digit to digit); stimulus duration 664 ms mean (462-813) (spoken digit); stimulus duration 500 ms (exclamation mark with the spoken word 'begin'); stimulus duration 1 s (instruction); between stimuli 3 s (instruction to first digit: the baseline with the fixation cross); response deadline 7, 11 or 15 s (for 5, 9 or 13 digits); between trials 5.5 s (the 5 s interval after retrieval, then a 0.5 s exclamation mark with the spoken word 'begin'); study to test 3 s."
     },
     {
       "task_label": "Digit span task, control condition (passive listening)",
@@ -1338,81 +1227,6 @@
           "reasoning": ""
         },
         {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "2",
-          "unit": "s (digit to digit)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Then either 5, 9, or 13 digits were presented auditorily with an SOA of 2 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "664 mean (462-813)",
-          "unit": "ms (spoken digit)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each of the digits from 0 to 9 was used, and the mean duration of each digit was 664 ms (min: 462 ms, max: 813 ms)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms (exclamation mark with the spoken word 'begin')",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "3",
-          "unit": "s (instruction to first digit: the baseline with the fixation cross)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The instruction was followed by a three-second baseline period."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "5.5",
-          "unit": "s (the 5 s interval after the delay, then a 0.5 s exclamation mark with the spoken word 'begin')",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            }
-          ],
-          "reasoning": "The ITI is of the same duration as in the memory condition, 5 s, and follows the 3-s delay after the last digit. It is followed by the exclamation mark and the word 'begin', which only announce the trial; the instruction to listen comes next and is the first event that says something about the trial. The value is the sum of the two stated durations. The 3-s delay after the last digit is counted as part of the trial, not of the interval, because the paper matches it to the retention interval of the memory trials; counted in the interval it would give 8.5 s."
-        },
-        {
           "setting": "number_of_trials",
           "value": "54 (6 per block, 18 per load); 3 practice trials",
           "unit": "trials",
@@ -1669,7 +1483,7 @@
         }
       ],
       "game_model_limits": "This control condition is modeled as its own game, Experience passively, with no catalog task; the model does not tie it to the memory trials it controls for beyond the shared dataset label and session.",
-      "notes": "Not stated in the paper: in what order the three loads came within a run of control trials, whether the participants were checked for not memorizing, and the wording and sense of the instruction (Fig. 1 shows it as words on the screen). The behavioral files hold only memory trials (Data Records; README.md line 6). Dataset files against the paper: see the notes of the memory condition (EEG count; author list); nothing differs for the control trials themselves."
+      "notes": "Not stated in the paper: in what order the three loads came within a run of control trials, whether the participants were checked for not memorizing, and the wording and sense of the instruction (Fig. 1 shows it as words on the screen). The behavioral files hold only memory trials (Data Records; README.md line 6). Dataset files against the paper: see the notes of the memory condition (EEG count; author list); nothing differs for the control trials themselves. Timing: onset to onset 2 s (digit to digit); stimulus duration 664 ms mean (462-813) (spoken digit); stimulus duration 500 ms (exclamation mark with the spoken word 'begin'); between stimuli 3 s (instruction to first digit: the baseline with the fixation cross); between trials 5.5 s (the 5 s interval after the delay, then a 0.5 s exclamation mark with the spoken word 'begin')."
     },
     {
       "task_label": "Resting state, eyes closed",

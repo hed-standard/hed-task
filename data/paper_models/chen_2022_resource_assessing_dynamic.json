@@ -716,20 +716,6 @@
           "reasoning": ""
         },
         {
-          "setting": "intertrial_interval",
-          "value": "800-1500 (mean 1150)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "up for 800 to 1500 ms (mean = 1150 ms)."
-            }
-          ],
-          "reasoning": "A fixation cross fills the time between the end of one trial and the start box of the next."
-        },
-        {
           "setting": "session_duration",
           "value": "about 26, with two 2-min breaks",
           "unit": "min",
@@ -977,7 +963,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure and the settings.",
-      "notes": "Not stated in the paper: the wording of the instruction (beyond choosing the preferred food), any emphasis on speed, a response deadline, whether the cursor was visible and where it started, how the food pairs were formed, whether the left and right positions of a pair were swapped on its second showing, practice trials, and whether any chosen food was given to the participant (the wanting rating asks about eating after the experiment, but delivery is not described). The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Game type: Keep control (challenge reach_target) was weighed and rejected because the cursor movement only carries out a single choice between two fixed boxes; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders."
+      "notes": "Not stated in the paper: the wording of the instruction (beyond choosing the preferred food), any emphasis on speed, a response deadline, whether the cursor was visible and where it started, how the food pairs were formed, whether the left and right positions of a pair were swapped on its second showing, practice trials, and whether any chosen food was given to the participant (the wanting rating asks about eating after the experiment, but delivery is not described). The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Game type: Keep control (challenge reach_target) was weighed and rejected because the cursor movement only carries out a single choice between two fixed boxes; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders. Timing: between trials 800-1500 ms (mean 1150)."
     },
     {
       "task_label": "Image choice task",
@@ -1333,20 +1319,6 @@
           "reasoning": ""
         },
         {
-          "setting": "intertrial_interval",
-          "value": "800-1500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "A fixation cross would subsequently show up and last for 800–1500 ms randomly."
-            }
-          ],
-          "reasoning": "A fixation cross fills the time between the end of one trial and the start box of the next."
-        },
-        {
           "setting": "session_duration",
           "value": "about 27, with two 2-min breaks",
           "unit": "min",
@@ -1609,7 +1581,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the wording of the instruction, any emphasis on speed or accuracy, a response deadline, whether the cursor was visible and where it started, practice trials, and whether the images are photographs or drawings. The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Only correct trials were kept in the authors' analyses. Game type: Keep control (challenge reach_target) was weighed and rejected; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders."
+      "notes": "Not stated in the paper: the wording of the instruction, any emphasis on speed or accuracy, a response deadline, whether the cursor was visible and where it started, practice trials, and whether the images are photographs or drawings. The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Only correct trials were kept in the authors' analyses. Game type: Keep control (challenge reach_target) was weighed and rejected; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders. Timing: between trials 800-1500 ms."
     },
     {
       "task_label": "Word choice task",
@@ -1986,25 +1958,6 @@
           "reasoning": "Carried over from the image choice task."
         },
         {
-          "setting": "intertrial_interval",
-          "value": "800-1500",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 4: Word choice task",
-              "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "A fixation cross would subsequently show up and last for 800–1500 ms randomly."
-            }
-          ],
-          "reasoning": "Carried over from the image choice task."
-        },
-        {
           "setting": "session_duration",
           "value": "about 26, with two 2-min breaks",
           "unit": "min",
@@ -2314,7 +2267,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper describes this task only as almost identical to the image choice task with the pictures replaced by their Chinese names, so most of the procedure and settings are inferred from the image task. Not stated: the font and size of the words, the wording of the instruction, any emphasis on speed or accuracy, a response deadline, and practice trials. Game type: Keep control (challenge reach_target) was weighed and rejected; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders."
+      "notes": "The paper describes this task only as almost identical to the image choice task with the pictures replaced by their Chinese names, so most of the procedure and settings are inferred from the image task. Not stated: the font and size of the words, the wording of the instruction, any emphasis on speed or accuracy, a response deadline, and practice trials. Game type: Keep control (challenge reach_target) was weighed and rejected; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders. Timing: between trials 800-1500 ms."
     },
     {
       "task_label": "Resting state with a timed fixation cross (dataset label resting)",
@@ -2520,34 +2473,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "7",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 1: Resting-state",
-              "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 1: Resting-state",
-              "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
-            }
-          ],
-          "reasoning": "The 1-s blank after each cross is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "50 per block, 2 blocks",
           "unit": "trials",
@@ -2672,7 +2597,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper and the dataset call this resting state. It is matched to hedtsk_rest although the participants were asked to look at the cross: an eyes-open rest with a fixation mark, called resting state and with gaze not monitored, is the Rest Task. Not stated: whether gaze was monitored, the exact instruction beyond looking at the cross, and whether the eyes were to stay open during the 1-s blanks. The dataset files say nothing about this recording beyond its label and the word resting-state."
+      "notes": "The paper and the dataset call this resting state. It is matched to hedtsk_rest although the participants were asked to look at the cross: an eyes-open rest with a fixation mark, called resting state and with gaze not monitored, is the Rest Task. Not stated: whether gaze was monitored, the exact instruction beyond looking at the cross, and whether the eyes were to stay open during the 1-s blanks. The dataset files say nothing about this recording beyond its label and the word resting-state. Timing: stimulus duration 7 s; between trials 1 s."
     }
   ]
 }

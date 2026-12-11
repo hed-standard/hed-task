@@ -6,7 +6,7 @@
 | <a href="tasks/vocabulary.html#facet-social-aspect">Social aspect</a> | How are other people built into the experiment? | 4 | 16 |
 | <a href="tasks/vocabulary.html#facet-deception">Deception</a> | Is the participant misled about the task? | 3 | 0 |
 | <a href="tasks/vocabulary.html#facet-task-io-device">Task I/O device</a> | What equipment delivers the task and collects the response? | 24 | 106 |
-| <a href="tasks/vocabulary.html#facet-trial-structure">Trial structure</a> | How is the run of trials delivered? | 6 | 113 |
+| <a href="tasks/vocabulary.html#facet-trial-structure">Trial structure</a> | How is the run of trials delivered? | 7 | 113 |
 | <a href="tasks/vocabulary.html#facet-feedback">Feedback</a> | Does the participant learn how they did, and when? | 3 | 12 |
 | <a href="tasks/vocabulary.html#facet-experimental-environment">Experimental environment</a> | Where is the participant while doing the task? | 5 | 2 |
 | <a href="tasks/vocabulary.html#facet-participant-state">Participant state</a> | What state is the participant in while doing the task? | 5 | 0 |

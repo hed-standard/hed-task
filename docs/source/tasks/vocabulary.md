@@ -608,13 +608,14 @@ The equipment the task is delivered on and the response is collected through: th
 
 <span id="facet-trial-structure"></span>**How is the run of trials delivered?** Facet `trial_structure`.
 
-How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
+How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
 
 | Value | Definition | HED tags |
 |---|---|---|
 | <span id="facet-trial-structure-continuous-recording"></span>`continuous_recording` | No trial boundaries: a stream of stimuli or a continuous task, with responses recorded throughout. | `Continuous` Temporal attribute. |
 | <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds. | `Discrete` Nearest tag; Discrete is a temporal attribute. |
 | <span id="facet-trial-structure-self-paced-trials"></span>`self_paced_trials` | The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-blocked-trials"></span>`blocked_trials` | Each condition is run in its own block of trials. | No standard tag; catalog only (Time-block and Condition-variable mark runs in a dataset). |
 | <span id="facet-trial-structure-interleaved-trials"></span>`interleaved_trials` | Conditions are mixed trial by trial within a block. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | Difficulty changes with the participant's performance, as in a staircase. | No standard tag; catalog only. |
@@ -683,9 +684,6 @@ the task in one paper gives their values.
 
 | Setting | Definition |
 |---|---|
-| <span id="setting-retention-interval"></span>`retention_interval` | Time between study and test, or sample and probe. |
-| <span id="setting-stimulus-onset-asynchrony"></span>`stimulus_onset_asynchrony` | Time from one stimulus onset to the next (prime to target, cue to target, task 1 to task 2). |
-| <span id="setting-presentation-duration"></span>`presentation_duration` | How long a stimulus is shown, played or applied; for a train of pulses, the length of one pulse. |
 | <span id="setting-reward-magnitude"></span>`reward_magnitude` | Size of a reward, loss, endowment or stake. |
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. |
@@ -694,16 +692,13 @@ the task in one paper gives their values.
 | <span id="setting-number-of-trials"></span>`number_of_trials` | Trials per block or in total. |
 | <span id="setting-target-probability"></span>`target_probability` | How often the target or rare item appears. |
 | <span id="setting-stimulus-similarity"></span>`stimulus_similarity` | Target-distractor or lure-target similarity. |
-| <span id="setting-response-deadline"></span>`response_deadline` | Time allowed to respond. |
 | <span id="setting-number-of-repetitions"></span>`number_of_repetitions` | How many times a list or sequence is presented. |
-| <span id="setting-interstimulus-interval"></span>`interstimulus_interval` | Blank time between two stimuli within a trial (prime and target, cue and feedback), or between the items of a stream that is not answered item by item (the tones of a passive oddball, a rapid sequence). Time between trials is `intertrial_interval`. |
 | <span id="setting-number-of-targets"></span>`number_of_targets` | Targets per display or stream. |
 | <span id="setting-reward-probability"></span>`reward_probability` | Chance an option pays off. |
 | <span id="setting-stimulus-intensity"></span>`stimulus_intensity` | Contrast, loudness, coherence, signal-to-noise, noise density. |
 | <span id="setting-presentation-rate"></span>`presentation_rate` | Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up. |
 | <span id="setting-proportion-congruent"></span>`proportion_congruent` | Share of the trials in a block that are of one type: congruent, valid or related trials (cue validity, relatedness proportion), or another trial type whose share the design sets (the share of cues that can be learned). How often a target or rare item appears is `target_probability`. |
 | <span id="setting-feedback-reliability"></span>`feedback_reliability` | Share of feedback that is correct. |
-| <span id="setting-delay-to-outcome"></span>`delay_to_outcome` | Time until a reward or outcome is delivered. |
 | <span id="setting-eccentricity"></span>`eccentricity` | Distance from fixation. |
 | <span id="setting-spatial-separation"></span>`spatial_separation` | Distance between items or sources. |
 | <span id="setting-session-duration"></span>`session_duration` | Length of the whole session, or number of sessions. |
@@ -726,9 +721,7 @@ the task in one paper gives their values.
 | <span id="setting-stimulus-speed"></span>`stimulus_speed` | Speed of a moving stimulus or target. |
 | <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
-| <span id="setting-intertrial-interval"></span>`intertrial_interval` | The time from the end of one trial to the start of the next. A trial ends with its last event: the response, the feedback or outcome that follows it, or the end of the display when no response is made. A trial starts with its first informative event: the first event that tells the participant something about that trial, such as a cue, an instruction, or the material to be acted on. Events that only announce or prepare for a trial (a fixation mark, a warning signal, a countdown) and periods of rest lie within the interval. In a task where each item is answered or scored on its own, this is the time between items. The time between two stimuli within a trial is `interstimulus_interval`. |
 | <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
-| <span id="setting-response-delay"></span>`response_delay` | How long the response must be held back after a stimulus or cue: an instructed delay before a go signal, a minimum wait before a self-paced movement. The most time allowed is `response_deadline`. |
 
 ## Ways of combining games
 

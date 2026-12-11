@@ -172,7 +172,7 @@
           "basis": "inferred",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "The flanking arrows appear 100 ms before the central arrow, but they are part of the array and carry the competing response, not a cue about the target; no other signal before the array is described. The lead of the flankers is the setting stimulus_onset_asynchrony."
+          "reasoning": "The flanking arrows appear 100 ms before the central arrow, but they are part of the array and carry the competing response, not a cue about the target; no other signal before the array is described. The lead of the flankers is given in the notes."
         },
         "reference": {
           "value": "none",
@@ -375,7 +375,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -399,9 +400,19 @@
               "source": "paper",
               "where": "Method, 2.4.1 Flanker task A",
               "quote": "Three blocks of 300 trials (900 total trials) were presented; congruent and incongruent trials were randomly presented within each block (135 congruent trials and 165 incongruent trials per block)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.1 Flanker task A",
+              "quote": "If the participant responds after 1600 ms, the trial was counted as an error of omission."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "The flankers to target stimulus asynchrony indicates the time between presentation of the flankers and the subsequent presentation of the target stimulus."
             }
           ],
-          "reasoning": "Each trial has a 1600-ms response window and a set inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+          "reasoning": "Each trial has a 1600-ms response window and a set inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -448,72 +459,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "100",
-          "unit": "ms (flankers to central target)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "Flanker stimuli were presented for 100 ms prior to the onset of the target stimulus, which remained on the screen for 600 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "The flankers to target stimulus asynchrony indicates the time between presentation of the flankers and the subsequent presentation of the target stimulus."
-            }
-          ],
-          "reasoning": "Table 1 calls it the flankers-target ISI and defines it as the time between the onset of the flankers and the onset of the target."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "600",
-          "unit": "ms (target with flankers)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "Flanker stimuli were presented for 100 ms prior to the onset of the target stimulus, which remained on the screen for 600 ms."
-            }
-          ],
-          "reasoning": "The flankers are on the screen 100 ms longer, from 100 ms before the target."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1600",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "The response window was 1600 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "If the participant responds after 1600 ms, the trial was counted as an error of omission."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "800, 1000 or 1200, pseudo-random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "The inter-trial interval (ITI) varied pseudo-randomly between 800 ms, 1000 ms, and 1200 ms."
-            }
-          ],
-          "reasoning": "The paper calls it the inter-trial interval; whether it runs from the response or from the end of the response window is not stated."
-        },
         {
           "setting": "proportion_congruent",
           "value": "45",
@@ -863,7 +808,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper does not say whether a fixation mark is shown, or whether the inter-trial interval starts at the response or at the end of the 1600-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+      "notes": "The paper does not say whether a fixation mark is shown, or whether the inter-trial interval starts at the response or at the end of the 1600-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing. Timing: onset to onset 100 ms (flankers to central target); stimulus duration 600 ms (target with flankers); response deadline 1600 ms; between trials 800, 1000 or 1200 ms, pseudo-random."
     },
     {
       "task_label": "Flanker task B",
@@ -1106,7 +1051,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1130,9 +1076,14 @@
               "source": "paper",
               "where": "Method, 2.4.2 Flanker task B",
               "quote": "trials randomly and equiprobably presented within each block (15 congruent trials and 15 incongruent trials per block)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, 2.4.2 Flanker task B",
+              "quote": "If the participant responded after 2000 ms, the trial was counted as an error of omission."
             }
           ],
-          "reasoning": "Each trial has a 2000-ms response window and a random inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+          "reasoning": "Each trial has a 2000-ms response window and a random inter-trial interval, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1181,53 +1132,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (whole array)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.2 Flanker task B",
-              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "2000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.2 Flanker task B",
-              "quote": "The entire stimulus was presented for 200 ms, and the response window was 2000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Method, 2.4.2 Flanker task B",
-              "quote": "If the participant responded after 2000 ms, the trial was counted as an error of omission."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000-2000, random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.2 Flanker task B",
-              "quote": "The ITI varied randomly between 1000 and 2000 ms, and a white fixation cross was presented during the ITI."
-            }
-          ],
-          "reasoning": "The paper calls it the ITI; a white fixation cross is shown during it. Whether it runs from the response or from the end of the response window is not stated."
-        },
         {
           "setting": "proportion_congruent",
           "value": "50",
@@ -1591,7 +1495,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Imburgio et al. (2020) used two trial lengths; this study used the long one, and the paper does not say what makes it long beyond the timings it gives. The paper does not say whether the inter-trial interval starts at the response or at the end of the 2000-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+      "notes": "Imburgio et al. (2020) used two trial lengths; this study used the long one, and the paper does not say what makes it long beyond the timings it gives. The paper does not say whether the inter-trial interval starts at the response or at the end of the 2000-ms window. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing. Timing: stimulus duration 200 ms (whole array); response deadline 2000 ms; between trials 1000-2000 ms, random."
     },
     {
       "task_label": "Flanker task C",
@@ -1834,7 +1738,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1853,9 +1758,14 @@
               "source": "paper",
               "where": "Method, 2.4.3 Flanker task C",
               "quote": "Ten blocks of 40 trials (400 total trials) were presented. The distribution of congruent and incongruent trials was equal within each block (20 congruent trials and 20 incongruent trials per block), and trials were randomly presented within each block."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
             }
           ],
-          "reasoning": "Each trial lasts the array plus a random interval during which the response is collected, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block."
+          "reasoning": "Each trial lasts the array plus a random interval during which the response is collected, so the program sets the pace. Congruent and incongruent trials are mixed at random within each block. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -1909,53 +1819,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (whole array)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.3 Flanker task C",
-              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400, random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.3 Flanker task C",
-              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
-            }
-          ],
-          "reasoning": "The paper calls it the ITI and collects the response during it; it is not said whether it is counted from the onset or the offset of the array."
-        },
-        {
-          "setting": "response_deadline",
-          "value": "the length of the inter-trial interval (1200-1400)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.3 Flanker task C",
-              "quote": "The entire flanker stimulus was presented for 200 ms, and the ITI varied randomly between 1200 and 1400 ms. A response was collected for the duration of the ITI."
-            },
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": ""
-            }
-          ],
-          "reasoning": "Table 1 gives the response window of this version as the ITI duration."
-        },
         {
           "setting": "proportion_congruent",
           "value": "50",
@@ -2319,7 +2182,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper does not say whether the 1200-1400 ms interval is counted from the onset or the offset of the array, nor what happens to a response after the next array appears. Kappenman et al. (2020) is the ERP CORE; whether this version kept its stimulus sizes and colors is not said. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing."
+      "notes": "The paper does not say whether the 1200-1400 ms interval is counted from the onset or the offset of the array, nor what happens to a response after the next array appears. Kappenman et al. (2020) is the ERP CORE; whether this version kept its stimulus sizes and colors is not said. Not stated in the paper: the size and spacing of the arrows, the background, a fixation mark (except in version B), whether the mouse-button mapping was counterbalanced, the share of left and right targets, and how long the end-of-block messages stay up. The task programs and the site protocol are on OSF and were not read. The paper names keyboard keys j and k for version A (Method, 2.4.1, copied from its source study; versions B and C name only buttons), but states that a computer mouse was used in all three versions (Method, 2.4, and the deviations section, which adds that the Stage 1 report had not specified the device and the mouse kept the motor response the same across versions), so the mouse is coded. Which dataset label is which version rests on the events sidecars (TaskDescription: flanker task version A, B, C); the paper does not name the labels. Dataset files that differ from the paper: dataset_description.json lines 18-21 name two authors (Clayson, Larson) where the paper has five; participants.tsv (172 rows) gives 118 BYU and 54 USF participants, a split the paper text read does not give (it planned 125 and 65 and reports site figures only in the OSF supplement). participants.tsv agrees with the paper on 172 participants, 97 female and 75 male, 97 women, 74 men and 1 other, and ages 18-58. The events sidecars list the same trial_type levels (cor, err, con, inc, boundary) for the three versions and say nothing on timing. Timing: stimulus duration 200 ms (whole array); between trials 1200-1400 ms, random; response deadline the length of the inter-trial interval (1200-1400) ms."
     }
   ]
 }

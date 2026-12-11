@@ -549,6 +549,21 @@
               "source": "dataset_readme",
               "where": "README, Eriksen flanker task",
               "quote": "The arrowheads were displayed for 200 ms followed by the interstimulus image displayed from 1200-1400 ms."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Eriksen flanker task",
+              "quote": "The arrowheads were displayed for 200 ms"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Tasks",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution"
             }
           ],
           "reasoning": "The array and the interval have set durations, whatever the participant does, and the four combinations of direction and congruency are randomly intermixed. The paper's main text gives no timing."
@@ -599,54 +614,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Flankers ERN and LRP",
-              "quote": "Each array was presented for 200 ms, separated by an ISI of 1200-1400 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Eriksen flanker task",
-              "quote": "The arrowheads were displayed for 200 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Flankers ERN and LRP",
-              "quote": "Each array was presented for 200 ms, separated by an ISI of 1200-1400 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Eriksen flanker task",
-              "quote": "followed by the interstimulus image displayed from 1200-1400 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Tasks",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution"
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
         {
           "setting": "number_of_distractors",
           "value": "4",
@@ -1041,7 +1008,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The paper's main text leaves the details to the supplement, which gives the trial and block counts, the equal proportion of congruent trials, the instruction to respond as quickly and accurately as possible, the message after each block, and the gamepad. Neither the paper nor the supplement mentions practice trials. The dataset merged the labels task-ERN and task-LRP into task-flankers."
+      "notes": "The paper's main text leaves the details to the supplement, which gives the trial and block counts, the equal proportion of congruent trials, the instruction to respond as quickly and accurately as possible, the message after each block, and the gamepad. Neither the paper nor the supplement mentions practice trials. The dataset merged the labels task-ERN and task-LRP into task-flankers. Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     },
     {
       "task_label": "P3",
@@ -1427,6 +1394,11 @@
               "source": "dataset_sidecar_p3",
               "where": "task-P3_events.json, value, Description",
               "quote": "was presented for 200 ms in the center of the screen over a fixation point, with an ISI of 1200-1400 ms. Participants completed 200 trials across five blocks of 40 trials. In each block, one letter was designated the target"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
             }
           ],
           "reasoning": "The letter and the interval have set durations, whatever the participant does. The target letter is blocked; target and non-target trials are mixed within a block."
@@ -1487,49 +1459,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Active visual oddball P3",
-              "quote": "On each trial, one of five uppercase letters (A, B, C, D, or E, Geneva font, each subtending 2.5 x 2.5° of visual angle) was presented for 200 ms in the center of the screen over the fixation point."
-            },
-            {
-              "source": "dataset_sidecar_p3",
-              "where": "task-P3_events.json, value, Description",
-              "quote": "was presented for 200 ms in the center of the screen over a fixation point"
-            }
-          ],
-          "reasoning": "Not in the paper's main text; in the supplement and the sidecar."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Active visual oddball P3",
-              "quote": "Successive stimuli were separated by an ISI of 12001400 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_sidecar_p3",
-              "where": "task-P3_events.json, value, Description",
-              "quote": "with an ISI of 1200-1400 ms."
-            }
-          ],
-          "reasoning": "Not in the paper's main text; in the supplement and the sidecar. The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_trials",
@@ -1865,7 +1794,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated in the paper or the supplement: how the target letter was announced, practice, and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible; the presentation time, interval and trial counts are in the supplement as well as the dataset sidecar. The README heads this section 'Active visual search', a slip for the active visual oddball. The paper did not attribute the P3 to a named process; the processes are the catalog's. `hed_attentional_capture` of the catalog task is left out because there are no novel stimuli."
+      "notes": "Not stated in the paper or the supplement: how the target letter was announced, practice, and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible; the presentation time, interval and trial counts are in the supplement as well as the dataset sidecar. The README heads this section 'Active visual search', a slip for the active visual oddball. The paper did not attribute the P3 to a named process; the processes are the catalog's. `hed_attentional_capture` of the catalog task is left out because there are no novel stimuli. Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     },
     {
       "task_label": "MMN",
@@ -2142,6 +2071,21 @@
               "source": "dataset_readme",
               "where": "README, Passive auditory oddball",
               "quote": "separated by a silent ISI of 450-550 ms"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Passive auditory oddball",
+              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times)"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Passive auditory oddball",
+              "quote": "separated by a silent ISI of 450-550 ms."
             }
           ],
           "reasoning": "With no response, the pace cannot depend on the participant; the tone and the silent interval have set durations."
@@ -2218,49 +2162,6 @@
               "source": "supplement",
               "where": "Stimuli and Tasks, Passive auditory oddball MMN",
               "quote": "The standard (p = .8) and deviant (p = .2) tones differed only in intensity. Standard stimuli were presented at 80 dB SPL (A weighted) and deviant stimuli were presented at 70 dB SPL (A weighted)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "100, including 5 ms rise and fall",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
-              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times), separated by a silent ISI of 450-550 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Passive auditory oddball",
-              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "450-550",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
-              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times), separated by a silent ISI of 450-550 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Passive auditory oddball",
-              "quote": "separated by a silent ISI of 450-550 ms."
             }
           ],
           "reasoning": ""
@@ -2505,7 +2406,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent film is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
-      "notes": "Not stated in the paper or the supplement: any check that the film was watched and any question afterwards. The supplement shows the film in the center of the video display (5 x 5 degrees) and puts the speakers 195 cm in front of the participant, 90 cm to either side of the midline. The catalog links `hed_pitch_perception`, left out here because the deviant differs in loudness, not pitch. The paper does not name the process the MMN reflects. The sketch's proposal of a new `instruction` value for 'ignore' is not needed: `none` is defined to cover it."
+      "notes": "Not stated in the paper or the supplement: any check that the film was watched and any question afterwards. The supplement shows the film in the center of the video display (5 x 5 degrees) and puts the speakers 195 cm in front of the participant, 90 cm to either side of the midline. The catalog links `hed_pitch_perception`, left out here because the deviant differs in loudness, not pitch. The paper does not name the process the MMN reflects. The sketch's proposal of a new `instruction` value for 'ignore' is not needed: `none` is defined to cover it. Timing: stimulus duration 100 ms, including 5 ms rise and fall; between stimuli 450-550 ms."
     },
     {
       "task_label": "N170",
@@ -2884,6 +2785,11 @@
               "source": "dataset_readme",
               "where": "README, Face perception",
               "quote": "The stimuli were presented in a randomly shuffled sequence"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
             }
           ],
           "reasoning": "The paper's main text gives no timing or order; the supplement and the README do. The set durations make the trials fixed in time, and the shuffled sequence mixes the four categories."
@@ -2926,49 +2832,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "Each stimulus subtended 3.32 x 3.78° of visual angle and was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Face perception",
-              "quote": "The cropped images were displayed on a gray background for 300 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1100-1300",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "Each stimulus subtended 3.32 x 3.78° of visual angle and was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Face perception",
-              "quote": "followed by the interstimulus image for 1100-1300 ms."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
         {
           "setting": "number_of_trials",
           "value": "320 (80 per category), in blocks of 40",
@@ -3278,7 +3141,7 @@
         }
       ],
       "game_model_limits": "The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond under a rule. The catalog task it is a variant of treats the faces as passive viewing, so the game type differs from it; and the face against car contrast, the thing the study compares, is irrelevant to the judgment and is only in the stimulus settings.",
-      "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible. The game type differs from the catalog task because the catalog's standard form is passive viewing; this is the honest coding of an overt judgment on every trial, not a claim that the catalog is wrong."
+      "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible. The game type differs from the catalog task because the catalog's standard form is passive viewing; this is the honest coding of an overt judgment on every trial, not a claim that the catalog is wrong. Timing: stimulus duration 300 ms; between trials 1100-1300 ms."
     },
     {
       "task_label": "N2pc",
@@ -3664,6 +3527,16 @@
               "source": "dataset_readme",
               "where": "README, Visual search",
               "quote": "The pink item and blue item were always presented in opposite visual fields, with the location randomized across trials."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Visual search",
+              "quote": "Each stimulus array was presented for 500 ms"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
             }
           ],
           "reasoning": "The display and the interval have set durations, whatever the participant does. The target color is blocked by halves of the task; target side and gap vary trial by trial within a block."
@@ -3762,49 +3635,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Simple visual search N2pc",
-              "quote": "Each stimulus array was presented for 500 ms, separated by an ISI of 900-1100 ms. The fixation point was always visible."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Visual search",
-              "quote": "Each stimulus array was presented for 500 ms"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "900-1100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Simple visual search N2pc",
-              "quote": "Each stimulus array was presented for 500 ms, separated by an ISI of 900-1100 ms. The fixation point was always visible."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Visual search",
-              "quote": "separated by the interstimulus image of 900-1100 ms."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
         },
         {
           "setting": "number_of_trials",
@@ -4199,7 +4029,7 @@
         }
       ],
       "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and always in the opposite half of the display, with its own top or bottom gap, so on half the trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
-      "notes": "Not stated in the paper or the supplement: how the target color was announced, practice and feedback. With 320 trials in blocks of 40 and each color the target for half of the task, each color is the target for four blocks (computed). The supplement gives the gamepad, the index finger for a top gap and the middle finger for a bottom gap with the mapping the same for all participants, and the instruction to respond as quickly and accurately as possible. The paper does not name the process the N2pc reflects; the processes are the catalog's."
+      "notes": "Not stated in the paper or the supplement: how the target color was announced, practice and feedback. With 320 trials in blocks of 40 and each color the target for half of the task, each color is the target for four blocks (computed). The supplement gives the gamepad, the index finger for a top gap and the middle finger for a bottom gap with the mapping the same for all participants, and the instruction to respond as quickly and accurately as possible. The paper does not name the process the N2pc reflects; the processes are the catalog's. Timing: stimulus duration 500 ms; between trials 900-1100 ms."
     },
     {
       "task_label": "N400",
@@ -4583,6 +4413,21 @@
               "source": "dataset_readme",
               "where": "README, Word pair judgement",
               "quote": "The order of word pairs was randomized"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Word pair judgement",
+              "quote": "The prime word on each trial was presented for 200 ms in red"
+            },
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, general methods",
+              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README, Word pair judgement",
+              "quote": "followed by an ISI of 900-1100 ms."
             }
           ],
           "reasoning": "The paper's main text gives no timing or order; the supplement and the README do. The durations and intervals are fixed, and related and unrelated pairs are mixed."
@@ -4625,97 +4470,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "200 (prime and target)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "The prime word on each trial was presented for 200 ms in red"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "The target word was then presented for 200 ms in green"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "900-1100 (prime to target)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, general methods",
-              "quote": "Interstimulus intervals (ISIs) were jittered using a rectangular distribution to prevent"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "followed by an ISI of 900-1100 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1400-1600",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "followed by an intertrial interval (ITI) of 1400-1600 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1100-1300",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "The prime word on each trial was presented for 200 ms in red ..., followed by an ISI of 900-1100 ms."
-            }
-          ],
-          "reasoning": "Computed: 200 ms prime plus 900-1100 ms ISI, from the supplement and the README."
-        },
         {
           "setting": "proportion_congruent",
           "value": ".5",
@@ -5072,7 +4826,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, the instruction to respond as quickly and accurately as possible, and that each target word appeared once in each half of the experiment, as the README does. The dataset sidecar codes two word lists, which neither the paper nor the supplement mentions."
+      "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, the instruction to respond as quickly and accurately as possible, and that each target word appeared once in each half of the experiment, as the README does. The dataset sidecar codes two word lists, which neither the paper nor the supplement mentions. Timing: stimulus duration 200 ms (prime and target); between stimuli 900-1100 ms (prime to target); between trials 1400-1600 ms; onset to onset 1100-1300 ms."
     }
   ]
 }

@@ -469,34 +469,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (arrow display)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-1000, random",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": "The paper calls it the intertrial interval; it does not say whether it runs from the response or from display offset."
-        },
-        {
           "setting": "proportion_congruent",
           "value": "50",
           "unit": "% compatible trials",
@@ -598,34 +570,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "50, instantaneous rise time",
-          "unit": "ms (startle probe)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, startle probe paragraph",
-              "quote": "Startle was elicited with a 105-dB burst of white noise that had a 50-ms duration and instantaneous rise time."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "post_response_delay",
-          "value": "300",
-          "unit": "ms from the response to the startle probe",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, startle probe paragraph",
-              "quote": "In all cases, the startle probe was presented 300 ms after the response."
-            }
-          ],
-          "reasoning": "No setting of the vocabulary is the time from a response to a stimulus within the same trial; the proposed setting is named under not_in_vocabulary."
         }
       ],
       "material": "A row of five arrowheads, the central one pointing the same way as the flankers or the opposite way; a 105-dB white-noise burst as startle probe; written block messages.",
@@ -975,21 +919,15 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting post_response_delay",
-          "proposed": "post_response_delay",
-          "description": "Time from the participant's response to a stimulus delivered within the same trial: a startle or other measurement probe after the response, or trial feedback shown a set time after the button press (for example the 400-ms feedback delay of the modified Sternberg task in Onton et al., 2005). Not intertrial_interval (time to the next trial), not interstimulus_interval or stimulus_onset_asynchrony (both from a stimulus), not delay_to_outcome (a reward or outcome). The register has cand_uncaptured__task_switching_task__response_stimulus_interval_rsi_manipulation, but that is the time from a response to the next trial, which is now intertrial_interval; no candidate is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, startle probe paragraph",
-              "quote": "In all cases, the startle probe was presented 300 ms after the response."
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "A loud burst of noise sounds 300 ms after the click on some trials, mostly after mistakes, and the model has no setting for the time from a response to a probe in the same trial (a proposed setting, post_response_delay). The noise is only a measuring probe that nothing is asked about; the rule answers cover the flanker task alone, and the probes are in the combined game and the procedure.",
-      "notes": "Not stated: the instructions (wording, any speed or accuracy emphasis beyond the block messages), what participants were told about the noise bursts, the device that played them, viewing distance and arrow size, the response window or deadline, whether the intertrial interval runs from the response or the display offset, ages, handedness, and whether the 105 dB was calibrated at the ear. Probe trials depend on performance: a probe follows half of the errors and half of the correct trials right after an error, so error trials and post-error correct trials make up most probe trials; the authors acknowledge that probes were more predictable after errors. Startle trials were rejected if the blink began less than 20 ms after probe onset. The paper has no DOI in the extracted text."
+      "game_model_limits": "A loud burst of noise sounds 300 ms after the click on some trials, mostly after mistakes, and the time from the click to the noise is given in the notes. The noise is only a measuring probe that nothing is asked about; the rule answers cover the flanker task alone, and the probes are in the combined game and the procedure.",
+      "notes": "Not stated: the instructions (wording, any speed or accuracy emphasis beyond the block messages), what participants were told about the noise bursts, the device that played them, viewing distance and arrow size, the response window or deadline, whether the intertrial interval runs from the response or the display offset, ages, handedness, and whether the 105 dB was calibrated at the ear. Probe trials depend on performance: a probe follows half of the errors and half of the correct trials right after an error, so error trials and post-error correct trials make up most probe trials; the authors acknowledge that probes were more predictable after errors. Startle trials were rejected if the blink began less than 20 ms after probe onset. The paper has no DOI in the extracted text. Timing: stimulus duration 200 ms (arrow display); between trials 500-1000 ms, random; stimulus duration 50 ms, instantaneous rise time (startle probe); response to startle probe 300 ms."
     },
     {
       "task_label": "Arrow flanker task without startle probes (comparison sample, footnote 1)",
@@ -1420,44 +1358,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms (arrow display)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Footnote 1",
-              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
-            },
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500-1000, random",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Footnote 1",
-              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
-            },
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes. The paper calls it the intertrial interval; it does not say whether it runs from the response or from display offset."
-        },
-        {
           "setting": "proportion_congruent",
           "value": "50",
           "unit": "% compatible trials",
@@ -1781,7 +1681,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Reported only in footnote 1. Everything about this task except the absence of probes, the sample size and the ERN comparison is inferred from the statement that the paradigm was identical. Not stated: who the 36 participants were, when they were run, whether they were paid or got credit, the recording, and the number of errors."
+      "notes": "Reported only in footnote 1. Everything about this task except the absence of probes, the sample size and the ERN comparison is inferred from the statement that the paradigm was identical. Not stated: who the 36 participants were, when they were run, whether they were paid or got credit, the recording, and the number of errors. Timing: stimulus duration 200 ms (arrow display); between trials 500-1000 ms, random."
     }
   ]
 }

@@ -35,7 +35,7 @@ parts. A variant states only what it changes.
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
   - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-retention-interval">retention interval</a>
+- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
 - **Material:** A virtual maze of eight or more arms radiating from a central platform, some baited with rewards, with cues inside or outside the maze.
 
 ## Inclusion test

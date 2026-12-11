@@ -350,6 +350,11 @@
               "source": "paper",
               "where": "Methods, Subjects and task",
               "quote": "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials for a total of 75 trials per experimental condition (total of 150 trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "(In a separate short-stimulus control condition, letter duration was 0.15 s.)"
             }
           ],
           "reasoning": "The fixed letter SOA is a setting, not trial pacing."
@@ -439,53 +444,6 @@
               "source": "paper",
               "where": "Methods, Subjects and task",
               "quote": "8 consonant letters"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1200 (150 in the short-stimulus condition)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "Letter stimulus duration was 1.2 s, with stimulus onset asynchrony (SOA) fixed at 1.4 s."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "(In a separate short-stimulus control condition, letter duration was 0.15 s.)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "Letter stimulus duration was 1.2 s, with stimulus onset asynchrony (SOA) fixed at 1.4 s."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "retention_interval",
-          "value": "2-4",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters."
             }
           ],
           "reasoning": ""
@@ -775,7 +733,7 @@
         }
       ],
       "game_model_limits": "The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).",
-      "notes": "Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events."
+      "notes": "Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events. Timing: stimulus duration 1200 ms (150 in the short-stimulus condition); onset to onset 1400 ms; study to test 2-4 s."
     }
   ]
 }

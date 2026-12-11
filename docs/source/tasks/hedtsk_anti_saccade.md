@@ -32,7 +32,7 @@ parts. A variant states only what it changes.
   - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
   - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-eccentricity">eccentricity</a>, <a href="vocabulary.html#setting-retention-interval">retention interval</a>
+- **Settings:** <a href="vocabulary.html#setting-eccentricity">eccentricity</a>
 - **Material:** A central fixation point and a stimulus that appears suddenly in the left or right periphery.
 - **Combined with:** <a href="vocabulary.html#how-chained">chained</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target until the peripheral target appears)
 

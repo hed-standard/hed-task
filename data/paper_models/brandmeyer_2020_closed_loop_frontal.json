@@ -1197,7 +1197,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "blocked_trials"
+            "blocked_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1218,7 +1219,7 @@
               "quote": "Each n-back condition (1, 2, and 3-back) consisted of the presentation of 280 stimuli selected randomly in the 4-letter pool (Figure 4A)."
             }
           ],
-          "reasoning": "Each letter is shown for 1 s and followed by 500 ms of fixation, and a new letter comes after 1500 ms if no key is pressed; whether a press brings the next letter sooner is not said, so a fixed pace is inferred. Each load level is a run of its own of 280 letters, which is blocked_trials."
+          "reasoning": "Each letter is shown for 1 s and followed by 500 ms of fixation, and a new letter comes after 1500 ms if no key is pressed; whether a press brings the next letter sooner is not said, so a fixed pace is inferred. Each load level is a run of its own of 280 letters, which is blocked_trials. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -1282,48 +1283,6 @@
               "source": "paper",
               "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
               "quote": "The visual stimuli consisted of a sequence of 4 letters (A, B, C, D) presented black on a gray background."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 (fixation cross)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1500 from letter onset",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "If no spacebar was pressed within 1500 ms of the stimulus presentation, a new stimulus was presented."
             }
           ],
           "reasoning": ""
@@ -1575,7 +1534,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: the proportion of targets, whether lures were controlled, the order of the three load levels, practice, instructions on speed or accuracy, and whether a key press shortened the trial. The Results speak of faster reaction times on correct n-back trials, while the Discussion speaks of correct 2-back trials. The dataset README (line 27) says the second run of NB in session 1 of sub-11 was excluded, so each session held more than one NB run; the paper does not say how the 840 letters were divided into runs. This is extra information, not a contradiction. The README text of the task (line 17) otherwise repeats the paper."
+      "notes": "Not stated: the proportion of targets, whether lures were controlled, the order of the three load levels, practice, instructions on speed or accuracy, and whether a key press shortened the trial. The Results speak of faster reaction times on correct n-back trials, while the Discussion speaks of correct 2-back trials. The dataset README (line 27) says the second run of NB in session 1 of sub-11 was excluded, so each session held more than one NB run; the paper does not say how the 840 letters were divided into runs. This is extra information, not a contradiction. The README text of the task (line 17) otherwise repeats the paper. Timing: stimulus duration 1 s; between trials 500 ms (fixation cross); response deadline 1500 ms from letter onset."
     },
     {
       "task_label": "Sustained Attention to Response Task, SART (dataset label SART)",
@@ -1898,34 +1857,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
-              "quote": "Each number was presented for 400 ms in white on a gray background and took about 1/5 of the screen height."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
-              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
-            }
-          ],
-          "reasoning": "The paper calls it the inter-stimulus interval; whether it is blank time or onset to onset is not said. 250 digits in about 10 min fits about 2.4 s onset to onset, which suggests 2 s of blank time after each 400 ms digit. Each digit is a trial of its own, so it is coded as the time between trials."
-        },
-        {
           "setting": "target_probability",
           "value": "not stated (about 1 in 10 if the digits are uniform; the digit 3 is the only no-go digit)",
           "unit": "no-go digits per digit",
@@ -2182,7 +2113,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: the proportion of 3s, practice, instructions on speed or accuracy, the measures used (only the general GLM measures, number correct and reaction time), and the place of the SART in the battery. The paper reports no significant SART effect. The dataset README (line 27) says the SART run in session 1 of sub-18 was excluded; its description of the task (line 19) repeats the paper."
+      "notes": "Not stated: the proportion of 3s, practice, instructions on speed or accuracy, the measures used (only the general GLM measures, number correct and reaction time), and the place of the SART in the battery. The paper reports no significant SART effect. The dataset README (line 27) says the SART run in session 1 of sub-18 was excluded; its description of the task (line 19) repeats the paper. Timing: stimulus duration 400 ms; between trials 2 s."
     },
     {
       "task_label": "Local-global task (dataset label LG)",
@@ -2516,34 +2447,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "until response",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "Letters were shown on the computer screen until the subject responded."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1 (from the response to the next figure)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_trials",
           "value": "200 in 4 blocks of 50",
           "unit": "trials",
@@ -2798,7 +2701,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: the proportion of congruent figures, the stimulus size in visual angle, practice, instructions on speed or accuracy, and the measures used beyond the general number correct and reaction time. The paper reports no significant local-global effect. The paper calls the four blocks 'sessions'. The dataset README (line 21) repeats the paper's description and does not give the number of trials; nothing contradicts the paper."
+      "notes": "Not stated: the proportion of congruent figures, the stimulus size in visual angle, practice, instructions on speed or accuracy, and the measures used beyond the general number correct and reaction time. The paper reports no significant local-global effect. The paper calls the four blocks 'sessions'. The dataset README (line 21) repeats the paper's description and does not give the number of trials; nothing contradicts the paper. Timing: stimulus duration until response; between trials 1 s (from the response to the next figure)."
     }
   ]
 }

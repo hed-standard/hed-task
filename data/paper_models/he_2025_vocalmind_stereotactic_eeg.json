@@ -384,25 +384,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_repetitions",
           "value": "6 per word, 2 per sentence, per speech mode",
           "unit": "repetitions",
@@ -728,7 +709,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the participant speaks a cued text when signalled. They do not say that the voice recorded is the target to be reconstructed from the brain activity. Words and sentences, which have different timing, are one entry.",
-      "notes": "Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence."
+      "notes": "Not stated: the order of the speech modes and of the word and sentence rounds, whether all were recorded in one session, the gap between trials, whether pinyin was shown with the characters, and how many trials were excluded for mispronunciation. The 3-s figure for words is called both a presentation time (Fig. 2) and an interval between repetitions (Methods); taken here as one 3-s window per word. Check of the total: 120 words x 3 s plus 200 sentences x 5 s is about 22.7 min per mode, 68 min for three modes, close to the 67.85 min the paper reports, so the 1-s preparation is not in the data. The dataset README names the task vocalized. participants.tsv gives n/a for age and sex; the paper gives 22 and male. The dataset files give the licence as CC BY 4.0; the paper's licence line (CC BY-NC-ND 4.0) is for the article, and the paper does not state the dataset's licence. Timing: stimulus duration 3 s per word; 1 (preparation) then 5 (speaking window, text green) per sentence."
     },
     {
       "task_label": "Mimed speech (dataset label mimed)",
@@ -995,25 +976,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_repetitions",
           "value": "6 per word, 2 per sentence, per speech mode",
@@ -1319,7 +1281,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the participant speaks a cued text when signalled; that it is mouthed without sound is said only by the summary and the procedure. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.",
-      "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make a movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
+      "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make a movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male. Timing: stimulus duration 3 s per word; 1 (preparation) then 5 (speaking window, text green) per sentence."
     },
     {
       "task_label": "Imagined speech (dataset label imagined)",
@@ -1573,25 +1535,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "3 per word; 1 (preparation) then 5 (speaking window, text green) per sentence",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment Protocol",
-              "quote": "Each sentence was initially displayed on the screen for 1 second to allow the participant to prepare, followed by a 5-second interval for reading once the sentence text turned green."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_repetitions",
           "value": "6 per word, 2 per sentence, per speech mode",
@@ -1894,7 +1837,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: the order of the speech modes and of the rounds, and how the absence of movement was checked. The Background says imagined speech can be imagining hearing or imagining reading and that the dataset focuses on 'the latter, also known as speech motor imagery'; read literally that is imagined reading, but the instruction (imagine saying, imagine completing the speaking movement) makes it imagined speaking, which is what is coded. The process list has no motor or speech imagery process. The dataset README names the task imagined and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male."
+      "notes": "Not stated: the order of the speech modes and of the rounds, and how the absence of movement was checked. The Background says imagined speech can be imagining hearing or imagining reading and that the dataset focuses on 'the latter, also known as speech motor imagery'; read literally that is imagined reading, but the instruction (imagine saying, imagine completing the speaking movement) makes it imagined speaking, which is what is coded. The process list has no motor or speech imagery process. The dataset README names the task imagined and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male. Timing: stimulus duration 3 s per word; 1 (preparation) then 5 (speaking window, text green) per sentence."
     }
   ]
 }

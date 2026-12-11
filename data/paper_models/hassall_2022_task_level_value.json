@@ -389,7 +389,8 @@
           "value": [
             "fixed_time_trials",
             "blocked_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -408,9 +409,24 @@
               "source": "paper",
               "where": "Methods, 1.2 Apparatus and procedure",
               "quote": "Within a casino, participants encountered the 6 slot machines 24 times in random order (144 gambles)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.2 Apparatus and procedure",
+              "quote": "If no response was made within the 2000 ms response window, or if a non-response key was pressed, the message “invalid” was displayed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.2 Apparatus and procedure",
+              "quote": "After 400–600 ms, the fixation cross was replaced by the coloured shape representing the current trial’s slot machine (the “cue”)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.2 Apparatus and procedure",
+              "quote": "followed by the feedback stimulus for 1000 ms."
             }
           ],
-          "reasoning": "The trial moves on at a 2000 ms deadline if there is no response, and all other intervals are set by the program, so the program sets the pace. Casino value is blocked; in the mid-value casino high- and low-value machines are mixed trial by trial."
+          "reasoning": "The trial moves on at a 2000 ms deadline if there is no response, and all other intervals are set by the program, so the program sets the pace. Casino value is blocked; in the mid-value casino high- and low-value machines are mixed trial by trial. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [
@@ -556,76 +572,6 @@
           "reasoning": "The total of 432 is three casinos of 144."
         },
         {
-          "setting": "intertrial_interval",
-          "value": "400-600",
-          "unit": "ms (fixation cross before the cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "After 400–600 ms, the fixation cross was replaced by the coloured shape representing the current trial’s slot machine (the “cue”)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "400-600 (fixation before the feedback)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "Finally, another fixation cross appeared for 400–600 ms, followed by the feedback stimulus for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1000 (cue to go tone)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "After 1000 ms, a 50 ms 400 Hz sine tone signalled participants to choose an arm (left or right) by pressing the corresponding key on a keyboard."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "50 (go tone)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "a 50 ms 400 Hz sine tone"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000 (feedback fruit)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "followed by the feedback stimulus for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "stimulus_frequency",
           "value": "400",
           "unit": "Hz (sine tone)",
@@ -638,20 +584,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "2000",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "If no response was made within the 2000 ms response window, or if a non-response key was pressed, the message “invalid” was displayed."
-            }
-          ],
-          "reasoning": "The paper does not say whether the 2000 ms window runs from the cue or from the tone."
         },
         {
           "setting": "performance_criterion",
@@ -1012,7 +944,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "One task entry: the paper calls the three casinos three tasks, but they are one game whose average value is varied by block. Not stated in the paper: practice trials, rest between casinos, whether the 2000 ms response window runs from the cue or the tone, the device that played the tone, the inter-trial interval beyond the fixation, the exact instruction wording, and how the money was paid at UVic (the paper gives amounts in dollars for both sites). The supplement (cue-locked ERP, model recovery) was not read. The paper is inconsistent with itself on exclusions: the Participants section says 12 of 36 failed the 60% criterion, while the Data analysis section says seven participants in total fell below 60%; it also says four participants were assigned to each of six casino orders (24), while 36 were tested; and one test in the modelling results is reported as t(24), where every other test of the main analysis has t(23), as 24 participants give. The 24 main and 35 correlational participants agree with each other if the participant excluded for artifacts was one of the 12 who failed the criterion. A guess: the 24-participant figures date from the preprint, before the 12 Oxford participants (tested March-April 2022 by participants.tsv) were added. Dataset disagreements: README.md line 5 and .nemar/metadata.json line 6 give the left key as d, the paper as s; README.md line 5 and metadata.json lines 5-6 say twelve participants, the paper 36 (the dataset holds only the Oxford site, as the paper's Data availability statement says); participants.tsv lines 2-13 have 1, 1, 2, 4, 1 and 3 participants on the six casino orders, not four on each as the paper states. The dataset calls the casinos 50-50, mixed and 80-20 (participants.tsv, column order) and the tasks cue-response learning, not gambling (README.md line 5); these are names, not disagreements."
+      "notes": "One task entry: the paper calls the three casinos three tasks, but they are one game whose average value is varied by block. Not stated in the paper: practice trials, rest between casinos, whether the 2000 ms response window runs from the cue or the tone, the device that played the tone, the inter-trial interval beyond the fixation, the exact instruction wording, and how the money was paid at UVic (the paper gives amounts in dollars for both sites). The supplement (cue-locked ERP, model recovery) was not read. The paper is inconsistent with itself on exclusions: the Participants section says 12 of 36 failed the 60% criterion, while the Data analysis section says seven participants in total fell below 60%; it also says four participants were assigned to each of six casino orders (24), while 36 were tested; and one test in the modelling results is reported as t(24), where every other test of the main analysis has t(23), as 24 participants give. The 24 main and 35 correlational participants agree with each other if the participant excluded for artifacts was one of the 12 who failed the criterion. A guess: the 24-participant figures date from the preprint, before the 12 Oxford participants (tested March-April 2022 by participants.tsv) were added. Dataset disagreements: README.md line 5 and .nemar/metadata.json line 6 give the left key as d, the paper as s; README.md line 5 and metadata.json lines 5-6 say twelve participants, the paper 36 (the dataset holds only the Oxford site, as the paper's Data availability statement says); participants.tsv lines 2-13 have 1, 1, 2, 4, 1 and 3 participants on the six casino orders, not four on each as the paper states. The dataset calls the casinos 50-50, mixed and 80-20 (participants.tsv, column order) and the tasks cue-response learning, not gambling (README.md line 5); these are names, not disagreements. Timing: between trials 400-600 ms (fixation cross before the cue); between stimuli 400-600 ms (fixation before the feedback); onset to onset 1000 ms (cue to go tone); stimulus duration 50 ms (go tone); stimulus duration 1000 ms (feedback fruit); response deadline 2000 ms."
     }
   ]
 }

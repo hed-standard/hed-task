@@ -477,6 +477,16 @@
               "source": "paper",
               "where": "Stimuli and procedure Task",
               "quote": "The order of the trials was pseudo-randomized, with the same sequence repeated no more than twice consecutively during the test phase."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "The US presentation was followed by a silent interstimulus interval lasting between 1950 and 2050 ms (2000 ± 50 ms). The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Electroencephalography",
+              "quote": "The data were segmented into epochs from −1500 to 4000 ms, with 0 corresponding to word onset."
             }
           ],
           "reasoning": "Every event comes at a set time and nothing waits for the participant. In the test phase CS+ and CS- trials are mixed in a pseudo-random order."
@@ -537,110 +547,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "900",
-          "unit": "ms, word onset to vibration onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure Task",
-              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1100",
-          "unit": "ms, vibration onset to sound onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure Task",
-              "quote": "The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1450-1550",
-          "unit": "ms from the end of the 500-ms sound to the next word (2000 +/- 50 ms from the sound's onset, read from the paper's total of about 17 min for 250 trials)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure Task",
-              "quote": "The US presentation was followed by a silent interstimulus interval lasting between 1950 and 2050 ms (2000 ± 50 ms). The onset-to-onset interval between a word and a vibration stimulus was 900 ms, and that between the vibration stimulus and the US, 1100 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "The US− was a neutral sound consisting of mixed frequencies (70 dB, 500 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure Task",
-              "quote": "The total duration of the experiment was ∼ 17 min."
-            },
-            {
-              "source": "paper",
-              "where": "Electroencephalography",
-              "quote": "The data were segmented into epochs from −1500 to 4000 ms, with 0 corresponding to word onset."
-            }
-          ],
-          "reasoning": "The paper calls the silent time after the sound an interstimulus interval of 1950-2050 ms, but does not say whether it is measured from the onset or the end of the 500-ms sound. Silence of 2000 ms after the sound's end would make a trial 4500 ms and the 250 trials about 18.75 min; 2000 ms from the sound's onset makes a trial 4000 ms and the 250 trials about 16.7 min, the paper's total of about 17 min. The epoch start of -1500 ms also falls exactly at the end of the previous trial's sound under a 4000-ms trial. The interval from the end of the sound to the next word is therefore taken as about 1450-1550 ms. Nothing in it prepares for the trial (eyes closed, no fixation or warning), so it has no parts."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "413-772",
-          "unit": "ms, spoken words",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "The words were presented auditorily in German, with the duration of the word sounds varying between 413 and 772 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "300",
-          "unit": "ms, vibration",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "The duration of the vibrations was 300 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms, loud noise and neutral sound",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "The aversive stimulus (US+) was a 1000 Hz sine wave embedded into a burst of white noise (92 dB, 500 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "The US− was a neutral sound consisting of mixed frequencies (70 dB, 500 ms)."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "stimulus_intensity",
           "value": "words 60; neutral sound 70; loud noise 92",
@@ -839,7 +745,7 @@
           "reasoning": ""
         },
         {
-          "text": "Each trial: a spoken word, then 900 ms after its onset a 300-ms vibration on one middle finger, then 1100 ms after the vibration onset a 500-ms sound; the next word follows about 2 s after the sound's onset (the paper's silent interstimulus interval of 1950-2050 ms, read as measured from the sound's onset; see the intertrial_interval setting).",
+          "text": "Each trial: a spoken word, then 900 ms after its onset a 300-ms vibration on one middle finger, then 1100 ms after the vibration onset a 500-ms sound; the next word follows about 2 s after the sound's onset (the paper's silent interstimulus interval of 1950-2050 ms, read as measured from the sound's onset; see the notes).",
           "basis": "inferred",
           "evidence": [
             {
@@ -863,7 +769,7 @@
               "quote": "The duration of the vibrations was 300 ms."
             }
           ],
-          "reasoning": "The paper does not say whether its silent interval of 1950-2050 ms runs from the onset or the end of the sound; its total of about 17 min for 250 trials fits a 4000-ms trial, that is, about 2 s from the sound's onset to the next word (see the intertrial_interval setting)."
+          "reasoning": "The paper does not say whether its silent interval of 1950-2050 ms runs from the onset or the end of the sound; its total of about 17 min for 250 trials fits a 4000-ms trial, that is, about 2 s from the sound's onset to the next word (see the notes)."
         },
         {
           "text": "Acquisition phase: 30 trials in which words of one category are always followed by a vibration on the left hand and words of the other category by a vibration on the right hand, and every trial ends with the neutral sound.",
@@ -1237,7 +1143,7 @@
         }
       ],
       "game_model_limits": "The game model says that the participant only takes in words, vibrations and sounds, but not that the noise is predicted only by a combination of word category and hand, with neither element predictive on its own; a rule for the structure of the cue is proposed (cue_configuration). The phase the paper calls test is also where the aversive relation is first learned, so the value test is only the nearest. The value acquisition fits the first phase, in which the word category-hand relation is first learned; the proposed phase name preexposure would rename it only to mark that the aversive relation is not yet in force.",
-      "notes": "The participant has nothing to do but listen with eyes closed and feel the vibrations; no response is asked and the relation is not mentioned. The brief that assigned this paper described the task as words of one kind being followed by an unpleasant event; in fact no word category predicts the noise on its own: the noise follows a word whose category is paired with the wrong hand. Not stated in the paper: the exact wording of the instructions, the order of the questionnaires and the noise familiarization before the task, whether the post-task state anxiety form came before or after the interview, and the number of trials in which each word appeared beyond a maximum of 12. The pilot study and Supplementary Fig. S2 are in the supplement, which was not available. Dataset files: the README and dataset_description.json cite the 2024 bioRxiv preprint of this paper (doi 10.1101/2024.08.13.607803) rather than the 2026 journal article; participants.tsv agrees with the paper (81 rows; 56 Female, 23 Male, 2 Other; ages 18-59, mean 28.5); the events sidecar lists the 22 words of the paper, the two vibration sides and the two sounds, with no code for the phase or the trial type. No dataset file contradicts the paper on the task."
+      "notes": "The participant has nothing to do but listen with eyes closed and feel the vibrations; no response is asked and the relation is not mentioned. The brief that assigned this paper described the task as words of one kind being followed by an unpleasant event; in fact no word category predicts the noise on its own: the noise follows a word whose category is paired with the wrong hand. Not stated in the paper: the exact wording of the instructions, the order of the questionnaires and the noise familiarization before the task, whether the post-task state anxiety form came before or after the interview, and the number of trials in which each word appeared beyond a maximum of 12. The pilot study and Supplementary Fig. S2 are in the supplement, which was not available. Dataset files: the README and dataset_description.json cite the 2024 bioRxiv preprint of this paper (doi 10.1101/2024.08.13.607803) rather than the 2026 journal article; participants.tsv agrees with the paper (81 rows; 56 Female, 23 Male, 2 Other; ages 18-59, mean 28.5); the events sidecar lists the 22 words of the paper, the two vibration sides and the two sounds, with no code for the phase or the trial type. No dataset file contradicts the paper on the task. Timing: onset to onset 900 ms, word onset to vibration onset; onset to onset 1100 ms, vibration onset to sound onset; between trials 1450-1550 ms from the end of the 500-ms sound to the next word (2000 +/- 50 ms from the sound's onset, read from the paper's total of about 17 min for 250 trials); stimulus duration 413-772 ms, spoken words; stimulus duration 300 ms, vibration; stimulus duration 500 ms, loud noise and neutral sound."
     }
   ]
 }

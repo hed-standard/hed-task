@@ -158,7 +158,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual (differs) | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Each word is shown and dictated aloud; the town is seen. |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a>** | words (differs) | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Method, Courier task, Game Play: "At the 16th location, rather than item presentation, subjects saw a black screen and heard a beep, indicating the beginning of the free recall phase."<br>Words for the items and the rendered town. The beep that starts recall is a simple signal sound, which tones covers. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a>** | computer screen, microphone (differs) | inferred | Method, Courier task, Game Play: "Subjects navigated using the joystick and buttons on a video game controller."<br>Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The controller and screen are stated; a microphone is inferred from the recorded vocal responses. The device that played the spoken words and the beep is not stated. |
-| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>** | fixed time trials (differs) | inferred | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Method, Courier task, Game Play: "Immediately following word presentation, the next onscreen navigation instruction appeared"<br>Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Method, Courier task, Game Play: "Immediately following word presentation, the next onscreen navigation instruction appeared"<br>Method, Courier task, Game Play: "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."<br>Each item appears when the participant reaches the business, so the run waits for the participant's travel and is not on a fixed clock. A response counts only within a set time (given in the notes), which is deadline_trials. |
 | Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
@@ -169,8 +169,6 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-list-length">list length</a> | 15 | items per delivery day | stated | Introduction: "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day." |
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 1600 | ms | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud." |
-| <a href="../tasks/vocabulary.html#setting-response-deadline">response deadline</a> | 90 | s of free recall | stated | Method, Courier task, Game Play: "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 10 per session in two blocks of five; 8 in the first session (a first block of 1 practice and 2 test days); 27 to 77 test delivery days per participant (the Introduction gives 30 to 80); 1,840 in all | delivery days | stated | Method, Courier task, Game Play: "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."<br>Method, Courier task, Game Play: "The first session was a special case, in which the first block of trials prior to the break consisted of the town learning phase, one practice delivery day, two test delivery days, and cumulative free recall."<br>Introduction: "A cumulative final free-recall task followed each five delivery days. Across multiple sessions, subjects completed between 30 and 80 delivery days with the same subject-specific virtual town layout"<br>Results, Recall Dynamics in Immediate Free-Recall Task: "As each subject contributed data from 27 to 77 lists (across 3 to 8 sessions)"<br>Method, Subjects: "The final data comprised 1,840 lists across 30 subjects" |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | about 90 min; three to eight sessions per participant | min | stated | Method, Courier task, Game Play: "Sessions varied in timing based on the efficiency of navigation, with an average duration of roughly 90 min."<br>Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
@@ -234,7 +232,7 @@ The rule answers describe the items and their recall. The ride from one business
 
 ### Notes
 
-Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title.
+Not stated: the wording of the instructions, whether participants were told at the start that items would be tested, the word pool, how the spoken words were played (headphones or speakers), the length of a delivery day, and any payment. EEG analyses use only this immediate free recall. The PDF is the journal version (APA, J Exp Psychol Learn Mem Cogn 2024, 50(9)); the dataset README links the bioRxiv preprint under a different title. Timing: stimulus duration 1600 ms; response deadline 90 s of free recall.
 
 ## Cued recall task
 
@@ -248,7 +246,7 @@ Each business of the day is shown on screen for 6 s, one at a time in random ord
 
 **New variant of [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md).** Cued recall of an item from the place where it was learned; nearest to the object-location pairs variant, but the pairs are a delivered word and a business in a navigated town, and the test follows a free recall of the same items.
 
-The model differs from the standard form on 7 answers; they are marked in the table below.
+The model differs from the standard form on 8 answers; they are marked in the table below.
 
 ### Game model
 
@@ -274,7 +272,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual (differs) | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Each word is shown and dictated aloud; the town is seen. |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>** | words (differs) | assumed | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Items studied as words in the town (inferred); the cue is a business shown on screen, assumed to be a rendered view of it (scenes). The paper does not say whether the cue showed the building or only its name; if only the name, the value would be words alone. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a>** | keys or buttons, computer screen (differs) | inferred | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The cue is on screen; spoken answers were recorded. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a> | fixed time trials | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Each cue stays 6 s. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."<br>Each cue stays 6 s. A response counts only within a set time (given in the notes), which is deadline_trials. |
 | Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
@@ -284,8 +282,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 6 | s per business cue | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location." |
-| <a href="../tasks/vocabulary.html#setting-response-deadline">response deadline</a> | 6 | s per cue | stated | Method, Courier task, Game Play: "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 15 | cues per delivery day | inferred | Results, Cued and Cumulative Recall: "Our experiment, however, also included two supplementary memory tests: A cued recall test for each delivered item (with each business serving as a cue) and a cumulative free recall test following each block of five delivery days."<br>One cue for each delivered item; a delivery day has 15. |
 
 ### Procedure, manipulations and measurements
@@ -330,7 +326,7 @@ Before the cued test the participant has already recalled the same items freely,
 
 ### Notes
 
-The paper reports cued recall only as a way to sort items in cumulative recall; it gives no cued recall accuracy. It does not say whether the cue showed the building, its name, or both, nor whether the 16th business was cued. EEG from cued recall was not analyzed.
+The paper reports cued recall only as a way to sort items in cumulative recall; it gives no cued recall accuracy. It does not say whether the cue showed the building, its name, or both, nor whether the 16th business was cued. EEG from cued recall was not analyzed. Timing: stimulus duration 6 s per business cue; response deadline 6 s per cue.
 
 ## Cumulative free recall
 
@@ -370,7 +366,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual (differs) | stated | Method, Courier task, Game Play: "Upon arrival at the first 15 businesses, subjects waited for 1,000 ms ± a 250 ms jitter, after which a word appeared on screen for 1,600 ms while it was dictated aloud."<br>Each word is shown and dictated aloud; the town is seen. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a> | words | inferred | Results, Cued and Cumulative Recall: "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"<br>Items studied as words; the recall prompt is text on screen. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-microphone">microphone</a> | computer screen, microphone | inferred | Method, Courier task, Game Play: "Vocal responses were recorded and"<br>The prompt is shown on screen (Figure 1B); spoken answers were recorded. |
-| Facet: Trial structure | **none** | fixed time trials (differs) | inferred | A single 2-min recall period; there is no run of trials. |
+| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials (differs) | inferred | Method, Courier task, Game Play: "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."<br>A single 2-min recall period; there is no run of trials. A response counts only within a set time (given in the notes), which is deadline_trials. |
 | Facet: Experimental environment | **<a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>** | none (differs) | stated | Abstract: "subjects delivered items to landmarks in a desktop virtual environment and later recalled the delivered items."<br>Method, Courier task, Game Play: "Subjects played the role of a courier in a hybrid spatial-episodic memory task, riding a bicycle and delivering parcels to businesses located within a virtual town using a video game controller."<br>A virtual town shown on a desktop screen, which the participant moves through. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Method, Subjects: "The 30 remaining young adults (ages 18–27, 13 Females) each contributed between three and eight sessions of navigation and recall data." |
 
@@ -380,7 +376,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-response-deadline">response deadline</a> | 2 | min | stated | Method, Courier task, Game Play: "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks." |
 | <a href="../tasks/vocabulary.html#setting-list-length">list length</a> | 75 (items of five delivery days of 15) | items | inferred | Results, Cued and Cumulative Recall: "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"<br>Introduction: "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."<br>Five delivery days of 15 items; fewer in the first block of the first session, which has two test days and one practice day. |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 2 per session | recall periods | stated | Method, Courier task, Game Play: "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks." |
 
@@ -421,7 +416,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Not stated: whether participants expected the cumulative test the first time, and whether the practice delivery day's items were included in the first cumulative recall of the first session. EEG from cumulative recall was not analyzed.
+Not stated: whether participants expected the cumulative test the first time, and whether the practice delivery day's items were included in the first cumulative recall of the first session. EEG from cumulative recall was not analyzed. Timing: response deadline 2 min.
 
 ## Checker notes
 
@@ -437,18 +432,19 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Courier task delivery day with immediate free recall:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Courier task delivery day with immediate free recall:   facet stimulus_type: ['scenes', 'tones', 'words'], catalog ['words']
 - Courier task delivery day with immediate free recall:   facet task_io_device: ['computer_screen', 'handheld_controller', 'microphone'], catalog ['computer_screen', 'microphone']
-- Courier task delivery day with immediate free recall:   facet trial_structure: ['self_paced_trials'], catalog ['fixed_time_trials']
+- Courier task delivery day with immediate free recall:   facet trial_structure: ['deadline_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
 - Courier task delivery day with immediate free recall:   facet experimental_environment: ['virtual_world'], catalog []
 - Courier task delivery day with immediate free recall:   combined_with: [('navigate', 'inserted')], catalog []
 - Cued recall task: 3 answers are still `assumed`
 - Cued recall task: 1 answers have no value that fits
-- Cued recall task: 7 differences from the standard form of hedtsk_paired_associates_learning
+- Cued recall task: 8 differences from the standard form of hedtsk_paired_associates_learning
 - Cued recall task:   rule interval_filler: '', catalog 'nothing'
 - Cued recall task:   rule studied_material: 'items_with_context', catalog 'pairs'
 - Cued recall task:   phases: ['calibration'], catalog []
 - Cued recall task:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Cued recall task:   facet stimulus_type: ['scenes', 'words'], catalog ['words']
 - Cued recall task:   facet task_io_device: ['computer_screen', 'microphone'], catalog ['computer_screen', 'keys_or_buttons']
+- Cued recall task:   facet trial_structure: ['deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Cued recall task:   facet experimental_environment: ['virtual_world'], catalog []
 - Cumulative free recall: 2 answers are still `assumed`
 - Cumulative free recall: 7 differences from the standard form of hedtsk_free_recall
@@ -457,5 +453,5 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cumulative free recall:   rule studied_material: 'items_with_context', catalog 'items'
 - Cumulative free recall:   phases: ['calibration'], catalog []
 - Cumulative free recall:   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
-- Cumulative free recall:   facet trial_structure: [], catalog ['fixed_time_trials']
+- Cumulative free recall:   facet trial_structure: ['deadline_trials'], catalog ['fixed_time_trials']
 - Cumulative free recall:   facet experimental_environment: ['virtual_world'], catalog []

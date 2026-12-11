@@ -579,62 +579,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000 (cue)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1000 (feedback)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "500 (response to feedback)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Finally, the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1000 (feedback offset to next cue)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "The interval between offset of the feedback stimulus and the following cue was 1000 ms."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "A white digit cue (1, 2 or 3), a graphic of four doors in a row, and a green feedback symbol for a correct or an incorrect guess, all centred on a black background and about 2 degrees across (the extracted text garbles the degree sign).",
@@ -985,7 +929,7 @@
         }
       ],
       "game_model_limits": "The outcome is set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random). The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.",
-      "notes": "Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12."
+      "notes": "Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12. Timing: stimulus duration 1000 ms (cue); stimulus duration 1000 ms (feedback); delay to outcome 500 ms (response to feedback); between trials 1000 ms (feedback offset to next cue)."
     },
     {
       "task_label": "Balloon guessing task with block-wise reward frequency (Experiment 2)",
@@ -1438,67 +1382,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1 (display with the asterisk at the chosen balloon)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1 (feedback)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "delay_to_outcome",
-          "value": "1 (response to feedback, filled by the asterisk display)",
-          "unit": "s",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "At the time of the response, the imperative stimulus was replaced by a second stimulus (0.61 high, 5.01 wide, blue color against a black background, 1 s duration) in which the selected balloon was replaced by an asterisk"
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Following the offset of the second stimulus, a feedback stimulus appeared (0.61 high, red color, 1 s duration) directly above the center of the previous stimulus."
-            }
-          ],
-          "reasoning": "The asterisk display replaces the balloons at the response and lasts 1 s; the feedback follows its offset."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "0.5 (feedback offset to the next balloons)",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."
-            }
-          ],
-          "reasoning": "The paper calls it the interstimulus interval; it runs from the end of one trial to the start of the next."
         }
       ],
       "material": "Four blue circles in a row (0.6 by 5.0 degrees) on a black background, imagined as balloons; the same row with an asterisk at the chosen place; and a red feedback symbol above it for 3 cents or 0 cents.",
@@ -1870,7 +1753,7 @@
         }
       ],
       "game_model_limits": "The feedback is random whatever balloon is picked, so nothing can be learned about the balloons, which the model cannot say (proposed values, equivalent_options and none_outcome_random). The chance of a reward is fixed within a block of 160 trials and changes without notice between blocks (a proposed value, changes_between_blocks). The participant is told the amount and that one balloon in four holds it, and learns the real rate only from the outcomes (a proposed value, mixed).",
-      "notes": "Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block."
+      "notes": "Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block. Timing: stimulus duration 1 s (display with the asterisk at the chosen balloon); stimulus duration 1 s (feedback); delay to outcome 1 s (response to feedback, filled by the asterisk display); between trials 0.5 s (feedback offset to the next balloons)."
     },
     {
       "task_label": "Visual oddball counting task (Experiment 2 control, footnote 2)",
@@ -2200,34 +2083,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, footnote 2",
-              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "0.5",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, footnote 2",
-              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
-            }
-          ],
-          "reasoning": "The paper calls it the intertrial stimulus interval; the symbols are counted, not answered one by one, so it is the interstimulus interval."
-        },
-        {
           "setting": "number_of_trials",
           "value": "400 in two blocks of 200",
           "unit": "trials",
@@ -2374,7 +2229,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Described only in footnote 2. Not stated: the instructions, whether and when the count was reported, the symbols' colour, size and place, the order of trials, what was analysed, and any result. Half the participants did the oddball task first."
+      "notes": "Described only in footnote 2. Not stated: the instructions, whether and when the count was reported, the symbols' colour, size and place, the order of trials, what was analysed, and any result. Half the participants did the oddball task first. Timing: stimulus duration 1 s; between stimuli 0.5 s."
     }
   ]
 }

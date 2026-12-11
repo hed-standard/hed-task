@@ -450,7 +450,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -476,7 +477,7 @@
               "quote": "This cue was valid in 80% of the trials."
             }
           ],
-          "reasoning": "A trial moves on at a 1200 ms deadline whether or not the participant responds. Valid and invalid cues and congruent and incongruent letters are not said to be blocked, and with 80% valid cues and equiprobable congruency they must be mixed within the run; the paper does not say how trials were ordered."
+          "reasoning": "A trial moves on at a 1200 ms deadline whether or not the participant responds. Valid and invalid cues and congruent and incongruent letters are not said to be blocked, and with 80% valid cues and equiprobable congruency they must be mixed within the run; the paper does not say how trials were ordered. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -516,90 +517,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms (arrow cue)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "Every trial started with the presentation of an arrow cue (150 ms), 0.68 above the fixation point."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "until the response, at most 1200",
-          "unit": "ms (letter)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "1000",
-          "unit": "ms (cue onset to letter onset)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "One thousand milliseconds after cue onset, the imperative stimulus was presented."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "1200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "Stimuli remained on the screen until a response was made or until 1200 ms had elapsed."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "correction_window",
-          "value": "500",
-          "unit": "ms after the response or the deadline",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "After this, there was a 500 ms interval, in which subjects had the opportunity to correct their erroneous response by giving the correct response."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "400-600",
-          "unit": "ms (after the correction interval)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "Finally, there was an interval of 400–600 ms before the start of the next trial."
-            }
-          ],
-          "reasoning": "The paper does not say whether the interval varied at random or how."
-        },
         {
           "setting": "proportion_congruent",
           "value": "80",
@@ -1257,23 +1174,10 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting correction_window",
-          "proposed": "correction_window",
-          "description": "Time after a response, or after the deadline, during which a second response is accepted to correct or change the first. Here 500 ms in which an error can be corrected. Another task in the class: a choice reaction task with immediate error correction (Rabbitt 1966), or a perceptual decision task that records changes of mind. No candidate in the register.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "After this, there was a 500 ms interval, in which subjects had the opportunity to correct their erroneous response by giving the correct response."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "game_model_limits": "The run has two parts with the same rule, 2 h and then 20 min after a reward is announced, and their comparison is a main result; the model has no way to say that an incentive is added partway (a proposed phase value, stakes_change). The arrow before each letter names the hand to be used, with 80% validity, and the model can only call it a cue to a feature of the target (a proposed cue value, response_cue). Money goes only to the best performers, which the model cannot say as competition with others (a proposed motivator value, competition). The 500 ms in which an error may be corrected has no setting (a proposed setting, correction_window).",
-      "notes": "Not stated: whether the 400-600 ms interval was random, how trial types were ordered, what the practice trials were like, whether any feedback was given, the exact wording of the reward message, whether and to how many participants the 25 extra was paid, the currency (the extracted text shows s; euro is assumed), the timing of the response boxes, and the journal issue number (the text gives volume 72, pages 123-132). The response is lifting a finger from a touch-sensitive button, not pressing it. The speed and accuracy groups were formed after the fact, not assigned. The Discussion mentions an unpublished study of the same design in which accuracy was rewarded more than speed; it is not modeled because the paper gives no methods for it."
+      "notes": "Not stated: whether the 400-600 ms interval was random, how trial types were ordered, what the practice trials were like, whether any feedback was given, the exact wording of the reward message, whether and to how many participants the 25 extra was paid, the currency (the extracted text shows s; euro is assumed), the timing of the response boxes, and the journal issue number (the text gives volume 72, pages 123-132). The response is lifting a finger from a touch-sensitive button, not pressing it. The speed and accuracy groups were formed after the fact, not assigned. The Discussion mentions an unpublished study of the same design in which accuracy was rewarded more than speed; it is not modeled because the paper gives no methods for it. Timing: stimulus duration 150 ms (arrow cue); stimulus duration until the response, at most 1200 ms (letter); onset to onset 1000 ms (cue onset to letter onset); response deadline 1200 ms; between trials 400-600 ms (after the correction interval); correction window 500 ms after the response or the deadline."
     }
   ]
 }

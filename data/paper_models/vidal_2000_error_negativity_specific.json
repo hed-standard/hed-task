@@ -430,7 +430,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -456,7 +457,7 @@
               "quote": "Each block contained an equal number of congruent and incongruent trials mixed in pseudo random order."
             }
           ],
-          "reasoning": "The program sets the pace: a word that gets no response is taken off at the 800 ms deadline, a no-go word moves on at a set 1300 ms, and after a press the next word follows 500 ms later. The run never waits for the participant, which is the test for fixed_time_trials; that a press ends the trial before the deadline is carried by the setting response_deadline. Congruent and incongruent, go and no-go trials are mixed in each block."
+          "reasoning": "The program sets the pace: a word that gets no response is taken off at the 800 ms deadline, a no-go word moves on at a set 1300 ms, and after a press the next word follows 500 ms later. The run never waits for the participant, which is the test for fixed_time_trials; that a response must come before the deadline is deadline_trials. Congruent and incongruent, go and no-go trials are mixed in each block."
         },
         "feedback": {
           "value": [],
@@ -576,44 +577,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "800",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 after a response; 1300 from the onset of a no-go word or an unanswered word",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.2 No go trials",
-              "quote": "Following the no go signal the subjects had to wait without responding, and the next RS was delivered 1300 ms later."
-            }
-          ],
-          "reasoning": "The paper calls each word a response signal (RS) and gives the time from the response, or from the RS, to the next RS."
         },
         {
           "setting": "number_of_trials",
@@ -1064,7 +1027,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: the stimulus duration on no-go trials (the next word comes 1300 ms after it), whether the word stays on until the response, feedback, payment, the wording of the instructions, and the order of trial types beyond 'pseudo random'. The paper reports congruent and incongruent RTs but not no-go errors (commission errors on no-go trials). The 0.7 degree visual angle is given for the whole word."
+      "notes": "Not stated: the stimulus duration on no-go trials (the next word comes 1300 ms after it), whether the word stays on until the response, feedback, payment, the wording of the instructions, and the order of trial types beyond 'pseudo random'. The paper reports congruent and incongruent RTs but not no-go errors (commission errors on no-go trials). The 0.7 degree visual angle is given for the whole word. Timing: response deadline 800 ms; between trials 500 ms after a response; 1300 from the onset of a no-go word or an unanswered word."
     },
     {
       "task_label": "Three-choice word-meaning reaction time task (Experiment II, choice RT task)",
@@ -1367,7 +1330,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1393,7 +1357,7 @@
               "quote": "Each word written in white was presented in the centre of a faradised video monitor (Stim System of Neuroscan\u00a9; total of visual angle 1.5\u00b0). All the stimuli were equiprobable."
             }
           ],
-          "reasoning": "The event sequence is that of the go trials of Experiment I: the press clears the word and the next follows 500 ms later, and a word that gets no response is taken off at the 800 ms deadline. The run never waits for the participant, so the value is fixed_time_trials; the deadline is the setting response_deadline. The three words are mixed in each block (inferred: equiprobable, and no blocking by word is described)."
+          "reasoning": "The event sequence is that of the go trials of Experiment I: the press clears the word and the next follows 500 ms later, and a word that gets no response is taken off at the 800 ms deadline. The run never waits for the participant, so the value is fixed_time_trials; the deadline is deadline_trials. The three words are mixed in each block (inferred: equiprobable, and no blocking by word is described)."
         },
         "feedback": {
           "value": [],
@@ -1475,54 +1439,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "800",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment II, 3.1.4.1 Choice RT task",
-              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
-            }
-          ],
-          "reasoning": "The choice trials follow the event sequence of the go trials of Experiment I, which had an 800 ms limit."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 after a response; 1300 from the onset of an unanswered word",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment II, 3.1.4.1 Choice RT task",
-              "quote": "The event sequence during a trial was identical to that of the go trials in experiment I, except that subjects had to press the right button, the left button or both after the RS, and there were no no go trials."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "Following the response signal, the subjects pressed one of the two buttons on a response pad. This turned off the stimulus and 500 ms later the next response signal was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.4.1 Go trials",
-              "quote": "When the subjects failed to respond within 800 ms, the RS was turned off and the next RS was delivered 500 ms later (that is 1300 ms after the previously omitted RS)."
-            }
-          ],
-          "reasoning": "Carried over from the go trials of Experiment I, to which the paper says the choice trials are identical."
         },
         {
           "setting": "number_of_trials",
@@ -1819,7 +1735,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: practice before Experiment II, the order of the choice and simple tasks, rests between blocks, the trial timing of the choice task beyond 'identical to that of the go trials in experiment I' (so the 800 ms deadline and 500 ms interval are inferred), feedback, payment and the wording of the instructions. The paper also recorded over the sensorimotor cortices (C3', C4') 'for other purposes' that it does not report."
+      "notes": "Not stated: practice before Experiment II, the order of the choice and simple tasks, rests between blocks, the trial timing of the choice task beyond 'identical to that of the go trials in experiment I' (so the 800 ms deadline and 500 ms interval are inferred), feedback, payment and the wording of the instructions. The paper also recorded over the sensorimotor cortices (C3', C4') 'for other purposes' that it does not report. Timing: response deadline 800 ms; between trials 500 ms after a response; 1300 from the onset of an unanswered word."
     },
     {
       "task_label": "Simple reaction time task with 10% catch trials (Experiment II, simple RT task)",
@@ -2243,20 +2159,6 @@
           "reasoning": "Given for the stimuli of Experiment II; the catch word's size is not given separately."
         },
         {
-          "setting": "intertrial_interval",
-          "value": "1300 from the onset of a catch word; after a response not stated (500 in the choice task)",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment II, 3.1.4.2 Simple RT task",
-              "quote": "In this case the next RS was given 1300 ms after the presentation of the catch trial."
-            }
-          ],
-          "reasoning": "Only the catch-trial timing is given for this task."
-        },
-        {
           "setting": "number_of_trials",
           "value": "480, in 3 pairs of blocks of 80",
           "unit": "trials",
@@ -2510,7 +2412,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated: the timing of response trials (deadline, interval after the response, word duration), whether in each pair of blocks only the word compatible with the response appears (inferred from 'compatible stimuli'), how the participant was told the block's response, error and commission rates (no behavioural accuracy is reported for this task), and the order of the simple and choice tasks."
+      "notes": "Not stated: the timing of response trials (deadline, interval after the response, word duration), whether in each pair of blocks only the word compatible with the response appears (inferred from 'compatible stimuli'), how the participant was told the block's response, error and commission rates (no behavioural accuracy is reported for this task), and the order of the simple and choice tasks. Timing: between trials 1300 ms from the onset of a catch word; after a response not stated (500 in the choice task)."
     }
   ]
 }

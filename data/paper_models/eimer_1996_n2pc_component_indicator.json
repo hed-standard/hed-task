@@ -536,34 +536,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "The paper calls it the interval between the offset of one array and the onset of the next; each array is answered on its own, so it is the intertrial interval."
-        },
-        {
           "setting": "eccentricity",
           "value": "3.3 (the extracted text reads X3)",
           "unit": "degrees of visual angle, horizontal or vertical distance from fixation",
@@ -918,7 +890,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: any response deadline, whether accuracy feedback was given, the number of training blocks, and the number of distinct bar arrangements (the figure shows three identical ones). The eccentricity of experiment 1 is unreadable in the extracted text (X3) and is taken as 3.3 degrees from experiment 2. Trials with errors, blinks or horizontal eye movements were left out of the averages; a subject with a residual HEOG deviation above a criterion (unreadable in the text) would have been excluded, and none was in experiment 1."
+      "notes": "Not stated: any response deadline, whether accuracy feedback was given, the number of training blocks, and the number of distinct bar arrangements (the figure shows three identical ones). The eccentricity of experiment 1 is unreadable in the extracted text (X3) and is taken as 3.3 degrees from experiment 2. Trials with errors, blinks or horizontal eye movements were left out of the averages; a subject with a residual HEOG deviation above a criterion (unreadable in the text) would have been excluded, and none was in experiment 1. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     },
     {
       "task_label": "Color discrimination task, experiment 1 (experiment 1b)",
@@ -1290,34 +1262,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "The paper calls it the interval between the offset of one array and the onset of the next; each array is answered on its own."
-        },
-        {
           "setting": "eccentricity",
           "value": "3.3 (the extracted text reads X3)",
           "unit": "degrees of visual angle, horizontal or vertical distance from fixation",
@@ -1656,7 +1600,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: any response deadline, whether feedback was given, the number of training blocks, and how the colors were matched in luminance. The eccentricity is unreadable in the extracted text and is taken from experiment 2."
+      "notes": "Not stated: any response deadline, whether feedback was given, the number of training blocks, and how the colors were matched in luminance. The eccentricity is unreadable in the extracted text and is taken from experiment 2. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     },
     {
       "task_label": "Form discrimination task, experiment 2",
@@ -2039,44 +1983,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "Experiment 2 keeps the procedure of experiment 1 in all respects not named."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "Kept from experiment 1."
-        },
-        {
           "setting": "eccentricity",
           "value": "3.3",
           "unit": "degrees of visual angle, horizontal distance from fixation",
@@ -2435,7 +2341,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: whether the subjects of experiment 2 also took part in experiment 1, the order of the two tasks (taken as balanced, as in experiment 1), training, feedback and any response deadline. Part of the description of the distractor arrays is broken by a page break in the extracted text (the distracting item, 'the ver- ... tical bars or the yellow square'). ERPs were analysed for distractor arrays only; target-only arrays served the reaction-time comparison."
+      "notes": "Not stated: whether the subjects of experiment 2 also took part in experiment 1, the order of the two tasks (taken as balanced, as in experiment 1), training, feedback and any response deadline. Part of the description of the distractor arrays is broken by a page break in the extracted text (the distracting item, 'the ver- ... tical bars or the yellow square'). ERPs were analysed for distractor arrays only; target-only arrays served the reaction-time comparison. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     },
     {
       "task_label": "Color discrimination task, experiment 2",
@@ -2817,44 +2723,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "Experiment 2 keeps the procedure of experiment 1 in all respects not named."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "Kept from experiment 1."
-        },
-        {
           "setting": "eccentricity",
           "value": "3.3",
           "unit": "degrees of visual angle, horizontal distance from fixation",
@@ -3207,7 +3075,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: whether the subjects of experiment 2 also took part in experiment 1, the order of the two tasks (taken as balanced, as in experiment 1), training, feedback and any response deadline. Part of the description of the distractor arrays is broken by a page break in the extracted text (the distracting item, 'the ver- ... tical bars or the yellow square'). ERPs were analysed for distractor arrays only; target-only arrays served the reaction-time comparison."
+      "notes": "Not stated: whether the subjects of experiment 2 also took part in experiment 1, the order of the two tasks (taken as balanced, as in experiment 1), training, feedback and any response deadline. Part of the description of the distractor arrays is broken by a page break in the extracted text (the distracting item, 'the ver- ... tical bars or the yellow square'). ERPs were analysed for distractor arrays only; target-only arrays served the reaction-time comparison. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     },
     {
       "task_label": "Word discrimination task, target content condition, experiment 3",
@@ -3588,44 +3456,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "In all other respects, the experimental circumstances were identical to the previous two experiments."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "Experiment 3 keeps all other circumstances of the earlier experiments."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "In all other respects, the experimental circumstances were identical to the previous two experiments."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "Kept from the earlier experiments."
-        },
-        {
           "setting": "eccentricity",
           "value": "2.7",
           "unit": "degrees of visual angle, from fixation to the center of each word",
@@ -3949,7 +3779,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: whether the subjects were native German speakers, whether they took part in experiments 1 or 2, training, feedback, any response deadline, and how the four words were matched (the paper says only that it tried to make them equally discriminable). The word BRAUN reads 13RAUN in the first mention of the extracted text."
+      "notes": "Not stated: whether the subjects were native German speakers, whether they took part in experiments 1 or 2, training, feedback, any response deadline, and how the four words were matched (the paper says only that it tried to make them equally discriminable). The word BRAUN reads 13RAUN in the first mention of the extracted text. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     },
     {
       "task_label": "Word discrimination task, target location condition, experiment 3",
@@ -4335,44 +4165,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "150",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "In all other respects, the experimental circumstances were identical to the previous two experiments."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "Experiment 3 keeps all other circumstances of the earlier experiments."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "2",
-          "unit": "s, from array offset to the next array onset",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "In all other respects, the experimental circumstances were identical to the previous two experiments."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "The interval between the offset of this stimulus array and the onset of the next array was 2 s."
-            }
-          ],
-          "reasoning": "Kept from the earlier experiments."
-        },
-        {
           "setting": "eccentricity",
           "value": "2.7",
           "unit": "degrees of visual angle, from fixation to the center of each word",
@@ -4701,7 +4493,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Not stated: whether the subjects were native German speakers, whether they took part in experiments 1 or 2, training, feedback, any response deadline, and how the four words were matched (the paper says only that it tried to make them equally discriminable). The word BRAUN reads 13RAUN in the first mention of the extracted text."
+      "notes": "Not stated: whether the subjects were native German speakers, whether they took part in experiments 1 or 2, training, feedback, any response deadline, and how the four words were matched (the paper says only that it tried to make them equally discriminable). The word BRAUN reads 13RAUN in the first mention of the extracted text. Timing: stimulus duration 150 ms; between trials 2 s, from array offset to the next array onset."
     }
   ]
 }

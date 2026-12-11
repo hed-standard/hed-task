@@ -74,8 +74,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 300 | ms | stated | Method, Procedure: "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec." |
-| <a href="../tasks/vocabulary.html#setting-intertrial-interval">intertrial interval</a> | 2000 | ms | stated | Method, Procedure: "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."<br>The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval. |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 2.2 | deg (faces, fixation to face centre) | stated | Method, Procedure: "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)." |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 0.4 | deg (lines) | stated | Method, Procedure: "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 80 per block, 12 blocks (960 in this task) | trials | stated | Method, Procedure: "The experiment consisted of 24 experimental blocks, each containing 80 trials."<br>Method, Procedure: "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."<br>960 is 12 blocks of 80. |
@@ -130,7 +128,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Notes
 
-Not stated: practice, feedback, breaks between blocks, whether the participant was told which emotion a block held, the response deadline (missed responses were under 3% of trials), the button device, and whether the 2000 ms interval is onset to onset. The two faces of a pair are identical; the paper does not say how the 10 individuals were distributed over the 40 emotional and 40 neutral trials of a block. Results report t(14) and Fs(1,14) in two places although 14 participants were analysed (13 degrees of freedom elsewhere).
+Not stated: practice, feedback, breaks between blocks, whether the participant was told which emotion a block held, the response deadline (missed responses were under 3% of trials), the button device, and whether the 2000 ms interval is onset to onset. The two faces of a pair are identical; the paper does not say how the 10 individuals were distributed over the 40 emotional and 40 neutral trials of a block. Results report t(14) and Fs(1,14) in two places although 14 participants were analysed (13 degrees of freedom elsewhere). Timing: stimulus duration 300 ms; between trials 2000 ms.
 
 ## Lines task
 
@@ -177,8 +175,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-presentation-duration">presentation duration</a> | 300 | ms | stated | Method, Procedure: "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec." |
-| <a href="../tasks/vocabulary.html#setting-intertrial-interval">intertrial interval</a> | 2000 | ms | stated | Method, Procedure: "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."<br>The paper calls it the interval between two successive stimulus presentations; it does not say whether it is measured from onset or from offset. Each display is answered on its own, so it is the intertrial interval. |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 2.2 | deg (faces, fixation to face centre) | stated | Method, Procedure: "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)." |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 0.4 | deg (lines) | stated | Method, Procedure: "Faces were located 2.2 º to the left and right of fixation (measured as the distance between the fixation cross and the center of each face stimulus), and the bilateral lines were presented close to the fixation cross (0.4º eccentricity)." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 80 per block, 12 blocks (960 in this task) | trials | stated | Method, Procedure: "The experiment consisted of 24 experimental blocks, each containing 80 trials."<br>Method, Procedure: "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"<br>960 is 12 blocks of 80. |
@@ -240,7 +236,7 @@ The point of this task is the faces the participant is told to ignore: their emo
 
 ### Notes
 
-The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset.
+The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset. Timing: stimulus duration 300 ms; between trials 2000 ms.
 
 ## Checker notes
 

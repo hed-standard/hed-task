@@ -477,34 +477,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1.2-2.4 (median 1.8)",
-          "unit": "s (length of the spoken question)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.4, Auditory descriptive naming task",
-              "quote": "Up to 100 trials were delivered, with the duration of each question ranging from 1.2 to 2.4 seconds (median: 1.8 seconds)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "not fixed; mean across patients 9.6 (SD 7.6)",
-          "unit": "s from the answer to the next question",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.4, Auditory descriptive naming task",
-              "quote": "Consequently, intervals between patient responses and the onset of subsequent questions included in the iEEG analysis varied considerably both within and across patients (mean across patients: 9.6 seconds; standard deviation: 7.6 seconds)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Up to 100 spoken questions beginning with what, where, when or who, each 1.2 to 2.4 s long and designed to be answered with one or two nouns.",
@@ -747,7 +719,7 @@
         }
       ],
       "game_model_limits": "The rule value identify says that the patient names the thing; it does not say that the thing is reached through a spoken description rather than seen, which only the stimulus facets (auditory, text) carry. The examiner starts each question by hand after the answer, which self-paced trials covers only as waiting for the participant.",
-      "notes": "The paper does not give the list of questions, how many each patient actually answered, the instructions' exact wording, whether speed was stressed, or any practice before the recorded task (a practice session is described only before stimulation mapping). It does not say how the speaker was placed or how loud the questions were. The order of this task and stimulation mapping within the monitoring stay is not stated. Dataset files against the paper: the dataset README cites the bioRxiv preprint (doi 10.1101/2025.03.07.641428) rather than the published NeuroImage paper; dataset_description.json lists 11 authors and omits Robert Rothermel, who is an author of the paper. participants.tsv agrees with the paper (106 rows, ages 4-41, 49 F, 8 Lt). The README says only that the files hold the auditory naming task with three event codes; it adds nothing on the procedure."
+      "notes": "The paper does not give the list of questions, how many each patient actually answered, the instructions' exact wording, whether speed was stressed, or any practice before the recorded task (a practice session is described only before stimulation mapping). It does not say how the speaker was placed or how loud the questions were. The order of this task and stimulation mapping within the monitoring stay is not stated. Dataset files against the paper: the dataset README cites the bioRxiv preprint (doi 10.1101/2025.03.07.641428) rather than the published NeuroImage paper; dataset_description.json lists 11 authors and omits Robert Rothermel, who is an author of the paper. participants.tsv agrees with the paper (106 rows, ages 4-41, 49 F, 8 Lt). The README says only that the files hold the auditory naming task with three event codes; it adds nothing on the procedure. Timing: stimulus duration 1.2-2.4 s (median 1.8) (length of the spoken question); between trials not fixed; mean across patients 9.6 (SD 7.6) s from the answer to the next question."
     },
     {
       "task_label": "Auditory questions during electrical stimulation mapping",
@@ -1017,17 +989,34 @@
           "reasoning": "The implanted electrodes deliver the stimulation. The questions are spoken live by the neuropsychologist, who also judges the answers: an auditory hallucination is defined by a change in the neuropsychologist's voice, and the patient in the paper's example addresses the examiner as the one who asked. Whether answers were also recorded with a microphone during mapping is not stated."
         },
         "trial_structure": {
-          "value": [],
+          "value": [
+            "deadline_trials"
+          ],
           "basis": "inferred",
-          "fit": "none",
+          "fit": "nearest",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods 2.8, Electrical stimulation mapping",
               "quote": "The stimulus intensity was initially set at 3 mA and increased stepwise up to 9 mA until investigators observed a clinical response or after-discharge."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.8, Electrical stimulation mapping",
+              "quote": "We delivered a pulse train of repetitive electrical stimuli to adjacent electrode pairs, with a stimulus frequency of 50 Hz, a pulse duration of 0.3 ms, and a train duration of up to 5 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.8, Electrical stimulation mapping",
+              "quote": "an inability to provide a relevant answer within the 5-second stimulation interval"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.8, Electrical stimulation mapping",
+              "quote": "Brief hesitation was disregarded if the patient answered before stimulation offset."
             }
           ],
-          "reasoning": "Stimulation intensity is raised stepwise at a site until a response or an after-discharge appears, which is set by the clinicians' observation rather than by a fixed schedule or by the patient; no trial_structure value describes this, and the pacing of trials is not stated, so none is given. The nearest value, adaptive_trials, is for difficulty that follows the participant's scored performance, which is not quite what happens here."
+          "reasoning": "Stimulation intensity is raised stepwise at a site until a response or an after-discharge appears, which is set by the clinicians' observation rather than by a fixed schedule or by the patient; no trial_structure value describes this, and the pacing of trials is not stated, so none is given. The nearest value, adaptive_trials, is for difficulty that follows the participant's scored performance, which is not quite what happens here. An answer counted only within the stimulation train of up to 5 s, which is deadline_trials; the stepwise escalation still has no value."
         },
         "feedback": {
           "value": [],
@@ -1097,44 +1086,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "0.3",
-          "unit": "ms (one pulse)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "We delivered a pulse train of repetitive electrical stimuli to adjacent electrode pairs, with a stimulus frequency of 50 Hz, a pulse duration of 0.3 ms, and a train duration of up to 5 seconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "up to 5",
-          "unit": "s (the stimulation train, within which a relevant answer counted)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "We delivered a pulse train of repetitive electrical stimuli to adjacent electrode pairs, with a stimulus frequency of 50 Hz, a pulse duration of 0.3 ms, and a train duration of up to 5 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "an inability to provide a relevant answer within the 5-second stimulation interval"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "Brief hesitation was disregarded if the patient answered before stimulation offset."
-            }
-          ],
-          "reasoning": "An answer not given within the stimulation train counted as a symptom, so the train length is the time allowed."
         },
         {
           "setting": "stimulus_intensity",
@@ -1381,7 +1332,7 @@
         }
       ],
       "game_model_limits": "The game model says what the patient was asked to do, answer a question aloud; the point of the procedure, finding which cortical sites disrupt the answer when stimulated, is said only by the stimulus type neuromodulation and the manipulations. The clinicians' stepwise raising of intensity is not a trial structure the vocabulary names, so trial_structure is empty with fit none and the gap is named under not_in_vocabulary.",
-      "notes": "Coded from the paper's description of routine clinical mapping (Methods 2.8, citing Nakai et al., 2017); the details may be in that reference, which was not read. That the neuropsychologist spoke the questions during mapping is inferred from the definition of the auditory hallucination symptom (an alteration in the neuropsychologist's voice); the paper does not state it directly. The paper does not say how many trials or sites each patient had, the pacing, or whether answers were recorded. The paper's abstract says all 106 patients underwent stimulation mapping. This procedure is not in dataset on005545, whose files hold the naming task only."
+      "notes": "Coded from the paper's description of routine clinical mapping (Methods 2.8, citing Nakai et al., 2017); the details may be in that reference, which was not read. That the neuropsychologist spoke the questions during mapping is inferred from the definition of the auditory hallucination symptom (an alteration in the neuropsychologist's voice); the paper does not state it directly. The paper does not say how many trials or sites each patient had, the pacing, or whether answers were recorded. The paper's abstract says all 106 patients underwent stimulation mapping. This procedure is not in dataset on005545, whose files hold the naming task only. Timing: stimulus duration 0.3 ms (one pulse); response deadline up to 5 s (the stimulation train, within which a relevant answer counted)."
     }
   ]
 }

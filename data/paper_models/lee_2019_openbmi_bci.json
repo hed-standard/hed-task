@@ -294,6 +294,11 @@
               "source": "paper",
               "where": "Experimental procedure, MI paradigm",
               "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
             }
           ],
           "reasoning": "The durations are stated: 3 s of cross, 4 s of imagery, then a blank screen. That the pace does not depend on the participant follows from them."
@@ -351,39 +356,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (imagery period after the arrow appears; how long the arrow stays on screen is not stated)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "9 +/- 1.5",
-          "unit": "s (a blank screen of 6 +/- 1.5, then a 3 s fixation cross)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
-            }
-          ],
-          "reasoning": "The blank screen after each task is followed by the fixation cross that opens the next trial and prepares the participant; the arrow that follows is the first event that says which hand. The cross is counted in the time between trials. The value is the sum of the two stated durations."
-        },
-        {
           "setting": "number_of_trials",
           "value": "100 per run (50 left, 50 right); offline and online run in each of two sessions",
           "unit": "trials",
@@ -412,20 +384,6 @@
               "source": "paper",
               "where": "Experimental procedure, MI paradigm",
               "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "3",
-          "unit": "s (fixation cross at the start of each trial)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
             }
           ],
           "reasoning": ""
@@ -688,7 +646,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent."
+      "notes": "The same session holds rest blocks, artifact runs (blinking, eye movements, teeth clenching, arm flexing) and two questionnaires; the template has no place for the order of games in a session. The paper mentions no payment; it states only IRB approval and written informed consent. Timing: stimulus duration 4 s (imagery period after the arrow appears; how long the arrow stays on screen is not stated); between trials 9 s +/- 1.5 (a blank screen of 6 +/- 1.5, then a 3 s fixation cross); stimulus duration 3 s (fixation cross at the start of each trial)."
     },
     {
       "task_label": "ERP speller paradigm",
@@ -1093,48 +1051,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "80",
-          "unit": "ms (each flash)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "135",
-          "unit": "ms (between flashes)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "stimulus_onset_asynchrony",
-          "value": "215",
-          "unit": "ms (flash onset to flash onset)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
-            }
-          ],
-          "reasoning": "The sum of the 80 ms flash and the 135 ms interval."
-        },
-        {
           "setting": "set_size",
           "value": "36",
           "unit": "symbols in a 6 by 6 grid",
@@ -1191,20 +1107,6 @@
               "source": "paper",
               "where": "Experimental procedure, ERP paradigm",
               "quote": "Per participant, the collected EEG data for the ERP experiment consisted of 1,980 and 2,160 trials (samples) for training and test phase, respectively."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "4.5",
-          "unit": "s between characters, to find and fixate the next target",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "After the end of five sequences, 4.5 s were given to the user for identifying, locating, and gazing at the next target character."
             }
           ],
           "reasoning": ""
@@ -1553,7 +1455,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
+      "notes": "The 36th symbol of the grid is lost in the extracted text after '1 to 9, and'; it is presumably a space symbol, since the sentences include spaces. How the face image appears in a flash (over the symbols or in their place) is not described; the paper cites the method. Random-set presentation replaces rows and columns with other groups of six; the paper still calls a sequence 'all rows and columns' and does not say how the groups were formed. Whether the participant ever reports the count is not stated. The online character is chosen by averaging all five sequences; there is no early stopping. The paper mentions no payment. The ERP data are not in NEMAR dataset nm000338, which holds the motor imagery data. Timing: stimulus duration 80 ms (each flash); between stimuli 135 ms (between flashes); onset to onset 215 ms (flash onset to flash onset); between trials 4.5 s between characters, to find and fixate the next target."
     },
     {
       "task_label": "SSVEP paradigm",
@@ -1918,34 +1820,6 @@
       },
       "settings": [
         {
-          "setting": "presentation_duration",
-          "value": "4",
-          "unit": "s (flicker on each trial)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "6",
-          "unit": "s",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
-            }
-          ],
-          "reasoning": "The paper calls it an ISI; each 4 s stimulus is a trial of its own."
-        },
-        {
           "setting": "number_of_alternatives",
           "value": "4",
           "unit": "targets (down, right, left, up)",
@@ -1993,20 +1867,6 @@
               "source": "paper",
               "where": "Introduction",
               "quote": "in multiple sessions (two sessions on different days)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "1",
-          "unit": "s (red border on the decoded target, online run)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "presented in the test phase; the estimated target frequency was highlighted for 1 s with a red border at the end of each trial."
             }
           ],
           "reasoning": ""
@@ -2291,7 +2151,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "Whether all four patches flicker on every trial or only the highlighted one is not stated in the text; Fig. 2C, not available in the extracted text, may show it. The form, size, color and eccentricity of the patches are not given, nor how long the highlight precedes or overlaps the flicker. The paper says CCA needs no calibration, so how the online decoder was set up is not stated; the reported accuracies use all data. Gaze was not tracked. The paper mentions no payment. The SSVEP data are not in NEMAR dataset nm000338, which holds the motor imagery data."
+      "notes": "Whether all four patches flicker on every trial or only the highlighted one is not stated in the text; Fig. 2C, not available in the extracted text, may show it. The form, size, color and eccentricity of the patches are not given, nor how long the highlight precedes or overlaps the flicker. The paper says CCA needs no calibration, so how the online decoder was set up is not stated; the reported accuracies use all data. Gaze was not tracked. The paper mentions no payment. The SSVEP data are not in NEMAR dataset nm000338, which holds the motor imagery data. Timing: stimulus duration 4 s (flicker on each trial); between trials 6 s; stimulus duration 1 s (red border on the decoded target, online run)."
     }
   ]
 }

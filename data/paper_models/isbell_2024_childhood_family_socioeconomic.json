@@ -508,39 +508,6 @@
           "reasoning": "Both tones last 100 ms and the paper gives only loudness as their difference, and says the other characteristics follow ERP CORE, so the deviant differs by intensity alone. The paper does not give the tone frequency."
         },
         {
-          "setting": "presentation_duration",
-          "value": "100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Oddball tasks, Passive auditory oddball",
-              "quote": "A frequent tone was presented at 80 dB for 100 ms in 80% of trials."
-            },
-            {
-              "source": "paper",
-              "where": "Method, Oddball tasks, Passive auditory oddball",
-              "quote": "A rare tone was presented at 70 dB for 100 ms in 20% of trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "interstimulus_interval",
-          "value": "450-550",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Oddball tasks, Passive auditory oddball",
-              "quote": "Interstimulus intervals jittered between 450–550 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "number_of_trials",
           "value": "350",
           "unit": "trials",
@@ -794,7 +761,7 @@
         }
       ],
       "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent cartoon is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
-      "notes": "Not stated in the paper: the tone frequency (the paper says the other characteristics follow ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. That instructions were given aloud and then on the screen is from the same laboratory's data descriptor (Isbell et al. 2025), which describes the same task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv line 20 (sub-019, session 2023-02-27, within the paper's collection period) says the TONE task was not completed because of a headphone error, an equipment error, where the paper names only experimenter error, participant performance and data quality as reasons for missing data. participants.tsv line 85 (sub-084, 2024-02-22, after the paper's collection period) says that from then on E-prime was used to run TONE, where the paper says the tasks were run with Presentation; this concerns later participants of the dataset only. The 2025 data descriptor (Isbell 2025) gives equipment error, trigger code or headphone malfunction, as the reason for 3 missing auditory oddball recordings, which agrees with the dataset log."
+      "notes": "Not stated in the paper: the tone frequency (the paper says the other characteristics follow ERP CORE), whether the 15 opening standards are among the 350 trials, the constraint on successive deviants, practice, and any question after the task. That instructions were given aloud and then on the screen is from the same laboratory's data descriptor (Isbell et al. 2025), which describes the same task. The catalog's `hed_pitch_perception` is left out because the deviant differs in loudness, not pitch. Dataset disagreements: participants.tsv line 20 (sub-019, session 2023-02-27, within the paper's collection period) says the TONE task was not completed because of a headphone error, an equipment error, where the paper names only experimenter error, participant performance and data quality as reasons for missing data. participants.tsv line 85 (sub-084, 2024-02-22, after the paper's collection period) says that from then on E-prime was used to run TONE, where the paper says the tasks were run with Presentation; this concerns later participants of the dataset only. The 2025 data descriptor (Isbell 2025) gives equipment error, trigger code or headphone malfunction, as the reason for 3 missing auditory oddball recordings, which agrees with the dataset log. Timing: stimulus duration 100 ms; between stimuli 450-550 ms."
     },
     {
       "task_label": "Active visual oddball",
@@ -1172,34 +1139,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Oddball tasks, Active visual oddball",
-              "quote": "On each trial, a single capitalized letter of five letters (e.g., A, B, C, D, or E) in the Geneva font appeared on the display, covering a visual angle of 2.5 x 2.5˚ for 200 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Oddball tasks, Active visual oddball",
-              "quote": "Sequential stimuli were presented over the fixation point and separated by an interstimulus interval of 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "200, in 5 blocks",
           "unit": "trials",
@@ -1488,7 +1427,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: how the target letter is announced at the start of a block, the response deadline (trials with responses faster than 200 ms or slower than 1000 ms were dropped from the ERP analysis, which is not said to be a deadline given to the participant), any instruction about speed or accuracy, feedback, and practice. That instructions were given aloud and then on the screen is from the same laboratory's data descriptor (Isbell et al. 2025). The viewing distance is 95 cm in this paper and 65 cm in the 2025 data descriptor of the same laboratory, which covers these participants. Dataset disagreements: participants.tsv lines 118-121 (sub-117 to sub-120, SASA project, April 2023, within the paper's collection period) note 'Practice trials for VO not included in recording', so there were practice trials, which the paper does not mention. participants.tsv line 127 (sub-126, 2023-05-01) says the visual oddball was not collected for lack of time, a reason the paper does not list (it names experimenter error, participant performance and data quality)."
+      "notes": "Not stated in the paper: how the target letter is announced at the start of a block, the response deadline (trials with responses faster than 200 ms or slower than 1000 ms were dropped from the ERP analysis, which is not said to be a deadline given to the participant), any instruction about speed or accuracy, feedback, and practice. That instructions were given aloud and then on the screen is from the same laboratory's data descriptor (Isbell et al. 2025). The viewing distance is 95 cm in this paper and 65 cm in the 2025 data descriptor of the same laboratory, which covers these participants. Dataset disagreements: participants.tsv lines 118-121 (sub-117 to sub-120, SASA project, April 2023, within the paper's collection period) note 'Practice trials for VO not included in recording', so there were practice trials, which the paper does not mention. participants.tsv line 127 (sub-126, 2023-05-01) says the visual oddball was not collected for lack of time, a reason the paper does not list (it names experimenter error, participant performance and data quality). Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     },
     {
       "task_label": "Simple visual search",
@@ -1924,34 +1863,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "500",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "Each stimuli array was presented for 500 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "900-1100",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "The interstimulus interval was 900–1100 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "320, in 8 blocks",
           "unit": "trials",
@@ -2242,7 +2153,7 @@
         }
       ],
       "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and in the opposite half of the screen, with its own top or bottom gap, so that on some trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
-      "notes": "This paper does not describe this task. participants.tsv of the dataset (column EEG_Tasks) lists it for participants of the COCOA project whose sessions fall in this paper's data collection period, and the same laboratory's data descriptor (Isbell et al. 2025) describes it and says the dataset adds it to the tasks of this paper; it is modeled from the descriptor, so every quotation is from there. Not stated in the descriptor: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The descriptor warns that saccades toward the target are present for some participants. Dataset: participants.tsv line 44 (sub-043) notes 'Did not complete VS.'; line 36 (sub-035) notes major drift in FL and VS. No dataset file contradicts the descriptor on this task. The viewing distance is 65 cm in the 2025 data descriptor and 95 cm in Isbell 2024, whose collection period these recordings fall in; which one applied to these participants is not known. Sizes are given in degrees of visual angle in both papers, so the settings do not depend on it."
+      "notes": "This paper does not describe this task. participants.tsv of the dataset (column EEG_Tasks) lists it for participants of the COCOA project whose sessions fall in this paper's data collection period, and the same laboratory's data descriptor (Isbell et al. 2025) describes it and says the dataset adds it to the tasks of this paper; it is modeled from the descriptor, so every quotation is from there. Not stated in the descriptor: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The descriptor warns that saccades toward the target are present for some participants. Dataset: participants.tsv line 44 (sub-043) notes 'Did not complete VS.'; line 36 (sub-035) notes major drift in FL and VS. No dataset file contradicts the descriptor on this task. The viewing distance is 65 cm in the 2025 data descriptor and 95 cm in Isbell 2024, whose collection period these recordings fall in; which one applied to these participants is not known. Sizes are given in degrees of visual angle in both papers, so the settings do not depend on it. Timing: stimulus duration 500 ms; between trials 900-1100 ms."
     },
     {
       "task_label": "Flanker",
@@ -2660,34 +2571,6 @@
           "reasoning": ""
         },
         {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "Each array was presented for 200 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "1200-1400",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "The interstimulus interval was 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": "The paper calls it an interstimulus interval; each stimulus is a trial of its own, so it is the time between trials."
-        },
-        {
           "setting": "number_of_trials",
           "value": "400, in 10 blocks",
           "unit": "trials",
@@ -2947,7 +2830,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "This paper does not describe this task. participants.tsv of the dataset (column EEG_Tasks) lists it for participants of the COCOA project whose sessions fall in this paper's data collection period, and the same laboratory's data descriptor (Isbell et al. 2025) describes it and says the dataset adds it to the tasks of this paper; it is modeled from the descriptor, so every quotation is from there. Not stated in the descriptor: the response deadline, which buttons of the controller were used, any instruction about speed or accuracy, the message when the error rate is between 10 and 20%, and practice. Dataset: participants.tsv line 2 (sub-001) notes 'EOEC part of FL (starts around 10 secs and ends around 2:15)', which suggests an eyes-open and eyes-closed recording at the start of that participant's flanker file; neither paper mentions one. participants.tsv line 74 (sub-073) notes that the flanker task was ended early by researcher error. The viewing distance is 65 cm in the 2025 data descriptor and 95 cm in Isbell 2024, whose collection period these recordings fall in; which one applied to these participants is not known. Sizes are given in degrees of visual angle in both papers, so the settings do not depend on it."
+      "notes": "This paper does not describe this task. participants.tsv of the dataset (column EEG_Tasks) lists it for participants of the COCOA project whose sessions fall in this paper's data collection period, and the same laboratory's data descriptor (Isbell et al. 2025) describes it and says the dataset adds it to the tasks of this paper; it is modeled from the descriptor, so every quotation is from there. Not stated in the descriptor: the response deadline, which buttons of the controller were used, any instruction about speed or accuracy, the message when the error rate is between 10 and 20%, and practice. Dataset: participants.tsv line 2 (sub-001) notes 'EOEC part of FL (starts around 10 secs and ends around 2:15)', which suggests an eyes-open and eyes-closed recording at the start of that participant's flanker file; neither paper mentions one. participants.tsv line 74 (sub-073) notes that the flanker task was ended early by researcher error. The viewing distance is 65 cm in the 2025 data descriptor and 95 cm in Isbell 2024, whose collection period these recordings fall in; which one applied to these participants is not known. Sizes are given in degrees of visual angle in both papers, so the settings do not depend on it. Timing: stimulus duration 200 ms; between trials 1200-1400 ms."
     }
   ]
 }

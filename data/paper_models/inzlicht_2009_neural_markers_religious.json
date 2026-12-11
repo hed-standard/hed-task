@@ -392,7 +392,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -408,7 +409,7 @@
               "quote": "Following one practice block, each participant completed five blocks, each containing 24 congruent and 12 incongruent trials."
             }
           ],
-          "reasoning": "The word is shown for 200 ms with a response window of at most 800 ms, so the program sets the pace. Each block holds both congruent and incongruent trials, so the conditions are mixed within blocks; their order within a block is not stated."
+          "reasoning": "The word is shown for 200 ms with a response window of at most 800 ms, so the program sets the pace. Each block holds both congruent and incongruent trials, so the conditions are mixed within blocks; their order within a block is not stated. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -475,48 +476,6 @@
             }
           ],
           "reasoning": "The length of the practice block is not stated."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "800",
-          "unit": "ms (maximum response window)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            }
-          ],
-          "reasoning": "The paper does not say whether the window is counted from word onset or from word offset."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 (fixation cross) plus any time left after the response",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            }
-          ],
-          "reasoning": "The 500-ms fixation cross opens each trial and counts toward the interval between trials. Whether the next trial starts at the response or at the end of the 800-ms window, and whether there is a blank interval after it, is not stated."
         }
       ],
       "material": "Color words printed in a font color that matches or does not match the word.",
@@ -792,7 +751,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Not stated in the paper: the colors and color words used and how many, the font, size and letter case of the words, the display and viewing distance, the button layout and whether the color-to-button mapping was counterbalanced, the order of trials within a block, whether the 800-ms window runs from word onset, whether a trial ends at the response, any blank interval between trials, the instruction about speed and accuracy, any feedback, the length of the practice block, breaks between blocks, and when the questionnaires were filled in relative to the task. The fixation cross is printed in the extracted text as a '1' in typographic quotes, presumably a '+' lost in extraction. The equals sign is printed as '5' throughout the extracted text (for example 'mean age 5 20.93'). No dataset or supplement was used."
+      "notes": "Not stated in the paper: the colors and color words used and how many, the font, size and letter case of the words, the display and viewing distance, the button layout and whether the color-to-button mapping was counterbalanced, the order of trials within a block, whether the 800-ms window runs from word onset, whether a trial ends at the response, any blank interval between trials, the instruction about speed and accuracy, any feedback, the length of the practice block, breaks between blocks, and when the questionnaires were filled in relative to the task. The fixation cross is printed in the extracted text as a '1' in typographic quotes, presumably a '+' lost in extraction. The equals sign is printed as '5' throughout the extracted text (for example 'mean age 5 20.93'). No dataset or supplement was used. Timing: stimulus duration 200 ms; response deadline 800 ms (maximum response window); between trials 500 ms (fixation cross) plus any time left after the response."
     },
     {
       "task_label": "Stroop task, Study 2",
@@ -1090,7 +1049,8 @@
         "trial_structure": {
           "value": [
             "fixed_time_trials",
-            "interleaved_trials"
+            "interleaved_trials",
+            "deadline_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1111,7 +1071,7 @@
               "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
             }
           ],
-          "reasoning": "The word is shown for 200 ms with a response window of at most 800 ms, so the program sets the pace. Each block holds both congruent and incongruent trials, so the conditions are mixed within blocks; their order within a block is not stated."
+          "reasoning": "The word is shown for 200 ms with a response window of at most 800 ms, so the program sets the pace. Each block holds both congruent and incongruent trials, so the conditions are mixed within blocks; their order within a block is not stated. A response counts only within a set time (given in the notes), which is deadline_trials."
         },
         "feedback": {
           "value": [],
@@ -1178,63 +1138,6 @@
             }
           ],
           "reasoning": "Whether Study 2 also had a practice block is not said; the paper says only that the task was the same as in Study 1 apart from the blocks."
-        },
-        {
-          "setting": "presentation_duration",
-          "value": "200",
-          "unit": "ms",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Study 2, Method, Measures and Recording",
-              "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "response_deadline",
-          "value": "800",
-          "unit": "ms (maximum response window)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Study 2, Method, Measures and Recording",
-              "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
-            }
-          ],
-          "reasoning": "The paper does not say whether the window is counted from word onset or from word offset."
-        },
-        {
-          "setting": "intertrial_interval",
-          "value": "500 (fixation cross) plus any time left after the response",
-          "unit": "ms",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Study 2, Method, Measures and Recording",
-              "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
-            }
-          ],
-          "reasoning": "The 500-ms fixation cross opens each trial and counts toward the interval between trials. Whether the next trial starts at the response or at the end of the 800-ms window, and whether there is a blank interval after it, is not stated."
         }
       ],
       "material": "Color words printed in a font color that matches or does not match the word.",
@@ -1535,7 +1438,7 @@
         }
       ],
       "game_model_limits": "",
-      "notes": "Study 2 is described only by its differences from Study 1: 10 blocks of 48 trials (32 congruent, 16 incongruent) and an average electrode reference; everything else is taken from the Study 1 description, as the paper says. Not stated in the paper: the colors and color words used and how many, the font, size and letter case of the words, the display and viewing distance, the button layout and whether the color-to-button mapping was counterbalanced, the order of trials within a block, whether the 800-ms window runs from word onset, whether a trial ends at the response, any blank interval between trials, the instruction about speed and accuracy, any feedback, the length of the practice block, breaks between blocks, and when the questionnaires were filled in relative to the task. The fixation cross is printed in the extracted text as a '1' in typographic quotes, presumably a '+' lost in extraction. The equals sign is printed as '5' throughout the extracted text (for example 'mean age 5 20.93'). No dataset or supplement was used."
+      "notes": "Study 2 is described only by its differences from Study 1: 10 blocks of 48 trials (32 congruent, 16 incongruent) and an average electrode reference; everything else is taken from the Study 1 description, as the paper says. Not stated in the paper: the colors and color words used and how many, the font, size and letter case of the words, the display and viewing distance, the button layout and whether the color-to-button mapping was counterbalanced, the order of trials within a block, whether the 800-ms window runs from word onset, whether a trial ends at the response, any blank interval between trials, the instruction about speed and accuracy, any feedback, the length of the practice block, breaks between blocks, and when the questionnaires were filled in relative to the task. The fixation cross is printed in the extracted text as a '1' in typographic quotes, presumably a '+' lost in extraction. The equals sign is printed as '5' throughout the extracted text (for example 'mean age 5 20.93'). No dataset or supplement was used. Timing: stimulus duration 200 ms; response deadline 800 ms (maximum response window); between trials 500 ms (fixation cross) plus any time left after the response."
     }
   ]
 }

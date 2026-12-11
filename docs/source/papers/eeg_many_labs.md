@@ -67,7 +67,7 @@ Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive c
 - Catalog: standard form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructed emphasis
-- Facets: stimulus modality: visual; stimulus type: letters, text; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials; feedback: trial feedback
+- Facets: stimulus modality: visual; stimulus type: letters, text; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
 
 ### Amodio, Master, Yee and Taylor (2008)
 
@@ -98,7 +98,7 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 - Catalog: standard form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructed emphasis
-- Facets: stimulus modality: visual; stimulus type: letters, text; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials; feedback: trial feedback
+- Facets: stimulus modality: visual; stimulus type: letters, text; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
 
 ### Eimer (1993)
 
@@ -207,7 +207,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of r
 - Catalog: variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md), variant *Manual (Button-Press) Stroop*
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: words; task io device: computer screen, keys or buttons; trial structure: fixed time trials, interleaved trials
+- Facets: stimulus modality: visual; stimulus type: words; task io device: computer screen, keys or buttons; trial structure: fixed time trials, interleaved trials, deadline trials
 
 **Stroop task, Study 2**
 
@@ -235,7 +235,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 - Catalog: new variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md), variant *Manual (Button-Press) Stroop*
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: words; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
+- Facets: stimulus modality: visual; stimulus type: words; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
 
 **Three-choice word-meaning reaction time task (Experiment II, choice RT task)**
 
@@ -247,7 +247,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 
 - Game type: Respond under a rule
 - Catalog: new variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
-- Differs from *Colour-word go/no-go choice reaction time task (Experiment I)* in: competitor: none (there: irrelevant dimension); rule stability: changes by block (there: fixed); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials)
+- Differs from *Colour-word go/no-go choice reaction time task (Experiment I)* in: competitor: none (there: irrelevant dimension); rule stability: changes by block (there: fixed); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials, deadline trials)
 
 ### Hajcak, Moser, Yeung and Simons (2005)
 
@@ -305,8 +305,7 @@ Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual, auditory; stimulus type: symbols, noise, text; task io device: mouse, computer screen; trial structure: fixed time trials, interleaved trials; feedback: block feedback
 - Combined with: Experience passively (inserted)
-- Not in the vocabulary (proposed): `post_response_delay` (setting post_response_delay)
-- Game model limits: A loud burst of noise sounds 300 ms after the click on some trials, mostly after mistakes, and the model has no setting for the time from a response to a probe in the same trial (a proposed setting, post_response_delay). The noise is only a measuring probe that nothing is asked about; the rule answers cover the flanker task alone, and the probes are in the combined game and the procedure.
+- Game model limits: A loud burst of noise sounds 300 ms after the click on some trials, mostly after mistakes, and the time from the click to the noise is given in the notes. The noise is only a measuring probe that nothing is asked about; the rule answers cover the flanker task alone, and the probes are in the combined game and the procedure.
 
 **Arrow flanker task without startle probes (comparison sample, footnote 1)**
 
@@ -334,8 +333,8 @@ Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motiva
 - Catalog: new variant of [Simon Task](../tasks/hedtsk_simon.md)
 - Rules: competitor: irrelevant dimension; cue: feature cue (nearest value); reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only, outcome; sign: gain; earned by: performance; what: money (nearest value); real: paid
-- Facets: stimulus modality: visual; stimulus type: letters, symbols; social aspect: being observed; deception: purpose; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
-- Not in the vocabulary (proposed): `response_cue` (rule cue); `competition` (motivator what); `stakes_change` (phases); `correction_window` (setting correction_window)
+- Facets: stimulus modality: visual; stimulus type: letters, symbols; social aspect: being observed; deception: purpose; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
+- Not in the vocabulary (proposed): `response_cue` (rule cue); `competition` (motivator what); `stakes_change` (phases)
 - Game model limits: The run has two parts with the same rule, 2 h and then 20 min after a reward is announced, and their comparison is a main result; the model has no way to say that an incentive is added partway (a proposed phase value, stakes_change). The arrow before each letter names the hand to be used, with 80% validity, and the model can only call it a cue to a feature of the target (a proposed cue value, response_cue). Money goes only to the best performers, which the model cannot say as competition with others (a proposed motivator value, competition). The 500 ms in which an error may be corrected has no setting (a proposed setting, correction_window).
 
 ## Guessing, gambling and learning from feedback
@@ -457,7 +456,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 - Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: signal only
 - Phases: acquisition, transfer
-- Facets: stimulus modality: visual; stimulus type: asian characters, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials; feedback: trial feedback
+- Facets: stimulus modality: visual; stimulus type: asian characters, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
 
 ## Attention to a place or an item
 
@@ -484,7 +483,7 @@ Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects earl
 - Catalog: new variant of [Oddball Task](../tasks/hedtsk_oddball.md), variant *Visual Oddball*
 - Rules: competitor: neighbouring items (nearest value); cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: abstract patterns; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, adaptive trials
+- Facets: stimulus modality: visual; stimulus type: abstract patterns; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, adaptive trials, deadline trials
 - Not in the vocabulary (proposed): `ignored_channel_items` (rule competitor); `stimulus_size` (setting stimulus_size)
 - Game model limits: The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).
 
@@ -508,8 +507,8 @@ Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained 
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Rules: competitor: neighbouring items; cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; stream: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: flickering pattern, symbols, numbers; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials
-- Not in the vocabulary (proposed): `trial_duration` (setting trial_duration); `stimulus_size` (setting stimulus_size)
+- Facets: stimulus modality: visual; stimulus type: flickering pattern, symbols, numbers; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, deadline trials
+- Not in the vocabulary (proposed): `stimulus_size` (setting stimulus_size)
 - Game model limits: The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.
 
 ### Busch and VanRullen (2010)
@@ -668,7 +667,7 @@ Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see
 - Catalog: standard form of [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: detect; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: shapes; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
+- Facets: stimulus modality: visual; stimulus type: shapes; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
 
 ### Del Cul, Baillet and Dehaene (2007)
 
