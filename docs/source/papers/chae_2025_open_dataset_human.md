@@ -228,9 +228,9 @@ Food photographs appear one at a time. At the start of each block an instruction
 
 ### Relation to the catalog
 
-**New variant of the variant "Emotional Go/No-Go" of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** Like the Emotional Go/No-Go, go and no-go are categories of meaningful stimuli and the assignment is reversed in other blocks; here the categories are foods at the two ends of the participant's own healthiness or tastiness ratings, and Correct or Incorrect is shown after each trial. No catalog variant is defined by food or by categories built from the participant's own ratings.
+**Variant "Emotional Go/No-Go" of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** The Emotional Go/No-Go variant: go and no-go are categories of meaningful stimuli and the assignment is reversed in other blocks. Here the categories are foods at the two ends of the participant's own healthiness or tastiness ratings, and Correct or Incorrect is shown after each trial; these are material and feedback, not a change of the job.
 
-The model differs from that variant on 3 answers; they are marked in the table below.
+The model differs from that variant on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -257,7 +257,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-food">food</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-words">words</a>** | faces, words (differs) | stated | Methods, Food go/no-go task: "the participants were shown a series of food images"<br>Fig. 1 caption: "Feedback (‘Correct’ or ‘Incorrect’) was given"<br>Photographs of food; the feedback is a single word, Correct or Incorrect. The block instruction is a general instruction and is left out. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Methods, Food go/no-go task: "were asked to make a response via keyboard press as quickly as possible to the Go foods"<br>The screen is inferred from the images and the PsychoPy program. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>** | fixed time trials, deadline trials (differs) | inferred | Fig. 1 caption: "either responded as quickly as possible with a keyboard press for Go foods or withheld any responses (2 s) for the No-go foods."<br>Methods, Food go/no-go task: "Block order was randomised for each participant."<br>A no-go trial ends after 2 s without a response, so the program sets the pace (inferred from the figure caption). Each go/no-go assignment is run in its own block. A response counts only within a set time (given in the notes), which is deadline_trials. |
-| Facet: Feedback | **<a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>** | none (differs) | stated | Fig. 1 caption: "Feedback (‘Correct’ or ‘Incorrect’) was given"<br>The caption goes on: after each trial. |
+| Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | open (not compared) | stated | Fig. 1 caption: "Feedback (‘Correct’ or ‘Incorrect’) was given"<br>The caption goes on: after each trial. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "The sample had a mean age of 26.8 years (SD = 8.50, range 18–57 years)."<br>Ages 18 to 57 with a mean of 26.8: mostly young adults, some adults up to 57. |
 
 ### Settings and material
@@ -398,8 +398,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Food categorisation task: 1 answers are still `assumed`
 - Healthiness, tastiness and willingness to eat ratings: 1 answers are still `assumed`
-- Food go/no-go task: 3 differences from hedvar_go_no_go__emotional_go_no_go
+- Food go/no-go task: 2 differences from hedvar_go_no_go__emotional_go_no_go
 - Food go/no-go task:   facet stimulus_type: ['food', 'pictures', 'words'], catalog ['faces', 'words']
 - Food go/no-go task:   facet trial_structure: ['blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['deadline_trials', 'fixed_time_trials']
-- Food go/no-go task:   facet feedback: ['trial_feedback'], catalog []
 - Paired food choice task: 2 answers are still `assumed`

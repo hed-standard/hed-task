@@ -24,7 +24,7 @@ DATA_FILE = "eeg_many_labs.json"
 PAGE = "eeg_many_labs.md"
 
 _RELATIONS = {
-    "standard_form": "standard form of",
+    "base_form": "base form of",
     "variant": "variant of",
     "new_variant": "new variant of",
     "new_task": "new task; the nearest catalog task is",

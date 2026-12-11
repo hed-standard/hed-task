@@ -15,7 +15,7 @@ A fixation target, usually a cross or dot at the centre of the screen, is shown 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 

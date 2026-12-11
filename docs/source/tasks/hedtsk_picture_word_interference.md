@@ -15,7 +15,7 @@ A written or spoken word is presented with each picture, and the participant nam
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 

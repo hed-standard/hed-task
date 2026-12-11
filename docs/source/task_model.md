@@ -182,25 +182,39 @@ but they are needed to compare two tasks or to rebuild one.
   items of a memory list, in the Operation Span Task, is a game of responding under a
   rule combined `interleaved`.
 
-## The standard form and its variants
+## The base form, its variants and its versions
 
 A named task is not one game but a small family of them. The model of a catalog task
-therefore describes one **standard form**, the form that the task's inclusion test
-defines, and then lists its **variants**: the other forms that whole studies run. A
-variant states only what differs from the standard form, in the same terms, and inherits
-the rest.
+therefore describes one **base form**: the participant's job as the task's inclusion
+test defines it - the game type, rules, motivators, phases and combined games - with
+the delivery (the facets) only where the delivery is part of what the task is. The
+oddball's base form, for example, leaves the sense open: a stream of tones and a
+stream of shapes on a screen are the same job. The record then lists two kinds of
+other form that whole studies run, each stating only what differs from the base form
+and inheriting the rest:
 
-Three variants of the Stroop Color-Word Task, as the catalog records them:
+- a **variant** changes the participant's job: a rule, the phases, a second game
+  combined in, or a change the vocabulary cannot yet code, said in its note;
+- a **version** is a named way of running the base form with the same job: another
+  sense, material or device, or a named instrument.
 
-- **Manual (Button-Press) Stroop** changes one facet: the task I/O device becomes a
-  computer screen and keys. The ink color is reported by key press instead of
-  aloud.
-- **Counting Stroop** changes one rule: the rule asks the player to `count`. A number
-  word is printed one to four times and the player reports how many words there are.
-- **Face-Word Stroop** changes four facets and adds two cognitive processes. An emotion
-  word is written across an expressive face and the player names the expression.
+Three forms of the Stroop Color-Word Task, as the catalog records them:
 
-Not every difference between two studies is a variant. A factor that one study varies
+- **Counting Stroop** is a variant. It changes one rule: the rule asks the player to
+  `count`. A number word is printed one to four times and the player reports how many
+  words there are.
+- **Manual (Button-Press) Stroop** is a version. It changes one facet: the task I/O
+  device becomes a computer screen and keys. The ink color is reported by key press
+  instead of aloud.
+- **Face-Word Stroop** is a version. It changes four facets and adds two cognitive
+  processes. An emotion word is written across an expressive face and the player names
+  the expression.
+
+The distinction decides how the task of a paper is related to the catalog: by its
+job. A paper's task with the job of the base form is the base form, whatever its
+delivery; its own facets say how it was delivered.
+
+Not every difference between two studies is a variant or a version. A factor that one study varies
 (congruent against incongruent trials) is a manipulation, and a part that some studies
 add is an optional step of the procedure; both are recorded in the task's inclusion
 test. The rules are in
@@ -264,7 +278,7 @@ test. The rules are in
 ## Comparing tasks
 
 Because every model answers the same questions, two tasks are compared by laying their
-answers side by side. Three tasks of the catalog, in their standard forms:
+answers side by side. Three tasks of the catalog, in their base forms:
 
 | Part | Stroop Color-Word | Eriksen Flanker | Go/No-Go |
 |---|---|---|---|

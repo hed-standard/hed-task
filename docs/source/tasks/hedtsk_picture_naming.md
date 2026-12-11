@@ -15,7 +15,7 @@ Participants view photographs or line drawings of common objects, animals, or sc
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -62,30 +62,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Blocked-Cyclic Naming
-
-    `hedvar_picture_naming__blocked_cyclic_naming`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - A small picture set is named repeatedly in cycles, in blocks that are all one category or mixed, so that related names compete across trials.
-* - Object + Action Naming
-
-    `hedvar_picture_naming__object_action_naming`
-  - named form
-  - -
-  - Pictures of actions are added and the participant names the action with a verb or the object with a noun, in separate or mixed blocks.
 * - Bilingual Picture Naming
 
     `hedvar_picture_naming__bilingual_picture_naming`
@@ -106,16 +95,45 @@ variant is `hedvar_<task>__<variant>`.
   - When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Blocked-Cyclic Naming
+
+    `hedvar_picture_naming__blocked_cyclic_naming`
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - -
+  - A small picture set is named repeatedly in cycles, in blocks that are all one category or mixed, so that related names compete across trials.
+* - Object + Action Naming
+
+    `hedvar_picture_naming__object_action_naming`
+  - named form
+  - -
+  - Pictures of actions are added and the participant names the action with a verb or the object with a noun, in separate or mixed blocks.
+```
+
 ## Studies compared with this task
 
-- [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory descriptive naming (no dataset task label): new variant; 5 differences (draft model)
-- [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory questions during electrical stimulation mapping: new variant; 5 differences (draft model)
-- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Picture naming: standard form; 2 differences (draft model)
-- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Auditory naming: new variant; 5 differences (draft model)
-- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Auditory naming: new variant; 5 differences (draft model)
-- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Picture naming: standard form; 2 differences (draft model)
-- [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): standard form; 0 differences (draft model)
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): new variant; 7 differences (draft model)
+- [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory descriptive naming (no dataset task label): base form; 4 differences (draft model)
+- [Kanno et al. (2025)](../papers/kanno_2025_dynamic_causal_tractography.md), Auditory questions during electrical stimulation mapping: base form; 4 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Picture naming: base form; 1 difference (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_dynamic.md), Auditory naming: base form; 4 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Auditory naming: base form; 4 differences (draft model)
+- [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Picture naming: base form; 1 difference (draft model)
+- [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): base form; 0 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): base form; 7 differences (draft model)
 
 ## Cognitive processes
 

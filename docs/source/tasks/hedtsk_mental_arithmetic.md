@@ -15,7 +15,7 @@ A problem of addition, subtraction, multiplication or division is shown or spoke
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -57,17 +57,18 @@ least one of the listed variables, and it records at least one of the listed mea
     - Reported strategy (recalled or calculated)
 ```
 
-## Variants
+## Versions
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -99,8 +100,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: standard form; 1 difference (draft model)
-- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): the variant "Serial Subtraction"; 1 difference (draft model)
+- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: base form; 1 difference (draft model)
+- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): base form; 3 differences (draft model)
 
 ## Cognitive processes
 

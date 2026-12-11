@@ -15,7 +15,7 @@ The Stroop Color-Word Task is a classic measure of selective attention and cogni
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,24 +64,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Manual (Button-Press) Stroop
-
-    `hedvar_stroop_color_word__manual_button_press_stroop`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
-  - The ink color is reported by key press, one key per color, instead of aloud.
 * - Counting Stroop
 
     `hedvar_stroop_color_word__counting_stroop`
@@ -102,6 +97,35 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
   - -
   - Two digits of different physical sizes are shown and the participant picks the numerically larger (ignoring size) or physically larger (ignoring value), a comparison between two simultaneous items.
+* - Priming Stroop
+
+    `hedvar_stroop_color_word__priming_stroop`
+  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
+  - -
+  - Each item is preceded by a prime that is neutral, matches or conflicts with it, giving advance feature information that may be valid or invalid.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Manual (Button-Press) Stroop
+
+    `hedvar_stroop_color_word__manual_button_press_stroop`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - -
+  - The ink color is reported by key press, one key per color, instead of aloud.
 * - Face-Word Stroop
 
     `hedvar_stroop_color_word__face_word_stroop`
@@ -114,23 +138,17 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
   - -
   - Objects with a strongly associated color are shown in the wrong color and the participant names the displayed color while the known color interferes.
-* - Priming Stroop
-
-    `hedvar_stroop_color_word__priming_stroop`
-  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
-  - -
-  - Each item is preceded by a prime that is neutral, matches or conflicts with it, giving advance feature information that may be valid or invalid.
 ```
 
 ## Studies compared with this task
 
-- [Anderson et al. (2025)](../papers/anderson_2025_high_density_multidistance.md), Word-color Stroop (WCS) task: new variant of the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
-- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Stroop task: new variant of the variant "Manual (Button-Press) Stroop"; 3 differences (draft model)
-- [Hajcak et al. (2003)](../papers/hajcak_2003_anxiety_error_related.md), Modified Stroop task (Gehring et al., 2000 version): the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
-- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 1: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
-- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 2: the variant "Manual (Button-Press) Stroop"; 1 difference (draft model)
-- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Colour-word go/no-go choice reaction time task (Experiment I): new variant of the variant "Manual (Button-Press) Stroop"; 2 differences (draft model)
-- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Three-choice word-meaning reaction time task (Experiment II, choice RT task): new task, compared with the standard form; 3 differences (draft model)
+- [Anderson et al. (2025)](../papers/anderson_2025_high_density_multidistance.md), Word-color Stroop (WCS) task: new variant; 2 differences (draft model)
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Stroop task: base form; 2 differences (draft model)
+- [Hajcak et al. (2003)](../papers/hajcak_2003_anxiety_error_related.md), Modified Stroop task (Gehring et al., 2000 version): base form; 2 differences (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 1: base form; 2 differences (draft model)
+- [Inzlicht et al. (2009)](../papers/inzlicht_2009_neural_markers_religious.md), Stroop task, Study 2: base form; 2 differences (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Colour-word go/no-go choice reaction time task (Experiment I): new variant; 3 differences (draft model)
+- [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Three-choice word-meaning reaction time task (Experiment II, choice RT task): new task, compared with the base form; 3 differences (draft model)
 
 ## Cognitive processes
 

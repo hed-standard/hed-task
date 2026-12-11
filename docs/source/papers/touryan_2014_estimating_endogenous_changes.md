@@ -241,7 +241,7 @@ Colour photographs of indoor and outdoor scenes flash one after another at the s
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** The nearest variants are Rapid Scene Categorization (scenes, detect a target category) and RSVP Image Triage (BCI) (no button press). This is image triage with a button press on every target, in long 10-minute blocks with a different target class and target probability in each block, run to produce time-on-task decrements. Not an attentional-blink stream: there is no second target.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -335,7 +335,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Calibration driving task (dataset BCIT Calibration Driving, label Drive): 1 answers have no value that fits
 - Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange): 1 answers have no value that fits
 - RSVP image triage task: 1 answers are still `assumed`
-- RSVP image triage task: 4 differences from the standard form of hedtsk_rapid_serial_visual_presentation
+- RSVP image triage task: 4 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - RSVP image triage task:   rule competitor: 'none', catalog 'neighbouring_items'
 - RSVP image triage task:   rule rule_asks: 'detect', catalog 'identify'
 - RSVP image triage task:   facet stimulus_type: ['scenes', 'words'], catalog ['letters', 'numbers']

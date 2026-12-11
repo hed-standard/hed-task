@@ -58,9 +58,9 @@ A picture is shown in the centre of the screen. After it disappears the particip
 
 ### Relation to the catalog
 
-**New variant of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Same job as Picture Naming (identify a pictured object by name), but the name is chosen from two alternatives with a button after the picture goes off, not spoken, and the task serves as a decoder localizer with a small set of 12 pictures each shown many times. The paper also calls it a target detection task in the payment paragraph; see notes.
+**Base form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Same job as Picture Naming (identify a pictured object by name), but the name is chosen from two alternatives with a button after the picture goes off, not spoken, and the task serves as a decoder localizer with a small set of 12 pictures each shown many times. The paper also calls it a target detection task in the payment paragraph; see notes.
 
-The model differs from the standard form on 7 answers; they are marked in the table below.
+The model differs from the base form on 7 answers; they are marked in the table below.
 
 ### Game model
 
@@ -152,7 +152,7 @@ On each trial the participant chooses one of two shapes and then sees the three 
 
 **New variant of [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md).** Nearest is Paired Associates Learning, close to its Multi-Trial Learning Curves variant: a cue (a start shape) is studied with what follows it and later cues a choice of the associate, over repeated study-test cycles. It differs in that the associate is an ordered sequence of three pictures, the participant chooses which cue to study on each trial, the test picks each picture from four, and a confidence rating follows. No catalog study_then_test task has self-chosen study of cue-sequence links.
 
-The model differs from the standard form on 10 answers; they are marked in the table below.
+The model differs from the base form on 9 answers; they are marked in the table below.
 
 ### Game model
 
@@ -165,7 +165,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | Study, then be tested | inferred | Methods, Structure Learning Session 1: "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."<br>Methods, Structure Learning Session 1: "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."<br>Methods, Structure Learning Session 1: "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."<br>The participant takes in the shape-to-path sequences with the instruction to remember them, and memory for them is tested after each block; the choice of shape on a study trial earns nothing and only decides which sequence is seen. |
 | Rule: *How many study-test rounds?* | **<a href="../tasks/vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>** | one (differs) | stated | Methods, Structure Learning Session 1: "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."<br>Methods, Structure Learning Session 1: "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."<br>Methods, Structure Learning Session 1: "Structure memory performance increased from 56.9% (range, 0 to 100) after the first 20 learning trials to 90.1% (range, 12.5 to 100) after the second 20 learning trials."<br>The same eight shape-path sequences are studied over two blocks and tested after each, so the same material is studied and tested twice (and again with new pictures in session 2). |
-| Rule: *Is a judgment about one's own memory added?* | **no value fits** | none (differs) | stated | Methods, Structure Learning Session 1: "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"<br>After the three answers of a test trial the participant rates confidence in them on a four-point scale. The values say a judgment after failed recall or at study; a confidence rating of answers just given at test has no value. The gap is named in not_in_vocabulary. |
+| Rule: *Is a judgment about one's own memory added?* | no value fits | none | stated | Methods, Structure Learning Session 1: "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"<br>After the three answers of a test trial the participant rates confidence in them on a four-point scale. The values say a judgment after failed recall or at study; a confidence rating of answers just given at test has no value. The gap is named in not_in_vocabulary. |
 | Rule: *What fills the interval?* | <a href="../tasks/vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a> (default) | nothing | inferred | Methods, Structure Learning Session 1: "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."<br>The test trials follow the block of study trials directly; no other job is described between them. Within the block, the study of one path is followed by the study of others, which are part of the same material. |
 | Rule: *Are study and test separate?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a> (default) | separate | stated | Methods, Structure Learning Session 1: "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."<br>Blocks of study trials are followed by test trials. |
 | Rule: *How long is it held?* | <a href="../tasks/vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (default) | minutes | inferred | Methods, Structure Learning Session 1: "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."<br>Methods, Structure Learning Session 1: "In this phase, no reward feedback was presented. A fixation cross was presented during a 4- to 6-s ITI."<br>A block of 20 trials with 4-6 s intertrial intervals lasts minutes, and the test follows the block. |
@@ -262,9 +262,9 @@ Each trial shows a pair of shapes from one of two worlds, with 1x or 5x above th
 
 ### Relation to the catalog
 
-**New variant of [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md).** The paper calls it an adaptation of the two-step task. It differs from the standard form in that transitions are deterministic, there is no second-stage choice, two equivalent start states per world replace common and rare transitions as the test of model-based control, two independent worlds alternate at random, a stakes cue is shown, and the structure is taught and tested before reward learning. The variant Two-Stage with Instructed Knowledge shares the taught structure but keeps probabilistic transitions and a second choice, so it is not claimed.
+**New variant of [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md).** The paper calls it an adaptation of the two-step task. It differs from the base form in that transitions are deterministic, there is no second-stage choice, two equivalent start states per world replace common and rare transitions as the test of model-based control, two independent worlds alternate at random, a stakes cue is shown, and the structure is taught and tested before reward learning. The variant Two-Stage with Instructed Knowledge shares the taught structure but keeps probabilistic transitions and a second choice, so it is not claimed.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -379,7 +379,7 @@ The full timing of the session 2 phase (planning period length, path picture dur
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Localizer: picture name identification (dataset label loc): 4 answers are still `assumed`
-- Localizer: picture name identification (dataset label loc): 7 differences from the standard form of hedtsk_picture_naming
+- Localizer: picture name identification (dataset label loc): 7 differences from the base form of hedtsk_picture_naming
 - Localizer: picture name identification (dataset label loc):   motivator incentive: ['outcome'], catalog ['instructions_only']
 - Localizer: picture name identification (dataset label loc):   motivator sign: ['gain'], catalog []
 - Localizer: picture name identification (dataset label loc):   motivator earned_by: ['performance'], catalog []
@@ -389,9 +389,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Localizer: picture name identification (dataset label loc):   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Structure learning with path memory tests (dataset label struct): 1 answers use the nearest value
 - Structure learning with path memory tests (dataset label struct): 1 answers have no value that fits
-- Structure learning with path memory tests (dataset label struct): 10 differences from the standard form of hedtsk_paired_associates_learning
+- Structure learning with path memory tests (dataset label struct): 9 differences from the base form of hedtsk_paired_associates_learning
 - Structure learning with path memory tests (dataset label struct):   rule cycles: 'repeated_lists', catalog 'one'
-- Structure learning with path memory tests (dataset label struct):   rule inserted_judgment: '', catalog 'none'
 - Structure learning with path memory tests (dataset label struct):   rule studied_material: 'sequence_order', catalog 'pairs'
 - Structure learning with path memory tests (dataset label struct):   rule test_form: 'forced_choice', catalog 'cued_recall'
 - Structure learning with path memory tests (dataset label struct):   motivator incentive: ['outcome'], catalog ['instructions_only']
@@ -401,7 +400,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Structure learning with path memory tests (dataset label struct):   motivator real: ['paid'], catalog []
 - Structure learning with path memory tests (dataset label struct):   facet stimulus_type: ['pictures', 'shapes'], catalog ['words']
 - Two-world reward learning task (dataset label rew): 3 answers use the nearest value
-- Two-world reward learning task (dataset label rew): 5 differences from the standard form of hedtsk_two_stage_decision
+- Two-world reward learning task (dataset label rew): 5 differences from the base form of hedtsk_two_stage_decision
 - Two-world reward learning task (dataset label rew):   rule contingency_cue: 'per_trial_cue', catalog 'none'
 - Two-world reward learning task (dataset label rew):   motivator what: ['money', 'points'], catalog ['money']
 - Two-world reward learning task (dataset label rew):   facet stimulus_type: ['numbers', 'pictures', 'shapes', 'value_amounts'], catalog ['symbols', 'value_amounts']

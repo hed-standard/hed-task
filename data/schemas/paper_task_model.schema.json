@@ -544,10 +544,10 @@
           ],
           "properties": {
             "relation": {
-              "description": "standard_form: the standard form of the catalog task. variant: a variant the catalog lists (give hedvar_id). new_variant: the catalog task's procedure, differing in a way no listed variant records. new_task: no catalog task has this procedure. unclear: not decided.",
+              "description": "Decided by the participant's job (game type, rules, phases, combined_with), not by delivery or motivators. base_form: the job of the catalog task's base form. variant: the job of a catalog record of kind variant (give hedvar_id). new_variant: the catalog task's job, changed in a way no listed variant records (hedvar_id may name the variant it starts from). new_task: no catalog task has this job. unclear: not decided.",
               "enum": [
                 "",
-                "standard_form",
+                "base_form",
                 "variant",
                 "new_variant",
                 "new_task",
@@ -560,7 +560,8 @@
             },
             "hedvar_id": {
               "type": "string",
-              "pattern": "^(hedvar_[a-z][a-z0-9_]*)?$"
+              "pattern": "^(hedvar_[a-z][a-z0-9_]*)?$",
+              "description": "A catalog record of kind variant: the one matched (relation variant) or compared with (new_variant, new_task, unclear); empty with base_form."
             },
             "note": {
               "type": "string"

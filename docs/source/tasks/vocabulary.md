@@ -1,7 +1,7 @@
 # Game vocabulary
 
 The terms in which a task is modeled as a game; [the task model](../task_model.md)
-explains them. A model has five parts. The standard form of a task is one
+explains them. A model has five parts. The base form of a task is one
 **game type**; it states the **game rules** on which it departs from the default,
 the **game motivators** (why the player tries), any **game phases** beyond the
 game's own structure, and one or more values of each **game facet** that applies.
@@ -671,7 +671,7 @@ Who the task has a version for. This facet records that such a version exists, n
 | <span id="facet-population-infants"></span>`infants` | A version for infants, under about 2 years, usually measured by looking time. | No standard tag; catalog only. |
 | <span id="facet-population-children"></span>`children` | A version for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli. | No standard tag; catalog only. |
 | <span id="facet-population-adolescents"></span>`adolescents` | A version for adolescents, about 13 to 17 years. | No standard tag; catalog only. |
-| <span id="facet-population-young-adults"></span>`young_adults` | The standard form, about 18 to 30 years, typically college-age participants. | No standard tag; catalog only. |
+| <span id="facet-population-young-adults"></span>`young_adults` | The base form, about 18 to 30 years, typically college-age participants. | No standard tag; catalog only. |
 | <span id="facet-population-adults"></span>`adults` | A version for adults of about 31 to 59 years. | No standard tag; catalog only. |
 | <span id="facet-population-older-adults"></span>`older_adults` | A version for older adults, about 60 years and over. | No standard tag; catalog only. |
 | <span id="facet-population-patients"></span>`patients` | A version adapted for a clinical group of any age, such as shortened or simplified for patients. | No standard tag; catalog only (Sick is a state, not an adaptation). |

@@ -15,7 +15,7 @@ The Heartbeat Detection Task is the standard paradigm for measuring interoceptiv
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -60,15 +60,39 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Confidence-Accuracy Paradigm
+
+    `hedvar_heartbeat_detection__confidence_accuracy_paradigm`
+  - named form
+  - -
+  - After each trial the participant also rates confidence in the answer.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -78,12 +102,6 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
   - A train of tones locked to each heartbeat, either immediate or delayed, is played and the participant judges whether it was in time with their heart, instead of counting heartbeats.
-* - Confidence-Accuracy Paradigm
-
-    `hedvar_heartbeat_detection__confidence_accuracy_paradigm`
-  - named form
-  - -
-  - After each trial the participant also rates confidence in the answer.
 * - Interoceptive Attention Manipulation
 
     `hedvar_heartbeat_detection__interoceptive_attention_manipulation`
@@ -100,7 +118,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the standard form; 4 differences (draft model)
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 2 differences (draft model)
 
 ## Cognitive processes
 

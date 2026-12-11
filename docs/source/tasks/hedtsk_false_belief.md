@@ -15,7 +15,7 @@ The False Belief Task assesses the ability to attribute mental states to others 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -62,15 +62,39 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Competitive False Belief (Deception)
+
+    `hedvar_false_belief__competitive_false_belief_deception`
+  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>; sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>; earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>; combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
+  - [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
+  - The participant plays against a real opponent and wins by planting a false belief, for example by pointing to the wrong hiding place, so the answer becomes a move in a game rather than a report.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -104,12 +128,6 @@ variant is `hedvar_<task>__<variant>`.
   - population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
   - -
   - Adults answer many short scenarios by speeded key press, so the answer is a choice among keys and response time is the measure.
-* - Competitive False Belief (Deception)
-
-    `hedvar_false_belief__competitive_false_belief_deception`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>; incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>; sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>; earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>; combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
-  - [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
-  - The participant plays against a real opponent and wins by planting a false belief, for example by pointing to the wrong hiding place, so the answer becomes a move in a game rather than a report.
 ```
 
 ## Cognitive processes

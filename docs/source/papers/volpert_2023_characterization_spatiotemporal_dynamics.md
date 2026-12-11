@@ -39,9 +39,9 @@ A black-and-white line drawing appears on a screen and, 1.5 s after it appears, 
 
 ### Relation to the catalog
 
-**Standard form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Naming is delayed to a prompt 1.5 s after the picture on every trial; the catalog lists a delayed go signal among the manipulations of the standard form (response release), so this is not taken as a variant. One item recurs as a control word in 70 of 270 trials. The participants span ages 18-70.
+**Base form of [Picture Naming Task](../tasks/hedtsk_picture_naming.md).** Naming is delayed to a prompt 1.5 s after the picture on every trial; the catalog lists a delayed go signal among the manipulations of the base form (response release), so this is not taken as a variant. One item recurs as a control word in 70 of 270 trials. The participants span ages 18-70.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -128,4 +128,4 @@ The paper is about an analysis method and describes the task only in Appendix A.
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Picture naming task (dataset label picturenaming): 4 answers are still `assumed`
-- Picture naming task (dataset label picturenaming): 0 differences from the standard form of hedtsk_picture_naming
+- Picture naming task (dataset label picturenaming): 0 differences from the base form of hedtsk_picture_naming

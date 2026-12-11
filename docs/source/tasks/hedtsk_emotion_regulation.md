@@ -15,7 +15,7 @@ Participants view emotionally evocative stimuli (typically IAPS images) and are 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -60,15 +60,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -78,18 +79,6 @@ variant is `hedvar_<task>__<variant>`.
   - combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An arithmetic or letter task is done during viewing)
   - [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
   - A second task (mental arithmetic or letter memory) runs while the picture is on screen, so regulation works through the competing task rather than an instruction about the picture.
-* - Expressive Suppression
-
-    `hedvar_emotion_regulation__expressive_suppression`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-  - -
-  - The instruction is to keep face and body still while viewing a picture or film clip.
-* - Situation Selection/Modification
-
-    `hedvar_emotion_regulation__situation_selection_modification`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-  - -
-  - The participant chooses which picture or clip to be exposed to or ends a clip early, so regulation happens through choice over exposure rather than through a stance toward a stimulus already present.
 * - Up-Regulation
 
     `hedvar_emotion_regulation__up_regulation`
@@ -104,10 +93,39 @@ variant is `hedvar_<task>__<variant>`.
   - No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Expressive Suppression
+
+    `hedvar_emotion_regulation__expressive_suppression`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+  - -
+  - The instruction is to keep face and body still while viewing a picture or film clip.
+* - Situation Selection/Modification
+
+    `hedvar_emotion_regulation__situation_selection_modification`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+  - -
+  - The participant chooses which picture or clip to be exposed to or ends a clip early, so regulation happens through choice over exposure rather than through a stance toward a stimulus already present.
+```
+
 ## Studies compared with this task
 
-- [Mąka et al. (2026)](../papers/maka_2025_discrepancy_self_report.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): standard form; 3 differences (draft model)
-- [Mąka et al. (2026)](../papers/maka_2025_targeted_neuromodulation_left.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): standard form; 3 differences (draft model)
+- [Mąka et al. (2026)](../papers/maka_2025_discrepancy_self_report.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): base form; 2 differences (draft model)
+- [Mąka et al. (2026)](../papers/maka_2025_targeted_neuromodulation_left.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): base form; 2 differences (draft model)
 
 ## Cognitive processes
 

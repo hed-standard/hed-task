@@ -15,7 +15,7 @@ Participants inflate a virtual balloon by clicking a pump button, earning money 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -67,15 +67,45 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Variable Explosion Probability
+
+    `hedvar_balloon_analog_risk__variable_explosion_probability`
+  - contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
+  - [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+  - Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.
+* - BART with Loss Domain
+
+    `hedvar_balloon_analog_risk__bart_with_loss_domain`
+  - sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
+  - [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+  - Each balloon starts full of money and every pump removes some while raising the chance of a larger loss, so the same pump-or-stop structure is framed as accepting loss rather than chasing gain.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -85,24 +115,12 @@ variant is `hedvar_<task>__<variant>`.
   - population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-adolescents">adolescents</a>
   - -
   - A named children's instrument with points toward a prize, a simpler display and a progress meter; the pump-or-collect decision is unchanged.
-* - Variable Explosion Probability
-
-    `hedvar_balloon_analog_risk__variable_explosion_probability`
-  - contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
-  - [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-  - Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.
 * - Social Context BART
 
     `hedvar_balloon_analog_risk__social_context_bart`
   - social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
   - -
   - The participant plays while observed, or sees how other people pumped, instead of playing alone.
-* - BART with Loss Domain
-
-    `hedvar_balloon_analog_risk__bart_with_loss_domain`
-  - sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
-  - [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
-  - Each balloon starts full of money and every pump removes some while raising the chance of a larger loss, so the same pump-or-stop structure is framed as accepting loss rather than chasing gain.
 ```
 
 ## Cognitive processes

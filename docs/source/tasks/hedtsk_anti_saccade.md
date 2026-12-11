@@ -15,7 +15,7 @@ The Anti-Saccade Task measures voluntary control over reflexive eye movements. P
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,15 +64,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -95,13 +96,7 @@ variant is `hedvar_<task>__<variant>`.
     `hedvar_anti_saccade__blocked_pro_anti_saccade`
   - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
   - -
-  - Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the standard form and the prosaccade control.
-* - Emotional Anti-Saccade
-
-    `hedvar_anti_saccade__emotional_anti_saccade`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-  - The peripheral cue is an emotional face or picture instead of a dot; the look-away rule is unchanged.
+  - Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the base form and the prosaccade control.
 * - Memory-Guided Anti-Saccade
 
     `hedvar_anti_saccade__memory_guided_anti_saccade`
@@ -116,6 +111,29 @@ variant is `hedvar_<task>__<variant>`.
   - named form
   - [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
   - A second cue arrives, or the target jumps, while the first saccade is being planned or executed, so the participant must re-program a response already under way.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Emotional Anti-Saccade
+
+    `hedvar_anti_saccade__emotional_anti_saccade`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+  - [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
+  - The peripheral cue is an emotional face or picture instead of a dot; the look-away rule is unchanged.
 ```
 
 ## Cognitive processes

@@ -173,7 +173,8 @@
       "required": [
         "variant_id",
         "name",
-        "note"
+        "note",
+        "kind"
       ],
       "description": "An attested form of the task. States only what differs from the standard form: for a facet, rule or motivator question it names, its answer replaces the standard form's; its hed_process_ids are added to the standard form's.",
       "properties": {
@@ -190,6 +191,13 @@
           "type": "string",
           "minLength": 1,
           "description": "One sentence saying what is different."
+        },
+        "kind": {
+          "enum": [
+            "variant",
+            "version"
+          ],
+          "description": "variant: changes the participant's job (a rule, motivator, phase, combined_with or the game type, or a change of job the vocabulary cannot yet code, said in the note). version: a named way of running the base form - a different delivery (task_facets only) or a named instrument with the same job; a version sets no rule, motivator, phase or combined_with (checked in src/generate_docs.py)."
         },
         "rules": {
           "$ref": "#/definitions/rules"

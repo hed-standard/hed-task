@@ -394,9 +394,9 @@ The participant looks at a fixation cross in the middle of the screen for 7 seco
 
 ### Relation to the catalog
 
-**New variant of [Rest Task](../tasks/hedtsk_rest.md).** The paper calls the recording resting state and gaze is not monitored, so it is the Rest Task and not the Fixate Task, although the participants were asked to look at the cross. It differs from the standard form in that the cross is shown in 7-s trials separated by 1-s blanks rather than throughout a block.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** The paper calls the recording resting state and gaze is not monitored, so it is the Rest Task and not the Fixate Task, although the participants were asked to look at the cross. It differs from the base form in that the cross is shown in 7-s trials separated by 1-s blanks rather than throughout a block.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -410,9 +410,9 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; payment for taking part is not a motivator. |
 | Phases | none | none | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Each trial is a cross and a blank with nothing to do in either; no phase of the vocabulary applies. |
-| Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | none (differs) | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The fixation cross on the screen is what the participant looks at. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a>** | none (differs) | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Here the cross is not an aid to another task but the target the participant is asked to look at, so it is the material of the task, as in the catalog's Fixate Task. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | none (differs) | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The cross is shown at the center of the screen. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | open (not compared) | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The fixation cross on the screen is what the participant looks at. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a> | open (not compared) | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Here the cross is not an aid to another task but the target the participant is asked to look at, so it is the material of the task, as in the catalog's Fixate Task. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The cross is shown at the center of the screen. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | continuous recording (differs) | stated | Methods, Session 1: Resting-state: "Session 1: Resting-state. The resting-state session consisted of two blocks, with 50 trials in each block."<br>Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The paper divides each block into 50 trials of a 7-s cross and a 1-s blank, paced by the program; there is no response. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants and task overview: "Thirty-one college students (18–33 years old, average: 20.68 years old;"<br>Ages 18 to 33 cover the young-adult range and, at the top, the adult range. |
 
@@ -464,9 +464,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Image choice task: 1 answers are still `assumed`
 - Word choice task: 1 answers are still `assumed`
 - Resting state with a timed fixation cross (dataset label resting): 1 answers are still `assumed`
-- Resting state with a timed fixation cross (dataset label resting): 4 differences from the standard form of hedtsk_rest
-- Resting state with a timed fixation cross (dataset label resting):   facet stimulus_modality: ['visual'], catalog []
-- Resting state with a timed fixation cross (dataset label resting):   facet stimulus_type: ['symbols'], catalog []
-- Resting state with a timed fixation cross (dataset label resting):   facet task_io_device: ['computer_screen'], catalog []
+- Resting state with a timed fixation cross (dataset label resting): 1 differences from the base form of hedtsk_rest
 - Resting state with a timed fixation cross (dataset label resting):   facet trial_structure: ['fixed_time_trials'], catalog ['continuous_recording']
 - Resting state with a timed fixation cross (dataset label resting): no session places this task

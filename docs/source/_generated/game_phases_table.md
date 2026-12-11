@@ -1,4 +1,4 @@
-| Phase | Definition | Tasks whose standard form names it |
+| Phase | Definition | Tasks whose base form names it |
 |---|---|---|
 | <a href="tasks/vocabulary.html#phase-acquisition">`acquisition`</a> | The phase in which a relation is first learned. | 2 |
 | <a href="tasks/vocabulary.html#phase-extinction">`extinction`</a> | The learned relation is no longer in force: the cue comes without its outcome. | 1 |

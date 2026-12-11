@@ -15,7 +15,7 @@ The Prisoner's Dilemma is a canonical game theory paradigm for studying cooperat
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -69,15 +69,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -111,12 +112,6 @@ variant is `hedvar_<task>__<variant>`.
   - partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a>
   - -
   - The other player is a program following a fixed strategy such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told.
-* - PD with Reputation Information
-
-    `hedvar_prisoners_dilemma__pd_with_reputation_information`
-  - named form
-  - -
-  - Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.
 * - Continuous PD
 
     `hedvar_prisoners_dilemma__continuous_pd`
@@ -129,6 +124,29 @@ variant is `hedvar_<task>__<variant>`.
   - exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
   - -
   - Each player may opt out for a guaranteed small payoff, and those who play face the usual choice.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - PD with Reputation Information
+
+    `hedvar_prisoners_dilemma__pd_with_reputation_information`
+  - named form
+  - -
+  - Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.
 ```
 
 ## Cognitive processes

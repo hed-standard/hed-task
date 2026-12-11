@@ -45,7 +45,7 @@ from paper_models import NOT_COMPARED_FACETS, Vocabulary, catalog_differences, c
 
 _VOCAB = "../tasks/"  # from papers/ to the directory of tasks/vocabulary.md
 _RELATIONS = {
-    "standard_form": "Standard form of",
+    "base_form": "Base form of",
     "variant": "Variant of",
     "new_variant": "New variant of",
     "new_task": "New task",
@@ -228,7 +228,7 @@ def _relation_text(match: dict, vocab: Vocabulary, linked: bool = True) -> str:
     if not linked:
         # On the catalog task's own page: the task is not named again.
         if relation in ("new_task", "unclear", ""):
-            return f"{phrase.lower()}, compared with {of_variant or 'the standard form'}"
+            return f"{phrase.lower()}, compared with {of_variant or 'the base form'}"
         if relation == "variant" and variant:
             return of_variant
         return phrase.lower().removesuffix(" of") + (f" of {of_variant}" if variant else "")
@@ -381,7 +381,7 @@ def _task_section(
     diffs = catalog_differences(vocab, entry)
     form = vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]) if diffs is not None else None
     if diffs is not None:
-        against = "that variant" if match["hedvar_id"] else "the standard form"
+        against = "that variant" if match["hedvar_id"] else "the base form"
         if diffs:
             parts.append(
                 f"The model differs from {against} on {count_phrase(len(diffs), 'answer')}; they are marked in the table below.\n\n"
@@ -523,7 +523,14 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
         ours = _links(answer["value"], lambda v, r=rule: vocab_anchor("rule", gt, r, v))
         if rule_defs.get(rule, {}).get("default") == answer["value"]:
             ours += " (default)"
-        add(f"Rule: *{question}*", ours, _plain(theirs), answer, form is not None and theirs != answer["value"])
+        unanswerable = not answer["value"] and answer["fit"] == "none"  # not compared
+        add(
+            f"Rule: *{question}*",
+            ours,
+            _plain(theirs),
+            answer,
+            form is not None and not unanswerable and theirs != answer["value"],
+        )
 
     for key, answer in entry["motivators"].items():
         theirs = _as_list(form["motivators"].get(key)) if form is not None else []
@@ -548,11 +555,12 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
         if not _as_list(answer["value"]) and not theirs and answer["fit"] != "none":
             continue
         ours = _links(answer["value"], lambda v, f=facet: vocab_anchor("facet", f, v))
-        compared = form is not None and facet not in NOT_COMPARED_FACETS
+        # population is not compared, nor a facet the catalog form leaves open
+        compared = form is not None and facet not in NOT_COMPARED_FACETS and bool(theirs)
         add(
             f"Facet: {facet_label(facet)}",
             ours,
-            _plain(theirs) + (" (not compared)" if form is not None and not compared else ""),
+            (_plain(theirs) if theirs else "open") + (" (not compared)" if form is not None and not compared else ""),
             answer,
             compared and set(theirs) != set(_as_list(answer["value"])),
         )

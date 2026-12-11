@@ -15,7 +15,7 @@ The Digit Span task measures verbal short-term and working memory capacity. In t
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,15 +64,53 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Spatial Digit Span
+
+    `hedvar_digit_span__spatial_digit_span`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
+  - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+  - Each digit appears at a different screen position and the participant reproduces the digits in order, sometimes also reporting where each one appeared, which binds a location to each item.
+* - Running Digit Span
+
+    `hedvar_digit_span__running_digit_span`
+  - named form
+  - [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+  - Lists stop at an unpredictable point and only the last few digits are reported, so the participant keeps only the most recent items and drops older ones as new ones arrive.
+* - Supra-Span Lists
+
+    `hedvar_digit_span__supra_span_lists`
+
+    Cognitive Atlas: [span/supra-span test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949de3) (close match)
+  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
+  - -
+  - One list longer than span is repeated until recalled perfectly, so the study-test cycle repeats to a criterion and the number of repetitions is the score.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -96,37 +134,17 @@ variant is `hedvar_<task>__<variant>`.
   - trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
   - -
   - A computer sets each list length from recent accuracy instead of running the fixed ascending series, and span is read from where performance settles.
-* - Spatial Digit Span
-
-    `hedvar_digit_span__spatial_digit_span`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
-  - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-  - Each digit appears at a different screen position and the participant reproduces the digits in order, sometimes also reporting where each one appeared, which binds a location to each item.
-* - Running Digit Span
-
-    `hedvar_digit_span__running_digit_span`
-  - named form
-  - [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
-  - Lists stop at an unpredictable point and only the last few digits are reported, so the participant keeps only the most recent items and drops older ones as new ones arrive.
 * - Matrix Span
 
     `hedvar_digit_span__matrix_span`
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
   - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
   - A sequence of cells lights up in a grid and the participant indicates the cells in the order shown, a spatial counterpart of digit span.
-* - Supra-Span Lists
-
-    `hedvar_digit_span__supra_span_lists`
-
-    Cognitive Atlas: [span/supra-span test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949de3) (close match)
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
-  - -
-  - One list longer than span is repeated until recalled perfectly, so the study-test cycle repeats to a criterion and the number of repetitions is the score.
 ```
 
 ## Studies compared with this task
 
-- [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: new variant; 4 differences (draft model)
+- [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: base form; 4 differences (draft model)
 
 ## Cognitive processes
 

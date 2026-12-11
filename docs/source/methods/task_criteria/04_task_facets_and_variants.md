@@ -5,21 +5,22 @@
 (task-criteria-4)=
 # 4. Task facets and variants
 
-The model of a task in the catalog describes one **standard form** of the task, the one
-the [inclusion test](03_the_task_inclusion_test.md) defines, and then lists its
-**variants**: the other forms that whole studies run. A variant states only how it
-differs from the standard form. Everything else about how studies vary a task goes
+The model of a task in the catalog describes one **base form** of the task, the job
+the [inclusion test](03_the_task_inclusion_test.md) defines, and then lists the other
+forms that whole studies run: its **variants**, which change the participant's job, and
+its **versions**, which run the same job another way. Each states only how it differs
+from the base form. Everything else about how studies vary a task goes
 into the inclusion test as a manipulation or as an optional procedure step. This page
 gives the rules for each, the rule for when a form becomes a task of its own, and the
-policies for the borderline cases. The task catalog has {{ n_variants }} variants over
-{{ n_tasks }} tasks. Every value named below is defined on the generated
+policies for the borderline cases. The task catalog has {{ n_variants }} variants and
+{{ n_versions }} versions over {{ n_tasks }} tasks. Every value named below is defined on the generated
 [game vocabulary](../../tasks/vocabulary.md) page, and each task page shows its
-standard form under "Game model".
+base form under "Game model".
 
 (task-criteria-4-1)=
 ## 4.1 What a task record says about how the task is run
 
-The standard form is described as a game, in five parts: the game type, the game rules,
+The base form is described as a game, in five parts: the game type, the game rules,
 the game motivators, the game phases and the game facets. The record also names the
 settings studies choose, describes the material in a sentence, and lists any game the
 task is combined with. [The task model](../../task_model.md) defines each part and
@@ -33,41 +34,52 @@ fixed-time trials, for young adults; its setting is the proportion congruent; an
 material is "Color words (RED, BLUE) printed in ink of a matching or a different color."
 
 (task-criteria-4-2)=
-## 4.2 What a variant is
+## 4.2 What a variant and a version are
 
-A **variant** is an attested form of a task that a whole study uses, and that either
-differs from the standard form in something the record can state or is a named
-published instrument. The record can state a different facet value, a different rule
-answer, a different motivator, a phase, a combined game, or a cognitive process the
-form engages in addition to the standard form's.
+A **variant** or a **version** is an attested form of a task that a whole study uses,
+and that either differs from the base form in something the record can state or is a
+named published instrument. The record can state a different facet value, a different
+rule answer, a different motivator, a phase, a combined game, or a cognitive process the
+form engages in addition to the base form's. Each record says which it is in its
+`kind`:
 
-A variant states only what differs and inherits the rest. A facet it names replaces the
-standard form's values for that facet; an empty facet means the facet does not apply to
-that form. A variant never restates the standard form: a value, a rule answer or a
-motivator equal to the standard form's is left out. A variant may state a rule's
-default to undo a rule the standard form states. Each variant has a name, a stored
-identifier of the form `hedvar_<task>__<variant>`, and a one-paragraph note in plain
-language.
+- a **variant** changes the participant's job: a rule answer, a motivator, the phases,
+  a combined game, or a change of job the vocabulary cannot yet code, said in the note;
+- a **version** keeps the job and changes only the delivery (the facets), or is a named
+  instrument. A version states no rule, motivator, phase or combined game.
 
-Three variants of the Stroop task, as the record states them:
+The base form leaves a facet open when the same job is standard in more than one
+sense or with more than one kind of material, as the oddball, n-back, continuous
+performance, lexical decision, Sternberg and Simon tasks are in sense and material
+and the Eriksen flanker in material; their versions then name the sense or material.
 
-- **Manual (Button-Press) Stroop** changes the task I/O device to a computer screen and
-  keys: "The ink color is reported by key press, one key per color, instead of
+A variant or version states only what differs and inherits the rest. A facet it names
+replaces the base form's values for that facet; an empty facet means the facet does not apply to
+that form. A record never restates the base form: a value, a rule answer or a
+motivator equal to the base form's is left out. A variant may state a rule's
+default to undo a rule the base form states. Each record has a name, a stored
+identifier of the form `hedvar_<task>__<variant>` (versions keep the same prefix), a
+`kind`, and a one-paragraph note in plain language.
+
+Three forms of the Stroop task, as the record states them:
+
+- **Manual (Button-Press) Stroop**, a version, changes the task I/O device to a
+  computer screen and keys: "The ink color is reported by key press, one key per color, instead of
   aloud."
-- **Counting Stroop** changes one rule, so that the rule asks the participant to count:
+- **Counting Stroop**, a variant, changes one rule, so that the rule asks the participant to count:
   "A number word is printed one to four times and the participant reports how many
   words there are while ignoring the number named."
-- **Face-Word Stroop** changes four facets and adds two processes, emotion recognition
+- **Face-Word Stroop**, a version, changes four facets and adds two processes, emotion recognition
   and face perception: "An emotion word is written across an expressive face and the
   participant names the expression while ignoring the word."
 
 The [Anti-Saccade Task](../../tasks/hedtsk_anti_saccade.md) shows a variant undoing a
-rule. Its standard form states that the participant responds away from the stimulus;
+rule. Its base form states that the participant responds away from the stimulus;
 its variant Prosaccade (Control Condition) states the default answer, that the
 participant responds on every trial in the ordinary way: "The same display but the
 participant looks toward the cue, so the opposite-response demand is dropped."
 
-A named instrument is a variant even when it changes nothing the record can state. Its
+A named instrument is a version even when it changes nothing the record can state. Its
 note says what it is, as for the Short Form WCST (64 Cards): "A named instrument using
 only the first 64 cards with the same rules and scoring."
 
@@ -87,10 +99,10 @@ all.
 - **A part that some studies add is an optional procedure step.** An extinction phase,
   a probe block or a transfer test that does not change the rest of the task goes into
   the inclusion test's procedure as a step that begins "Optional:".
-- **A restatement of the standard form is nothing.** A "standard" or "classic" form, or
-  a form that differs only in what the standard form already says, is not recorded.
+- **A restatement of the base form is nothing.** A "standard" or "classic" form, or
+  a form that differs only in what the base form already says, is not recorded.
   The vocal-response Stroop was removed for this reason: naming the ink color aloud is
-  the standard form.
+  the base form.
 
 Things that never change the task are not recorded either: the recording equipment
 (fMRI, EEG, eye tracking as a measure), the analysis or scoring method, a drug given
@@ -105,7 +117,7 @@ either; see 4.5.3.
 A form is promoted to a task of its own when it has its own name in the literature, its
 own procedure, and studies or mapping entries that cite it by that name rather than as
 a version of the parent. A promoted task gets a full record, with its own inclusion
-test, standard form and variants. Its parent no longer describes it, and its record
+test, base form, variants and versions. Its parent no longer describes it, and its record
 does not tell its history.
 
 Four forms were promoted on 2026-11-17: the
@@ -163,7 +175,7 @@ A concurrent secondary task that studies add as a factor (load against no load,
 articulatory suppression) is a manipulation of the main task, not a variant, however
 common the pairing. The Serial Reaction Time Task's manipulation "Secondary task
 (dual-task interference)" is an example. Where a second game is part of what defines a
-form, the record states it as a combined game, on the standard form (the Psychological
+form, the record states it as a combined game, on the base form (the Psychological
 Refractory Period Task) or on a variant (Subtest 2: Divided Attention of the Useful
 Field of View Task).
 

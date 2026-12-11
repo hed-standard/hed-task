@@ -15,7 +15,7 @@ The participant is asked to sit quietly, usually with eyes closed, and to keep a
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -56,15 +56,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -80,18 +81,35 @@ variant is `hedvar_<task>__<variant>`.
   - named form
   - -
   - The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.
-* - Loving-Kindness Meditation
-
-    `hedvar_meditation__loving_kindness`
-  - emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
-  - -
-  - The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.
 * - Practitioner's Own Practice
 
     `hedvar_meditation__own_practice`
   - named form
   - -
   - Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between groups.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Loving-Kindness Meditation
+
+    `hedvar_meditation__loving_kindness`
+  - emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
+  - -
+  - The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.
 * - Guided Meditation
 
     `hedvar_meditation__guided`
@@ -103,7 +121,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Meditation block (MED): the variant "Practitioner's Own Practice"; 0 differences (draft model)
-- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 7 differences (draft model)
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 2 differences (draft model)
 
 ## Cognitive processes
 

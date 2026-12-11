@@ -3,7 +3,7 @@
 The task catalog holds 113 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
-name and aliases, a description, the game model of the standard form of the task (its game
+name and aliases, a description, the game model of the base form of the task (its game
 type, rules, motivators, phases and facets, in the terms of the
 [game vocabulary](vocabulary.md)), the inclusion test that decides whether an experiment is
 an instance of the task, its variants, the cognitive processes it engages, and references.
@@ -31,7 +31,7 @@ Ways in:
   family's scope statement.
 - [Tasks alphabetically](tasks_alphabetically.md) lists every task in name order, for when you
   know the name and not the family.
-- [Tasks by game type](by_game_type.md) lists the tasks under the game their standard form is.
+- [Tasks by game type](by_game_type.md) lists the tasks under the game their base form is.
 - [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.
 - The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet
   value used on the task pages, with the settings and the ways of combining games.

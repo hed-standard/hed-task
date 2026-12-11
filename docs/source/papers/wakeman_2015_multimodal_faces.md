@@ -51,7 +51,7 @@ A photograph of a famous face, an unfamiliar face, or a scrambled face appears f
 
 **New variant of [Face Processing Task](../tasks/hedtsk_face_processing.md).** Modeled as the catalog codes Face Processing: passive viewing with a cover job, because the paper says the judgment is there 'To ensure attention to each stimulus', is subjective, and yields 'no behavioral data of interest'. Other defensible readings for a reviewer: (1) respond_to_rule with rule_asks classify (more or less symmetric), competitor none, target_stimulus_rate frequent, instructed, fixed, discrete_trials, with image type and repetition as manipulations - this is what the participant literally does on every trial, and the experience_passively boundary ('No judgment or choice about what is presented is asked while it runs') is broken by a judgment about each image; (2) the first half of a memory game (implicit repetition effects, immediate vs delayed), which the paper's repeat design supports but which has no explicit test: the later rating asks about knowing the face before the experiment, not about seeing it in the session. Relation new_variant rather than variant: the design is event-related, not blocked, and combines two existing variants - hedvar_face_processing__familiar_vs_unfamiliar_faces (famous vs unfamiliar) and hedvar_face_processing__identity_adaptation (repeats interleaved trial by trial) - with a symmetry judgment where the catalog has repetition detection.
 
-The model differs from the standard form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -159,7 +159,7 @@ The participant sees each of the 300 faces from the session again and presses on
 
 **Unclear; compared with [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md).** No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -175,7 +175,7 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | One pass through the 300 faces. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, M/EEG acquisition: "participants saw each of the 300 faces again" |
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pictures">pictures</a>** | text (differs) | stated | Methods, Stimuli: "The face stimuli comprised two sets of 300 greyscale photographs, half from famous people and half from nonfamous people (unknown to participants)"<br>Methods, M/EEG acquisition: "participants saw each of the 300 faces again"<br>Scrambled faces are not rated. |
-| Facet: Social aspect | **<a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>** | none (differs) | stated | Methods, Stimuli: "The face stimuli comprised two sets of 300 greyscale photographs, half from famous people and half from nonfamous people (unknown to participants)" |
+| Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | open (not compared) | stated | Methods, Stimuli: "The face stimuli comprised two sets of 300 greyscale photographs, half from famous people and half from nonfamous people (unknown to participants)" |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | assumed | Methods, M/EEG acquisition: "used three buttons"<br>The paper says only that three buttons were used, which keys_or_buttons covers. Where the faces were shown for the rating is not stated. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a> | self paced trials | assumed | The paper is silent on the timing of the rating. The dataset sidecar has a response_time column, which does not settle whether the next face waited for the answer. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "with an age range 23–37 years." |
@@ -234,11 +234,10 @@ The sketch modeled this as study_then_test with a surprise retention interval. T
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - FacePerception: 2 answers are still `assumed`
-- FacePerception: 3 differences from the standard form of hedtsk_face_processing
+- FacePerception: 3 differences from the base form of hedtsk_face_processing
 - FacePerception:   facet stimulus_type: ['abstract_patterns', 'faces'], catalog ['faces', 'pictures']
 - FacePerception:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials', 'fixed_time_trials']
 - FacePerception:   combined_with: [('hold_state', 'throughout'), ('respond_to_rule', 'throughout')], catalog [('respond_to_rule', 'throughout')]
 - FaceRecognition: 3 answers are still `assumed`
-- FaceRecognition: 2 differences from the standard form of hedtsk_take_questionnaire
+- FaceRecognition: 1 differences from the base form of hedtsk_take_questionnaire
 - FaceRecognition:   facet stimulus_type: ['faces', 'pictures'], catalog ['text']
-- FaceRecognition:   facet social_aspect: ['social_stimuli'], catalog []

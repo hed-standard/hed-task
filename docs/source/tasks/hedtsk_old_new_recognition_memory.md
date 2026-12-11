@@ -15,7 +15,7 @@ Participants study a list of stimuli (words, pictures, or faces) during an encod
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -66,15 +66,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -98,6 +99,23 @@ variant is `hedvar_<task>__<variant>`.
   - study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
   - -
   - Study and test are merged into one stream in which every item is judged new or repeated, and an item may repeat again later.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
 * - DRM (Deese-Roediger-McDermott) False Memory Variant
 
     `hedvar_old_new_recognition_memory__drm_deese_roediger_mcdermott_false_memory_variant`
@@ -108,8 +126,8 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Item recognition with confidence judgments (PEERS Experiments 1-3): new variant; 10 differences (draft model)
-- [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): new variant; 6 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Item recognition with confidence judgments (PEERS Experiments 1-3): new variant; 8 differences (draft model)
+- [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): base form; 4 differences (draft model)
 
 ## Cognitive processes
 

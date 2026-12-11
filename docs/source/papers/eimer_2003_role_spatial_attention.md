@@ -37,7 +37,7 @@ Two identical faces appear briefly left and right of fixation, with two small li
 
 **New variant of [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md).** The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -243,7 +243,8 @@ The point of this task is the faces it asks the participant to ignore: their emo
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Emotion task: 1 answers are still `assumed`
-- Emotion task: 2 differences from the standard form of hedtsk_facial_emotion_recognition
+- Emotion task: 2 differences from the base form of hedtsk_facial_emotion_recognition
 - Emotion task:   facet stimulus_type: ['faces', 'shapes'], catalog ['faces']
 - Emotion task:   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
+- Emotion task: relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note
 - Lines task: 1 answers are still `assumed`

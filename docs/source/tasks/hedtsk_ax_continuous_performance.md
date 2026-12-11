@@ -15,7 +15,7 @@ Letters appear in pairs. The participant presses the target key only when an X f
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -57,7 +57,7 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Studies compared with this task
 
-- [Cavanagh et al. (2020)](../papers/cavanagh_2019_joint_analysis_frontal.md), DPX: new variant; 4 differences (draft model)
+- [Cavanagh et al. (2020)](../papers/cavanagh_2019_joint_analysis_frontal.md), DPX: new variant; 3 differences (draft model)
 
 ## Cognitive processes
 

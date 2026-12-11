@@ -15,7 +15,7 @@ The FFA Localizer presents alternating blocks of faces and non-face objects (hou
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -61,17 +61,18 @@ least one of the listed variables, and it records at least one of the listed mea
     - Lateralization index
 ```
 
-## Variants
+## Versions
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -98,7 +99,7 @@ variant is `hedvar_<task>__<variant>`.
 ## Studies compared with this task
 
 - [Bukach et al. (2021)](../papers/bukach_2021_open_science_path.md), N170 face perception (dataset label FacePerception): new variant; 1 difference (draft model)
-- [Jacques et al. (2026)](../papers/jacques_2026_concurrent_category_selective.md), Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces): new variant; 4 differences (draft model)
+- [Jacques et al. (2026)](../papers/jacques_2026_concurrent_category_selective.md), Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces): new variant; 3 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 1 difference (draft model)
 - [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 3 differences (draft model)
 

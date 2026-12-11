@@ -15,7 +15,7 @@ Participants tap their fingers (typically index finger) in a repetitive manner a
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -56,15 +56,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -98,6 +99,23 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>; movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
   - One finger reproduces a rhythm with unequal intervals (long-short-short) rather than tapping an even beat.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
 * - Continuation Paradigm
 
     `hedvar_finger_tapping__continuation_paradigm`
@@ -108,10 +126,10 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor execution of hand grasping (ME): new variant; 7 differences (draft model)
-- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 6 differences (draft model)
-- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): new variant; 7 differences (draft model)
-- [Yücel et al. (2025)](../papers/yucel_2025_quantifying_impact_hair.md), Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): new variant; 7 differences (draft model)
+- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor execution of hand grasping (ME): new variant; 5 differences (draft model)
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor localizer, XP1 (dataset label motorloc): new variant; 4 differences (draft model)
+- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): new variant; 5 differences (draft model)
+- [Yücel et al. (2025)](../papers/yucel_2025_quantifying_impact_hair.md), Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): new variant; 5 differences (draft model)
 
 ## Cognitive processes
 

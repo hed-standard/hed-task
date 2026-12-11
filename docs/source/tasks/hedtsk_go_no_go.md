@@ -15,7 +15,7 @@ The Go/No-Go Task measures response inhibition by requiring participants to resp
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -65,15 +65,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -89,12 +90,6 @@ variant is `hedvar_<task>__<variant>`.
   - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>; incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>; sign: <a href="vocabulary.html#motivator-sign-both">both</a>; earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>; what: <a href="vocabulary.html#motivator-what-money">money</a>; real: <a href="vocabulary.html#motivator-real-paid">paid</a>
   - [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
   - Each stimulus signals which of four action-by-outcome cells applies (go or no-go, to win or to avoid loss), so the stimulus carries an incentive cue and outcomes are paid per trial.
-* - Probabilistic Go/No-Go
-
-    `hedvar_go_no_go__probabilistic_go_no_go`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - The go proportion is set per block from 50 to 90 percent; this is the ratio manipulation run in blocks.
 * - Cued Go/No-Go
 
     `hedvar_go_no_go__cued_go_no_go`
@@ -113,6 +108,29 @@ variant is `hedvar_<task>__<variant>`.
   - rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
   - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
   - Partway through, go and no-go stimuli swap roles, with or without warning; coded as an unsignalled shift, but switches_on_cue applies when the swap is announced.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Probabilistic Go/No-Go
+
+    `hedvar_go_no_go__probabilistic_go_no_go`
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - -
+  - The go proportion is set per block from 50 to 90 percent; this is the ratio manipulation run in blocks.
 * - Saccadic Go/No-Go
 
     `hedvar_go_no_go__saccadic_go_no_go`
@@ -123,15 +141,15 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Amodio et al. (2007)](../papers/amodio_2007_neurocognitive_correlates_liberalism.md), Go/No-Go task: standard form; 4 differences (draft model)
-- [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Go/No-Go task: standard form; 4 differences (draft model)
-- [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: new variant of the variant "Emotional Go/No-Go"; 3 differences (draft model)
-- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: standard form; 4 differences (draft model)
-- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant of the variant "Probabilistic Go/No-Go"; 3 differences (draft model)
-- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the standard form; 5 differences (draft model)
+- [Amodio et al. (2007)](../papers/amodio_2007_neurocognitive_correlates_liberalism.md), Go/No-Go task: base form; 3 differences (draft model)
+- [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Go/No-Go task: base form; 3 differences (draft model)
+- [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: the variant "Emotional Go/No-Go"; 2 differences (draft model)
+- [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: base form; 3 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant; 3 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the base form; 4 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 4 differences (draft model)
 - [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 5 differences (draft model)
-- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): standard form; 2 differences (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): base form; 2 differences (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 
 ## Cognitive processes

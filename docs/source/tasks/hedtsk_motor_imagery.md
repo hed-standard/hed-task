@@ -15,7 +15,7 @@ A cue, often an arrow or a word, tells the participant which movement to imagine
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -59,15 +59,51 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - With Neurofeedback
+
+    `hedvar_motor_imagery__with_neurofeedback`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>; feedback: <a href="vocabulary.html#facet-feedback-continuous-feedback">continuous feedback</a>; phases: <a href="vocabulary.html#phase-calibration">calibration</a>, <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
+  - -
+  - A bar, a ball or another display moves with the recording while the participant imagines, so the participant sees how well the imagery is being picked up.
+* - Cursor Control
+
+    `hedvar_motor_imagery__cursor_control`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>; feedback: <a href="vocabulary.html#facet-feedback-continuous-feedback">continuous feedback</a>; phases: <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
+  - -
+  - A decoder turns the recording into the movement of a cursor, and on each trial the participant uses the imagery to bring the cursor to a target, on one axis or two.
+* - Visual Imagery Instruction
+
+    `hedvar_motor_imagery__visual_imagery_instruction`
+  - named form
+  - -
+  - The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -83,41 +119,23 @@ variant is `hedvar_<task>__<variant>`.
   - trial structure: <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
   - -
   - The same movement is imagined over and over through a block of 20 s or more that alternates with rest blocks, instead of one cued movement per trial.
-* - With Neurofeedback
-
-    `hedvar_motor_imagery__with_neurofeedback`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>; feedback: <a href="vocabulary.html#facet-feedback-continuous-feedback">continuous feedback</a>; phases: <a href="vocabulary.html#phase-calibration">calibration</a>, <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
-  - -
-  - A bar, a ball or another display moves with the recording while the participant imagines, so the participant sees how well the imagery is being picked up.
-* - Cursor Control
-
-    `hedvar_motor_imagery__cursor_control`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>; feedback: <a href="vocabulary.html#facet-feedback-continuous-feedback">continuous feedback</a>; phases: <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
-  - -
-  - A decoder turns the recording into the movement of a cursor, and on each trial the participant uses the imagery to bring the cursor to a target, on one axis or two.
 * - Imagined Walking with an Exoskeleton
 
     `hedvar_motor_imagery__imagined_walking_with_exoskeleton`
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-proprioceptive">proprioceptive</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-imposed-movement">imposed movement</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-body-moving-device">body moving device</a>
   - -
   - The participant imagines walking while an exoskeleton moves the legs through the steps, so the imagined movement is at the same time imposed on the limbs.
-* - Visual Imagery Instruction
-
-    `hedvar_motor_imagery__visual_imagery_instruction`
-  - named form
-  - -
-  - The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.
 ```
 
 ## Studies compared with this task
 
-- [Dreyer et al. (2023)](../papers/dreyer_2023_large_eeg_database.md), Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): the variant "With Neurofeedback"; 4 differences (draft model)
-- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor imagery of hand grasping (MI): standard form; 3 differences (draft model)
+- [Dreyer et al. (2023)](../papers/dreyer_2023_large_eeg_database.md), Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): the variant "With Neurofeedback"; 3 differences (draft model)
+- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor imagery of hand grasping (MI): base form; 2 differences (draft model)
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), MI paradigm (dataset label imagery): the variant "With Neurofeedback"; 0 differences (draft model)
-- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): the variant "With Neurofeedback"; 4 differences (draft model)
-- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): the variant "With Neurofeedback"; 4 differences (draft model)
-- [Ortiz et al. (2023)](../papers/ortiz_2023_eeg_database_cognitive.md), Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery): the variant "Imagined Walking with an Exoskeleton"; 3 differences (draft model)
-- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): the variant "Other Body Parts"; 3 differences (draft model)
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): new variant of the variant "With Neurofeedback"; 4 differences (draft model)
+- [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): new variant of the variant "With Neurofeedback"; 4 differences (draft model)
+- [Ortiz et al. (2023)](../papers/ortiz_2023_eeg_database_cognitive.md), Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery): new variant; 3 differences (draft model)
+- [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): base form; 2 differences (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Left/right cursor control (LR): the variant "Cursor Control"; 1 difference (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Up/down cursor control (UD): the variant "Cursor Control"; 1 difference (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Two-dimensional cursor control (2D): the variant "Cursor Control"; 1 difference (draft model)

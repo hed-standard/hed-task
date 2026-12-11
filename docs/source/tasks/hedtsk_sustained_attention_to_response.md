@@ -15,7 +15,7 @@ The Sustained Attention to Response Task is a Go/No-Go variant specifically desi
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -65,15 +65,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -83,12 +84,6 @@ variant is `hedvar_<task>__<variant>`.
   - combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (A thought probe interrupts the stream)
   - -
   - At unpredictable points the stream pauses and the participant reports what they were just thinking, inserting a self-report into the ongoing task.
-* - Perceptual SART
-
-    `hedvar_sustained_attention_to_response__perceptual_sart`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - -
-  - Shapes, colors or oriented lines replace the digits, with one of them as the withhold item.
 * - Sustained Attention Task with Response Switching
 
     `hedvar_sustained_attention_to_response__sustained_attention_task_with_response_switching`
@@ -101,6 +96,29 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
   - -
   - A clock hand advances in regular jumps and the participant presses only when it double-jumps, a continuous detection task with a rare target rather than a go/no-go stream (this is the Mackworth Clock, arguably a different task listed as a variation).
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Perceptual SART
+
+    `hedvar_sustained_attention_to_response__perceptual_sart`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+  - -
+  - Shapes, colors or oriented lines replace the digits, with one of them as the withhold item.
 * - Child-Adapted SART
 
     `hedvar_sustained_attention_to_response__child_adapted_sart`
@@ -111,7 +129,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Sustained Attention to Response Task, SART (dataset label SART): standard form; 0 differences (draft model)
+- [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Sustained Attention to Response Task, SART (dataset label SART): base form; 0 differences (draft model)
 
 ## Cognitive processes
 

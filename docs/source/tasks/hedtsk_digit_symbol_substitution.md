@@ -15,7 +15,7 @@ The Digit Symbol Substitution Test (also known as Symbol Digit Modalities Test, 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -59,15 +59,45 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Computerized DSST/SDMT
+
+    `hedvar_digit_symbol_substitution__computerized_dsst_sdmt`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+  - -
+  - Items appear one at a time on a screen and each key press or tap brings the next, so the continuous page becomes a series of self-paced discrete trials timed individually.
+* - Paired-Associate Variant
+
+    `hedvar_digit_symbol_substitution__paired_associate_variant`
+  - combined with: <a href="vocabulary.html#how-chained">chained</a>, [Paired Associates Learning Task](hedtsk_paired_associates_learning.md) (The digit-symbol pairs used in the substitution are then tested by surprise cued recall)
+  - [Recall](../processes/long_term_memory.md#hed-recall)
+  - After the timed substitution the key is removed and the participant is asked without warning which symbol went with each digit, adding a surprise cued-recall test of the pairs.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -83,18 +113,6 @@ variant is `hedvar_<task>__<variant>`.
   - task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
   - [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
   - The participant says each digit aloud and the examiner writes it down.
-* - Computerized DSST/SDMT
-
-    `hedvar_digit_symbol_substitution__computerized_dsst_sdmt`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
-  - -
-  - Items appear one at a time on a screen and each key press or tap brings the next, so the continuous page becomes a series of self-paced discrete trials timed individually.
-* - Paired-Associate Variant
-
-    `hedvar_digit_symbol_substitution__paired_associate_variant`
-  - named form
-  - [Recall](../processes/long_term_memory.md#hed-recall)
-  - After the timed substitution the key is removed and the participant is asked without warning which symbol went with each digit, adding a surprise cued-recall test of the pairs.
 ```
 
 ## Cognitive processes

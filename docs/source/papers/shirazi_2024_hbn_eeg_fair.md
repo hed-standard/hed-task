@@ -54,9 +54,9 @@ The participant sits with the head on a chin rest facing a screen with a cross i
 
 ### Relation to the catalog
 
-**New variant of [Rest Task](../tasks/hedtsk_rest.md).** Rest with the eye state switched by a spoken prompt in short blocks (20 s open, 40 s closed, five cycles) instead of one block of minutes; with the eyes open the participant fixates a central cross.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Rest with the eye state switched by a spoken prompt in short blocks (20 s open, 40 s closed, five cycles) instead of one block of minutes; with the eyes open the participant fixates a central cross.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -70,9 +70,9 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Resting State: "A pre-recorded voice instructed them to hold their eyes closed or open and"<br>Resting State: "fixate on the central cross during `eyes open'."<br>Background &amp; Summary: "passive tasks (involving no motor responses) included Resting"<br>The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Neither Shirazi 2024 nor Langer 2017 describes any reward or loss tied to performance in this task; the participant does it because asked. |
 | Phases | none | none | inferred | One kind of block throughout; no learning, extinction or transfer phase. |
-| Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | none (differs) | stated | Resting State: "fixation cross at the center of the screen. A pre-recorded voice instructed them to hold their eyes closed or open and"<br>A cross on the screen and spoken prompts. |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a>** | none (differs) | stated | Resting State: "the pre-recorded instruction was delivered using a female voice as a complete"<br>Resting State: "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"<br>The spoken sentences that say when to open and close the eyes are cues (spoken text). The fixation cross is not listed. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>** | none (differs) | stated | Resting State: "looking forward to the computer screen with a"<br>Resting State: "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"<br>Background &amp; Summary: "high-density EEG (128 channels; GSN200, Magnetism-EGI,"<br>Background &amp; Summary: "and concurrent eye-tracking recordings"<br>The paper's own example HED annotation of the voice prompt names a loudspeaker. |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | Resting State: "fixation cross at the center of the screen. A pre-recorded voice instructed them to hold their eyes closed or open and"<br>A cross on the screen and spoken prompts. |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a> | open (not compared) | stated | Resting State: "the pre-recorded instruction was delivered using a female voice as a complete"<br>Resting State: "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"<br>The spoken sentences that say when to open and close the eyes are cues (spoken text). The fixation cross is not listed. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a> | open (not compared) | stated | Resting State: "looking forward to the computer screen with a"<br>Resting State: "Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/Now-open-your-eyes))))"<br>Background &amp; Summary: "high-density EEG (128 channels; GSN200, Magnetism-EGI,"<br>Background &amp; Summary: "and concurrent eye-tracking recordings"<br>The paper's own example HED annotation of the voice prompt names a loudspeaker. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | continuous recording (differs) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "rest with eyes open for 20 s" (source: langer 2017)<br>Paradigm #1, Stimuli &amp; Experimental Design: "rest with eyes closed for 40 s" (source: langer 2017)<br>Paradigm #1, Stimuli &amp; Experimental Design: "this procedure was repeated 5 times, alternating between eyes opened and eyes closed" (source: langer 2017)<br>From Langer 2017: one continuous recording divided into alternating eyes-open and eyes-closed blocks. Shirazi 2024 gives no block lengths. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Background &amp; Summary: "children and adolescents (5-21 years)"<br>Background &amp; Summary: "were 35% female, with a median age of 10.38 years"<br>The HBN participants are aged 5 to 21: children, adolescents and, at 18 to 21, young adults. The sample is a community sample studied for psychopathology dimensions, not a group defined by a diagnosis, so patients is not listed. |
 
@@ -406,7 +406,7 @@ Circles at eight places on a ring (six for children under 8) flash one at a time
 
 **New variant of [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -500,7 +500,7 @@ Each row on the screen has two target symbols and five search symbols. For each 
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A visual search (is a target among the items, yes or no) with the targets shown beside each row and a timed page format. hedtsk_digit_symbol_substitution shares the purpose (processing speed) but its job is to write a paired symbol, which does not happen here.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -595,23 +595,20 @@ Shirazi 2024 gives the row format, the 15-row pages and the mouse responses; the
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Resting State (dataset label RestingState): 1 answers are still `assumed`
-- Resting State (dataset label RestingState): 4 differences from the standard form of hedtsk_rest
-- Resting State (dataset label RestingState):   facet stimulus_modality: ['auditory', 'visual'], catalog []
-- Resting State (dataset label RestingState):   facet stimulus_type: ['text'], catalog []
-- Resting State (dataset label RestingState):   facet task_io_device: ['computer_screen', 'eye_tracker', 'loudspeaker'], catalog []
+- Resting State (dataset label RestingState): 1 differences from the base form of hedtsk_rest
 - Resting State (dataset label RestingState):   facet trial_structure: ['blocked_trials', 'continuous_recording'], catalog ['continuous_recording']
 - Surround Suppression (dataset label surroundSupp): 1 answers are still `assumed`
 - Movie Watching (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent): 1 answers are still `assumed`
 - Contrast Change Detection (dataset label contrastChangeDetection): 1 answers are still `assumed`
 - Contrast Change Detection (dataset label contrastChangeDetection): 2 answers use the nearest value
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target): 2 answers are still `assumed`
-- Sequence Learning (dataset labels seqLearning6target, seqLearning8target): 4 differences from the standard form of hedtsk_corsi_block_tapping
+- Sequence Learning (dataset labels seqLearning6target, seqLearning8target): 4 differences from the base form of hedtsk_corsi_block_tapping
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   rule cycles: 'repeated_lists', catalog 'one'
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_type: ['shapes'], catalog ['game_objects']
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet task_io_device: ['computer_screen', 'eye_tracker', 'mouse'], catalog ['examiner']
 - Sequence Learning (dataset labels seqLearning6target, seqLearning8target):   facet trial_structure: ['fixed_time_trials', 'self_paced_trials'], catalog ['self_paced_trials']
 - Symbol Search (dataset label symbolSearch): 1 answers use the nearest value
-- Symbol Search (dataset label symbolSearch): 5 differences from the standard form of hedtsk_visual_search
+- Symbol Search (dataset label symbolSearch): 5 differences from the base form of hedtsk_visual_search
 - Symbol Search (dataset label symbolSearch):   rule competitor: 'none', catalog 'neighbouring_items'
 - Symbol Search (dataset label symbolSearch):   motivator incentive: ['instructed_emphasis'], catalog ['instructions_only']
 - Symbol Search (dataset label symbolSearch):   facet stimulus_type: ['symbols'], catalog ['letters', 'shapes']

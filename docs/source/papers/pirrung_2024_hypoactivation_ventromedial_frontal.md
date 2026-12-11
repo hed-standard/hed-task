@@ -51,9 +51,9 @@ Two Japanese characters appear side by side and the participant presses a button
 
 ### Relation to the catalog
 
-**Standard form of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** The paper cites Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure.
+**Base form of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** The paper cites Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure.
 
-The model differs from the standard form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -149,7 +149,6 @@ Not stated in the paper: the number of training trials and whether training ran 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Probabilistic selection task (PST): 1 answers are still `assumed`
-- Probabilistic selection task (PST): 2 differences from the standard form of hedtsk_probabilistic_selection
+- Probabilistic selection task (PST): 2 differences from the base form of hedtsk_probabilistic_selection
 - Probabilistic selection task (PST):   facet stimulus_type: ['asian_characters', 'words'], catalog ['symbols']
 - Probabilistic selection task (PST):   facet trial_structure: ['deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
-- Probabilistic selection task (PST): relation is 'standard_form' but the model differs; see the lines above

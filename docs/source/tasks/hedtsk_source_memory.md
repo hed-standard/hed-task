@@ -15,7 +15,7 @@ Source memory tests assess the ability to remember the contextual details of an 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,24 +64,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Spatial Source Monitoring
-
-    `hedvar_source_memory__spatial_source_monitoring`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-  - Each item is studied at one of several screen positions or places and the participant reports where it was.
 * - Temporal Source Monitoring
 
     `hedvar_source_memory__temporal_source_monitoring`
@@ -108,9 +103,32 @@ variant is `hedvar_<task>__<variant>`.
   - Each item is studied under one of two judgments (pleasantness, letter count) and the test asks which judgment was made.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Spatial Source Monitoring
+
+    `hedvar_source_memory__spatial_source_monitoring`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+  - Each item is studied at one of several screen positions or places and the participant reports where it was.
+```
+
 ## Studies compared with this task
 
-- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 8 differences (draft model)
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 7 differences (draft model)
 
 ## Cognitive processes
 

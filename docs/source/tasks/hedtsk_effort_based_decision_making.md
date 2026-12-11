@@ -15,7 +15,7 @@ Effort-based decision-making tasks measure the willingness to exert physical or 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -73,15 +73,51 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Progressive Ratio Task
+
+    `hedvar_effort_based_decision_making__progressive_ratio`
+  - option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
+  - -
+  - The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.
+* - Demand Selection Task
+
+    `hedvar_effort_based_decision_making__demand_selection`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>; option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>; sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>; what: <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>; incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+  - -
+  - Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.
+* - Apple-Gathering Task
+
+    `hedvar_effort_based_decision_making__apple_gathering`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+  - -
+  - A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -103,29 +139,11 @@ variant is `hedvar_<task>__<variant>`.
   - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
   - -
   - For each effort level the easy-option reward is adjusted after each choice until the participant is indifferent.
-* - Progressive Ratio Task
-
-    `hedvar_effort_based_decision_making__progressive_ratio`
-  - option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
-  - -
-  - The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.
-* - Demand Selection Task
-
-    `hedvar_effort_based_decision_making__demand_selection`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>; option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>; sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>; what: <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>; incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-  - -
-  - Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.
-* - Apple-Gathering Task
-
-    `hedvar_effort_based_decision_making__apple_gathering`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-  - -
-  - A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.
 ```
 
 ## Studies compared with this task
 
-- [Hoy et al. (2024)](../papers/hoy_2024_beta_theta_oscillations.md), Effort-based decision making task (apple trees, grip-force effort): new variant of the variant "Grip-Force Effort Task"; 5 differences (draft model)
+- [Hoy et al. (2024)](../papers/hoy_2024_beta_theta_oscillations.md), Effort-based decision making task (apple trees, grip-force effort): base form; 5 differences (draft model)
 
 ## Cognitive processes
 

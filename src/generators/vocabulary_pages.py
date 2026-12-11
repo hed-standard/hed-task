@@ -7,9 +7,9 @@ Files written, all under docs/source/tasks/ (a generated path):
                     game type with their defaults and values, the motivator questions,
                     the phases, and the eleven facets with their values, definitions and
                     HED tags; then the settings and the ways of combining games
-- by_game_type.md   one section per game type, listing the tasks whose standard form is
+- by_game_type.md   one section per game type, listing the tasks whose base form is
                     that game
-- by_facet.md       one section per facet, one line per value: the tasks whose standard
+- by_facet.md       one section per facet, one line per value: the tasks whose base
                     form carries the value, then the variants that state it
 
 The vocabulary comes from data/task_game_defs.json and data/task_facet_defs.json. Every
@@ -65,7 +65,7 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
     parts = [
         "# Game vocabulary\n\n",
         "The terms in which a task is modeled as a game; [the task model](../task_model.md)\n"
-        "explains them. A model has five parts. The standard form of a task is one\n"
+        "explains them. A model has five parts. The base form of a task is one\n"
         "**game type**; it states the **game rules** on which it departs from the default,\n"
         "the **game motivators** (why the player tries), any **game phases** beyond the\n"
         "game's own structure, and one or more values of each **game facet** that applies.\n"
@@ -199,7 +199,7 @@ def _by_game_type(games: dict, tasks: list[dict]) -> str:
     """Return the Markdown of by_game_type.md."""
     parts = [
         "# Tasks by game type\n\n",
-        "Every task under the game its standard form is. The game types are defined on the\n"
+        "Every task under the game its base form is. The game types are defined on the\n"
         "[game vocabulary](vocabulary.md) page; a task's own rules are on its page, under\n"
         '"Game model".\n\n',
     ]
@@ -218,8 +218,8 @@ def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
     """Return the Markdown of by_facet.md."""
     parts = [
         "# Tasks by facet\n\n",
-        "For each facet value, the tasks whose standard form carries it and, after them, the\n"
-        "variants that state it (a variant inherits the standard form's values for every facet\n"
+        "For each facet value, the tasks whose base form carries it and, after them, the\n"
+        "variants that state it (a variant inherits the base form's values for every facet\n"
         "it does not state). The values are defined on the [game vocabulary](vocabulary.md)\n"
         "page.\n\n",
     ]
@@ -236,7 +236,7 @@ def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
                 if value in (x.get("task_facets") or {}).get(fid, [])
             ]
             line = f"- {vocab_link(value, vocab_anchor('facet', fid, value))}: "
-            line += ", ".join(std) if std else "no task's standard form"
+            line += ", ".join(std) if std else "no task's base form"
             if var:
                 line += f"; variants: {', '.join(var)}"
             parts.append(line + "\n")

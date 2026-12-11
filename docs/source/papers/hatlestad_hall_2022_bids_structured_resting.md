@@ -55,9 +55,9 @@ After reading written instructions on the screen, the participant sits with eyes
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Seated eyes-closed rest of four minutes, within the 3 to 10 minutes of the standard form; recorded at the end of a longer ERP session, with healthy participants aged 17 to 71.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Seated eyes-closed rest of four minutes, within the 3 to 10 minutes of the base form; recorded at the end of a longer ERP session, with healthy participants aged 17 to 71.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -125,4 +125,4 @@ The paper is a data descriptor for the eyes-closed rest segment only; the rest r
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper): 0 differences from the standard form of hedtsk_rest
+- Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper): 0 differences from the base form of hedtsk_rest

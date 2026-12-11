@@ -48,7 +48,7 @@ An arrow in the middle of the screen points left or right; 0.9 s after it appear
 
 **New variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** A go/no-go task on letters (nogo on about 25 percent of trials) with a Posner-style central arrow that says where the letter will appear (75 percent valid), the go response made with the hand on the letter's side, and the go and nogo letters swapped halfway. The catalog's Cued Go/No-Go variant cues whether to respond, not where the target will be, so none of the listed variants is this one.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -155,7 +155,7 @@ An arrow in the middle of the screen points left or right; 0.9 s after it appear
 
 **New variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** A go/no-go task on letters (nogo on 50 percent of trials) with a Posner-style central arrow that says where the letter will appear (75 percent valid), the go response made with the hand on the letter's side, and the go and nogo letters swapped halfway. The catalog's Cued Go/No-Go variant cues whether to respond, not where the target will be, so none of the listed variants is this one.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -257,13 +257,13 @@ The paper says only that stimuli, apparatus, procedure, recording and analysis w
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Cued Go/Nogo letter task, experiment I: 2 answers are still `assumed`
-- Cued Go/Nogo letter task, experiment I: 4 differences from the standard form of hedtsk_go_no_go
+- Cued Go/Nogo letter task, experiment I: 4 differences from the base form of hedtsk_go_no_go
 - Cued Go/Nogo letter task, experiment I:   rule cue: 'location_cue', catalog 'none'
 - Cued Go/Nogo letter task, experiment I:   rule rule_stability: 'changes_by_block', catalog 'fixed'
 - Cued Go/Nogo letter task, experiment I:   facet stimulus_type: ['letters', 'symbols'], catalog ['letters']
 - Cued Go/Nogo letter task, experiment I:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['deadline_trials', 'fixed_time_trials']
 - Cued Go/Nogo letter task, experiment II: 2 answers are still `assumed`
-- Cued Go/Nogo letter task, experiment II: 5 differences from the standard form of hedtsk_go_no_go
+- Cued Go/Nogo letter task, experiment II: 5 differences from the base form of hedtsk_go_no_go
 - Cued Go/Nogo letter task, experiment II:   rule cue: 'location_cue', catalog 'none'
 - Cued Go/Nogo letter task, experiment II:   rule rule_stability: 'changes_by_block', catalog 'fixed'
 - Cued Go/Nogo letter task, experiment II:   rule target_stimulus_rate: 'balanced', catalog 'frequent'

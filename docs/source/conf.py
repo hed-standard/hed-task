@@ -129,7 +129,8 @@ def _catalog_counts() -> dict[str, int]:
         "n_processes": len(processes),
         "n_categories": len(proc_data["categories"]),
         "n_families": len(families),
-        "n_variants": sum(len(t.get("variants", [])) for t in tasks),
+        "n_variants": sum(1 for t in tasks for v in t.get("variants", []) if v.get("kind") == "variant"),
+        "n_versions": sum(1 for t in tasks for v in t.get("variants", []) if v.get("kind") == "version"),
         "n_links": sum(len(t.get("hed_process_ids", [])) for t in tasks),
         "n_linked": sum(1 for p in processes if p["process_id"] in linked),
     }

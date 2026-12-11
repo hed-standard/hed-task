@@ -15,7 +15,7 @@ Participants are passively exposed to repetitive acoustic stimuli (standard tone
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -61,15 +61,39 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Visual MMN (vMMN)
+
+    `hedvar_mismatch_negativity__visual_mmn_vmmn`
+  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An unrelated central task occupies the participant while the visual stream is ignored)
+  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+  - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -97,22 +121,16 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
   - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
   - The standard and deviant are speech syllables rather than tones.
-* - Visual MMN (vMMN)
-
-    `hedvar_mismatch_negativity__visual_mmn_vmmn`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An unrelated central task occupies the participant while the visual stream is ignored)
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-  - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
 ```
 
 ## Studies compared with this task
 
-- [Carretié et al. (2004)](../papers/carretie_2004_automatic_attention_emotional.md), Visual passive oddball with emotional deviant pictures and a frame-color counting task: new variant; 8 differences (draft model)
-- [Denaro et al. (2025)](../papers/denaro_2025_procrastination_anxiety_aspects.md), passive auditory oddball (MMN): standard form; 3 differences (draft model)
-- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Passive auditory oddball: standard form; 3 differences (draft model)
-- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: standard form; 3 differences (draft model)
-- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: standard form; 3 differences (draft model)
-- [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 4 differences (draft model)
+- [Carretié et al. (2004)](../papers/carretie_2004_automatic_attention_emotional.md), Visual passive oddball with emotional deviant pictures and a frame-color counting task: new variant; 6 differences (draft model)
+- [Denaro et al. (2025)](../papers/denaro_2025_procrastination_anxiety_aspects.md), passive auditory oddball (MMN): base form; 3 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Passive auditory oddball: base form; 3 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: base form; 3 differences (draft model)
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: base form; 3 differences (draft model)
+- [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 3 differences (draft model)
 
 ## Cognitive processes
 

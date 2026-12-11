@@ -1,6 +1,6 @@
 # Tasks by game type
 
-Every task under the game its standard form is. The game types are defined on the
+Every task under the game its base form is. The game types are defined on the
 [game vocabulary](vocabulary.md) page; a task's own rules are on its page, under
 "Game model".
 

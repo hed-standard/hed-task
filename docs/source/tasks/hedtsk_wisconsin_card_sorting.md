@@ -15,7 +15,7 @@ The WCST tests cognitive flexibility, set-shifting, and learning from feedback. 
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,42 +64,25 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Short Form WCST (64 Cards)
-
-    `hedvar_wisconsin_card_sorting__short_form_wcst_64_cards`
-  - named form
-  - -
-  - A named instrument using only the first 64 cards with the same rules and scoring.
 * - Modified WCST with Explicit Cues
 
     `hedvar_wisconsin_card_sorting__modified_wcst_with_explicit_cues`
   - rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
   - -
   - The participant is told when the rule changes (and sometimes which rules are possible), so the rule change is signalled instead of silent while the rule itself is still found from feedback.
-* - Berg Card Sorting Test
-
-    `hedvar_wisconsin_card_sorting__berg_card_sorting`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
-  - A named simplified precursor with fewer cards and clearly separated sorting features, available as a computerized form.
-* - Intra-/Extra-Dimensional Set Shifting (IED)
-
-    `hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
-  - -
-  - A named CANTAB instrument in which the participant learns by feedback which of two shapes is correct and the rule shifts in stages, first within the same feature and then to a different feature.
 * - Reversal-Only WCST
 
     `hedvar_wisconsin_card_sorting__reversal_only_wcst`
@@ -112,6 +95,41 @@ variant is `hedvar_<task>__<variant>`.
   - named form
   - -
   - The feedback is wrong on a proportion of trials, so a "wrong" may be noise rather than a rule change.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Short Form WCST (64 Cards)
+
+    `hedvar_wisconsin_card_sorting__short_form_wcst_64_cards`
+  - named form
+  - -
+  - A named instrument using only the first 64 cards with the same rules and scoring.
+* - Berg Card Sorting Test
+
+    `hedvar_wisconsin_card_sorting__berg_card_sorting`
+  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - -
+  - A named simplified precursor with fewer cards and clearly separated sorting features, available as a computerized form.
+* - Intra-/Extra-Dimensional Set Shifting (IED)
+
+    `hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
+  - -
+  - A named CANTAB instrument in which the participant learns by feedback which of two shapes is correct and the rule shifts in stages, first within the same feature and then to a different feature.
 ```
 
 ## Cognitive processes

@@ -44,9 +44,9 @@ Seated and fitted with the EEG cap, the participant is recorded at rest for one 
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** A one-minute baseline, shorter than the usual three to ten minutes of the catalog task. Eye state is not stated.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** A one-minute baseline, shorter than the usual three to ten minutes of the catalog task. Eye state is not stated.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -199,6 +199,6 @@ Not stated in the paper: the instruction given before each video, whether the pa
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Baseline recording: 1 answers are still `assumed`
-- Baseline recording: 0 differences from the standard form of hedtsk_rest
+- Baseline recording: 0 differences from the base form of hedtsk_rest
 - Visual and audiovisual simulation of Edzna: 2 answers are still `assumed`
 - Visual and audiovisual simulation of Edzna: 1 answers use the nearest value

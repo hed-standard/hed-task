@@ -15,7 +15,7 @@ Participants make repeated choices between a smaller immediate reward and a larg
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -69,15 +69,51 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Experiential Discounting Task
+
+    `hedvar_delay_discounting__experiential_discounting`
+  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+  - -
+  - Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.
+* - Gain vs. Loss Framing
+
+    `hedvar_delay_discounting__gain_vs_loss_framing`
+  - sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+  - -
+  - Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.
+* - Probabilistic Discounting
+
+    `hedvar_delay_discounting__probabilistic_discounting`
+  - tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
+  - [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
+  - The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
   - What differs
   - Processes added
   - Note
@@ -101,24 +137,6 @@ variant is `hedvar_<task>__<variant>`.
   - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
   - -
   - The whole procedure is run in separate blocks for small, medium and large reward magnitudes.
-* - Experiential Discounting Task
-
-    `hedvar_delay_discounting__experiential_discounting`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-  - -
-  - Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.
-* - Gain vs. Loss Framing
-
-    `hedvar_delay_discounting__gain_vs_loss_framing`
-  - sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-  - -
-  - Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.
-* - Probabilistic Discounting
-
-    `hedvar_delay_discounting__probabilistic_discounting`
-  - tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
-  - [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
-  - The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.
 * - Cross-Commodity Discounting
 
     `hedvar_delay_discounting__cross_commodity_discounting`
@@ -129,7 +147,7 @@ variant is `hedvar_<task>__<variant>`.
 
 ## Studies compared with this task
 
-- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new task, compared with the variant "Probabilistic Discounting"; 5 differences (draft model)
+- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new task, compared with the variant "Probabilistic Discounting"; 4 differences (draft model)
 
 ## Cognitive processes
 

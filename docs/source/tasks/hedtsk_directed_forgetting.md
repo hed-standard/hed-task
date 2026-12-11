@@ -15,7 +15,7 @@ Participants study items (typically words) under instructions that each item sho
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -63,24 +63,19 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - List-Method Directed Forgetting
-
-    `hedvar_directed_forgetting__list_method_directed_forgetting`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - The cue comes once after a whole first list instead of after each item, a second list is studied, and the final test covers both lists.
 * - Recognition vs. Recall Test
 
     `hedvar_directed_forgetting__recognition_vs_recall`
@@ -93,6 +88,29 @@ variant is `hedvar_<task>__<variant>`.
   - test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
   - [Source memory](../processes/long_term_memory.md#hed-source-memory)
   - At test the participant also says which cue each recognized word received or which list it came from, so the test is a source judgment rather than plain recall.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - List-Method Directed Forgetting
+
+    `hedvar_directed_forgetting__list_method_directed_forgetting`
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - -
+  - The cue comes once after a whole first list instead of after each item, a second list is studied, and the final test covers both lists.
 * - Emotional Directed Forgetting
 
     `hedvar_directed_forgetting__emotional_directed_forgetting`

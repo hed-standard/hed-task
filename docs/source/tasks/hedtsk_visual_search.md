@@ -15,7 +15,7 @@ Visual Search Tasks present participants with a display containing multiple item
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -68,36 +68,25 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
-* - Absent Trials and Target-Present/Absent Ratio
-
-    `hedvar_visual_search__absent_trials_and_target_present_absent_ratio`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - Target prevalence is set per block, from 50 percent down to 2 percent.
 * - Multiple-Target Search (Foraging)
 
     `hedvar_visual_search__multiple_target_search_foraging`
   - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a> (The player decides when to leave the display)
   - [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
   - Each display holds several targets that the participant collects by clicking, deciding when to quit the display for a new one, so the job becomes localizing targets with a patch-leaving choice layered on top.
-* - Real-World/Naturalistic Search
-
-    `hedvar_visual_search__real_world_naturalistic_search`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-  - [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
-  - The participant searches a photograph of a real scene (or a 3D environment) for a named object instead of an array of simple items.
 * - Guided Search Variants
 
     `hedvar_visual_search__guided_search_variants`
@@ -124,18 +113,47 @@ variant is `hedvar_<task>__<variant>`.
   - The participant first memorizes a set of possible targets (from a few to a hundred) and then searches each display for any of them.
 ```
 
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
+* - Absent Trials and Target-Present/Absent Ratio
+
+    `hedvar_visual_search__absent_trials_and_target_present_absent_ratio`
+  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - -
+  - Target prevalence is set per block, from 50 percent down to 2 percent.
+* - Real-World/Naturalistic Search
+
+    `hedvar_visual_search__real_world_naturalistic_search`
+  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+  - [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
+  - The participant searches a photograph of a real scene (or a 3D environment) for a named object instead of an array of simple items.
+```
+
 ## Studies compared with this task
 
-- [Couperus et al. (2021)](../papers/couperus_2021_individual_differences_working.md), Visual search task (dataset label VisualSearch): new variant; 5 differences (draft model)
+- [Couperus et al. (2021)](../papers/couperus_2021_individual_differences_working.md), Visual search task (dataset label VisualSearch): new variant; 4 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 1 (experiment 1a): new variant; 2 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 1 (experiment 1b): new variant; 3 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Form discrimination task, experiment 2: new variant; 2 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Color discrimination task, experiment 2: new variant; 3 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target content condition, experiment 3: new variant; 3 differences (draft model)
 - [Eimer (1996)](../papers/eimer_1996_n2pc_component_indicator.md), Word discrimination task, target location condition, experiment 3: new variant; 3 differences (draft model)
-- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Simple visual search: new variant; 5 differences (draft model)
-- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Simple visual search: new variant; 5 differences (draft model)
-- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 5 differences (draft model)
+- [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Simple visual search: new variant; 4 differences (draft model)
+- [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Simple visual search: new variant; 4 differences (draft model)
+- [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N2pc: new variant; 4 differences (draft model)
 - [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 5 differences (draft model)
 - [Shirazi et al. (2024)](../papers/shirazi_2024_hbn_eeg_fair.md), Symbol Search (dataset label symbolSearch): new variant; 5 differences (draft model)
 

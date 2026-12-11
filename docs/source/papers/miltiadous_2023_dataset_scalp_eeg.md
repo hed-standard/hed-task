@@ -39,9 +39,9 @@ The participant sits with eyes closed and rests for about 12 to 14 minutes (5 to
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Seated eyes-closed rest; the recordings (about 12 to 14 minutes on average, 5.1 to 21.3 in all) are mostly longer than the 3 to 10 minutes of the standard form, and are taken from routine clinical EEG of patients and controls.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Seated eyes-closed rest; the recordings (about 12 to 14 minutes on average, 5.1 to 21.3 in all) are mostly longer than the 3 to 10 minutes of the base form, and are taken from routine clinical EEG of patients and controls.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -109,4 +109,4 @@ The paper is a data descriptor: it describes the recording only as resting state
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Resting-state EEG with eyes closed, routine clinical EEG (dataset files task-eyesclosed in the paper): 2 answers are still `assumed`
-- Resting-state EEG with eyes closed, routine clinical EEG (dataset files task-eyesclosed in the paper): 0 differences from the standard form of hedtsk_rest
+- Resting-state EEG with eyes closed, routine clinical EEG (dataset files task-eyesclosed in the paper): 0 differences from the base form of hedtsk_rest

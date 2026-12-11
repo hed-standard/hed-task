@@ -15,7 +15,7 @@ The Posner Spatial Cueing Task measures covert orienting of visual attention. Pa
 
 ## Game model
 
-The standard form of the task, the one the inclusion test defines, as a game, in the terms
+The base form of the task, the one the inclusion test defines, as a game, in the terms
 of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
 parts. A variant states only what it changes.
 
@@ -64,15 +64,16 @@ least one of the listed variables, and it records at least one of the listed mea
 
 ## Variants
 
-Attested forms of the task. Each states only what differs from the standard form
-above and inherits the rest; a named form differs in name only. The identifier of a
-variant is `hedvar_<task>__<variant>`.
+Attested forms of the task that change the participant's job: a rule, the phases, a
+second game combined in, or a change the vocabulary cannot yet code (said in the note).
+Each states only what differs from the base form above and inherits the rest. The
+identifier is `hedvar_<task>__<variant>`.
 
 ```{list-table}
 :widths: 22 33 15 30
 :header-rows: 1
 
-* - Variant
+* - Name
   - What differs
   - Processes added
   - Note
@@ -88,6 +89,29 @@ variant is `hedvar_<task>__<variant>`.
   - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
   - [Feature-based attention](../processes/selective_and_sustained_attention.md#hed-feature-based-attention)
   - The cue indicates a feature of the target (color, orientation) rather than its location.
+* - Detection vs. Discrimination Targets
+
+    `hedvar_posner_spatial_cueing__detection_vs_discrimination_targets`
+  - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+  - -
+  - The target job is either a single press for any target, as in the base form, or a report of which of two target forms appeared.
+```
+
+## Versions
+
+Named ways of running the base form with the same job: another sense, material or
+device, or a named instrument. Each states only what differs from the base form and
+inherits the rest; a named instrument may differ in name only. A paper's task is
+compared with the base form or a variant, never with a version.
+
+```{list-table}
+:widths: 22 33 15 30
+:header-rows: 1
+
+* - Name
+  - What differs
+  - Processes added
+  - Note
 * - Object-Based Cueing
 
     `hedvar_posner_spatial_cueing__object_based_cueing`
@@ -100,12 +124,6 @@ variant is `hedvar_<task>__<variant>`.
   - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
   - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
   - The cue is a sound from one side or a touch on one hand while the target stays visual; only the cue's modality and device change.
-* - Detection vs. Discrimination Targets
-
-    `hedvar_posner_spatial_cueing__detection_vs_discrimination_targets`
-  - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-  - -
-  - The target job is either a single press for any target, as in the standard form, or a report of which of two target forms appeared.
 ```
 
 ## Studies compared with this task

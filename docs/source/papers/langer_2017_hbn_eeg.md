@@ -60,9 +60,9 @@ The participant sits with the head on a chin rest and looks at a cross in the mi
 
 ### Relation to the catalog
 
-**New variant of [Rest Task](../tasks/hedtsk_rest.md).** Rest with eye state alternated on a spoken request, in short blocks (20 s and 40 s) instead of one block of minutes. During eyes open the instruction is to fixate the cross, which the catalog would call the Fixate Task; eyes closed is two thirds of the time.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Rest with eye state alternated on a spoken request, in short blocks (20 s and 40 s) instead of one block of minutes. During eyes open the instruction is to fixate the cross, which the catalog would call the Fixate Task; eyes closed is two thirds of the time.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -76,9 +76,9 @@ and *no value fits* means the answer was left empty.
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Paradigm #1, Participant Instructions: "Fixate on the central cross. Open or close your eyes when you hear the request for it."<br>Nothing calls for a response. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Methods, Data acquisition overview: "Participants were also offered snacks and juice during the breaks"<br>The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance. |
 | Phases | none | none | inferred | One kind of block throughout; no learning, extinction or transfer phase. |
-| Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | none (differs) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’ (rest with eyes closed for 40 s)" |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a>** | none (differs) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’"<br>The spoken phrases that say when to open and close the eyes (text, spoken) are cues. The fixation cross is not listed. |
-| Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>** | none (differs) | inferred | Methods, Data acquisition overview: "Participants were seated in a sound-attenuated and dark experiment room at a distance of 70 cm from a 17-inch CRT monitor"<br>Methods, Eye tracking acquisition: "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"<br>HED annotation: "Auditory-presentation, Loudspeaker" (source: dataset sidecar restingstate)<br>The loudspeaker comes from the HED annotation of the later dataset release; the paper does not say how the voice was played (speaker or headphones). |
+| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’ (rest with eyes closed for 40 s)" |
+| Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-text">text</a> | open (not compared) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’"<br>The spoken phrases that say when to open and close the eyes (text, spoken) are cues. The fixation cross is not listed. |
+| Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a> | open (not compared) | inferred | Methods, Data acquisition overview: "Participants were seated in a sound-attenuated and dark experiment room at a distance of 70 cm from a 17-inch CRT monitor"<br>Methods, Eye tracking acquisition: "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"<br>HED annotation: "Auditory-presentation, Loudspeaker" (source: dataset sidecar restingstate)<br>The loudspeaker comes from the HED annotation of the later dataset release; the paper does not say how the voice was played (speaker or headphones). |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | continuous recording (differs) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "rest with eyes open for 20 s"<br>Paradigm #1, Stimuli &amp; Experimental Design: "rest with eyes closed for 40 s"<br>Paradigm #1, Stimuli &amp; Experimental Design: "this procedure was repeated 5 times" |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants and experiment overview: "126 individuals between the ages of 6 and 44 were invited to participate"<br>The paper's sample; the dataset release has 136 participants aged 5-21. |
 
@@ -409,9 +409,9 @@ Circles at eight places around a central dot (six places for children aged 8 or 
 
 ### Relation to the catalog
 
-**New variant of [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the standard form.
+**New variant of [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the base form.
 
-The model differs from the standard form on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -503,7 +503,7 @@ Each row on the screen has two target symbols and five search symbols. For each 
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_digit_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here.
 
-The model differs from the standard form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -591,22 +591,19 @@ The processing-speed construct (Table 1) has no process id; the nearest are list
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Resting-state (dataset label RestingState): 1 answers are still `assumed`
-- Resting-state (dataset label RestingState): 4 differences from the standard form of hedtsk_rest
-- Resting-state (dataset label RestingState):   facet stimulus_modality: ['auditory', 'visual'], catalog []
-- Resting-state (dataset label RestingState):   facet stimulus_type: ['text'], catalog []
-- Resting-state (dataset label RestingState):   facet task_io_device: ['computer_screen', 'eye_tracker', 'loudspeaker'], catalog []
+- Resting-state (dataset label RestingState): 1 differences from the base form of hedtsk_rest
 - Resting-state (dataset label RestingState):   facet trial_structure: ['blocked_trials', 'continuous_recording'], catalog ['continuous_recording']
 - Surround suppression (dataset label surroundSupp): 1 answers are still `assumed`
 - Naturalistic stimuli (dataset labels DespicableMe, DiaryOfAWimpyKid, FunwithFractals, ThePresent): 1 answers are still `assumed`
 - Contrast change detection (dataset label contrastChangeDetection): 1 answers are still `assumed`
 - Contrast change detection (dataset label contrastChangeDetection): 2 answers use the nearest value
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target): 2 answers are still `assumed`
-- Sequence learning (dataset labels seqLearning6target, seqLearning8target): 4 differences from the standard form of hedtsk_corsi_block_tapping
+- Sequence learning (dataset labels seqLearning6target, seqLearning8target): 4 differences from the base form of hedtsk_corsi_block_tapping
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   rule cycles: 'repeated_lists', catalog 'one'
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_type: ['shapes'], catalog ['game_objects']
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet task_io_device: ['computer_screen', 'eye_tracker', 'mouse'], catalog ['examiner']
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet trial_structure: ['fixed_time_trials', 'self_paced_trials'], catalog ['self_paced_trials']
-- Symbol search (dataset label symbolSearch): 5 differences from the standard form of hedtsk_visual_search
+- Symbol search (dataset label symbolSearch): 5 differences from the base form of hedtsk_visual_search
 - Symbol search (dataset label symbolSearch):   rule competitor: 'none', catalog 'neighbouring_items'
 - Symbol search (dataset label symbolSearch):   motivator incentive: ['instructed_emphasis'], catalog ['instructions_only']
 - Symbol search (dataset label symbolSearch):   facet stimulus_type: ['symbols'], catalog ['letters', 'shapes']

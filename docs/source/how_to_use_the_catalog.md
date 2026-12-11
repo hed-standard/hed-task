@@ -37,7 +37,7 @@ Take the [Stroop Color-Word Task](tasks/hedtsk_stroop_color_word.md) as the exam
 record when tagging. The aliases are the other names the literature uses for the same
 procedure.
 
-**Game model.** The standard form of the task as a game, in the five parts of
+**Game model.** The base form of the task as a game, in the five parts of
 [the task model](task_model.md): the game type, the game rules it states, the game
 motivators, the game phases and the game facets, followed by the settings studies vary,
 the material, and any combined game. Each value links to its definition on the
@@ -62,8 +62,8 @@ procedure does not match, it is a different task even if the construct is the sa
 the procedure matches but the experiment differs in a way listed under *Variants*, it
 is an instance of that variant.
 
-**Variants.** Each row names another form of the task that studies use, says what
-differs from the standard form in the terms of the game model, lists the processes it
+**Variants and versions.** Each row names another form of the task that studies use,
+says what differs from the base form in the terms of the game model, lists the processes it
 adds, and describes it in a note. Variants have identifiers of the form
 `hedvar_<task>__<variant>`, so a dataset can be tagged with a variant when the
 distinction matters. Things that are deliberately *not* variants, such as adding a
@@ -138,7 +138,7 @@ needed; anything else goes in a blank issue.
   the manipulations and the measurements in the form the inclusion tests use, the
   processes it engages, and one or two references. Say why it is not a variant of an
   existing task. A filled-in paper template is the most useful form.
-- **A new variant.** Name the parent task, say how it differs from the standard form
+- **A new variant.** Name the parent task, say how it differs from the base form
   (which game rule, motivator, phase or facet), and say why that is not one of the
   excluded kinds of change (measurement modality, analysis, population, stimulus swap,
   and so on).

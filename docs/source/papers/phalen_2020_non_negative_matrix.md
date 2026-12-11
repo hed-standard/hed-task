@@ -39,9 +39,9 @@ The participant sits in a magnetically shielded room with eyes open and looks at
 
 ### Relation to the catalog
 
-**Standard form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest of five minutes with a central fixation cross, within the 3 to 10 minutes of the standard form; patients with first-episode psychosis and healthy controls.
+**Base form of [Rest Task](../tasks/hedtsk_rest.md).** Eyes-open rest of five minutes with a central fixation cross, within the 3 to 10 minutes of the base form; patients with first-episode psychosis and healthy controls.
 
-The model does not differ from the standard form on any answer.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -114,4 +114,4 @@ Sources and the link to the dataset. The rest recording is described by the pape
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Eyes-open resting recording: 1 answers are still `assumed`
-- Eyes-open resting recording: 0 differences from the standard form of hedtsk_rest
+- Eyes-open resting recording: 0 differences from the base form of hedtsk_rest
